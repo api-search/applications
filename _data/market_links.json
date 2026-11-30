@@ -127453,17 +127453,6 @@
     "declares_compatibility": 0
    }
   ],
-  "kimola": [
-   {
-    "market": "surveys-research",
-    "name": "Surveys, Market Research and Experience Management",
-    "position": "builds-on",
-    "depth": 36.4,
-    "status": "scored",
-    "registered_mcp_server": 0,
-    "declares_compatibility": 1
-   }
-  ],
   "kin-euphorics": [
    {
     "market": "food-safety-gfsi-certification",
