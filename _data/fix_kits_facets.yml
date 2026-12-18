@@ -1,0 +1,72 @@
+# Kin Score facet -> fix kits on skills.apievangelist.com, in kit order.
+# Built 2026-12-09 from fix-kits/_data/kits.yml (each kin-layer kit's `check`) and the facet that
+# check belongs to in signals/_data/scoring.yml. api-design -> contract_quality and cli-design ->
+# developer_ergonomics by hand (they span several checks). Read by _includes/provider-raise-score.html.
+upsert:
+- slug: upsert
+  label: Upsert
+contract_governance:
+- slug: api-ruleset
+  label: API Ruleset
+- slug: vocabulary-and-json-ld
+  label: Vocabulary & JSON-LD
+- slug: conformance-and-lifecycle
+  label: Conformance & Lifecycle
+- slug: openapi-overlay
+  label: OpenAPI Overlay
+operational_transparency:
+- slug: rate-limits-documented
+  label: Rate Limits Documented
+- slug: operational-transparency
+  label: Operational Transparency
+- slug: company-and-community
+  label: Company & Community
+access_clarity:
+- slug: plans-and-pricing
+  label: Plans & Pricing
+- slug: trust-and-legal
+  label: Trust & Legal
+contract_quality:
+- slug: openapi-3-2
+  label: OpenAPI 3.2
+- slug: asyncapi
+  label: AsyncAPI
+- slug: json-schema
+  label: JSON Schema
+- slug: api-design
+  label: API Design
+- slug: publish-your-own-spec
+  label: Publish Your Own Spec
+developer_ergonomics:
+- slug: developer-docs
+  label: Developer Docs
+- slug: sdks-and-cli
+  label: SDKs & CLI
+- slug: try-it
+  label: Try It
+- slug: cli-design
+  label: CLI Design
+discoverability:
+- slug: apis-json-index
+  label: APIs.json Index
+regulatory:
+# `regimes:` (2026-12-09): show the skill only when page.score.regulatory.regime_id is listed,
+# copied from each check's `regime:` in signals/_data/scoring.yml. No `regimes:` = every regime.
+- slug: camara
+  label: CAMARA Conformance
+  regimes: [telecommunications]
+- slug: fapi
+  label: FAPI and Open Banking
+  regimes: [banking_open_finance]
+- slug: smart-on-fhir
+  label: SMART on FHIR
+  regimes: [health]
+- slug: consent-model
+  label: Published Consent Model
+  regimes: [banking_open_finance, health, insurance, telecommunications, energy_utilities]
+- slug: certification-signal
+  label: Third-Party Certification
+  regimes: [insurance, health, energy_utilities, telecommunications]
+open_source:
+- slug: open-source-portfolio
+  label: Open-Source Portfolio

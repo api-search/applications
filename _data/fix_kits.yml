@@ -1,0 +1,36 @@
+# Agent Readiness dimension id -> fix kit on skills.apievangelist.com.
+# Mirrors fix-kits/_data/kits.yml (the `check` field). A dimension listed here gets a
+# "Fix kit" link beside "Ask about this" in Raise your score. Add a row only when the
+# kit is live and purchasable.
+error_semantics: stable-error-semantics
+idempotency: idempotency
+rate_limit_signal: rate-limit-signaling
+openapi_examples: request-response-examples
+event_surface_described: typed-event-surface
+pagination_ratio: pagination
+operation_distinctiveness: distinct-operations
+well_known_catalog: discovery-files
+auth_clarity: machine-readable-auth
+protected_resource_metadata: protected-resource-metadata
+dynamic_client_registration: registration-without-a-human
+agent_card: agent-card
+reversibility_documented: reversibility
+dry_run_mode: dry-run
+agentic_access: agentic-access
+agent_skills: agent-skills
+mcp_server: mcp-server
+mcp_tool_quality: mcp-design
+agentic_commerce: agentic-commerce
+delegated_identity: delegated-identity
+consent_identity: consent-identity
+# Added for rubric 0.28.1.
+onboarding_descriptor: agent-onboarding
+dns_aid_index: discovery-files
+markdown_negotiation: developer-docs
+# Rubric 0.34.0 (fix-kits kits.yml, 2026-12-09). NOT a dimension: a provenance state. Raise your
+# score shows it when page.score.provenance.openapi is unknown or derived, in the Kin Score half,
+# never in the agent-readiness top three (its points are Contract Quality check points).
+openapi_provenance: publish-your-own-spec
+# 2026-12-09: agent-readiness dimensions whose skills shipped after the first linking pass.
+oss_agent_tooling: open-source-portfolio
+cli: cli-design

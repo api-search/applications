@@ -1,0 +1,5 @@
+# Agent Readiness dimension id -> ADDITIONAL fix kits, shown after the primary kit from fix_kits.yml.
+# Not used by the top-three ranking, which stays one kit per check.
+agent_skills:
+  - slug: agent-skills-design
+    label: Agent Skills Design

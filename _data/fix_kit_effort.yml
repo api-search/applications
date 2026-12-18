@@ -1,0 +1,25 @@
+# Fix kit -> effort in days, for the "Your top three" ranking in Raise your score.
+# Mirrors KIT_CATALOG in apis-io-aws/lambdas/search/remediation.mjs (the exact ranking,
+# which also counts Kin Score checks and band gates; this page has agent readiness only).
+stable-error-semantics: 0.5
+idempotency: 2
+rate-limit-signaling: 0.5
+request-response-examples: 2
+typed-event-surface: 1.5
+pagination: 0.5
+distinct-operations: 0.5
+discovery-files: 0.5
+machine-readable-auth: 2
+protected-resource-metadata: 0.5
+registration-without-a-human: 2
+agent-onboarding: 0.5
+agent-card: 0.5
+reversibility: 1
+dry-run: 2
+agentic-access: 1
+agent-skills: 2
+mcp-server: 5
+agentic-commerce: 3
+delegated-identity: 1
+consent-identity: 0.5
+publish-your-own-spec: 0.5
