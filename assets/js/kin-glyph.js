@@ -127,6 +127,15 @@ const DIMENSIONS = [
   { id: 'unattended_agent_grants', label: 'Unattended Agent Grants' },
   // Slot 27, appended 0.32.0 (roadmap#1227) -- same append-only rule as slot 15.
   { id: 'oss_agent_tooling', label: 'Open-Source Agent Tooling' },
+  // Slot 28, appended 0.33.0 (cli-facet) -- same append-only rule as slot 15.
+  { id: 'cli', label: 'Agent-Drivable CLI' },
+  // Slots 29-30, appended 0.41.0 (roadmap#1280, #1240) -- same append-only rule as slot 15.
+  // Both were scored, encoded and served on provider pages while drawn on no badge.
+  { id: 'oss_license_coverage', label: 'Agent-Facing Licence Coverage' },
+  { id: 'usage_api',            label: 'Usage API' },
+  // Slots 31-32, appended 0.42.0 (roadmap#1279, #1241) -- same append-only rule as slot 15.
+  { id: 'mcp_registry_listing', label: 'MCP Registry Listing' },
+  { id: 'model_metadata',       label: 'Model Metadata' },
 ];
 
 /* Grades that mean PARTIAL credit rather than full. 0.6 made seven of the
