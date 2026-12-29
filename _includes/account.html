@@ -1,0 +1,8 @@
+{%- comment -%}
+  Mount point for one account view. The code is assets/js/apisio-account.js, loaded by
+  account-tabs.html; `view` is overview | keys | billing | usage | profile.
+  A signed-out visitor sees the sign-in card on any of them and comes back to the same page.
+{%- endcomment -%}
+<div id="acct-notice" role="status"></div>
+<div id="acct-root" data-view="{{ include.view }}"><p class="acct-muted">Loading…</p></div>
+<noscript><p>This page needs JavaScript. Everything on it is also in the <a href="/developer/api">API</a>.</p></noscript>
