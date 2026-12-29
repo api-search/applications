@@ -41474,6 +41474,16 @@
   ],
   "categories": 1
  },
+ "maestroqa": {
+  "apps": [
+   {
+    "app": "Hinge",
+    "category": "Dating",
+    "url": "/applications/dating/hinge/"
+   }
+  ],
+  "categories": 1
+ },
  "magalu-cloud": {
   "apps": [
    {
@@ -50019,16 +50029,6 @@
   ],
   "categories": 15
  },
- "omdb": {
-  "apps": [
-   {
-    "app": "Jellyfin",
-    "category": "Video Streaming & Media Server",
-    "url": "/applications/video-streaming-media-server/jellyfin/"
-   }
-  ],
-  "categories": 1
- },
  "ometria": {
   "apps": [
    {
@@ -52185,6 +52185,16 @@
     "app": "rclone",
     "category": "Cloud Storage & File Sync",
     "url": "/applications/cloud-storage-file-sync/rclone/"
+   }
+  ],
+  "categories": 1
+ },
+ "outseta": {
+  "apps": [
+   {
+    "app": "Circle",
+    "category": "Community & Forums",
+    "url": "/applications/community-forums/circle/"
    }
   ],
   "categories": 1
@@ -58205,6 +58215,16 @@
     "app": "lemlist",
     "category": "Sales Engagement & Dialers",
     "url": "/applications/sales-engagement/lemlist/"
+   }
+  ],
+  "categories": 1
+ },
+ "relay-delivery": {
+  "apps": [
+   {
+    "app": "UpMenu",
+    "category": "Food Delivery & Restaurant Ordering",
+    "url": "/applications/food-delivery-ordering/upmenu/"
    }
   ],
   "categories": 1
@@ -68574,6 +68594,16 @@
   ],
   "categories": 1
  },
+ "taskeasy": {
+  "apps": [
+   {
+    "app": "DoorLoop",
+    "category": "Property & Rental Management",
+    "url": "/applications/property-management/doorloop/"
+   }
+  ],
+  "categories": 1
+ },
  "tata-communications": {
   "apps": [
    {
@@ -69610,6 +69640,16 @@
     "app": "Housecall Pro",
     "category": "Field Service & Dispatch",
     "url": "/applications/field-service/housecall-pro/"
+   }
+  ],
+  "categories": 1
+ },
+ "the-open-movie-database": {
+  "apps": [
+   {
+    "app": "Jellyfin",
+    "category": "Video Streaming & Media Server",
+    "url": "/applications/video-streaming-media-server/jellyfin/"
    }
   ],
   "categories": 1
