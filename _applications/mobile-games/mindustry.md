@@ -66,10 +66,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.6
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 52.7
     mcp: &id001
       status: none
     slug: discord
@@ -96,10 +96,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id003
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -127,10 +127,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 0.0
+    agent_readiness: 1.9
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 6.0
     mcp: &id005
       status: none
     slug: jsdelivr
@@ -156,9 +156,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 22.1
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 34.5
+    kin_score: 40.3
     mcp: &id007
       status: none
     slug: steam
@@ -183,10 +183,10 @@ noindex: false
 permalink: /applications/mobile-games/mindustry/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.6
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 52.7
   mcp: *id001
   name: Discord Rich Presence
   slug: discord
@@ -194,10 +194,10 @@ providers:
   tags: *id002
   url: /providers/discord/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id003
   name: GitHub (mod browser)
   slug: github
@@ -205,10 +205,10 @@ providers:
   tags: *id004
   url: /providers/github/
 - agent_band: human-only
-  agent_readiness: 0.0
+  agent_readiness: 1.9
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 6.0
   mcp: *id005
   name: jsDelivr (mod index, server lists)
   slug: jsdelivr
@@ -217,9 +217,9 @@ providers:
   url: /providers/jsdelivr/
 - agent_band: agent-aware
   agent_readiness: 22.1
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 34.5
+  kin_score: 40.3
   mcp: *id007
   name: Steamworks (steamworks4j; Steam build)
   slug: steam

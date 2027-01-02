@@ -97,11 +97,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -132,7 +132,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 25.6
+    kin_score: 23.5
     mcp: &id005
       status: none
     slug: geetest
@@ -159,10 +159,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id007
       status: none
     slug: google-identity-platform
@@ -189,10 +189,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id009
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -220,7 +220,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -259,11 +259,11 @@ providers:
   status: queued for profiling
   tags: *id002
   url: null
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id003
   name: amazon-s3
   slug: amazon-s3
@@ -274,7 +274,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 25.6
+  kin_score: 23.5
   mcp: *id005
   name: GeeTest
   slug: geetest
@@ -282,10 +282,10 @@ providers:
   tags: *id006
   url: /providers/geetest/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id007
   name: Google sign-in
   slug: google-identity-platform
@@ -293,10 +293,10 @@ providers:
   tags: *id008
   url: /providers/google-identity-platform/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id009
   name: openai
   slug: openai
@@ -304,7 +304,7 @@ providers:
   tags: *id010
   url: /providers/openai/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

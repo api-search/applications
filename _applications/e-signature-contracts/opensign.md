@@ -92,11 +92,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -127,7 +127,7 @@ integrations:
     agent_readiness: 6.3
     band: thin
     in_catalog: true
-    kin_score: 30.9
+    kin_score: 31.1
     mcp: &id003
       source: https://github.com/eideasy/eideasy-mcp
       status: verified
@@ -135,9 +135,9 @@ integrations:
     status: profiled
     tags: &id004
     - Company
+    - E Sealing
     - E-Signature
     - eID
-    - eSealing
     url: /providers/eid-easy/
   layer: domain
   name: eID Easy
@@ -155,10 +155,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id005
       source: https://github.com/google/mcp
       status: verified
@@ -186,10 +186,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id007
       status: none
     slug: google-tag-manager
@@ -216,10 +216,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_readiness: 21.0
     band: thin
     in_catalog: true
-    kin_score: 31.6
+    kin_score: 33.4
     mcp: &id009
       source: https://github.com/mailgun/mailgun-mcp-server
       status: verified
@@ -246,11 +246,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id011
       source: https://github.com/PostHog/mcp
       status: verified
@@ -278,10 +278,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id013
       source: https://zapier.com/mcp
       status: verified
@@ -306,11 +306,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/e-signature-contracts/opensign/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -321,7 +321,7 @@ providers:
   agent_readiness: 6.3
   band: thin
   in_catalog: true
-  kin_score: 30.9
+  kin_score: 31.1
   mcp: *id003
   name: eID Easy
   slug: eid-easy
@@ -329,10 +329,10 @@ providers:
   tags: *id004
   url: /providers/eid-easy/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id005
   name: Google APIs
   slug: google
@@ -340,10 +340,10 @@ providers:
   tags: *id006
   url: /providers/google/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id007
   name: Google Tag Manager
   slug: google-tag-manager
@@ -351,21 +351,21 @@ providers:
   tags: *id008
   url: /providers/google-tag-manager/
 - agent_band: agent-aware
-  agent_readiness: 19.2
+  agent_readiness: 21.0
   band: thin
   in_catalog: true
-  kin_score: 31.6
+  kin_score: 33.4
   mcp: *id009
   name: Mailgun
   slug: mailgun
   status: profiled
   tags: *id010
   url: /providers/mailgun/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id011
   name: PostHog
   slug: posthog
@@ -373,10 +373,10 @@ providers:
   tags: *id012
   url: /providers/posthog/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id013
   name: Zapier
   slug: zapier

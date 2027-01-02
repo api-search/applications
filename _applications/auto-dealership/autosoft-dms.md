@@ -125,7 +125,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.8
+    kin_score: 7.2
     mcp: &id001
       status: unchecked
     slug: 700credit
@@ -152,10 +152,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.1
+    kin_score: 9.5
     mcp: &id003
       status: unchecked
     slug: auction123
@@ -185,7 +185,7 @@ integrations:
     agent_readiness: 13.3
     band: emerging
     in_catalog: true
-    kin_score: 18.2
+    kin_score: 20.5
     mcp: &id005
       status: none
     slug: carfax
@@ -212,10 +212,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.4
+    agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 15.5
+    kin_score: 15.8
     mcp: &id007
       status: unchecked
     slug: cudl
@@ -242,10 +242,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.3
+    kin_score: 4.6
     mcp: &id009
       status: unchecked
     slug: dealermine
@@ -275,7 +275,7 @@ integrations:
     agent_readiness: 19.4
     band: thin
     in_catalog: true
-    kin_score: 28.4
+    kin_score: 28.7
     mcp: &id011
       status: unknown
     slug: dealersocket
@@ -305,7 +305,7 @@ integrations:
     agent_readiness: 18.3
     band: minimal
     in_catalog: true
-    kin_score: 6.1
+    kin_score: 7.2
     mcp: &id013
       status: unchecked
     slug: dynatron
@@ -335,7 +335,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.7
     mcp: &id015
       status: unchecked
     slug: jd-power
@@ -359,10 +359,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.7
+    kin_score: 9.8
     mcp: &id017
       status: unchecked
     slug: oeconnection
@@ -389,8 +389,8 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
-    band: emerging
+    agent_readiness: 0.0
+    band: minimal
     in_catalog: true
     kin_score: 11.1
     mcp: &id019
@@ -399,9 +399,9 @@ integrations:
     status: profiled
     tags: &id020
     - Automotive
-    - DealerTech
+    - Dealer Tech
     - Software-as-a-Service
-    - VehicleReconditioning
+    - Vehicle Reconditioning
     url: /providers/recon-advisor/
   layer: domain
   name: Recon Advisor
@@ -422,7 +422,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 21.4
+    kin_score: 22.1
     mcp: &id021
       status: unknown
     slug: sirius-xm
@@ -474,11 +474,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
+    agent_band: agent-aware
+    agent_readiness: 19.4
     band: minimal
     in_catalog: true
-    kin_score: 7.6
+    kin_score: 8.0
     mcp: &id025
       status: unknown
     slug: stoneeagle-f-and-i
@@ -508,7 +508,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.2
+    kin_score: 12.5
     mcp: &id027
       status: unchecked
     slug: vinsolutions
@@ -535,10 +535,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.9
+    kin_score: 8.2
     mcp: &id029
       status: unchecked
     slug: vision-menu
@@ -547,7 +547,7 @@ integrations:
     - Automotive
     - Company
     - Dealership
-    - DigitalMenu
+    - Digital Menu
     url: /providers/vision-menu/
   layer: domain
   name: Vision Menu
@@ -568,7 +568,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.3
+    kin_score: 15.6
     mcp: &id031
       status: unknown
     slug: xtime
@@ -596,7 +596,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.8
+  kin_score: 7.2
   mcp: *id001
   name: 700Credit
   slug: 700credit
@@ -604,10 +604,10 @@ providers:
   tags: *id002
   url: /providers/700credit/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.1
+  kin_score: 9.5
   mcp: *id003
   name: Auction123
   slug: auction123
@@ -618,7 +618,7 @@ providers:
   agent_readiness: 13.3
   band: emerging
   in_catalog: true
-  kin_score: 18.2
+  kin_score: 20.5
   mcp: *id005
   name: CARFAX
   slug: carfax
@@ -626,10 +626,10 @@ providers:
   tags: *id006
   url: /providers/carfax/
 - agent_band: agent-aware
-  agent_readiness: 21.4
+  agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 15.5
+  kin_score: 15.8
   mcp: *id007
   name: CUDL
   slug: cudl
@@ -637,10 +637,10 @@ providers:
   tags: *id008
   url: /providers/cudl/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.3
+  kin_score: 4.6
   mcp: *id009
   name: DealerMine
   slug: dealermine
@@ -651,7 +651,7 @@ providers:
   agent_readiness: 19.4
   band: thin
   in_catalog: true
-  kin_score: 28.4
+  kin_score: 28.7
   mcp: *id011
   name: DealerSocket
   slug: dealersocket
@@ -662,7 +662,7 @@ providers:
   agent_readiness: 18.3
   band: minimal
   in_catalog: true
-  kin_score: 6.1
+  kin_score: 7.2
   mcp: *id013
   name: Dynatron (KEEPS)
   slug: dynatron
@@ -673,7 +673,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.7
   mcp: *id015
   name: J.D. Power
   slug: jd-power
@@ -681,10 +681,10 @@ providers:
   tags: *id016
   url: /providers/jd-power/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.7
+  kin_score: 9.8
   mcp: *id017
   name: OEConnection
   slug: oeconnection
@@ -692,8 +692,8 @@ providers:
   tags: *id018
   url: /providers/oeconnection/
 - agent_band: human-only
-  agent_readiness: 3.0
-  band: emerging
+  agent_readiness: 0.0
+  band: minimal
   in_catalog: true
   kin_score: 11.1
   mcp: *id019
@@ -706,7 +706,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 21.4
+  kin_score: 22.1
   mcp: *id021
   name: SiriusXM
   slug: sirius-xm
@@ -724,11 +724,11 @@ providers:
   status: queued for profiling
   tags: *id024
   url: null
-- agent_band: human-only
-  agent_readiness: 0.0
+- agent_band: agent-aware
+  agent_readiness: 19.4
   band: minimal
   in_catalog: true
-  kin_score: 7.6
+  kin_score: 8.0
   mcp: *id025
   name: StoneEagle F&I
   slug: stoneeagle-f-and-i
@@ -739,7 +739,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.2
+  kin_score: 12.5
   mcp: *id027
   name: VinSolutions
   slug: vinsolutions
@@ -747,10 +747,10 @@ providers:
   tags: *id028
   url: /providers/vinsolutions/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.9
+  kin_score: 8.2
   mcp: *id029
   name: Vision Menu
   slug: vision-menu
@@ -761,7 +761,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.3
+  kin_score: 15.6
   mcp: *id031
   name: Xtime
   slug: xtime

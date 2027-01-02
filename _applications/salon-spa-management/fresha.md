@@ -59,11 +59,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id001
       status: none
     slug: facebook
@@ -90,10 +90,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.6
+    agent_readiness: 38.1
     band: exemplar
     in_catalog: true
-    kin_score: 67.8
+    kin_score: 69.0
     mcp: &id003
       status: none
     slug: instagram
@@ -120,10 +120,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 45.1
+    agent_readiness: 46.9
     band: exemplar
     in_catalog: true
-    kin_score: 73.1
+    kin_score: 68.8
     mcp: &id005
       status: none
     slug: klarna
@@ -150,10 +150,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id007
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -181,10 +181,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id009
       source: https://github.com/google/mcp
       status: verified
@@ -212,10 +212,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.0
+    agent_readiness: 67.5
     band: exemplar
     in_catalog: true
-    kin_score: 87.1
+    kin_score: 88.1
     mcp: &id011
       source: https://github.com/XeroAPI/xero-mcp-server
       status: verified
@@ -240,11 +240,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/salon-spa-management/fresha/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id001
   name: Facebook bookings
   slug: facebook
@@ -252,10 +252,10 @@ providers:
   tags: *id002
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 38.6
+  agent_readiness: 38.1
   band: exemplar
   in_catalog: true
-  kin_score: 67.8
+  kin_score: 69.0
   mcp: *id003
   name: Instagram bookings
   slug: instagram
@@ -263,10 +263,10 @@ providers:
   tags: *id004
   url: /providers/instagram/
 - agent_band: agent-native
-  agent_readiness: 45.1
+  agent_readiness: 46.9
   band: exemplar
   in_catalog: true
-  kin_score: 73.1
+  kin_score: 68.8
   mcp: *id005
   name: Klarna
   slug: klarna
@@ -274,10 +274,10 @@ providers:
   tags: *id006
   url: /providers/klarna/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id007
   name: QuickBooks
   slug: quickbooks
@@ -285,10 +285,10 @@ providers:
   tags: *id008
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id009
   name: Reserve with Google
   slug: google
@@ -296,10 +296,10 @@ providers:
   tags: *id010
   url: /providers/google/
 - agent_band: agent-native
-  agent_readiness: 60.0
+  agent_readiness: 67.5
   band: exemplar
   in_catalog: true
-  kin_score: 87.1
+  kin_score: 88.1
   mcp: *id011
   name: Xero
   slug: xero

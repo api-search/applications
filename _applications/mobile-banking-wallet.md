@@ -822,12 +822,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Wise
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -844,12 +844,12 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 43.9
       apps:
       - Wise
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 75.4
       mcp:
         status: none
       name: Microsoft Dynamics 365 Business Central
@@ -865,34 +865,12 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365-business-central/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.3
       apps:
       - Wise
       band: strong
       in_catalog: true
-      kin_score: 59.8
-      mcp:
-        source: https://github.com/intuit/quickbooks-online-mcp-server
-        status: verified
-      name: QuickBooks
-      slug: quickbooks
-      sources:
-      - https://wise.com/us/business/accounting-software
-      status: profiled
-      tags:
-      - Accounting
-      - Bookkeeping
-      - Finance
-      - Small Business
-      tier: declared
-      url: /providers/quickbooks/
-    - agent_band: agent-aware
-      agent_readiness: 18.6
-      apps:
-      - Wise
-      band: developing
-      in_catalog: true
-      kin_score: 47.5
+      kin_score: 61.2
       mcp:
         source: https://www.zoho.com/mcp/
         status: documented
@@ -909,12 +887,34 @@ stack:
       tier: declared
       url: /providers/zoho-books/
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 41.9
+      apps:
+      - Wise
+      band: strong
+      in_catalog: true
+      kin_score: 60.6
+      mcp:
+        source: https://github.com/intuit/quickbooks-online-mcp-server
+        status: verified
+      name: QuickBooks
+      slug: quickbooks
+      sources:
+      - https://wise.com/us/business/accounting-software
+      status: profiled
+      tags:
+      - Accounting
+      - Bookkeeping
+      - Finance
+      - Small Business
+      tier: declared
+      url: /providers/quickbooks/
+    - agent_band: agent-ready
+      agent_readiness: 33.4
       apps:
       - Wise
       band: developing
       in_catalog: true
-      kin_score: 41.7
+      kin_score: 50.3
       mcp:
         status: none
       name: Sage Business Cloud Accounting
@@ -935,7 +935,7 @@ stack:
       - Wise
       band: developing
       in_catalog: true
-      kin_score: 39.7
+      kin_score: 41.2
       mcp:
         status: none
       name: FreeAgent
@@ -950,35 +950,13 @@ stack:
       - Small Business
       tier: declared
       url: /providers/freeagent/
-    - agent_band: agent-ready
-      agent_readiness: 29.7
-      apps:
-      - Wise
-      band: thin
-      in_catalog: true
-      kin_score: 27.8
-      mcp:
-        source: https://mcp.hellobonsai.com/mcp
-        status: verified
-      name: Bonsai
-      slug: bonsai
-      sources:
-      - https://wise.com/us/business/accounting-software
-      status: profiled
-      tags:
-      - B2B
-      - Business Management
-      - Company
-      - Freelancing
-      tier: declared
-      url: /providers/bonsai/
     - agent_band: agent-aware
       agent_readiness: 17.5
       apps:
       - Wise
       band: thin
       in_catalog: true
-      kin_score: 27.6
+      kin_score: 29.6
       mcp:
         status: none
       name: Odoo
@@ -999,7 +977,7 @@ stack:
       - Wise
       band: thin
       in_catalog: true
-      kin_score: 26.9
+      kin_score: 28.6
       mcp:
         status: none
       name: Wave
@@ -1014,13 +992,35 @@ stack:
       - Small Business
       tier: declared
       url: /providers/wave-financial/
+    - agent_band: agent-ready
+      agent_readiness: 29.7
+      apps:
+      - Wise
+      band: thin
+      in_catalog: true
+      kin_score: 28.0
+      mcp:
+        source: https://mcp.hellobonsai.com/mcp
+        status: verified
+      name: Bonsai
+      slug: bonsai
+      sources:
+      - https://wise.com/us/business/accounting-software
+      status: profiled
+      tags:
+      - B2B
+      - Business Management
+      - Company
+      - Freelancing
+      tier: declared
+      url: /providers/bonsai/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Wise
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 11.8
       mcp:
         status: none
       name: Oracle NetSuite
@@ -1050,7 +1050,7 @@ stack:
       - Mifos Pay (openMF mobile-wallet)
       band: emerging
       in_catalog: true
-      kin_score: 15.1
+      kin_score: 15.4
       mcp:
         status: none
       name: Apache Fineract (Mifos platform)
@@ -1080,7 +1080,7 @@ stack:
       - Cash App
       band: minimal
       in_catalog: true
-      kin_score: 5.9
+      kin_score: 6.3
       mcp:
         status: unknown
       name: Sutton Bank
@@ -1109,7 +1109,7 @@ stack:
       - Cash App
       band: minimal
       in_catalog: true
-      kin_score: 9.2
+      kin_score: 9.4
       mcp:
         status: none
       name: Afterpay
@@ -1133,12 +1133,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.5
+      agent_readiness: 56.6
       apps:
       - Cash App
       band: developing
       in_catalog: true
-      kin_score: 43.6
+      kin_score: 54.3
       mcp:
         source: https://github.com/visa/ai
         status: verified
@@ -1163,7 +1163,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.1
+      agent_readiness: 22.5
       apps:
       - Cash App
       band: developing
@@ -1194,16 +1194,16 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Cash App
       - Mifos Mobile (openMF mifos-mobile)
       - Mifos Pay (openMF mobile-wallet)
       - Revolut
       - Wise
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1222,12 +1222,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 47.7
+      agent_readiness: 46.9
       apps:
       - Wise
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -1252,15 +1252,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Mifos Mobile (openMF mifos-mobile)
       - Mifos Pay (openMF mobile-wallet)
       - Revolut
       - Wise
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase Crashlytics
       slug: google-firebase
@@ -1273,12 +1273,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Cash App
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -1303,13 +1303,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Cash App
       - Revolut
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -1327,12 +1327,12 @@ stack:
       tier: observed
       url: /providers/appsflyer/
     - agent_band: agent-ready
-      agent_readiness: 48.9
+      agent_readiness: 49.7
       apps:
       - Wise
       band: strong
       in_catalog: true
-      kin_score: 65.9
+      kin_score: 65.7
       mcp:
         status: none
       name: Singular
@@ -1348,12 +1348,12 @@ stack:
       tier: observed
       url: /providers/singular/
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 18.7
       apps:
       - PayPal
       band: thin
       in_catalog: true
-      kin_score: 30.9
+      kin_score: 31.0
       mcp:
         status: none
       name: Adjust
@@ -1377,12 +1377,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Mifos Pay (openMF mobile-wallet)
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -1397,13 +1397,13 @@ stack:
       - Multi-Tenancy
       tier: observed
       url: /providers/google-identity-platform/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Wise
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook Login
@@ -1427,13 +1427,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - Mifos Mobile (openMF mifos-mobile)
       - Mifos Pay (openMF mobile-wallet)
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp:
         status: none
       name: Google Play (Integrity, In-App Review, In-App Update)
@@ -1458,12 +1458,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Mifos Mobile (openMF mifos-mobile)
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -1488,12 +1488,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.6
+      agent_readiness: 22.0
       apps:
       - PayPal
       band: developing
       in_catalog: true
-      kin_score: 45.7
+      kin_score: 46.2
       mcp:
         status: none
       name: Qualtrics
@@ -1517,12 +1517,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.0
+      agent_readiness: 52.2
       apps:
       - PayPal
       band: strong
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 65.6
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -1547,12 +1547,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Mifos Mobile (openMF mifos-mobile)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase Cloud Messaging
       slug: google-firebase
@@ -1574,7 +1574,7 @@ summary:
     unchecked: 0
     verified: 10
   mcp_verified: 10
-  mean_kin_score: 47.0
+  mean_kin_score: 49.6
   observed: 12
   queued: 0
   reference_apps: 6

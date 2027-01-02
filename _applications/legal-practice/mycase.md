@@ -193,7 +193,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 17.5
+    kin_score: 17.6
     mcp: &id001
       status: unknown
     slug: answering-legal
@@ -220,10 +220,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.5
+    agent_readiness: 18.6
     band: emerging
     in_catalog: true
-    kin_score: 19.3
+    kin_score: 19.7
     mcp: &id003
       source: https://api.briefpoint.ai/mcp
       status: verified
@@ -252,9 +252,9 @@ integrations:
   facts:
     agent_band: agent-ready
     agent_readiness: 34.9
-    band: developing
+    band: strong
     in_catalog: true
-    kin_score: 54.1
+    kin_score: 54.5
     mcp: &id005
       status: none
     slug: callrail
@@ -281,10 +281,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 12.0
+    agent_readiness: 26.8
     band: emerging
     in_catalog: true
-    kin_score: 19.3
+    kin_score: 19.6
     mcp: &id007
       status: none
     slug: case-status
@@ -311,10 +311,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id009
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -345,7 +345,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.3
+    kin_score: 14.5
     mcp: &id011
       status: unknown
     slug: clearbrief
@@ -375,7 +375,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.7
+    kin_score: 22.8
     mcp: &id013
       status: none
     slug: collbox
@@ -405,7 +405,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 21.8
+    kin_score: 22.1
     mcp: &id015
       source: https://courtdrive.com/
       status: documented
@@ -433,10 +433,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
-    band: developing
+    agent_readiness: 67.7
+    band: exemplar
     in_catalog: true
-    kin_score: 45.9
+    kin_score: 71.1
     mcp: &id017
       source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
       status: verified
@@ -464,10 +464,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id019
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -495,10 +495,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id021
       source: https://github.com/google/mcp
       status: verified
@@ -552,10 +552,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
-    band: emerging
+    agent_readiness: 2.3
+    band: minimal
     in_catalog: true
-    kin_score: 23.2
+    kin_score: 8.5
     mcp: &id025
       status: unknown
     slug: intaker
@@ -582,10 +582,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.4
+    agent_readiness: 38.9
     band: strong
     in_catalog: true
-    kin_score: 57.3
+    kin_score: 57.5
     mcp: &id027
       status: unknown
     slug: lawmatics
@@ -612,10 +612,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 16.1
+    agent_readiness: 15.2
     band: thin
     in_catalog: true
-    kin_score: 29.6
+    kin_score: 27.9
     mcp: &id029
       status: none
     slug: lawtoolbox
@@ -642,10 +642,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.3
+    agent_readiness: 50.7
     band: strong
     in_catalog: true
-    kin_score: 61.2
+    kin_score: 57.4
     mcp: &id031
       status: unknown
     slug: levitate
@@ -654,7 +654,7 @@ integrations:
     - CRM
     - Contacts
     - Email Marketing
-    - relationship-marketing
+    - Relationship Marketing
     url: /providers/levitate/
   layer: common
   name: Levitate
@@ -672,10 +672,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id033
       status: none
     slug: mailchimp
@@ -702,10 +702,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.8
+    kin_score: 70.2
     mcp: &id035
       source: https://github.com/microsoft/mcp
       status: verified
@@ -733,10 +733,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.6
+    agent_readiness: 46.1
     band: developing
     in_catalog: true
-    kin_score: 50.2
+    kin_score: 50.8
     mcp: &id037
       source: https://github.com/MotaWord/mcp
       status: verified
@@ -767,7 +767,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 14.9
+    kin_score: 15.1
     mcp: &id039
       source: https://netdocuments.com
       status: documented
@@ -795,10 +795,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id041
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -826,10 +826,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id043
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -860,13 +860,13 @@ integrations:
     agent_readiness: 20.8
     band: emerging
     in_catalog: true
-    kin_score: 20.1
+    kin_score: 18.9
     mcp: &id045
       status: unknown
     slug: ruby-receptionists
     status: profiled
     tags: &id046
-    - 24-7-support
+    - 24 7 Support
     - Live Chat
     - Small Business
     - Virtual Receptionist
@@ -890,7 +890,7 @@ integrations:
     agent_readiness: 0.7
     band: minimal
     in_catalog: true
-    kin_score: 8.6
+    kin_score: 8.8
     mcp: &id047
       status: none
     slug: scorpion
@@ -917,10 +917,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: thin
     in_catalog: true
-    kin_score: 29.0
+    kin_score: 27.6
     mcp: &id049
       status: unknown
     slug: smith-ai
@@ -950,7 +950,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.6
+    kin_score: 23.0
     mcp: &id051
       status: unknown
     slug: supio
@@ -977,10 +977,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.8
+    agent_readiness: 1.0
     band: emerging
     in_catalog: true
-    kin_score: 25.4
+    kin_score: 25.8
     mcp: &id053
       status: unknown
     slug: vxt
@@ -1007,10 +1007,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id055
       source: https://zapier.com/mcp
       status: verified
@@ -1039,7 +1039,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 17.5
+  kin_score: 17.6
   mcp: *id001
   name: Answering Legal
   slug: answering-legal
@@ -1047,10 +1047,10 @@ providers:
   tags: *id002
   url: /providers/answering-legal/
 - agent_band: agent-aware
-  agent_readiness: 17.5
+  agent_readiness: 18.6
   band: emerging
   in_catalog: true
-  kin_score: 19.3
+  kin_score: 19.7
   mcp: *id003
   name: Briefpoint
   slug: briefpoint
@@ -1059,9 +1059,9 @@ providers:
   url: /providers/briefpoint/
 - agent_band: agent-ready
   agent_readiness: 34.9
-  band: developing
+  band: strong
   in_catalog: true
-  kin_score: 54.1
+  kin_score: 54.5
   mcp: *id005
   name: CallRail
   slug: callrail
@@ -1069,10 +1069,10 @@ providers:
   tags: *id006
   url: /providers/callrail/
 - agent_band: agent-aware
-  agent_readiness: 12.0
+  agent_readiness: 26.8
   band: emerging
   in_catalog: true
-  kin_score: 19.3
+  kin_score: 19.6
   mcp: *id007
   name: Case Status
   slug: case-status
@@ -1080,10 +1080,10 @@ providers:
   tags: *id008
   url: /providers/case-status/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id009
   name: Claude (Anthropic)
   slug: anthropic
@@ -1094,7 +1094,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.3
+  kin_score: 14.5
   mcp: *id011
   name: Clearbrief
   slug: clearbrief
@@ -1105,7 +1105,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.7
+  kin_score: 22.8
   mcp: *id013
   name: CollBox
   slug: collbox
@@ -1116,7 +1116,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 21.8
+  kin_score: 22.1
   mcp: *id015
   name: CourtDrive
   slug: courtdrive
@@ -1124,10 +1124,10 @@ providers:
   tags: *id016
   url: /providers/courtdrive/
 - agent_band: agent-ready
-  agent_readiness: 44.8
-  band: developing
+  agent_readiness: 67.7
+  band: exemplar
   in_catalog: true
-  kin_score: 45.9
+  kin_score: 71.1
   mcp: *id017
   name: Dropbox
   slug: dropbox
@@ -1135,10 +1135,10 @@ providers:
   tags: *id018
   url: /providers/dropbox/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id019
   name: Gmail
   slug: google-gmail
@@ -1146,10 +1146,10 @@ providers:
   tags: *id020
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id021
   name: Google Calendar
   slug: google-calendar
@@ -1168,10 +1168,10 @@ providers:
   tags: *id024
   url: null
 - agent_band: human-only
-  agent_readiness: 2.5
-  band: emerging
+  agent_readiness: 2.3
+  band: minimal
   in_catalog: true
-  kin_score: 23.2
+  kin_score: 8.5
   mcp: *id025
   name: Intaker
   slug: intaker
@@ -1179,10 +1179,10 @@ providers:
   tags: *id026
   url: /providers/intaker/
 - agent_band: agent-ready
-  agent_readiness: 39.4
+  agent_readiness: 38.9
   band: strong
   in_catalog: true
-  kin_score: 57.3
+  kin_score: 57.5
   mcp: *id027
   name: Lawmatics
   slug: lawmatics
@@ -1190,10 +1190,10 @@ providers:
   tags: *id028
   url: /providers/lawmatics/
 - agent_band: agent-aware
-  agent_readiness: 16.1
+  agent_readiness: 15.2
   band: thin
   in_catalog: true
-  kin_score: 29.6
+  kin_score: 27.9
   mcp: *id029
   name: LawToolBox
   slug: lawtoolbox
@@ -1201,10 +1201,10 @@ providers:
   tags: *id030
   url: /providers/lawtoolbox/
 - agent_band: agent-ready
-  agent_readiness: 45.3
+  agent_readiness: 50.7
   band: strong
   in_catalog: true
-  kin_score: 61.2
+  kin_score: 57.4
   mcp: *id031
   name: Levitate
   slug: levitate
@@ -1212,10 +1212,10 @@ providers:
   tags: *id032
   url: /providers/levitate/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id033
   name: Mailchimp
   slug: mailchimp
@@ -1223,10 +1223,10 @@ providers:
   tags: *id034
   url: /providers/mailchimp/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.8
+  kin_score: 70.2
   mcp: *id035
   name: Microsoft Outlook
   slug: microsoft-outlook
@@ -1234,10 +1234,10 @@ providers:
   tags: *id036
   url: /providers/microsoft-outlook/
 - agent_band: agent-ready
-  agent_readiness: 44.6
+  agent_readiness: 46.1
   band: developing
   in_catalog: true
-  kin_score: 50.2
+  kin_score: 50.8
   mcp: *id037
   name: MotaWord
   slug: motaword
@@ -1248,7 +1248,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 14.9
+  kin_score: 15.1
   mcp: *id039
   name: NetDocuments
   slug: netdocuments
@@ -1256,10 +1256,10 @@ providers:
   tags: *id040
   url: /providers/netdocuments/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id041
   name: OpenAI
   slug: openai
@@ -1267,10 +1267,10 @@ providers:
   tags: *id042
   url: /providers/openai/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id043
   name: QuickBooks
   slug: quickbooks
@@ -1281,7 +1281,7 @@ providers:
   agent_readiness: 20.8
   band: emerging
   in_catalog: true
-  kin_score: 20.1
+  kin_score: 18.9
   mcp: *id045
   name: Ruby Receptionists
   slug: ruby-receptionists
@@ -1292,7 +1292,7 @@ providers:
   agent_readiness: 0.7
   band: minimal
   in_catalog: true
-  kin_score: 8.6
+  kin_score: 8.8
   mcp: *id047
   name: Scorpion
   slug: scorpion
@@ -1300,10 +1300,10 @@ providers:
   tags: *id048
   url: /providers/scorpion/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: thin
   in_catalog: true
-  kin_score: 29.0
+  kin_score: 27.6
   mcp: *id049
   name: Smith.ai
   slug: smith-ai
@@ -1314,7 +1314,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.6
+  kin_score: 23.0
   mcp: *id051
   name: Supio
   slug: supio
@@ -1322,10 +1322,10 @@ providers:
   tags: *id052
   url: /providers/supio/
 - agent_band: human-only
-  agent_readiness: 3.8
+  agent_readiness: 1.0
   band: emerging
   in_catalog: true
-  kin_score: 25.4
+  kin_score: 25.8
   mcp: *id053
   name: VXT
   slug: vxt
@@ -1333,10 +1333,10 @@ providers:
   tags: *id054
   url: /providers/vxt/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id055
   name: Zapier
   slug: zapier

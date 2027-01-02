@@ -114,10 +114,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 48.3
-    band: strong
+    agent_readiness: 40.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.3
+    kin_score: 67.0
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -145,10 +145,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id003
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -176,10 +176,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 14.4
+    agent_readiness: 12.7
     band: thin
     in_catalog: true
-    kin_score: 28.0
+    kin_score: 28.5
     mcp: &id005
       status: unknown
     slug: aspsms
@@ -206,10 +206,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id013
       status: none
     slug: google-gemini
@@ -235,11 +235,11 @@ integrations:
     via_parent: Device & IP Location
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.7
+    agent_band: agent-ready
+    agent_readiness: 28.6
     band: thin
     in_catalog: true
-    kin_score: 31.5
+    kin_score: 33.9
     mcp: &id017
       status: none
     slug: maxmind
@@ -266,10 +266,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id021
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -300,7 +300,7 @@ integrations:
     agent_readiness: 69.4
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 89.9
     mcp: &id007
       source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
       status: verified
@@ -328,10 +328,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.3
+    agent_readiness: 32.1
     band: thin
     in_catalog: true
-    kin_score: 31.9
+    kin_score: 33.3
     mcp: &id009
       status: none
     slug: cookieyes
@@ -358,10 +358,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.8
+    agent_readiness: 34.2
     band: exemplar
     in_catalog: true
-    kin_score: 78.8
+    kin_score: 69.6
     mcp: &id011
       status: none
     slug: didomi
@@ -388,10 +388,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id015
       status: none
     slug: google-tag-manager
@@ -418,10 +418,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 57.2
+    agent_readiness: 52.2
     band: exemplar
     in_catalog: true
-    kin_score: 78.3
+    kin_score: 78.2
     mcp: &id019
       status: none
     slug: onetrust
@@ -448,10 +448,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_readiness: 34.3
     band: strong
     in_catalog: true
-    kin_score: 54.3
+    kin_score: 54.5
     mcp: &id023
       status: none
     slug: osano
@@ -478,10 +478,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 85.0
     mcp: &id025
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
@@ -509,10 +509,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 48.5
+    agent_readiness: 48.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.7
+    kin_score: 68.4
     mcp: &id027
       status: none
     slug: squarespace
@@ -542,7 +542,7 @@ integrations:
     agent_readiness: 20.1
     band: thin
     in_catalog: true
-    kin_score: 37.1
+    kin_score: 38.8
     mcp: &id029
       status: none
     slug: usercentrics
@@ -569,10 +569,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.5
+    agent_readiness: 61.2
     band: strong
     in_catalog: true
-    kin_score: 60.5
+    kin_score: 60.7
     mcp: &id031
       source: https://developers.webflow.com/mcp/reference/overview
       status: verified
@@ -600,10 +600,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.2
+    agent_readiness: 46.0
     band: thin
     in_catalog: true
-    kin_score: 35.5
+    kin_score: 35.8
     mcp: &id033
       source: https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp
       status: verified
@@ -631,10 +631,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.9
+    agent_readiness: 31.6
     band: developing
     in_catalog: true
-    kin_score: 46.6
+    kin_score: 46.9
     mcp: &id035
       source: https://github.com/WordPress/mcp-adapter
       status: verified
@@ -660,10 +660,10 @@ noindex: false
 permalink: /applications/web-analytics/matomo/
 providers:
 - agent_band: agent-native
-  agent_readiness: 48.3
-  band: strong
+  agent_readiness: 40.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.3
+  kin_score: 67.0
   mcp: *id001
   name: Amazon Bedrock
   slug: amazon-bedrock
@@ -671,10 +671,10 @@ providers:
   tags: *id002
   url: /providers/amazon-bedrock/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id003
   name: Anthropic
   slug: anthropic
@@ -682,10 +682,10 @@ providers:
   tags: *id004
   url: /providers/anthropic/
 - agent_band: agent-aware
-  agent_readiness: 14.4
+  agent_readiness: 12.7
   band: thin
   in_catalog: true
-  kin_score: 28.0
+  kin_score: 28.5
   mcp: *id005
   name: ASPSMS
   slug: aspsms
@@ -696,7 +696,7 @@ providers:
   agent_readiness: 69.4
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 89.9
   mcp: *id007
   name: Cloudflare
   slug: cloudflare
@@ -704,10 +704,10 @@ providers:
   tags: *id008
   url: /providers/cloudflare/
 - agent_band: agent-ready
-  agent_readiness: 29.3
+  agent_readiness: 32.1
   band: thin
   in_catalog: true
-  kin_score: 31.9
+  kin_score: 33.3
   mcp: *id009
   name: CookieYes
   slug: cookieyes
@@ -715,10 +715,10 @@ providers:
   tags: *id010
   url: /providers/cookieyes/
 - agent_band: agent-ready
-  agent_readiness: 31.8
+  agent_readiness: 34.2
   band: exemplar
   in_catalog: true
-  kin_score: 78.8
+  kin_score: 69.6
   mcp: *id011
   name: Didomi
   slug: didomi
@@ -726,10 +726,10 @@ providers:
   tags: *id012
   url: /providers/didomi/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id013
   name: Google Gemini
   slug: google-gemini
@@ -737,21 +737,21 @@ providers:
   tags: *id014
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id015
   name: Google Tag Manager
   slug: google-tag-manager
   status: profiled
   tags: *id016
   url: /providers/google-tag-manager/
-- agent_band: agent-aware
-  agent_readiness: 23.7
+- agent_band: agent-ready
+  agent_readiness: 28.6
   band: thin
   in_catalog: true
-  kin_score: 31.5
+  kin_score: 33.9
   mcp: *id017
   name: MaxMind GeoIP2
   slug: maxmind
@@ -759,10 +759,10 @@ providers:
   tags: *id018
   url: /providers/maxmind/
 - agent_band: agent-ready
-  agent_readiness: 57.2
+  agent_readiness: 52.2
   band: exemplar
   in_catalog: true
-  kin_score: 78.3
+  kin_score: 78.2
   mcp: *id019
   name: OneTrust
   slug: onetrust
@@ -770,10 +770,10 @@ providers:
   tags: *id020
   url: /providers/onetrust/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id021
   name: OpenAI
   slug: openai
@@ -781,10 +781,10 @@ providers:
   tags: *id022
   url: /providers/openai/
 - agent_band: agent-ready
-  agent_readiness: 34.8
+  agent_readiness: 34.3
   band: strong
   in_catalog: true
-  kin_score: 54.3
+  kin_score: 54.5
   mcp: *id023
   name: Osano
   slug: osano
@@ -792,10 +792,10 @@ providers:
   tags: *id024
   url: /providers/osano/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   mcp: *id025
   name: Shopify
   slug: shopify
@@ -803,10 +803,10 @@ providers:
   tags: *id026
   url: /providers/shopify/
 - agent_band: agent-native
-  agent_readiness: 48.5
+  agent_readiness: 48.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.7
+  kin_score: 68.4
   mcp: *id027
   name: Squarespace
   slug: squarespace
@@ -817,7 +817,7 @@ providers:
   agent_readiness: 20.1
   band: thin
   in_catalog: true
-  kin_score: 37.1
+  kin_score: 38.8
   mcp: *id029
   name: Usercentrics
   slug: usercentrics
@@ -825,10 +825,10 @@ providers:
   tags: *id030
   url: /providers/usercentrics/
 - agent_band: agent-ready
-  agent_readiness: 62.5
+  agent_readiness: 61.2
   band: strong
   in_catalog: true
-  kin_score: 60.5
+  kin_score: 60.7
   mcp: *id031
   name: Webflow
   slug: webflow
@@ -836,10 +836,10 @@ providers:
   tags: *id032
   url: /providers/webflow/
 - agent_band: agent-ready
-  agent_readiness: 47.2
+  agent_readiness: 46.0
   band: thin
   in_catalog: true
-  kin_score: 35.5
+  kin_score: 35.8
   mcp: *id033
   name: Wix
   slug: wix
@@ -847,10 +847,10 @@ providers:
   tags: *id034
   url: /providers/wix/
 - agent_band: agent-ready
-  agent_readiness: 31.9
+  agent_readiness: 31.6
   band: developing
   in_catalog: true
-  kin_score: 46.6
+  kin_score: 46.9
   mcp: *id035
   name: WordPress
   slug: wordpress

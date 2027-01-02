@@ -37,10 +37,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.2
+    agent_readiness: 36.2
     band: strong
     in_catalog: true
-    kin_score: 57.2
+    kin_score: 60.5
     mcp: &id001
       source: https://docs.cloud.google.com/mcp/supported-products
       status: verified
@@ -66,10 +66,10 @@ noindex: false
 permalink: /applications/crm-sales/krayin-crm/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 38.2
+  agent_readiness: 36.2
   band: strong
   in_catalog: true
-  kin_score: 57.2
+  kin_score: 60.5
   mcp: *id001
   name: Google Contacts
   slug: google-people

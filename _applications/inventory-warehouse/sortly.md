@@ -45,10 +45,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: strong
+    agent_readiness: 42.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.4
     mcp: &id001
       status: none
     slug: microsoft-teams
@@ -75,10 +75,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id003
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -106,10 +106,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id005
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -135,10 +135,10 @@ noindex: false
 permalink: /applications/inventory-warehouse/sortly/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: strong
+  agent_readiness: 42.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   mcp: *id001
   name: Microsoft Teams
   slug: microsoft-teams
@@ -146,10 +146,10 @@ providers:
   tags: *id002
   url: /providers/microsoft-teams/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id003
   name: QuickBooks Online
   slug: quickbooks
@@ -157,10 +157,10 @@ providers:
   tags: *id004
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id005
   name: Slack
   slug: slack

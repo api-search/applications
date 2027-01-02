@@ -61,11 +61,11 @@ integrations:
     via_parent: Device & IP Location
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.7
+    agent_band: agent-ready
+    agent_readiness: 28.6
     band: thin
     in_catalog: true
-    kin_score: 31.5
+    kin_score: 33.9
     mcp: &id005
       status: none
     slug: maxmind
@@ -95,7 +95,7 @@ integrations:
     agent_readiness: 69.4
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 89.9
     mcp: &id001
       source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
       status: verified
@@ -123,10 +123,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id003
       status: none
     slug: google-tag-manager
@@ -153,10 +153,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.9
+    agent_readiness: 31.6
     band: developing
     in_catalog: true
-    kin_score: 46.6
+    kin_score: 46.9
     mcp: &id007
       source: https://github.com/WordPress/mcp-adapter
       status: verified
@@ -185,7 +185,7 @@ providers:
   agent_readiness: 69.4
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 89.9
   mcp: *id001
   name: Cloudflare
   slug: cloudflare
@@ -193,21 +193,21 @@ providers:
   tags: *id002
   url: /providers/cloudflare/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id003
   name: Google Tag Manager
   slug: google-tag-manager
   status: profiled
   tags: *id004
   url: /providers/google-tag-manager/
-- agent_band: agent-aware
-  agent_readiness: 23.7
+- agent_band: agent-ready
+  agent_readiness: 28.6
   band: thin
   in_catalog: true
-  kin_score: 31.5
+  kin_score: 33.9
   mcp: *id005
   name: MaxMind GeoIP2
   slug: maxmind
@@ -215,10 +215,10 @@ providers:
   tags: *id006
   url: /providers/maxmind/
 - agent_band: agent-ready
-  agent_readiness: 31.9
+  agent_readiness: 31.6
   band: developing
   in_catalog: true
-  kin_score: 46.6
+  kin_score: 46.9
   mcp: *id007
   name: WordPress
   slug: wordpress

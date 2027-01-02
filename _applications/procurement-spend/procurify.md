@@ -55,7 +55,7 @@ integrations:
     agent_readiness: 26.7
     band: developing
     in_catalog: true
-    kin_score: 39.8
+    kin_score: 40.8
     mcp: &id001
       source: https://docs.business.amazon.com/
       status: documented
@@ -86,7 +86,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 7.3
+    kin_score: 7.7
     mcp: &id003
       status: unknown
     slug: ww-grainger
@@ -113,16 +113,19 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.2
-    band: emerging
+    agent_readiness: 25.1
+    band: thin
     in_catalog: true
-    kin_score: 25.0
+    kin_score: 29.4
     mcp: &id005
       status: none
     slug: home-depot
     status: profiled
     tags: &id006
+    - DIY
     - Fortune 100
+    - Home Improvement
+    - Retail
     url: /providers/home-depot/
   layer: domain
   name: Home Depot
@@ -140,10 +143,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
+    agent_readiness: 43.9
     band: exemplar
     in_catalog: true
-    kin_score: 73.1
+    kin_score: 75.4
     mcp: &id007
       status: none
     slug: microsoft-dynamics-365-business-central
@@ -173,7 +176,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 11.8
     mcp: &id009
       status: none
     slug: netsuite
@@ -200,10 +203,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id011
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -234,7 +237,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 26.5
+    kin_score: 27.6
     mcp: &id013
       status: none
     slug: sage-intacct
@@ -261,10 +264,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_readiness: 18.6
     band: thin
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 32.6
     mcp: &id015
       status: none
     slug: staples
@@ -291,10 +294,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.0
+    kin_score: 7.4
     mcp: &id017
       status: unchecked
     slug: uline
@@ -321,10 +324,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 8.5
+    agent_readiness: 12.0
     band: emerging
     in_catalog: true
-    kin_score: 14.9
+    kin_score: 15.2
     mcp: &id019
       status: none
     slug: zageno
@@ -352,7 +355,7 @@ providers:
   agent_readiness: 26.7
   band: developing
   in_catalog: true
-  kin_score: 39.8
+  kin_score: 40.8
   mcp: *id001
   name: Amazon Business
   slug: amazon-business
@@ -363,7 +366,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 7.3
+  kin_score: 7.7
   mcp: *id003
   name: Grainger
   slug: ww-grainger
@@ -371,10 +374,10 @@ providers:
   tags: *id004
   url: /providers/ww-grainger/
 - agent_band: agent-aware
-  agent_readiness: 20.2
-  band: emerging
+  agent_readiness: 25.1
+  band: thin
   in_catalog: true
-  kin_score: 25.0
+  kin_score: 29.4
   mcp: *id005
   name: Home Depot
   slug: home-depot
@@ -382,10 +385,10 @@ providers:
   tags: *id006
   url: /providers/home-depot/
 - agent_band: agent-ready
-  agent_readiness: 39.9
+  agent_readiness: 43.9
   band: exemplar
   in_catalog: true
-  kin_score: 73.1
+  kin_score: 75.4
   mcp: *id007
   name: Microsoft Dynamics 365 Business Central
   slug: microsoft-dynamics-365-business-central
@@ -396,7 +399,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 11.8
   mcp: *id009
   name: NetSuite
   slug: netsuite
@@ -404,10 +407,10 @@ providers:
   tags: *id010
   url: /providers/netsuite/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id011
   name: QuickBooks
   slug: quickbooks
@@ -418,7 +421,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 26.5
+  kin_score: 27.6
   mcp: *id013
   name: Sage Intacct
   slug: sage-intacct
@@ -426,10 +429,10 @@ providers:
   tags: *id014
   url: /providers/sage-intacct/
 - agent_band: agent-aware
-  agent_readiness: 19.2
+  agent_readiness: 18.6
   band: thin
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 32.6
   mcp: *id015
   name: Staples Advantage
   slug: staples
@@ -437,10 +440,10 @@ providers:
   tags: *id016
   url: /providers/staples/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.0
+  kin_score: 7.4
   mcp: *id017
   name: Uline
   slug: uline
@@ -448,10 +451,10 @@ providers:
   tags: *id018
   url: /providers/uline/
 - agent_band: agent-aware
-  agent_readiness: 8.5
+  agent_readiness: 12.0
   band: emerging
   in_catalog: true
-  kin_score: 14.9
+  kin_score: 15.2
   mcp: *id019
   name: ZAGENO
   slug: zageno

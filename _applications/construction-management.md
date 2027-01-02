@@ -1584,12 +1584,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.5
+      agent_readiness: 39.9
       apps:
       - CompanyCam
       band: exemplar
       in_catalog: true
-      kin_score: 66.9
+      kin_score: 67.9
       mcp:
         source: https://marketplace.gohighlevel.com/docs/other/mcp/index.html
         status: verified
@@ -1606,12 +1606,12 @@ stack:
       tier: declared
       url: /providers/highlevel/
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 55.7
       apps:
       - CompanyCam
       band: strong
       in_catalog: true
-      kin_score: 64.7
+      kin_score: 58.3
       mcp:
         status: none
       name: AccuLynx
@@ -1626,13 +1626,34 @@ stack:
       - Software-as-a-Service
       tier: declared
       url: /providers/acculynx/
+    - agent_band: agent-ready
+      agent_readiness: 37.3
+      apps:
+      - CompanyCam
+      band: developing
+      in_catalog: true
+      kin_score: 48.4
+      mcp:
+        status: unknown
+      name: Roofr
+      slug: roofr
+      sources:
+      - https://companycam.com/integrations
+      status: profiled
+      tags:
+      - Company
+      - Construction
+      - Roofing
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/roofr/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - CompanyCam
       band: thin
       in_catalog: true
-      kin_score: 27.7
+      kin_score: 27.6
       mcp:
         status: unknown
       name: Aspire (Powered by MindCloud)
@@ -1647,13 +1668,13 @@ stack:
       - Software
       tier: declared
       url: /providers/aspire-software/
-    - agent_band: agent-aware
-      agent_readiness: 14.8
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - CompanyCam
       band: emerging
       in_catalog: true
-      kin_score: 25.3
+      kin_score: 25.2
       mcp:
         status: unknown
       name: Leap
@@ -1674,7 +1695,7 @@ stack:
       - CompanyCam
       band: emerging
       in_catalog: true
-      kin_score: 15.2
+      kin_score: 15.4
       mcp:
         status: unknown
       name: JobNimbus
@@ -1693,30 +1714,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - CompanyCam
-      band: emerging
-      in_catalog: true
-      kin_score: 14.6
-      mcp:
-        status: unknown
-      name: Roofr
-      slug: roofr
-      sources:
-      - https://companycam.com/integrations
-      status: profiled
-      tags:
-      - Company
-      - Construction
-      - Roofing
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/roofr/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - CompanyCam
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.6
       mcp:
         status: unknown
       name: LeadPerfection
@@ -1756,12 +1756,12 @@ stack:
       tier: declared
       url: null
     - agent_band: agent-aware
-      agent_readiness: 20.2
+      agent_readiness: 25.1
       apps:
       - JobTread
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.0
+      kin_score: 29.4
       mcp:
         status: none
       name: Home Depot
@@ -1770,7 +1770,10 @@ stack:
       - https://www.jobtread.com/integrations
       status: profiled
       tags:
+      - DIY
       - Fortune 100
+      - Home Improvement
+      - Retail
       tier: declared
       url: /providers/home-depot/
     - agent_band: human-only
@@ -1779,7 +1782,7 @@ stack:
       - JobTread
       band: minimal
       in_catalog: true
-      kin_score: 10.2
+      kin_score: 10.7
       mcp:
         status: unknown
       name: QXO
@@ -1800,7 +1803,7 @@ stack:
       - JobTread
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         status: unknown
       name: PoolCorp
@@ -1837,13 +1840,13 @@ stack:
       url: /capabilities/construction-progress-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 16.8
+    - agent_band: agent-ready
+      agent_readiness: 47.0
       apps:
       - Raken
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 31.9
+      kin_score: 51.0
       mcp:
         status: unknown
       name: DroneDeploy
@@ -1864,7 +1867,7 @@ stack:
       - Raken
       band: emerging
       in_catalog: true
-      kin_score: 23.8
+      kin_score: 22.7
       mcp:
         status: none
       name: TrueLook
@@ -1885,7 +1888,7 @@ stack:
       - Raken
       band: emerging
       in_catalog: true
-      kin_score: 16.7
+      kin_score: 15.7
       mcp:
         status: unknown
       name: EarthCam
@@ -1896,8 +1899,8 @@ stack:
       tags:
       - Company
       - Construction
+      - Visual Data
       - Webcam
-      - visual-data
       tier: declared
       url: /providers/earthcam/
     - agent_band: null
@@ -1926,12 +1929,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 42.6
       apps:
       - Raken
       band: exemplar
       in_catalog: true
-      kin_score: 69.0
+      kin_score: 72.1
       mcp:
         source: https://github.com/autodesk-platform-services/aps-mcp-server-nodejs
         status: verified
@@ -1948,12 +1951,12 @@ stack:
       tier: declared
       url: /providers/autodesk-construction-cloud/
     - agent_band: agent-ready
-      agent_readiness: 36.1
+      agent_readiness: 38.0
       apps:
       - Raken
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 68.1
       mcp: &id001
         status: none
       name: Procore
@@ -1974,7 +1977,7 @@ stack:
       - CompanyCam
       band: emerging
       in_catalog: true
-      kin_score: 25.0
+      kin_score: 17.0
       mcp:
         status: none
       name: JobTread
@@ -2003,7 +2006,7 @@ stack:
       - Knowify
       band: emerging
       in_catalog: true
-      kin_score: 14.5
+      kin_score: 14.7
       mcp:
         status: unknown
       name: Lumber
@@ -2024,7 +2027,7 @@ stack:
       - Knowify
       band: minimal
       in_catalog: true
-      kin_score: 10.2
+      kin_score: 10.6
       mcp:
         status: unknown
       name: eBacon
@@ -2065,13 +2068,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 44.9
       apps:
       - Procore
       - Raken
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 33.7
+      kin_score: 56.2
       mcp:
         status: none
       name: Bluebeam
@@ -2095,34 +2098,13 @@ stack:
       url: /capabilities/field-service-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.3
+    - agent_band: agent-ready
+      agent_readiness: 46.7
       apps:
       - CompanyCam
       band: strong
       in_catalog: true
-      kin_score: 54.3
-      mcp:
-        status: none
-      name: ServiceTitan
-      slug: servicetitan
-      sources:
-      - https://companycam.com/integrations
-      status: profiled
-      tags:
-      - Field Service Management
-      - HVAC
-      - Plumbing
-      - Trade
-      tier: declared
-      url: /providers/servicetitan/
-    - agent_band: agent-ready
-      agent_readiness: 44.8
-      apps:
-      - CompanyCam
-      band: developing
-      in_catalog: true
-      kin_score: 52.1
+      kin_score: 62.6
       mcp:
         source: https://github.com/GetJobber/grok-bot-mcp
         status: verified
@@ -2138,6 +2120,27 @@ stack:
       - Scheduling
       tier: declared
       url: /providers/jobber/
+    - agent_band: agent-aware
+      agent_readiness: 26.6
+      apps:
+      - CompanyCam
+      band: strong
+      in_catalog: true
+      kin_score: 62.1
+      mcp:
+        status: none
+      name: ServiceTitan
+      slug: servicetitan
+      sources:
+      - https://companycam.com/integrations
+      status: profiled
+      tags:
+      - Field Service Management
+      - HVAC
+      - Plumbing
+      - Trade
+      tier: declared
+      url: /providers/servicetitan/
   - capability:
       attribution: Turbo EA
       id: BC-5030.40.20
@@ -2147,12 +2150,28 @@ stack:
       via_parent: Commercial & Quantity Surveying
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.8
+      agent_readiness: 38.0
       apps:
       - Siteline
       band: exemplar
       in_catalog: true
-      kin_score: 70.4
+      kin_score: 68.1
+      mcp: *id001
+      name: Procore Pay
+      slug: procore
+      sources:
+      - https://www.siteline.com/integrations
+      status: profiled
+      tags: *id002
+      tier: declared
+      url: /providers/procore/
+    - agent_band: agent-ready
+      agent_readiness: 42.4
+      apps:
+      - Siteline
+      band: strong
+      in_catalog: true
+      kin_score: 64.4
       mcp:
         source: https://github.com/oracle/mcp
         status: verified
@@ -2168,22 +2187,6 @@ stack:
       - Oracle
       tier: declared
       url: /providers/oracle/
-    - agent_band: agent-ready
-      agent_readiness: 36.1
-      apps:
-      - Siteline
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.5
-      mcp: *id001
-      name: Procore Pay
-      slug: procore
-      sources:
-      - https://www.siteline.com/integrations
-      status: profiled
-      tags: *id002
-      tier: declared
-      url: /providers/procore/
   - capability:
       attribution: Turbo EA
       id: BC-900.30
@@ -2192,13 +2195,13 @@ stack:
       url: /capabilities/project-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.5
+    - agent_band: agent-ready
+      agent_readiness: 33.1
       apps:
       - Procore
       band: strong
       in_catalog: true
-      kin_score: 56.3
+      kin_score: 57.5
       mcp:
         status: none
       name: Microsoft Project
@@ -2219,7 +2222,7 @@ stack:
       - CompanyCam
       band: developing
       in_catalog: true
-      kin_score: 41.4
+      kin_score: 43.0
       mcp:
         source: https://github.com/smartsheet-platform/smar-mcp
         status: verified
@@ -2244,13 +2247,13 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.6
+      agent_readiness: 36.9
       apps:
       - CompanyCam
       - JobTread
       band: developing
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 47.7
       mcp:
         status: none
       name: Eagleview
@@ -2280,7 +2283,7 @@ stack:
       - Knowify
       band: emerging
       in_catalog: true
-      kin_score: 20.3
+      kin_score: 20.4
       mcp:
         status: unknown
       name: AIA Contract Documents
@@ -2304,12 +2307,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.0
+      agent_readiness: 46.4
       apps:
       - OpenProject (BIM)
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 79.1
       mcp:
         source: https://github.com/autodesk-platform-services/aps-mcp-server-nodejs
         status: verified
@@ -2334,7 +2337,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.1
+      agent_readiness: 39.6
       apps:
       - Knowify
       band: exemplar
@@ -2393,7 +2396,7 @@ stack:
       - Knowify
       band: emerging
       in_catalog: true
-      kin_score: 19.0
+      kin_score: 19.3
       mcp:
         status: unknown
       name: Billd
@@ -2419,7 +2422,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - CompanyCam
       - JobTread
@@ -2429,7 +2432,7 @@ stack:
       - Siteline
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp: &id003
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2448,14 +2451,14 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 39.5
       apps:
       - Procore
       - Raken
       - Siteline
       band: exemplar
       in_catalog: true
-      kin_score: 66.6
+      kin_score: 76.1
       mcp:
         status: none
       name: Viewpoint Spectrum (Trimble)
@@ -2473,14 +2476,14 @@ stack:
       tier: declared
       url: /providers/trimble/
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 33.4
       apps:
       - Procore
       - Raken
       - Siteline
       band: developing
       in_catalog: true
-      kin_score: 41.7
+      kin_score: 50.3
       mcp:
         status: none
       name: Sage 100 Contractor
@@ -2503,9 +2506,9 @@ stack:
       - Procore
       - Raken
       - Siteline
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 39.5
       mcp:
         status: unknown
       name: CMiC
@@ -2530,7 +2533,7 @@ stack:
       - Siteline
       band: thin
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 27.6
       mcp:
         status: none
       name: Sage Intacct
@@ -2547,14 +2550,14 @@ stack:
       - General Ledger
       tier: declared
       url: /providers/sage-intacct/
-    - agent_band: agent-aware
-      agent_readiness: 14.8
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Raken
       - Siteline
       band: emerging
       in_catalog: true
-      kin_score: 20.5
+      kin_score: 20.7
       mcp:
         source: https://learning.deltek.com/bundle/MCP_Server_Setup_Guide_for_REST_APIs/page/overview.html
         status: documented
@@ -2578,7 +2581,7 @@ stack:
       - Siteline
       band: emerging
       in_catalog: true
-      kin_score: 19.9
+      kin_score: 18.5
       mcp:
         status: unknown
       name: Foundation
@@ -2601,7 +2604,7 @@ stack:
       - Siteline
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 11.8
       mcp:
         status: none
       name: Oracle NetSuite
@@ -2618,12 +2621,12 @@ stack:
       tier: declared
       url: /providers/netsuite/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Procore
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2640,12 +2643,12 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-aware
-      agent_readiness: 13.3
+      agent_readiness: 16.5
       apps:
       - Siteline
       band: emerging
       in_catalog: true
-      kin_score: 17.1
+      kin_score: 20.1
       mcp:
         status: none
       name: Acumatica
@@ -2669,13 +2672,13 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 28.4
       apps:
       - OpenProject (BIM)
       - Raken
       band: developing
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 54.1
       mcp:
         status: none
       name: OneDrive
@@ -2692,34 +2695,12 @@ stack:
       tier: declared
       url: /providers/microsoft-onedrive/
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 55.6
       apps:
       - Raken
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
-      mcp:
-        source: https://github.com/google/mcp
-        status: verified
-      name: Google Drive
-      slug: google-drive
-      sources:
-      - https://www.rakenapp.com/integrations
-      status: profiled
-      tags:
-      - Cloud Storage
-      - Collaboration
-      - Document Management
-      - Drives
-      tier: declared
-      url: /providers/google-drive/
-    - agent_band: agent-ready
-      agent_readiness: 56.6
-      apps:
-      - Raken
-      band: strong
-      in_catalog: true
-      kin_score: 63.0
+      kin_score: 78.7
       mcp:
         source: https://developer.box.com/guides/box-mcp/
         status: verified
@@ -2736,12 +2717,34 @@ stack:
       tier: declared
       url: /providers/box/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 45.5
       apps:
       - Raken
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 76.0
+      mcp:
+        source: https://github.com/google/mcp
+        status: verified
+      name: Google Drive
+      slug: google-drive
+      sources:
+      - https://www.rakenapp.com/integrations
+      status: profiled
+      tags:
+      - Cloud Storage
+      - Collaboration
+      - Document Management
+      - Drives
+      tier: declared
+      url: /providers/google-drive/
+    - agent_band: agent-ready
+      agent_readiness: 67.7
+      apps:
+      - Raken
+      band: exemplar
+      in_catalog: true
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -2758,12 +2761,12 @@ stack:
       tier: declared
       url: /providers/dropbox/
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 27.1
       apps:
       - OpenProject (BIM)
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.7
+      kin_score: 60.5
       mcp:
         status: none
       name: Nextcloud
@@ -2778,13 +2781,13 @@ stack:
       - Self-Hosted
       tier: declared
       url: /providers/nextcloud/
-    - agent_band: agent-aware
-      agent_readiness: 26.4
+    - agent_band: agent-ready
+      agent_readiness: 29.8
       apps:
       - Raken
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 36.2
       mcp:
         source: https://github.com/egnyte/egnyte-mcp-server
         status: verified
@@ -2809,12 +2812,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Knowify
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp: *id003
       name: QuickBooks Online Payroll / QuickBooks Time
       slug: quickbooks
@@ -2825,33 +2828,12 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-ready
-      agent_readiness: 31.7
-      apps:
-      - JobTread
-      band: developing
-      in_catalog: true
-      kin_score: 44.9
-      mcp:
-        status: none
-      name: Gusto
-      slug: gusto
-      sources:
-      - https://www.jobtread.com/integrations
-      status: profiled
-      tags:
-      - Benefits
-      - Enterprise Software
-      - Human Resources
-      - Payroll
-      tier: declared
-      url: /providers/gusto/
-    - agent_band: agent-ready
-      agent_readiness: 29.3
+      agent_readiness: 36.3
       apps:
       - Raken
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.8
+      kin_score: 53.1
       mcp:
         status: none
       name: Paychex
@@ -2866,6 +2848,27 @@ stack:
       - Paychex Flex
       tier: declared
       url: /providers/paychex-developer/
+    - agent_band: agent-ready
+      agent_readiness: 51.0
+      apps:
+      - JobTread
+      band: developing
+      in_catalog: true
+      kin_score: 50.6
+      mcp:
+        status: none
+      name: Gusto
+      slug: gusto
+      sources:
+      - https://www.jobtread.com/integrations
+      status: profiled
+      tags:
+      - Benefits
+      - Enterprise Software
+      - Human Resources
+      - Payroll
+      tier: declared
+      url: /providers/gusto/
   - capability:
       attribution: API Evangelist extension
       id: AE-910
@@ -2875,14 +2878,14 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - CompanyCam
       - JobTread
       - Knowify
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2909,12 +2912,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - OpenProject (BIM)
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -2931,12 +2934,12 @@ stack:
       tier: declared
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - OpenProject (BIM)
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -2961,12 +2964,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Knowify
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp: *id003
       name: QuickBooks Payments
       slug: quickbooks
@@ -2985,12 +2988,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 50.1
       apps:
       - Procore
       band: exemplar
       in_catalog: true
-      kin_score: 71.5
+      kin_score: 79.7
       mcp:
         source: https://www.docusign.com/products/mcp
         status: documented
@@ -3015,12 +3018,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.3
+      agent_readiness: 36.5
       apps:
       - OpenProject (BIM)
       band: strong
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 63.7
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3048,9 +3051,9 @@ stack:
       agent_readiness: 10.6
       apps:
       - OpenProject (BIM)
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 13.1
+      kin_score: 10.8
       mcp:
         source: https://github.com/xwiki-contrib/ai-llm
         status: verified
@@ -3075,12 +3078,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Procore
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id005
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -3105,12 +3108,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Procore
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id005
       name: Google Firebase Analytics
       slug: google-firebase
@@ -3129,12 +3132,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - JobTread
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 10.7
       mcp:
         status: none
       name: NiceJob
@@ -3161,7 +3164,7 @@ summary:
     unchecked: 5
     verified: 18
   mcp_verified: 18
-  mean_kin_score: 41.6
+  mean_kin_score: 45.4
   observed: 1
   queued: 5
   reference_apps: 7

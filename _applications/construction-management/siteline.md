@@ -53,10 +53,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.3
+    agent_readiness: 16.5
     band: emerging
     in_catalog: true
-    kin_score: 17.1
+    kin_score: 20.1
     mcp: &id001
       status: none
     slug: acumatica
@@ -84,9 +84,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 28.2
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 39.5
     mcp: &id003
       status: unknown
     slug: cmic
@@ -112,11 +112,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 14.8
+    agent_band: human-only
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 20.5
+    kin_score: 20.7
     mcp: &id005
       source: https://learning.deltek.com/bundle/MCP_Server_Setup_Guide_for_REST_APIs/page/overview.html
       status: documented
@@ -147,7 +147,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.9
+    kin_score: 18.5
     mcp: &id007
       status: unknown
     slug: foundation-software
@@ -177,7 +177,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 11.8
     mcp: &id009
       status: none
     slug: netsuite
@@ -204,10 +204,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.8
-    band: exemplar
+    agent_readiness: 42.4
+    band: strong
     in_catalog: true
-    kin_score: 70.4
+    kin_score: 64.4
     mcp: &id011
       source: https://github.com/oracle/mcp
       status: verified
@@ -235,10 +235,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.1
+    agent_readiness: 38.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 68.1
     mcp: &id013
       status: none
     slug: procore
@@ -265,10 +265,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id015
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -296,10 +296,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.6
+    agent_readiness: 33.4
     band: developing
     in_catalog: true
-    kin_score: 41.7
+    kin_score: 50.3
     mcp: &id017
       status: none
     slug: sage
@@ -329,7 +329,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 26.5
+    kin_score: 27.6
     mcp: &id019
       status: none
     slug: sage-intacct
@@ -356,10 +356,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
+    agent_readiness: 39.5
     band: exemplar
     in_catalog: true
-    kin_score: 66.6
+    kin_score: 76.1
     mcp: &id021
       status: none
     slug: trimble
@@ -384,10 +384,10 @@ noindex: false
 permalink: /applications/construction-management/siteline/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 13.3
+  agent_readiness: 16.5
   band: emerging
   in_catalog: true
-  kin_score: 17.1
+  kin_score: 20.1
   mcp: *id001
   name: Acumatica
   slug: acumatica
@@ -396,20 +396,20 @@ providers:
   url: /providers/acumatica/
 - agent_band: agent-aware
   agent_readiness: 28.2
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 39.5
   mcp: *id003
   name: CMiC
   slug: cmic
   status: profiled
   tags: *id004
   url: /providers/cmic/
-- agent_band: agent-aware
-  agent_readiness: 14.8
+- agent_band: human-only
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 20.5
+  kin_score: 20.7
   mcp: *id005
   name: Deltek ComputerEase
   slug: deltek
@@ -420,7 +420,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.9
+  kin_score: 18.5
   mcp: *id007
   name: Foundation Software
   slug: foundation-software
@@ -431,7 +431,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 11.8
   mcp: *id009
   name: Oracle NetSuite
   slug: netsuite
@@ -439,10 +439,10 @@ providers:
   tags: *id010
   url: /providers/netsuite/
 - agent_band: agent-ready
-  agent_readiness: 59.8
-  band: exemplar
+  agent_readiness: 42.4
+  band: strong
   in_catalog: true
-  kin_score: 70.4
+  kin_score: 64.4
   mcp: *id011
   name: Oracle Textura
   slug: oracle
@@ -450,10 +450,10 @@ providers:
   tags: *id012
   url: /providers/oracle/
 - agent_band: agent-ready
-  agent_readiness: 36.1
+  agent_readiness: 38.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 68.1
   mcp: *id013
   name: Procore Pay
   slug: procore
@@ -461,10 +461,10 @@ providers:
   tags: *id014
   url: /providers/procore/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id015
   name: QuickBooks Enterprise Contractor / Online
   slug: quickbooks
@@ -472,10 +472,10 @@ providers:
   tags: *id016
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 30.6
+  agent_readiness: 33.4
   band: developing
   in_catalog: true
-  kin_score: 41.7
+  kin_score: 50.3
   mcp: *id017
   name: Sage 300 CRE / Sage 100 Contractor
   slug: sage
@@ -486,7 +486,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 26.5
+  kin_score: 27.6
   mcp: *id019
   name: Sage Intacct
   slug: sage-intacct
@@ -494,10 +494,10 @@ providers:
   tags: *id020
   url: /providers/sage-intacct/
 - agent_band: agent-ready
-  agent_readiness: 35.3
+  agent_readiness: 39.5
   band: exemplar
   in_catalog: true
-  kin_score: 66.6
+  kin_score: 76.1
   mcp: *id021
   name: Viewpoint Vista / Viewpoint Spectrum
   slug: trimble

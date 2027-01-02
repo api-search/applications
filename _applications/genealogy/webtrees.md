@@ -73,10 +73,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.2
+    agent_readiness: 33.6
     band: exemplar
     in_catalog: true
-    kin_score: 70.5
+    kin_score: 72.0
     mcp: &id001
       source: https://github.com/microsoft/mcp
       status: verified
@@ -104,10 +104,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 49.1
+    agent_readiness: 51.4
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.4
     mcp: &id003
       status: none
     slug: esri
@@ -137,7 +137,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.3
+    kin_score: 3.7
     mcp: &id005
       status: none
     slug: geonames
@@ -162,10 +162,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id007
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -193,10 +193,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id009
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -224,10 +224,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.7
+    agent_readiness: 33.7
     band: exemplar
     in_catalog: true
-    kin_score: 69.7
+    kin_score: 71.2
     mcp: &id011
       status: none
     slug: google-search-console
@@ -254,10 +254,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.4
+    agent_readiness: 64.2
     band: exemplar
     in_catalog: true
-    kin_score: 79.0
+    kin_score: 78.8
     mcp: &id013
       status: none
     slug: here
@@ -284,10 +284,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.2
-    band: developing
+    agent_readiness: 47.5
+    band: strong
     in_catalog: true
-    kin_score: 50.7
+    kin_score: 61.9
     mcp: &id015
       source: https://github.com/mapbox/mcp-server
       status: verified
@@ -315,10 +315,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.3
+    agent_readiness: 50.9
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 73.3
     mcp: &id017
       source: https://github.com/matomo-org/plugin-McpServer
       status: verified
@@ -346,10 +346,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 44.6
     mcp: &id019
       status: none
     slug: nominatim
@@ -375,11 +375,11 @@ integrations:
     via_parent: Geocoding
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 33.4
+    band: developing
     in_catalog: true
-    kin_score: 33.0
+    kin_score: 45.2
     mcp: &id021
       status: none
     slug: openrouteservice
@@ -405,11 +405,11 @@ integrations:
     via_parent: Maps & Tiles
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.3
+    agent_band: agent-ready
+    agent_readiness: 32.3
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 53.8
     mcp: &id023
       status: none
     slug: openstreetmap
@@ -439,7 +439,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 19.2
+    kin_score: 19.5
     mcp: &id025
       source: https://statcounter.com/api/docs/mcp
       status: verified
@@ -465,10 +465,10 @@ noindex: false
 permalink: /applications/genealogy/webtrees/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 30.2
+  agent_readiness: 33.6
   band: exemplar
   in_catalog: true
-  kin_score: 70.5
+  kin_score: 72.0
   mcp: *id001
   name: Bing map links + Bing Webmaster Tools verification
   slug: microsoft
@@ -476,10 +476,10 @@ providers:
   tags: *id002
   url: /providers/microsoft/
 - agent_band: agent-ready
-  agent_readiness: 49.1
+  agent_readiness: 51.4
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.4
   mcp: *id003
   name: Esri ArcGIS Online tiles (server.arcgisonline.com)
   slug: esri
@@ -490,7 +490,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.3
+  kin_score: 3.7
   mcp: *id005
   name: GeoNames place autocomplete + geolocation (secure.geonames.org)
   slug: geonames
@@ -498,10 +498,10 @@ providers:
   tags: *id006
   url: /providers/geonames/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id007
   name: Google Analytics module
   slug: google-analytics
@@ -509,10 +509,10 @@ providers:
   tags: *id008
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id009
   name: Google Maps tiles + map links
   slug: google-maps
@@ -520,10 +520,10 @@ providers:
   tags: *id010
   url: /providers/google-maps/
 - agent_band: agent-ready
-  agent_readiness: 30.7
+  agent_readiness: 33.7
   band: exemplar
   in_catalog: true
-  kin_score: 69.7
+  kin_score: 71.2
   mcp: *id011
   name: Google Search Console verification module
   slug: google-search-console
@@ -531,10 +531,10 @@ providers:
   tags: *id012
   url: /providers/google-search-console/
 - agent_band: agent-native
-  agent_readiness: 54.4
+  agent_readiness: 64.2
   band: exemplar
   in_catalog: true
-  kin_score: 79.0
+  kin_score: 78.8
   mcp: *id013
   name: HERE map tiles (maps.hereapi.com)
   slug: here
@@ -542,10 +542,10 @@ providers:
   tags: *id014
   url: /providers/here/
 - agent_band: agent-ready
-  agent_readiness: 45.2
-  band: developing
+  agent_readiness: 47.5
+  band: strong
   in_catalog: true
-  kin_score: 50.7
+  kin_score: 61.9
   mcp: *id015
   name: Mapbox styles/tiles (api.mapbox.com)
   slug: mapbox
@@ -553,10 +553,10 @@ providers:
   tags: *id016
   url: /providers/mapbox/
 - agent_band: agent-ready
-  agent_readiness: 41.3
+  agent_readiness: 50.9
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 73.3
   mcp: *id017
   name: Matomo analytics module
   slug: matomo
@@ -564,32 +564,32 @@ providers:
   tags: *id018
   url: /providers/matomo/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 44.6
   mcp: *id019
   name: Nominatim geolocation
   slug: nominatim
   status: profiled
   tags: *id020
   url: /providers/nominatim/
-- agent_band: agent-aware
-  agent_readiness: 26.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 33.4
+  band: developing
   in_catalog: true
-  kin_score: 33.0
+  kin_score: 45.2
   mcp: *id021
   name: openrouteservice geocoding
   slug: openrouteservice
   status: profiled
   tags: *id022
   url: /providers/openrouteservice/
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.3
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 53.8
   mcp: *id023
   name: OpenStreetMap tiles
   slug: openstreetmap
@@ -600,7 +600,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 19.2
+  kin_score: 19.5
   mcp: *id025
   name: StatCounter analytics module
   slug: statcounter

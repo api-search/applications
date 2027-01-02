@@ -61,7 +61,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.6
+    kin_score: 6.0
     mcp: &id001
       status: none
     slug: dynastyprocess
@@ -91,7 +91,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.1
+    kin_score: 4.3
     mcp: &id003
       status: none
     slug: espn
@@ -121,7 +121,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.4
+    kin_score: 13.1
     mcp: &id005
       status: none
     slug: fleaflicker
@@ -151,7 +151,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.7
+    kin_score: 13.7
     mcp: &id007
       status: unknown
     slug: myfantasyleague
@@ -181,7 +181,7 @@ integrations:
     agent_readiness: 0.7
     band: emerging
     in_catalog: true
-    kin_score: 18.3
+    kin_score: 18.6
     mcp: &id009
       status: none
     slug: nflverse
@@ -207,11 +207,11 @@ integrations:
     via_parent: Sports, Betting & Fantasy
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.8
+    agent_band: agent-ready
+    agent_readiness: 30.5
     band: thin
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 31.1
     mcp: &id011
       status: unknown
     slug: sleeper
@@ -239,7 +239,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.6
+  kin_score: 6.0
   mcp: *id001
   name: DynastyProcess player-ID and values data files
   slug: dynastyprocess
@@ -250,7 +250,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.1
+  kin_score: 4.3
   mcp: *id003
   name: ESPN Fantasy league API (lm-api-reads.fantasy.espn.com)
   slug: espn
@@ -261,7 +261,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.4
+  kin_score: 13.1
   mcp: *id005
   name: Fleaflicker API
   slug: fleaflicker
@@ -272,7 +272,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.7
+  kin_score: 13.7
   mcp: *id007
   name: MyFantasyLeague API (api.myfantasyleague.com)
   slug: myfantasyleague
@@ -283,18 +283,18 @@ providers:
   agent_readiness: 0.7
   band: emerging
   in_catalog: true
-  kin_score: 18.3
+  kin_score: 18.6
   mcp: *id009
   name: nflverse data via nflreadr
   slug: nflverse
   status: profiled
   tags: *id010
   url: /providers/nflverse/
-- agent_band: agent-aware
-  agent_readiness: 25.8
+- agent_band: agent-ready
+  agent_readiness: 30.5
   band: thin
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 31.1
   mcp: *id011
   name: Sleeper API (api.sleeper.app/v1)
   slug: sleeper

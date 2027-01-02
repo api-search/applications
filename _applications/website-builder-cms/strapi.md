@@ -54,11 +54,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -86,10 +86,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 84.3
     mcp: &id003
       status: none
     slug: amazon-ses
@@ -116,10 +116,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.5
+    agent_readiness: 51.8
     band: exemplar
     in_catalog: true
-    kin_score: 82.0
+    kin_score: 85.6
     mcp: &id005
       source: https://cloudinary.com/documentation/cloudinary_llm_mcp
       status: verified
@@ -147,10 +147,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_readiness: 21.0
     band: thin
     in_catalog: true
-    kin_score: 31.6
+    kin_score: 33.4
     mcp: &id007
       source: https://github.com/mailgun/mailgun-mcp-server
       status: verified
@@ -178,10 +178,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
+    agent_readiness: 40.3
     band: exemplar
     in_catalog: true
-    kin_score: 84.0
+    kin_score: 84.3
     mcp: &id009
       status: none
     slug: sendgrid
@@ -205,11 +205,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/website-builder-cms/strapi/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -217,10 +217,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 84.3
   mcp: *id003
   name: Amazon SES
   slug: amazon-ses
@@ -228,10 +228,10 @@ providers:
   tags: *id004
   url: /providers/amazon-ses/
 - agent_band: agent-ready
-  agent_readiness: 53.5
+  agent_readiness: 51.8
   band: exemplar
   in_catalog: true
-  kin_score: 82.0
+  kin_score: 85.6
   mcp: *id005
   name: Cloudinary
   slug: cloudinary
@@ -239,10 +239,10 @@ providers:
   tags: *id006
   url: /providers/cloudinary/
 - agent_band: agent-aware
-  agent_readiness: 19.2
+  agent_readiness: 21.0
   band: thin
   in_catalog: true
-  kin_score: 31.6
+  kin_score: 33.4
   mcp: *id007
   name: Mailgun
   slug: mailgun
@@ -250,10 +250,10 @@ providers:
   tags: *id008
   url: /providers/mailgun/
 - agent_band: agent-ready
-  agent_readiness: 40.7
+  agent_readiness: 40.3
   band: exemplar
   in_catalog: true
-  kin_score: 84.0
+  kin_score: 84.3
   mcp: *id009
   name: SendGrid
   slug: sendgrid

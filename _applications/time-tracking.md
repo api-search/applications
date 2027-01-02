@@ -1768,7 +1768,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - Clockify
       - Harvest
@@ -1776,7 +1776,7 @@ stack:
       - Toggl Track
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -1795,7 +1795,7 @@ stack:
       tier: observed
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 30.3
       apps:
       - Clockify
       - Harvest
@@ -1803,7 +1803,7 @@ stack:
       - Toggl Track
       band: exemplar
       in_catalog: true
-      kin_score: 74.8
+      kin_score: 76.0
       mcp:
         source: https://github.com/atlassian/trello-mcp-server
         status: verified
@@ -1822,14 +1822,14 @@ stack:
       tier: observed
       url: /providers/trello/
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 58.1
       apps:
       - Clockify
       - Harvest
       - Super Productivity
       band: exemplar
       in_catalog: true
-      kin_score: 72.6
+      kin_score: 72.5
       mcp:
         source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
         status: verified
@@ -1847,15 +1847,15 @@ stack:
       - Work Management
       tier: observed
       url: /providers/clickup/
-    - agent_band: agent-aware
-      agent_readiness: 22.2
+    - agent_band: agent-ready
+      agent_readiness: 44.8
       apps:
       - Clockify
       - Super Productivity
       - Toggl Track
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.8
+      kin_score: 63.2
       mcp:
         source: https://developer.todoist.com/api/v1/#tag/MCP
         status: verified
@@ -1874,14 +1874,14 @@ stack:
       tier: observed
       url: /providers/todoist/
     - agent_band: agent-ready
-      agent_readiness: 55.3
+      agent_readiness: 58.8
       apps:
       - Clockify
       - Harvest
       - Toggl Track
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -1899,15 +1899,15 @@ stack:
       - Project Management
       tier: declared
       url: /providers/asana/
-    - agent_band: agent-aware
-      agent_readiness: 18.3
+    - agent_band: agent-ready
+      agent_readiness: 33.8
       apps:
       - Clockify
       - Harvest
       - Toggl Track
       band: thin
       in_catalog: true
-      kin_score: 34.5
+      kin_score: 37.8
       mcp:
         source: https://github.com/Teamwork/mcp
         status: verified
@@ -1926,13 +1926,13 @@ stack:
       tier: declared
       url: /providers/teamwork/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 50.7
       apps:
       - Harvest
       - Super Productivity
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 39.6
+      kin_score: 59.3
       mcp:
         source: https://linear.app/docs/mcp
         status: verified
@@ -1956,7 +1956,7 @@ stack:
       - Toggl Track
       band: emerging
       in_catalog: true
-      kin_score: 24.3
+      kin_score: 25.6
       mcp:
         status: none
       name: Redmine
@@ -1973,13 +1973,13 @@ stack:
       tier: observed
       url: /providers/redmine/
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 65.0
       apps:
       - Clockify
       - Harvest
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 78.8
       mcp:
         source: https://developers.notion.com/docs/mcp
         status: verified
@@ -1997,37 +1997,13 @@ stack:
       tier: declared
       url: /providers/notion/
     - agent_band: agent-ready
-      agent_readiness: 37.6
-      apps:
-      - Clockify
-      - Toggl Track
-      band: developing
-      in_catalog: true
-      kin_score: 50.0
-      mcp:
-        source: https://github.com/wrike/datahub-mcp
-        status: verified
-      name: Wrike
-      slug: wrike
-      sources:
-      - https://clockify.me/integrations
-      - https://toggl.com/track/integrations/
-      status: profiled
-      tags:
-      - Collaboration
-      - Productivity
-      - Project Management
-      - Work Management
-      tier: declared
-      url: /providers/wrike/
-    - agent_band: agent-aware
-      agent_readiness: 24.9
+      agent_readiness: 42.1
       apps:
       - Clockify
       - Harvest
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.0
+      kin_score: 60.6
       mcp:
         source: https://github.com/basecamp/mcp
         status: verified
@@ -2045,13 +2021,37 @@ stack:
       tier: declared
       url: /providers/basecamp/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 44.1
+      apps:
+      - Clockify
+      - Toggl Track
+      band: developing
+      in_catalog: true
+      kin_score: 53.2
+      mcp:
+        source: https://github.com/wrike/datahub-mcp
+        status: verified
+      name: Wrike
+      slug: wrike
+      sources:
+      - https://clockify.me/integrations
+      - https://toggl.com/track/integrations/
+      status: profiled
+      tags:
+      - Collaboration
+      - Productivity
+      - Project Management
+      - Work Management
+      tier: declared
+      url: /providers/wrike/
+    - agent_band: agent-ready
+      agent_readiness: 54.1
       apps:
       - Clockify
       - Harvest
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -2069,12 +2069,12 @@ stack:
       tier: declared
       url: /providers/monday-com/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 44.0
       apps:
       - Super Productivity
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 40.8
+      kin_score: 62.2
       mcp:
         source: https://www.openproject.org/docs/system-admin-guide/integrations/mcp-server/
         status: verified
@@ -2091,12 +2091,12 @@ stack:
       tier: observed
       url: /providers/openproject/
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 27.1
       apps:
       - Super Productivity
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.7
+      kin_score: 60.5
       mcp:
         status: none
       name: Nextcloud Deck
@@ -2117,7 +2117,7 @@ stack:
       - Super Productivity
       band: emerging
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 25.8
       mcp:
         source: https://help.ticktick.com/articles/7438129581631995904
         status: verified
@@ -2134,12 +2134,12 @@ stack:
       tier: observed
       url: /providers/ticktick/
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 52.9
       apps:
       - Clockify
       band: exemplar
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 75.9
       mcp:
         source: https://github.com/Airtable/airtable-mcp-cli
         status: verified
@@ -2159,9 +2159,9 @@ stack:
       agent_readiness: 30.1
       apps:
       - Clockify
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.0
+      kin_score: 55.3
       mcp:
         source: https://github.com/JetBrains/mcp-server-plugin
         status: verified
@@ -2183,7 +2183,7 @@ stack:
       - Toggl Track
       band: thin
       in_catalog: true
-      kin_score: 36.8
+      kin_score: 35.5
       mcp:
         status: none
       name: Podio
@@ -2207,7 +2207,7 @@ stack:
       via_parent: Timekeeping Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Clockify
       - Harvest
@@ -2215,7 +2215,7 @@ stack:
       - Toggl Track
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -2234,14 +2234,14 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Clockify
       - Harvest
       - Toggl Track
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -2259,13 +2259,13 @@ stack:
       tier: declared
       url: /providers/zendesk/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Clockify
       - Super Productivity
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -2283,13 +2283,13 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 37.7
+      agent_readiness: 44.2
       apps:
       - Clockify
       - Super Productivity
       band: exemplar
       in_catalog: true
-      kin_score: 81.9
+      kin_score: 82.4
       mcp:
         source: https://github.com/microsoft/azure-devops-mcp
         status: verified
@@ -2307,12 +2307,12 @@ stack:
       tier: observed
       url: /providers/microsoft-azure-devops/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 39.0
       apps:
       - Super Productivity
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 70.5
       mcp:
         source: https://gitea.com/gitea/gitea-mcp
         status: verified
@@ -2329,12 +2329,12 @@ stack:
       tier: observed
       url: /providers/gitea/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 55.4
       apps:
       - Toggl Track
       band: exemplar
       in_catalog: true
-      kin_score: 71.9
+      kin_score: 94.9
       mcp:
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
@@ -2350,13 +2350,35 @@ stack:
       - Code Review
       tier: declared
       url: /providers/bitbucket/
-    - agent_band: agent-aware
-      agent_readiness: 24.8
+    - agent_band: agent-ready
+      agent_readiness: 45.2
+      apps:
+      - Harvest
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.9
+      mcp:
+        source: https://www.zoho.com/mcp/
+        status: verified
+      name: Zoho Desk
+      slug: zoho-desk
+      sources:
+      - https://www.getharvest.com/integrations
+      status: profiled
+      tags:
+      - Customer Service
+      - Help Desk
+      - Knowledge Base
+      - Ticketing
+      tier: declared
+      url: /providers/zoho-desk/
+    - agent_band: agent-ready
+      agent_readiness: 32.1
       apps:
       - Clockify
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 51.5
+      kin_score: 63.4
       mcp:
         status: none
       name: Help Scout
@@ -2377,7 +2399,7 @@ stack:
       - Harvest
       band: thin
       in_catalog: true
-      kin_score: 35.8
+      kin_score: 37.4
       mcp:
         status: none
       name: Freshservice
@@ -2398,7 +2420,7 @@ stack:
       - Clockify
       band: thin
       in_catalog: true
-      kin_score: 29.7
+      kin_score: 30.4
       mcp:
         status: none
       name: Freshdesk
@@ -2413,28 +2435,6 @@ stack:
       - Help Desk
       tier: declared
       url: /providers/freshdesk/
-    - agent_band: agent-aware
-      agent_readiness: 16.9
-      apps:
-      - Harvest
-      band: thin
-      in_catalog: true
-      kin_score: 28.2
-      mcp:
-        source: https://www.zoho.com/mcp/
-        status: verified
-      name: Zoho Desk
-      slug: zoho-desk
-      sources:
-      - https://www.getharvest.com/integrations
-      status: profiled
-      tags:
-      - Customer Service
-      - Help Desk
-      - Knowledge Base
-      - Ticketing
-      tier: declared
-      url: /providers/zoho-desk/
   - capability:
       attribution: Turbo EA
       id: BC-4330.10
@@ -2450,7 +2450,7 @@ stack:
       - solidtime
       band: developing
       in_catalog: true
-      kin_score: 45.1
+      kin_score: 47.0
       mcp:
         status: none
       name: Harvest importer
@@ -2473,7 +2473,7 @@ stack:
       - solidtime
       band: thin
       in_catalog: true
-      kin_score: 33.6
+      kin_score: 33.7
       mcp:
         status: none
       name: Clockify importer
@@ -2489,13 +2489,13 @@ stack:
       - Timesheets
       tier: observed
       url: /providers/clockify/
-    - agent_band: agent-aware
-      agent_readiness: 18.6
+    - agent_band: agent-ready
+      agent_readiness: 35.2
       apps:
       - solidtime
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.8
+      kin_score: 56.4
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=toggl
         status: verified
@@ -2511,13 +2511,13 @@ stack:
       - Time Tracking
       tier: observed
       url: /providers/toggl/
-    - agent_band: agent-aware
-      agent_readiness: 22.6
+    - agent_band: agent-ready
+      agent_readiness: 39.4
       apps:
       - Toggl Track
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 68.6
       mcp:
         status: unknown
       name: Timely import
@@ -2538,7 +2538,7 @@ stack:
       - Toggl Track
       band: thin
       in_catalog: true
-      kin_score: 33.0
+      kin_score: 34.5
       mcp:
         status: none
       name: Hubstaff import
@@ -2562,14 +2562,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Clockify
       - Harvest
       - Toggl Track
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2588,14 +2588,14 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Clockify
       - Harvest
       - Toggl Track
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2622,12 +2622,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Clockify
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -2647,7 +2647,7 @@ stack:
       - Harvest
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 59.3
       mcp:
         source: https://github.com/databox/databox-mcp
         status: verified
@@ -2663,23 +2663,27 @@ stack:
       - Data Integration
       tier: declared
       url: /providers/databox/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: agent-aware
+      agent_readiness: 26.0
       apps:
       - Harvest
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: developing
+      in_catalog: true
+      kin_score: 44.9
       mcp:
         status: unchecked
       name: Klipfolio
       slug: klipfolio
       sources:
       - https://www.getharvest.com/integrations
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Business Intelligence
+      - Cloud Saas
+      - Dashboards
+      - Data Visualization
       tier: declared
-      url: null
+      url: /providers/klipfolio/
   - capability:
       attribution: Turbo EA
       id: BC-300
@@ -2689,12 +2693,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 52.0
+      agent_readiness: 66.7
       apps:
       - Harvest
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 77.8
       mcp:
         source: https://developer.deel.com/docs/mcp
         status: documented
@@ -2719,12 +2723,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 28.0
+      agent_readiness: 28.3
       apps:
       - Toggl Track
       band: developing
       in_catalog: true
-      kin_score: 53.0
+      kin_score: 52.7
       mcp:
         source: https://dev.evernote.com/
         status: documented
@@ -2749,12 +2753,12 @@ stack:
       via_parent: HR Operations Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.7
+      agent_readiness: 51.0
       apps:
       - Harvest
       band: developing
       in_catalog: true
-      kin_score: 44.9
+      kin_score: 50.6
       mcp:
         status: none
       name: Gusto
@@ -2780,15 +2784,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Clockify
       - Harvest
       - Super Productivity
       - Toggl Track
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2807,13 +2811,13 @@ stack:
       tier: observed
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 44.4
       apps:
       - Clockify
       - Harvest
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
+      kin_score: 70.2
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2831,12 +2835,12 @@ stack:
       tier: declared
       url: /providers/microsoft-outlook/
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - Clockify
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -2861,13 +2865,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Clockify
       - Toggl Track
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2885,12 +2889,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Toggl Track
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2907,12 +2911,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Harvest
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -2937,13 +2941,13 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Clockify
       - Harvest
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2961,34 +2965,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.0
       apps:
       - Harvest
       band: developing
       in_catalog: true
-      kin_score: 43.4
-      mcp:
-        source: https://github.com/integromat/make-mcp-server
-        status: verified
-      name: Make
-      slug: make
-      sources:
-      - https://www.getharvest.com/integrations
-      status: profiled
-      tags:
-      - Automation
-      - Integration
-      - No-Code
-      - iPaaS
-      tier: declared
-      url: /providers/make/
-    - agent_band: agent-ready
-      agent_readiness: 42.4
-      apps:
-      - Harvest
-      band: emerging
-      in_catalog: true
-      kin_score: 24.1
+      kin_score: 51.7
       mcp:
         source: https://github.com/IFTTT/ifttt-plugins
         status: verified
@@ -3004,6 +2986,28 @@ stack:
       - iPaaS
       tier: declared
       url: /providers/ifttt/
+    - agent_band: agent-ready
+      agent_readiness: 44.5
+      apps:
+      - Harvest
+      band: developing
+      in_catalog: true
+      kin_score: 45.1
+      mcp:
+        source: https://github.com/integromat/make-mcp-server
+        status: verified
+      name: Make
+      slug: make
+      sources:
+      - https://www.getharvest.com/integrations
+      status: profiled
+      tags:
+      - Automation
+      - Integration
+      - No-Code
+      - iPaaS
+      tier: declared
+      url: /providers/make/
   - capability:
       attribution: Turbo EA
       id: BC-420
@@ -3013,13 +3017,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Clockify
       - Toggl Track
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -3037,12 +3041,12 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Clockify
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -3067,33 +3071,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.2
+      agent_readiness: 46.6
       apps:
       - Kimai
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
-      mcp:
-        status: none
-      name: Authentik SAML
-      slug: authentik
-      sources:
-      - https://www.kimai.org/documentation/saml.html
-      status: profiled
-      tags:
-      - Authentication
-      - Authorization
-      - Identity Provider
-      - LDAP
-      tier: declared
-      url: /providers/authentik/
-    - agent_band: agent-ready
-      agent_readiness: 43.0
-      apps:
-      - Kimai
-      band: exemplar
-      in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -3110,12 +3093,12 @@ stack:
       tier: declared
       url: /providers/google-workspace/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Kimai
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Azure AD (Entra ID) SAML
@@ -3130,6 +3113,27 @@ stack:
       - Identity and Access Management
       tier: declared
       url: /providers/microsoft-entra/
+    - agent_band: agent-ready
+      agent_readiness: 37.5
+      apps:
+      - Kimai
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.9
+      mcp:
+        status: none
+      name: Authentik SAML
+      slug: authentik
+      sources:
+      - https://www.kimai.org/documentation/saml.html
+      status: profiled
+      tags:
+      - Authentication
+      - Authorization
+      - Identity Provider
+      - LDAP
+      tier: declared
+      url: /providers/authentik/
   - capability:
       attribution: API Evangelist extension
       id: AE-916
@@ -3138,34 +3142,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.9
-      apps:
-      - Super Productivity
-      band: developing
-      in_catalog: true
-      kin_score: 50.9
-      mcp:
-        status: none
-      name: OneDrive sync
-      slug: microsoft-onedrive
-      sources:
-      - https://github.com/super-productivity/super-productivity/tree/master/packages/sync-providers/src
-      status: profiled
-      tags:
-      - Cloud Storage
-      - File
-      - File Storage
-      - Microsoft
-      tier: observed
-      url: /providers/microsoft-onedrive/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Super Productivity
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -3181,6 +3164,27 @@ stack:
       - Storage
       tier: observed
       url: /providers/dropbox/
+    - agent_band: agent-aware
+      agent_readiness: 28.4
+      apps:
+      - Super Productivity
+      band: developing
+      in_catalog: true
+      kin_score: 54.1
+      mcp:
+        status: none
+      name: OneDrive sync
+      slug: microsoft-onedrive
+      sources:
+      - https://github.com/super-productivity/super-productivity/tree/master/packages/sync-providers/src
+      status: profiled
+      tags:
+      - Cloud Storage
+      - File
+      - File Storage
+      - Microsoft
+      tier: observed
+      url: /providers/microsoft-onedrive/
   - capability:
       attribution: Turbo EA
       id: BC-850.10
@@ -3190,13 +3194,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Harvest
       - Toggl Track
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -3222,7 +3226,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Harvest
       band: exemplar
@@ -3243,13 +3247,13 @@ stack:
       - Payments
       tier: declared
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Harvest
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -3274,13 +3278,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Clockify
       - Toggl Track
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Google Firebase Analytics
       slug: google-firebase
@@ -3293,19 +3297,19 @@ stack:
       url: /providers/google-firebase/
   layer: common
 summary:
-  coverage_pct: 98.3
+  coverage_pct: 100.0
   declared_only: 38
   distinct_providers: 60
-  in_catalog: 59
+  in_catalog: 60
   mcp:
     documented: 2
     none: 15
     unchecked: 1
     verified: 41
   mcp_verified: 41
-  mean_kin_score: 58.0
+  mean_kin_score: 63.9
   observed: 22
-  queued: 1
+  queued: 0
   reference_apps: 6
 title: 'Time Tracking & Timesheets: application blueprint'
 ---

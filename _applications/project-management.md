@@ -1661,7 +1661,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Asana
       - Leantime
@@ -1670,7 +1670,7 @@ stack:
       - Taiga
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -1689,7 +1689,7 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Asana
       - Leantime
@@ -1698,7 +1698,7 @@ stack:
       - Taiga
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -1717,13 +1717,13 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 39.0
       apps:
       - Leantime
       - Plane
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 70.5
       mcp:
         source: https://gitea.com/gitea/gitea-mcp
         status: verified
@@ -1741,12 +1741,12 @@ stack:
       tier: observed
       url: /providers/gitea/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 55.4
       apps:
       - Taiga
       band: exemplar
       in_catalog: true
-      kin_score: 71.9
+      kin_score: 94.9
       mcp:
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
@@ -1763,12 +1763,12 @@ stack:
       tier: observed
       url: /providers/bitbucket/
     - agent_band: agent-ready
-      agent_readiness: 32.1
+      agent_readiness: 31.4
       apps:
       - Taiga
       band: thin
       in_catalog: true
-      kin_score: 34.0
+      kin_score: 34.2
       mcp:
         status: none
       name: Gogs
@@ -1792,13 +1792,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - Asana
       - Taiga
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -1816,13 +1816,13 @@ stack:
       tier: observed
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 30.3
       apps:
       - Taiga
       - Vikunja
       band: exemplar
       in_catalog: true
-      kin_score: 74.8
+      kin_score: 76.0
       mcp:
         source: https://github.com/atlassian/trello-mcp-server
         status: verified
@@ -1840,12 +1840,12 @@ stack:
       tier: observed
       url: /providers/trello/
     - agent_band: agent-ready
-      agent_readiness: 55.3
+      agent_readiness: 58.8
       apps:
       - Taiga
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -1870,14 +1870,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Asana
       - Plane
       - Taiga
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -1903,34 +1903,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.9
+    - agent_band: agent-ready
+      agent_readiness: 44.8
       apps:
       - Vikunja
       band: strong
       in_catalog: true
-      kin_score: 58.2
-      mcp:
-        status: none
-      name: Microsoft To Do
-      slug: microsoft-to-do
-      sources:
-      - https://github.com/go-vikunja/vikunja/tree/main/pkg/modules/migration
-      status: profiled
-      tags:
-      - Microsoft
-      - Microsoft 365
-      - Productivity
-      - Task
-      tier: observed
-      url: /providers/microsoft-to-do/
-    - agent_band: agent-aware
-      agent_readiness: 22.2
-      apps:
-      - Vikunja
-      band: developing
-      in_catalog: true
-      kin_score: 53.8
+      kin_score: 63.2
       mcp:
         source: https://developer.todoist.com/api/v1/#tag/MCP
         status: verified
@@ -1947,12 +1926,33 @@ stack:
       tier: observed
       url: /providers/todoist/
     - agent_band: agent-aware
+      agent_readiness: 27.7
+      apps:
+      - Vikunja
+      band: strong
+      in_catalog: true
+      kin_score: 56.7
+      mcp:
+        status: none
+      name: Microsoft To Do
+      slug: microsoft-to-do
+      sources:
+      - https://github.com/go-vikunja/vikunja/tree/main/pkg/modules/migration
+      status: profiled
+      tags:
+      - Microsoft
+      - Microsoft 365
+      - Productivity
+      - Task
+      tier: observed
+      url: /providers/microsoft-to-do/
+    - agent_band: agent-aware
       agent_readiness: 14.8
       apps:
       - Vikunja
       band: emerging
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 25.8
       mcp:
         source: https://help.ticktick.com/articles/7438129581631995904
         status: verified
@@ -1980,9 +1980,9 @@ stack:
       agent_readiness: 10.6
       apps:
       - OpenProject
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 13.1
+      kin_score: 10.8
       mcp:
         source: https://github.com/xwiki-contrib/ai-llm
         status: verified
@@ -2007,12 +2007,12 @@ stack:
       via_parent: Content Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.2
+      agent_readiness: 61.3
       apps:
       - Asana
       band: exemplar
       in_catalog: true
-      kin_score: 75.1
+      kin_score: 76.7
       mcp:
         source: https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server
         status: verified
@@ -2037,12 +2037,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Asana
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2069,14 +2069,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Leantime
       - OpenProject
       - Plane
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -2094,13 +2094,13 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Leantime
       - OpenProject
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft Entra ID
@@ -2117,12 +2117,34 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 48.9
       apps:
       - Leantime
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 85.0
+      mcp:
+        source: https://auth0.com/docs/get-started/auth0-mcp-server
+        status: verified
+      name: Auth0
+      slug: auth0
+      sources:
+      - https://raw.githubusercontent.com/Leantime/leantime/master/composer.json
+      status: profiled
+      tags:
+      - AI Agents
+      - Auth0
+      - Authentication
+      - Authorization
+      tier: observed
+      url: /providers/auth0/
+    - agent_band: agent-ready
+      agent_readiness: 46.9
+      apps:
+      - Leantime
+      band: exemplar
+      in_catalog: true
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -2139,12 +2161,12 @@ stack:
       tier: observed
       url: /providers/okta/
     - agent_band: agent-ready
-      agent_readiness: 37.2
+      agent_readiness: 37.5
       apps:
       - Leantime
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 70.9
       mcp:
         status: none
       name: authentik
@@ -2159,35 +2181,13 @@ stack:
       - LDAP
       tier: observed
       url: /providers/authentik/
-    - agent_band: agent-ready
-      agent_readiness: 39.5
-      apps:
-      - Leantime
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.8
-      mcp:
-        source: https://auth0.com/docs/get-started/auth0-mcp-server
-        status: verified
-      name: Auth0
-      slug: auth0
-      sources:
-      - https://raw.githubusercontent.com/Leantime/leantime/master/composer.json
-      status: profiled
-      tags:
-      - AI Agents
-      - Auth0
-      - Authentication
-      - Authorization
-      tier: observed
-      url: /providers/auth0/
     - agent_band: agent-aware
       agent_readiness: 27.2
       apps:
       - Leantime
       band: strong
       in_catalog: true
-      kin_score: 58.7
+      kin_score: 60.5
       mcp:
         status: none
       name: PropelAuth
@@ -2203,12 +2203,12 @@ stack:
       tier: observed
       url: /providers/propelauth/
     - agent_band: agent-aware
-      agent_readiness: 17.3
+      agent_readiness: 18.0
       apps:
       - Leantime
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.3
+      kin_score: 48.4
       mcp:
         status: none
       name: Keycloak
@@ -2232,7 +2232,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Jira (Android)
       - Leantime
@@ -2242,7 +2242,7 @@ stack:
       - monday.com (Android)
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2261,12 +2261,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 36.0
+      agent_readiness: 38.3
       apps:
       - OpenProject
       band: developing
       in_catalog: true
-      kin_score: 51.6
+      kin_score: 54.2
       mcp:
         source: https://github.com/appsignal/appsignal-mcp
         status: verified
@@ -2282,13 +2282,13 @@ stack:
       - Performance
       tier: observed
       url: /providers/appsignal/
-    - agent_band: agent-aware
-      agent_readiness: 21.7
+    - agent_band: agent-ready
+      agent_readiness: 29.5
       apps:
       - Plane
       band: developing
       in_catalog: true
-      kin_score: 41.8
+      kin_score: 43.2
       mcp:
         source: https://github.com/scoutapp/scout-mcp-local
         status: verified
@@ -2308,9 +2308,9 @@ stack:
       agent_readiness: 18.6
       apps:
       - OpenProject
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.8
+      kin_score: 27.6
       mcp:
         status: none
       name: Airbrake
@@ -2334,14 +2334,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Asana
       - Trello (Android)
       - monday.com (Android)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2360,13 +2360,13 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Asana
       - Jira (Android)
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -2390,7 +2390,7 @@ stack:
       - Trello (Android)
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Twilio Segment
@@ -2407,12 +2407,12 @@ stack:
       tier: observed
       url: /providers/segment/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 57.7
       apps:
       - Taiga
       band: exemplar
       in_catalog: true
-      kin_score: 79.1
+      kin_score: 77.7
       mcp:
         source: https://github.com/rudderlabs/rudderstack-mcp
         status: verified
@@ -2437,12 +2437,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.3
+      agent_readiness: 36.5
       apps:
       - OpenProject
       band: strong
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 63.7
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2459,33 +2459,12 @@ stack:
       tier: observed
       url: /providers/sharepoint/
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 27.1
       apps:
       - OpenProject
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.9
-      mcp:
-        status: none
-      name: Microsoft OneDrive
-      slug: microsoft-onedrive
-      sources:
-      - https://github.com/opf/openproject/tree/dev/modules/storages/app/models/storages
-      status: profiled
-      tags:
-      - Cloud Storage
-      - File
-      - File Storage
-      - Microsoft
-      tier: observed
-      url: /providers/microsoft-onedrive/
-    - agent_band: agent-aware
-      agent_readiness: 18.6
-      apps:
-      - OpenProject
-      band: thin
-      in_catalog: true
-      kin_score: 32.7
+      kin_score: 60.5
       mcp:
         status: none
       name: Nextcloud
@@ -2500,35 +2479,34 @@ stack:
       - Self-Hosted
       tier: observed
       url: /providers/nextcloud/
+    - agent_band: agent-aware
+      agent_readiness: 28.4
+      apps:
+      - OpenProject
+      band: developing
+      in_catalog: true
+      kin_score: 54.1
+      mcp:
+        status: none
+      name: Microsoft OneDrive
+      slug: microsoft-onedrive
+      sources:
+      - https://github.com/opf/openproject/tree/dev/modules/storages/app/models/storages
+      status: profiled
+      tags:
+      - Cloud Storage
+      - File
+      - File Storage
+      - Microsoft
+      tier: observed
+      url: /providers/microsoft-onedrive/
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 55.6
       apps:
       - Asana
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
-      mcp:
-        source: https://github.com/google/mcp
-        status: verified
-      name: Google Drive
-      slug: google-drive
-      sources:
-      - https://asana.com/apps
-      status: profiled
-      tags:
-      - Cloud Storage
-      - Collaboration
-      - Document Management
-      - Drives
-      tier: declared
-      url: /providers/google-drive/
-    - agent_band: agent-ready
-      agent_readiness: 56.6
-      apps:
-      - Asana
-      band: strong
-      in_catalog: true
-      kin_score: 63.0
+      kin_score: 78.7
       mcp:
         source: https://developer.box.com/guides/box-mcp/
         status: verified
@@ -2545,12 +2523,34 @@ stack:
       tier: declared
       url: /providers/box/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 45.5
       apps:
       - Asana
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 76.0
+      mcp:
+        source: https://github.com/google/mcp
+        status: verified
+      name: Google Drive
+      slug: google-drive
+      sources:
+      - https://asana.com/apps
+      status: profiled
+      tags:
+      - Cloud Storage
+      - Collaboration
+      - Document Management
+      - Drives
+      tier: declared
+      url: /providers/google-drive/
+    - agent_band: agent-ready
+      agent_readiness: 67.7
+      apps:
+      - Asana
+      band: exemplar
+      in_catalog: true
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -2575,12 +2575,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - OpenProject
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -2599,9 +2599,9 @@ stack:
       agent_readiness: 17.5
       apps:
       - OpenProject
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 31.1
+      kin_score: 41.3
       mcp:
         status: none
       name: hCaptcha
@@ -2622,7 +2622,7 @@ stack:
       - OpenProject
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 27.9
       mcp:
         source: https://github.com/cloudflare/mcp
         status: verified
@@ -2647,12 +2647,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - OpenProject
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -2669,12 +2669,12 @@ stack:
       tier: observed
       url: /providers/google-gmail/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 44.4
       apps:
       - Asana
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
+      kin_score: 70.2
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2691,12 +2691,12 @@ stack:
       tier: declared
       url: /providers/microsoft-outlook/
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Asana
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2720,15 +2720,15 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Leantime
       - OpenProject
       - Vikunja
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2754,13 +2754,13 @@ stack:
       url: /capabilities/analytics-bi-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.2
       apps:
       - Asana
       band: exemplar
       in_catalog: true
-      kin_score: 76.0
+      kin_score: 77.1
       mcp:
         source: https://github.com/microsoft/powerbi-modeling-mcp
         status: verified
@@ -2777,12 +2777,12 @@ stack:
       tier: declared
       url: /providers/power-bi/
     - agent_band: agent-ready
-      agent_readiness: 55.0
+      agent_readiness: 54.4
       apps:
       - Asana
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.9
+      kin_score: 56.0
       mcp:
         source: https://github.com/tableau/tableau-mcp
         status: verified
@@ -2807,12 +2807,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Asana
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2829,12 +2829,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Asana
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2862,9 +2862,9 @@ stack:
       agent_readiness: 29.4
       apps:
       - Leantime
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 26.1
+      kin_score: 27.2
       mcp:
         status: none
       name: Crisp
@@ -2880,12 +2880,12 @@ stack:
       tier: observed
       url: /providers/crisp/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Asana
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -2914,7 +2914,7 @@ stack:
       - Asana
       band: emerging
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 18.5
       mcp:
         status: none
       name: Loom
@@ -2943,7 +2943,7 @@ stack:
       - Vikunja
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 43.5
       mcp:
         source: https://github.com/Automattic/mcp-server-gravatar
         status: verified
@@ -2968,12 +2968,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 70.0
+      agent_readiness: 72.2
       apps:
       - Asana
       band: exemplar
       in_catalog: true
-      kin_score: 87.3
+      kin_score: 84.6
       mcp:
         source: https://www.canva.dev/docs/mcp/
         status: verified
@@ -2998,12 +2998,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.6
+      agent_readiness: 56.1
       apps:
       - Vikunja
       band: developing
       in_catalog: true
-      kin_score: 39.4
+      kin_score: 45.2
       mcp:
         status: none
       name: Unsplash
@@ -3027,12 +3027,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - monday.com (Android)
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -3057,7 +3057,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Leantime
       band: exemplar
@@ -3086,13 +3086,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - monday.com (Android)
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -3116,12 +3116,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Asana
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -3145,12 +3145,12 @@ stack:
       via_parent: Retrieval & Embeddings
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 34.7
       apps:
       - Leantime
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.6
+      kin_score: 40.4
       mcp:
         source: https://github.com/qdrant/mcp-server-qdrant
         status: verified
@@ -3174,12 +3174,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Asana
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -3205,35 +3205,13 @@ stack:
       url: /capabilities/artificial-intelligence-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Plane
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Anthropic
-      slug: anthropic
-      sources:
-      - https://github.com/makeplane/plane/blob/preview/apps/api/plane/app/views/external/base.py
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: observed
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Plane
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -3250,12 +3228,34 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 52.5
       apps:
       - Plane
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Anthropic
+      slug: anthropic
+      sources:
+      - https://github.com/makeplane/plane/blob/preview/apps/api/plane/app/views/external/base.py
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: observed
+      url: /providers/anthropic/
+    - agent_band: agent-ready
+      agent_readiness: 43.2
+      apps:
+      - Plane
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.3
       mcp:
         status: none
       name: Google Gemini
@@ -3282,7 +3282,7 @@ summary:
     unchecked: 0
     verified: 42
   mcp_verified: 42
-  mean_kin_score: 60.7
+  mean_kin_score: 64.8
   observed: 46
   queued: 0
   reference_apps: 9

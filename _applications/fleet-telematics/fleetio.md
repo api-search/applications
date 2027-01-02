@@ -48,7 +48,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.2
+    kin_score: 15.8
     mcp: &id001
       status: none
     slug: atob
@@ -131,10 +131,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.0
+    kin_score: 4.4
     mcp: &id007
       status: unchecked
     slug: comdata
@@ -164,7 +164,7 @@ integrations:
     agent_readiness: 2.1
     band: minimal
     in_catalog: true
-    kin_score: 6.9
+    kin_score: 7.5
     mcp: &id009
       status: unknown
     slug: corpay
@@ -217,10 +217,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.7
+    agent_readiness: 16.9
     band: emerging
     in_catalog: true
-    kin_score: 25.0
+    kin_score: 24.7
     mcp: &id013
       status: unchecked
     slug: fill-rite
@@ -247,10 +247,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.2
+    agent_readiness: 32.4
     band: thin
     in_catalog: true
-    kin_score: 32.4
+    kin_score: 31.4
     mcp: &id015
       status: unchecked
     slug: fuelcloud
@@ -289,7 +289,7 @@ integrations:
     - Automotive
     - Company
     - Environment
-    - FuelSaving
+    - Fuel Saving
     url: /providers/fuelmaster/
   layer: domain
   name: FuelMaster
@@ -310,7 +310,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.0
+    kin_score: 5.0
     mcp: &id019
       status: unchecked
     slug: intevacon
@@ -340,7 +340,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.7
+    kin_score: 10.2
     mcp: &id021
       status: none
     slug: wex
@@ -364,7 +364,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.2
+  kin_score: 15.8
   mcp: *id001
   name: AtoB
   slug: atob
@@ -394,10 +394,10 @@ providers:
   tags: *id006
   url: /providers/coast/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.0
+  kin_score: 4.4
   mcp: *id007
   name: Comdata
   slug: comdata
@@ -408,7 +408,7 @@ providers:
   agent_readiness: 2.1
   band: minimal
   in_catalog: true
-  kin_score: 6.9
+  kin_score: 7.5
   mcp: *id009
   name: Corpay / FLEETCOR
   slug: corpay
@@ -427,10 +427,10 @@ providers:
   tags: *id012
   url: null
 - agent_band: agent-aware
-  agent_readiness: 21.7
+  agent_readiness: 16.9
   band: emerging
   in_catalog: true
-  kin_score: 25.0
+  kin_score: 24.7
   mcp: *id013
   name: Fill-Rite FMS
   slug: fill-rite
@@ -438,10 +438,10 @@ providers:
   tags: *id014
   url: /providers/fill-rite/
 - agent_band: agent-ready
-  agent_readiness: 37.2
+  agent_readiness: 32.4
   band: thin
   in_catalog: true
-  kin_score: 32.4
+  kin_score: 31.4
   mcp: *id015
   name: FuelCloud
   slug: fuelcloud
@@ -463,7 +463,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.0
+  kin_score: 5.0
   mcp: *id019
   name: Intevacon
   slug: intevacon
@@ -474,7 +474,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.7
+  kin_score: 10.2
   mcp: *id021
   name: WEX
   slug: wex

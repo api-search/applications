@@ -54,10 +54,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id002
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -100,10 +100,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.9
+    agent_readiness: 49.7
     band: strong
     in_catalog: true
-    kin_score: 65.9
+    kin_score: 65.7
     mcp: &id004
       status: none
     slug: singular
@@ -128,10 +128,10 @@ noindex: false
 permalink: /applications/ai-assistant-chat/perplexity/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id002
   name: Firebase (Crashlytics)
   slug: google-firebase
@@ -139,10 +139,10 @@ providers:
   tags: *id003
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 48.9
+  agent_readiness: 49.7
   band: strong
   in_catalog: true
-  kin_score: 65.9
+  kin_score: 65.7
   mcp: *id004
   name: Singular
   slug: singular

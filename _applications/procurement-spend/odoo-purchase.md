@@ -38,7 +38,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.4
+    kin_score: 16.6
     mcp: &id001
       status: unchecked
     slug: peppol
@@ -66,7 +66,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.4
+  kin_score: 16.6
   mcp: *id001
   name: Peppol network (OpenPeppol)
   slug: peppol

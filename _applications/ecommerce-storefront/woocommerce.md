@@ -54,7 +54,7 @@ integrations:
     agent_readiness: 12.8
     band: minimal
     in_catalog: true
-    kin_score: 9.2
+    kin_score: 9.4
     mcp: &id001
       status: none
     slug: afterpay
@@ -80,11 +80,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id003
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -112,7 +112,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -144,18 +144,18 @@ providers:
   agent_readiness: 12.8
   band: minimal
   in_catalog: true
-  kin_score: 9.2
+  kin_score: 9.4
   mcp: *id001
   name: Afterpay
   slug: afterpay
   status: profiled
   tags: *id002
   url: /providers/afterpay/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id003
   name: PayPal
   slug: paypal
@@ -163,7 +163,7 @@ providers:
   tags: *id004
   url: /providers/paypal/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

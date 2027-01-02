@@ -105,11 +105,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -137,10 +137,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -167,10 +167,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 52.7
     band: exemplar
     in_catalog: true
-    kin_score: 76.3
+    kin_score: 76.8
     mcp: &id005
       source: https://github.com/SmartBear/smartbear-mcp
       status: verified
@@ -198,10 +198,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id007
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -229,10 +229,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id009
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -260,10 +260,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id011
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -291,10 +291,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id013
       status: none
     slug: google-identity-platform
@@ -321,10 +321,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.4
+    agent_readiness: 26.2
     band: thin
     in_catalog: true
-    kin_score: 34.3
+    kin_score: 35.8
     mcp: &id015
       status: none
     slug: livekit
@@ -351,10 +351,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id017
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -382,10 +382,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id019
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -413,10 +413,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.9
+    agent_readiness: 63.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.1
     mcp: &id021
       source: https://github.com/xdevplatform/xmcp
       status: verified
@@ -441,11 +441,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/messaging-chat/rocket-chat/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -453,10 +453,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple (APNs, Sign in with Apple)
   slug: apple
@@ -464,10 +464,10 @@ providers:
   tags: *id004
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 52.7
   band: exemplar
   in_catalog: true
-  kin_score: 76.3
+  kin_score: 76.8
   mcp: *id005
   name: Bugsnag
   slug: bugsnag
@@ -475,10 +475,10 @@ providers:
   tags: *id006
   url: /providers/bugsnag/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id007
   name: Firebase (Crashlytics, Analytics)
   slug: google-firebase
@@ -486,10 +486,10 @@ providers:
   tags: *id008
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id009
   name: GitHub
   slug: github
@@ -497,10 +497,10 @@ providers:
   tags: *id010
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id011
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -508,10 +508,10 @@ providers:
   tags: *id012
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id013
   name: Google sign-in
   slug: google-identity-platform
@@ -519,10 +519,10 @@ providers:
   tags: *id014
   url: /providers/google-identity-platform/
 - agent_band: agent-aware
-  agent_readiness: 24.4
+  agent_readiness: 26.2
   band: thin
   in_catalog: true
-  kin_score: 34.3
+  kin_score: 35.8
   mcp: *id015
   name: LiveKit
   slug: livekit
@@ -530,10 +530,10 @@ providers:
   tags: *id016
   url: /providers/livekit/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id017
   name: Slack
   slug: slack
@@ -541,10 +541,10 @@ providers:
   tags: *id018
   url: /providers/slack/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id019
   name: Twilio
   slug: twilio
@@ -552,10 +552,10 @@ providers:
   tags: *id020
   url: /providers/twilio/
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   mcp: *id021
   name: X (Twitter)
   slug: x

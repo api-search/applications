@@ -83,7 +83,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.0
+    kin_score: 3.3
     mcp: &id001
       status: none
     slug: fossgis
@@ -110,10 +110,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id003
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -141,10 +141,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.3
-    band: strong
+    agent_readiness: 45.1
+    band: exemplar
     in_catalog: true
-    kin_score: 62.4
+    kin_score: 72.9
     mcp: &id005
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -172,10 +172,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 44.6
     mcp: &id007
       status: none
     slug: nominatim
@@ -201,11 +201,11 @@ integrations:
     via_parent: Maps & Tiles
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.3
+    agent_band: agent-ready
+    agent_readiness: 32.3
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 53.8
     mcp: &id009
       status: none
     slug: openstreetmap
@@ -231,17 +231,21 @@ integrations:
     via_parent: Geocoding
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: agent-aware
+    agent_readiness: 6.3
+    band: emerging
+    in_catalog: true
+    kin_score: 16.5
     mcp: &id011
       status: unchecked
     slug: komoot
-    status: queued for profiling
-    tags: &id012 []
-    url: null
+    status: profiled
+    tags: &id012
+    - Company
+    - Mapping
+    - Navigation
+    - Outdoor
+    url: /providers/komoot/
   layer: common
   name: Photon (komoot)
   provider: komoot
@@ -259,7 +263,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.0
+  kin_score: 3.3
   mcp: *id001
   name: FOSSGIS OSRM routing
   slug: fossgis
@@ -267,10 +271,10 @@ providers:
   tags: *id002
   url: /providers/fossgis/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id003
   name: Google Geocoding + Routes
   slug: google-maps
@@ -278,10 +282,10 @@ providers:
   tags: *id004
   url: /providers/google-maps/
 - agent_band: agent-ready
-  agent_readiness: 40.3
-  band: strong
+  agent_readiness: 45.1
+  band: exemplar
   in_catalog: true
-  kin_score: 62.4
+  kin_score: 72.9
   mcp: *id005
   name: Google Places API (New)
   slug: google-places
@@ -289,38 +293,38 @@ providers:
   tags: *id006
   url: /providers/google-places/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 44.6
   mcp: *id007
   name: Nominatim (OSM)
   slug: nominatim
   status: profiled
   tags: *id008
   url: /providers/nominatim/
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.3
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 53.8
   mcp: *id009
   name: OpenStreetMap tiles
   slug: openstreetmap
   status: profiled
   tags: *id010
   url: /providers/openstreetmap/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: agent-aware
+  agent_readiness: 6.3
+  band: emerging
+  in_catalog: true
+  kin_score: 16.5
   mcp: *id011
   name: Photon (komoot)
   slug: komoot
-  status: queued for profiling
+  status: profiled
   tags: *id012
-  url: null
+  url: /providers/komoot/
 siblings:
 - name: AdventureLog
   rows: 14

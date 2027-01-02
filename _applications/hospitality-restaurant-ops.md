@@ -1343,13 +1343,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.1
+      agent_readiness: 44.8
       apps:
       - 7shifts
       - MarketMan
       band: exemplar
       in_catalog: true
-      kin_score: 84.5
+      kin_score: 84.7
       mcp:
         status: none
       name: Lightspeed
@@ -1366,13 +1366,13 @@ stack:
       tier: declared
       url: /providers/lightspeed/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - 7shifts
       - MarketMan
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp: &id001
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -1390,13 +1390,36 @@ stack:
       tier: declared
       url: /providers/square/
     - agent_band: agent-ready
-      agent_readiness: 59.8
+      agent_readiness: 38.3
       apps:
       - 7shifts
       - MarketMan
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 70.4
+      kin_score: 65.1
+      mcp:
+        status: none
+      name: Toast
+      slug: toast
+      sources:
+      - https://www.7shifts.com/integrations/
+      - https://www.marketman.com/integrations
+      status: profiled
+      tags:
+      - Food Service
+      - Hospitality
+      - Point-of-Sale
+      - Restaurant
+      tier: declared
+      url: /providers/toast/
+    - agent_band: agent-ready
+      agent_readiness: 42.4
+      apps:
+      - 7shifts
+      - MarketMan
+      band: strong
+      in_catalog: true
+      kin_score: 64.4
       mcp:
         source: https://github.com/oracle/mcp
         status: verified
@@ -1414,36 +1437,13 @@ stack:
       tier: declared
       url: /providers/oracle/
     - agent_band: agent-ready
-      agent_readiness: 38.8
-      apps:
-      - 7shifts
-      - MarketMan
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.3
-      mcp:
-        status: none
-      name: Toast
-      slug: toast
-      sources:
-      - https://www.7shifts.com/integrations/
-      - https://www.marketman.com/integrations
-      status: profiled
-      tags:
-      - Food Service
-      - Hospitality
-      - Point-of-Sale
-      - Restaurant
-      tier: declared
-      url: /providers/toast/
-    - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.1
       apps:
       - 7shifts
       - MarketMan
       band: developing
       in_catalog: true
-      kin_score: 41.3
+      kin_score: 47.7
       mcp:
         status: none
       name: Clover
@@ -1460,13 +1460,13 @@ stack:
       tier: declared
       url: /providers/clover/
     - agent_band: agent-aware
-      agent_readiness: 23.9
+      agent_readiness: 24.3
       apps:
       - 7shifts
       - MarketMan
       band: thin
       in_catalog: true
-      kin_score: 26.8
+      kin_score: 30.5
       mcp:
         status: none
       name: Aloha (NCR Voyix)
@@ -1489,7 +1489,7 @@ stack:
       - MarketMan
       band: emerging
       in_catalog: true
-      kin_score: 19.6
+      kin_score: 20.1
       mcp:
         status: none
       name: Revel Systems
@@ -1512,7 +1512,7 @@ stack:
       - MarketMan
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 9.1
       mcp:
         status: none
       name: TouchBistro
@@ -1551,9 +1551,9 @@ stack:
       agent_readiness: 50.9
       apps:
       - MarketMan
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 69.6
+      kin_score: 66.0
       mcp:
         status: none
       name: Revolut POS
@@ -1568,56 +1568,13 @@ stack:
       - Payments
       tier: declared
       url: /providers/revolut/
-    - agent_band: agent-native
-      agent_readiness: 54.1
+    - agent_band: agent-ready
+      agent_readiness: 40.5
       apps:
       - MarketMan
       band: developing
       in_catalog: true
-      kin_score: 50.8
-      mcp:
-        status: none
-      name: Shift4
-      slug: shift4
-      sources:
-      - https://www.marketman.com/integrations
-      status: profiled
-      tags:
-      - Payment Gateway
-      - Payment Processing
-      - Payments
-      - United States
-      tier: declared
-      url: /providers/shift4/
-    - agent_band: agent-ready
-      agent_readiness: 53.2
-      apps:
-      - MarketMan
-      band: developing
-      in_catalog: true
-      kin_score: 44.0
-      mcp:
-        source: https://github.com/sumup/sumup-mcp
-        status: verified
-      name: SumUp
-      slug: sumup
-      sources:
-      - https://www.marketman.com/integrations
-      status: profiled
-      tags:
-      - Card Reader
-      - Checkout
-      - Payments
-      - Point-of-Sale
-      tier: declared
-      url: /providers/sumup/
-    - agent_band: agent-ready
-      agent_readiness: 37.1
-      apps:
-      - MarketMan
-      band: thin
-      in_catalog: true
-      kin_score: 32.6
+      kin_score: 49.5
       mcp:
         source: https://help.otter.ai/api/v2/help_center/en-us/articles/35287607569687.json
         status: verified
@@ -1633,13 +1590,77 @@ stack:
       - Restaurant
       tier: declared
       url: /providers/otter/
+    - agent_band: agent-native
+      agent_readiness: 53.6
+      apps:
+      - MarketMan
+      band: developing
+      in_catalog: true
+      kin_score: 48.4
+      mcp:
+        status: none
+      name: Shift4
+      slug: shift4
+      sources:
+      - https://www.marketman.com/integrations
+      status: profiled
+      tags:
+      - Payment Gateway
+      - Payment Processing
+      - Payments
+      - United States
+      tier: declared
+      url: /providers/shift4/
+    - agent_band: agent-ready
+      agent_readiness: 61.7
+      apps:
+      - MarketMan
+      band: developing
+      in_catalog: true
+      kin_score: 48.3
+      mcp:
+        source: https://github.com/sumup/sumup-mcp
+        status: verified
+      name: SumUp
+      slug: sumup
+      sources:
+      - https://www.marketman.com/integrations
+      status: profiled
+      tags:
+      - Card Reader
+      - Checkout
+      - Payments
+      - Point-of-Sale
+      tier: declared
+      url: /providers/sumup/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - 7shifts
+      band: emerging
+      in_catalog: true
+      kin_score: 26.3
+      mcp:
+        status: unchecked
+      name: GoTab
+      slug: gotab
+      sources:
+      - https://www.7shifts.com/integrations/
+      status: profiled
+      tags:
+      - Company
+      - Hospitality
+      - Point-of-Sale
+      - QR Ordering
+      tier: declared
+      url: /providers/gotab/
     - agent_band: agent-aware
       agent_readiness: 22.4
       apps:
       - MarketMan
       band: emerging
       in_catalog: true
-      kin_score: 18.2
+      kin_score: 19.1
       mcp:
         status: none
       name: Lavu
@@ -1660,7 +1681,7 @@ stack:
       - MarketMan
       band: emerging
       in_catalog: true
-      kin_score: 14.7
+      kin_score: 15.8
       mcp:
         status: unknown
       name: Tabit
@@ -1678,31 +1699,10 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
-      - 7shifts
-      band: emerging
-      in_catalog: true
-      kin_score: 12.7
-      mcp:
-        status: unknown
-      name: CAKE POS
-      slug: cake-pos
-      sources:
-      - https://www.7shifts.com/integrations/
-      status: profiled
-      tags:
-      - Company
-      - Point-of-Sale
-      - Restaurant
-      - Retail
-      tier: declared
-      url: /providers/cake-pos/
-    - agent_band: agent-aware
-      agent_readiness: 14.8
-      apps:
       - MarketMan
       band: emerging
       in_catalog: true
-      kin_score: 12.4
+      kin_score: 13.0
       mcp:
         status: unknown
       name: Squirrel Systems
@@ -1720,10 +1720,31 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
+      - 7shifts
+      band: emerging
+      in_catalog: true
+      kin_score: 12.9
+      mcp:
+        status: unknown
+      name: CAKE POS
+      slug: cake-pos
+      sources:
+      - https://www.7shifts.com/integrations/
+      status: profiled
+      tags:
+      - Company
+      - Point-of-Sale
+      - Restaurant
+      - Retail
+      tier: declared
+      url: /providers/cake-pos/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
       - MarketMan
       band: minimal
       in_catalog: true
-      kin_score: 9.8
+      kin_score: 10.1
       mcp:
         status: unknown
       name: Redcat
@@ -1735,7 +1756,7 @@ stack:
       - Hospitality
       - Loyalty
       - Ordering
-      - RestaurantTech
+      - Restaurant Tech
       tier: declared
       url: /providers/redcat/
     - agent_band: human-only
@@ -1744,7 +1765,7 @@ stack:
       - MarketMan
       band: minimal
       in_catalog: true
-      kin_score: 9.4
+      kin_score: 9.8
       mcp:
         status: unknown
       name: Silverware
@@ -1776,23 +1797,6 @@ stack:
       tags: []
       tier: declared
       url: null
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - 7shifts
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: GoTab
-      slug: gotab
-      sources:
-      - https://www.7shifts.com/integrations/
-      status: queued for profiling
-      tags: []
-      tier: declared
-      url: null
   - capability:
       attribution: Turbo EA
       id: BC-1340.20
@@ -1801,14 +1805,14 @@ stack:
       url: /capabilities/payment-processing-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - QloApps
       - TastyIgniter
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -1826,7 +1830,7 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - TastyIgniter
       band: exemplar
@@ -1848,12 +1852,12 @@ stack:
       tier: observed
       url: /providers/stripe/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - TastyIgniter
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp: *id001
       name: Square
       slug: square
@@ -1864,12 +1868,12 @@ stack:
       tier: observed
       url: /providers/square/
     - agent_band: agent-native
-      agent_readiness: 71.7
+      agent_readiness: 71.8
       apps:
       - TastyIgniter
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 68.7
       mcp:
         source: https://docs.mollie.com/docs/mcp-server
         status: verified
@@ -1886,12 +1890,12 @@ stack:
       tier: observed
       url: /providers/mollie/
     - agent_band: agent-aware
-      agent_readiness: 25.4
+      agent_readiness: 28.4
       apps:
       - TastyIgniter
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 45.8
       mcp:
         source: https://github.com/AuthorizeNet/authorize-net-mcp
         status: verified
@@ -1913,7 +1917,7 @@ stack:
       - QloApps
       band: thin
       in_catalog: true
-      kin_score: 26.4
+      kin_score: 26.8
       mcp:
         status: unknown
       name: Duitku
@@ -1937,13 +1941,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.9
+      agent_readiness: 44.6
       apps:
       - Cloudbeds
       - Mews
       band: exemplar
       in_catalog: true
-      kin_score: 66.6
+      kin_score: 67.4
       mcp:
         status: none
       name: Booking.com
@@ -1960,13 +1964,13 @@ stack:
       tier: declared
       url: /providers/booking-com/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 32.9
       apps:
       - Cloudbeds
       - Mews
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 51.7
       mcp:
         source: https://github.com/ExpediaGroup/expedia-travel-recommendations-mcp
         status: verified
@@ -1984,12 +1988,12 @@ stack:
       tier: declared
       url: /providers/expedia-group/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 34.6
       apps:
       - Cloudbeds
       band: developing
       in_catalog: true
-      kin_score: 44.1
+      kin_score: 53.3
       mcp:
         status: none
       name: Airbnb
@@ -2010,7 +2014,7 @@ stack:
       - Mews
       band: thin
       in_catalog: true
-      kin_score: 30.8
+      kin_score: 30.6
       mcp:
         status: none
       name: SiteMinder
@@ -2034,12 +2038,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 20.2
+      agent_readiness: 21.9
       apps:
       - MarketMan
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.0
+      kin_score: 50.4
       mcp:
         status: unknown
       name: Sysco
@@ -2060,7 +2064,7 @@ stack:
       - MarketMan
       band: emerging
       in_catalog: true
-      kin_score: 24.6
+      kin_score: 24.9
       mcp:
         status: none
       name: Gordon Food Service
@@ -2081,7 +2085,7 @@ stack:
       - MarketMan
       band: emerging
       in_catalog: true
-      kin_score: 12.1
+      kin_score: 13.1
       mcp:
         status: unknown
       name: US Foods
@@ -2102,7 +2106,7 @@ stack:
       - MarketMan
       band: minimal
       in_catalog: true
-      kin_score: 7.1
+      kin_score: 7.7
       mcp:
         status: unknown
       name: WebstaurantStore
@@ -2123,7 +2127,7 @@ stack:
       - MarketMan
       band: minimal
       in_catalog: true
-      kin_score: 5.7
+      kin_score: 6.0
       mcp:
         status: unknown
       name: Shamrock Foods
@@ -2164,12 +2168,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - MarketMan
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2186,12 +2190,12 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - MarketMan
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2213,7 +2217,7 @@ stack:
       - Mews
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.3
       mcp:
         status: none
       name: Abacus (Swiss ERP)
@@ -2234,7 +2238,7 @@ stack:
       - MarketMan
       band: minimal
       in_catalog: true
-      kin_score: 1.9
+      kin_score: 0.8
       mcp:
         status: unknown
       name: Paperchase
@@ -2255,12 +2259,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - apaleo
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 23.4
       mcp:
         status: none
       name: happyhotel
@@ -2281,7 +2285,7 @@ stack:
       - Mews
       band: emerging
       in_catalog: true
-      kin_score: 19.3
+      kin_score: 19.5
       mcp:
         source: https://beonx.com
         status: documented
@@ -2341,12 +2345,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 26.8
+      agent_readiness: 27.8
       apps:
       - MarketMan
       band: thin
       in_catalog: true
-      kin_score: 30.0
+      kin_score: 30.2
       mcp:
         status: none
       name: Tenzo
@@ -2367,7 +2371,7 @@ stack:
       - MarketMan
       band: minimal
       in_catalog: true
-      kin_score: 7.5
+      kin_score: 7.8
       mcp:
         status: unknown
       name: Wenodo
@@ -2396,7 +2400,7 @@ stack:
       - apaleo
       band: developing
       in_catalog: true
-      kin_score: 43.3
+      kin_score: 42.4
       mcp:
         status: unknown
       name: LIKE MAGIC
@@ -2417,7 +2421,7 @@ stack:
       - Mews
       band: emerging
       in_catalog: true
-      kin_score: 22.0
+      kin_score: 21.8
       mcp:
         status: unknown
       name: Chekin
@@ -2441,12 +2445,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.8
+      agent_readiness: 50.0
       apps:
       - apaleo
       band: developing
       in_catalog: true
-      kin_score: 49.1
+      kin_score: 51.4
       mcp:
         status: none
       name: Customer Alliance
@@ -2461,13 +2465,13 @@ stack:
       - Software-as-a-Service
       tier: declared
       url: /providers/customer-alliance/
-    - agent_band: agent-aware
-      agent_readiness: 23.9
+    - agent_band: agent-ready
+      agent_readiness: 29.8
       apps:
       - Mews
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.7
+      kin_score: 41.5
       mcp:
         status: none
       name: Tripadvisor
@@ -2496,7 +2500,7 @@ stack:
       - Mews
       band: emerging
       in_catalog: true
-      kin_score: 13.6
+      kin_score: 12.1
       mcp:
         status: none
       name: Alliants
@@ -2506,7 +2510,7 @@ stack:
       status: profiled
       tags:
       - Company
-      - DigitalKeys
+      - Digital Keys
       - Hospitality
       - Software-as-a-Service
       tier: declared
@@ -2517,7 +2521,7 @@ stack:
       - apaleo
       band: minimal
       in_catalog: true
-      kin_score: 10.1
+      kin_score: 10.2
       mcp:
         status: unknown
       name: umnify
@@ -2546,7 +2550,7 @@ stack:
       - MarketMan
       band: emerging
       in_catalog: true
-      kin_score: 19.8
+      kin_score: 20.3
       mcp:
         status: none
       name: Zenchef
@@ -2567,7 +2571,7 @@ stack:
       - Mews
       band: minimal
       in_catalog: true
-      kin_score: 5.9
+      kin_score: 6.2
       mcp:
         status: unknown
       name: Spalopia
@@ -2591,12 +2595,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - QloApps
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2613,12 +2617,12 @@ stack:
       tier: observed
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 31.0
+      agent_readiness: 45.5
       apps:
       - Mews
       band: developing
       in_catalog: true
-      kin_score: 42.2
+      kin_score: 44.0
       mcp:
         status: none
       name: Amadeus iHotelier
@@ -2642,12 +2646,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 17.6
+      agent_readiness: 16.7
       apps:
       - MarketMan
       band: developing
       in_catalog: true
-      kin_score: 42.5
+      kin_score: 41.3
       mcp:
         status: none
       name: Push Operations
@@ -2673,12 +2677,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - TastyIgniter
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -2695,12 +2699,12 @@ stack:
       tier: observed
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - TastyIgniter
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -2716,12 +2720,12 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - TastyIgniter
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Sign in with Apple
@@ -2736,13 +2740,13 @@ stack:
       - macOS
       tier: observed
       url: /providers/apple/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - TastyIgniter
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -2765,13 +2769,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.3
+    - agent_band: agent-ready
+      agent_readiness: 29.7
       apps:
       - TastyIgniter
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.8
+      kin_score: 71.6
       mcp:
         status: none
       name: Ably
@@ -2786,13 +2790,13 @@ stack:
       - WebSocket
       tier: observed
       url: /providers/ably/
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - TastyIgniter
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -2809,19 +2813,19 @@ stack:
       url: /providers/pusher/
   layer: common
 summary:
-  coverage_pct: 92.1
+  coverage_pct: 93.7
   declared_only: 50
   distinct_providers: 63
-  in_catalog: 58
+  in_catalog: 59
   mcp:
     documented: 1
     none: 27
     unchecked: 6
     verified: 13
   mcp_verified: 13
-  mean_kin_score: 36.3
+  mean_kin_score: 38.7
   observed: 13
-  queued: 5
+  queued: 4
   reference_apps: 7
 title: 'Hotel & Restaurant Operations: application blueprint'
 ---

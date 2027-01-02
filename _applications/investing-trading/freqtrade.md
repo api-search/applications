@@ -83,10 +83,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.9
-    band: thin
+    agent_readiness: 32.4
+    band: developing
     in_catalog: true
-    kin_score: 38.9
+    kin_score: 41.6
     mcp: &id001
       status: none
     slug: binance
@@ -116,7 +116,7 @@ integrations:
     agent_readiness: 17.5
     band: emerging
     in_catalog: true
-    kin_score: 20.8
+    kin_score: 21.7
     mcp: &id003
       status: none
     slug: bingx
@@ -146,7 +146,7 @@ integrations:
     agent_readiness: 15.1
     band: emerging
     in_catalog: true
-    kin_score: 24.3
+    kin_score: 25.5
     mcp: &id005
       source: https://github.com/Bitget-AI/agent-mcp
       status: verified
@@ -173,11 +173,11 @@ integrations:
     via_parent: Retail Investing
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.7
+    agent_band: agent-ready
+    agent_readiness: 37.0
     band: developing
     in_catalog: true
-    kin_score: 46.0
+    kin_score: 48.9
     mcp: &id007
       source: https://github.com/bitpanda-labs/bitpanda-mcp
       status: verified
@@ -208,7 +208,7 @@ integrations:
     agent_readiness: 33.6
     band: thin
     in_catalog: true
-    kin_score: 33.6
+    kin_score: 34.5
     mcp: &id009
       status: none
     slug: bitvavo
@@ -235,10 +235,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.7
+    agent_readiness: 15.6
     band: emerging
     in_catalog: true
-    kin_score: 15.0
+    kin_score: 25.2
     mcp: &id011
       source: https://github.com/bybit-exchange/trading-mcp
       status: verified
@@ -248,6 +248,7 @@ integrations:
     - Cryptocurrency
     - Public APIs
     - Real-Time
+    - Trading
     url: /providers/bybit/
   layer: domain
   name: Bybit
@@ -268,7 +269,7 @@ integrations:
     agent_readiness: 4.9
     band: emerging
     in_catalog: true
-    kin_score: 24.2
+    kin_score: 24.3
     mcp: &id013
       source: https://github.com/coinexcom/coinex_mcp_server
       status: verified
@@ -296,10 +297,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.4
-    band: developing
+    agent_readiness: 72.9
+    band: strong
     in_catalog: true
-    kin_score: 52.4
+    kin_score: 64.2
     mcp: &id015
       source: https://docs.coingecko.com/reference/mcp-server
       status: verified
@@ -327,10 +328,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 45.3
+    agent_readiness: 45.6
     band: strong
     in_catalog: true
-    kin_score: 66.0
+    kin_score: 66.3
     mcp: &id017
       source: https://mcp.crypto.com/docs
       status: verified
@@ -358,10 +359,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.6
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 52.7
     mcp: &id019
       status: none
     slug: discord
@@ -389,9 +390,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 13.3
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 25.1
+    kin_score: 27.0
     mcp: &id021
       source: https://github.com/gate/gate-mcp
       status: verified
@@ -419,10 +420,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.0
+    agent_readiness: 33.3
     band: developing
     in_catalog: true
-    kin_score: 40.5
+    kin_score: 43.1
     mcp: &id023
       status: none
     slug: hitbtc
@@ -452,7 +453,7 @@ integrations:
     agent_readiness: 21.5
     band: developing
     in_catalog: true
-    kin_score: 44.5
+    kin_score: 44.3
     mcp: &id025
       status: none
     slug: htx
@@ -479,10 +480,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 16.1
+    agent_readiness: 18.9
     band: thin
     in_catalog: true
-    kin_score: 30.8
+    kin_score: 37.0
     mcp: &id027
       status: none
     slug: hyperliquid
@@ -535,10 +536,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.5
-    band: strong
+    agent_readiness: 54.3
+    band: exemplar
     in_catalog: true
-    kin_score: 63.1
+    kin_score: 68.8
     mcp: &id031
       source: https://github.com/krakenfx/kraken-cli
       status: verified
@@ -569,7 +570,7 @@ integrations:
     agent_readiness: 13.7
     band: emerging
     in_catalog: true
-    kin_score: 14.6
+    kin_score: 14.4
     mcp: &id033
       status: none
     slug: kucoin
@@ -595,10 +596,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.5
-    band: thin
+    agent_readiness: 22.8
+    band: developing
     in_catalog: true
-    kin_score: 32.5
+    kin_score: 39.8
     mcp: &id035
       status: none
     slug: lbank
@@ -625,10 +626,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 26.3
+    agent_readiness: 27.1
     band: developing
     in_catalog: true
-    kin_score: 49.7
+    kin_score: 49.8
     mcp: &id037
       source: https://github.com/luno/luno-mcp
       status: verified
@@ -655,11 +656,11 @@ integrations:
     via_parent: Retail Investing
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 15.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.0
+    band: developing
     in_catalog: true
-    kin_score: 28.9
+    kin_score: 39.8
     mcp: &id039
       source: https://github.com/okx/agent-trade-kit
       status: verified
@@ -687,10 +688,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id041
       status: none
     slug: telegram
@@ -715,10 +716,10 @@ noindex: false
 permalink: /applications/investing-trading/freqtrade/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 29.9
-  band: thin
+  agent_readiness: 32.4
+  band: developing
   in_catalog: true
-  kin_score: 38.9
+  kin_score: 41.6
   mcp: *id001
   name: Binance
   slug: binance
@@ -729,7 +730,7 @@ providers:
   agent_readiness: 17.5
   band: emerging
   in_catalog: true
-  kin_score: 20.8
+  kin_score: 21.7
   mcp: *id003
   name: BingX
   slug: bingx
@@ -740,18 +741,18 @@ providers:
   agent_readiness: 15.1
   band: emerging
   in_catalog: true
-  kin_score: 24.3
+  kin_score: 25.5
   mcp: *id005
   name: Bitget
   slug: bitget
   status: profiled
   tags: *id006
   url: /providers/bitget/
-- agent_band: agent-aware
-  agent_readiness: 27.7
+- agent_band: agent-ready
+  agent_readiness: 37.0
   band: developing
   in_catalog: true
-  kin_score: 46.0
+  kin_score: 48.9
   mcp: *id007
   name: Bitpanda
   slug: bitpanda
@@ -762,7 +763,7 @@ providers:
   agent_readiness: 33.6
   band: thin
   in_catalog: true
-  kin_score: 33.6
+  kin_score: 34.5
   mcp: *id009
   name: Bitvavo
   slug: bitvavo
@@ -770,10 +771,10 @@ providers:
   tags: *id010
   url: /providers/bitvavo/
 - agent_band: agent-aware
-  agent_readiness: 13.7
+  agent_readiness: 15.6
   band: emerging
   in_catalog: true
-  kin_score: 15.0
+  kin_score: 25.2
   mcp: *id011
   name: Bybit
   slug: bybit
@@ -784,7 +785,7 @@ providers:
   agent_readiness: 4.9
   band: emerging
   in_catalog: true
-  kin_score: 24.2
+  kin_score: 24.3
   mcp: *id013
   name: CoinEx
   slug: coinex
@@ -792,10 +793,10 @@ providers:
   tags: *id014
   url: /providers/coinex/
 - agent_band: agent-ready
-  agent_readiness: 47.4
-  band: developing
+  agent_readiness: 72.9
+  band: strong
   in_catalog: true
-  kin_score: 52.4
+  kin_score: 64.2
   mcp: *id015
   name: CoinGecko
   slug: coingecko
@@ -803,10 +804,10 @@ providers:
   tags: *id016
   url: /providers/coingecko/
 - agent_band: agent-native
-  agent_readiness: 45.3
+  agent_readiness: 45.6
   band: strong
   in_catalog: true
-  kin_score: 66.0
+  kin_score: 66.3
   mcp: *id017
   name: Crypto.com
   slug: crypto-com
@@ -814,10 +815,10 @@ providers:
   tags: *id018
   url: /providers/crypto-com/
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.6
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 52.7
   mcp: *id019
   name: Discord
   slug: discord
@@ -826,9 +827,9 @@ providers:
   url: /providers/discord/
 - agent_band: agent-aware
   agent_readiness: 13.3
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 25.1
+  kin_score: 27.0
   mcp: *id021
   name: Gate.io
   slug: gate-io
@@ -836,10 +837,10 @@ providers:
   tags: *id022
   url: /providers/gate-io/
 - agent_band: agent-ready
-  agent_readiness: 31.0
+  agent_readiness: 33.3
   band: developing
   in_catalog: true
-  kin_score: 40.5
+  kin_score: 43.1
   mcp: *id023
   name: HitBTC
   slug: hitbtc
@@ -850,7 +851,7 @@ providers:
   agent_readiness: 21.5
   band: developing
   in_catalog: true
-  kin_score: 44.5
+  kin_score: 44.3
   mcp: *id025
   name: HTX
   slug: htx
@@ -858,10 +859,10 @@ providers:
   tags: *id026
   url: /providers/htx/
 - agent_band: agent-aware
-  agent_readiness: 16.1
+  agent_readiness: 18.9
   band: thin
   in_catalog: true
-  kin_score: 30.8
+  kin_score: 37.0
   mcp: *id027
   name: Hyperliquid
   slug: hyperliquid
@@ -880,10 +881,10 @@ providers:
   tags: *id030
   url: null
 - agent_band: agent-ready
-  agent_readiness: 37.5
-  band: strong
+  agent_readiness: 54.3
+  band: exemplar
   in_catalog: true
-  kin_score: 63.1
+  kin_score: 68.8
   mcp: *id031
   name: Kraken
   slug: kraken
@@ -894,7 +895,7 @@ providers:
   agent_readiness: 13.7
   band: emerging
   in_catalog: true
-  kin_score: 14.6
+  kin_score: 14.4
   mcp: *id033
   name: KuCoin
   slug: kucoin
@@ -902,10 +903,10 @@ providers:
   tags: *id034
   url: /providers/kucoin/
 - agent_band: agent-aware
-  agent_readiness: 22.5
-  band: thin
+  agent_readiness: 22.8
+  band: developing
   in_catalog: true
-  kin_score: 32.5
+  kin_score: 39.8
   mcp: *id035
   name: LBank
   slug: lbank
@@ -913,21 +914,21 @@ providers:
   tags: *id036
   url: /providers/lbank/
 - agent_band: agent-aware
-  agent_readiness: 26.3
+  agent_readiness: 27.1
   band: developing
   in_catalog: true
-  kin_score: 49.7
+  kin_score: 49.8
   mcp: *id037
   name: Luno
   slug: luno
   status: profiled
   tags: *id038
   url: /providers/luno/
-- agent_band: agent-aware
-  agent_readiness: 15.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.0
+  band: developing
   in_catalog: true
-  kin_score: 28.9
+  kin_score: 39.8
   mcp: *id039
   name: OKX
   slug: okx
@@ -935,10 +936,10 @@ providers:
   tags: *id040
   url: /providers/okx/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id041
   name: Telegram
   slug: telegram

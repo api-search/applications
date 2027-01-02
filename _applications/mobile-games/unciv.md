@@ -57,10 +57,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.6
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 52.7
     mcp: &id001
       status: none
     slug: discord
@@ -87,10 +87,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
-    band: developing
+    agent_readiness: 67.7
+    band: exemplar
     in_catalog: true
-    kin_score: 45.9
+    kin_score: 71.1
     mcp: &id003
       source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
       status: verified
@@ -118,10 +118,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id005
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -147,10 +147,10 @@ noindex: false
 permalink: /applications/mobile-games/unciv/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.6
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 52.7
   mcp: *id001
   name: Discord Rich Presence (java-discord-rpc)
   slug: discord
@@ -158,10 +158,10 @@ providers:
   tags: *id002
   url: /providers/discord/
 - agent_band: agent-ready
-  agent_readiness: 44.8
-  band: developing
+  agent_readiness: 67.7
+  band: exemplar
   in_catalog: true
-  kin_score: 45.9
+  kin_score: 71.1
   mcp: *id003
   name: Dropbox (multiplayer turn files)
   slug: dropbox
@@ -169,10 +169,10 @@ providers:
   tags: *id004
   url: /providers/dropbox/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id005
   name: GitHub (mod discovery + download)
   slug: github

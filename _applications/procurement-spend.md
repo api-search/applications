@@ -2071,7 +2071,7 @@ stack:
       - Tradogram
       band: developing
       in_catalog: true
-      kin_score: 39.8
+      kin_score: 40.8
       mcp:
         source: https://docs.business.amazon.com/
         status: documented
@@ -2090,14 +2090,14 @@ stack:
       tier: declared
       url: /providers/amazon-business/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 18.6
       apps:
       - Precoro
       - Procurify
       - Tradogram
       band: thin
       in_catalog: true
-      kin_score: 30.6
+      kin_score: 32.6
       mcp:
         status: none
       name: Staples Advantage
@@ -2122,7 +2122,7 @@ stack:
       - Tradogram
       band: minimal
       in_catalog: true
-      kin_score: 7.3
+      kin_score: 7.7
       mcp:
         status: unknown
       name: Grainger
@@ -2140,13 +2140,13 @@ stack:
       tier: declared
       url: /providers/ww-grainger/
     - agent_band: agent-aware
-      agent_readiness: 20.2
+      agent_readiness: 25.1
       apps:
       - Precoro
       - Procurify
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.0
+      kin_score: 29.4
       mcp:
         status: none
       name: Home Depot
@@ -2156,17 +2156,20 @@ stack:
       - https://www.procurify.com/integrations/
       status: profiled
       tags:
+      - DIY
       - Fortune 100
+      - Home Improvement
+      - Retail
       tier: declared
       url: /providers/home-depot/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Procurify
       - Tradogram
       band: minimal
       in_catalog: true
-      kin_score: 7.0
+      kin_score: 7.4
       mcp:
         status: unchecked
       name: Uline
@@ -2182,13 +2185,13 @@ stack:
       - Shipping
       tier: declared
       url: /providers/uline/
-    - agent_band: agent-aware
-      agent_readiness: 27.5
+    - agent_band: agent-ready
+      agent_readiness: 31.7
       apps:
       - Tradogram
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.9
+      kin_score: 54.9
       mcp:
         status: none
       name: DigiKey
@@ -2204,12 +2207,12 @@ stack:
       tier: declared
       url: /providers/digi-key/
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 29.5
       apps:
       - Tradogram
       band: developing
       in_catalog: true
-      kin_score: 50.1
+      kin_score: 51.2
       mcp:
         status: none
       name: Best Buy Business
@@ -2230,7 +2233,7 @@ stack:
       - Tradogram
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 29.6
       mcp:
         status: none
       name: Newegg Business
@@ -2246,12 +2249,12 @@ stack:
       tier: declared
       url: /providers/newegg/
     - agent_band: agent-aware
-      agent_readiness: 20.3
+      agent_readiness: 28.2
       apps:
       - Tradogram
       band: thin
       in_catalog: true
-      kin_score: 26.4
+      kin_score: 28.2
       mcp:
         status: unknown
       name: Thermo Fisher / Fisher Scientific
@@ -2266,34 +2269,13 @@ stack:
       - Scientific Instruments
       tier: declared
       url: /providers/thermo-fisher-scientific/
-    - agent_band: human-only
-      agent_readiness: 3.0
-      apps:
-      - Tradogram
-      band: emerging
-      in_catalog: true
-      kin_score: 16.4
-      mcp:
-        status: unchecked
-      name: McMaster-Carr
-      slug: mcmaster-carr
-      sources:
-      - https://www.tradogram.com/integrations
-      status: profiled
-      tags:
-      - Catalog
-      - Company
-      - Industrial
-      - Supplies
-      tier: declared
-      url: /providers/mcmaster-carr/
     - agent_band: agent-aware
-      agent_readiness: 8.5
+      agent_readiness: 12.0
       apps:
       - Procurify
       band: emerging
       in_catalog: true
-      kin_score: 14.9
+      kin_score: 15.2
       mcp:
         status: none
       name: ZAGENO
@@ -2309,12 +2291,33 @@ stack:
       tier: declared
       url: /providers/zageno/
     - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Tradogram
+      band: emerging
+      in_catalog: true
+      kin_score: 13.8
+      mcp:
+        status: unchecked
+      name: McMaster-Carr
+      slug: mcmaster-carr
+      sources:
+      - https://www.tradogram.com/integrations
+      status: profiled
+      tags:
+      - Catalog
+      - Company
+      - Industrial
+      - Supplies
+      tier: declared
+      url: /providers/mcmaster-carr/
+    - agent_band: human-only
       agent_readiness: 0.6
       apps:
       - Tradogram
       band: minimal
       in_catalog: true
-      kin_score: 9.7
+      kin_score: 10.3
       mcp:
         status: unknown
       name: CDW
@@ -2335,7 +2338,7 @@ stack:
       - Tradogram
       band: minimal
       in_catalog: true
-      kin_score: 8.2
+      kin_score: 8.8
       mcp:
         status: unchecked
       name: Quill
@@ -2356,7 +2359,7 @@ stack:
       - Tradogram
       band: minimal
       in_catalog: true
-      kin_score: 2.1
+      kin_score: 6.1
       mcp:
         status: none
       name: Office Depot
@@ -2377,7 +2380,7 @@ stack:
       - Tradogram
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         status: unchecked
       name: B&H
@@ -2441,7 +2444,7 @@ stack:
       - Vendr
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 11.8
       mcp:
         status: none
       name: NetSuite
@@ -2459,7 +2462,7 @@ stack:
       tier: declared
       url: /providers/netsuite/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Precoro
       - Procurify
@@ -2467,7 +2470,7 @@ stack:
       - Vendr
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2493,7 +2496,7 @@ stack:
       - Vendr
       band: thin
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 27.6
       mcp:
         status: none
       name: Sage Intacct
@@ -2511,13 +2514,13 @@ stack:
       tier: declared
       url: /providers/sage-intacct/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Precoro
       - Tradogram
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2535,13 +2538,13 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 43.9
       apps:
       - Procurify
       - Tradogram
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 75.4
       mcp:
         status: none
       name: Microsoft Dynamics 365 Business Central
@@ -2558,13 +2561,13 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365-business-central/
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 33.4
       apps:
       - Spendflo
       - Tradogram
       band: developing
       in_catalog: true
-      kin_score: 41.7
+      kin_score: 50.3
       mcp:
         status: none
       name: Sage 50 / Sage 300
@@ -2581,34 +2584,12 @@ stack:
       tier: declared
       url: /providers/sage/
     - agent_band: agent-ready
-      agent_readiness: 59.8
+      agent_readiness: 37.9
       apps:
       - Tradogram
       band: exemplar
       in_catalog: true
-      kin_score: 70.4
-      mcp:
-        source: https://github.com/oracle/mcp
-        status: verified
-      name: Oracle
-      slug: oracle
-      sources:
-      - https://www.tradogram.com/integrations
-      status: profiled
-      tags:
-      - Cloud
-      - Database
-      - Enterprise
-      - Oracle
-      tier: declared
-      url: /providers/oracle/
-    - agent_band: agent-ready
-      agent_readiness: 37.6
-      apps:
-      - Tradogram
-      band: exemplar
-      in_catalog: true
-      kin_score: 67.7
+      kin_score: 68.1
       mcp:
         source: https://github.com/microsoft/Dataverse-MCP
         status: verified
@@ -2625,12 +2606,34 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365/
     - agent_band: agent-ready
-      agent_readiness: 58.7
+      agent_readiness: 42.4
       apps:
       - Tradogram
       band: strong
       in_catalog: true
-      kin_score: 58.3
+      kin_score: 64.4
+      mcp:
+        source: https://github.com/oracle/mcp
+        status: verified
+      name: Oracle
+      slug: oracle
+      sources:
+      - https://www.tradogram.com/integrations
+      status: profiled
+      tags:
+      - Cloud
+      - Database
+      - Enterprise
+      - Oracle
+      tier: declared
+      url: /providers/oracle/
+    - agent_band: agent-ready
+      agent_readiness: 52.0
+      apps:
+      - Tradogram
+      band: strong
+      in_catalog: true
+      kin_score: 59.6
       mcp:
         source: https://github.com/SAP/mdk-mcp-server
         status: verified
@@ -2647,12 +2650,12 @@ stack:
       tier: declared
       url: /providers/sap/
     - agent_band: agent-ready
-      agent_readiness: 31.6
+      agent_readiness: 36.3
       apps:
       - Tradogram
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 55.3
+      kin_score: 52.1
       mcp:
         status: none
       name: Blackbaud
@@ -2668,12 +2671,12 @@ stack:
       tier: declared
       url: /providers/blackbaud/
     - agent_band: agent-aware
-      agent_readiness: 15.1
+      agent_readiness: 28.4
       apps:
       - Tradogram
       band: emerging
       in_catalog: true
-      kin_score: 22.5
+      kin_score: 22.6
       mcp:
         status: none
       name: MYOB
@@ -2697,12 +2700,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Spendflo
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2719,12 +2722,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Spendflo
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2740,13 +2743,35 @@ stack:
       - Fortune 500
       tier: declared
       url: /providers/salesforce/
-    - agent_band: agent-native
-      agent_readiness: 70.0
+    - agent_band: agent-ready
+      agent_readiness: 56.7
       apps:
       - Spendflo
       band: exemplar
       in_catalog: true
-      kin_score: 87.3
+      kin_score: 85.2
+      mcp:
+        source: https://github.com/atlassian/atlassian-mcp-server
+        status: verified
+      name: Confluence
+      slug: confluence
+      sources:
+      - https://www.spendflo.com/integrations
+      status: profiled
+      tags:
+      - Collaboration
+      - Content Management
+      - Documentation
+      - Knowledge Base
+      tier: declared
+      url: /providers/confluence/
+    - agent_band: agent-native
+      agent_readiness: 72.2
+      apps:
+      - Spendflo
+      band: exemplar
+      in_catalog: true
+      kin_score: 84.6
       mcp:
         source: https://www.canva.dev/docs/mcp/
         status: verified
@@ -2763,34 +2788,12 @@ stack:
       tier: declared
       url: /providers/canva/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 53.7
       apps:
       - Spendflo
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
-      mcp:
-        source: https://github.com/github/github-mcp-server
-        status: verified
-      name: GitHub
-      slug: github
-      sources:
-      - https://www.spendflo.com/integrations
-      status: profiled
-      tags:
-      - Code
-      - Developer Tools
-      - Pipelines
-      - Platform
-      tier: declared
-      url: /providers/github/
-    - agent_band: agent-ready
-      agent_readiness: 48.6
-      apps:
-      - Spendflo
-      band: exemplar
-      in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -2807,34 +2810,56 @@ stack:
       tier: declared
       url: /providers/datadog/
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 62.0
       apps:
       - Spendflo
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 80.1
       mcp:
-        source: https://github.com/atlassian/atlassian-mcp-server
+        source: https://github.com/github/github-mcp-server
         status: verified
-      name: Confluence
-      slug: confluence
+      name: GitHub
+      slug: github
       sources:
       - https://www.spendflo.com/integrations
       status: profiled
       tags:
-      - Collaboration
-      - Content Management
-      - Documentation
-      - Knowledge Base
+      - Code
+      - Developer Tools
+      - Pipelines
+      - Platform
       tier: declared
-      url: /providers/confluence/
+      url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 59.2
+      agent_readiness: 55.6
       apps:
       - Spendflo
       band: exemplar
       in_catalog: true
-      kin_score: 75.1
+      kin_score: 78.7
+      mcp: &id001
+        source: https://developer.box.com/guides/box-mcp/
+        status: verified
+      name: Box
+      slug: box
+      sources:
+      - https://www.spendflo.com/integrations
+      status: profiled
+      tags: &id002
+      - Cloud Storage
+      - Collaboration
+      - Content Management
+      - Documents
+      tier: declared
+      url: /providers/box/
+    - agent_band: agent-ready
+      agent_readiness: 61.3
+      apps:
+      - Spendflo
+      band: exemplar
+      in_catalog: true
+      kin_score: 76.7
       mcp:
         source: https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server
         status: verified
@@ -2851,12 +2876,12 @@ stack:
       tier: declared
       url: /providers/figma/
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 30.3
       apps:
       - Spendflo
       band: exemplar
       in_catalog: true
-      kin_score: 74.8
+      kin_score: 76.0
       mcp:
         source: https://github.com/atlassian/trello-mcp-server
         status: verified
@@ -2873,34 +2898,12 @@ stack:
       tier: declared
       url: /providers/trello/
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 52.9
       apps:
       - Spendflo
       band: exemplar
       in_catalog: true
-      kin_score: 72.6
-      mcp:
-        source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
-        status: verified
-      name: ClickUp
-      slug: clickup
-      sources:
-      - https://www.spendflo.com/integrations
-      status: profiled
-      tags:
-      - Collaboration
-      - Productivity
-      - Project Management
-      - Work Management
-      tier: declared
-      url: /providers/clickup/
-    - agent_band: agent-ready
-      agent_readiness: 52.3
-      apps:
-      - Spendflo
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.2
+      kin_score: 75.9
       mcp:
         source: https://github.com/Airtable/airtable-mcp-cli
         status: verified
@@ -2917,12 +2920,34 @@ stack:
       tier: declared
       url: /providers/airtable/
     - agent_band: agent-ready
-      agent_readiness: 42.8
+      agent_readiness: 58.1
       apps:
       - Spendflo
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 72.5
+      mcp:
+        source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
+        status: verified
+      name: ClickUp
+      slug: clickup
+      sources:
+      - https://www.spendflo.com/integrations
+      status: profiled
+      tags:
+      - Collaboration
+      - Productivity
+      - Project Management
+      - Work Management
+      tier: declared
+      url: /providers/clickup/
+    - agent_band: agent-ready
+      agent_readiness: 45.7
+      apps:
+      - Spendflo
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.8
       mcp:
         source: https://github.com/browserstack/mcp-server
         status: verified
@@ -2939,78 +2964,12 @@ stack:
       tier: declared
       url: /providers/browserstack/
     - agent_band: agent-ready
-      agent_readiness: 56.6
+      agent_readiness: 57.6
       apps:
       - Spendflo
       band: strong
       in_catalog: true
-      kin_score: 63.0
-      mcp: &id003
-        source: https://developer.box.com/guides/box-mcp/
-        status: verified
-      name: Box
-      slug: box
-      sources:
-      - https://www.spendflo.com/integrations
-      status: profiled
-      tags: &id004
-      - Cloud Storage
-      - Collaboration
-      - Content Management
-      - Documents
-      tier: declared
-      url: /providers/box/
-    - agent_band: agent-ready
-      agent_readiness: 39.9
-      apps:
-      - Vendr
-      band: strong
-      in_catalog: true
-      kin_score: 58.8
-      mcp:
-        source: https://github.com/ChromeDevTools/chrome-devtools-mcp
-        status: verified
-      name: Google Chrome
-      slug: google-chrome
-      sources:
-      - https://www.vendr.com/integrations
-      status: profiled
-      tags:
-      - Browser
-      - Chrome Extensions
-      - Developer Tools
-      - Web Platform
-      tier: declared
-      url: /providers/google-chrome/
-    - agent_band: agent-ready
-      agent_readiness: 33.6
-      apps:
-      - Spendflo
-      band: strong
-      in_catalog: true
-      kin_score: 58.1
-      mcp:
-        source: https://docs.cloud.google.com/looker/docs/mcp
-        status: verified
-      name: Looker
-      slug: looker
-      sources:
-      - https://www.spendflo.com/integrations
-      status: profiled
-      tags:
-      - Analytics
-      - BI Platform
-      - Business Intelligence
-      - Data Analytics
-      tier: declared
-      url: /providers/looker/
-    - agent_band: agent-ready
-      agent_readiness: 56.8
-      apps:
-      - Spendflo
-      band: strong
-      in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -3027,34 +2986,56 @@ stack:
       tier: declared
       url: /providers/zoom/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 36.9
       apps:
       - Spendflo
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.1
+      kin_score: 61.0
       mcp:
-        source: https://github.com/PagerDuty/pagerduty-mcp-server
+        source: https://docs.cloud.google.com/looker/docs/mcp
         status: verified
-      name: PagerDuty
-      slug: pagerduty
+      name: Looker
+      slug: looker
       sources:
       - https://www.spendflo.com/integrations
       status: profiled
       tags:
-      - Alerting
-      - DevOps
-      - Incident Management
-      - On-Call Management
+      - Analytics
+      - BI Platform
+      - Business Intelligence
+      - Data Analytics
       tier: declared
-      url: /providers/pagerduty/
+      url: /providers/looker/
     - agent_band: agent-ready
-      agent_readiness: 55.0
+      agent_readiness: 43.6
+      apps:
+      - Vendr
+      band: strong
+      in_catalog: true
+      kin_score: 56.6
+      mcp:
+        source: https://github.com/ChromeDevTools/chrome-devtools-mcp
+        status: verified
+      name: Google Chrome
+      slug: google-chrome
+      sources:
+      - https://www.vendr.com/integrations
+      status: profiled
+      tags:
+      - Browser
+      - Chrome Extensions
+      - Developer Tools
+      - Web Platform
+      tier: declared
+      url: /providers/google-chrome/
+    - agent_band: agent-ready
+      agent_readiness: 54.4
       apps:
       - Spendflo
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.9
+      kin_score: 56.0
       mcp:
         source: https://github.com/tableau/tableau-mcp
         status: verified
@@ -3071,12 +3052,34 @@ stack:
       tier: declared
       url: /providers/tableau/
     - agent_band: agent-ready
+      agent_readiness: 62.5
+      apps:
+      - Spendflo
+      band: developing
+      in_catalog: true
+      kin_score: 53.7
+      mcp:
+        source: https://github.com/PagerDuty/pagerduty-mcp-server
+        status: verified
+      name: PagerDuty
+      slug: pagerduty
+      sources:
+      - https://www.spendflo.com/integrations
+      status: profiled
+      tags:
+      - Alerting
+      - DevOps
+      - Incident Management
+      - On-Call Management
+      tier: declared
+      url: /providers/pagerduty/
+    - agent_band: agent-ready
       agent_readiness: 42.6
       apps:
       - Spendflo
       band: thin
       in_catalog: true
-      kin_score: 36.0
+      kin_score: 36.6
       mcp:
         source: https://www.typeform.com/developers/mcp
         status: verified
@@ -3093,12 +3096,12 @@ stack:
       tier: declared
       url: /providers/typeform/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 54.1
       apps:
       - Spendflo
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -3123,14 +3126,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Spendflo
       - Tradogram
       - Vendr
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft Azure AD
@@ -3155,7 +3158,7 @@ stack:
       - Vendr
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 31.1
       mcp:
         source: https://github.com/onelogin/onelogin-mcp
         status: verified
@@ -3174,13 +3177,13 @@ stack:
       tier: declared
       url: /providers/onelogin/
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Spendflo
       - Vendr
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -3198,13 +3201,13 @@ stack:
       tier: declared
       url: /providers/okta/
     - agent_band: agent-ready
-      agent_readiness: 31.3
+      agent_readiness: 48.2
       apps:
       - Spendflo
       - Vendr
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 33.6
+      kin_score: 66.0
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=jumpcloud
         status: verified
@@ -3222,13 +3225,13 @@ stack:
       tier: declared
       url: /providers/jumpcloud/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - Vendr
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
-      mcp: &id001
+      kin_score: 74.7
+      mcp: &id003
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
       name: Google Workspace
@@ -3236,7 +3239,7 @@ stack:
       sources:
       - https://www.vendr.com/integrations
       status: profiled
-      tags: &id002
+      tags: &id004
       - Calendar
       - Collaboration
       - Email
@@ -3244,12 +3247,12 @@ stack:
       tier: declared
       url: /providers/google-workspace/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Spendflo
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google SSO
@@ -3272,37 +3275,14 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.9
-      apps:
-      - Spendflo
-      - Vendr
-      band: developing
-      in_catalog: true
-      kin_score: 50.9
-      mcp:
-        status: none
-      name: OneDrive
-      slug: microsoft-onedrive
-      sources:
-      - https://www.spendflo.com/integrations
-      - https://www.vendr.com/integrations
-      status: profiled
-      tags:
-      - Cloud Storage
-      - File
-      - File Storage
-      - Microsoft
-      tier: declared
-      url: /providers/microsoft-onedrive/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Spendflo
       - Vendr
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -3319,35 +3299,52 @@ stack:
       - Storage
       tier: declared
       url: /providers/dropbox/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-aware
+      agent_readiness: 28.4
       apps:
       - Spendflo
-      band: exemplar
+      - Vendr
+      band: developing
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 54.1
       mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Microsoft 365
-      slug: microsoft-365
+        status: none
+      name: OneDrive
+      slug: microsoft-onedrive
       sources:
       - https://www.spendflo.com/integrations
+      - https://www.vendr.com/integrations
       status: profiled
       tags:
-      - Calendar
-      - Collaboration
-      - Email
-      - Productivity
+      - Cloud Storage
+      - File
+      - File Storage
+      - Microsoft
       tier: declared
-      url: /providers/microsoft-365/
+      url: /providers/microsoft-onedrive/
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 55.6
       apps:
       - Vendr
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 78.7
+      mcp: *id001
+      name: Box
+      slug: box
+      sources:
+      - https://www.vendr.com/integrations
+      status: profiled
+      tags: *id002
+      tier: declared
+      url: /providers/box/
+    - agent_band: agent-ready
+      agent_readiness: 45.5
+      apps:
+      - Vendr
+      band: exemplar
+      in_catalog: true
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3364,37 +3361,43 @@ stack:
       tier: declared
       url: /providers/google-drive/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 42.5
       apps:
       - Spendflo
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
-      mcp: *id001
+      kin_score: 75.5
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Microsoft 365
+      slug: microsoft-365
+      sources:
+      - https://www.spendflo.com/integrations
+      status: profiled
+      tags:
+      - Calendar
+      - Collaboration
+      - Email
+      - Productivity
+      tier: declared
+      url: /providers/microsoft-365/
+    - agent_band: agent-ready
+      agent_readiness: 46.6
+      apps:
+      - Spendflo
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.7
+      mcp: *id003
       name: Google Workspace
       slug: google-workspace
       sources:
       - https://www.spendflo.com/integrations
       status: profiled
-      tags: *id002
-      tier: declared
-      url: /providers/google-workspace/
-    - agent_band: agent-ready
-      agent_readiness: 56.6
-      apps:
-      - Vendr
-      band: strong
-      in_catalog: true
-      kin_score: 63.0
-      mcp: *id003
-      name: Box
-      slug: box
-      sources:
-      - https://www.vendr.com/integrations
-      status: profiled
       tags: *id004
       tier: declared
-      url: /providers/box/
+      url: /providers/google-workspace/
   - capability:
       attribution: Turbo EA
       id: BC-150.10
@@ -3404,13 +3407,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 50.1
       apps:
       - Spendflo
       - Vendr
       band: exemplar
       in_catalog: true
-      kin_score: 71.5
+      kin_score: 79.7
       mcp:
         source: https://www.docusign.com/products/mcp
         status: documented
@@ -3428,13 +3431,13 @@ stack:
       tier: declared
       url: /providers/docusign/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 44.6
       apps:
       - Spendflo
       - Vendr
       band: developing
       in_catalog: true
-      kin_score: 52.3
+      kin_score: 53.2
       mcp:
         status: none
       name: Ironclad
@@ -3446,17 +3449,17 @@ stack:
       tags:
       - Contract Lifecycle Management
       - Contracts
+      - Legal Ops
       - Legal Tech
-      - LegalOps
       tier: declared
       url: /providers/ironclad/
     - agent_band: agent-aware
-      agent_readiness: 28.4
+      agent_readiness: 25.8
       apps:
       - Spendflo
       band: developing
       in_catalog: true
-      kin_score: 44.4
+      kin_score: 44.5
       mcp:
         status: unknown
       name: SpotDraft
@@ -3477,7 +3480,7 @@ stack:
       - Spendflo
       band: thin
       in_catalog: true
-      kin_score: 34.4
+      kin_score: 32.1
       mcp:
         status: none
       name: Adobe Sign
@@ -3498,7 +3501,7 @@ stack:
       - Spendflo
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 30.7
       mcp:
         source: https://linksquares.com/inhouse-insights/mcp-connector-anthropic-claude/
         status: verified
@@ -3523,13 +3526,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 36.8
       apps:
       - Spendflo
       - Vendr
       band: strong
       in_catalog: true
-      kin_score: 54.7
+      kin_score: 62.0
       mcp:
         status: none
       name: Workday
@@ -3552,7 +3555,7 @@ stack:
       - Vendr
       band: developing
       in_catalog: true
-      kin_score: 40.7
+      kin_score: 41.1
       mcp:
         source: https://documentation.bamboohr.com/docs/mcp-server
         status: verified
@@ -3570,33 +3573,12 @@ stack:
       tier: declared
       url: /providers/bamboohr/
     - agent_band: agent-ready
-      agent_readiness: 31.7
-      apps:
-      - Vendr
-      band: developing
-      in_catalog: true
-      kin_score: 44.9
-      mcp:
-        status: none
-      name: Gusto
-      slug: gusto
-      sources:
-      - https://www.vendr.com/integrations
-      status: profiled
-      tags:
-      - Benefits
-      - Enterprise Software
-      - Human Resources
-      - Payroll
-      tier: declared
-      url: /providers/gusto/
-    - agent_band: agent-aware
-      agent_readiness: 19.3
+      agent_readiness: 47.1
       apps:
       - Spendflo
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 29.3
+      kin_score: 51.5
       mcp:
         source: https://apidocs.hibob.com/docs/hibob-mcp-server
         status: verified
@@ -3612,6 +3594,27 @@ stack:
       - Time Off
       tier: declared
       url: /providers/bob/
+    - agent_band: agent-ready
+      agent_readiness: 51.0
+      apps:
+      - Vendr
+      band: developing
+      in_catalog: true
+      kin_score: 50.6
+      mcp:
+        status: none
+      name: Gusto
+      slug: gusto
+      sources:
+      - https://www.vendr.com/integrations
+      status: profiled
+      tags:
+      - Benefits
+      - Enterprise Software
+      - Human Resources
+      - Payroll
+      tier: declared
+      url: /providers/gusto/
   - capability:
       attribution: Turbo EA
       id: BC-600.30
@@ -3621,13 +3624,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - Spendflo
       - Vendr
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -3645,12 +3648,12 @@ stack:
       tier: declared
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 42.3
+      agent_readiness: 42.4
       apps:
       - Spendflo
       band: strong
       in_catalog: true
-      kin_score: 61.9
+      kin_score: 62.8
       mcp:
         status: none
       name: ServiceNow
@@ -3671,7 +3674,7 @@ stack:
       - Spendflo
       band: thin
       in_catalog: true
-      kin_score: 35.8
+      kin_score: 37.4
       mcp:
         status: none
       name: Freshservice
@@ -3695,14 +3698,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Precoro
       - Spendflo
       - Vendr
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -3721,12 +3724,12 @@ stack:
       tier: declared
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Precoro
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -3750,13 +3753,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - Spendflo
       - Tradogram
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -3774,12 +3777,12 @@ stack:
       tier: declared
       url: /providers/google-gmail/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 44.4
       apps:
       - Tradogram
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
+      kin_score: 70.2
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3803,14 +3806,14 @@ stack:
       url: /capabilities/accounts-payable-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 29.7
+    - agent_band: agent-native
+      agent_readiness: 38.7
       apps:
       - Precoro
       - Tradogram
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 51.7
+      kin_score: 56.5
       mcp:
         source: https://developer.bill.com/docs/bill-mcp-server
         status: verified
@@ -3836,12 +3839,12 @@ stack:
       via_parent: Market & Financial Data
     providers:
     - agent_band: agent-native
-      agent_readiness: 46.7
+      agent_readiness: 50.9
       apps:
       - ERPNext (Buying module)
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.2
+      kin_score: 41.1
       mcp:
         source: https://github.com/lineofflight/frankfurter-mcp
         status: verified
@@ -3857,13 +3860,13 @@ stack:
       - Self-Hosted
       tier: observed
       url: /providers/frankfurter/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 12.7
       apps:
       - ERPNext (Buying module)
-      band: minimal
+      band: thin
       in_catalog: true
-      kin_score: 5.0
+      kin_score: 28.0
       mcp:
         status: none
       name: exchangerate.host
@@ -3872,6 +3875,7 @@ stack:
       - https://raw.githubusercontent.com/frappe/erpnext/develop/erpnext/accounts/doctype/currency_exchange_settings/currency_exchange_settings.json
       status: profiled
       tags:
+      - Currency Conversion
       - Exchange Rates
       - Foreign Exchange
       - Public APIs
@@ -3886,12 +3890,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 57.2
+      agent_readiness: 52.2
       apps:
       - Spendflo
       band: exemplar
       in_catalog: true
-      kin_score: 78.3
+      kin_score: 78.2
       mcp:
         status: none
       name: OneTrust
@@ -3907,12 +3911,12 @@ stack:
       tier: declared
       url: /providers/onetrust/
     - agent_band: agent-ready
-      agent_readiness: 43.6
+      agent_readiness: 56.0
       apps:
       - Spendflo
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.9
+      kin_score: 64.2
       mcp:
         source: https://github.com/VantaInc/vanta-mcp-server
         status: verified
@@ -3936,13 +3940,13 @@ stack:
       url: /capabilities/analytics-bi-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.2
       apps:
       - Tradogram
       band: exemplar
       in_catalog: true
-      kin_score: 76.0
+      kin_score: 77.1
       mcp:
         source: https://github.com/microsoft/powerbi-modeling-mcp
         status: verified
@@ -3967,12 +3971,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 51.1
+      agent_readiness: 53.1
       apps:
       - ERPNext (Buying module)
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 82.2
       mcp:
         source: https://plaid.com/docs/resources/mcp/
         status: verified
@@ -4002,7 +4006,7 @@ stack:
       - Odoo Purchase
       band: emerging
       in_catalog: true
-      kin_score: 16.4
+      kin_score: 16.6
       mcp:
         status: unchecked
       name: Peppol network (OpenPeppol)
@@ -4026,12 +4030,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.7
+      agent_readiness: 39.2
       apps:
       - Spendflo
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.6
+      kin_score: 57.2
       mcp:
         status: none
       name: Coupa
@@ -4055,12 +4059,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.3
+      agent_readiness: 58.8
       apps:
       - Spendflo
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -4087,12 +4091,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - ERPNext (Buying module)
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -4117,12 +4121,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - ERPNext (Buying module)
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -4149,7 +4153,7 @@ summary:
     unchecked: 7
     verified: 45
   mcp_verified: 45
-  mean_kin_score: 51.6
+  mean_kin_score: 54.9
   observed: 6
   queued: 2
   reference_apps: 7

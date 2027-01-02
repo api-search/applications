@@ -43,10 +43,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
-    band: strong
+    agent_readiness: 34.9
+    band: developing
     in_catalog: true
-    kin_score: 56.0
+    kin_score: 53.2
     mcp: &id001
       status: none
     slug: akahu
@@ -72,11 +72,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 29.7
+    band: developing
     in_catalog: true
-    kin_score: 39.1
+    kin_score: 49.1
     mcp: &id003
       status: none
     slug: enable-banking
@@ -106,7 +106,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.2
+    kin_score: 4.1
     mcp: &id005
       source: https://github.com/gocardless/gc-mcp
       status: verified
@@ -132,10 +132,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 60.9
+    agent_readiness: 57.6
     band: exemplar
     in_catalog: true
-    kin_score: 75.3
+    kin_score: 74.5
     mcp: &id007
       source: https://github.com/pluggyai/pluggy-mcp
       status: verified
@@ -166,7 +166,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.7
+    kin_score: 14.8
     mcp: &id009
       status: none
     slug: simplefin
@@ -191,21 +191,21 @@ noindex: false
 permalink: /applications/personal-finance-budgeting/actual-budget/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 33.1
-  band: strong
+  agent_readiness: 34.9
+  band: developing
   in_catalog: true
-  kin_score: 56.0
+  kin_score: 53.2
   mcp: *id001
   name: Akahu
   slug: akahu
   status: profiled
   tags: *id002
   url: /providers/akahu/
-- agent_band: agent-aware
-  agent_readiness: 25.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 29.7
+  band: developing
   in_catalog: true
-  kin_score: 39.1
+  kin_score: 49.1
   mcp: *id003
   name: Enable Banking
   slug: enable-banking
@@ -216,7 +216,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.2
+  kin_score: 4.1
   mcp: *id005
   name: GoCardless Bank Account Data
   slug: nordigen
@@ -224,10 +224,10 @@ providers:
   tags: *id006
   url: /providers/nordigen/
 - agent_band: agent-ready
-  agent_readiness: 60.9
+  agent_readiness: 57.6
   band: exemplar
   in_catalog: true
-  kin_score: 75.3
+  kin_score: 74.5
   mcp: *id007
   name: Pluggy
   slug: pluggy
@@ -238,7 +238,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.7
+  kin_score: 14.8
   mcp: *id009
   name: SimpleFIN Bridge
   slug: simplefin

@@ -77,10 +77,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 45.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.2
+    kin_score: 76.0
     mcp: &id001
       source: https://github.com/google/mcp
       status: verified
@@ -107,11 +107,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id003
       source: https://github.com/PostHog/mcp
       status: verified
@@ -139,7 +139,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -169,11 +169,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 48.2
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 61.8
+    band: exemplar
     in_catalog: true
-    kin_score: 49.4
+    kin_score: 77.3
     mcp: &id007
       source: https://github.com/supabase/mcp
       status: verified
@@ -201,10 +201,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id009
       status: none
     slug: telegram
@@ -229,21 +229,21 @@ noindex: false
 permalink: /applications/document-management/stirling-pdf/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 45.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.2
+  kin_score: 76.0
   mcp: *id001
   name: Google Drive
   slug: google-drive
   status: profiled
   tags: *id002
   url: /providers/google-drive/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id003
   name: PostHog
   slug: posthog
@@ -251,7 +251,7 @@ providers:
   tags: *id004
   url: /providers/posthog/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -261,11 +261,11 @@ providers:
   status: profiled
   tags: *id006
   url: /providers/stripe/
-- agent_band: agent-ready
-  agent_readiness: 48.2
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 61.8
+  band: exemplar
   in_catalog: true
-  kin_score: 49.4
+  kin_score: 77.3
   mcp: *id007
   name: Supabase
   slug: supabase
@@ -273,10 +273,10 @@ providers:
   tags: *id008
   url: /providers/supabase/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id009
   name: Telegram
   slug: telegram

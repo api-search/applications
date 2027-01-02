@@ -100,7 +100,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.5
+    kin_score: 9.0
     mcp: &id001
       status: none
     slug: chownow
@@ -153,10 +153,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.7
-    band: developing
+    agent_readiness: 27.5
+    band: strong
     in_catalog: true
-    kin_score: 42.2
+    kin_score: 56.5
     mcp: &id005
       status: none
     slug: ecwid
@@ -186,7 +186,7 @@ integrations:
     agent_readiness: 27.3
     band: thin
     in_catalog: true
-    kin_score: 32.4
+    kin_score: 33.8
     mcp: &id007
       status: none
     slug: epos-now
@@ -213,10 +213,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.2
-    band: developing
+    agent_readiness: 55.0
+    band: strong
     in_catalog: true
-    kin_score: 45.6
+    kin_score: 59.7
     mcp: &id009
       status: none
     slug: flipdish
@@ -269,10 +269,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.8
+    agent_readiness: 46.3
     band: strong
     in_catalog: true
-    kin_score: 61.3
+    kin_score: 58.5
     mcp: &id013
       status: none
     slug: grubhub
@@ -302,7 +302,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 15.0
+    kin_score: 15.1
     mcp: &id015
       source: https://github.com/globalpayments/mcp-server
       status: verified
@@ -330,10 +330,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.1
+    agent_readiness: 44.8
     band: exemplar
     in_catalog: true
-    kin_score: 84.5
+    kin_score: 84.7
     mcp: &id017
       status: none
     slug: lightspeed
@@ -363,7 +363,7 @@ integrations:
     agent_readiness: 17.5
     band: thin
     in_catalog: true
-    kin_score: 27.6
+    kin_score: 29.6
     mcp: &id019
       status: none
     slug: odoo
@@ -390,10 +390,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.8
-    band: exemplar
+    agent_readiness: 42.4
+    band: strong
     in_catalog: true
-    kin_score: 70.4
+    kin_score: 64.4
     mcp: &id021
       source: https://github.com/oracle/mcp
       status: verified
@@ -421,10 +421,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.1
-    band: thin
+    agent_readiness: 40.5
+    band: developing
     in_catalog: true
-    kin_score: 32.6
+    kin_score: 49.5
     mcp: &id023
       source: https://help.otter.ai/api/v2/help_center/en-us/articles/35287607569687.json
       status: verified
@@ -452,10 +452,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 85.0
     mcp: &id025
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
@@ -486,7 +486,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.6
+    kin_score: 3.1
     mcp: &id027
       status: none
     slug: skipthedishes
@@ -513,10 +513,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 61.5
+    agent_readiness: 65.3
     band: exemplar
     in_catalog: true
-    kin_score: 78.2
+    kin_score: 75.7
     mcp: &id029
       source: https://developer.squareup.com/docs/mcp
       status: verified
@@ -544,10 +544,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 48.5
+    agent_readiness: 48.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.7
+    kin_score: 68.4
     mcp: &id031
       status: none
     slug: squarespace
@@ -573,17 +573,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: agent-aware
+    agent_readiness: 16.9
+    band: thin
+    in_catalog: true
+    kin_score: 37.0
     mcp: &id033
       status: unchecked
     slug: stuart
-    status: queued for profiling
-    tags: &id034 []
-    url: null
+    status: profiled
+    tags: &id034
+    - Company
+    - Delivery
+    - E-Commerce
+    - Logistics
+    url: /providers/stuart/
   layer: domain
   name: Stuart
   provider: stuart
@@ -600,10 +604,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.8
-    band: exemplar
+    agent_readiness: 38.3
+    band: strong
     in_catalog: true
-    kin_score: 68.3
+    kin_score: 65.1
     mcp: &id035
       status: none
     slug: toast
@@ -629,11 +633,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.6
-    band: emerging
+    agent_band: agent-ready
+    agent_readiness: 28.6
+    band: thin
     in_catalog: true
-    kin_score: 24.4
+    kin_score: 34.6
     mcp: &id037
       status: none
     slug: uber-direct
@@ -660,10 +664,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.2
+    agent_readiness: 46.0
     band: thin
     in_catalog: true
-    kin_score: 35.5
+    kin_score: 35.8
     mcp: &id039
       source: https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp
       status: verified
@@ -691,10 +695,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 37.7
     band: strong
     in_catalog: true
-    kin_score: 54.6
+    kin_score: 55.9
     mcp: &id041
       source: https://developer.woocommerce.com/docs/features/mcp/
       status: verified
@@ -725,7 +729,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.3
+    kin_score: 2.0
     mcp: &id043
       status: unknown
     slug: zifty
@@ -755,7 +759,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 18.9
+    kin_score: 19.0
     mcp: &id045
       status: unknown
     slug: zuppler
@@ -763,7 +767,7 @@ integrations:
     tags: &id046
     - Company
     - Online Ordering
-    - RestaurantTech
+    - Restaurant Tech
     - Software-as-a-Service
     url: /providers/zuppler/
   layer: domain
@@ -783,7 +787,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.5
+  kin_score: 9.0
   mcp: *id001
   name: ChowNow
   slug: chownow
@@ -802,10 +806,10 @@ providers:
   tags: *id004
   url: null
 - agent_band: agent-aware
-  agent_readiness: 19.7
-  band: developing
+  agent_readiness: 27.5
+  band: strong
   in_catalog: true
-  kin_score: 42.2
+  kin_score: 56.5
   mcp: *id005
   name: Ecwid
   slug: ecwid
@@ -816,7 +820,7 @@ providers:
   agent_readiness: 27.3
   band: thin
   in_catalog: true
-  kin_score: 32.4
+  kin_score: 33.8
   mcp: *id007
   name: Epos Now
   slug: epos-now
@@ -824,10 +828,10 @@ providers:
   tags: *id008
   url: /providers/epos-now/
 - agent_band: agent-ready
-  agent_readiness: 40.2
-  band: developing
+  agent_readiness: 55.0
+  band: strong
   in_catalog: true
-  kin_score: 45.6
+  kin_score: 59.7
   mcp: *id009
   name: Flipdish
   slug: flipdish
@@ -846,10 +850,10 @@ providers:
   tags: *id012
   url: null
 - agent_band: agent-ready
-  agent_readiness: 46.8
+  agent_readiness: 46.3
   band: strong
   in_catalog: true
-  kin_score: 61.3
+  kin_score: 58.5
   mcp: *id013
   name: Grubhub Connect
   slug: grubhub
@@ -860,7 +864,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 15.0
+  kin_score: 15.1
   mcp: *id015
   name: Heartland
   slug: heartland-payment-systems
@@ -868,10 +872,10 @@ providers:
   tags: *id016
   url: /providers/heartland-payment-systems/
 - agent_band: agent-ready
-  agent_readiness: 42.1
+  agent_readiness: 44.8
   band: exemplar
   in_catalog: true
-  kin_score: 84.5
+  kin_score: 84.7
   mcp: *id017
   name: Lightspeed
   slug: lightspeed
@@ -882,7 +886,7 @@ providers:
   agent_readiness: 17.5
   band: thin
   in_catalog: true
-  kin_score: 27.6
+  kin_score: 29.6
   mcp: *id019
   name: Odoo
   slug: odoo
@@ -890,10 +894,10 @@ providers:
   tags: *id020
   url: /providers/odoo/
 - agent_band: agent-ready
-  agent_readiness: 59.8
-  band: exemplar
+  agent_readiness: 42.4
+  band: strong
   in_catalog: true
-  kin_score: 70.4
+  kin_score: 64.4
   mcp: *id021
   name: Oracle (Simphony)
   slug: oracle
@@ -901,10 +905,10 @@ providers:
   tags: *id022
   url: /providers/oracle/
 - agent_band: agent-ready
-  agent_readiness: 37.1
-  band: thin
+  agent_readiness: 40.5
+  band: developing
   in_catalog: true
-  kin_score: 32.6
+  kin_score: 49.5
   mcp: *id023
   name: Otter
   slug: otter
@@ -912,10 +916,10 @@ providers:
   tags: *id024
   url: /providers/otter/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   mcp: *id025
   name: Shopify
   slug: shopify
@@ -926,7 +930,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.6
+  kin_score: 3.1
   mcp: *id027
   name: SkipTheDishes
   slug: skipthedishes
@@ -934,10 +938,10 @@ providers:
   tags: *id028
   url: /providers/skipthedishes/
 - agent_band: agent-native
-  agent_readiness: 61.5
+  agent_readiness: 65.3
   band: exemplar
   in_catalog: true
-  kin_score: 78.2
+  kin_score: 75.7
   mcp: *id029
   name: Square
   slug: square
@@ -945,43 +949,43 @@ providers:
   tags: *id030
   url: /providers/square/
 - agent_band: agent-native
-  agent_readiness: 48.5
+  agent_readiness: 48.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.7
+  kin_score: 68.4
   mcp: *id031
   name: Squarespace
   slug: squarespace
   status: profiled
   tags: *id032
   url: /providers/squarespace/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: agent-aware
+  agent_readiness: 16.9
+  band: thin
+  in_catalog: true
+  kin_score: 37.0
   mcp: *id033
   name: Stuart
   slug: stuart
-  status: queued for profiling
+  status: profiled
   tags: *id034
-  url: null
+  url: /providers/stuart/
 - agent_band: agent-ready
-  agent_readiness: 38.8
-  band: exemplar
+  agent_readiness: 38.3
+  band: strong
   in_catalog: true
-  kin_score: 68.3
+  kin_score: 65.1
   mcp: *id035
   name: Toast
   slug: toast
   status: profiled
   tags: *id036
   url: /providers/toast/
-- agent_band: agent-aware
-  agent_readiness: 24.6
-  band: emerging
+- agent_band: agent-ready
+  agent_readiness: 28.6
+  band: thin
   in_catalog: true
-  kin_score: 24.4
+  kin_score: 34.6
   mcp: *id037
   name: Uber (Direct)
   slug: uber-direct
@@ -989,10 +993,10 @@ providers:
   tags: *id038
   url: /providers/uber-direct/
 - agent_band: agent-ready
-  agent_readiness: 47.2
+  agent_readiness: 46.0
   band: thin
   in_catalog: true
-  kin_score: 35.5
+  kin_score: 35.8
   mcp: *id039
   name: Wix
   slug: wix
@@ -1000,10 +1004,10 @@ providers:
   tags: *id040
   url: /providers/wix/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 37.7
   band: strong
   in_catalog: true
-  kin_score: 54.6
+  kin_score: 55.9
   mcp: *id041
   name: WooCommerce
   slug: woocommerce
@@ -1014,7 +1018,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.3
+  kin_score: 2.0
   mcp: *id043
   name: Zifty
   slug: zifty
@@ -1025,7 +1029,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 18.9
+  kin_score: 19.0
   mcp: *id045
   name: Zuppler
   slug: zuppler

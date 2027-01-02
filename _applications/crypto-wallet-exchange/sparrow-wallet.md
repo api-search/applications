@@ -63,11 +63,11 @@ integrations:
     via_parent: On-Chain Data & Indexing
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.7
+    agent_band: agent-ready
+    agent_readiness: 31.3
     band: thin
     in_catalog: true
-    kin_score: 27.9
+    kin_score: 31.7
     mcp: &id002
       status: unchecked
     slug: bitview-space
@@ -91,10 +91,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.4
+    agent_readiness: 45.0
     band: developing
     in_catalog: true
-    kin_score: 54.1
+    kin_score: 51.9
     mcp: &id004
       source: https://github.com/square/square-mcp-server
       status: verified
@@ -122,10 +122,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.4
+    agent_readiness: 17.9
     band: emerging
     in_catalog: true
-    kin_score: 21.6
+    kin_score: 22.1
     mcp: &id006
       status: none
     slug: blockstream
@@ -152,10 +152,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 50.8
+    agent_readiness: 60.7
     band: strong
     in_catalog: true
-    kin_score: 57.2
+    kin_score: 60.2
     mcp: &id008
       source: https://github.com/coinbase/payments-mcp
       status: verified
@@ -183,10 +183,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.4
-    band: developing
+    agent_readiness: 72.9
+    band: strong
     in_catalog: true
-    kin_score: 52.4
+    kin_score: 64.2
     mcp: &id010
       source: https://docs.coingecko.com/reference/mcp-server
       status: verified
@@ -217,7 +217,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.9
+    kin_score: 2.4
     mcp: &id012
       status: unknown
     slug: earn
@@ -247,7 +247,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.9
+    kin_score: 2.8
     mcp: &id014
       status: none
     slug: mempool
@@ -325,11 +325,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/crypto-wallet-exchange/sparrow-wallet/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 23.7
+- agent_band: agent-ready
+  agent_readiness: 31.3
   band: thin
   in_catalog: true
-  kin_score: 27.9
+  kin_score: 31.7
   mcp: *id002
   name: bitview.space
   slug: bitview-space
@@ -337,10 +337,10 @@ providers:
   tags: *id003
   url: /providers/bitview-space/
 - agent_band: agent-ready
-  agent_readiness: 45.4
+  agent_readiness: 45.0
   band: developing
   in_catalog: true
-  kin_score: 54.1
+  kin_score: 51.9
   mcp: *id004
   name: Block (block.xyz fee API)
   slug: block
@@ -348,10 +348,10 @@ providers:
   tags: *id005
   url: /providers/block/
 - agent_band: agent-aware
-  agent_readiness: 18.4
+  agent_readiness: 17.9
   band: emerging
   in_catalog: true
-  kin_score: 21.6
+  kin_score: 22.1
   mcp: *id006
   name: Blockstream
   slug: blockstream
@@ -359,10 +359,10 @@ providers:
   tags: *id007
   url: /providers/blockstream/
 - agent_band: agent-native
-  agent_readiness: 50.8
+  agent_readiness: 60.7
   band: strong
   in_catalog: true
-  kin_score: 57.2
+  kin_score: 60.2
   mcp: *id008
   name: Coinbase
   slug: coinbase
@@ -370,10 +370,10 @@ providers:
   tags: *id009
   url: /providers/coinbase/
 - agent_band: agent-ready
-  agent_readiness: 47.4
-  band: developing
+  agent_readiness: 72.9
+  band: strong
   in_catalog: true
-  kin_score: 52.4
+  kin_score: 64.2
   mcp: *id010
   name: CoinGecko
   slug: coingecko
@@ -384,7 +384,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.9
+  kin_score: 2.4
   mcp: *id012
   name: Earn.com (bitcoinfees.earn.com)
   slug: earn
@@ -395,7 +395,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.9
+  kin_score: 2.8
   mcp: *id014
   name: mempool.space
   slug: mempool

@@ -53,11 +53,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -85,10 +85,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id003
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -116,10 +116,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: strong
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.7
     mcp: &id005
       status: none
     slug: google-recaptcha
@@ -146,7 +146,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -174,11 +174,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/civic-government-services/alaveteli/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -186,10 +186,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id003
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -197,10 +197,10 @@ providers:
   tags: *id004
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: strong
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.7
   mcp: *id005
   name: Google reCAPTCHA
   slug: google-recaptcha
@@ -208,7 +208,7 @@ providers:
   tags: *id006
   url: /providers/google-recaptcha/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

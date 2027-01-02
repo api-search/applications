@@ -102,7 +102,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 20.3
+    kin_score: 20.4
     mcp: &id002
       status: unknown
     slug: aia-contract-documents
@@ -132,7 +132,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.0
+    kin_score: 19.3
     mcp: &id004
       status: unknown
     slug: billd
@@ -159,7 +159,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.1
+    agent_readiness: 39.6
     band: exemplar
     in_catalog: true
     kin_score: 70.3
@@ -192,7 +192,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.2
+    kin_score: 10.6
     mcp: &id008
       status: unknown
     slug: ebacon
@@ -222,7 +222,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.5
+    kin_score: 14.7
     mcp: &id010
       status: unknown
     slug: lumber
@@ -249,10 +249,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id012
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -310,10 +310,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id014
       source: https://zapier.com/mcp
       status: verified
@@ -342,7 +342,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 20.3
+  kin_score: 20.4
   mcp: *id002
   name: AIA Contract Documents
   slug: aia-contract-documents
@@ -353,7 +353,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.0
+  kin_score: 19.3
   mcp: *id004
   name: Billd
   slug: billd
@@ -361,7 +361,7 @@ providers:
   tags: *id005
   url: /providers/billd/
 - agent_band: agent-ready
-  agent_readiness: 40.1
+  agent_readiness: 39.6
   band: exemplar
   in_catalog: true
   kin_score: 70.3
@@ -375,7 +375,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.2
+  kin_score: 10.6
   mcp: *id008
   name: eBacon
   slug: ebacon
@@ -386,7 +386,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.5
+  kin_score: 14.7
   mcp: *id010
   name: Lumber
   slug: lumber
@@ -394,10 +394,10 @@ providers:
   tags: *id011
   url: /providers/lumber/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id012
   name: QuickBooks Online / Desktop / Enterprise Suite
   slug: quickbooks
@@ -405,10 +405,10 @@ providers:
   tags: *id013
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id014
   name: Zapier
   slug: zapier

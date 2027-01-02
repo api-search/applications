@@ -106,10 +106,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id003
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -140,7 +140,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 31.0
     mcp: &id005
       status: none
     slug: branch-io
@@ -164,10 +164,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 12.0
+    agent_readiness: 26.8
     band: emerging
     in_catalog: true
-    kin_score: 17.9
+    kin_score: 21.6
     mcp: &id007
       status: none
     slug: comscore
@@ -193,11 +193,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id009
       status: none
     slug: facebook
@@ -254,10 +254,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id002
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id011
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -285,10 +285,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id017
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -331,10 +331,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id019
       status: none
     slug: google-tag-manager
@@ -364,7 +364,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.5
+    kin_score: 4.6
     mcp: &id013
       status: unknown
     slug: fizber
@@ -390,11 +390,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.4
+    agent_band: agent-aware
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 18.5
+    kin_score: 18.7
     mcp: &id015
       status: unknown
     slug: fsbo-com
@@ -424,7 +424,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.7
+    kin_score: 1.8
     mcp: &id021
       status: unknown
     slug: rocket-companies
@@ -449,10 +449,10 @@ noindex: false
 permalink: /applications/real-estate-home-search/redfin/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id003
   name: AppsFlyer
   slug: appsflyer
@@ -463,7 +463,7 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 31.0
   mcp: *id005
   name: Branch
   slug: branch-io
@@ -471,21 +471,21 @@ providers:
   tags: *id006
   url: /providers/branch-io/
 - agent_band: agent-aware
-  agent_readiness: 12.0
+  agent_readiness: 26.8
   band: emerging
   in_catalog: true
-  kin_score: 17.9
+  kin_score: 21.6
   mcp: *id007
   name: Comscore
   slug: comscore
   status: profiled
   tags: *id008
   url: /providers/comscore/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id009
   name: Facebook Analytics
   slug: facebook
@@ -493,10 +493,10 @@ providers:
   tags: *id010
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id011
   name: Firebase (Crashlytics)
   slug: google-firebase
@@ -507,18 +507,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.5
+  kin_score: 4.6
   mcp: *id013
   name: Fizber.com
   slug: fizber
   status: profiled
   tags: *id014
   url: /providers/fizber/
-- agent_band: human-only
-  agent_readiness: 4.4
+- agent_band: agent-aware
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 18.5
+  kin_score: 18.7
   mcp: *id015
   name: FSBO.com
   slug: fsbo-com
@@ -526,10 +526,10 @@ providers:
   tags: *id016
   url: /providers/fsbo-com/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id017
   name: Google Analytics
   slug: google-analytics
@@ -537,10 +537,10 @@ providers:
   tags: *id018
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id019
   name: Google Tag Manager
   slug: google-tag-manager
@@ -551,7 +551,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.7
+  kin_score: 1.8
   mcp: *id021
   name: Rocket Mortgage (Rocket Companies)
   slug: rocket-companies

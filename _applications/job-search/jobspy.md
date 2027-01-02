@@ -45,17 +45,17 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.2
+    kin_score: 8.2
     mcp: &id001
       status: unchecked
     slug: bayt
     status: profiled
     tags: &id002
     - Careers
-    - JobSite
+    - Job Site
     - Middle East
     - North-Africa
     url: /providers/bayt/
@@ -75,10 +75,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.7
+    kin_score: 8.9
     mcp: &id003
       status: unchecked
     slug: bdjobs
@@ -105,7 +105,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 12.0
     mcp: &id005
       status: none
     slug: glassdoor
@@ -132,10 +132,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id007
       source: https://github.com/google/mcp
       status: verified
@@ -163,10 +163,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.2
+    kin_score: 2.7
     mcp: &id009
       status: unchecked
     slug: hellowork
@@ -193,10 +193,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.0
-    band: developing
+    agent_readiness: 33.8
+    band: strong
     in_catalog: true
-    kin_score: 44.6
+    kin_score: 55.7
     mcp: &id011
       status: none
     slug: indeed
@@ -223,10 +223,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.5
+    agent_readiness: 46.0
     band: exemplar
     in_catalog: true
-    kin_score: 77.8
+    kin_score: 78.0
     mcp: &id013
       status: none
     slug: linkedin
@@ -256,7 +256,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.9
+    kin_score: 5.6
     mcp: &id015
       status: unknown
     slug: naukri
@@ -286,7 +286,7 @@ integrations:
     agent_readiness: 0.7
     band: minimal
     in_catalog: true
-    kin_score: 8.9
+    kin_score: 8.5
     mcp: &id017
       status: unknown
     slug: ziprecruiter
@@ -311,10 +311,10 @@ noindex: false
 permalink: /applications/job-search/jobspy/
 providers:
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.2
+  kin_score: 8.2
   mcp: *id001
   name: Bayt
   slug: bayt
@@ -322,10 +322,10 @@ providers:
   tags: *id002
   url: /providers/bayt/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.7
+  kin_score: 8.9
   mcp: *id003
   name: BDJobs
   slug: bdjobs
@@ -336,7 +336,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 12.0
   mcp: *id005
   name: Glassdoor
   slug: glassdoor
@@ -344,10 +344,10 @@ providers:
   tags: *id006
   url: /providers/glassdoor/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id007
   name: Google Jobs
   slug: google
@@ -355,10 +355,10 @@ providers:
   tags: *id008
   url: /providers/google/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.2
+  kin_score: 2.7
   mcp: *id009
   name: HelloWork
   slug: hellowork
@@ -366,10 +366,10 @@ providers:
   tags: *id010
   url: /providers/hellowork/
 - agent_band: agent-ready
-  agent_readiness: 29.0
-  band: developing
+  agent_readiness: 33.8
+  band: strong
   in_catalog: true
-  kin_score: 44.6
+  kin_score: 55.7
   mcp: *id011
   name: Indeed
   slug: indeed
@@ -377,10 +377,10 @@ providers:
   tags: *id012
   url: /providers/indeed/
 - agent_band: agent-ready
-  agent_readiness: 46.5
+  agent_readiness: 46.0
   band: exemplar
   in_catalog: true
-  kin_score: 77.8
+  kin_score: 78.0
   mcp: *id013
   name: LinkedIn Jobs
   slug: linkedin
@@ -391,7 +391,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.9
+  kin_score: 5.6
   mcp: *id015
   name: Naukri
   slug: naukri
@@ -402,7 +402,7 @@ providers:
   agent_readiness: 0.7
   band: minimal
   in_catalog: true
-  kin_score: 8.9
+  kin_score: 8.5
   mcp: *id017
   name: ZipRecruiter
   slug: ziprecruiter

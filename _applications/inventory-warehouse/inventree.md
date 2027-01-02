@@ -70,10 +70,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 84.3
     mcp: &id001
       status: none
     slug: amazon-ses
@@ -99,11 +99,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.5
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 31.7
+    band: strong
     in_catalog: true
-    kin_score: 53.9
+    kin_score: 54.9
     mcp: &id003
       status: none
     slug: digi-key
@@ -130,10 +130,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 46.7
-    band: thin
+    agent_readiness: 50.9
+    band: developing
     in_catalog: true
-    kin_score: 33.2
+    kin_score: 41.1
     mcp: &id005
       source: https://github.com/lineofflight/frankfurter-mcp
       status: verified
@@ -164,7 +164,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.8
+    kin_score: 4.1
     mcp: &id007
       status: unknown
     slug: lcsc
@@ -194,7 +194,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.8
+    kin_score: 2.1
     mcp: &id009
       status: none
     slug: mouser
@@ -221,7 +221,7 @@ integrations:
     agent_readiness: 16.9
     band: thin
     in_catalog: true
-    kin_score: 28.1
+    kin_score: 27.7
     mcp: &id011
       status: none
     slug: postal-server
@@ -248,10 +248,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id013
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -279,10 +279,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.7
+    agent_readiness: 16.9
     band: emerging
     in_catalog: true
-    kin_score: 17.0
+    kin_score: 17.1
     mcp: &id015
       status: unknown
     slug: tme
@@ -304,21 +304,21 @@ noindex: false
 permalink: /applications/inventory-warehouse/inventree/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 84.3
   mcp: *id001
   name: Amazon SES
   slug: amazon-ses
   status: profiled
   tags: *id002
   url: /providers/amazon-ses/
-- agent_band: agent-aware
-  agent_readiness: 27.5
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 31.7
+  band: strong
   in_catalog: true
-  kin_score: 53.9
+  kin_score: 54.9
   mcp: *id003
   name: Digi-Key
   slug: digi-key
@@ -326,10 +326,10 @@ providers:
   tags: *id004
   url: /providers/digi-key/
 - agent_band: agent-native
-  agent_readiness: 46.7
-  band: thin
+  agent_readiness: 50.9
+  band: developing
   in_catalog: true
-  kin_score: 33.2
+  kin_score: 41.1
   mcp: *id005
   name: Frankfurter
   slug: frankfurter
@@ -340,7 +340,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.8
+  kin_score: 4.1
   mcp: *id007
   name: LCSC Electronics
   slug: lcsc
@@ -351,7 +351,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.8
+  kin_score: 2.1
   mcp: *id009
   name: Mouser Electronics
   slug: mouser
@@ -362,7 +362,7 @@ providers:
   agent_readiness: 16.9
   band: thin
   in_catalog: true
-  kin_score: 28.1
+  kin_score: 27.7
   mcp: *id011
   name: Postal (postalserver.io)
   slug: postal-server
@@ -370,10 +370,10 @@ providers:
   tags: *id012
   url: /providers/postal-server/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id013
   name: Sentry
   slug: sentry-system
@@ -381,10 +381,10 @@ providers:
   tags: *id014
   url: /providers/sentry-system/
 - agent_band: agent-aware
-  agent_readiness: 21.7
+  agent_readiness: 16.9
   band: emerging
   in_catalog: true
-  kin_score: 17.0
+  kin_score: 17.1
   mcp: *id015
   name: TME (Transfer Multisort Elektronik)
   slug: tme

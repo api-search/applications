@@ -60,10 +60,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id001
       status: none
     slug: apple
@@ -93,7 +93,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.9
+    kin_score: 3.4
     mcp: &id003
       status: unknown
     slug: fyyd
@@ -120,10 +120,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id005
       source: https://github.com/google/mcp
       status: verified
@@ -154,7 +154,7 @@ integrations:
     agent_readiness: 13.0
     band: emerging
     in_catalog: true
-    kin_score: 18.8
+    kin_score: 19.7
     mcp: &id007
       status: none
     slug: gpodder
@@ -181,10 +181,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.6
-    band: thin
+    agent_readiness: 27.1
+    band: strong
     in_catalog: true
-    kin_score: 32.7
+    kin_score: 60.5
     mcp: &id009
       status: none
     slug: nextcloud
@@ -210,11 +210,11 @@ integrations:
     via_parent: Audio & Music
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.9
+    agent_band: agent-ready
+    agent_readiness: 29.6
     band: thin
     in_catalog: true
-    kin_score: 28.0
+    kin_score: 38.8
     mcp: &id011
       status: none
     slug: podcastindex
@@ -239,10 +239,10 @@ noindex: false
 permalink: /applications/podcasts-audiobooks/antennapod/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id001
   name: Apple (iTunes Search API)
   slug: apple
@@ -253,7 +253,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.9
+  kin_score: 3.4
   mcp: *id003
   name: fyyd
   slug: fyyd
@@ -261,10 +261,10 @@ providers:
   tags: *id004
   url: /providers/fyyd/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id005
   name: Google Cast
   slug: google
@@ -275,7 +275,7 @@ providers:
   agent_readiness: 13.0
   band: emerging
   in_catalog: true
-  kin_score: 18.8
+  kin_score: 19.7
   mcp: *id007
   name: gpodder.net
   slug: gpodder
@@ -283,21 +283,21 @@ providers:
   tags: *id008
   url: /providers/gpodder/
 - agent_band: agent-aware
-  agent_readiness: 18.6
-  band: thin
+  agent_readiness: 27.1
+  band: strong
   in_catalog: true
-  kin_score: 32.7
+  kin_score: 60.5
   mcp: *id009
   name: Nextcloud (gpodder sync app)
   slug: nextcloud
   status: profiled
   tags: *id010
   url: /providers/nextcloud/
-- agent_band: agent-aware
-  agent_readiness: 24.9
+- agent_band: agent-ready
+  agent_readiness: 29.6
   band: thin
   in_catalog: true
-  kin_score: 28.0
+  kin_score: 38.8
   mcp: *id011
   name: PodcastIndex
   slug: podcastindex

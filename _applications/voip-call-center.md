@@ -2623,7 +2623,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Aircall
       - Dialpad
@@ -2631,7 +2631,7 @@ stack:
       - Talkdesk
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2650,7 +2650,7 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Aircall
       - Dialpad
@@ -2658,7 +2658,7 @@ stack:
       - Talkdesk
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2677,14 +2677,14 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 43.3
+      agent_readiness: 40.2
       apps:
       - Aircall
       - JustCall
       - Talkdesk
       band: exemplar
       in_catalog: true
-      kin_score: 85.4
+      kin_score: 86.0
       mcp:
         status: none
       name: Zoho CRM
@@ -2702,14 +2702,14 @@ stack:
       tier: declared
       url: /providers/zoho-crm/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 30.8
       apps:
       - Aircall
       - JustCall
       - Talkdesk
       band: strong
       in_catalog: true
-      kin_score: 55.3
+      kin_score: 61.8
       mcp:
         status: none
       name: Pipedrive
@@ -2733,7 +2733,7 @@ stack:
       - JustCall
       band: exemplar
       in_catalog: true
-      kin_score: 81.1
+      kin_score: 80.8
       mcp:
         source: https://developers.activecampaign.com/page/mcp
         status: documented
@@ -2751,13 +2751,13 @@ stack:
       tier: declared
       url: /providers/activecampaign/
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 29.2
       apps:
       - Aircall
       - JustCall
       band: exemplar
       in_catalog: true
-      kin_score: 72.8
+      kin_score: 74.5
       mcp:
         status: none
       name: Zendesk Sell
@@ -2774,13 +2774,13 @@ stack:
       tier: declared
       url: /providers/zendesk-sell/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 37.9
       apps:
       - Aircall
       - Talkdesk
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 68.1
       mcp:
         source: https://github.com/microsoft/Dataverse-MCP
         status: verified
@@ -2798,13 +2798,13 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365/
     - agent_band: agent-ready
-      agent_readiness: 37.5
+      agent_readiness: 39.9
       apps:
       - Aircall
       - JustCall
       band: exemplar
       in_catalog: true
-      kin_score: 66.9
+      kin_score: 67.9
       mcp:
         source: https://marketplace.gohighlevel.com/docs/other/mcp/index.html
         status: verified
@@ -2822,13 +2822,37 @@ stack:
       tier: declared
       url: /providers/highlevel/
     - agent_band: agent-ready
-      agent_readiness: 44.5
+      agent_readiness: 48.8
+      apps:
+      - Aircall
+      - JustCall
+      band: strong
+      in_catalog: true
+      kin_score: 64.2
+      mcp:
+        source: https://docs.attio.com/mcp/overview
+        status: verified
+      name: Attio
+      slug: attio
+      sources:
+      - https://aircall.io/integrations/
+      - https://justcall.io/integrations/
+      status: profiled
+      tags:
+      - CRM
+      - Companies
+      - Contacts
+      - Sales
+      tier: declared
+      url: /providers/attio/
+    - agent_band: agent-ready
+      agent_readiness: 44.0
       apps:
       - JustCall
       - Talkdesk
       band: strong
       in_catalog: true
-      kin_score: 65.0
+      kin_score: 55.2
       mcp:
         status: none
       name: Keap
@@ -2844,14 +2868,14 @@ stack:
       - Small Business
       tier: declared
       url: /providers/keap/
-    - agent_band: agent-aware
-      agent_readiness: 26.7
+    - agent_band: agent-ready
+      agent_readiness: 33.7
       apps:
       - Aircall
       - JustCall
       band: developing
       in_catalog: true
-      kin_score: 46.2
+      kin_score: 49.9
       mcp:
         status: none
       name: Copper
@@ -2872,9 +2896,9 @@ stack:
       apps:
       - Aircall
       - JustCall
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.2
+      kin_score: 39.4
       mcp:
         status: none
       name: Freshsales
@@ -2891,13 +2915,13 @@ stack:
       tier: declared
       url: /providers/freshsales/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 54.1
       apps:
       - Aircall
       - JustCall
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -2921,7 +2945,7 @@ stack:
       - JustCall
       band: thin
       in_catalog: true
-      kin_score: 27.6
+      kin_score: 29.6
       mcp:
         status: none
       name: Odoo
@@ -2938,36 +2962,12 @@ stack:
       tier: declared
       url: /providers/odoo/
     - agent_band: agent-ready
-      agent_readiness: 44.8
-      apps:
-      - Aircall
-      - JustCall
-      band: emerging
-      in_catalog: true
-      kin_score: 20.0
-      mcp:
-        source: https://docs.attio.com/mcp/overview
-        status: verified
-      name: Attio
-      slug: attio
-      sources:
-      - https://aircall.io/integrations/
-      - https://justcall.io/integrations/
-      status: profiled
-      tags:
-      - CRM
-      - Companies
-      - Contacts
-      - Sales
-      tier: declared
-      url: /providers/attio/
-    - agent_band: agent-ready
-      agent_readiness: 58.1
+      agent_readiness: 58.7
       apps:
       - JustCall
       band: exemplar
       in_catalog: true
-      kin_score: 77.2
+      kin_score: 76.7
       mcp:
         source: https://developer.close.com/mcp
         status: verified
@@ -2992,7 +2992,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Aircall
       - Dialpad
@@ -3000,7 +3000,7 @@ stack:
       - Talkdesk
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk CTI
@@ -3017,15 +3017,40 @@ stack:
       - Sell
       tier: declared
       url: /providers/zendesk/
+    - agent_band: agent-ready
+      agent_readiness: 32.1
+      apps:
+      - Aircall
+      - JustCall
+      - Talkdesk
+      band: strong
+      in_catalog: true
+      kin_score: 63.4
+      mcp:
+        status: none
+      name: Help Scout
+      slug: helpscout
+      sources:
+      - https://aircall.io/integrations/
+      - https://justcall.io/integrations/
+      - https://www.talkdesk.com/integrations/
+      status: profiled
+      tags:
+      - Customer Service
+      - Email
+      - Help Desk
+      - Live Chat
+      tier: declared
+      url: /providers/helpscout/
     - agent_band: agent-aware
-      agent_readiness: 26.4
+      agent_readiness: 28.4
       apps:
       - Aircall
       - JustCall
       - Talkdesk
       band: developing
       in_catalog: true
-      kin_score: 53.6
+      kin_score: 54.2
       mcp:
         source: https://dev.frontapp.com/docs/mcp
         status: documented
@@ -3043,40 +3068,15 @@ stack:
       - Inbox
       tier: declared
       url: /providers/front/
-    - agent_band: agent-aware
-      agent_readiness: 24.8
-      apps:
-      - Aircall
-      - JustCall
-      - Talkdesk
-      band: developing
-      in_catalog: true
-      kin_score: 51.5
-      mcp:
-        status: none
-      name: Help Scout
-      slug: helpscout
-      sources:
-      - https://aircall.io/integrations/
-      - https://justcall.io/integrations/
-      - https://www.talkdesk.com/integrations/
-      status: profiled
-      tags:
-      - Customer Service
-      - Email
-      - Help Desk
-      - Live Chat
-      tier: declared
-      url: /providers/helpscout/
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Aircall
       - JustCall
       - Talkdesk
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -3102,7 +3102,7 @@ stack:
       - Talkdesk
       band: thin
       in_catalog: true
-      kin_score: 29.7
+      kin_score: 30.4
       mcp:
         status: none
       name: Freshdesk
@@ -3120,14 +3120,14 @@ stack:
       tier: declared
       url: /providers/freshdesk/
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 26.7
       apps:
       - Aircall
       - JustCall
       - Talkdesk
       band: thin
       in_catalog: true
-      kin_score: 26.4
+      kin_score: 26.6
       mcp:
         status: none
       name: Kustomer
@@ -3144,38 +3144,14 @@ stack:
       - Messaging
       tier: declared
       url: /providers/kustomer/
-    - agent_band: agent-aware
-      agent_readiness: 25.3
+    - agent_band: agent-ready
+      agent_readiness: 45.2
       apps:
       - Aircall
       - JustCall
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 42.5
-      mcp:
-        source: https://github.com/gorgias/mcp-cookbook
-        status: verified
-      name: Gorgias
-      slug: gorgias
-      sources:
-      - https://aircall.io/integrations/
-      - https://justcall.io/integrations/
-      status: profiled
-      tags:
-      - Customer Service
-      - E-Commerce
-      - Help Desk
-      - Shopify
-      tier: declared
-      url: /providers/gorgias/
-    - agent_band: agent-aware
-      agent_readiness: 16.9
-      apps:
-      - Aircall
-      - JustCall
-      band: thin
-      in_catalog: true
-      kin_score: 28.2
+      kin_score: 69.9
       mcp:
         source: https://www.zoho.com/mcp/
         status: verified
@@ -3192,13 +3168,37 @@ stack:
       - Ticketing
       tier: declared
       url: /providers/zoho-desk/
+    - agent_band: agent-aware
+      agent_readiness: 28.3
+      apps:
+      - Aircall
+      - JustCall
+      band: developing
+      in_catalog: true
+      kin_score: 41.4
+      mcp:
+        source: https://github.com/gorgias/mcp-cookbook
+        status: verified
+      name: Gorgias
+      slug: gorgias
+      sources:
+      - https://aircall.io/integrations/
+      - https://justcall.io/integrations/
+      status: profiled
+      tags:
+      - Customer Service
+      - E-Commerce
+      - Help Desk
+      - Shopify
+      tier: declared
+      url: /providers/gorgias/
     - agent_band: human-only
       agent_readiness: 0.6
       apps:
       - Aircall
       band: emerging
       in_catalog: true
-      kin_score: 12.2
+      kin_score: 12.3
       mcp:
         status: none
       name: Nicereply
@@ -3221,14 +3221,14 @@ stack:
       url: /capabilities/speech-voice/
       via_parent: Speech & Voice
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 60.4
+    - agent_band: agent-native
+      agent_readiness: 71.5
       apps:
       - Fonoster
       - jambonz
       band: exemplar
       in_catalog: true
-      kin_score: 83.2
+      kin_score: 90.6
       mcp:
         source: https://github.com/elevenlabs/elevenlabs-mcp
         status: verified
@@ -3246,13 +3246,13 @@ stack:
       tier: observed
       url: /providers/elevenlabs/
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 37.8
       apps:
       - Fonoster
       - jambonz
       band: exemplar
       in_catalog: true
-      kin_score: 68.6
+      kin_score: 72.7
       mcp:
         status: none
       name: Google
@@ -3268,38 +3268,14 @@ stack:
       - Speech Synthesis
       tier: observed
       url: /providers/google-cloud-text-to-speech/
-    - agent_band: agent-aware
-      agent_readiness: 25.8
-      apps:
-      - Fonoster
-      - jambonz
-      band: strong
-      in_catalog: true
-      kin_score: 57.9
-      mcp: &id005
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Microsoft Azure Speech
-      slug: azure-ai-speech
-      sources:
-      - https://github.com/fonoster/fonoster/tree/main/mods/apiserver/src/voice/tts
-      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
-      status: profiled
-      tags: &id006
-      - Artificial Intelligence
-      - Cloud
-      - Microsoft
-      - Speech
-      tier: observed
-      url: /providers/azure-ai-speech/
     - agent_band: agent-ready
-      agent_readiness: 35.9
+      agent_readiness: 59.1
       apps:
       - Fonoster
       - jambonz
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 66.9
       mcp: &id001
         source: https://github.com/deepgram/mcp
         status: verified
@@ -3316,13 +3292,37 @@ stack:
       - Transcription
       tier: observed
       url: /providers/deepgram/
+    - agent_band: agent-ready
+      agent_readiness: 31.8
+      apps:
+      - Fonoster
+      - jambonz
+      band: strong
+      in_catalog: true
+      kin_score: 59.4
+      mcp: &id005
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Microsoft Azure Speech
+      slug: azure-ai-speech
+      sources:
+      - https://github.com/fonoster/fonoster/tree/main/mods/apiserver/src/voice/tts
+      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
+      status: profiled
+      tags: &id006
+      - Artificial Intelligence
+      - Cloud
+      - Microsoft
+      - Speech
+      tier: observed
+      url: /providers/azure-ai-speech/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - jambonz
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp: &id003
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -3339,12 +3339,12 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 31.5
       apps:
       - jambonz
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 76.4
       mcp:
         status: none
       name: AWS Polly
@@ -3360,12 +3360,55 @@ stack:
       tier: observed
       url: /providers/amazon-polly/
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 48.9
+      apps:
+      - jambonz
+      band: exemplar
+      in_catalog: true
+      kin_score: 67.9
+      mcp:
+        status: none
+      name: xAI
+      slug: xai
+      sources:
+      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Foundation Models
+      - Grok
+      - LLM
+      tier: observed
+      url: /providers/xai/
+    - agent_band: agent-aware
+      agent_readiness: 23.6
       apps:
       - jambonz
       band: strong
       in_catalog: true
-      kin_score: 58.2
+      kin_score: 61.2
+      mcp:
+        source: https://github.com/murf-ai/murf-mcp
+        status: verified
+      name: Murf
+      slug: murf
+      sources:
+      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Text-to-Speech
+      - Voice
+      - Voiceover
+      tier: observed
+      url: /providers/murf/
+    - agent_band: agent-ready
+      agent_readiness: 44.1
+      apps:
+      - jambonz
+      band: strong
+      in_catalog: true
+      kin_score: 60.9
       mcp:
         status: none
       name: KugelAudio
@@ -3381,33 +3424,12 @@ stack:
       tier: observed
       url: /providers/kugelaudio/
     - agent_band: agent-ready
-      agent_readiness: 29.6
+      agent_readiness: 46.3
       apps:
       - jambonz
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.2
-      mcp:
-        status: none
-      name: Gradium
-      slug: gradium
-      sources:
-      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Company
-      - Text-to-Speech
-      - Voice AI
-      tier: observed
-      url: /providers/gradium/
-    - agent_band: agent-aware
-      agent_readiness: 28.2
-      apps:
-      - jambonz
-      band: developing
-      in_catalog: true
-      kin_score: 47.3
+      kin_score: 60.2
       mcp:
         status: none
       name: Mistral
@@ -3423,12 +3445,33 @@ stack:
       tier: observed
       url: /providers/mistral/
     - agent_band: agent-ready
-      agent_readiness: 29.0
+      agent_readiness: 33.1
       apps:
       - jambonz
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 36.5
+      kin_score: 60.0
+      mcp:
+        status: none
+      name: Inworld
+      slug: inworld
+      sources:
+      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Characters
+      - Games
+      - Voice
+      tier: observed
+      url: /providers/inworld/
+    - agent_band: agent-ready
+      agent_readiness: 52.9
+      apps:
+      - jambonz
+      band: strong
+      in_catalog: true
+      kin_score: 56.7
       mcp: &id007
         source: https://github.com/cartesia-ai/cartesia-mcp
         status: verified
@@ -3444,13 +3487,55 @@ stack:
       - Voice AI
       tier: observed
       url: /providers/cartesia-ai/
+    - agent_band: agent-ready
+      agent_readiness: 31.9
+      apps:
+      - jambonz
+      band: strong
+      in_catalog: true
+      kin_score: 55.9
+      mcp:
+        status: none
+      name: Gradium
+      slug: gradium
+      sources:
+      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Company
+      - Text-to-Speech
+      - Voice AI
+      tier: observed
+      url: /providers/gradium/
+    - agent_band: agent-ready
+      agent_readiness: 57.0
+      apps:
+      - jambonz
+      band: strong
+      in_catalog: true
+      kin_score: 54.4
+      mcp:
+        status: none
+      name: Fish Audio
+      slug: fish-audio
+      sources:
+      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
+      status: profiled
+      tags:
+      - Speech-to-Text
+      - Text-to-Speech
+      - Voice
+      - Voice Cloning
+      tier: observed
+      url: /providers/fish-audio/
     - agent_band: agent-aware
-      agent_readiness: 23.9
+      agent_readiness: 26.3
       apps:
       - jambonz
       band: thin
       in_catalog: true
-      kin_score: 35.3
+      kin_score: 36.6
       mcp:
         source: https://github.com/wellsaid-labs/wellsaid-mcp
         status: verified
@@ -3467,54 +3552,12 @@ stack:
       tier: observed
       url: /providers/wellsaid/
     - agent_band: agent-ready
-      agent_readiness: 51.9
+      agent_readiness: 29.1
       apps:
       - jambonz
       band: thin
       in_catalog: true
-      kin_score: 33.1
-      mcp:
-        status: none
-      name: Fish Audio
-      slug: fish-audio
-      sources:
-      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
-      status: profiled
-      tags:
-      - Speech-to-Text
-      - Text-to-Speech
-      - Voice
-      - Voice Cloning
-      tier: observed
-      url: /providers/fish-audio/
-    - agent_band: agent-ready
-      agent_readiness: 39.4
-      apps:
-      - jambonz
-      band: thin
-      in_catalog: true
-      kin_score: 32.3
-      mcp:
-        status: none
-      name: xAI
-      slug: xai
-      sources:
-      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Foundation Models
-      - Grok
-      - LLM
-      tier: observed
-      url: /providers/xai/
-    - agent_band: agent-aware
-      agent_readiness: 26.1
-      apps:
-      - jambonz
-      band: thin
-      in_catalog: true
-      kin_score: 31.6
+      kin_score: 34.5
       mcp:
         source: https://github.com/resemble-ai/resemble-mcp
         status: verified
@@ -3531,97 +3574,12 @@ stack:
       tier: observed
       url: /providers/resemble-ai/
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 48.6
       apps:
       - jambonz
       band: thin
       in_catalog: true
-      kin_score: 30.6
-      mcp:
-        status: none
-      name: Inworld
-      slug: inworld
-      sources:
-      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Characters
-      - Games
-      - Voice
-      tier: observed
-      url: /providers/inworld/
-    - agent_band: agent-aware
-      agent_readiness: 16.3
-      apps:
-      - jambonz
-      band: thin
-      in_catalog: true
-      kin_score: 28.3
-      mcp:
-        source: https://github.com/murf-ai/murf-mcp
-        status: verified
-      name: Murf
-      slug: murf
-      sources:
-      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Text-to-Speech
-      - Voice
-      - Voiceover
-      tier: observed
-      url: /providers/murf/
-    - agent_band: agent-aware
-      agent_readiness: 19.1
-      apps:
-      - jambonz
-      band: thin
-      in_catalog: true
-      kin_score: 27.0
-      mcp:
-        status: none
-      name: Speechify
-      slug: speechify
-      sources:
-      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Speech Synthesis
-      - Text-to-Speech
-      - Voice
-      tier: observed
-      url: /providers/speechify/
-    - agent_band: agent-ready
-      agent_readiness: 38.1
-      apps:
-      - jambonz
-      band: emerging
-      in_catalog: true
-      kin_score: 18.3
-      mcp:
-        status: none
-      name: Rime Labs
-      slug: rime-ai
-      sources:
-      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Real-Time
-      - Text-to-Speech
-      - Voice
-      tier: observed
-      url: /providers/rime-ai/
-    - agent_band: agent-aware
-      agent_readiness: 5.2
-      apps:
-      - jambonz
-      band: minimal
-      in_catalog: true
-      kin_score: 9.9
+      kin_score: 33.8
       mcp: &id009
         status: none
       name: NVIDIA Riva
@@ -3636,6 +3594,48 @@ stack:
       - Machine Learning
       tier: observed
       url: /providers/nvidia/
+    - agent_band: agent-aware
+      agent_readiness: 23.8
+      apps:
+      - jambonz
+      band: thin
+      in_catalog: true
+      kin_score: 30.1
+      mcp:
+        status: none
+      name: Speechify
+      slug: speechify
+      sources:
+      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Speech Synthesis
+      - Text-to-Speech
+      - Voice
+      tier: observed
+      url: /providers/speechify/
+    - agent_band: agent-aware
+      agent_readiness: 13.9
+      apps:
+      - jambonz
+      band: thin
+      in_catalog: true
+      kin_score: 28.1
+      mcp:
+        status: none
+      name: Rime Labs
+      slug: rime-ai
+      sources:
+      - https://github.com/jambonz/speech-utils/blob/main/lib/synth-audio.js
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Real-Time
+      - Text-to-Speech
+      - Voice
+      tier: observed
+      url: /providers/rime-ai/
   - capability:
       attribution: API Evangelist extension
       id: AE-110.30.10
@@ -3645,13 +3645,13 @@ stack:
       via_parent: Speech & Voice
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.8
+      agent_readiness: 34.2
       apps:
       - Fonoster
       - jambonz
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 73.3
       mcp:
         status: none
       name: Google
@@ -3668,13 +3668,13 @@ stack:
       tier: observed
       url: /providers/google-cloud-speech-to-text/
     - agent_band: agent-ready
-      agent_readiness: 35.9
+      agent_readiness: 59.1
       apps:
       - Fonoster
       - jambonz
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 66.9
       mcp: *id001
       name: Deepgram
       slug: deepgram
@@ -3686,12 +3686,12 @@ stack:
       tier: observed
       url: /providers/deepgram/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - jambonz
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp: *id003
       name: OpenAI
       slug: openai
@@ -3701,13 +3701,13 @@ stack:
       tags: *id004
       tier: observed
       url: /providers/openai/
-    - agent_band: agent-ready
-      agent_readiness: 34.5
+    - agent_band: agent-aware
+      agent_readiness: 26.6
       apps:
       - jambonz
       band: exemplar
       in_catalog: true
-      kin_score: 75.6
+      kin_score: 77.7
       mcp:
         status: none
       name: AWS (Transcribe)
@@ -3722,72 +3722,13 @@ stack:
       - Speech Recognition
       tier: observed
       url: /providers/amazon-transcribe/
-    - agent_band: agent-aware
-      agent_readiness: 25.8
-      apps:
-      - jambonz
-      band: strong
-      in_catalog: true
-      kin_score: 57.9
-      mcp: *id005
-      name: Microsoft Azure Speech
-      slug: azure-ai-speech
-      sources:
-      - https://github.com/jambonz/jambonz-feature-server/blob/main/lib/utils/transcription-utils.js
-      status: profiled
-      tags: *id006
-      tier: observed
-      url: /providers/azure-ai-speech/
     - agent_band: agent-ready
-      agent_readiness: 33.6
+      agent_readiness: 66.6
       apps:
       - jambonz
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 49.4
-      mcp:
-        source: https://github.com/gladiaio/gladia-mcp
-        status: verified
-      name: Gladia
-      slug: gladia
-      sources:
-      - https://github.com/jambonz/jambonz-feature-server/blob/main/lib/utils/transcription-utils.js
-      status: profiled
-      tags:
-      - Audio Intelligence
-      - Real-Time
-      - Speech-to-Text
-      - Transcription
-      tier: observed
-      url: /providers/gladia/
-    - agent_band: agent-aware
-      agent_readiness: 27.9
-      apps:
-      - jambonz
-      band: developing
-      in_catalog: true
-      kin_score: 48.0
-      mcp:
-        status: none
-      name: Nuance
-      slug: nuance
-      sources:
-      - https://github.com/jambonz/jambonz-feature-server/blob/main/lib/utils/transcription-utils.js
-      status: profiled
-      tags:
-      - Company
-      - Conversational AI
-      - Natural Language Understanding
-      - Speech Recognition
-      tier: observed
-      url: /providers/nuance/
-    - agent_band: agent-ready
-      agent_readiness: 39.0
-      apps:
-      - jambonz
-      band: developing
-      in_catalog: true
-      kin_score: 46.4
+      kin_score: 72.4
       mcp:
         source: https://github.com/AssemblyAI/assemblyai-mcp
         status: verified
@@ -3803,13 +3744,88 @@ stack:
       - Transcription
       tier: observed
       url: /providers/assemblyai/
-    - agent_band: agent-aware
-      agent_readiness: 26.3
+    - agent_band: agent-ready
+      agent_readiness: 31.8
+      apps:
+      - jambonz
+      band: strong
+      in_catalog: true
+      kin_score: 59.4
+      mcp: *id005
+      name: Microsoft Azure Speech
+      slug: azure-ai-speech
+      sources:
+      - https://github.com/jambonz/jambonz-feature-server/blob/main/lib/utils/transcription-utils.js
+      status: profiled
+      tags: *id006
+      tier: observed
+      url: /providers/azure-ai-speech/
+    - agent_band: agent-ready
+      agent_readiness: 52.9
+      apps:
+      - jambonz
+      band: strong
+      in_catalog: true
+      kin_score: 56.7
+      mcp: *id007
+      name: Cartesia
+      slug: cartesia-ai
+      sources:
+      - https://github.com/jambonz/jambonz-feature-server/blob/main/lib/utils/transcription-utils.js
+      status: profiled
+      tags: *id008
+      tier: observed
+      url: /providers/cartesia-ai/
+    - agent_band: agent-ready
+      agent_readiness: 39.9
       apps:
       - jambonz
       band: developing
       in_catalog: true
-      kin_score: 44.9
+      kin_score: 51.5
+      mcp:
+        source: https://github.com/gladiaio/gladia-mcp
+        status: verified
+      name: Gladia
+      slug: gladia
+      sources:
+      - https://github.com/jambonz/jambonz-feature-server/blob/main/lib/utils/transcription-utils.js
+      status: profiled
+      tags:
+      - Audio Intelligence
+      - Real-Time
+      - Speech-to-Text
+      - Transcription
+      tier: observed
+      url: /providers/gladia/
+    - agent_band: agent-ready
+      agent_readiness: 31.4
+      apps:
+      - jambonz
+      band: developing
+      in_catalog: true
+      kin_score: 47.7
+      mcp:
+        status: none
+      name: Nuance
+      slug: nuance
+      sources:
+      - https://github.com/jambonz/jambonz-feature-server/blob/main/lib/utils/transcription-utils.js
+      status: profiled
+      tags:
+      - Company
+      - Conversational AI
+      - Natural Language Understanding
+      - Speech Recognition
+      tier: observed
+      url: /providers/nuance/
+    - agent_band: agent-ready
+      agent_readiness: 29.8
+      apps:
+      - jambonz
+      band: developing
+      in_catalog: true
+      kin_score: 46.7
       mcp:
         status: none
       name: Speechmatics
@@ -3824,29 +3840,50 @@ stack:
       - Transcription
       tier: observed
       url: /providers/speechmatics/
+    - agent_band: agent-aware
+      agent_readiness: 23.6
+      apps:
+      - jambonz
+      band: developing
+      in_catalog: true
+      kin_score: 42.8
+      mcp:
+        status: none
+      name: IBM Watson
+      slug: ibm-watson
+      sources:
+      - https://github.com/jambonz/jambonz-feature-server/blob/main/lib/utils/transcription-utils.js
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - IBM
+      - Machine Learning
+      - Natural Language Processing
+      tier: observed
+      url: /providers/ibm-watson/
     - agent_band: agent-ready
-      agent_readiness: 29.0
+      agent_readiness: 48.6
       apps:
       - jambonz
       band: thin
       in_catalog: true
-      kin_score: 36.5
-      mcp: *id007
-      name: Cartesia
-      slug: cartesia-ai
+      kin_score: 33.8
+      mcp: *id009
+      name: NVIDIA Riva
+      slug: nvidia
       sources:
       - https://github.com/jambonz/jambonz-feature-server/blob/main/lib/utils/transcription-utils.js
       status: profiled
-      tags: *id008
+      tags: *id010
       tier: observed
-      url: /providers/cartesia-ai/
+      url: /providers/nvidia/
     - agent_band: human-only
       agent_readiness: 2.5
       apps:
       - jambonz
       band: thin
       in_catalog: true
-      kin_score: 31.9
+      kin_score: 32.0
       mcp:
         status: none
       name: Soniox
@@ -3888,7 +3925,7 @@ stack:
       - jambonz
       band: emerging
       in_catalog: true
-      kin_score: 25.3
+      kin_score: 25.5
       mcp:
         status: unknown
       name: Cobalt Speech
@@ -3909,7 +3946,7 @@ stack:
       - jambonz
       band: emerging
       in_catalog: true
-      kin_score: 20.9
+      kin_score: 21.0
       mcp:
         status: none
       name: Houndify (SoundHound)
@@ -3924,43 +3961,6 @@ stack:
       - Voice AI
       tier: observed
       url: /providers/soundhound/
-    - agent_band: human-only
-      agent_readiness: 0.6
-      apps:
-      - jambonz
-      band: emerging
-      in_catalog: true
-      kin_score: 18.5
-      mcp:
-        status: none
-      name: IBM Watson
-      slug: ibm-watson
-      sources:
-      - https://github.com/jambonz/jambonz-feature-server/blob/main/lib/utils/transcription-utils.js
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - IBM
-      - Machine Learning
-      - Natural Language Processing
-      tier: observed
-      url: /providers/ibm-watson/
-    - agent_band: agent-aware
-      agent_readiness: 5.2
-      apps:
-      - jambonz
-      band: minimal
-      in_catalog: true
-      kin_score: 9.9
-      mcp: *id009
-      name: NVIDIA Riva
-      slug: nvidia
-      sources:
-      - https://github.com/jambonz/jambonz-feature-server/blob/main/lib/utils/transcription-utils.js
-      status: profiled
-      tags: *id010
-      tier: observed
-      url: /providers/nvidia/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -3987,13 +3987,13 @@ stack:
       via_parent: Speech & Voice
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.4
+      agent_readiness: 57.9
       apps:
       - Aircall
       - JustCall
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 72.8
       mcp:
         source: https://docs.fireflies.ai/mcp-tools/overview
         status: verified
@@ -4011,13 +4011,13 @@ stack:
       tier: declared
       url: /providers/fireflies/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 53.9
       apps:
       - Aircall
       - JustCall
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 63.3
       mcp:
         status: none
       name: Gong
@@ -4034,12 +4034,12 @@ stack:
       tier: declared
       url: /providers/gong/
     - agent_band: agent-ready
-      agent_readiness: 43.7
+      agent_readiness: 42.9
       apps:
       - Aircall
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 61.4
       mcp:
         source: https://www.avoma.com/agentic-platform/mcp
         status: documented
@@ -4064,14 +4064,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 51.5
       apps:
       - Aircall
       - JustCall
       - Talkdesk
       band: exemplar
       in_catalog: true
-      kin_score: 78.7
+      kin_score: 73.8
       mcp:
         status: none
       name: Outreach
@@ -4089,13 +4089,13 @@ stack:
       tier: declared
       url: /providers/outreach/
     - agent_band: agent-native
-      agent_readiness: 44.4
+      agent_readiness: 52.2
       apps:
       - Aircall
       - JustCall
       band: strong
       in_catalog: true
-      kin_score: 62.7
+      kin_score: 62.6
       mcp:
         status: none
       name: Salesloft
@@ -4120,12 +4120,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 29.8
       apps:
       - Talkdesk
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 67.5
+      kin_score: 61.2
       mcp:
         status: none
       name: athenahealth
@@ -4141,12 +4141,12 @@ stack:
       tier: declared
       url: /providers/athenahealth/
     - agent_band: agent-ready
-      agent_readiness: 36.8
+      agent_readiness: 36.3
       apps:
       - Talkdesk
       band: strong
       in_catalog: true
-      kin_score: 60.5
+      kin_score: 61.2
       mcp:
         status: none
       name: Epic
@@ -4162,12 +4162,12 @@ stack:
       tier: declared
       url: /providers/epic-systems/
     - agent_band: agent-ready
-      agent_readiness: 32.2
+      agent_readiness: 41.7
       apps:
       - Talkdesk
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.3
+      kin_score: 57.1
       mcp:
         status: none
       name: Oracle Cerner
@@ -4177,8 +4177,8 @@ stack:
       status: profiled
       tags:
       - Bulk FHIR
-      - CapabilityStatement
-      - CareAware
+      - Capability Statement
+      - Care Aware
       - Cerner Millennium
       tier: declared
       url: /providers/oracle-health/
@@ -4191,12 +4191,12 @@ stack:
       via_parent: Voice & Telephony
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Fonoster
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp: &id011
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -4213,12 +4213,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-ready
-      agent_readiness: 54.3
+      agent_readiness: 51.5
       apps:
       - Talkdesk
       band: exemplar
       in_catalog: true
-      kin_score: 69.1
+      kin_score: 68.2
       mcp:
         status: none
       name: Zoom Phone
@@ -4247,7 +4247,7 @@ stack:
       - Talkdesk
       band: minimal
       in_catalog: true
-      kin_score: 7.9
+      kin_score: 8.2
       mcp:
         status: none
       name: Verint (WFM Cloud)
@@ -4270,12 +4270,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.3
+      agent_readiness: 42.4
       apps:
       - Talkdesk
       band: strong
       in_catalog: true
-      kin_score: 61.9
+      kin_score: 62.8
       mcp:
         status: none
       name: ServiceNow
@@ -4298,13 +4298,13 @@ stack:
       url: /capabilities/insurance-claims-management/
       via_parent: null
     providers:
-    - agent_band: agent-native
-      agent_readiness: 41.2
+    - agent_band: agent-ready
+      agent_readiness: 33.7
       apps:
       - Talkdesk
       band: strong
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 63.3
       mcp:
         status: none
       name: Guidewire ClaimCenter
@@ -4328,12 +4328,12 @@ stack:
       via_parent: Contact Centre Operations Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 24.8
+      agent_readiness: 24.3
       apps:
       - Aircall
       band: strong
       in_catalog: true
-      kin_score: 60.3
+      kin_score: 59.4
       mcp:
         status: none
       name: Klaus
@@ -4357,12 +4357,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.0
+      agent_readiness: 58.1
       apps:
       - JustCall
       band: exemplar
       in_catalog: true
-      kin_score: 68.6
+      kin_score: 69.5
       mcp:
         source: https://docs.apollo.io/docs/apollo-mcp
         status: verified
@@ -4389,13 +4389,13 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Aircall
       - JustCall
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -4413,13 +4413,13 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 31.1
+      agent_readiness: 39.3
       apps:
       - Aircall
       - JustCall
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.5
+      kin_score: 71.6
       mcp:
         source: https://pipedream.com/docs/connect/mcp
         status: verified
@@ -4437,13 +4437,13 @@ stack:
       tier: declared
       url: /providers/pipedream/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - Aircall
       - JustCall
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -4461,12 +4461,12 @@ stack:
       tier: declared
       url: /providers/make/
     - agent_band: agent-ready
-      agent_readiness: 60.3
+      agent_readiness: 60.6
       apps:
       - Aircall
       band: exemplar
       in_catalog: true
-      kin_score: 89.5
+      kin_score: 86.9
       mcp:
         source: https://docs.tray.ai/
         status: documented
@@ -4483,12 +4483,12 @@ stack:
       tier: declared
       url: /providers/tray-ai/
     - agent_band: agent-ready
-      agent_readiness: 53.8
+      agent_readiness: 55.7
       apps:
       - Talkdesk
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 69.4
       mcp:
         source: https://docs.workato.com/mcp.html
         status: verified
@@ -4513,13 +4513,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Dialpad
       - JustCall
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -4537,13 +4537,13 @@ stack:
       tier: declared
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 38.2
+      agent_readiness: 36.2
       apps:
       - JustCall
       - Talkdesk
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 60.5
       mcp:
         source: https://docs.cloud.google.com/mcp/supported-products
         status: verified
@@ -4561,34 +4561,12 @@ stack:
       tier: declared
       url: /providers/google-people/
     - agent_band: agent-ready
-      agent_readiness: 42.9
-      apps:
-      - JustCall
-      band: exemplar
-      in_catalog: true
-      kin_score: 70.8
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Microsoft Outlook
-      slug: microsoft-outlook
-      sources:
-      - https://justcall.io/integrations/
-      status: profiled
-      tags:
-      - Calendar
-      - Contacts
-      - Email
-      - Enterprise
-      tier: declared
-      url: /providers/microsoft-outlook/
-    - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - Dialpad
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -4604,6 +4582,28 @@ stack:
       - Google
       tier: declared
       url: /providers/google-gmail/
+    - agent_band: agent-ready
+      agent_readiness: 44.4
+      apps:
+      - JustCall
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.2
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Microsoft Outlook
+      slug: microsoft-outlook
+      sources:
+      - https://justcall.io/integrations/
+      status: profiled
+      tags:
+      - Calendar
+      - Contacts
+      - Email
+      - Enterprise
+      tier: declared
+      url: /providers/microsoft-outlook/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.40.10
@@ -4613,14 +4613,14 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Aircall
       - JustCall
       - Talkdesk
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -4639,13 +4639,13 @@ stack:
       tier: declared
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Aircall
       - Talkdesk
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -4670,13 +4670,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.2
+      agent_readiness: 33.1
       apps:
       - Aircall
       - JustCall
       band: thin
       in_catalog: true
-      kin_score: 34.2
+      kin_score: 35.9
       mcp:
         source: https://github.com/fivetran/fivetran-mcp
         status: verified
@@ -4699,7 +4699,7 @@ stack:
       - Aircall
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -4715,12 +4715,12 @@ stack:
       tier: declared
       url: /providers/segment/
     - agent_band: agent-aware
-      agent_readiness: 24.1
+      agent_readiness: 27.2
       apps:
       - Aircall
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 38.2
       mcp:
         source: https://www.geckoboard.com/product/metrics-mcp/
         status: verified
@@ -4745,12 +4745,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Fonoster
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp: *id011
       name: Twilio
       slug: twilio
@@ -4761,12 +4761,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-native
-      agent_readiness: 60.3
+      agent_readiness: 64.5
       apps:
       - Aircall
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 71.6
+      kin_score: 66.4
       mcp:
         source: https://github.com/sinch/sinch-mcp-server
         status: verified
@@ -4791,12 +4791,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Aircall
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id013
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -4821,7 +4821,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Fonoster
       band: exemplar
@@ -4851,12 +4851,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Aircall
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id013
       name: Firebase
       slug: google-firebase
@@ -4874,13 +4874,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Aircall
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -4904,12 +4904,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.4
+      agent_readiness: 50.9
       apps:
       - JustCall
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.5
+      kin_score: 63.4
       mcp:
         source: https://developer.calendly.com/calendly-mcp-server
         status: documented
@@ -4934,12 +4934,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Talkdesk
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -4964,12 +4964,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Aircall
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp Messaging Channel
@@ -4994,13 +4994,29 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
+    - agent_band: agent-native
+      agent_readiness: 58.9
       apps:
       - Fonoster
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 87.7
+      mcp: *id003
+      name: '@langchain/openai'
+      slug: openai
+      sources:
+      - https://github.com/fonoster/fonoster/blob/main/mods/autopilot/package.json
+      status: profiled
+      tags: *id004
+      tier: observed
+      url: /providers/openai/
+    - agent_band: agent-ready
+      agent_readiness: 52.5
+      apps:
+      - Fonoster
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -5016,29 +5032,13 @@ stack:
       - LLM
       tier: observed
       url: /providers/anthropic/
-    - agent_band: agent-native
-      agent_readiness: 57.5
+    - agent_band: agent-ready
+      agent_readiness: 43.2
       apps:
       - Fonoster
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
-      mcp: *id003
-      name: '@langchain/openai'
-      slug: openai
-      sources:
-      - https://github.com/fonoster/fonoster/blob/main/mods/autopilot/package.json
-      status: profiled
-      tags: *id004
-      tier: observed
-      url: /providers/openai/
-    - agent_band: agent-ready
-      agent_readiness: 35.0
-      apps:
-      - Fonoster
-      band: strong
-      in_catalog: true
-      kin_score: 61.7
+      kin_score: 74.3
       mcp:
         status: none
       name: '@langchain/google-genai'
@@ -5053,34 +5053,13 @@ stack:
       - Embeddings
       tier: observed
       url: /providers/google-gemini/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 30.6
       apps:
       - Fonoster
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 37.7
-      mcp:
-        status: none
-      name: '@langchain/ollama'
-      slug: ollama
-      sources:
-      - https://github.com/fonoster/fonoster/blob/main/mods/autopilot/package.json
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - LLM
-      - Models
-      - Ollama
-      tier: observed
-      url: /providers/ollama/
-    - agent_band: agent-aware
-      agent_readiness: 21.2
-      apps:
-      - Fonoster
-      band: thin
-      in_catalog: true
-      kin_score: 32.3
+      kin_score: 66.8
       mcp:
         source: https://github.com/groq/groq-mcp-server
         status: verified
@@ -5096,6 +5075,27 @@ stack:
       - LPU
       tier: observed
       url: /providers/groq/
+    - agent_band: agent-ready
+      agent_readiness: 41.3
+      apps:
+      - Fonoster
+      band: developing
+      in_catalog: true
+      kin_score: 50.8
+      mcp:
+        status: none
+      name: '@langchain/ollama'
+      slug: ollama
+      sources:
+      - https://github.com/fonoster/fonoster/blob/main/mods/autopilot/package.json
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - LLM
+      - Models
+      - Ollama
+      tier: observed
+      url: /providers/ollama/
   layer: agent
 summary:
   coverage_pct: 98.9
@@ -5108,7 +5108,7 @@ summary:
     unchecked: 1
     verified: 40
   mcp_verified: 40
-  mean_kin_score: 53.6
+  mean_kin_score: 59.3
   observed: 39
   queued: 1
   reference_apps: 6

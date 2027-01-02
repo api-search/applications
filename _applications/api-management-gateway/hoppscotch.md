@@ -48,10 +48,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id001
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -79,10 +79,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id003
       status: none
     slug: google-identity-platform
@@ -109,10 +109,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id005
       status: none
     slug: microsoft-entra
@@ -138,11 +138,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id007
       source: https://github.com/PostHog/mcp
       status: verified
@@ -168,10 +168,10 @@ noindex: false
 permalink: /applications/api-management-gateway/hoppscotch/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id001
   name: GitHub
   slug: github
@@ -179,10 +179,10 @@ providers:
   tags: *id002
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id003
   name: Google sign-in
   slug: google-identity-platform
@@ -190,21 +190,21 @@ providers:
   tags: *id004
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id005
   name: Microsoft sign-in
   slug: microsoft-entra
   status: profiled
   tags: *id006
   url: /providers/microsoft-entra/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id007
   name: PostHog
   slug: posthog

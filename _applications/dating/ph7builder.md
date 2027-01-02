@@ -74,10 +74,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -105,10 +105,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.6
+    agent_readiness: 56.0
     band: developing
     in_catalog: true
-    kin_score: 44.7
+    kin_score: 45.6
     mcp: &id003
       status: none
     slug: braintree
@@ -134,11 +134,11 @@ integrations:
     via_parent: SMS & Messaging Apps
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 28.9
+    agent_band: agent-aware
+    agent_readiness: 26.5
     band: thin
     in_catalog: true
-    kin_score: 38.8
+    kin_score: 38.9
     mcp: &id005
       status: none
     slug: clickatell
@@ -168,7 +168,7 @@ integrations:
     agent_readiness: 32.7
     band: developing
     in_catalog: true
-    kin_score: 41.2
+    kin_score: 43.5
     mcp: &id007
       source: https://github.com/Automattic/mcp-server-gravatar
       status: verified
@@ -195,11 +195,11 @@ integrations:
     via_parent: Device & IP Location
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.7
+    agent_band: agent-ready
+    agent_readiness: 28.6
     band: thin
     in_catalog: true
-    kin_score: 31.5
+    kin_score: 33.9
     mcp: &id009
       status: none
     slug: maxmind
@@ -225,17 +225,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: minimal
+    in_catalog: true
+    kin_score: 0.0
     mcp: &id011
       status: unchecked
     slug: skeerel
-    status: queued for profiling
-    tags: &id012 []
-    url: null
+    status: profiled
+    tags: &id012
+    - Checkout
+    - Company
+    - E-Commerce
+    - Payments
+    url: /providers/skeerel/
   layer: common
   name: Skeerel
   provider: skeerel
@@ -252,7 +256,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -283,10 +287,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id015
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -312,10 +316,10 @@ noindex: false
 permalink: /applications/dating/ph7builder/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id001
   name: Amazon Web Services
   slug: amazon-web-services
@@ -323,21 +327,21 @@ providers:
   tags: *id002
   url: /providers/amazon-web-services/
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 56.0
   band: developing
   in_catalog: true
-  kin_score: 44.7
+  kin_score: 45.6
   mcp: *id003
   name: Braintree
   slug: braintree
   status: profiled
   tags: *id004
   url: /providers/braintree/
-- agent_band: agent-ready
-  agent_readiness: 28.9
+- agent_band: agent-aware
+  agent_readiness: 26.5
   band: thin
   in_catalog: true
-  kin_score: 38.8
+  kin_score: 38.9
   mcp: *id005
   name: Clickatell
   slug: clickatell
@@ -348,37 +352,37 @@ providers:
   agent_readiness: 32.7
   band: developing
   in_catalog: true
-  kin_score: 41.2
+  kin_score: 43.5
   mcp: *id007
   name: Gravatar
   slug: gravatar
   status: profiled
   tags: *id008
   url: /providers/gravatar/
-- agent_band: agent-aware
-  agent_readiness: 23.7
+- agent_band: agent-ready
+  agent_readiness: 28.6
   band: thin
   in_catalog: true
-  kin_score: 31.5
+  kin_score: 33.9
   mcp: *id009
   name: MaxMind
   slug: maxmind
   status: profiled
   tags: *id010
   url: /providers/maxmind/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: minimal
+  in_catalog: true
+  kin_score: 0.0
   mcp: *id011
   name: Skeerel
   slug: skeerel
-  status: queued for profiling
+  status: profiled
   tags: *id012
-  url: null
+  url: /providers/skeerel/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -389,10 +393,10 @@ providers:
   tags: *id014
   url: /providers/stripe/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id015
   name: Twilio
   slug: twilio

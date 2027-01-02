@@ -109,10 +109,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id001
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -140,10 +140,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id003
       source: https://github.com/google/mcp
       status: verified
@@ -172,9 +172,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 27.3
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 25.5
+    kin_score: 27.7
     mcp: &id005
       status: none
     slug: hotjar
@@ -201,10 +201,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.5
+    agent_readiness: 36.2
     band: developing
     in_catalog: true
-    kin_score: 51.0
+    kin_score: 49.9
     mcp: &id007
       source: https://developers.intercom.com/docs/guides/mcp
       status: verified
@@ -232,10 +232,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id009
       status: none
     slug: mailchimp
@@ -261,11 +261,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id011
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -293,10 +293,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.8
-    band: developing
+    agent_readiness: 33.2
+    band: strong
     in_catalog: true
-    kin_score: 52.1
+    kin_score: 56.7
     mcp: &id013
       status: none
     slug: sendbird
@@ -323,7 +323,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -354,10 +354,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id017
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -388,7 +388,7 @@ integrations:
     agent_readiness: 43.7
     band: developing
     in_catalog: true
-    kin_score: 49.2
+    kin_score: 48.7
     mcp: &id019
       source: https://docs.voucherify.io/guides/voucherify-core-mcp
       status: verified
@@ -416,10 +416,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id021
       source: https://zapier.com/mcp
       status: verified
@@ -445,10 +445,10 @@ noindex: false
 permalink: /applications/resale-marketplace/sharetribe-hosted/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id001
   name: Google Analytics
   slug: google-analytics
@@ -456,10 +456,10 @@ providers:
   tags: *id002
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id003
   name: Google Calendar
   slug: google-calendar
@@ -468,9 +468,9 @@ providers:
   url: /providers/google-calendar/
 - agent_band: agent-aware
   agent_readiness: 27.3
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 25.5
+  kin_score: 27.7
   mcp: *id005
   name: Hotjar
   slug: hotjar
@@ -478,10 +478,10 @@ providers:
   tags: *id006
   url: /providers/hotjar/
 - agent_band: agent-ready
-  agent_readiness: 32.5
+  agent_readiness: 36.2
   band: developing
   in_catalog: true
-  kin_score: 51.0
+  kin_score: 49.9
   mcp: *id007
   name: Intercom
   slug: intercom
@@ -489,21 +489,21 @@ providers:
   tags: *id008
   url: /providers/intercom/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id009
   name: Mailchimp
   slug: mailchimp
   status: profiled
   tags: *id010
   url: /providers/mailchimp/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id011
   name: PayPal
   slug: paypal
@@ -511,10 +511,10 @@ providers:
   tags: *id012
   url: /providers/paypal/
 - agent_band: agent-ready
-  agent_readiness: 31.8
-  band: developing
+  agent_readiness: 33.2
+  band: strong
   in_catalog: true
-  kin_score: 52.1
+  kin_score: 56.7
   mcp: *id013
   name: Sendbird
   slug: sendbird
@@ -522,7 +522,7 @@ providers:
   tags: *id014
   url: /providers/sendbird/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -533,10 +533,10 @@ providers:
   tags: *id016
   url: /providers/stripe/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id017
   name: Twilio
   slug: twilio
@@ -547,7 +547,7 @@ providers:
   agent_readiness: 43.7
   band: developing
   in_catalog: true
-  kin_score: 49.2
+  kin_score: 48.7
   mcp: *id019
   name: Voucherify
   slug: voucherify
@@ -555,10 +555,10 @@ providers:
   tags: *id020
   url: /providers/voucherify/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id021
   name: Zapier
   slug: zapier

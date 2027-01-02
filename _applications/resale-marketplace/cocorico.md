@@ -72,11 +72,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id001
       status: none
     slug: facebook
@@ -103,10 +103,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id003
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -134,10 +134,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id005
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -165,10 +165,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.3
+    agent_readiness: 35.3
     band: thin
     in_catalog: true
-    kin_score: 37.3
+    kin_score: 38.0
     mcp: &id007
       status: none
     slug: mangopay
@@ -218,11 +218,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/resale-marketplace/cocorico/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id001
   name: Facebook Login
   slug: facebook
@@ -230,10 +230,10 @@ providers:
   tags: *id002
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id003
   name: Google Analytics
   slug: google-analytics
@@ -241,10 +241,10 @@ providers:
   tags: *id004
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id005
   name: Google Maps Platform
   slug: google-maps
@@ -252,10 +252,10 @@ providers:
   tags: *id006
   url: /providers/google-maps/
 - agent_band: agent-ready
-  agent_readiness: 40.3
+  agent_readiness: 35.3
   band: thin
   in_catalog: true
-  kin_score: 37.3
+  kin_score: 38.0
   mcp: *id007
   name: Mangopay
   slug: mangopay

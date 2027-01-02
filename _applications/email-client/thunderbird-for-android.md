@@ -59,10 +59,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
+    agent_readiness: 37.2
     band: developing
     in_catalog: true
-    kin_score: 48.9
+    kin_score: 50.6
     mcp: &id001
       status: none
     slug: aol
@@ -119,10 +119,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id005
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -150,10 +150,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.7
+    agent_readiness: 43.5
     band: developing
     in_catalog: true
-    kin_score: 51.3
+    kin_score: 54.1
     mcp: &id007
       status: none
     slug: google-play
@@ -180,10 +180,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.8
-    band: thin
+    agent_readiness: 22.7
+    band: emerging
     in_catalog: true
-    kin_score: 26.3
+    kin_score: 24.4
     mcp: &id009
       source: https://github.com/mozilla/firefox-devtools-mcp
       status: verified
@@ -211,10 +211,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.8
+    kin_score: 70.2
     mcp: &id011
       source: https://github.com/microsoft/mcp
       status: verified
@@ -245,7 +245,7 @@ integrations:
     agent_readiness: 15.8
     band: developing
     in_catalog: true
-    kin_score: 42.6
+    kin_score: 42.5
     mcp: &id013
       status: none
     slug: yahoo
@@ -270,10 +270,10 @@ noindex: false
 permalink: /applications/email-client/thunderbird-for-android/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 35.3
+  agent_readiness: 37.2
   band: developing
   in_catalog: true
-  kin_score: 48.9
+  kin_score: 50.6
   mcp: *id001
   name: AOL Mail
   slug: aol
@@ -292,10 +292,10 @@ providers:
   tags: *id004
   url: /providers/fastmail/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id005
   name: Gmail
   slug: google-gmail
@@ -303,10 +303,10 @@ providers:
   tags: *id006
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 38.7
+  agent_readiness: 43.5
   band: developing
   in_catalog: true
-  kin_score: 51.3
+  kin_score: 54.1
   mcp: *id007
   name: Google Play Billing
   slug: google-play
@@ -314,10 +314,10 @@ providers:
   tags: *id008
   url: /providers/google-play/
 - agent_band: agent-aware
-  agent_readiness: 20.8
-  band: thin
+  agent_readiness: 22.7
+  band: emerging
   in_catalog: true
-  kin_score: 26.3
+  kin_score: 24.4
   mcp: *id009
   name: Mozilla Glean
   slug: mozilla
@@ -325,10 +325,10 @@ providers:
   tags: *id010
   url: /providers/mozilla/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.8
+  kin_score: 70.2
   mcp: *id011
   name: Outlook / Microsoft 365
   slug: microsoft-outlook
@@ -339,7 +339,7 @@ providers:
   agent_readiness: 15.8
   band: developing
   in_catalog: true
-  kin_score: 42.6
+  kin_score: 42.5
   mcp: *id013
   name: Yahoo Mail
   slug: yahoo

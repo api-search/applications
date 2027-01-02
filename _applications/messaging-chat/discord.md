@@ -84,10 +84,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id003
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -115,10 +115,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id019
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -146,10 +146,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id031
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -180,7 +180,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.9
+    kin_score: 23.0
     mcp: &id001
       status: none
     slug: amazon-music
@@ -206,11 +206,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_band: agent-ready
+    agent_readiness: 38.8
     band: developing
     in_catalog: true
-    kin_score: 46.3
+    kin_score: 51.8
     mcp: &id005
       status: none
     slug: bluesky
@@ -266,11 +266,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 14.8
+    agent_band: human-only
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.6
+    kin_score: 7.8
     mcp: &id009
       status: none
     slug: crunchyroll
@@ -294,10 +294,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.3
-    band: developing
+    agent_readiness: 39.7
+    band: strong
     in_catalog: true
-    kin_score: 48.7
+    kin_score: 61.3
     mcp: &id011
       source: https://github.com/eBay/npm-public-api-mcp
       status: verified
@@ -325,10 +325,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.0
+    agent_readiness: 22.5
     band: developing
     in_catalog: true
-    kin_score: 44.9
+    kin_score: 50.9
     mcp: &id013
       status: none
     slug: epic-games
@@ -354,11 +354,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id015
       status: none
     slug: facebook
@@ -385,10 +385,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id017
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -419,7 +419,7 @@ integrations:
     agent_readiness: 22.0
     band: emerging
     in_catalog: true
-    kin_score: 25.5
+    kin_score: 26.0
     mcp: &id021
       status: none
     slug: mastodon
@@ -445,11 +445,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id023
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -480,7 +480,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 21.9
+    kin_score: 19.4
     mcp: &id025
       status: none
     slug: playstation
@@ -507,10 +507,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 46.3
     band: strong
     in_catalog: true
-    kin_score: 64.4
+    kin_score: 65.5
     mcp: &id027
       source: https://github.com/reddit/devvit-mcp
       status: verified
@@ -537,11 +537,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 3.1
-    band: thin
+    agent_band: agent-native
+    agent_readiness: 40.8
+    band: strong
     in_catalog: true
-    kin_score: 31.3
+    kin_score: 61.2
     mcp: &id029
       source: https://github.com/Roblox/studio-rust-mcp-server
       status: verified
@@ -569,10 +569,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.7
-    band: developing
+    agent_readiness: 42.1
+    band: strong
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 62.0
     mcp: &id033
       status: none
     slug: spotify
@@ -600,9 +600,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 22.1
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 34.5
+    kin_score: 40.3
     mcp: &id035
       status: none
     slug: steam
@@ -628,11 +628,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_band: agent-ready
+    agent_readiness: 37.0
     band: developing
     in_catalog: true
-    kin_score: 40.5
+    kin_score: 45.5
     mcp: &id037
       status: none
     slug: tiktok
@@ -659,10 +659,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.9
-    band: developing
+    agent_readiness: 40.8
+    band: strong
     in_catalog: true
-    kin_score: 48.2
+    kin_score: 55.7
     mcp: &id039
       status: none
     slug: twitch
@@ -689,10 +689,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.9
+    agent_readiness: 63.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.1
     mcp: &id041
       source: https://github.com/xdevplatform/xmcp
       status: verified
@@ -720,10 +720,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 8.9
+    agent_readiness: 8.4
     band: strong
     in_catalog: true
-    kin_score: 65.0
+    kin_score: 57.6
     mcp: &id043
       status: none
     slug: microsoft-xbox
@@ -750,10 +750,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.4
+    agent_readiness: 40.9
     band: strong
     in_catalog: true
-    kin_score: 65.4
+    kin_score: 66.0
     mcp: &id045
       status: none
     slug: youtube
@@ -781,7 +781,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.9
+  kin_score: 23.0
   mcp: *id001
   name: Amazon Music
   slug: amazon-music
@@ -789,21 +789,21 @@ providers:
   tags: *id002
   url: /providers/amazon-music/
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id003
   name: AppsFlyer
   slug: appsflyer
   status: profiled
   tags: *id004
   url: /providers/appsflyer/
-- agent_band: agent-aware
-  agent_readiness: 25.7
+- agent_band: agent-ready
+  agent_readiness: 38.8
   band: developing
   in_catalog: true
-  kin_score: 46.3
+  kin_score: 51.8
   mcp: *id005
   name: Bluesky
   slug: bluesky
@@ -821,11 +821,11 @@ providers:
   status: profiled
   tags: *id008
   url: /providers/bungie/
-- agent_band: agent-aware
-  agent_readiness: 14.8
+- agent_band: human-only
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.6
+  kin_score: 7.8
   mcp: *id009
   name: Crunchyroll
   slug: crunchyroll
@@ -833,10 +833,10 @@ providers:
   tags: *id010
   url: /providers/crunchyroll/
 - agent_band: agent-ready
-  agent_readiness: 31.3
-  band: developing
+  agent_readiness: 39.7
+  band: strong
   in_catalog: true
-  kin_score: 48.7
+  kin_score: 61.3
   mcp: *id011
   name: eBay
   slug: ebay
@@ -844,21 +844,21 @@ providers:
   tags: *id012
   url: /providers/ebay/
 - agent_band: agent-aware
-  agent_readiness: 22.0
+  agent_readiness: 22.5
   band: developing
   in_catalog: true
-  kin_score: 44.9
+  kin_score: 50.9
   mcp: *id013
   name: Epic Games
   slug: epic-games
   status: profiled
   tags: *id014
   url: /providers/epic-games/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id015
   name: Facebook
   slug: facebook
@@ -866,10 +866,10 @@ providers:
   tags: *id016
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id017
   name: GitHub
   slug: github
@@ -877,10 +877,10 @@ providers:
   tags: *id018
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id019
   name: Google Analytics
   slug: google-analytics
@@ -891,18 +891,18 @@ providers:
   agent_readiness: 22.0
   band: emerging
   in_catalog: true
-  kin_score: 25.5
+  kin_score: 26.0
   mcp: *id021
   name: Mastodon
   slug: mastodon
   status: profiled
   tags: *id022
   url: /providers/mastodon/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id023
   name: PayPal
   slug: paypal
@@ -913,7 +913,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 21.9
+  kin_score: 19.4
   mcp: *id025
   name: PlayStation Network
   slug: playstation
@@ -921,21 +921,21 @@ providers:
   tags: *id026
   url: /providers/playstation/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 46.3
   band: strong
   in_catalog: true
-  kin_score: 64.4
+  kin_score: 65.5
   mcp: *id027
   name: Reddit
   slug: reddit
   status: profiled
   tags: *id028
   url: /providers/reddit/
-- agent_band: human-only
-  agent_readiness: 3.1
-  band: thin
+- agent_band: agent-native
+  agent_readiness: 40.8
+  band: strong
   in_catalog: true
-  kin_score: 31.3
+  kin_score: 61.2
   mcp: *id029
   name: Roblox
   slug: roblox
@@ -943,10 +943,10 @@ providers:
   tags: *id030
   url: /providers/roblox/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id031
   name: Sentry
   slug: sentry-system
@@ -954,10 +954,10 @@ providers:
   tags: *id032
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 32.7
-  band: developing
+  agent_readiness: 42.1
+  band: strong
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 62.0
   mcp: *id033
   name: Spotify
   slug: spotify
@@ -966,20 +966,20 @@ providers:
   url: /providers/spotify/
 - agent_band: agent-aware
   agent_readiness: 22.1
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 34.5
+  kin_score: 40.3
   mcp: *id035
   name: Steam
   slug: steam
   status: profiled
   tags: *id036
   url: /providers/steam/
-- agent_band: agent-aware
-  agent_readiness: 19.2
+- agent_band: agent-ready
+  agent_readiness: 37.0
   band: developing
   in_catalog: true
-  kin_score: 40.5
+  kin_score: 45.5
   mcp: *id037
   name: TikTok
   slug: tiktok
@@ -987,10 +987,10 @@ providers:
   tags: *id038
   url: /providers/tiktok/
 - agent_band: agent-ready
-  agent_readiness: 36.9
-  band: developing
+  agent_readiness: 40.8
+  band: strong
   in_catalog: true
-  kin_score: 48.2
+  kin_score: 55.7
   mcp: *id039
   name: Twitch
   slug: twitch
@@ -998,10 +998,10 @@ providers:
   tags: *id040
   url: /providers/twitch/
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   mcp: *id041
   name: X (Twitter)
   slug: x
@@ -1009,10 +1009,10 @@ providers:
   tags: *id042
   url: /providers/x/
 - agent_band: agent-aware
-  agent_readiness: 8.9
+  agent_readiness: 8.4
   band: strong
   in_catalog: true
-  kin_score: 65.0
+  kin_score: 57.6
   mcp: *id043
   name: Xbox
   slug: microsoft-xbox
@@ -1020,10 +1020,10 @@ providers:
   tags: *id044
   url: /providers/microsoft-xbox/
 - agent_band: agent-ready
-  agent_readiness: 41.4
+  agent_readiness: 40.9
   band: strong
   in_catalog: true
-  kin_score: 65.4
+  kin_score: 66.0
   mcp: *id045
   name: YouTube
   slug: youtube

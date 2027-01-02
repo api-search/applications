@@ -2615,7 +2615,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Dolibarr
       - ERPNext
@@ -2641,15 +2641,15 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Dolibarr
       - ERPNext
       - Odoo
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -2668,13 +2668,13 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-ready
-      agent_readiness: 45.9
+      agent_readiness: 46.4
       apps:
       - ERPNext
       - Odoo
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 56.3
       mcp:
         source: https://github.com/PaymobAccept/Paymob-AI-Integration-Skill
         status: documented
@@ -2691,14 +2691,14 @@ stack:
       - Payments
       tier: observed
       url: /providers/paymob/
-    - agent_band: agent-aware
-      agent_readiness: 27.7
+    - agent_band: agent-ready
+      agent_readiness: 45.2
       apps:
       - ERPNext
       - Odoo
       band: developing
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 52.1
       mcp: &id007
         source: https://github.com/razorpay/razorpay-mcp-server
         status: verified
@@ -2715,37 +2715,14 @@ stack:
       - Payments
       tier: observed
       url: /providers/razorpay/
-    - agent_band: agent-ready
-      agent_readiness: 53.6
-      apps:
-      - ERPNext
-      - Tryton
-      band: developing
-      in_catalog: true
-      kin_score: 44.7
-      mcp:
-        status: none
-      name: Braintree
-      slug: braintree
-      sources:
-      - https://github.com/frappe/payments/tree/develop/payments/payment_gateways/doctype/braintree_settings
-      - https://github.com/tryton/tryton/tree/default/modules/account_payment_braintree
-      status: profiled
-      tags:
-      - Mobile
-      - Payments
-      - Subscription
-      - Transaction
-      tier: observed
-      url: /providers/braintree/
     - agent_band: agent-aware
-      agent_readiness: 25.4
+      agent_readiness: 28.4
       apps:
       - Fishbowl
       - Odoo
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 45.8
       mcp:
         source: https://github.com/AuthorizeNet/authorize-net-mcp
         status: verified
@@ -2762,13 +2739,36 @@ stack:
       - Payments
       tier: observed
       url: /providers/authorizenet/
+    - agent_band: agent-ready
+      agent_readiness: 56.0
+      apps:
+      - ERPNext
+      - Tryton
+      band: developing
+      in_catalog: true
+      kin_score: 45.6
+      mcp:
+        status: none
+      name: Braintree
+      slug: braintree
+      sources:
+      - https://github.com/frappe/payments/tree/develop/payments/payment_gateways/doctype/braintree_settings
+      - https://github.com/tryton/tryton/tree/default/modules/account_payment_braintree
+      status: profiled
+      tags:
+      - Mobile
+      - Payments
+      - Subscription
+      - Transaction
+      tier: observed
+      url: /providers/braintree/
     - agent_band: agent-native
-      agent_readiness: 42.8
+      agent_readiness: 45.4
       apps:
       - Odoo
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 73.2
       mcp: &id003
         source: https://github.com/Adyen/adyen-mcp
         status: verified
@@ -2785,12 +2785,12 @@ stack:
       tier: observed
       url: /providers/adyen/
     - agent_band: agent-native
-      agent_readiness: 71.7
+      agent_readiness: 71.8
       apps:
       - Odoo
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 68.7
       mcp: &id005
         source: https://docs.mollie.com/docs/mcp-server
         status: verified
@@ -2807,33 +2807,12 @@ stack:
       tier: observed
       url: /providers/mollie/
     - agent_band: agent-ready
-      agent_readiness: 41.5
+      agent_readiness: 36.9
       apps:
       - Odoo
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.0
-      mcp:
-        status: none
-      name: Worldline
-      slug: wordline
-      sources:
-      - https://github.com/odoo/odoo/tree/master/addons/payment_worldline
-      status: profiled
-      tags:
-      - Acquiring
-      - Issuing
-      - Payment Processing
-      - Payments
-      tier: observed
-      url: /providers/wordline/
-    - agent_band: agent-ready
-      agent_readiness: 35.4
-      apps:
-      - Odoo
-      band: developing
-      in_catalog: true
-      kin_score: 53.3
+      kin_score: 58.2
       mcp:
         status: none
       name: Flutterwave
@@ -2849,12 +2828,55 @@ stack:
       tier: observed
       url: /providers/flutterwave/
     - agent_band: agent-ready
+      agent_readiness: 41.6
+      apps:
+      - Odoo
+      band: developing
+      in_catalog: true
+      kin_score: 52.9
+      mcp:
+        status: none
+      name: Worldline
+      slug: worldline
+      sources:
+      - https://github.com/odoo/odoo/tree/master/addons/payment_worldline
+      status: profiled
+      tags:
+      - Acquiring
+      - Financial Services
+      - Partners
+      - Payments
+      tier: observed
+      url: /providers/worldline/
+    - agent_band: agent-ready
+      agent_readiness: 50.8
+      apps:
+      - Odoo
+      band: developing
+      in_catalog: true
+      kin_score: 51.5
+      mcp: &id009
+        source: https://www.mercadopago.com.br/developers/en/docs/mcp-server/overview
+        status: verified
+      name: Mercado Pago
+      slug: mercado-pago
+      sources:
+      - https://github.com/odoo/odoo/tree/master/addons/payment_mercado_pago
+      status: profiled
+      tags: &id010
+      - Checkout
+      - Payments
+      - Point-of-Sale
+      - Subscription
+      tier: observed
+      url: /providers/mercado-pago/
+    - agent_band: agent-ready
       agent_readiness: 50.3
       apps:
       - ERPNext
       band: developing
       in_catalog: true
-      kin_score: 50.0
+      kin_score: 49.6
       mcp:
         source: https://developer.gocardless.com/mcp
         status: verified
@@ -2870,13 +2892,34 @@ stack:
       - Recurring Payments
       tier: observed
       url: /providers/gocardless/
+    - agent_band: agent-ready
+      agent_readiness: 30.5
+      apps:
+      - ERPNext
+      band: developing
+      in_catalog: true
+      kin_score: 48.2
+      mcp: &id011
+        status: none
+      name: M-Pesa
+      slug: mpesa
+      sources:
+      - https://github.com/frappe/payments/tree/develop/payments/payment_gateways/doctype/mpesa_settings
+      status: profiled
+      tags: &id012
+      - Fintech
+      - Kenya
+      - Mobile Money
+      - Payments
+      tier: observed
+      url: /providers/mpesa/
     - agent_band: agent-aware
-      agent_readiness: 24.6
+      agent_readiness: 25.7
       apps:
       - Odoo
       band: developing
       in_catalog: true
-      kin_score: 48.3
+      kin_score: 48.1
       mcp:
         status: none
       name: iyzico
@@ -2891,56 +2934,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/iyzico/
-    - agent_band: agent-ready
-      agent_readiness: 28.6
-      apps:
-      - ERPNext
-      band: developing
-      in_catalog: true
-      kin_score: 48.0
-      mcp: &id009
-        status: none
-      name: M-Pesa
-      slug: mpesa
-      sources:
-      - https://github.com/frappe/payments/tree/develop/payments/payment_gateways/doctype/mpesa_settings
-      status: profiled
-      tags: &id010
-      - Fintech
-      - Kenya
-      - Mobile Money
-      - Payments
-      tier: observed
-      url: /providers/mpesa/
     - agent_band: agent-aware
-      agent_readiness: 24.9
+      agent_readiness: 16.9
       apps:
       - Odoo
       band: developing
       in_catalog: true
-      kin_score: 40.4
-      mcp: &id011
-        source: https://www.mercadopago.com.br/developers/en/docs/mcp-server/overview
-        status: verified
-      name: Mercado Pago
-      slug: mercado-pago
-      sources:
-      - https://github.com/odoo/odoo/tree/master/addons/payment_mercado_pago
-      status: profiled
-      tags: &id012
-      - Checkout
-      - Payments
-      - Point-of-Sale
-      - Subscription
-      tier: observed
-      url: /providers/mercado-pago/
-    - agent_band: agent-aware
-      agent_readiness: 21.7
-      apps:
-      - Odoo
-      band: developing
-      in_catalog: true
-      kin_score: 40.1
+      kin_score: 40.6
       mcp:
         status: none
       name: Amazon Payment Services
@@ -2961,7 +2961,7 @@ stack:
       - Odoo
       band: thin
       in_catalog: true
-      kin_score: 38.9
+      kin_score: 36.3
       mcp:
         source: https://github.com/payu-intrepos/payu-developer-mcp
         status: verified
@@ -2983,7 +2983,7 @@ stack:
       - Odoo
       band: thin
       in_catalog: true
-      kin_score: 34.6
+      kin_score: 31.1
       mcp:
         status: none
       name: Buckaroo
@@ -2999,12 +2999,12 @@ stack:
       tier: observed
       url: /providers/buckaroo/
     - agent_band: agent-ready
-      agent_readiness: 33.2
+      agent_readiness: 36.2
       apps:
       - Odoo
       band: thin
       in_catalog: true
-      kin_score: 29.4
+      kin_score: 29.1
       mcp:
         status: none
       name: Xendit
@@ -3025,7 +3025,7 @@ stack:
       - Odoo
       band: thin
       in_catalog: true
-      kin_score: 27.5
+      kin_score: 28.6
       mcp:
         status: none
       name: Toss Payments
@@ -3046,7 +3046,7 @@ stack:
       - Odoo
       band: thin
       in_catalog: true
-      kin_score: 26.2
+      kin_score: 26.4
       mcp:
         status: none
       name: Nuvei
@@ -3067,7 +3067,7 @@ stack:
       - ERPNext
       band: emerging
       in_catalog: true
-      kin_score: 24.4
+      kin_score: 26.3
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=paytm
         status: verified
@@ -3105,12 +3105,12 @@ stack:
       tier: observed
       url: /providers/redsys/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 1.9
       apps:
       - Odoo
       band: emerging
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 14.9
       mcp: &id013
         status: none
       name: ECPay
@@ -3131,7 +3131,7 @@ stack:
       - Odoo
       band: minimal
       in_catalog: true
-      kin_score: 4.9
+      kin_score: 5.3
       mcp:
         status: unknown
       name: AsiaPay
@@ -3172,13 +3172,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.2
+      agent_readiness: 31.9
       apps:
       - Fishbowl
       - Tryton
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 27.9
+      kin_score: 40.6
       mcp:
         source: https://github.com/UPS-API/ups-mcp
         status: verified
@@ -3189,20 +3189,20 @@ stack:
       - https://www.fishbowlinventory.com/integrations
       status: profiled
       tags:
-      - Fortune 500
       - Logistics
+      - Package Delivery
       - Shipping
       - Supply Chain
       tier: observed
       url: /providers/ups/
     - agent_band: agent-ready
-      agent_readiness: 45.9
+      agent_readiness: 60.5
       apps:
       - Fishbowl
       - Katana
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.1
+      kin_score: 63.0
       mcp:
         status: none
       name: ShipStation
@@ -3219,12 +3219,12 @@ stack:
       tier: declared
       url: /providers/shipstation/
     - agent_band: agent-ready
-      agent_readiness: 48.2
+      agent_readiness: 63.9
       apps:
       - Tryton
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.6
+      kin_score: 81.8
       mcp:
         status: none
       name: Sendcloud
@@ -3240,12 +3240,12 @@ stack:
       tier: observed
       url: /providers/sendcloud/
     - agent_band: agent-ready
-      agent_readiness: 28.6
+      agent_readiness: 28.7
       apps:
       - Tryton
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.8
+      kin_score: 36.7
       mcp:
         status: none
       name: GLS (MyGLS)
@@ -3266,7 +3266,7 @@ stack:
       - Tryton
       band: minimal
       in_catalog: true
-      kin_score: 4.0
+      kin_score: 4.3
       mcp:
         status: none
       name: DPD
@@ -3282,12 +3282,12 @@ stack:
       tier: observed
       url: /providers/dpd/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 36.3
       apps:
       - Fishbowl
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 71.7
       mcp:
         status: none
       name: FedEx
@@ -3303,12 +3303,12 @@ stack:
       tier: declared
       url: /providers/fedex/
     - agent_band: agent-ready
-      agent_readiness: 36.8
+      agent_readiness: 47.5
       apps:
       - Katana
       band: developing
       in_catalog: true
-      kin_score: 53.3
+      kin_score: 53.6
       mcp:
         source: https://github.com/goshippo/ai
         status: verified
@@ -3325,33 +3325,12 @@ stack:
       tier: declared
       url: /providers/shippo/
     - agent_band: agent-native
-      agent_readiness: 39.5
+      agent_readiness: 44.0
       apps:
       - Fishbowl
       band: developing
       in_catalog: true
-      kin_score: 52.3
-      mcp:
-        status: none
-      name: DHL
-      slug: dhl
-      sources:
-      - https://www.fishbowlinventory.com/integrations
-      status: profiled
-      tags:
-      - E-Commerce
-      - Freight
-      - Logistics
-      - Shipping
-      tier: declared
-      url: /providers/dhl/
-    - agent_band: agent-native
-      agent_readiness: 51.8
-      apps:
-      - Fishbowl
-      band: developing
-      in_catalog: true
-      kin_score: 52.0
+      kin_score: 50.9
       mcp:
         status: none
       name: USPS
@@ -3366,13 +3345,34 @@ stack:
       - Shipping
       tier: declared
       url: /providers/usps/
+    - agent_band: agent-ready
+      agent_readiness: 40.3
+      apps:
+      - Fishbowl
+      band: developing
+      in_catalog: true
+      kin_score: 46.2
+      mcp:
+        status: none
+      name: DHL
+      slug: dhl
+      sources:
+      - https://www.fishbowlinventory.com/integrations
+      status: profiled
+      tags:
+      - E-Commerce
+      - Freight
+      - Logistics
+      - Shipping
+      tier: declared
+      url: /providers/dhl/
     - agent_band: human-only
-      agent_readiness: 4.9
+      agent_readiness: 4.7
       apps:
       - Fishbowl
       band: thin
       in_catalog: true
-      kin_score: 38.2
+      kin_score: 36.8
       mcp:
         status: none
       name: ShipWorks
@@ -3393,7 +3393,7 @@ stack:
       - Fishbowl
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 31.6
       mcp:
         status: unknown
       name: ShipRush
@@ -3414,7 +3414,7 @@ stack:
       - Katana
       band: emerging
       in_catalog: true
-      kin_score: 23.7
+      kin_score: 23.9
       mcp:
         status: unknown
       name: 2Ship
@@ -3435,7 +3435,7 @@ stack:
       - Fishbowl
       band: emerging
       in_catalog: true
-      kin_score: 14.1
+      kin_score: 14.4
       mcp:
         status: none
       name: OnTrac
@@ -3456,7 +3456,7 @@ stack:
       - Fishbowl
       band: emerging
       in_catalog: true
-      kin_score: 12.8
+      kin_score: 14.2
       mcp:
         status: unknown
       name: StarShip
@@ -3476,7 +3476,7 @@ stack:
       - Katana
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.6
       mcp:
         status: unknown
       name: Jikko
@@ -3497,7 +3497,7 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - ERPNext
       - Fishbowl
@@ -3505,7 +3505,7 @@ stack:
       - Tryton
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -3524,13 +3524,13 @@ stack:
       tier: observed
       url: /providers/shopify/
     - agent_band: agent-ready
-      agent_readiness: 56.3
+      agent_readiness: 45.2
       apps:
       - Fishbowl
       - Katana
       band: exemplar
       in_catalog: true
-      kin_score: 84.3
+      kin_score: 83.1
       mcp:
         source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
         status: verified
@@ -3548,13 +3548,13 @@ stack:
       tier: declared
       url: /providers/bigcommerce/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 37.7
       apps:
       - Fishbowl
       - Katana
       band: strong
       in_catalog: true
-      kin_score: 54.6
+      kin_score: 55.9
       mcp:
         source: https://developer.woocommerce.com/docs/features/mcp/
         status: verified
@@ -3588,13 +3588,13 @@ stack:
       tags: []
       tier: observed
       url: null
-    - agent_band: agent-aware
-      agent_readiness: 7.3
+    - agent_band: human-only
+      agent_readiness: 4.4
       apps:
       - Fishbowl
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 26.8
+      kin_score: 23.6
       mcp:
         status: unknown
       name: Zoey
@@ -3615,7 +3615,7 @@ stack:
       - Fishbowl
       band: emerging
       in_catalog: true
-      kin_score: 18.5
+      kin_score: 18.8
       mcp:
         status: none
       name: Web Shop Manager
@@ -3636,7 +3636,7 @@ stack:
       - Fishbowl
       band: emerging
       in_catalog: true
-      kin_score: 18.0
+      kin_score: 18.1
       mcp:
         status: none
       name: Adobe Commerce
@@ -3657,7 +3657,7 @@ stack:
       - Fishbowl
       band: emerging
       in_catalog: true
-      kin_score: 16.6
+      kin_score: 16.7
       mcp:
         status: none
       name: Zen Cart
@@ -3678,7 +3678,7 @@ stack:
       - Fishbowl
       band: emerging
       in_catalog: true
-      kin_score: 16.1
+      kin_score: 16.2
       mcp:
         status: none
       name: Shift4Shop
@@ -3699,7 +3699,7 @@ stack:
       - Fishbowl
       band: emerging
       in_catalog: true
-      kin_score: 15.4
+      kin_score: 15.6
       mcp:
         status: none
       name: Volusion
@@ -3723,7 +3723,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Odoo
       band: exemplar
@@ -3739,12 +3739,12 @@ stack:
       tier: observed
       url: /providers/stripe/
     - agent_band: agent-native
-      agent_readiness: 42.8
+      agent_readiness: 45.4
       apps:
       - Odoo
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 73.2
       mcp: *id003
       name: Adyen
       slug: adyen
@@ -3755,12 +3755,12 @@ stack:
       tier: observed
       url: /providers/adyen/
     - agent_band: agent-native
-      agent_readiness: 71.7
+      agent_readiness: 71.8
       apps:
       - Odoo
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 68.7
       mcp: *id005
       name: Mollie
       slug: mollie
@@ -3770,13 +3770,13 @@ stack:
       tags: *id006
       tier: observed
       url: /providers/mollie/
-    - agent_band: agent-aware
-      agent_readiness: 27.7
+    - agent_band: agent-ready
+      agent_readiness: 45.2
       apps:
       - Odoo
       band: developing
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 52.1
       mcp: *id007
       name: Razorpay
       slug: razorpay
@@ -3787,28 +3787,28 @@ stack:
       tier: observed
       url: /providers/razorpay/
     - agent_band: agent-ready
-      agent_readiness: 28.6
+      agent_readiness: 50.8
       apps:
       - Odoo
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 51.5
       mcp: *id009
-      name: M-Pesa (Safaricom)
-      slug: mpesa
+      name: Mercado Pago
+      slug: mercado-pago
       sources:
-      - https://github.com/odoo/odoo/tree/master/addons/pos_safaricom
+      - https://github.com/odoo/odoo/tree/master/addons/pos_mercado_pago
       status: profiled
       tags: *id010
       tier: observed
-      url: /providers/mpesa/
+      url: /providers/mercado-pago/
     - agent_band: agent-ready
-      agent_readiness: 53.2
+      agent_readiness: 61.7
       apps:
       - Odoo
       band: developing
       in_catalog: true
-      kin_score: 44.0
+      kin_score: 48.3
       mcp:
         source: https://github.com/sumup/sumup-mcp
         status: verified
@@ -3824,29 +3824,49 @@ stack:
       - Point-of-Sale
       tier: observed
       url: /providers/sumup/
-    - agent_band: agent-aware
-      agent_readiness: 24.9
+    - agent_band: agent-ready
+      agent_readiness: 30.5
       apps:
       - Odoo
       band: developing
       in_catalog: true
-      kin_score: 40.4
+      kin_score: 48.2
       mcp: *id011
-      name: Mercado Pago
-      slug: mercado-pago
+      name: M-Pesa (Safaricom)
+      slug: mpesa
       sources:
-      - https://github.com/odoo/odoo/tree/master/addons/pos_mercado_pago
+      - https://github.com/odoo/odoo/tree/master/addons/pos_safaricom
       status: profiled
       tags: *id012
       tier: observed
-      url: /providers/mercado-pago/
+      url: /providers/mpesa/
+    - agent_band: human-only
+      agent_readiness: 3.4
+      apps:
+      - Odoo
+      band: minimal
+      in_catalog: true
+      kin_score: 10.1
+      mcp:
+        status: none
+      name: QFPay
+      slug: qfpay
+      sources:
+      - https://github.com/odoo/odoo/tree/master/addons/pos_qfpay
+      status: profiled
+      tags:
+      - Company
+      - Fintech
+      - Payments
+      tier: observed
+      url: /providers/qfpay/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Odoo
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 11.8
+      kin_score: 8.4
       mcp:
         status: none
       name: Viva.com
@@ -3861,26 +3881,6 @@ stack:
       - Payments
       tier: observed
       url: /providers/viva-com/
-    - agent_band: human-only
-      agent_readiness: 3.4
-      apps:
-      - Odoo
-      band: minimal
-      in_catalog: true
-      kin_score: 9.9
-      mcp:
-        status: none
-      name: QFPay
-      slug: qfpay
-      sources:
-      - https://github.com/odoo/odoo/tree/master/addons/pos_qfpay
-      status: profiled
-      tags:
-      - Company
-      - Fintech
-      - Payments
-      tier: observed
-      url: /providers/qfpay/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -3914,7 +3914,7 @@ stack:
       - Katana
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -3933,13 +3933,13 @@ stack:
       tier: observed
       url: /providers/amazon/
     - agent_band: agent-ready
-      agent_readiness: 31.3
+      agent_readiness: 39.7
       apps:
       - Fishbowl
       - Katana
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.7
+      kin_score: 61.3
       mcp:
         source: https://github.com/eBay/npm-public-api-mcp
         status: verified
@@ -3962,7 +3962,7 @@ stack:
       - ERPNext
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 43.7
       mcp:
         status: none
       name: Zenoti
@@ -3978,12 +3978,12 @@ stack:
       tier: observed
       url: /providers/zenoti/
     - agent_band: agent-ready
-      agent_readiness: 56.2
+      agent_readiness: 59.0
       apps:
       - Fishbowl
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.7
+      kin_score: 69.4
       mcp:
         status: none
       name: Walmart
@@ -4004,7 +4004,7 @@ stack:
       - Fishbowl
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 29.6
       mcp:
         status: none
       name: Newegg
@@ -4025,7 +4025,7 @@ stack:
       - Fishbowl
       band: thin
       in_catalog: true
-      kin_score: 27.8
+      kin_score: 26.6
       mcp:
         source: https://www.npmjs.com/package/@pepperi-addons/api-mcp
         status: verified
@@ -4050,13 +4050,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Fishbowl
       - Katana
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -4074,13 +4074,13 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Fishbowl
       - Katana
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp: &id015
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -4098,12 +4098,12 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 32.4
+      agent_readiness: 41.1
       apps:
       - Fishbowl
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 69.5
       mcp:
         source: https://www.zoho.com/mcp/
         status: verified
@@ -4120,12 +4120,12 @@ stack:
       tier: declared
       url: /providers/zoho/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 30.8
       apps:
       - Katana
       band: strong
       in_catalog: true
-      kin_score: 55.3
+      kin_score: 61.8
       mcp:
         status: none
       name: Pipedrive
@@ -4146,7 +4146,7 @@ stack:
       - Katana
       band: emerging
       in_catalog: true
-      kin_score: 19.9
+      kin_score: 18.9
       mcp:
         status: unknown
       name: Prospect CRM
@@ -4167,13 +4167,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Fishbowl
       - Katana
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -4191,13 +4191,13 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Fishbowl
       - Katana
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -4232,12 +4232,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 17.3
       apps:
       - Fishbowl
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 27.0
+      kin_score: 25.9
       mcp:
         status: unknown
       name: Reckon
@@ -4266,7 +4266,7 @@ stack:
       - ERPNext
       band: emerging
       in_catalog: true
-      kin_score: 20.3
+      kin_score: 19.7
       mcp:
         status: unknown
       name: Unicommerce
@@ -4281,13 +4281,34 @@ stack:
       - Software-as-a-Service
       tier: observed
       url: /providers/unicommerce/
-    - agent_band: agent-ready
-      agent_readiness: 40.0
+    - agent_band: agent-aware
+      agent_readiness: 22.0
       apps:
       - Katana
       band: thin
       in_catalog: true
-      kin_score: 35.7
+      kin_score: 37.0
+      mcp:
+        status: unknown
+      name: Mintsoft
+      slug: mintsoft
+      sources:
+      - https://katanamrp.com/integrations/
+      status: profiled
+      tags:
+      - E-Commerce
+      - Logistics
+      - Software-as-a-Service
+      - Warehouse
+      tier: declared
+      url: /providers/mintsoft/
+    - agent_band: agent-ready
+      agent_readiness: 51.6
+      apps:
+      - Katana
+      band: thin
+      in_catalog: true
+      kin_score: 36.3
       mcp:
         source: https://developer.shipbob.com/mcp-server/overview
         status: verified
@@ -4304,12 +4325,12 @@ stack:
       tier: declared
       url: /providers/shipbob/
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 41.8
       apps:
       - Katana
       band: thin
       in_catalog: true
-      kin_score: 30.6
+      kin_score: 31.0
       mcp:
         status: none
       name: ShipHero
@@ -4324,34 +4345,13 @@ stack:
       - Warehouse Management
       tier: declared
       url: /providers/shiphero/
-    - agent_band: agent-aware
-      agent_readiness: 9.1
-      apps:
-      - Katana
-      band: thin
-      in_catalog: true
-      kin_score: 27.9
-      mcp:
-        status: unknown
-      name: Mintsoft
-      slug: mintsoft
-      sources:
-      - https://katanamrp.com/integrations/
-      status: profiled
-      tags:
-      - E-Commerce
-      - Logistics
-      - Software-as-a-Service
-      - Warehouse
-      tier: declared
-      url: /providers/mintsoft/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Fishbowl
       band: emerging
       in_catalog: true
-      kin_score: 19.1
+      kin_score: 18.0
       mcp:
         status: none
       name: Spark Shipping
@@ -4374,13 +4374,13 @@ stack:
       url: /capabilities/indirect-tax-management/
       via_parent: Indirect Tax Management
     providers:
-    - agent_band: human-only
-      agent_readiness: 4.2
+    - agent_band: agent-aware
+      agent_readiness: 26.7
       apps:
       - Tryton
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 21.2
+      kin_score: 30.6
       mcp:
         status: unknown
       name: Peppyrus
@@ -4401,7 +4401,7 @@ stack:
       - Tryton
       band: emerging
       in_catalog: true
-      kin_score: 17.7
+      kin_score: 18.5
       mcp:
         status: unknown
       name: Chorus Pro
@@ -4417,12 +4417,12 @@ stack:
       tier: observed
       url: /providers/chorus-pro/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 1.9
       apps:
       - Odoo
       band: emerging
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 14.9
       mcp: *id013
       name: ECPay e-invoice
       slug: ecpay
@@ -4432,23 +4432,24 @@ stack:
       tags: *id014
       tier: observed
       url: /providers/ecpay/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Odoo
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: minimal
+      in_catalog: true
+      kin_score: 0.6
       mcp:
         status: unchecked
       name: Viettel S-Invoice
       slug: viettel
       sources:
       - https://github.com/odoo/odoo/tree/master/addons/l10n_vn_edi_viettel
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Company
       tier: observed
-      url: null
+      url: /providers/viettel/
   - capability:
       attribution: API Evangelist extension
       id: AE-919
@@ -4458,12 +4459,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.4
+      agent_readiness: 51.2
       apps:
       - Fishbowl
       band: strong
       in_catalog: true
-      kin_score: 59.5
+      kin_score: 57.0
       mcp:
         status: none
       name: SPS Commerce
@@ -4484,7 +4485,7 @@ stack:
       - Fishbowl
       band: emerging
       in_catalog: true
-      kin_score: 17.7
+      kin_score: 18.0
       mcp:
         status: none
       name: TrueCommerce
@@ -4513,7 +4514,7 @@ stack:
       - Fishbowl
       band: thin
       in_catalog: true
-      kin_score: 28.6
+      kin_score: 26.8
       mcp:
         status: none
       name: Wasp Barcode
@@ -4534,7 +4535,7 @@ stack:
       - Fishbowl
       band: emerging
       in_catalog: true
-      kin_score: 24.3
+      kin_score: 24.9
       mcp:
         status: none
       name: Zebra
@@ -4563,7 +4564,7 @@ stack:
       - Fishbowl
       band: thin
       in_catalog: true
-      kin_score: 37.5
+      kin_score: 35.4
       mcp:
         status: unknown
       name: StockTrim
@@ -4579,12 +4580,12 @@ stack:
       tier: declared
       url: /providers/stocktrim/
     - agent_band: agent-aware
-      agent_readiness: 20.8
+      agent_readiness: 19.7
       apps:
       - Fishbowl
       band: emerging
       in_catalog: true
-      kin_score: 25.4
+      kin_score: 24.0
       mcp:
         status: none
       name: Netstock
@@ -4608,12 +4609,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.3
+      agent_readiness: 16.9
       apps:
       - Tryton
       band: thin
       in_catalog: true
-      kin_score: 30.0
+      kin_score: 30.8
       mcp:
         status: none
       name: Eagle Doc
@@ -4634,7 +4635,7 @@ stack:
       - Tryton
       band: emerging
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 18.7
       mcp:
         status: none
       name: Typless
@@ -4683,12 +4684,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 51.1
+      agent_readiness: 53.1
       apps:
       - ERPNext
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 82.2
       mcp:
         source: https://plaid.com/docs/resources/mcp/
         status: verified
@@ -4713,12 +4714,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Fishbowl
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -4743,12 +4744,12 @@ stack:
       via_parent: Market & Financial Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.9
+      agent_readiness: 34.0
       apps:
       - Dolibarr
       band: strong
       in_catalog: true
-      kin_score: 56.1
+      kin_score: 57.3
       mcp:
         status: none
       name: currencylayer
@@ -4772,12 +4773,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.7
+      agent_readiness: 46.0
       apps:
       - Fishbowl
       band: exemplar
       in_catalog: true
-      kin_score: 69.3
+      kin_score: 73.4
       mcp:
         source: https://github.com/avadev/mcp
         status: verified
@@ -4790,6 +4791,7 @@ stack:
       - Accounting
       - Avalara
       - Tax
+      - Tax Compliance
       tier: declared
       url: /providers/avalara/
   - capability:
@@ -4801,12 +4803,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 17.3
       apps:
       - Fishbowl
       band: minimal
       in_catalog: true
-      kin_score: 6.9
+      kin_score: 5.4
       mcp:
         status: none
       name: Metrc
@@ -4835,7 +4837,7 @@ stack:
       - Fishbowl
       band: thin
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 37.9
       mcp:
         status: none
       name: Endicia
@@ -4859,12 +4861,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 20.2
+      agent_readiness: 22.2
       apps:
       - Odoo
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 29.6
+      kin_score: 52.4
       mcp:
         status: none
       name: Gelato
@@ -4888,12 +4890,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Katana
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp: &id017
         source: https://zapier.com/mcp
         status: verified
@@ -4920,13 +4922,13 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Dolibarr
       - ERPNext
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -4944,13 +4946,13 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Dolibarr
       - ERPNext
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Office 365 sign-in
@@ -4967,13 +4969,13 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Dolibarr
       - ERPNext
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -4989,13 +4991,13 @@ stack:
       - Multi-Tenancy
       tier: observed
       url: /providers/google-identity-platform/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - ERPNext
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -5019,13 +5021,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - ERPNext
       - Odoo
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -5043,34 +5045,12 @@ stack:
       tier: observed
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 43.4
       apps:
       - Odoo
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Microsoft Outlook
-      slug: microsoft-outlook
-      sources:
-      - https://github.com/odoo/odoo/tree/master/addons/microsoft_outlook
-      status: profiled
-      tags:
-      - Calendar
-      - Contacts
-      - Email
-      - Enterprise
-      tier: observed
-      url: /providers/microsoft-outlook/
-    - agent_band: agent-ready
-      agent_readiness: 43.2
-      apps:
-      - Odoo
-      band: exemplar
-      in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -5087,12 +5067,34 @@ stack:
       tier: observed
       url: /providers/google-gmail/
     - agent_band: agent-ready
-      agent_readiness: 38.2
+      agent_readiness: 44.4
+      apps:
+      - Odoo
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.2
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Microsoft Outlook
+      slug: microsoft-outlook
+      sources:
+      - https://github.com/odoo/odoo/tree/master/addons/microsoft_outlook
+      status: profiled
+      tags:
+      - Calendar
+      - Contacts
+      - Email
+      - Enterprise
+      tier: observed
+      url: /providers/microsoft-outlook/
+    - agent_band: agent-ready
+      agent_readiness: 36.2
       apps:
       - ERPNext
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 60.5
       mcp:
         source: https://docs.cloud.google.com/mcp/supported-products
         status: verified
@@ -5117,12 +5119,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-native
-      agent_readiness: 54.4
+      agent_readiness: 64.2
       apps:
       - ERPNext
       band: exemplar
       in_catalog: true
-      kin_score: 79.0
+      kin_score: 78.8
       mcp:
         status: none
       name: HERE
@@ -5138,33 +5140,12 @@ stack:
       tier: observed
       url: /providers/here/
     - agent_band: agent-ready
-      agent_readiness: 40.8
-      apps:
-      - ERPNext
-      band: strong
-      in_catalog: true
-      kin_score: 62.6
-      mcp:
-        status: none
-      name: Geoapify
-      slug: geoapify
-      sources:
-      - https://github.com/frappe/frappe/tree/develop/frappe/integrations/doctype/geolocation_settings
-      status: profiled
-      tags:
-      - Geocoding
-      - Geospatial
-      - Location
-      - Maps
-      tier: observed
-      url: /providers/geoapify/
-    - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 45.1
       apps:
       - Odoo
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.4
+      kin_score: 72.9
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -5180,13 +5161,34 @@ stack:
       - Restaurant
       tier: observed
       url: /providers/google-places/
+    - agent_band: agent-ready
+      agent_readiness: 40.3
+      apps:
+      - ERPNext
+      band: strong
+      in_catalog: true
+      kin_score: 63.5
+      mcp:
+        status: none
+      name: Geoapify
+      slug: geoapify
+      sources:
+      - https://github.com/frappe/frappe/tree/develop/frappe/integrations/doctype/geolocation_settings
+      status: profiled
+      tags:
+      - Geocoding
+      - Geospatial
+      - Location
+      - Maps
+      tier: observed
+      url: /providers/geoapify/
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 28.4
       apps:
       - ERPNext
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 44.6
       mcp:
         status: none
       name: Nominatim
@@ -5215,7 +5217,7 @@ stack:
       - Odoo
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -5232,12 +5234,12 @@ stack:
       tier: observed
       url: /providers/cloudflare/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Odoo
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -5261,12 +5263,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Odoo
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -5283,12 +5285,12 @@ stack:
       tier: observed
       url: /providers/gcp-cloud-storage/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Odoo
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -5313,12 +5315,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - ERPNext
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp: *id015
       name: Salesforce sign-in
       slug: salesforce
@@ -5329,12 +5331,12 @@ stack:
       tier: observed
       url: /providers/salesforce/
     - agent_band: agent-aware
-      agent_readiness: 17.3
+      agent_readiness: 18.0
       apps:
       - ERPNext
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.3
+      kin_score: 48.4
       mcp:
         status: none
       name: Keycloak
@@ -5358,12 +5360,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Odoo
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -5388,12 +5390,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.6
+      agent_readiness: 56.1
       apps:
       - Odoo
       band: developing
       in_catalog: true
-      kin_score: 39.4
+      kin_score: 45.2
       mcp:
         status: none
       name: Unsplash
@@ -5417,12 +5419,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Odoo
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -5447,12 +5449,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Dolibarr
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp: *id017
       name: Zapier
       slug: zapier
@@ -5472,35 +5474,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Dolibarr
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Anthropic
-      slug: anthropic
-      sources:
-      - https://github.com/Dolibarr/dolibarr/tree/develop/htdocs/ai/class/llmadapter.class.php
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: observed
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Dolibarr
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -5516,13 +5496,56 @@ stack:
       - OpenAI
       tier: observed
       url: /providers/openai/
+    - agent_band: agent-ready
+      agent_readiness: 52.5
+      apps:
+      - Dolibarr
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Anthropic
+      slug: anthropic
+      sources:
+      - https://github.com/Dolibarr/dolibarr/tree/develop/htdocs/ai/class/llmadapter.class.php
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: observed
+      url: /providers/anthropic/
+    - agent_band: agent-ready
+      agent_readiness: 43.2
+      apps:
+      - Dolibarr
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.3
+      mcp:
+        status: none
+      name: Google Gemini
+      slug: google-gemini
+      sources:
+      - https://github.com/Dolibarr/dolibarr/tree/develop/htdocs/ai/class/llmadapter.class.php
+      status: profiled
+      tags:
+      - AI Agents
+      - Artificial Intelligence
+      - Code Generation
+      - Embeddings
+      tier: observed
+      url: /providers/google-gemini/
     - agent_band: agent-native
-      agent_readiness: 66.6
+      agent_readiness: 62.4
       apps:
       - Dolibarr
       band: strong
       in_catalog: true
-      kin_score: 65.7
+      kin_score: 64.4
       mcp:
         source: https://github.com/perplexityai/modelcontextprotocol
         status: verified
@@ -5539,33 +5562,12 @@ stack:
       tier: observed
       url: /providers/perplexity/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 46.3
       apps:
       - Dolibarr
       band: strong
       in_catalog: true
-      kin_score: 61.7
-      mcp:
-        status: none
-      name: Google Gemini
-      slug: google-gemini
-      sources:
-      - https://github.com/Dolibarr/dolibarr/tree/develop/htdocs/ai/class/llmadapter.class.php
-      status: profiled
-      tags:
-      - AI Agents
-      - Artificial Intelligence
-      - Code Generation
-      - Embeddings
-      tier: observed
-      url: /providers/google-gemini/
-    - agent_band: agent-aware
-      agent_readiness: 28.2
-      apps:
-      - Dolibarr
-      band: developing
-      in_catalog: true
-      kin_score: 47.3
+      kin_score: 60.2
       mcp:
         status: none
       name: Mistral AI
@@ -5581,12 +5583,12 @@ stack:
       tier: observed
       url: /providers/mistral/
     - agent_band: agent-aware
-      agent_readiness: 22.4
+      agent_readiness: 25.5
       apps:
       - Dolibarr
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 47.1
       mcp:
         status: none
       name: DeepSeek
@@ -5603,19 +5605,19 @@ stack:
       url: /providers/deepseek/
   layer: agent
 summary:
-  coverage_pct: 95.0
+  coverage_pct: 95.8
   declared_only: 45
   distinct_providers: 120
-  in_catalog: 114
+  in_catalog: 115
   mcp:
     documented: 1
     none: 57
     unchecked: 6
     verified: 43
   mcp_verified: 43
-  mean_kin_score: 45.6
+  mean_kin_score: 47.6
   observed: 75
-  queued: 6
+  queued: 5
   reference_apps: 6
 title: 'ERP & Business Operations: application blueprint'
 ---

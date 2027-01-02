@@ -2696,13 +2696,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 13.0
+      agent_readiness: 27.8
       apps:
       - CircleCI
       - GitLab
       band: minimal
       in_catalog: true
-      kin_score: 6.2
+      kin_score: 5.9
       mcp:
         source: https://github.com/GitGuardian/ggmcp
         status: verified
@@ -2718,12 +2718,12 @@ stack:
       tier: declared
       url: /providers/gitguardian/
     - agent_band: agent-ready
-      agent_readiness: 45.8
+      agent_readiness: 51.3
       apps:
       - CircleCI
       band: exemplar
       in_catalog: true
-      kin_score: 80.8
+      kin_score: 81.6
       mcp:
         source: https://github.com/snyk/studio-mcp
         status: verified
@@ -2739,13 +2739,13 @@ stack:
       - Vulnerability Management
       tier: declared
       url: /providers/snyk/
-    - agent_band: agent-aware
-      agent_readiness: 26.6
+    - agent_band: agent-ready
+      agent_readiness: 43.6
       apps:
       - CircleCI
       band: exemplar
       in_catalog: true
-      kin_score: 67.0
+      kin_score: 69.9
       mcp:
         status: none
       name: WhiteSource (now Mend)
@@ -2760,35 +2760,13 @@ stack:
       - Software Composition Analysis
       tier: declared
       url: /providers/mend/
-    - agent_band: agent-ready
-      agent_readiness: 38.4
-      apps:
-      - CircleCI
-      band: strong
-      in_catalog: true
-      kin_score: 62.1
-      mcp:
-        source: https://github.com/Checkmarx/cx-agentic-ai
-        status: verified
-      name: CheckMarx
-      slug: checkmarx
-      sources:
-      - https://circleci.com/integrations/
-      status: profiled
-      tags:
-      - Application Security
-      - Code Analysis
-      - DevSecOps
-      - SAST
-      tier: declared
-      url: /providers/checkmarx/
     - agent_band: agent-native
-      agent_readiness: 59.2
+      agent_readiness: 66.9
       apps:
       - CircleCI
       band: strong
       in_catalog: true
-      kin_score: 60.7
+      kin_score: 63.4
       mcp:
         source: https://github.com/Contrast-Security-OSS/mcp-contrast
         status: verified
@@ -2805,12 +2783,34 @@ stack:
       tier: declared
       url: /providers/contrast-security/
     - agent_band: agent-ready
+      agent_readiness: 39.4
+      apps:
+      - CircleCI
+      band: strong
+      in_catalog: true
+      kin_score: 61.6
+      mcp:
+        source: https://github.com/Checkmarx/cx-agentic-ai
+        status: verified
+      name: CheckMarx
+      slug: checkmarx
+      sources:
+      - https://circleci.com/integrations/
+      status: profiled
+      tags:
+      - Application Security
+      - Code Analysis
+      - DevSecOps
+      - SAST
+      tier: declared
+      url: /providers/checkmarx/
+    - agent_band: agent-ready
       agent_readiness: 32.2
       apps:
       - CircleCI
       band: strong
       in_catalog: true
-      kin_score: 58.7
+      kin_score: 57.7
       mcp:
         status: none
       name: Shiftleft (now Qwiet AI)
@@ -2826,12 +2826,12 @@ stack:
       tier: declared
       url: /providers/qwiet-ai/
     - agent_band: agent-aware
-      agent_readiness: 22.2
+      agent_readiness: 28.0
       apps:
       - CircleCI
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 56.7
       mcp:
         status: none
       name: Fossa
@@ -2847,12 +2847,12 @@ stack:
       tier: declared
       url: /providers/fossa/
     - agent_band: agent-aware
-      agent_readiness: 23.9
+      agent_readiness: 26.9
       apps:
       - CircleCI
       band: developing
       in_catalog: true
-      kin_score: 45.7
+      kin_score: 48.0
       mcp:
         source: https://github.com/stackhawk/stackhawk-mcp
         status: verified
@@ -2869,12 +2869,12 @@ stack:
       tier: declared
       url: /providers/stackhawk/
     - agent_band: agent-aware
-      agent_readiness: 20.3
+      agent_readiness: 25.3
       apps:
       - CircleCI
       band: developing
       in_catalog: true
-      kin_score: 41.4
+      kin_score: 43.0
       mcp:
         status: none
       name: Nightfall
@@ -2888,13 +2888,13 @@ stack:
       - Sensitive Data
       tier: declared
       url: /providers/nightfall-ai/
-    - agent_band: agent-aware
-      agent_readiness: 27.7
+    - agent_band: agent-ready
+      agent_readiness: 36.8
       apps:
       - CircleCI
       band: developing
       in_catalog: true
-      kin_score: 40.1
+      kin_score: 40.3
       mcp:
         source: https://github.com/aquasecurity/trivy-mcp
         status: verified
@@ -2911,12 +2911,12 @@ stack:
       tier: declared
       url: /providers/aqua-security/
     - agent_band: agent-ready
-      agent_readiness: 31.0
+      agent_readiness: 34.8
       apps:
       - CircleCI
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.5
+      kin_score: 40.3
       mcp:
         status: none
       name: Wallarm
@@ -2937,7 +2937,7 @@ stack:
       - CircleCI
       band: thin
       in_catalog: true
-      kin_score: 35.8
+      kin_score: 37.7
       mcp:
         source: https://github.com/anchore/grype-mcp
         status: verified
@@ -2959,7 +2959,7 @@ stack:
       - CircleCI
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 32.5
       mcp:
         status: none
       name: Prisma Cloud
@@ -2980,7 +2980,7 @@ stack:
       - CircleCI
       band: thin
       in_catalog: true
-      kin_score: 27.5
+      kin_score: 26.8
       mcp:
         source: https://developers.probely.com/mcp/mcp-server-overview
         status: verified
@@ -2994,12 +2994,33 @@ stack:
       tier: declared
       url: /providers/probely/
     - agent_band: agent-aware
-      agent_readiness: 23.6
+      agent_readiness: 17.5
       apps:
       - CircleCI
       band: emerging
       in_catalog: true
-      kin_score: 23.7
+      kin_score: 25.8
+      mcp:
+        status: none
+      name: Lacework
+      slug: lacework
+      sources:
+      - https://circleci.com/integrations/
+      status: profiled
+      tags:
+      - CNAPP
+      - Cloud Security
+      - Compliance
+      - Threat Detection
+      tier: declared
+      url: /providers/lacework/
+    - agent_band: agent-aware
+      agent_readiness: 25.9
+      apps:
+      - CircleCI
+      band: emerging
+      in_catalog: true
+      kin_score: 25.2
       mcp:
         status: none
       name: NeuVector
@@ -3015,26 +3036,26 @@ stack:
       tier: declared
       url: /providers/neuvector/
     - agent_band: agent-aware
-      agent_readiness: 15.1
+      agent_readiness: 19.3
       apps:
       - CircleCI
       band: emerging
       in_catalog: true
-      kin_score: 22.7
+      kin_score: 22.9
       mcp:
-        status: none
-      name: Lacework
-      slug: lacework
+        status: unchecked
+      name: Spectral (SpectralOps, Check Point)
+      slug: spectralops
       sources:
       - https://circleci.com/integrations/
       status: profiled
       tags:
-      - CNAPP
-      - Cloud Security
-      - Compliance
-      - Threat Detection
+      - Code Security
+      - Company
+      - DevSecOps
+      - Secrets Detection
       tier: declared
-      url: /providers/lacework/
+      url: /providers/spectralops/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -3124,57 +3145,48 @@ stack:
       tags: []
       tier: declared
       url: null
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - CircleCI
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: minimal
+      in_catalog: true
+      kin_score: 0.0
       mcp:
         status: unchecked
       name: Sken.ai
       slug: sken-ai
       sources:
       - https://circleci.com/integrations/
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Application Security
+      - Company
+      - Defunct
+      - DevSecOps
       tier: declared
-      url: null
-    - agent_band: null
-      agent_readiness: null
+      url: /providers/sken-ai/
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - CircleCI
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: minimal
+      in_catalog: true
+      kin_score: 0.0
       mcp:
         status: unchecked
       name: SOOS
       slug: soos
       sources:
       - https://circleci.com/integrations/
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Company
+      - Open Source Security
+      - Security
+      - Software Composition Analysis
       tier: declared
-      url: null
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - CircleCI
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: Spectral (SpectralOps, Check Point)
-      slug: spectralops
-      sources:
-      - https://circleci.com/integrations/
-      status: queued for profiling
-      tags: []
-      tier: declared
-      url: null
+      url: /providers/soos/
   - capability:
       attribution: Turbo EA
       id: BC-4200.40
@@ -3184,7 +3196,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Coolify
       - GitLab
@@ -3192,7 +3204,7 @@ stack:
       - Woodpecker CI
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: &id001
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -3211,15 +3223,15 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Coolify
       - Gitea
       - Woodpecker CI
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
-      mcp: &id003
+      kin_score: 83.7
+      mcp: &id005
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
       name: GitLab (migrations/gitlab.go)
@@ -3229,7 +3241,7 @@ stack:
       - https://github.com/go-gitea/gitea/tree/main/services/migrations
       - https://raw.githubusercontent.com/woodpecker-ci/woodpecker/main/go.mod
       status: profiled
-      tags: &id004
+      tags: &id006
       - Code
       - Developer Tools
       - Platform
@@ -3237,14 +3249,14 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 55.4
       apps:
       - Gitea
       - Woodpecker CI
       band: exemplar
       in_catalog: true
-      kin_score: 71.9
-      mcp: &id007
+      kin_score: 94.9
+      mcp: &id003
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
       name: Bitbucket Server (migrations/bitbucketserver.go)
@@ -3253,20 +3265,20 @@ stack:
       - https://github.com/go-gitea/gitea/tree/main/services/migrations
       - https://github.com/woodpecker-ci/woodpecker/tree/main/server/forge
       status: profiled
-      tags: &id008
+      tags: &id004
       - Atlassian
       - CI/CD
       - Code Collaboration
       - Code Review
       tier: observed
       url: /providers/bitbucket/
-    - agent_band: agent-native
-      agent_readiness: 41.6
+    - agent_band: agent-ready
+      agent_readiness: 32.7
       apps:
       - Gitea
       band: exemplar
       in_catalog: true
-      kin_score: 69.9
+      kin_score: 73.6
       mcp:
         status: none
       name: AWS CodeCommit (migrations/codecommit.go)
@@ -3287,7 +3299,7 @@ stack:
       - Gitea
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 35.3
       mcp:
         status: unknown
       name: Codebase (migrations/codebase.go)
@@ -3308,7 +3320,7 @@ stack:
       - Gitea
       band: emerging
       in_catalog: true
-      kin_score: 24.2
+      kin_score: 19.8
       mcp:
         source: https://docs.onedev.io/tutorials/ai/working-with-mcp
         status: documented
@@ -3333,12 +3345,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -3355,34 +3367,12 @@ stack:
       tier: observed
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 58.8
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 72.6
-      mcp:
-        source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
-        status: verified
-      name: ClickUp
-      slug: clickup
-      sources:
-      - https://docs.gitlab.com/user/project/integrations/
-      status: profiled
-      tags:
-      - Collaboration
-      - Productivity
-      - Project Management
-      - Work Management
-      tier: declared
-      url: /providers/clickup/
-    - agent_band: agent-ready
-      agent_readiness: 55.3
-      apps:
-      - GitLab
-      band: exemplar
-      in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -3399,12 +3389,34 @@ stack:
       tier: declared
       url: /providers/asana/
     - agent_band: agent-ready
-      agent_readiness: 35.6
+      agent_readiness: 58.1
       apps:
       - GitLab
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 72.5
+      mcp:
+        source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
+        status: verified
+      name: ClickUp
+      slug: clickup
+      sources:
+      - https://docs.gitlab.com/user/project/integrations/
+      status: profiled
+      tags:
+      - Collaboration
+      - Productivity
+      - Project Management
+      - Work Management
+      tier: declared
+      url: /providers/clickup/
+    - agent_band: agent-ready
+      agent_readiness: 36.5
+      apps:
+      - GitLab
+      band: exemplar
+      in_catalog: true
+      kin_score: 67.2
       mcp:
         source: https://github.com/IBM/mcp
         status: verified
@@ -3421,12 +3433,12 @@ stack:
       tier: declared
       url: /providers/ibm/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 50.7
       apps:
       - GitLab
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 39.6
+      kin_score: 59.3
       mcp:
         source: https://linear.app/docs/mcp
         status: verified
@@ -3448,7 +3460,7 @@ stack:
       - GitLab
       band: thin
       in_catalog: true
-      kin_score: 27.4
+      kin_score: 27.3
       mcp:
         status: none
       name: Assembla
@@ -3506,12 +3518,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 20.3
+      agent_readiness: 25.3
       apps:
       - CircleCI
       band: strong
       in_catalog: true
-      kin_score: 59.7
+      kin_score: 61.2
       mcp:
         status: none
       name: Codecov
@@ -3527,12 +3539,12 @@ stack:
       tier: declared
       url: /providers/codecov/
     - agent_band: agent-ready
-      agent_readiness: 32.9
+      agent_readiness: 33.6
       apps:
       - CircleCI
       band: strong
       in_catalog: true
-      kin_score: 56.1
+      kin_score: 57.3
       mcp:
         source: https://github.com/SonarSource/sonarqube-mcp-server
         status: verified
@@ -3549,12 +3561,12 @@ stack:
       tier: declared
       url: /providers/sonarsource/
     - agent_band: agent-aware
-      agent_readiness: 14.5
+      agent_readiness: 16.3
       apps:
       - GitLab
       band: thin
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 36.9
       mcp:
         source: https://github.com/diffblue/cover-mcp
         status: verified
@@ -3576,7 +3588,7 @@ stack:
       - CircleCI
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 31.2
       mcp:
         status: unknown
       name: Coveralls
@@ -3592,12 +3604,12 @@ stack:
       tier: declared
       url: /providers/coveralls/
     - agent_band: human-only
-      agent_readiness: 1.8
+      agent_readiness: 3.0
       apps:
       - CircleCI
       band: thin
       in_catalog: true
-      kin_score: 26.2
+      kin_score: 27.5
       mcp:
         source: https://github.com/codescene-oss/codescene-mcp-server
         status: verified
@@ -3677,9 +3689,9 @@ stack:
       apps:
       - GitLab
       - Gitea
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.2
+      kin_score: 39.7
       mcp:
         status: none
       name: Packagist
@@ -3696,12 +3708,12 @@ stack:
       tier: observed
       url: /providers/packagist/
     - agent_band: agent-ready
-      agent_readiness: 29.5
+      agent_readiness: 30.5
       apps:
       - CircleCI
       band: exemplar
       in_catalog: true
-      kin_score: 75.2
+      kin_score: 77.8
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3718,12 +3730,12 @@ stack:
       tier: declared
       url: /providers/amazon-ecr/
     - agent_band: agent-ready
-      agent_readiness: 37.7
+      agent_readiness: 39.4
       apps:
       - CircleCI
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 71.8
       mcp: &id017
         status: none
       name: Google Cloud GCR
@@ -3739,12 +3751,12 @@ stack:
       tier: declared
       url: /providers/google-artifact-registry/
     - agent_band: agent-ready
-      agent_readiness: 33.4
+      agent_readiness: 32.9
       apps:
       - CircleCI
       band: strong
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 65.6
       mcp:
         source: https://github.com/sonatype/dependency-management-mcp-server
         status: verified
@@ -3766,7 +3778,7 @@ stack:
       - CircleCI
       band: thin
       in_catalog: true
-      kin_score: 32.0
+      kin_score: 32.4
       mcp:
         source: https://docs.cloudsmith.com/integrations/integrating-with-mcp
         status: verified
@@ -3788,7 +3800,7 @@ stack:
       - CircleCI
       band: emerging
       in_catalog: true
-      kin_score: 17.5
+      kin_score: 18.8
       mcp:
         status: none
       name: packagecloud
@@ -3811,35 +3823,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 45.8
+    - agent_band: agent-native
+      agent_readiness: 64.7
       apps:
       - Coolify
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.9
-      mcp:
-        source: https://github.com/hostinger/api-mcp-server
-        status: verified
-      name: HostingerService
-      slug: hostinger
-      sources:
-      - https://github.com/coollabsio/coolify/tree/main/app/Services
-      status: profiled
-      tags:
-      - Cloud
-      - Company
-      - Domains
-      - Hosting
-      tier: observed
-      url: /providers/hostinger/
-    - agent_band: agent-ready
-      agent_readiness: 44.1
-      apps:
-      - Coolify
-      band: developing
-      in_catalog: true
-      kin_score: 47.4
+      kin_score: 70.7
       mcp:
         source: https://docs.digitalocean.com/reference/mcp/
         status: verified
@@ -3856,12 +3846,55 @@ stack:
       tier: observed
       url: /providers/digital-ocean/
     - agent_band: agent-ready
-      agent_readiness: 53.5
+      agent_readiness: 64.2
+      apps:
+      - Coolify
+      band: exemplar
+      in_catalog: true
+      kin_score: 67.9
+      mcp:
+        source: https://github.com/hostinger/api-mcp-server
+        status: verified
+      name: HostingerService
+      slug: hostinger
+      sources:
+      - https://github.com/coollabsio/coolify/tree/main/app/Services
+      status: profiled
+      tags:
+      - Cloud
+      - Company
+      - Domains
+      - Hosting
+      tier: observed
+      url: /providers/hostinger/
+    - agent_band: agent-aware
+      agent_readiness: 26.7
       apps:
       - Coolify
       band: developing
       in_catalog: true
-      kin_score: 43.3
+      kin_score: 51.0
+      mcp:
+        status: none
+      name: HetznerService
+      slug: hetzner
+      sources:
+      - https://github.com/coollabsio/coolify/tree/main/app/Services
+      status: profiled
+      tags:
+      - Cloud Hosting
+      - DNS
+      - Infrastructure
+      - Servers
+      tier: observed
+      url: /providers/hetzner/
+    - agent_band: agent-ready
+      agent_readiness: 53.2
+      apps:
+      - Coolify
+      band: developing
+      in_catalog: true
+      kin_score: 42.9
       mcp:
         source: https://github.com/vultr/vultr-mcp
         status: verified
@@ -3877,27 +3910,6 @@ stack:
       - Infrastructure
       tier: observed
       url: /providers/vultr/
-    - agent_band: agent-aware
-      agent_readiness: 25.7
-      apps:
-      - Coolify
-      band: developing
-      in_catalog: true
-      kin_score: 41.6
-      mcp:
-        status: none
-      name: HetznerService
-      slug: hetzner
-      sources:
-      - https://github.com/coollabsio/coolify/tree/main/app/Services
-      status: profiled
-      tags:
-      - Cloud Hosting
-      - DNS
-      - Infrastructure
-      - Servers
-      tier: observed
-      url: /providers/hetzner/
   - capability:
       attribution: Turbo EA
       id: BC-4210.60
@@ -3906,13 +3918,13 @@ stack:
       url: /capabilities/configuration-secrets-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.8
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - Coolify
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 66.6
       mcp:
         source: https://github.com/Infisical/infisical-mcp-server
         status: verified
@@ -3932,9 +3944,9 @@ stack:
       agent_readiness: 36.5
       apps:
       - Coolify
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.4
+      kin_score: 41.5
       mcp:
         source: https://github.com/DopplerHQ/mcp-server
         status: verified
@@ -3946,17 +3958,17 @@ stack:
       tags:
       - Configuration Management
       - DevOps
-      - SecretOps
+      - Secret Ops
       - Secrets Management
       tier: observed
       url: /providers/doppler/
     - agent_band: agent-aware
-      agent_readiness: 20.2
+      agent_readiness: 20.6
       apps:
       - CircleCI
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.5
+      kin_score: 54.9
       mcp:
         status: none
       name: Fortanix
@@ -3980,13 +3992,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.8
+      agent_readiness: 47.8
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 79.8
-      mcp: &id005
+      kin_score: 80.9
+      mcp: &id007
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
       name: Atlassian Bamboo
@@ -3994,7 +4006,7 @@ stack:
       sources:
       - https://docs.gitlab.com/user/project/integrations/
       status: profiled
-      tags: &id006
+      tags: &id008
       - Code
       - Collaboration
       - Platform
@@ -4002,12 +4014,12 @@ stack:
       tier: declared
       url: /providers/atlassian/
     - agent_band: agent-ready
-      agent_readiness: 49.6
+      agent_readiness: 56.5
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 69.0
+      kin_score: 69.3
       mcp:
         source: https://github.com/buildkite/buildkite-mcp-server
         status: verified
@@ -4024,12 +4036,12 @@ stack:
       tier: declared
       url: /providers/buildkite-com/
     - agent_band: agent-aware
-      agent_readiness: 26.4
+      agent_readiness: 26.3
       apps:
       - GitLab
       band: developing
       in_catalog: true
-      kin_score: 45.1
+      kin_score: 46.7
       mcp:
         source: https://github.com/JetBrains/teamcity-mcp
         status: verified
@@ -4054,12 +4066,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 12.7
+      agent_readiness: 16.2
       apps:
       - CircleCI
       band: developing
       in_catalog: true
-      kin_score: 43.2
+      kin_score: 44.9
       mcp:
         source: https://github.com/configcat/mcp-server
         status: verified
@@ -4084,12 +4096,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.0
+      agent_readiness: 35.5
       apps:
       - CircleCI
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 69.5
+      kin_score: 63.9
       mcp:
         status: none
       name: Anecdotes
@@ -4113,12 +4125,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - GitLab
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple App Store Connect
@@ -4141,13 +4153,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - CircleCI
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp: &id011
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4174,14 +4186,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Coolify
       - GitLab
       - Gitea
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: omniauth-azure-activedirectory-v2
@@ -4199,14 +4211,14 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Coolify
       - GitLab
       - Gitea
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: omniauth-google-oauth2
@@ -4224,13 +4236,13 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - GitLab
       - Gitea
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id001
       name: omniauth-github
       slug: github
@@ -4242,13 +4254,13 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Coolify
       - Gitea
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp: &id009
         status: none
       name: goth discord
@@ -4265,12 +4277,28 @@ stack:
       tier: observed
       url: /providers/discord/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 55.4
+      apps:
+      - Gitea
+      band: exemplar
+      in_catalog: true
+      kin_score: 94.9
+      mcp: *id003
+      name: goth bitbucket
+      slug: bitbucket
+      sources:
+      - https://raw.githubusercontent.com/go-gitea/gitea/main/services/auth/source/oauth2/providers_simple.go
+      status: profiled
+      tags: *id004
+      tier: observed
+      url: /providers/bitbucket/
+    - agent_band: agent-ready
+      agent_readiness: 52.1
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -4286,67 +4314,51 @@ stack:
       - Fortune 500
       tier: observed
       url: /providers/salesforce/
+    - agent_band: agent-ready
+      agent_readiness: 48.9
+      apps:
+      - GitLab
+      band: exemplar
+      in_catalog: true
+      kin_score: 85.0
+      mcp:
+        source: https://auth0.com/docs/get-started/auth0-mcp-server
+        status: verified
+      name: omniauth-auth0
+      slug: auth0
+      sources:
+      - https://gitlab.com/gitlab-org/gitlab/-/raw/master/Gemfile
+      status: profiled
+      tags:
+      - AI Agents
+      - Auth0
+      - Authentication
+      - Authorization
+      tier: observed
+      url: /providers/auth0/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Gitea
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
-      mcp: *id003
+      kin_score: 83.7
+      mcp: *id005
       name: goth gitlab
       slug: gitlab
       sources:
       - https://raw.githubusercontent.com/go-gitea/gitea/main/services/auth/source/oauth2/providers_custom.go
       status: profiled
-      tags: *id004
-      tier: observed
-      url: /providers/gitlab/
-    - agent_band: agent-ready
-      agent_readiness: 41.8
-      apps:
-      - GitLab
-      band: exemplar
-      in_catalog: true
-      kin_score: 79.8
-      mcp: *id005
-      name: omniauth-atlassian-oauth2 / atlassian-jwt
-      slug: atlassian
-      sources:
-      - https://gitlab.com/gitlab-org/gitlab/-/raw/master/Gemfile
-      status: profiled
       tags: *id006
       tier: observed
-      url: /providers/atlassian/
+      url: /providers/gitlab/
     - agent_band: agent-native
-      agent_readiness: 59.9
-      apps:
-      - Gitea
-      band: exemplar
-      in_catalog: true
-      kin_score: 75.0
-      mcp:
-        source: https://github.com/xdevplatform/xmcp
-        status: verified
-      name: goth twitter
-      slug: x
-      sources:
-      - https://raw.githubusercontent.com/go-gitea/gitea/main/services/auth/source/oauth2/providers_simple.go
-      status: profiled
-      tags:
-      - Conversations
-      - Social
-      - Spaces
-      - X
-      tier: observed
-      url: /providers/x/
-    - agent_band: agent-native
-      agent_readiness: 51.9
+      agent_readiness: 72.3
       apps:
       - Coolify
       band: exemplar
       in_catalog: true
-      kin_score: 73.4
+      kin_score: 82.0
       mcp:
         source: https://github.com/clerk/mcp-tools
         status: verified
@@ -4363,71 +4375,50 @@ stack:
       tier: observed
       url: /providers/clerk-com/
     - agent_band: agent-ready
-      agent_readiness: 35.3
-      apps:
-      - Gitea
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.9
-      mcp: *id007
-      name: goth bitbucket
-      slug: bitbucket
-      sources:
-      - https://raw.githubusercontent.com/go-gitea/gitea/main/services/auth/source/oauth2/providers_simple.go
-      status: profiled
-      tags: *id008
-      tier: observed
-      url: /providers/bitbucket/
-    - agent_band: agent-ready
-      agent_readiness: 39.5
+      agent_readiness: 47.8
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 71.8
-      mcp:
-        source: https://auth0.com/docs/get-started/auth0-mcp-server
-        status: verified
-      name: omniauth-auth0
-      slug: auth0
+      kin_score: 80.9
+      mcp: *id007
+      name: omniauth-atlassian-oauth2 / atlassian-jwt
+      slug: atlassian
       sources:
       - https://gitlab.com/gitlab-org/gitlab/-/raw/master/Gemfile
       status: profiled
-      tags:
-      - AI Agents
-      - Auth0
-      - Authentication
-      - Authorization
+      tags: *id008
       tier: observed
-      url: /providers/auth0/
-    - agent_band: agent-aware
-      agent_readiness: 25.9
-      apps:
-      - Coolify
-      band: developing
-      in_catalog: true
-      kin_score: 54.1
-      mcp:
-        status: none
-      name: socialiteproviders/zitadel
-      slug: zitadel
-      sources:
-      - https://raw.githubusercontent.com/coollabsio/coolify/main/composer.json
-      status: profiled
-      tags:
-      - Authentication
-      - Authorization
-      - Identity and Access Management
-      - Open Source
-      tier: observed
-      url: /providers/zitadel/
-    - agent_band: agent-ready
-      agent_readiness: 44.8
+      url: /providers/atlassian/
+    - agent_band: agent-native
+      agent_readiness: 63.7
       apps:
       - Gitea
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 75.1
+      mcp:
+        source: https://github.com/xdevplatform/xmcp
+        status: verified
+      name: goth twitter
+      slug: x
+      sources:
+      - https://raw.githubusercontent.com/go-gitea/gitea/main/services/auth/source/oauth2/providers_simple.go
+      status: profiled
+      tags:
+      - Conversations
+      - Social
+      - Spaces
+      - X
+      tier: observed
+      url: /providers/x/
+    - agent_band: agent-ready
+      agent_readiness: 67.7
+      apps:
+      - Gitea
+      band: exemplar
+      in_catalog: true
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -4443,13 +4434,34 @@ stack:
       - Storage
       tier: observed
       url: /providers/dropbox/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-native
+      agent_readiness: 57.2
+      apps:
+      - Coolify
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.9
+      mcp:
+        status: none
+      name: socialiteproviders/zitadel
+      slug: zitadel
+      sources:
+      - https://raw.githubusercontent.com/coollabsio/coolify/main/composer.json
+      status: profiled
+      tags:
+      - Authentication
+      - Authorization
+      - Identity and Access Management
+      - Open Source
+      tier: observed
+      url: /providers/zitadel/
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Gitea
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: goth facebook
@@ -4465,12 +4477,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-aware
-      agent_readiness: 13.4
+      agent_readiness: 17.7
       apps:
       - Coolify
       band: emerging
       in_catalog: true
-      kin_score: 16.0
+      kin_score: 17.6
       mcp:
         source: https://github.com/Infomaniak/mcp-server-kdrive
         status: verified
@@ -4492,7 +4504,7 @@ stack:
       - GitLab
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp: &id013
         source: https://github.com/aliyun/alibaba-cloud-ops-mcp-server
         status: verified
@@ -4531,7 +4543,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - CircleCI
       - Coolify
@@ -4539,7 +4551,7 @@ stack:
       - Gitea
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -4558,14 +4570,14 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Coolify
       - GitLab
       - Gitea
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -4583,14 +4595,14 @@ stack:
       tier: observed
       url: /providers/telegram/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Coolify
       - GitLab
       - Gitea
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp: *id009
       name: Discord
       slug: discord
@@ -4603,13 +4615,13 @@ stack:
       tier: observed
       url: /providers/discord/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - GitLab
       - Gitea
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -4631,7 +4643,7 @@ stack:
       - Gitea
       band: minimal
       in_catalog: true
-      kin_score: 7.1
+      kin_score: 7.5
       mcp:
         source: https://github.com/open-dingtalk/dingtalk-mcp
         status: verified
@@ -4682,12 +4694,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 41.0
+      agent_readiness: 45.4
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 67.1
+      kin_score: 71.1
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -4704,12 +4716,12 @@ stack:
       tier: declared
       url: /providers/google-chat/
     - agent_band: agent-ready
-      agent_readiness: 61.8
+      agent_readiness: 46.5
       apps:
       - GitLab
       band: strong
       in_catalog: true
-      kin_score: 66.1
+      kin_score: 65.0
       mcp:
         source: https://github.com/WebexSamples/webex-messaging-mcp-server
         status: verified
@@ -4726,12 +4738,12 @@ stack:
       tier: declared
       url: /providers/webex/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 27.3
       apps:
       - GitLab
       band: thin
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 38.6
       mcp:
         source: https://github.com/mattermost/mmctl-mcp
         status: verified
@@ -4753,7 +4765,7 @@ stack:
       - GitLab
       band: emerging
       in_catalog: true
-      kin_score: 23.1
+      kin_score: 23.4
       mcp:
         source: https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/
         status: verified
@@ -4772,7 +4784,7 @@ stack:
       - GitLab
       band: minimal
       in_catalog: true
-      kin_score: 4.4
+      kin_score: 4.7
       mcp:
         status: unknown
       name: Campfire (37signals)
@@ -4813,13 +4825,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - CircleCI
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -4837,12 +4849,12 @@ stack:
       tier: declared
       url: /providers/datadog/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -4859,12 +4871,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - GitHub
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id015
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -4881,12 +4893,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - CircleCI
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -4903,12 +4915,12 @@ stack:
       tier: declared
       url: /providers/new-relic/
     - agent_band: agent-ready
-      agent_readiness: 55.5
+      agent_readiness: 59.3
       apps:
       - CircleCI
       band: exemplar
       in_catalog: true
-      kin_score: 71.6
+      kin_score: 70.1
       mcp:
         source: https://docs.honeycomb.io/integrations/mcp/
         status: verified
@@ -4925,34 +4937,12 @@ stack:
       tier: declared
       url: /providers/honeycomb/
     - agent_band: agent-ready
-      agent_readiness: 43.6
+      agent_readiness: 43.5
       apps:
       - CircleCI
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
-      mcp:
-        source: https://coralogix.com/docs/user-guides/mcp-server/overview/
-        status: verified
-      name: Coralogix
-      slug: coralogix
-      sources:
-      - https://circleci.com/integrations/
-      status: profiled
-      tags:
-      - AIOps
-      - Cloud
-      - Monitoring
-      - Observability
-      tier: declared
-      url: /providers/coralogix/
-    - agent_band: agent-aware
-      agent_readiness: 25.9
-      apps:
-      - CircleCI
-      band: strong
-      in_catalog: true
-      kin_score: 63.3
+      kin_score: 67.9
       mcp:
         status: none
       name: Logz.io
@@ -4968,34 +4958,12 @@ stack:
       tier: declared
       url: /providers/logz-io/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 56.1
       apps:
       - CircleCI
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.1
-      mcp:
-        source: https://github.com/rollbar/rollbar-mcp-server
-        status: verified
-      name: Rollbar
-      slug: rollbar
-      sources:
-      - https://circleci.com/integrations/
-      status: profiled
-      tags:
-      - Debugging
-      - DevOps
-      - Error Tracking
-      - Monitoring
-      tier: declared
-      url: /providers/rollbar/
-    - agent_band: agent-aware
-      agent_readiness: 27.1
-      apps:
-      - CircleCI
-      band: developing
-      in_catalog: true
-      kin_score: 43.4
+      kin_score: 66.4
       mcp:
         source: https://github.com/mezmo/mezmo-mcp
         status: verified
@@ -5012,12 +4980,56 @@ stack:
       tier: declared
       url: /providers/mezmo/
     - agent_band: agent-ready
-      agent_readiness: 43.4
+      agent_readiness: 45.7
+      apps:
+      - CircleCI
+      band: strong
+      in_catalog: true
+      kin_score: 66.4
+      mcp:
+        source: https://github.com/rollbar/rollbar-mcp-server
+        status: verified
+      name: Rollbar
+      slug: rollbar
+      sources:
+      - https://circleci.com/integrations/
+      status: profiled
+      tags:
+      - Debugging
+      - DevOps
+      - Error Tracking
+      - Monitoring
+      tier: declared
+      url: /providers/rollbar/
+    - agent_band: agent-ready
+      agent_readiness: 49.5
+      apps:
+      - CircleCI
+      band: strong
+      in_catalog: true
+      kin_score: 63.6
+      mcp:
+        source: https://coralogix.com/docs/user-guides/mcp-server/overview/
+        status: verified
+      name: Coralogix
+      slug: coralogix
+      sources:
+      - https://circleci.com/integrations/
+      status: profiled
+      tags:
+      - AIOps
+      - Cloud
+      - Monitoring
+      - Observability
+      tier: declared
+      url: /providers/coralogix/
+    - agent_band: agent-ready
+      agent_readiness: 46.6
       apps:
       - CircleCI
       band: thin
       in_catalog: true
-      kin_score: 33.4
+      kin_score: 35.5
       mcp:
         source: https://github.com/honeybadger-io/honeybadger-mcp-server
         status: verified
@@ -5063,28 +5075,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 51.0
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
-      mcp: *id011
-      name: fog-aws / aws-sdk-s3
-      slug: amazon-s3
-      sources:
-      - https://gitlab.com/gitlab-org/gitlab/-/raw/master/Gemfile
-      status: profiled
-      tags: *id012
-      tier: observed
-      url: /providers/amazon-s3/
-    - agent_band: agent-ready
-      agent_readiness: 45.1
-      apps:
-      - GitLab
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -5100,13 +5096,29 @@ stack:
       - Cloud Storage
       tier: observed
       url: /providers/gcp-cloud-storage/
+    - agent_band: agent-native
+      agent_readiness: 43.3
+      apps:
+      - GitLab
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.2
+      mcp: *id011
+      name: fog-aws / aws-sdk-s3
+      slug: amazon-s3
+      sources:
+      - https://gitlab.com/gitlab-org/gitlab/-/raw/master/Gemfile
+      status: profiled
+      tags: *id012
+      tier: observed
+      url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - GitLab
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -5128,7 +5140,7 @@ stack:
       - GitLab
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp: *id013
       name: fog-aliyun
       slug: alibabacloud
@@ -5147,12 +5159,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 40.5
+      agent_readiness: 41.2
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 78.7
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -5169,12 +5181,12 @@ stack:
       tier: observed
       url: /providers/amazon-cloudformation/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 52.8
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 67.5
+      kin_score: 69.0
       mcp:
         source: https://github.com/googleapis/mcp-toolbox
         status: verified
@@ -5191,12 +5203,12 @@ stack:
       tier: observed
       url: /providers/google-cloud-platform/
     - agent_band: agent-ready
-      agent_readiness: 39.4
+      agent_readiness: 41.8
       apps:
       - GitLab
       band: strong
       in_catalog: true
-      kin_score: 60.3
+      kin_score: 63.3
       mcp:
         source: https://github.com/GoogleCloudPlatform/gke-mcp
         status: verified
@@ -5221,12 +5233,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.2
+      agent_readiness: 36.6
       apps:
       - GitLab
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.9
+      kin_score: 69.9
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -5242,13 +5254,13 @@ stack:
       - Permissions
       tier: observed
       url: /providers/google-cloud-iam/
-    - agent_band: agent-aware
-      agent_readiness: 20.9
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - GitLab
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 66.0
       mcp:
         status: none
       name: duo_api
@@ -5264,12 +5276,12 @@ stack:
       tier: observed
       url: /providers/duo-security/
     - agent_band: agent-ready
-      agent_readiness: 33.8
+      agent_readiness: 36.9
       apps:
       - GitLab
       band: developing
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 51.5
       mcp:
         source: https://github.com/gobeyondidentity/bi-mcp
         status: verified
@@ -5299,7 +5311,7 @@ stack:
       - CircleCI
       band: developing
       in_catalog: true
-      kin_score: 48.6
+      kin_score: 49.1
       mcp:
         status: none
       name: OpsGenie
@@ -5320,7 +5332,7 @@ stack:
       - CircleCI
       band: thin
       in_catalog: true
-      kin_score: 26.6
+      kin_score: 28.4
       mcp:
         status: none
       name: Squadcast
@@ -5341,7 +5353,7 @@ stack:
       - CircleCI
       band: emerging
       in_catalog: true
-      kin_score: 22.5
+      kin_score: 22.9
       mcp:
         status: none
       name: xMatters
@@ -5365,12 +5377,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - GitLab
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: recaptcha
@@ -5411,12 +5423,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - GitHub
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id015
       name: Firebase Analytics
       slug: google-firebase
@@ -5427,12 +5439,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-aware
-      agent_readiness: 20.1
+      agent_readiness: 24.4
       apps:
       - GitLab
       band: developing
       in_catalog: true
-      kin_score: 42.3
+      kin_score: 46.7
       mcp:
         source: https://github.com/snowplow/snowplow-cli
         status: verified
@@ -5463,7 +5475,7 @@ stack:
       - GitLab
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 27.9
       mcp:
         status: none
       name: Pushover
@@ -5488,12 +5500,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: aws-actionmailer-ses
@@ -5508,13 +5520,13 @@ stack:
       - Email Service
       tier: observed
       url: /providers/amazon-ses/
-    - agent_band: agent-ready
-      agent_readiness: 49.8
+    - agent_band: agent-native
+      agent_readiness: 69.7
       apps:
       - Coolify
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 69.7
       mcp:
         source: https://resend.com/docs/mcp-server
         status: verified
@@ -5539,12 +5551,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 56.7
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 85.2
       mcp:
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
@@ -5574,7 +5586,7 @@ stack:
       - Coolify
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -5599,12 +5611,12 @@ stack:
       via_parent: Voice & Telephony
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.0
+      agent_readiness: 39.5
       apps:
       - GitLab
       band: exemplar
       in_catalog: true
-      kin_score: 77.6
+      kin_score: 75.5
       mcp:
         status: none
       name: telesignenterprise
@@ -5628,7 +5640,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Coolify
       band: exemplar
@@ -5658,12 +5670,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.7
+      agent_readiness: 39.4
       apps:
       - GitLab
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 71.8
       mcp: *id017
       name: google-cloud-artifact_registry-v1
       slug: google-artifact-registry
@@ -5682,12 +5694,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - CircleCI
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -5712,12 +5724,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - GitLab
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp:
         status: none
       name: google-apis-androidpublisher_v3
@@ -5742,35 +5754,13 @@ stack:
       url: /capabilities/generative-media/
       via_parent: Generative Media
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - GitHub
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Anthropic (Claude models in Copilot)
-      slug: anthropic
-      sources:
-      - https://docs.github.com/en/copilot/reference/ai-models/supported-models
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: declared
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - GitHub
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -5787,12 +5777,34 @@ stack:
       tier: declared
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 52.5
       apps:
       - GitHub
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Anthropic (Claude models in Copilot)
+      slug: anthropic
+      sources:
+      - https://docs.github.com/en/copilot/reference/ai-models/supported-models
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: declared
+      url: /providers/anthropic/
+    - agent_band: agent-ready
+      agent_readiness: 43.2
+      apps:
+      - GitHub
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.3
       mcp:
         status: none
       name: Google Gemini (in Copilot)
@@ -5808,12 +5820,12 @@ stack:
       tier: declared
       url: /providers/google-gemini/
     - agent_band: agent-ready
-      agent_readiness: 39.4
+      agent_readiness: 48.9
       apps:
       - GitHub
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 67.9
       mcp:
         status: none
       name: xAI Grok (in Copilot)
@@ -5830,19 +5842,19 @@ stack:
       url: /providers/xai/
   layer: agent
 summary:
-  coverage_pct: 86.8
+  coverage_pct: 89.1
   declared_only: 74
   distinct_providers: 129
-  in_catalog: 112
+  in_catalog: 115
   mcp:
     documented: 1
     none: 39
     unchecked: 17
     verified: 69
   mcp_verified: 69
-  mean_kin_score: 53.3
+  mean_kin_score: 55.9
   observed: 55
-  queued: 17
+  queued: 14
   reference_apps: 6
 title: 'Code Hosting, CI/CD & DevOps: application blueprint'
 ---

@@ -124,9 +124,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 16.9
+    kin_score: 7.2
     mcp: &id001
       status: none
     slug: compgen
@@ -153,10 +153,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id003
       status: none
     slug: google-identity-platform
@@ -183,10 +183,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.8
+    agent_readiness: 59.5
     band: exemplar
     in_catalog: true
-    kin_score: 85.1
+    kin_score: 85.4
     mcp: &id005
       source: https://learn.microsoft.com/en-us/graph/mcp-server/overview
       status: verified
@@ -214,10 +214,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 44.6
     mcp: &id007
       status: none
     slug: nominatim
@@ -244,10 +244,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id009
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -278,7 +278,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.7
+    kin_score: 13.1
     mcp: &id011
       status: none
     slug: openfreemap
@@ -308,7 +308,7 @@ integrations:
     agent_readiness: 1.1
     band: minimal
     in_catalog: true
-    kin_score: 6.4
+    kin_score: 6.6
     mcp: &id013
       status: none
     slug: openhistoricalmap
@@ -335,10 +335,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.5
+    agent_readiness: 41.2
     band: developing
     in_catalog: true
-    kin_score: 46.5
+    kin_score: 49.5
     mcp: &id015
       source: https://github.com/redis/mcp-redis
       status: verified
@@ -365,11 +365,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id017
       source: https://github.com/awslabs/mcp
       status: verified
@@ -397,10 +397,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id019
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -428,10 +428,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.7
-    band: developing
+    agent_readiness: 31.7
+    band: strong
     in_catalog: true
-    kin_score: 53.4
+    kin_score: 55.9
     mcp: &id021
       source: https://www.wikidata.org/wiki/Wikidata:MCP
       status: verified
@@ -458,9 +458,9 @@ permalink: /applications/genealogy/gramps-web/
 providers:
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 16.9
+  kin_score: 7.2
   mcp: *id001
   name: CompGen DES / domus.genealogy.net historical building map
   slug: compgen
@@ -468,10 +468,10 @@ providers:
   tags: *id002
   url: /providers/compgen/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id003
   name: Google OIDC sign-in (accounts.google.com)
   slug: google-identity-platform
@@ -479,10 +479,10 @@ providers:
   tags: *id004
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 59.8
+  agent_readiness: 59.5
   band: exemplar
   in_catalog: true
-  kin_score: 85.1
+  kin_score: 85.4
   mcp: *id005
   name: Microsoft OIDC sign-in (login.microsoftonline.com)
   slug: azure-ad
@@ -490,10 +490,10 @@ providers:
   tags: *id006
   url: /providers/azure-ad/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 44.6
   mcp: *id007
   name: Nominatim place search (nominatim.openstreetmap.org)
   slug: nominatim
@@ -501,10 +501,10 @@ providers:
   tags: *id008
   url: /providers/nominatim/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id009
   name: OpenAI-compatible LLM via pydantic-ai[openai] (LLM_BASE_URL)
   slug: openai
@@ -515,7 +515,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.7
+  kin_score: 13.1
   mcp: *id011
   name: OpenFreeMap vector styles (tiles.openfreemap.org)
   slug: openfreemap
@@ -526,7 +526,7 @@ providers:
   agent_readiness: 1.1
   band: minimal
   in_catalog: true
-  kin_score: 6.4
+  kin_score: 6.6
   mcp: *id013
   name: OpenHistoricalMap time-aware basemap style
   slug: openhistoricalmap
@@ -534,21 +534,21 @@ providers:
   tags: *id014
   url: /providers/openhistoricalmap/
 - agent_band: agent-ready
-  agent_readiness: 41.5
+  agent_readiness: 41.2
   band: developing
   in_catalog: true
-  kin_score: 46.5
+  kin_score: 49.5
   mcp: *id015
   name: Redis as Celery broker (celery[redis])
   slug: redis
   status: profiled
   tags: *id016
   url: /providers/redis/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id017
   name: S3 media storage (boto3, api/s3.py)
   slug: amazon-s3
@@ -556,10 +556,10 @@ providers:
   tags: *id018
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id019
   name: Sentry error monitoring (sentry-sdk[flask])
   slug: sentry-system
@@ -567,10 +567,10 @@ providers:
   tags: *id020
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 30.7
-  band: developing
+  agent_readiness: 31.7
+  band: strong
   in_catalog: true
-  kin_score: 53.4
+  kin_score: 55.9
   mcp: *id021
   name: Wikidata SPARQL buildings layer (query.wikidata.org)
   slug: wikidata

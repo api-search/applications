@@ -76,10 +76,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
-    band: strong
+    agent_readiness: 60.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 73.1
     mcp: &id001
       source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
       status: verified
@@ -107,10 +107,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.9
-    band: thin
+    agent_readiness: 21.3
+    band: developing
     in_catalog: true
-    kin_score: 35.5
+    kin_score: 46.8
     mcp: &id003
       status: none
     slug: appdynamics
@@ -137,10 +137,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.4
+    agent_readiness: 57.9
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 71.6
     mcp: &id005
       source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
       status: verified
@@ -167,11 +167,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id007
       status: none
     slug: facebook
@@ -198,10 +198,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id009
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -229,10 +229,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id011
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -259,17 +259,21 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 1.3
+    band: emerging
+    in_catalog: true
+    kin_score: 24.0
     mcp: &id013
       status: unchecked
     slug: kochava
-    status: queued for profiling
-    tags: &id014 []
-    url: null
+    status: profiled
+    tags: &id014
+    - Advertising
+    - Analytics
+    - Attribution
+    - Marketing
+    url: /providers/kochava/
   layer: common
   name: Kochava
   provider: kochava
@@ -289,7 +293,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id015
       status: none
     slug: segment
@@ -316,10 +320,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 54.4
+    agent_readiness: 53.6
     band: strong
     in_catalog: true
-    kin_score: 63.1
+    kin_score: 66.1
     mcp: &id017
       status: none
     slug: splunk
@@ -344,10 +348,10 @@ noindex: false
 permalink: /applications/accounting-invoicing/quickbooks/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 56.9
-  band: strong
+  agent_readiness: 60.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   mcp: *id001
   name: Amplitude
   slug: amplitude
@@ -355,10 +359,10 @@ providers:
   tags: *id002
   url: /providers/amplitude/
 - agent_band: agent-aware
-  agent_readiness: 18.9
-  band: thin
+  agent_readiness: 21.3
+  band: developing
   in_catalog: true
-  kin_score: 35.5
+  kin_score: 46.8
   mcp: *id003
   name: AppDynamics
   slug: appdynamics
@@ -366,21 +370,21 @@ providers:
   tags: *id004
   url: /providers/appdynamics/
 - agent_band: agent-ready
-  agent_readiness: 58.4
+  agent_readiness: 57.9
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 71.6
   mcp: *id005
   name: Braze
   slug: braze
   status: profiled
   tags: *id006
   url: /providers/braze/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id007
   name: Facebook
   slug: facebook
@@ -388,10 +392,10 @@ providers:
   tags: *id008
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id009
   name: Firebase
   slug: google-firebase
@@ -399,32 +403,32 @@ providers:
   tags: *id010
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id011
   name: Google Analytics
   slug: google-analytics
   status: profiled
   tags: *id012
   url: /providers/google-analytics/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 1.3
+  band: emerging
+  in_catalog: true
+  kin_score: 24.0
   mcp: *id013
   name: Kochava
   slug: kochava
-  status: queued for profiling
+  status: profiled
   tags: *id014
-  url: null
+  url: /providers/kochava/
 - agent_band: agent-aware
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id015
   name: Segment
   slug: segment
@@ -432,10 +436,10 @@ providers:
   tags: *id016
   url: /providers/segment/
 - agent_band: agent-ready
-  agent_readiness: 54.4
+  agent_readiness: 53.6
   band: strong
   in_catalog: true
-  kin_score: 63.1
+  kin_score: 66.1
   mcp: *id017
   name: Splunk
   slug: splunk

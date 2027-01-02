@@ -1557,15 +1557,15 @@ stack:
       url: /capabilities/activity-fitness-tracking/
       via_parent: Activity & Fitness Tracking
     providers:
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 6.3
       apps:
       - Mindbody
       - Wodify
       - Zen Planner
       band: emerging
       in_catalog: true
-      kin_score: 11.0
+      kin_score: 19.0
       mcp:
         status: none
       name: ClassPass
@@ -1583,13 +1583,13 @@ stack:
       tier: declared
       url: /providers/classpass/
     - agent_band: agent-ready
-      agent_readiness: 34.5
+      agent_readiness: 34.0
       apps:
       - Wodify
       - Zen Planner
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 46.6
       mcp:
         status: unknown
       name: Wellhub
@@ -1606,12 +1606,12 @@ stack:
       tier: declared
       url: /providers/wellhub/
     - agent_band: agent-ready
-      agent_readiness: 39.8
+      agent_readiness: 39.3
       apps:
       - Zen Planner
       band: exemplar
       in_catalog: true
-      kin_score: 69.8
+      kin_score: 69.5
       mcp:
         status: none
       name: Optum
@@ -1640,7 +1640,7 @@ stack:
       - Zen Planner
       band: developing
       in_catalog: true
-      kin_score: 44.5
+      kin_score: 46.2
       mcp:
         status: unchecked
       name: Perkville
@@ -1656,12 +1656,12 @@ stack:
       tier: declared
       url: /providers/perkville/
     - agent_band: agent-aware
-      agent_readiness: 21.4
+      agent_readiness: 18.3
       apps:
       - Mindbody
       band: emerging
       in_catalog: true
-      kin_score: 19.7
+      kin_score: 20.2
       mcp:
         status: unchecked
       name: Referrizer
@@ -1685,12 +1685,12 @@ stack:
       via_parent: Nutrition & Food Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 30.0
       apps:
       - wger (gym module)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 66.2
+      kin_score: 67.2
       mcp:
         status: none
       name: Open Food Facts
@@ -1714,12 +1714,12 @@ stack:
       via_parent: Event Ticketing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - GYM One
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Wallet
@@ -1743,12 +1743,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 1.1
       apps:
       - Zen Planner
       band: emerging
       in_catalog: true
-      kin_score: 12.8
+      kin_score: 13.0
       mcp:
         status: unchecked
       name: HybridAF
@@ -1777,7 +1777,7 @@ stack:
       - Zen Planner
       band: emerging
       in_catalog: true
-      kin_score: 13.8
+      kin_score: 14.0
       mcp:
         status: unchecked
       name: Welld Health
@@ -1826,12 +1826,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 39.8
       apps:
       - Wodify
       band: developing
       in_catalog: true
-      kin_score: 48.8
+      kin_score: 48.9
       mcp:
         status: unchecked
       name: Myzone
@@ -1842,7 +1842,7 @@ stack:
       tags:
       - Fitness
       - Gym Management
-      - MotivationTechnology
+      - Motivation Technology
       - Wearables
       tier: declared
       url: /providers/myzone/
@@ -1854,13 +1854,13 @@ stack:
       url: /capabilities/activity-fitness-tracking/
       via_parent: Activity & Fitness Tracking
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 6.2
+    - agent_band: human-only
+      agent_readiness: 1.3
       apps:
       - Zen Planner
       band: emerging
       in_catalog: true
-      kin_score: 13.5
+      kin_score: 13.2
       mcp:
         status: unchecked
       name: SugarWOD
@@ -1886,14 +1886,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - GYM One
       - Wodify
       - Zen Planner
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -1912,12 +1912,34 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 46.9
       apps:
       - Mindbody
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 67.1
+      mcp:
+        source: https://docs.mixpanel.com/docs/features/mcp
+        status: verified
+      name: Mixpanel
+      slug: mixpanel
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.mindbodyonline.connect/latest/
+      status: profiled
+      tags:
+      - Analytics
+      - Data Analysis
+      - Event Tracking
+      - Product Analytics
+      tier: observed
+      url: /providers/mixpanel/
+    - agent_band: agent-ready
+      agent_readiness: 45.0
+      apps:
+      - Mindbody
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1934,34 +1956,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 47.7
-      apps:
-      - Mindbody
-      band: strong
-      in_catalog: true
-      kin_score: 60.8
-      mcp:
-        source: https://docs.mixpanel.com/docs/features/mcp
-        status: verified
-      name: Mixpanel
-      slug: mixpanel
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.mindbodyonline.connect/latest/
-      status: profiled
-      tags:
-      - Analytics
-      - Data Analysis
-      - Event Tracking
-      - Product Analytics
-      tier: observed
-      url: /providers/mixpanel/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+      agent_readiness: 29.3
       apps:
       - Mindbody
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id001
         status: none
       name: Facebook
@@ -1985,13 +1985,13 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Wodify
       - Zen Planner
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -2013,7 +2013,7 @@ stack:
       - Mindbody
       band: exemplar
       in_catalog: true
-      kin_score: 81.1
+      kin_score: 80.8
       mcp:
         source: https://developers.activecampaign.com/page/mcp
         status: documented
@@ -2030,12 +2030,12 @@ stack:
       tier: declared
       url: /providers/activecampaign/
     - agent_band: agent-native
-      agent_readiness: 58.7
+      agent_readiness: 63.6
       apps:
       - Mindbody
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.0
       mcp:
         source: https://developers.klaviyo.com/en/docs/klaviyo_mcp_server
         status: verified
@@ -2052,12 +2052,12 @@ stack:
       tier: declared
       url: /providers/klaviyo/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 33.3
       apps:
       - Mindbody
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 64.4
       mcp:
         status: none
       name: Constant Contact
@@ -2080,15 +2080,15 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Mindbody
       - Wodify
       - Zen Planner
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook
       slug: facebook
@@ -2126,14 +2126,14 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - Mindbody
       - Wodify
       - Zen Planner
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -2160,13 +2160,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Wodify
       - Zen Planner
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2184,12 +2184,12 @@ stack:
       tier: declared
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - TeamUp
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -2213,13 +2213,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Wodify
       - Zen Planner
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2237,12 +2237,12 @@ stack:
       tier: declared
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 42.5
       apps:
       - Zen Planner
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 75.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2267,12 +2267,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Mindbody
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -2289,12 +2289,12 @@ stack:
       tier: observed
       url: /providers/new-relic/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Mindbody
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase
       slug: google-firebase
@@ -2305,12 +2305,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-aware
-      agent_readiness: 23.7
+      agent_readiness: 27.2
       apps:
       - wger (gym module)
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 46.7
       mcp:
         source: https://github.com/prometheus/prometheus-mcp
         status: verified
@@ -2340,7 +2340,7 @@ stack:
       - Wodify
       band: thin
       in_catalog: true
-      kin_score: 36.0
+      kin_score: 36.6
       mcp:
         source: https://www.typeform.com/developers/mcp
         status: verified
@@ -2357,12 +2357,12 @@ stack:
       tier: declared
       url: /providers/typeform/
     - agent_band: agent-ready
-      agent_readiness: 46.9
+      agent_readiness: 48.7
       apps:
       - Wodify
       band: thin
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 36.5
       mcp:
         source: https://www.surveymonkey.com/apps/
         status: documented
@@ -2384,7 +2384,7 @@ stack:
       - Mindbody
       band: emerging
       in_catalog: true
-      kin_score: 20.1
+      kin_score: 20.2
       mcp:
         status: unchecked
       name: WaiverKing
@@ -2408,7 +2408,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - GYM One
       - Wodify
@@ -2431,13 +2431,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - GYM One
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -2462,12 +2462,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Zen Planner
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -2483,12 +2483,12 @@ stack:
       tier: declared
       url: /providers/linkedin/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 38.1
       apps:
       - Zen Planner
       band: exemplar
       in_catalog: true
-      kin_score: 67.8
+      kin_score: 69.0
       mcp:
         status: none
       name: Instagram
@@ -2503,13 +2503,13 @@ stack:
       - Social Media
       tier: declared
       url: /providers/instagram/
-    - agent_band: agent-aware
-      agent_readiness: 19.2
+    - agent_band: agent-ready
+      agent_readiness: 37.0
       apps:
       - Zen Planner
       band: developing
       in_catalog: true
-      kin_score: 40.5
+      kin_score: 45.5
       mcp:
         status: none
       name: TikTok
@@ -2533,14 +2533,14 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - TeamUp
       - Wodify
       - Zen Planner
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2567,12 +2567,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - wger (gym module)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -2593,7 +2593,7 @@ stack:
       - wger (gym module)
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 27.9
       mcp:
         source: https://github.com/cloudflare/mcp
         status: verified
@@ -2623,7 +2623,7 @@ stack:
       - Wodify
       band: thin
       in_catalog: true
-      kin_score: 38.3
+      kin_score: 38.9
       mcp:
         status: unchecked
       name: AMcards
@@ -2639,12 +2639,12 @@ stack:
       tier: declared
       url: /providers/amcards/
     - agent_band: agent-aware
-      agent_readiness: 24.2
+      agent_readiness: 21.1
       apps:
       - Wodify
       band: thin
       in_catalog: true
-      kin_score: 27.0
+      kin_score: 27.5
       mcp:
         status: unchecked
       name: Thankster
@@ -2668,12 +2668,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Wodify
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2695,7 +2695,7 @@ stack:
       - Mindbody
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 30.6
       mcp:
         status: unknown
       name: Bench
@@ -2719,12 +2719,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 45.5
       apps:
       - Zen Planner
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2749,12 +2749,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 31.6
       apps:
       - Wodify
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.9
       mcp:
         source: https://github.com/WordPress/mcp-adapter
         status: verified
@@ -2779,12 +2779,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 34.3
       apps:
       - Mindbody
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 66.3
       mcp:
         source: https://docs.tealium.com/server-side/config-mcp/about-config-mcp/
         status: documented
@@ -2794,7 +2794,7 @@ stack:
       - https://reports.exodus-privacy.eu.org/en/reports/com.mindbodyonline.connect/latest/
       status: profiled
       tags:
-      - AudienceStream
+      - Audience Stream
       - CDP
       - Customer Data Platform
       - Tag Management
@@ -2809,12 +2809,12 @@ stack:
       via_parent: Consumer Payment Options
     providers:
     - agent_band: agent-native
-      agent_readiness: 55.0
+      agent_readiness: 55.6
       apps:
       - Wodify
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.3
+      kin_score: 54.9
       mcp:
         status: unchecked
       name: Truemed
@@ -2863,12 +2863,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.5
+      agent_readiness: 41.2
       apps:
       - wger (gym module)
       band: developing
       in_catalog: true
-      kin_score: 46.5
+      kin_score: 49.5
       mcp:
         source: https://github.com/redis/mcp-redis
         status: verified
@@ -2898,7 +2898,7 @@ stack:
       - Mindbody
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 28.2
       mcp:
         status: none
       name: Groupon
@@ -2927,7 +2927,7 @@ stack:
       - Mindbody
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -2972,13 +2972,13 @@ stack:
       url: /capabilities/print-on-demand-fulfilment/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.3
+    - agent_band: agent-ready
+      agent_readiness: 41.0
       apps:
       - Zen Planner
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 64.7
       mcp:
         status: none
       name: Printful
@@ -3002,12 +3002,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 61.6
+      agent_readiness: 62.8
       apps:
       - Mindbody
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.6
       mcp:
         source: https://support.optimizely.com/hc/en-us/articles/45320607594893
         status: documented
@@ -3037,7 +3037,7 @@ stack:
       - Mindbody
       band: strong
       in_catalog: true
-      kin_score: 58.1
+      kin_score: 58.3
       mcp:
         status: none
       name: Weave
@@ -3060,13 +3060,13 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Mindbody
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook
       slug: facebook
@@ -3110,12 +3110,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Zen Planner
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -3142,7 +3142,7 @@ summary:
     unchecked: 15
     verified: 19
   mcp_verified: 19
-  mean_kin_score: 53.0
+  mean_kin_score: 55.1
   observed: 15
   queued: 5
   reference_apps: 6

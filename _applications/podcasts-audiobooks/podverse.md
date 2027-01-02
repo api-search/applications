@@ -83,10 +83,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -114,10 +114,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.9
+    agent_readiness: 33.2
     band: thin
     in_catalog: true
-    kin_score: 33.9
+    kin_score: 34.9
     mcp: &id003
       status: none
     slug: bitpay
@@ -144,10 +144,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id005
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -178,7 +178,7 @@ integrations:
     agent_readiness: 23.8
     band: thin
     in_catalog: true
-    kin_score: 28.2
+    kin_score: 30.1
     mcp: &id007
       source: https://github.com/manticoresoftware/mcp-manticore
       status: verified
@@ -206,10 +206,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.3
+    agent_readiness: 50.9
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 73.3
     mcp: &id009
       source: https://github.com/matomo-org/plugin-McpServer
       status: verified
@@ -236,11 +236,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id011
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -267,11 +267,11 @@ integrations:
     via_parent: Audio & Music
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.9
+    agent_band: agent-ready
+    agent_readiness: 29.6
     band: thin
     in_catalog: true
-    kin_score: 28.0
+    kin_score: 38.8
     mcp: &id013
       status: none
     slug: podcastindex
@@ -296,10 +296,10 @@ noindex: false
 permalink: /applications/podcasts-audiobooks/podverse/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id001
   name: AWS
   slug: amazon-web-services
@@ -307,10 +307,10 @@ providers:
   tags: *id002
   url: /providers/amazon-web-services/
 - agent_band: agent-ready
-  agent_readiness: 35.9
+  agent_readiness: 33.2
   band: thin
   in_catalog: true
-  kin_score: 33.9
+  kin_score: 34.9
   mcp: *id003
   name: BitPay
   slug: bitpay
@@ -318,10 +318,10 @@ providers:
   tags: *id004
   url: /providers/bitpay/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id005
   name: Firebase Cloud Messaging
   slug: google-firebase
@@ -332,7 +332,7 @@ providers:
   agent_readiness: 23.8
   band: thin
   in_catalog: true
-  kin_score: 28.2
+  kin_score: 30.1
   mcp: *id007
   name: Manticore Search
   slug: manticore
@@ -340,32 +340,32 @@ providers:
   tags: *id008
   url: /providers/manticore/
 - agent_band: agent-ready
-  agent_readiness: 41.3
+  agent_readiness: 50.9
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 73.3
   mcp: *id009
   name: Matomo
   slug: matomo
   status: profiled
   tags: *id010
   url: /providers/matomo/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id011
   name: PayPal
   slug: paypal
   status: profiled
   tags: *id012
   url: /providers/paypal/
-- agent_band: agent-aware
-  agent_readiness: 24.9
+- agent_band: agent-ready
+  agent_readiness: 29.6
   band: thin
   in_catalog: true
-  kin_score: 28.0
+  kin_score: 38.8
   mcp: *id013
   name: PodcastIndex
   slug: podcastindex

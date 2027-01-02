@@ -62,11 +62,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id002
       status: none
     slug: facebook
@@ -108,10 +108,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id004
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -138,17 +138,21 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 1.3
+    band: emerging
+    in_catalog: true
+    kin_score: 24.0
     mcp: &id006
       status: unchecked
     slug: kochava
-    status: queued for profiling
-    tags: &id007 []
-    url: null
+    status: profiled
+    tags: &id007
+    - Advertising
+    - Analytics
+    - Attribution
+    - Marketing
+    url: /providers/kochava/
   layer: common
   name: Kochava
   provider: kochava
@@ -162,11 +166,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/online-courses-lms/coursera/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id002
   name: Facebook Analytics
   slug: facebook
@@ -174,27 +178,27 @@ providers:
   tags: *id003
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id004
   name: Firebase
   slug: google-firebase
   status: profiled
   tags: *id005
   url: /providers/google-firebase/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 1.3
+  band: emerging
+  in_catalog: true
+  kin_score: 24.0
   mcp: *id006
   name: Kochava
   slug: kochava
-  status: queued for profiling
+  status: profiled
   tags: *id007
-  url: null
+  url: /providers/kochava/
 siblings:
 - name: Canvas LMS
   rows: 25

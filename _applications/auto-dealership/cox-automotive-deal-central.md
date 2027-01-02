@@ -92,11 +92,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.5
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.9
+    band: developing
     in_catalog: true
-    kin_score: 39.0
+    kin_score: 40.1
     mcp: &id001
       source: https://www.cdkglobal.com/
       status: documented
@@ -127,7 +127,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.6
     mcp: &id003
       status: unchecked
     slug: darwin-automotive
@@ -154,7 +154,7 @@ integrations:
     agent_readiness: 9.9
     band: developing
     in_catalog: true
-    kin_score: 46.8
+    kin_score: 46.6
     mcp: &id005
       status: none
     slug: dealer-com
@@ -184,7 +184,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 10.8
+    kin_score: 11.0
     mcp: &id007
       status: unknown
     slug: dealertrack
@@ -214,7 +214,7 @@ integrations:
     agent_readiness: 28.7
     band: developing
     in_catalog: true
-    kin_score: 49.5
+    kin_score: 49.0
     mcp: &id009
       status: none
     slug: hyundai
@@ -244,7 +244,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.1
+    kin_score: 4.6
     mcp: &id011
       status: unknown
     slug: mazda
@@ -269,9 +269,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: minimal
+    band: emerging
     in_catalog: true
-    kin_score: 9.3
+    kin_score: 15.5
     mcp: &id013
       status: unknown
     slug: reynolds-reynolds
@@ -298,10 +298,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.6
+    kin_score: 2.9
     mcp: &id015
       status: unchecked
     slug: routeone
@@ -331,7 +331,7 @@ integrations:
     agent_readiness: 0.6
     band: thin
     in_catalog: true
-    kin_score: 30.3
+    kin_score: 29.2
     mcp: &id017
       status: unknown
     slug: tekion
@@ -361,7 +361,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.1
+    kin_score: 10.3
     mcp: &id019
       status: unknown
     slug: vauto
@@ -391,7 +391,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.2
+    kin_score: 12.5
     mcp: &id021
       status: unchecked
     slug: vinsolutions
@@ -415,11 +415,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/auto-dealership/cox-automotive-deal-central/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 26.5
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.9
+  band: developing
   in_catalog: true
-  kin_score: 39.0
+  kin_score: 40.1
   mcp: *id001
   name: CDK
   slug: cdk-global
@@ -430,7 +430,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.6
   mcp: *id003
   name: Darwin Automotive
   slug: darwin-automotive
@@ -441,7 +441,7 @@ providers:
   agent_readiness: 9.9
   band: developing
   in_catalog: true
-  kin_score: 46.8
+  kin_score: 46.6
   mcp: *id005
   name: Dealer.com
   slug: dealer-com
@@ -452,7 +452,7 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 10.8
+  kin_score: 11.0
   mcp: *id007
   name: Dealertrack F&I
   slug: dealertrack
@@ -463,7 +463,7 @@ providers:
   agent_readiness: 28.7
   band: developing
   in_catalog: true
-  kin_score: 49.5
+  kin_score: 49.0
   mcp: *id009
   name: Hyundai
   slug: hyundai
@@ -474,7 +474,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.1
+  kin_score: 4.6
   mcp: *id011
   name: Mazda
   slug: mazda
@@ -483,9 +483,9 @@ providers:
   url: /providers/mazda/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: minimal
+  band: emerging
   in_catalog: true
-  kin_score: 9.3
+  kin_score: 15.5
   mcp: *id013
   name: Reynolds & Reynolds
   slug: reynolds-reynolds
@@ -493,10 +493,10 @@ providers:
   tags: *id014
   url: /providers/reynolds-reynolds/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.6
+  kin_score: 2.9
   mcp: *id015
   name: RouteOne
   slug: routeone
@@ -507,7 +507,7 @@ providers:
   agent_readiness: 0.6
   band: thin
   in_catalog: true
-  kin_score: 30.3
+  kin_score: 29.2
   mcp: *id017
   name: Tekion
   slug: tekion
@@ -518,7 +518,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.1
+  kin_score: 10.3
   mcp: *id019
   name: vAuto
   slug: vauto
@@ -529,7 +529,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.2
+  kin_score: 12.5
   mcp: *id021
   name: VinSolutions
   slug: vinsolutions

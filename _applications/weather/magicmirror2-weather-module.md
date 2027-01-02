@@ -50,7 +50,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.6
+    kin_score: 3.8
     mcp: &id001
       status: unknown
     slug: buienradar
@@ -80,7 +80,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.3
+    kin_score: 5.8
     mcp: &id003
       status: none
     slug: environment-and-climate-change-canada
@@ -110,7 +110,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.2
+    kin_score: 6.5
     mcp: &id005
       status: none
     slug: finnish-meteorological-institute
@@ -137,10 +137,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.4
-    band: thin
+    agent_readiness: 28.2
+    band: developing
     in_catalog: true
-    kin_score: 28.3
+    kin_score: 42.1
     mcp: &id007
       status: none
     slug: open-meteo
@@ -167,10 +167,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.0
+    agent_readiness: 31.3
     band: strong
     in_catalog: true
-    kin_score: 59.1
+    kin_score: 62.1
     mcp: &id009
       source: https://mcp.openweathermap.org/
       status: verified
@@ -201,7 +201,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.4
+    kin_score: 1.8
     mcp: &id011
       source: https://pirateweather.net/
       status: documented
@@ -230,7 +230,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.5
+    kin_score: 12.8
     mcp: &id013
       status: none
     slug: smhi
@@ -257,10 +257,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.4
+    agent_readiness: 30.9
     band: strong
     in_catalog: true
-    kin_score: 64.3
+    kin_score: 64.5
     mcp: &id015
       status: none
     slug: met-office
@@ -287,10 +287,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.8
-    band: thin
+    agent_readiness: 27.4
+    band: developing
     in_catalog: true
-    kin_score: 35.6
+    kin_score: 45.2
     mcp: &id017
       status: none
     slug: weather-gov
@@ -320,7 +320,7 @@ integrations:
     agent_readiness: 23.9
     band: strong
     in_catalog: true
-    kin_score: 56.5
+    kin_score: 57.8
     mcp: &id019
       status: unknown
     slug: weatherapi
@@ -348,9 +348,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 22.2
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 38.8
+    kin_score: 40.9
     mcp: &id021
       status: none
     slug: weatherbit
@@ -380,7 +380,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.6
+    kin_score: 1.7
     mcp: &id023
       status: none
     slug: weatherflow
@@ -410,7 +410,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.3
+    kin_score: 7.6
     mcp: &id025
       status: none
     slug: meteorologisk-institutt
@@ -436,7 +436,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.6
+  kin_score: 3.8
   mcp: *id001
   name: Buienradar
   slug: buienradar
@@ -447,7 +447,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.3
+  kin_score: 5.8
   mcp: *id003
   name: Environment Canada
   slug: environment-and-climate-change-canada
@@ -458,7 +458,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.2
+  kin_score: 6.5
   mcp: *id005
   name: FMI
   slug: finnish-meteorological-institute
@@ -466,10 +466,10 @@ providers:
   tags: *id006
   url: /providers/finnish-meteorological-institute/
 - agent_band: agent-aware
-  agent_readiness: 17.4
-  band: thin
+  agent_readiness: 28.2
+  band: developing
   in_catalog: true
-  kin_score: 28.3
+  kin_score: 42.1
   mcp: *id007
   name: Open-Meteo
   slug: open-meteo
@@ -477,10 +477,10 @@ providers:
   tags: *id008
   url: /providers/open-meteo/
 - agent_band: agent-ready
-  agent_readiness: 30.0
+  agent_readiness: 31.3
   band: strong
   in_catalog: true
-  kin_score: 59.1
+  kin_score: 62.1
   mcp: *id009
   name: OpenWeatherMap
   slug: openweathermap
@@ -491,7 +491,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.4
+  kin_score: 1.8
   mcp: *id011
   name: Pirate Weather
   slug: pirate-weather
@@ -502,7 +502,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.5
+  kin_score: 12.8
   mcp: *id013
   name: SMHI
   slug: smhi
@@ -510,10 +510,10 @@ providers:
   tags: *id014
   url: /providers/smhi/
 - agent_band: agent-ready
-  agent_readiness: 33.4
+  agent_readiness: 30.9
   band: strong
   in_catalog: true
-  kin_score: 64.3
+  kin_score: 64.5
   mcp: *id015
   name: UK Met Office DataHub
   slug: met-office
@@ -521,10 +521,10 @@ providers:
   tags: *id016
   url: /providers/met-office/
 - agent_band: agent-aware
-  agent_readiness: 22.8
-  band: thin
+  agent_readiness: 27.4
+  band: developing
   in_catalog: true
-  kin_score: 35.6
+  kin_score: 45.2
   mcp: *id017
   name: weather.gov (NWS)
   slug: weather-gov
@@ -535,7 +535,7 @@ providers:
   agent_readiness: 23.9
   band: strong
   in_catalog: true
-  kin_score: 56.5
+  kin_score: 57.8
   mcp: *id019
   name: WeatherAPI.com
   slug: weatherapi
@@ -544,9 +544,9 @@ providers:
   url: /providers/weatherapi/
 - agent_band: agent-aware
   agent_readiness: 22.2
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 38.8
+  kin_score: 40.9
   mcp: *id021
   name: Weatherbit
   slug: weatherbit
@@ -557,7 +557,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.6
+  kin_score: 1.7
   mcp: *id023
   name: WeatherFlow (Tempest)
   slug: weatherflow
@@ -568,7 +568,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.3
+  kin_score: 7.6
   mcp: *id025
   name: yr.no (MET Norway)
   slug: meteorologisk-institutt

@@ -95,11 +95,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 35.3
+    agent_band: agent-aware
+    agent_readiness: 26.8
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 75.1
     mcp: &id001
       status: none
     slug: amazon-kinesis-firehose
@@ -125,11 +125,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -157,10 +157,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.2
+    agent_readiness: 37.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.1
+    kin_score: 70.9
     mcp: &id005
       status: none
     slug: authentik
@@ -187,10 +187,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.4
+    agent_readiness: 36.7
     band: exemplar
     in_catalog: true
-    kin_score: 67.2
+    kin_score: 67.3
     mcp: &id007
       source: https://github.com/CrowdStrike/falcon-mcp
       status: verified
@@ -218,10 +218,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.6
+    agent_readiness: 53.7
     band: exemplar
     in_catalog: true
-    kin_score: 80.0
+    kin_score: 80.5
     mcp: &id009
       source: https://github.com/datadog-labs/mcp-server
       status: verified
@@ -248,11 +248,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 20.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 29.6
+    band: strong
     in_catalog: true
-    kin_score: 34.7
+    kin_score: 66.0
     mcp: &id011
       status: none
     slug: duo-security
@@ -278,11 +278,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.4
+    agent_band: agent-ready
+    agent_readiness: 28.6
     band: strong
     in_catalog: true
-    kin_score: 64.0
+    kin_score: 64.4
     mcp: &id013
       source: https://fleetdm.com/guides/fleet-mcp
       status: documented
@@ -310,10 +310,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id015
       status: none
     slug: google-identity-platform
@@ -340,10 +340,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 55.3
-    band: strong
+    agent_readiness: 52.4
+    band: exemplar
     in_catalog: true
-    kin_score: 63.5
+    kin_score: 68.3
     mcp: &id017
       status: none
     slug: huntress
@@ -370,10 +370,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.3
-    band: thin
+    agent_readiness: 48.2
+    band: strong
     in_catalog: true
-    kin_score: 33.6
+    kin_score: 66.0
     mcp: &id019
       source: https://registry.modelcontextprotocol.io/v0/servers?search=jumpcloud
       status: verified
@@ -401,10 +401,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.3
-    band: thin
+    agent_readiness: 18.0
+    band: developing
     in_catalog: true
-    kin_score: 35.3
+    kin_score: 48.4
     mcp: &id021
       status: none
     slug: keycloak
@@ -431,10 +431,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id023
       status: none
     slug: microsoft-entra
@@ -461,10 +461,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.1
+    agent_readiness: 32.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.1
+    kin_score: 70.9
     mcp: &id025
       status: none
     slug: microsoft-intune
@@ -491,10 +491,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.1
+    agent_readiness: 46.9
     band: exemplar
     in_catalog: true
-    kin_score: 81.8
+    kin_score: 79.3
     mcp: &id027
       source: https://developer.okta.com/docs/concepts/mcp-server/
       status: verified
@@ -525,7 +525,7 @@ integrations:
     agent_readiness: 16.9
     band: emerging
     in_catalog: true
-    kin_score: 25.1
+    kin_score: 23.7
     mcp: &id029
       status: none
     slug: pocket-id
@@ -551,11 +551,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 2.5
+    agent_band: agent-aware
+    agent_readiness: 5.6
     band: emerging
     in_catalog: true
-    kin_score: 22.0
+    kin_score: 23.2
     mcp: &id031
       source: https://github.com/Sentinel-One/purple-mcp
       status: verified
@@ -583,10 +583,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 0.0
+    agent_readiness: 4.3
     band: emerging
     in_catalog: true
-    kin_score: 15.5
+    kin_score: 17.5
     mcp: &id033
       status: none
     slug: wazuh
@@ -612,11 +612,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.9
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 57.2
+    band: exemplar
     in_catalog: true
-    kin_score: 54.1
+    kin_score: 69.9
     mcp: &id035
       status: none
     slug: zitadel
@@ -640,22 +640,22 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/vpn-privacy/netbird/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 35.3
+- agent_band: agent-aware
+  agent_readiness: 26.8
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 75.1
   mcp: *id001
   name: Amazon Data Firehose
   slug: amazon-kinesis-firehose
   status: profiled
   tags: *id002
   url: /providers/amazon-kinesis-firehose/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id003
   name: Amazon S3
   slug: amazon-s3
@@ -663,10 +663,10 @@ providers:
   tags: *id004
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 37.2
+  agent_readiness: 37.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.1
+  kin_score: 70.9
   mcp: *id005
   name: Authentik
   slug: authentik
@@ -674,10 +674,10 @@ providers:
   tags: *id006
   url: /providers/authentik/
 - agent_band: agent-ready
-  agent_readiness: 34.4
+  agent_readiness: 36.7
   band: exemplar
   in_catalog: true
-  kin_score: 67.2
+  kin_score: 67.3
   mcp: *id007
   name: CrowdStrike Falcon
   slug: crowdstrike
@@ -685,32 +685,32 @@ providers:
   tags: *id008
   url: /providers/crowdstrike/
 - agent_band: agent-ready
-  agent_readiness: 48.6
+  agent_readiness: 53.7
   band: exemplar
   in_catalog: true
-  kin_score: 80.0
+  kin_score: 80.5
   mcp: *id009
   name: Datadog
   slug: datadog
   status: profiled
   tags: *id010
   url: /providers/datadog/
-- agent_band: agent-aware
-  agent_readiness: 20.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 29.6
+  band: strong
   in_catalog: true
-  kin_score: 34.7
+  kin_score: 66.0
   mcp: *id011
   name: Duo SSO
   slug: duo-security
   status: profiled
   tags: *id012
   url: /providers/duo-security/
-- agent_band: agent-aware
-  agent_readiness: 27.4
+- agent_band: agent-ready
+  agent_readiness: 28.6
   band: strong
   in_catalog: true
-  kin_score: 64.0
+  kin_score: 64.4
   mcp: *id013
   name: FleetDM
   slug: fleet
@@ -718,10 +718,10 @@ providers:
   tags: *id014
   url: /providers/fleet/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id015
   name: Google
   slug: google-identity-platform
@@ -729,10 +729,10 @@ providers:
   tags: *id016
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 55.3
-  band: strong
+  agent_readiness: 52.4
+  band: exemplar
   in_catalog: true
-  kin_score: 63.5
+  kin_score: 68.3
   mcp: *id017
   name: Huntress
   slug: huntress
@@ -740,10 +740,10 @@ providers:
   tags: *id018
   url: /providers/huntress/
 - agent_band: agent-ready
-  agent_readiness: 31.3
-  band: thin
+  agent_readiness: 48.2
+  band: strong
   in_catalog: true
-  kin_score: 33.6
+  kin_score: 66.0
   mcp: *id019
   name: JumpCloud
   slug: jumpcloud
@@ -751,10 +751,10 @@ providers:
   tags: *id020
   url: /providers/jumpcloud/
 - agent_band: agent-aware
-  agent_readiness: 17.3
-  band: thin
+  agent_readiness: 18.0
+  band: developing
   in_catalog: true
-  kin_score: 35.3
+  kin_score: 48.4
   mcp: *id021
   name: Keycloak
   slug: keycloak
@@ -762,10 +762,10 @@ providers:
   tags: *id022
   url: /providers/keycloak/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id023
   name: Microsoft / Entra ID
   slug: microsoft-entra
@@ -773,10 +773,10 @@ providers:
   tags: *id024
   url: /providers/microsoft-entra/
 - agent_band: agent-ready
-  agent_readiness: 29.1
+  agent_readiness: 32.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.1
+  kin_score: 70.9
   mcp: *id025
   name: Microsoft Intune
   slug: microsoft-intune
@@ -784,10 +784,10 @@ providers:
   tags: *id026
   url: /providers/microsoft-intune/
 - agent_band: agent-ready
-  agent_readiness: 47.1
+  agent_readiness: 46.9
   band: exemplar
   in_catalog: true
-  kin_score: 81.8
+  kin_score: 79.3
   mcp: *id027
   name: Okta
   slug: okta
@@ -798,18 +798,18 @@ providers:
   agent_readiness: 16.9
   band: emerging
   in_catalog: true
-  kin_score: 25.1
+  kin_score: 23.7
   mcp: *id029
   name: Pocket ID
   slug: pocket-id
   status: profiled
   tags: *id030
   url: /providers/pocket-id/
-- agent_band: human-only
-  agent_readiness: 2.5
+- agent_band: agent-aware
+  agent_readiness: 5.6
   band: emerging
   in_catalog: true
-  kin_score: 22.0
+  kin_score: 23.2
   mcp: *id031
   name: SentinelOne Singularity / Data Lake
   slug: sentinelone
@@ -817,21 +817,21 @@ providers:
   tags: *id032
   url: /providers/sentinelone/
 - agent_band: human-only
-  agent_readiness: 0.0
+  agent_readiness: 4.3
   band: emerging
   in_catalog: true
-  kin_score: 15.5
+  kin_score: 17.5
   mcp: *id033
   name: Wazuh
   slug: wazuh
   status: profiled
   tags: *id034
   url: /providers/wazuh/
-- agent_band: agent-aware
-  agent_readiness: 25.9
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 57.2
+  band: exemplar
   in_catalog: true
-  kin_score: 54.1
+  kin_score: 69.9
   mcp: *id035
   name: Zitadel
   slug: zitadel

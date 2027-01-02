@@ -57,11 +57,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id002
       status: none
     slug: facebook
@@ -103,10 +103,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id004
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -133,11 +133,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: emerging
+    agent_band: agent-aware
+    agent_readiness: 16.9
+    band: thin
     in_catalog: true
-    kin_score: 20.0
+    kin_score: 28.5
     mcp: &id006
       status: none
     slug: garmin
@@ -163,11 +163,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.1
+    agent_band: agent-ready
+    agent_readiness: 31.8
     band: developing
     in_catalog: true
-    kin_score: 46.6
+    kin_score: 49.7
     mcp: &id008
       status: none
     slug: wahoo
@@ -191,11 +191,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/maps-navigation/komoot/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id002
   name: Facebook Analytics
   slug: facebook
@@ -203,32 +203,32 @@ providers:
   tags: *id003
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id004
   name: Firebase (Crashlytics / Analytics)
   slug: google-firebase
   status: profiled
   tags: *id005
   url: /providers/google-firebase/
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: emerging
+- agent_band: agent-aware
+  agent_readiness: 16.9
+  band: thin
   in_catalog: true
-  kin_score: 20.0
+  kin_score: 28.5
   mcp: *id006
   name: Garmin
   slug: garmin
   status: profiled
   tags: *id007
   url: /providers/garmin/
-- agent_band: agent-aware
-  agent_readiness: 27.1
+- agent_band: agent-ready
+  agent_readiness: 31.8
   band: developing
   in_catalog: true
-  kin_score: 46.6
+  kin_score: 49.7
   mcp: *id008
   name: Wahoo Fitness
   slug: wahoo

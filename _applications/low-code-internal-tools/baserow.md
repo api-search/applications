@@ -78,10 +78,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 48.3
-    band: strong
+    agent_readiness: 40.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.3
+    kin_score: 67.0
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -108,11 +108,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -140,10 +140,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id005
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -171,10 +171,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id007
       source: https://github.com/microsoft/mcp
       status: verified
@@ -202,10 +202,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id009
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -233,10 +233,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id011
       status: none
     slug: google-gemini
@@ -262,11 +262,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 21.2
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.6
+    band: exemplar
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 66.8
     mcp: &id013
       source: https://github.com/groq/groq-mcp-server
       status: verified
@@ -294,10 +294,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 64.4
+    agent_readiness: 68.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.4
+    kin_score: 91.0
     mcp: &id015
       source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
       status: verified
@@ -324,11 +324,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.2
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 46.3
+    band: strong
     in_catalog: true
-    kin_score: 47.3
+    kin_score: 60.2
     mcp: &id017
       status: none
     slug: mistral
@@ -355,10 +355,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id019
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -385,11 +385,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id021
       source: https://github.com/PostHog/mcp
       status: verified
@@ -417,10 +417,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id023
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -446,21 +446,21 @@ noindex: false
 permalink: /applications/low-code-internal-tools/baserow/
 providers:
 - agent_band: agent-native
-  agent_readiness: 48.3
-  band: strong
+  agent_readiness: 40.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.3
+  kin_score: 67.0
   mcp: *id001
   name: Amazon Bedrock
   slug: amazon-bedrock
   status: profiled
   tags: *id002
   url: /providers/amazon-bedrock/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id003
   name: Amazon S3
   slug: amazon-s3
@@ -468,10 +468,10 @@ providers:
   tags: *id004
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id005
   name: Anthropic
   slug: anthropic
@@ -479,10 +479,10 @@ providers:
   tags: *id006
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id007
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -490,10 +490,10 @@ providers:
   tags: *id008
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id009
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -501,21 +501,21 @@ providers:
   tags: *id010
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id011
   name: Google Gemini
   slug: google-gemini
   status: profiled
   tags: *id012
   url: /providers/google-gemini/
-- agent_band: agent-aware
-  agent_readiness: 21.2
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.6
+  band: exemplar
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 66.8
   mcp: *id013
   name: Groq
   slug: groq
@@ -523,21 +523,21 @@ providers:
   tags: *id014
   url: /providers/groq/
 - agent_band: agent-ready
-  agent_readiness: 64.4
+  agent_readiness: 68.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.4
+  kin_score: 91.0
   mcp: *id015
   name: Jira
   slug: jira
   status: profiled
   tags: *id016
   url: /providers/jira/
-- agent_band: agent-aware
-  agent_readiness: 28.2
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 46.3
+  band: strong
   in_catalog: true
-  kin_score: 47.3
+  kin_score: 60.2
   mcp: *id017
   name: Mistral AI
   slug: mistral
@@ -545,21 +545,21 @@ providers:
   tags: *id018
   url: /providers/mistral/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id019
   name: OpenAI
   slug: openai
   status: profiled
   tags: *id020
   url: /providers/openai/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id021
   name: PostHog
   slug: posthog
@@ -567,10 +567,10 @@ providers:
   tags: *id022
   url: /providers/posthog/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id023
   name: Sentry
   slug: sentry-system

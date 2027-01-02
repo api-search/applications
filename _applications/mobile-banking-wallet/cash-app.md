@@ -92,10 +92,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id003
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -123,10 +123,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 52.7
     band: exemplar
     in_catalog: true
-    kin_score: 76.3
+    kin_score: 76.8
     mcp: &id005
       source: https://github.com/SmartBear/smartbear-mcp
       status: verified
@@ -154,10 +154,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id009
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -188,7 +188,7 @@ integrations:
     agent_readiness: 12.8
     band: minimal
     in_catalog: true
-    kin_score: 9.2
+    kin_score: 9.4
     mcp: &id001
       status: none
     slug: afterpay
@@ -215,7 +215,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.1
+    agent_readiness: 22.5
     band: developing
     in_catalog: true
     kin_score: 45.6
@@ -248,7 +248,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.9
+    kin_score: 6.3
     mcp: &id011
       status: unknown
     slug: sutton-bank
@@ -275,10 +275,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.5
+    agent_readiness: 56.6
     band: developing
     in_catalog: true
-    kin_score: 43.6
+    kin_score: 54.3
     mcp: &id013
       source: https://github.com/visa/ai
       status: verified
@@ -307,7 +307,7 @@ providers:
   agent_readiness: 12.8
   band: minimal
   in_catalog: true
-  kin_score: 9.2
+  kin_score: 9.4
   mcp: *id001
   name: Afterpay
   slug: afterpay
@@ -315,10 +315,10 @@ providers:
   tags: *id002
   url: /providers/afterpay/
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id003
   name: AppsFlyer
   slug: appsflyer
@@ -326,10 +326,10 @@ providers:
   tags: *id004
   url: /providers/appsflyer/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 52.7
   band: exemplar
   in_catalog: true
-  kin_score: 76.3
+  kin_score: 76.8
   mcp: *id005
   name: Bugsnag
   slug: bugsnag
@@ -337,7 +337,7 @@ providers:
   tags: *id006
   url: /providers/bugsnag/
 - agent_band: agent-aware
-  agent_readiness: 23.1
+  agent_readiness: 22.5
   band: developing
   in_catalog: true
   kin_score: 45.6
@@ -348,10 +348,10 @@ providers:
   tags: *id008
   url: /providers/gigs/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id009
   name: Google Firebase Analytics
   slug: google-firebase
@@ -362,7 +362,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.9
+  kin_score: 6.3
   mcp: *id011
   name: Sutton Bank
   slug: sutton-bank
@@ -370,10 +370,10 @@ providers:
   tags: *id012
   url: /providers/sutton-bank/
 - agent_band: agent-ready
-  agent_readiness: 44.5
+  agent_readiness: 56.6
   band: developing
   in_catalog: true
-  kin_score: 43.6
+  kin_score: 54.3
   mcp: *id013
   name: Visa (Cash App Card)
   slug: visa

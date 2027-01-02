@@ -104,7 +104,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.3
     mcp: &id001
       status: none
     slug: abacus-ch
@@ -134,14 +134,14 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.6
+    kin_score: 12.1
     mcp: &id003
       status: none
     slug: alliants
     status: profiled
     tags: &id004
     - Company
-    - DigitalKeys
+    - Digital Keys
     - Hospitality
     - Software-as-a-Service
     url: /providers/alliants/
@@ -161,10 +161,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.0
+    agent_readiness: 45.5
     band: developing
     in_catalog: true
-    kin_score: 42.2
+    kin_score: 44.0
     mcp: &id005
       status: none
     slug: amadeus
@@ -194,7 +194,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 19.3
+    kin_score: 19.5
     mcp: &id007
       source: https://beonx.com
       status: documented
@@ -222,10 +222,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.9
+    agent_readiness: 44.6
     band: exemplar
     in_catalog: true
-    kin_score: 66.6
+    kin_score: 67.4
     mcp: &id009
       status: none
     slug: booking-com
@@ -255,7 +255,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 22.0
+    kin_score: 21.8
     mcp: &id011
       status: unknown
     slug: chekin
@@ -282,10 +282,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.2
-    band: thin
+    agent_readiness: 32.9
+    band: developing
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 51.7
     mcp: &id013
       source: https://github.com/ExpediaGroup/expedia-travel-recommendations-mcp
       status: verified
@@ -343,7 +343,7 @@ integrations:
     agent_readiness: 5.5
     band: thin
     in_catalog: true
-    kin_score: 30.8
+    kin_score: 30.6
     mcp: &id017
       status: none
     slug: siteminder
@@ -373,7 +373,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.9
+    kin_score: 6.2
     mcp: &id019
       status: unknown
     slug: spalopia
@@ -399,11 +399,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 29.8
+    band: developing
     in_catalog: true
-    kin_score: 35.7
+    kin_score: 41.5
     mcp: &id021
       status: none
     slug: tripadvisor
@@ -431,7 +431,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.3
   mcp: *id001
   name: Abacus (Swiss ERP)
   slug: abacus-ch
@@ -442,7 +442,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.6
+  kin_score: 12.1
   mcp: *id003
   name: Alliants
   slug: alliants
@@ -450,10 +450,10 @@ providers:
   tags: *id004
   url: /providers/alliants/
 - agent_band: agent-ready
-  agent_readiness: 31.0
+  agent_readiness: 45.5
   band: developing
   in_catalog: true
-  kin_score: 42.2
+  kin_score: 44.0
   mcp: *id005
   name: Amadeus iHotelier
   slug: amadeus
@@ -464,7 +464,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 19.3
+  kin_score: 19.5
   mcp: *id007
   name: BEONX
   slug: beonx
@@ -472,10 +472,10 @@ providers:
   tags: *id008
   url: /providers/beonx/
 - agent_band: agent-ready
-  agent_readiness: 44.9
+  agent_readiness: 44.6
   band: exemplar
   in_catalog: true
-  kin_score: 66.6
+  kin_score: 67.4
   mcp: *id009
   name: Booking.com
   slug: booking-com
@@ -486,7 +486,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 22.0
+  kin_score: 21.8
   mcp: *id011
   name: Chekin
   slug: chekin
@@ -494,10 +494,10 @@ providers:
   tags: *id012
   url: /providers/chekin/
 - agent_band: agent-ready
-  agent_readiness: 30.2
-  band: thin
+  agent_readiness: 32.9
+  band: developing
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 51.7
   mcp: *id013
   name: Expedia
   slug: expedia-group
@@ -519,7 +519,7 @@ providers:
   agent_readiness: 5.5
   band: thin
   in_catalog: true
-  kin_score: 30.8
+  kin_score: 30.6
   mcp: *id017
   name: SiteMinder
   slug: siteminder
@@ -530,18 +530,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.9
+  kin_score: 6.2
   mcp: *id019
   name: Spalopia
   slug: spalopia
   status: profiled
   tags: *id020
   url: /providers/spalopia/
-- agent_band: agent-aware
-  agent_readiness: 23.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 29.8
+  band: developing
   in_catalog: true
-  kin_score: 35.7
+  kin_score: 41.5
   mcp: *id021
   name: Tripadvisor
   slug: tripadvisor

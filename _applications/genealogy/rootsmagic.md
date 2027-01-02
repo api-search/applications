@@ -41,7 +41,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.0
+    kin_score: 6.4
     mcp: &id001
       status: none
     slug: ancestry
@@ -71,7 +71,7 @@ integrations:
     agent_readiness: 2.8
     band: minimal
     in_catalog: true
-    kin_score: 9.0
+    kin_score: 7.4
     mcp: &id003
       status: none
     slug: familysearch
@@ -101,7 +101,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.6
+    kin_score: 12.8
     mcp: &id005
       status: none
     slug: findmypast
@@ -131,7 +131,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.0
+    kin_score: 13.6
     mcp: &id007
       status: none
     slug: myheritage
@@ -159,7 +159,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.0
+  kin_score: 6.4
   mcp: *id001
   name: Ancestry TreeShare download + WebHints
   slug: ancestry
@@ -170,7 +170,7 @@ providers:
   agent_readiness: 2.8
   band: minimal
   in_catalog: true
-  kin_score: 9.0
+  kin_score: 7.4
   mcp: *id003
   name: FamilySearch Family Tree download + WebHints
   slug: familysearch
@@ -181,7 +181,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.6
+  kin_score: 12.8
   mcp: *id005
   name: Findmypast WebHints
   slug: findmypast
@@ -192,7 +192,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.0
+  kin_score: 13.6
   mcp: *id007
   name: MyHeritage WebHints
   slug: myheritage

@@ -55,10 +55,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.0
+    agent_readiness: 45.4
     band: exemplar
     in_catalog: true
-    kin_score: 67.1
+    kin_score: 71.1
     mcp: &id001
       source: https://github.com/google/mcp
       status: verified
@@ -86,10 +86,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.0
+    agent_readiness: 42.6
     band: exemplar
     in_catalog: true
-    kin_score: 69.7
+    kin_score: 70.1
     mcp: &id003
       source: https://github.com/microsoft/mcp
       status: verified
@@ -117,10 +117,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: strong
+    agent_readiness: 42.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.4
     mcp: &id005
       status: none
     slug: microsoft-teams
@@ -147,10 +147,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.2
-    band: developing
+    agent_readiness: 45.7
+    band: strong
     in_catalog: true
-    kin_score: 48.1
+    kin_score: 66.4
     mcp: &id007
       source: https://github.com/rollbar/rollbar-mcp-server
       status: verified
@@ -178,10 +178,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id009
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -207,10 +207,10 @@ noindex: false
 permalink: /applications/inventory-warehouse/snipe-it/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 41.0
+  agent_readiness: 45.4
   band: exemplar
   in_catalog: true
-  kin_score: 67.1
+  kin_score: 71.1
   mcp: *id001
   name: Google Chat
   slug: google-chat
@@ -218,10 +218,10 @@ providers:
   tags: *id002
   url: /providers/google-chat/
 - agent_band: agent-ready
-  agent_readiness: 39.0
+  agent_readiness: 42.6
   band: exemplar
   in_catalog: true
-  kin_score: 69.7
+  kin_score: 70.1
   mcp: *id003
   name: Microsoft Graph
   slug: microsoft-graph
@@ -229,10 +229,10 @@ providers:
   tags: *id004
   url: /providers/microsoft-graph/
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: strong
+  agent_readiness: 42.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   mcp: *id005
   name: Microsoft Teams
   slug: microsoft-teams
@@ -240,10 +240,10 @@ providers:
   tags: *id006
   url: /providers/microsoft-teams/
 - agent_band: agent-ready
-  agent_readiness: 30.2
-  band: developing
+  agent_readiness: 45.7
+  band: strong
   in_catalog: true
-  kin_score: 48.1
+  kin_score: 66.4
   mcp: *id007
   name: Rollbar
   slug: rollbar
@@ -251,10 +251,10 @@ providers:
   tags: *id008
   url: /providers/rollbar/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id009
   name: Slack
   slug: slack

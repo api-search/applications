@@ -120,10 +120,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.9
+    agent_readiness: 72.5
     band: exemplar
     in_catalog: true
-    kin_score: 76.1
+    kin_score: 84.5
     mcp: &id001
       source: https://github.com/adobe/cq-quickstart-mcp-server
       status: verified
@@ -151,7 +151,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.8
+    agent_readiness: 36.3
     band: strong
     in_catalog: true
     kin_score: 58.6
@@ -181,7 +181,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 14.8
+    agent_readiness: 10.6
     band: thin
     in_catalog: true
     kin_score: 27.8
@@ -211,10 +211,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.8
-    band: strong
+    agent_readiness: 36.3
+    band: developing
     in_catalog: true
-    kin_score: 57.0
+    kin_score: 53.4
     mcp: &id007
       status: unknown
     slug: blubrry-api-restful-api-for-podcast-publishing-statistics
@@ -240,11 +240,11 @@ integrations:
     via_parent: Audio & Music
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 39.3
+    band: developing
     in_catalog: true
-    kin_score: 27.6
+    kin_score: 47.0
     mcp: &id009
       status: unknown
     slug: buzzsprout
@@ -274,7 +274,7 @@ integrations:
     agent_readiness: 27.2
     band: thin
     in_catalog: true
-    kin_score: 29.6
+    kin_score: 31.5
     mcp: &id011
       status: none
     slug: captivate-fm
@@ -300,11 +300,11 @@ integrations:
     via_parent: Audio & Music
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.5
+    agent_band: agent-aware
+    agent_readiness: 7.7
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 35.1
     mcp: &id013
       status: unknown
     slug: castos
@@ -331,10 +331,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id015
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -362,10 +362,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id017
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -396,7 +396,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.0
     mcp: &id019
       status: none
     slug: blackmagic-design
@@ -453,7 +453,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.1
+    agent_readiness: 19.3
     band: thin
     in_catalog: true
     kin_score: 30.1
@@ -483,10 +483,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id025
       status: none
     slug: apple
@@ -513,10 +513,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 45.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.2
+    kin_score: 76.0
     mcp: &id027
       source: https://github.com/google/mcp
       status: verified
@@ -547,7 +547,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.2
+    kin_score: 2.4
     mcp: &id029
       status: unknown
     slug: headliner
@@ -574,10 +574,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 11.3
+    agent_readiness: 13.9
     band: developing
     in_catalog: true
-    kin_score: 45.1
+    kin_score: 43.3
     mcp: &id031
       status: none
     slug: hello-audio
@@ -604,10 +604,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 57.2
     band: exemplar
     in_catalog: true
-    kin_score: 91.9
+    kin_score: 94.3
     mcp: &id033
       source: https://developers.hubspot.com/mcp
       status: verified
@@ -635,10 +635,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.5
-    band: thin
+    agent_readiness: 53.7
+    band: developing
     in_catalog: true
-    kin_score: 31.4
+    kin_score: 50.4
     mcp: &id035
       status: none
     slug: podbean
@@ -665,10 +665,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.4
+    agent_readiness: 35.3
     band: developing
     in_catalog: true
-    kin_score: 48.7
+    kin_score: 46.0
     mcp: &id037
       status: unknown
     slug: podcast-co
@@ -696,9 +696,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 13.3
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 25.2
+    kin_score: 26.5
     mcp: &id039
       status: none
     slug: raycast
@@ -728,7 +728,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.6
+    kin_score: 9.8
     mcp: &id041
       status: unknown
     slug: cockos-reaper
@@ -755,10 +755,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: thin
+    agent_readiness: 49.3
+    band: developing
     in_catalog: true
-    kin_score: 34.4
+    kin_score: 39.5
     mcp: &id043
       source: https://github.com/restreamio/cursor-mcp-plugin
       status: verified
@@ -785,11 +785,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
+    agent_band: agent-ready
+    agent_readiness: 37.8
     band: developing
     in_catalog: true
-    kin_score: 47.4
+    kin_score: 49.4
     mcp: &id045
       source: https://github.com/riversidefm/riverside-mcp-public
       status: verified
@@ -843,10 +843,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.0
+    agent_readiness: 47.7
     band: developing
     in_catalog: true
-    kin_score: 39.8
+    kin_score: 42.5
     mcp: &id049
       source: https://mcp.transistor.fm/
       status: verified
@@ -877,7 +877,7 @@ integrations:
     agent_readiness: 42.6
     band: thin
     in_catalog: true
-    kin_score: 36.0
+    kin_score: 36.6
     mcp: &id051
       source: https://www.typeform.com/developers/mcp
       status: verified
@@ -905,10 +905,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.6
+    agent_readiness: 57.2
     band: exemplar
     in_catalog: true
-    kin_score: 75.5
+    kin_score: 76.2
     mcp: &id053
       source: https://docs.wistia.com/docs/mcp-server-guide
       status: documented
@@ -936,10 +936,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.4
+    agent_readiness: 40.9
     band: strong
     in_catalog: true
-    kin_score: 65.4
+    kin_score: 66.0
     mcp: &id055
       status: none
     slug: youtube
@@ -966,10 +966,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id057
       source: https://zapier.com/mcp
       status: verified
@@ -997,10 +997,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.8
+    agent_readiness: 57.6
     band: strong
     in_catalog: true
-    kin_score: 57.1
+    kin_score: 63.4
     mcp: &id059
       source: https://developers.zoom.us/docs/mcp/
       status: verified
@@ -1026,10 +1026,10 @@ noindex: false
 permalink: /applications/video-editing-creation/descript/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 62.9
+  agent_readiness: 72.5
   band: exemplar
   in_catalog: true
-  kin_score: 76.1
+  kin_score: 84.5
   mcp: *id001
   name: Adobe Audition
   slug: adobe
@@ -1037,7 +1037,7 @@ providers:
   tags: *id002
   url: /providers/adobe/
 - agent_band: agent-ready
-  agent_readiness: 36.8
+  agent_readiness: 36.3
   band: strong
   in_catalog: true
   kin_score: 58.6
@@ -1048,7 +1048,7 @@ providers:
   tags: *id004
   url: /providers/adobe-premiere/
 - agent_band: agent-aware
-  agent_readiness: 14.8
+  agent_readiness: 10.6
   band: thin
   in_catalog: true
   kin_score: 27.8
@@ -1059,21 +1059,21 @@ providers:
   tags: *id006
   url: /providers/avid/
 - agent_band: agent-ready
-  agent_readiness: 36.8
-  band: strong
+  agent_readiness: 36.3
+  band: developing
   in_catalog: true
-  kin_score: 57.0
+  kin_score: 53.4
   mcp: *id007
   name: Blubrry
   slug: blubrry-api-restful-api-for-podcast-publishing-statistics
   status: profiled
   tags: *id008
   url: /providers/blubrry-api-restful-api-for-podcast-publishing-statistics/
-- agent_band: agent-aware
-  agent_readiness: 23.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 39.3
+  band: developing
   in_catalog: true
-  kin_score: 27.6
+  kin_score: 47.0
   mcp: *id009
   name: Buzzsprout
   slug: buzzsprout
@@ -1084,18 +1084,18 @@ providers:
   agent_readiness: 27.2
   band: thin
   in_catalog: true
-  kin_score: 29.6
+  kin_score: 31.5
   mcp: *id011
   name: Captivate
   slug: captivate-fm
   status: profiled
   tags: *id012
   url: /providers/captivate-fm/
-- agent_band: human-only
-  agent_readiness: 4.5
+- agent_band: agent-aware
+  agent_readiness: 7.7
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 35.1
   mcp: *id013
   name: Castos
   slug: castos
@@ -1103,10 +1103,10 @@ providers:
   tags: *id014
   url: /providers/castos/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id015
   name: ChatGPT
   slug: openai
@@ -1114,10 +1114,10 @@ providers:
   tags: *id016
   url: /providers/openai/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id017
   name: Claude
   slug: anthropic
@@ -1128,7 +1128,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.0
   mcp: *id019
   name: DaVinci Resolve
   slug: blackmagic-design
@@ -1147,7 +1147,7 @@ providers:
   tags: *id022
   url: /providers/ecamm/
 - agent_band: agent-aware
-  agent_readiness: 22.1
+  agent_readiness: 19.3
   band: thin
   in_catalog: true
   kin_score: 30.1
@@ -1158,10 +1158,10 @@ providers:
   tags: *id024
   url: /providers/ewebinar/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id025
   name: Final Cut Pro / Apple Logic
   slug: apple
@@ -1169,10 +1169,10 @@ providers:
   tags: *id026
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 45.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.2
+  kin_score: 76.0
   mcp: *id027
   name: Google Drive
   slug: google-drive
@@ -1183,7 +1183,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.2
+  kin_score: 2.4
   mcp: *id029
   name: Headliner
   slug: headliner
@@ -1191,10 +1191,10 @@ providers:
   tags: *id030
   url: /providers/headliner/
 - agent_band: agent-aware
-  agent_readiness: 11.3
+  agent_readiness: 13.9
   band: developing
   in_catalog: true
-  kin_score: 45.1
+  kin_score: 43.3
   mcp: *id031
   name: Hello Audio
   slug: hello-audio
@@ -1202,10 +1202,10 @@ providers:
   tags: *id032
   url: /providers/hello-audio/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 57.2
   band: exemplar
   in_catalog: true
-  kin_score: 91.9
+  kin_score: 94.3
   mcp: *id033
   name: HubSpot
   slug: hubspot
@@ -1213,10 +1213,10 @@ providers:
   tags: *id034
   url: /providers/hubspot/
 - agent_band: agent-ready
-  agent_readiness: 48.5
-  band: thin
+  agent_readiness: 53.7
+  band: developing
   in_catalog: true
-  kin_score: 31.4
+  kin_score: 50.4
   mcp: *id035
   name: Podbean
   slug: podbean
@@ -1224,10 +1224,10 @@ providers:
   tags: *id036
   url: /providers/podbean/
 - agent_band: agent-ready
-  agent_readiness: 37.4
+  agent_readiness: 35.3
   band: developing
   in_catalog: true
-  kin_score: 48.7
+  kin_score: 46.0
   mcp: *id037
   name: Podcast.co
   slug: podcast-co
@@ -1236,9 +1236,9 @@ providers:
   url: /providers/podcast-co/
 - agent_band: agent-aware
   agent_readiness: 13.3
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 25.2
+  kin_score: 26.5
   mcp: *id039
   name: Raycast
   slug: raycast
@@ -1249,7 +1249,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.6
+  kin_score: 9.8
   mcp: *id041
   name: REAPER
   slug: cockos-reaper
@@ -1257,21 +1257,21 @@ providers:
   tags: *id042
   url: /providers/cockos-reaper/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: thin
+  agent_readiness: 49.3
+  band: developing
   in_catalog: true
-  kin_score: 34.4
+  kin_score: 39.5
   mcp: *id043
   name: Restream
   slug: restream
   status: profiled
   tags: *id044
   url: /providers/restream/
-- agent_band: agent-aware
-  agent_readiness: 24.4
+- agent_band: agent-ready
+  agent_readiness: 37.8
   band: developing
   in_catalog: true
-  kin_score: 47.4
+  kin_score: 49.4
   mcp: *id045
   name: Riverside
   slug: riverside
@@ -1290,10 +1290,10 @@ providers:
   tags: *id048
   url: null
 - agent_band: agent-ready
-  agent_readiness: 50.0
+  agent_readiness: 47.7
   band: developing
   in_catalog: true
-  kin_score: 39.8
+  kin_score: 42.5
   mcp: *id049
   name: Transistor
   slug: transistor
@@ -1304,7 +1304,7 @@ providers:
   agent_readiness: 42.6
   band: thin
   in_catalog: true
-  kin_score: 36.0
+  kin_score: 36.6
   mcp: *id051
   name: VideoAsk
   slug: typeform
@@ -1312,10 +1312,10 @@ providers:
   tags: *id052
   url: /providers/typeform/
 - agent_band: agent-ready
-  agent_readiness: 40.6
+  agent_readiness: 57.2
   band: exemplar
   in_catalog: true
-  kin_score: 75.5
+  kin_score: 76.2
   mcp: *id053
   name: Wistia
   slug: wistia
@@ -1323,10 +1323,10 @@ providers:
   tags: *id054
   url: /providers/wistia/
 - agent_band: agent-ready
-  agent_readiness: 41.4
+  agent_readiness: 40.9
   band: strong
   in_catalog: true
-  kin_score: 65.4
+  kin_score: 66.0
   mcp: *id055
   name: YouTube
   slug: youtube
@@ -1334,10 +1334,10 @@ providers:
   tags: *id056
   url: /providers/youtube/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id057
   name: Zapier
   slug: zapier
@@ -1345,10 +1345,10 @@ providers:
   tags: *id058
   url: /providers/zapier/
 - agent_band: agent-ready
-  agent_readiness: 56.8
+  agent_readiness: 57.6
   band: strong
   in_catalog: true
-  kin_score: 57.1
+  kin_score: 63.4
   mcp: *id059
   name: Zoom
   slug: zoom

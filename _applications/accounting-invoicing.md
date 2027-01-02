@@ -2058,7 +2058,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Invoice Ninja
       - SolidInvoice
@@ -2084,8 +2084,8 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Akaunting
       - Invoice Ninja
@@ -2093,7 +2093,7 @@ stack:
       - Zoho Invoice
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -2112,14 +2112,14 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-aware
-      agent_readiness: 25.4
+      agent_readiness: 28.4
       apps:
       - Invoice Ninja
       - SolidInvoice
       - Zoho Invoice
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 45.8
       mcp:
         source: https://github.com/AuthorizeNet/authorize-net-mcp
         status: verified
@@ -2138,13 +2138,13 @@ stack:
       tier: observed
       url: /providers/authorizenet/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - Invoice Ninja
       - Zoho Invoice
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp:
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -2168,7 +2168,7 @@ stack:
       - Xero
       band: developing
       in_catalog: true
-      kin_score: 50.0
+      kin_score: 49.6
       mcp:
         source: https://developer.gocardless.com/mcp
         status: verified
@@ -2192,7 +2192,7 @@ stack:
       - Zoho Invoice
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 47.1
       mcp:
         status: none
       name: CSG Forte
@@ -2209,13 +2209,13 @@ stack:
       tier: observed
       url: /providers/csg/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 56.0
       apps:
       - Invoice Ninja
       - Zoho Invoice
       band: developing
       in_catalog: true
-      kin_score: 44.7
+      kin_score: 45.6
       mcp:
         status: none
       name: Braintree
@@ -2232,12 +2232,12 @@ stack:
       tier: observed
       url: /providers/braintree/
     - agent_band: agent-native
-      agent_readiness: 45.1
+      agent_readiness: 46.9
       apps:
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 68.8
       mcp:
         status: none
       name: Klarna
@@ -2253,12 +2253,12 @@ stack:
       tier: observed
       url: /providers/klarna/
     - agent_band: agent-native
-      agent_readiness: 71.7
+      agent_readiness: 71.8
       apps:
       - Invoice Ninja
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 68.7
       mcp:
         source: https://docs.mollie.com/docs/mcp-server
         status: verified
@@ -2275,12 +2275,12 @@ stack:
       tier: observed
       url: /providers/mollie/
     - agent_band: agent-native
-      agent_readiness: 40.4
+      agent_readiness: 42.3
       apps:
       - Invoice Ninja
       band: strong
       in_catalog: true
-      kin_score: 60.5
+      kin_score: 64.5
       mcp:
         status: none
       name: Helcim
@@ -2295,13 +2295,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/helcim/
-    - agent_band: agent-aware
-      agent_readiness: 27.7
+    - agent_band: agent-ready
+      agent_readiness: 45.2
       apps:
       - Invoice Ninja
       band: developing
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 52.1
       mcp:
         source: https://github.com/razorpay/razorpay-mcp-server
         status: verified
@@ -2317,13 +2317,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/razorpay/
-    - agent_band: agent-ready
-      agent_readiness: 34.3
+    - agent_band: agent-native
+      agent_readiness: 40.3
       apps:
       - Invoice Ninja
       band: developing
       in_catalog: true
-      kin_score: 50.0
+      kin_score: 51.6
       mcp:
         status: none
       name: Commonwealth Bank (PowerBoard)
@@ -2344,7 +2344,7 @@ stack:
       - Invoice Ninja
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.3
       mcp:
         status: none
       name: eWAY
@@ -2359,34 +2359,34 @@ stack:
       - Payments
       tier: observed
       url: /providers/eway/
-    - agent_band: agent-aware
-      agent_readiness: 14.4
+    - agent_band: agent-ready
+      agent_readiness: 31.6
       apps:
       - Invoice Ninja
       band: developing
       in_catalog: true
-      kin_score: 40.0
+      kin_score: 43.4
       mcp:
         status: none
-      name: LawPay
-      slug: lawpay
+      name: PayFast
+      slug: payfast
       sources:
-      - https://github.com/invoiceninja/invoiceninja/tree/v5-stable/app/PaymentDrivers
+      - https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/composer.json
       status: profiled
       tags:
-      - Company
-      - Fintech
-      - Legal Tech
+      - Payment Gateway
       - Payments
+      - South Africa
+      - Subscription
       tier: observed
-      url: /providers/lawpay/
+      url: /providers/payfast/
     - agent_band: agent-ready
-      agent_readiness: 28.6
+      agent_readiness: 30.9
       apps:
       - Invoice Ninja
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 40.1
       mcp:
         status: none
       name: BTCPay Server
@@ -2402,52 +2402,33 @@ stack:
       tier: observed
       url: /providers/btcpay/
     - agent_band: agent-aware
-      agent_readiness: 5.6
+      agent_readiness: 12.7
       apps:
       - Invoice Ninja
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 39.8
       mcp:
         status: none
-      name: CHIP (chip-in.asia)
-      slug: chip-in-asia
+      name: LawPay
+      slug: lawpay
       sources:
       - https://github.com/invoiceninja/invoiceninja/tree/v5-stable/app/PaymentDrivers
       status: profiled
       tags:
       - Company
-      - Finance
+      - Fintech
+      - Legal Tech
       - Payments
-      - Small Business
       tier: observed
-      url: /providers/chip-in-asia/
-    - agent_band: agent-aware
-      agent_readiness: 23.6
-      apps:
-      - SolidInvoice
-      band: thin
-      in_catalog: true
-      kin_score: 37.4
-      mcp:
-        source: https://github.com/payplug/payplug-plugin-mcp
-        status: verified
-      name: Be2bill (Dalenys)
-      slug: payplug
-      sources:
-      - https://raw.githubusercontent.com/SolidInvoice/SolidInvoice/2.3.x/composer.json
-      status: profiled
-      tags:
-      - Company
-      tier: observed
-      url: /providers/payplug/
+      url: /providers/lawpay/
     - agent_band: agent-native
-      agent_readiness: 46.9
+      agent_readiness: 48.6
       apps:
       - Invoice Ninja
       band: thin
       in_catalog: true
-      kin_score: 35.4
+      kin_score: 38.6
       mcp:
         source: https://github.com/checkout/checkout-mcp
         status: verified
@@ -2464,12 +2445,52 @@ stack:
       tier: observed
       url: /providers/checkout-com/
     - agent_band: agent-aware
-      agent_readiness: 25.8
+      agent_readiness: 21.3
+      apps:
+      - SolidInvoice
+      band: thin
+      in_catalog: true
+      kin_score: 38.4
+      mcp:
+        source: https://github.com/payplug/payplug-plugin-mcp
+        status: verified
+      name: Be2bill (Dalenys)
+      slug: payplug
+      sources:
+      - https://raw.githubusercontent.com/SolidInvoice/SolidInvoice/2.3.x/composer.json
+      status: profiled
+      tags:
+      - Company
+      tier: observed
+      url: /providers/payplug/
+    - agent_band: agent-aware
+      agent_readiness: 8.7
       apps:
       - Invoice Ninja
       band: thin
       in_catalog: true
-      kin_score: 34.4
+      kin_score: 37.9
+      mcp:
+        status: none
+      name: CHIP (chip-in.asia)
+      slug: chip-in-asia
+      sources:
+      - https://github.com/invoiceninja/invoiceninja/tree/v5-stable/app/PaymentDrivers
+      status: profiled
+      tags:
+      - Company
+      - Finance
+      - Payments
+      - Small Business
+      tier: observed
+      url: /providers/chip-in-asia/
+    - agent_band: agent-ready
+      agent_readiness: 30.0
+      apps:
+      - Invoice Ninja
+      band: thin
+      in_catalog: true
+      kin_score: 36.8
       mcp:
         status: none
       name: Rotessa
@@ -2490,7 +2511,7 @@ stack:
       - SolidInvoice
       band: thin
       in_catalog: true
-      kin_score: 27.2
+      kin_score: 27.8
       mcp:
         status: none
       name: PayEx (Swedbank Pay)
@@ -2505,55 +2526,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/swedbank-pay/
-    - agent_band: agent-ready
-      agent_readiness: 28.8
-      apps:
-      - Invoice Ninja
-      band: thin
-      in_catalog: true
-      kin_score: 26.6
-      mcp:
-        status: none
-      name: PayFast
-      slug: payfast
-      sources:
-      - https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/composer.json
-      status: profiled
-      tags:
-      - Payment Gateway
-      - Payments
-      - South Africa
-      - Subscription
-      tier: observed
-      url: /providers/payfast/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Invoice Ninja
       band: emerging
       in_catalog: true
-      kin_score: 22.5
-      mcp:
-        status: none
-      name: Blockonomics
-      slug: blockonomics
-      sources:
-      - https://github.com/invoiceninja/invoiceninja/tree/v5-stable/app/PaymentDrivers
-      status: profiled
-      tags:
-      - Bitcoin
-      - Company
-      - Cryptocurrency
-      - Payments
-      tier: observed
-      url: /providers/blockonomics/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Invoice Ninja
-      band: emerging
-      in_catalog: true
-      kin_score: 22.5
+      kin_score: 22.7
       mcp:
         status: none
       name: PayTrace
@@ -2568,6 +2547,27 @@ stack:
       - Payments
       tier: observed
       url: /providers/paytrace/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Invoice Ninja
+      band: emerging
+      in_catalog: true
+      kin_score: 21.6
+      mcp:
+        status: none
+      name: Blockonomics
+      slug: blockonomics
+      sources:
+      - https://github.com/invoiceninja/invoiceninja/tree/v5-stable/app/PaymentDrivers
+      status: profiled
+      tags:
+      - Bitcoin
+      - Company
+      - Cryptocurrency
+      - Payments
+      tier: observed
+      url: /providers/blockonomics/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -2595,7 +2595,7 @@ stack:
       - Zoho Invoice
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 35.0
       mcp:
         status: none
       name: Verifone (2Checkout)
@@ -2611,12 +2611,12 @@ stack:
       tier: declared
       url: /providers/verifone/
     - agent_band: agent-aware
-      agent_readiness: 10.6
+      agent_readiness: 11.8
       apps:
       - Zoho Invoice
       band: emerging
       in_catalog: true
-      kin_score: 25.9
+      kin_score: 26.1
       mcp:
         source: https://www.zoho.com/us/payments/developerdocs/mcp
         status: verified
@@ -2640,34 +2640,13 @@ stack:
       url: /capabilities/invoice-generation-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 19.7
+    - agent_band: agent-ready
+      agent_readiness: 34.3
       apps:
       - Invoice Ninja
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 31.0
-      mcp:
-        status: none
-      name: FreshBooks
-      slug: freshbooks
-      sources:
-      - https://github.com/invoiceninja/invoiceninja/tree/v5-stable/app/Import/Transformer
-      status: profiled
-      tags:
-      - Accounting
-      - Expense Tracking
-      - Invoicing
-      - Time Tracking
-      tier: observed
-      url: /providers/freshbooks/
-    - agent_band: agent-aware
-      agent_readiness: 18.6
-      apps:
-      - Invoice Ninja
-      band: thin
-      in_catalog: true
-      kin_score: 28.8
+      kin_score: 54.4
       mcp:
         source: https://www.zoho.com/mcp/
         status: verified
@@ -2684,12 +2663,33 @@ stack:
       tier: observed
       url: /providers/zoho-invoice/
     - agent_band: agent-aware
+      agent_readiness: 20.7
+      apps:
+      - Invoice Ninja
+      band: thin
+      in_catalog: true
+      kin_score: 31.7
+      mcp:
+        status: none
+      name: FreshBooks
+      slug: freshbooks
+      sources:
+      - https://github.com/invoiceninja/invoiceninja/tree/v5-stable/app/Import/Transformer
+      status: profiled
+      tags:
+      - Accounting
+      - Expense Tracking
+      - Invoicing
+      - Time Tracking
+      tier: observed
+      url: /providers/freshbooks/
+    - agent_band: agent-aware
       agent_readiness: 15.8
       apps:
       - Invoice Ninja
       band: thin
       in_catalog: true
-      kin_score: 26.9
+      kin_score: 28.6
       mcp:
         status: none
       name: Wave Financial
@@ -2710,7 +2710,7 @@ stack:
       - Invoice Ninja
       band: emerging
       in_catalog: true
-      kin_score: 20.8
+      kin_score: 21.0
       mcp:
         status: unknown
       name: Invoicely
@@ -2731,7 +2731,7 @@ stack:
       - Invoice Ninja
       band: emerging
       in_catalog: true
-      kin_score: 18.8
+      kin_score: 19.1
       mcp:
         status: none
       name: Invoice2go
@@ -2755,13 +2755,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Invoice Ninja
       - Zoho Invoice
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2787,12 +2787,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 51.1
+      agent_readiness: 53.1
       apps:
       - ERPNext
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 82.2
       mcp:
         source: https://plaid.com/docs/resources/mcp/
         status: verified
@@ -2814,7 +2814,7 @@ stack:
       - Invoice Ninja
       band: minimal
       in_catalog: true
-      kin_score: 4.2
+      kin_score: 4.1
       mcp:
         source: https://github.com/gocardless/gc-mcp
         status: verified
@@ -2837,12 +2837,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 31.2
       apps:
       - Invoice Ninja
       band: developing
       in_catalog: true
-      kin_score: 51.8
+      kin_score: 53.5
       mcp:
         status: none
       name: Mindee
@@ -2868,14 +2868,14 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 43.4
       apps:
       - Akaunting
       - Invoice Ninja
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 70.9
       mcp:
         source: https://github.com/ActiveCampaign/postmark-mcp
         status: verified
@@ -2894,14 +2894,14 @@ stack:
       tier: observed
       url: /providers/postmark/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - Akaunting
       - Invoice Ninja
       - SolidInvoice
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -2920,13 +2920,13 @@ stack:
       tier: observed
       url: /providers/mailgun/
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 40.3
       apps:
       - Akaunting
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
+      kin_score: 84.3
       mcp:
         status: none
       name: SendGrid
@@ -2943,13 +2943,13 @@ stack:
       tier: observed
       url: /providers/sendgrid/
     - agent_band: agent-ready
-      agent_readiness: 56.4
+      agent_readiness: 58.9
       apps:
       - Invoice Ninja
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 81.3
+      kin_score: 81.0
       mcp:
         source: https://developers.brevo.com/docs/mcp-protocol
         status: verified
@@ -2967,12 +2967,12 @@ stack:
       tier: observed
       url: /providers/brevo/
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -2988,12 +2988,12 @@ stack:
       tier: observed
       url: /providers/amazon-ses/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp (Mandrill)
@@ -3009,12 +3009,12 @@ stack:
       tier: observed
       url: /providers/mailchimp/
     - agent_band: agent-aware
-      agent_readiness: 22.9
+      agent_readiness: 23.9
       apps:
       - SolidInvoice
       band: developing
       in_catalog: true
-      kin_score: 50.5
+      kin_score: 52.2
       mcp:
         source: https://github.com/mailgun/mailjet-mcp-server
         status: verified
@@ -3039,13 +3039,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Invoice Ninja
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -3063,12 +3063,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-native
-      agent_readiness: 80.0
+      agent_readiness: 83.2
       apps:
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 93.5
+      kin_score: 93.0
       mcp:
         source: https://github.com/team-telnyx/telnyx-mcp-server
         status: verified
@@ -3085,12 +3085,12 @@ stack:
       tier: observed
       url: /providers/telnyx/
     - agent_band: agent-ready
-      agent_readiness: 61.3
+      agent_readiness: 64.9
       apps:
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 86.9
+      kin_score: 85.6
       mcp:
         source: https://www.infobip.com/docs/mcp
         status: verified
@@ -3107,78 +3107,12 @@ stack:
       tier: observed
       url: /providers/infobip/
     - agent_band: agent-native
-      agent_readiness: 60.3
+      agent_readiness: 75.3
       apps:
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 71.6
-      mcp:
-        source: https://github.com/sinch/sinch-mcp-server
-        status: verified
-      name: Sinch
-      slug: sinch
-      sources:
-      - https://raw.githubusercontent.com/SolidInvoice/SolidInvoice/2.3.x/composer.json
-      status: profiled
-      tags:
-      - Communications
-      - Messaging
-      - SMS
-      - Voice
-      tier: observed
-      url: /providers/sinch/
-    - agent_band: agent-ready
-      agent_readiness: 40.0
-      apps:
-      - SolidInvoice
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.8
-      mcp:
-        source: https://github.com/Vonage/vonage-mcp-server-documentation
-        status: verified
-      name: Vonage
-      slug: vonage
-      sources:
-      - https://raw.githubusercontent.com/SolidInvoice/SolidInvoice/2.3.x/composer.json
-      status: profiled
-      tags:
-      - Communications
-      - Messaging
-      - Telecommunications
-      - Video Conferencing
-      tier: observed
-      url: /providers/vonage/
-    - agent_band: agent-ready
-      agent_readiness: 41.7
-      apps:
-      - SolidInvoice
-      band: strong
-      in_catalog: true
-      kin_score: 64.4
-      mcp:
-        source: https://github.com/awslabs/mcp
-        status: verified
-      name: Amazon SNS
-      slug: amazon-sns
-      sources:
-      - https://raw.githubusercontent.com/SolidInvoice/SolidInvoice/2.3.x/composer.json
-      status: profiled
-      tags:
-      - Amazon Web Services
-      - Email
-      - Messaging
-      - Notification
-      tier: observed
-      url: /providers/amazon-sns/
-    - agent_band: agent-native
-      agent_readiness: 70.3
-      apps:
-      - SolidInvoice
-      band: developing
-      in_catalog: true
-      kin_score: 50.0
+      kin_score: 73.1
       mcp:
         source: https://github.com/messagebird/bird-ai
         status: verified
@@ -3195,12 +3129,78 @@ stack:
       tier: observed
       url: /providers/bird/
     - agent_band: agent-ready
-      agent_readiness: 28.9
+      agent_readiness: 44.9
+      apps:
+      - SolidInvoice
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.0
+      mcp:
+        source: https://github.com/Vonage/vonage-mcp-server-documentation
+        status: verified
+      name: Vonage
+      slug: vonage
+      sources:
+      - https://raw.githubusercontent.com/SolidInvoice/SolidInvoice/2.3.x/composer.json
+      status: profiled
+      tags:
+      - Communications
+      - Messaging
+      - Telecommunications
+      - Video Conferencing
+      tier: observed
+      url: /providers/vonage/
+    - agent_band: agent-ready
+      agent_readiness: 33.0
+      apps:
+      - SolidInvoice
+      band: strong
+      in_catalog: true
+      kin_score: 66.4
+      mcp:
+        source: https://github.com/awslabs/mcp
+        status: verified
+      name: Amazon SNS
+      slug: amazon-sns
+      sources:
+      - https://raw.githubusercontent.com/SolidInvoice/SolidInvoice/2.3.x/composer.json
+      status: profiled
+      tags:
+      - Amazon Web Services
+      - Email
+      - Messaging
+      - Notification
+      tier: observed
+      url: /providers/amazon-sns/
+    - agent_band: agent-native
+      agent_readiness: 64.5
+      apps:
+      - SolidInvoice
+      band: strong
+      in_catalog: true
+      kin_score: 66.4
+      mcp:
+        source: https://github.com/sinch/sinch-mcp-server
+        status: verified
+      name: Sinch
+      slug: sinch
+      sources:
+      - https://raw.githubusercontent.com/SolidInvoice/SolidInvoice/2.3.x/composer.json
+      status: profiled
+      tags:
+      - Communications
+      - Messaging
+      - SMS
+      - Voice
+      tier: observed
+      url: /providers/sinch/
+    - agent_band: agent-aware
+      agent_readiness: 26.5
       apps:
       - SolidInvoice
       band: thin
       in_catalog: true
-      kin_score: 38.8
+      kin_score: 38.9
       mcp:
         status: none
       name: Clickatell
@@ -3216,12 +3216,12 @@ stack:
       tier: observed
       url: /providers/clickatell/
     - agent_band: agent-aware
-      agent_readiness: 18.1
+      agent_readiness: 17.6
       apps:
       - SolidInvoice
       band: thin
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 38.6
       mcp:
         status: none
       name: Esendex
@@ -3245,7 +3245,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Akaunting
       - Invoice Ninja
@@ -3254,7 +3254,7 @@ stack:
       - Zoho Invoice
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -3273,12 +3273,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Akaunting
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -3295,12 +3295,12 @@ stack:
       tier: observed
       url: /providers/bugsnag/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Xero
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -3317,12 +3317,12 @@ stack:
       tier: observed
       url: /providers/new-relic/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 53.6
       apps:
       - QuickBooks
       band: strong
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 66.1
       mcp:
         status: none
       name: Splunk
@@ -3338,12 +3338,12 @@ stack:
       tier: observed
       url: /providers/splunk/
     - agent_band: agent-aware
-      agent_readiness: 18.9
+      agent_readiness: 21.3
       apps:
       - QuickBooks
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 46.8
       mcp:
         status: none
       name: AppDynamics
@@ -3367,14 +3367,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - FreshBooks
       - QuickBooks
       - Xero
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -3393,13 +3393,13 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - FreshBooks
       - QuickBooks
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -3417,12 +3417,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - QuickBooks
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -3439,12 +3439,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 34.3
       apps:
       - Xero
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 58.1
       mcp:
         source: https://support.pendo.io/hc/en-us/articles/41102236924955
         status: verified
@@ -3466,7 +3466,7 @@ stack:
       - QuickBooks
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -3490,13 +3490,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Akaunting
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -3514,12 +3514,12 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -3535,12 +3535,12 @@ stack:
       tier: observed
       url: /providers/linkedin/
     - agent_band: agent-ready
-      agent_readiness: 41.0
+      agent_readiness: 45.4
       apps:
       - SolidInvoice
       band: exemplar
       in_catalog: true
-      kin_score: 67.1
+      kin_score: 71.1
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3557,12 +3557,12 @@ stack:
       tier: observed
       url: /providers/google-chat/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - SolidInvoice
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -3578,12 +3578,12 @@ stack:
       tier: observed
       url: /providers/microsoft-teams/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - SolidInvoice
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -3599,12 +3599,12 @@ stack:
       tier: observed
       url: /providers/telegram/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - SolidInvoice
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -3628,34 +3628,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 54.0
       apps:
       - Invoice Ninja
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Microsoft Graph
-      slug: microsoft-graph
-      sources:
-      - https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/composer.json
-      status: profiled
-      tags:
-      - Azure AD
-      - Collaboration
-      - Contacts
-      - Microsoft Graph
-      tier: observed
-      url: /providers/microsoft-graph/
-    - agent_band: agent-ready
-      agent_readiness: 47.8
-      apps:
-      - Invoice Ninja
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3672,12 +3650,34 @@ stack:
       tier: observed
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 42.6
+      apps:
+      - Invoice Ninja
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.1
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Microsoft Graph
+      slug: microsoft-graph
+      sources:
+      - https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/composer.json
+      status: profiled
+      tags:
+      - Azure AD
+      - Collaboration
+      - Contacts
+      - Microsoft Graph
+      tier: observed
+      url: /providers/microsoft-graph/
+    - agent_band: agent-ready
+      agent_readiness: 43.4
       apps:
       - Zoho Invoice
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -3702,12 +3702,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Xero
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -3724,12 +3724,12 @@ stack:
       tier: observed
       url: /providers/appsflyer/
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 18.7
       apps:
       - FreshBooks
       band: thin
       in_catalog: true
-      kin_score: 30.9
+      kin_score: 31.0
       mcp:
         status: none
       name: Adjust
@@ -3744,23 +3744,27 @@ stack:
       - Measurements
       tier: observed
       url: /providers/adjust/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 1.3
       apps:
       - QuickBooks
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: emerging
+      in_catalog: true
+      kin_score: 24.0
       mcp:
         status: unchecked
       name: Kochava
       slug: kochava
       sources:
       - https://reports.exodus-privacy.eu.org/en/reports/com.intuit.quickbooks/latest/
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Advertising
+      - Analytics
+      - Attribution
+      - Marketing
       tier: observed
-      url: null
+      url: /providers/kochava/
   - capability:
       attribution: Turbo EA
       id: BC-4230.50
@@ -3770,12 +3774,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Invoice Ninja
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft Entra ID
@@ -3791,12 +3795,12 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Invoice Ninja
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: &id001
         status: none
       name: Apple
@@ -3811,13 +3815,13 @@ stack:
       - macOS
       tier: observed
       url: /providers/apple/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - QuickBooks
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -3841,13 +3845,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Crater
       - Invoice Ninja
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3873,12 +3877,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 54.1
       apps:
       - Xero
       band: exemplar
       in_catalog: true
-      kin_score: 77.6
+      kin_score: 76.8
       mcp:
         status: none
       name: Salesforce Marketing Cloud
@@ -3894,12 +3898,12 @@ stack:
       tier: observed
       url: /providers/salesforce-marketing-cloud/
     - agent_band: agent-ready
-      agent_readiness: 58.4
+      agent_readiness: 57.9
       apps:
       - QuickBooks
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 71.6
       mcp:
         source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
         status: verified
@@ -3924,12 +3928,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 42.5
       apps:
       - Zoho Invoice
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 75.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3946,12 +3950,12 @@ stack:
       tier: declared
       url: /providers/microsoft-365/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - Zoho Invoice
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -3976,12 +3980,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Invoice Ninja
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: *id001
       name: Apple
       slug: apple
@@ -3992,12 +3996,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - Invoice Ninja
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp:
         status: none
       name: Google Play
@@ -4021,12 +4025,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - ERPNext
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -4051,12 +4055,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - ERPNext
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -4080,12 +4084,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - SolidInvoice
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase (FCM)
       slug: google-firebase
@@ -4103,13 +4107,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Invoice Ninja
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -4133,12 +4137,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - FreshBooks
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -4162,12 +4166,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Crater
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -4192,12 +4196,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Zoho Invoice
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -4215,19 +4219,19 @@ stack:
       url: /providers/zapier/
   layer: common
 summary:
-  coverage_pct: 98.9
+  coverage_pct: 100.0
   declared_only: 6
   distinct_providers: 88
-  in_catalog: 87
+  in_catalog: 88
   mcp:
     documented: 0
     none: 41
     unchecked: 1
     verified: 45
   mcp_verified: 45
-  mean_kin_score: 55.3
+  mean_kin_score: 57.4
   observed: 82
-  queued: 1
+  queued: 0
   reference_apps: 9
 title: 'Accounting & Invoicing: application blueprint'
 ---

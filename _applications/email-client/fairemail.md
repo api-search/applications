@@ -112,10 +112,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
+    agent_readiness: 37.2
     band: developing
     in_catalog: true
-    kin_score: 48.9
+    kin_score: 50.6
     mcp: &id001
       status: none
     slug: aol
@@ -142,10 +142,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -175,7 +175,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.8
+    kin_score: 2.4
     mcp: &id005
       status: none
     slug: barracuda-networks
@@ -200,10 +200,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.1
-    band: strong
+    agent_readiness: 44.5
+    band: exemplar
     in_catalog: true
-    kin_score: 61.4
+    kin_score: 76.1
     mcp: &id007
       source: https://github.com/DeepL/deepl-mcp-server
       status: verified
@@ -261,10 +261,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id011
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -295,7 +295,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 20.7
+    kin_score: 21.3
     mcp: &id013
       status: none
     slug: gmx-net
@@ -322,10 +322,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id015
       status: none
     slug: google-gemini
@@ -352,10 +352,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.8
-    band: developing
+    agent_readiness: 55.4
+    band: strong
     in_catalog: true
-    kin_score: 49.5
+    kin_score: 60.8
     mcp: &id017
       status: none
     slug: have-i-been-pwned
@@ -385,7 +385,7 @@ integrations:
     agent_readiness: 13.4
     band: thin
     in_catalog: true
-    kin_score: 31.2
+    kin_score: 29.8
     mcp: &id019
       source: https://github.com/ionos-cloud/ionoscloud-mcp
       status: verified
@@ -412,19 +412,21 @@ integrations:
     via_parent: Device & IP Location
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: minimal
+    agent_band: agent-ready
+    agent_readiness: 38.8
+    band: strong
     in_catalog: true
-    kin_score: 5.0
+    kin_score: 63.6
     mcp: &id021
       source: https://github.com/ip2location/mcp-ip2location-io
       status: verified
     slug: ip2location
     status: profiled
     tags: &id022
-    - Geocoding
-    - Public APIs
+    - IP Geolocation
+    - IP Intelligence
+    - Proxy Detection
+    - WHOIS
     url: /providers/ip2location/
   layer: common
   name: IP2Location
@@ -442,10 +444,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 53.9
     band: strong
     in_catalog: true
-    kin_score: 63.6
+    kin_score: 65.0
     mcp: &id023
       source: https://github.com/ipinfo/mcp
       status: verified
@@ -473,10 +475,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.6
-    band: thin
+    agent_readiness: 27.9
+    band: developing
     in_catalog: true
-    kin_score: 29.9
+    kin_score: 39.9
     mcp: &id025
       status: none
     slug: languagetool
@@ -503,10 +505,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 27.2
+    agent_readiness: 24.8
     band: emerging
     in_catalog: true
-    kin_score: 24.8
+    kin_score: 25.7
     mcp: &id027
       status: unknown
     slug: mailbox-org
@@ -533,10 +535,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.0
+    agent_readiness: 42.6
     band: exemplar
     in_catalog: true
-    kin_score: 69.7
+    kin_score: 70.1
     mcp: &id029
       source: https://github.com/microsoft/mcp
       status: verified
@@ -564,10 +566,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
-    band: emerging
+    agent_readiness: 2.3
+    band: minimal
     in_catalog: true
-    kin_score: 11.1
+    kin_score: 9.7
     mcp: &id031
       status: unknown
     slug: nordspam
@@ -594,10 +596,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id033
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -625,10 +627,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.8
+    kin_score: 70.2
     mcp: &id035
       source: https://github.com/microsoft/mcp
       status: verified
@@ -659,7 +661,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.4
+    kin_score: 16.9
     mcp: &id037
       status: none
     slug: posteo
@@ -689,7 +691,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.6
+    kin_score: 2.7
     mcp: &id039
       status: unknown
     slug: spamcop
@@ -719,7 +721,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 21.5
+    kin_score: 21.7
     mcp: &id041
       status: none
     slug: spamhaus
@@ -749,7 +751,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.2
+    kin_score: 2.4
     mcp: &id043
       status: unknown
     slug: uceprotect
@@ -775,11 +777,11 @@ integrations:
     via_parent: Email
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.1
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 36.6
+    band: developing
     in_catalog: true
-    kin_score: 39.0
+    kin_score: 49.3
     mcp: &id045
       source: https://github.com/VirusTotal/virustotal-mcp
       status: verified
@@ -810,7 +812,7 @@ integrations:
     agent_readiness: 15.8
     band: developing
     in_catalog: true
-    kin_score: 42.6
+    kin_score: 42.5
     mcp: &id047
       status: none
     slug: yahoo
@@ -840,7 +842,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.8
+    kin_score: 23.1
     mcp: &id049
       status: none
     slug: yandex-mail
@@ -866,11 +868,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.1
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 29.2
+    band: strong
     in_catalog: true
-    kin_score: 36.6
+    kin_score: 62.7
     mcp: &id051
       status: none
     slug: zoho-mail
@@ -895,10 +897,10 @@ noindex: false
 permalink: /applications/email-client/fairemail/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 35.3
+  agent_readiness: 37.2
   band: developing
   in_catalog: true
-  kin_score: 48.9
+  kin_score: 50.6
   mcp: *id001
   name: AOL Mail
   slug: aol
@@ -906,10 +908,10 @@ providers:
   tags: *id002
   url: /providers/aol/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple iCloud Mail
   slug: apple
@@ -920,7 +922,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.8
+  kin_score: 2.4
   mcp: *id005
   name: Barracuda Networks
   slug: barracuda-networks
@@ -928,10 +930,10 @@ providers:
   tags: *id006
   url: /providers/barracuda-networks/
 - agent_band: agent-ready
-  agent_readiness: 36.1
-  band: strong
+  agent_readiness: 44.5
+  band: exemplar
   in_catalog: true
-  kin_score: 61.4
+  kin_score: 76.1
   mcp: *id007
   name: DeepL
   slug: deepl
@@ -950,10 +952,10 @@ providers:
   tags: *id010
   url: /providers/fastmail/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id011
   name: Gmail
   slug: google-gmail
@@ -964,7 +966,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 20.7
+  kin_score: 21.3
   mcp: *id013
   name: GMX Mail
   slug: gmx-net
@@ -972,10 +974,10 @@ providers:
   tags: *id014
   url: /providers/gmx-net/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id015
   name: Google Gemini
   slug: google-gemini
@@ -983,10 +985,10 @@ providers:
   tags: *id016
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 31.8
-  band: developing
+  agent_readiness: 55.4
+  band: strong
   in_catalog: true
-  kin_score: 49.5
+  kin_score: 60.8
   mcp: *id017
   name: Have I Been Pwned
   slug: have-i-been-pwned
@@ -997,18 +999,18 @@ providers:
   agent_readiness: 13.4
   band: thin
   in_catalog: true
-  kin_score: 31.2
+  kin_score: 29.8
   mcp: *id019
   name: IONOS
   slug: ionos
   status: profiled
   tags: *id020
   url: /providers/ionos/
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: minimal
+- agent_band: agent-ready
+  agent_readiness: 38.8
+  band: strong
   in_catalog: true
-  kin_score: 5.0
+  kin_score: 63.6
   mcp: *id021
   name: IP2Location
   slug: ip2location
@@ -1016,10 +1018,10 @@ providers:
   tags: *id022
   url: /providers/ip2location/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 53.9
   band: strong
   in_catalog: true
-  kin_score: 63.6
+  kin_score: 65.0
   mcp: *id023
   name: IPinfo
   slug: ipinfo
@@ -1027,10 +1029,10 @@ providers:
   tags: *id024
   url: /providers/ipinfo/
 - agent_band: agent-aware
-  agent_readiness: 18.6
-  band: thin
+  agent_readiness: 27.9
+  band: developing
   in_catalog: true
-  kin_score: 29.9
+  kin_score: 39.9
   mcp: *id025
   name: LanguageTool
   slug: languagetool
@@ -1038,10 +1040,10 @@ providers:
   tags: *id026
   url: /providers/languagetool/
 - agent_band: agent-aware
-  agent_readiness: 27.2
+  agent_readiness: 24.8
   band: emerging
   in_catalog: true
-  kin_score: 24.8
+  kin_score: 25.7
   mcp: *id027
   name: mailbox.org
   slug: mailbox-org
@@ -1049,10 +1051,10 @@ providers:
   tags: *id028
   url: /providers/mailbox-org/
 - agent_band: agent-ready
-  agent_readiness: 39.0
+  agent_readiness: 42.6
   band: exemplar
   in_catalog: true
-  kin_score: 69.7
+  kin_score: 70.1
   mcp: *id029
   name: Microsoft Graph
   slug: microsoft-graph
@@ -1060,10 +1062,10 @@ providers:
   tags: *id030
   url: /providers/microsoft-graph/
 - agent_band: human-only
-  agent_readiness: 2.5
-  band: emerging
+  agent_readiness: 2.3
+  band: minimal
   in_catalog: true
-  kin_score: 11.1
+  kin_score: 9.7
   mcp: *id031
   name: NordSpam
   slug: nordspam
@@ -1071,10 +1073,10 @@ providers:
   tags: *id032
   url: /providers/nordspam/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id033
   name: OpenAI
   slug: openai
@@ -1082,10 +1084,10 @@ providers:
   tags: *id034
   url: /providers/openai/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.8
+  kin_score: 70.2
   mcp: *id035
   name: Outlook.com
   slug: microsoft-outlook
@@ -1096,7 +1098,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.4
+  kin_score: 16.9
   mcp: *id037
   name: Posteo
   slug: posteo
@@ -1107,7 +1109,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.6
+  kin_score: 2.7
   mcp: *id039
   name: SpamCop
   slug: spamcop
@@ -1118,7 +1120,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 21.5
+  kin_score: 21.7
   mcp: *id041
   name: Spamhaus
   slug: spamhaus
@@ -1129,18 +1131,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.2
+  kin_score: 2.4
   mcp: *id043
   name: UCEPROTECT
   slug: uceprotect
   status: profiled
   tags: *id044
   url: /providers/uceprotect/
-- agent_band: agent-aware
-  agent_readiness: 26.1
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 36.6
+  band: developing
   in_catalog: true
-  kin_score: 39.0
+  kin_score: 49.3
   mcp: *id045
   name: VirusTotal
   slug: virustotal
@@ -1151,7 +1153,7 @@ providers:
   agent_readiness: 15.8
   band: developing
   in_catalog: true
-  kin_score: 42.6
+  kin_score: 42.5
   mcp: *id047
   name: Yahoo Mail
   slug: yahoo
@@ -1162,18 +1164,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.8
+  kin_score: 23.1
   mcp: *id049
   name: Yandex Mail
   slug: yandex-mail
   status: profiled
   tags: *id050
   url: /providers/yandex-mail/
-- agent_band: agent-aware
-  agent_readiness: 24.1
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 29.2
+  band: strong
   in_catalog: true
-  kin_score: 36.6
+  kin_score: 62.7
   mcp: *id051
   name: Zoho Mail
   slug: zoho-mail

@@ -46,10 +46,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.9
+    agent_readiness: 24.3
     band: thin
     in_catalog: true
-    kin_score: 26.8
+    kin_score: 30.5
     mcp: &id001
       status: none
     slug: ncr
@@ -105,7 +105,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.7
+    kin_score: 12.9
     mcp: &id005
       status: unknown
     slug: cake-pos
@@ -132,10 +132,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.1
     band: developing
     in_catalog: true
-    kin_score: 41.3
+    kin_score: 47.7
     mcp: &id007
       status: none
     slug: clover
@@ -161,17 +161,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: emerging
+    in_catalog: true
+    kin_score: 26.3
     mcp: &id009
       status: unchecked
     slug: gotab
-    status: queued for profiling
-    tags: &id010 []
-    url: null
+    status: profiled
+    tags: &id010
+    - Company
+    - Hospitality
+    - Point-of-Sale
+    - QR Ordering
+    url: /providers/gotab/
   layer: domain
   name: GoTab
   provider: gotab
@@ -188,10 +192,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.1
+    agent_readiness: 44.8
     band: exemplar
     in_catalog: true
-    kin_score: 84.5
+    kin_score: 84.7
     mcp: &id011
       status: none
     slug: lightspeed
@@ -218,10 +222,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.8
-    band: exemplar
+    agent_readiness: 42.4
+    band: strong
     in_catalog: true
-    kin_score: 70.4
+    kin_score: 64.4
     mcp: &id013
       source: https://github.com/oracle/mcp
       status: verified
@@ -278,7 +282,7 @@ integrations:
     agent_readiness: 28.2
     band: emerging
     in_catalog: true
-    kin_score: 19.6
+    kin_score: 20.1
     mcp: &id017
       status: none
     slug: revel-systems
@@ -305,10 +309,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 61.5
+    agent_readiness: 65.3
     band: exemplar
     in_catalog: true
-    kin_score: 78.2
+    kin_score: 75.7
     mcp: &id019
       source: https://developer.squareup.com/docs/mcp
       status: verified
@@ -336,10 +340,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.8
-    band: exemplar
+    agent_readiness: 38.3
+    band: strong
     in_catalog: true
-    kin_score: 68.3
+    kin_score: 65.1
     mcp: &id021
       status: none
     slug: toast
@@ -369,7 +373,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 8.5
+    kin_score: 9.1
     mcp: &id023
       status: none
     slug: touchbistro
@@ -394,10 +398,10 @@ noindex: false
 permalink: /applications/hospitality-restaurant-ops/7shifts/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 23.9
+  agent_readiness: 24.3
   band: thin
   in_catalog: true
-  kin_score: 26.8
+  kin_score: 30.5
   mcp: *id001
   name: Aloha (NCR Voyix)
   slug: ncr
@@ -419,7 +423,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.7
+  kin_score: 12.9
   mcp: *id005
   name: CAKE POS
   slug: cake-pos
@@ -427,32 +431,32 @@ providers:
   tags: *id006
   url: /providers/cake-pos/
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.1
   band: developing
   in_catalog: true
-  kin_score: 41.3
+  kin_score: 47.7
   mcp: *id007
   name: Clover
   slug: clover
   status: profiled
   tags: *id008
   url: /providers/clover/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: emerging
+  in_catalog: true
+  kin_score: 26.3
   mcp: *id009
   name: GoTab
   slug: gotab
-  status: queued for profiling
+  status: profiled
   tags: *id010
-  url: null
+  url: /providers/gotab/
 - agent_band: agent-ready
-  agent_readiness: 42.1
+  agent_readiness: 44.8
   band: exemplar
   in_catalog: true
-  kin_score: 84.5
+  kin_score: 84.7
   mcp: *id011
   name: Lightspeed
   slug: lightspeed
@@ -460,10 +464,10 @@ providers:
   tags: *id012
   url: /providers/lightspeed/
 - agent_band: agent-ready
-  agent_readiness: 59.8
-  band: exemplar
+  agent_readiness: 42.4
+  band: strong
   in_catalog: true
-  kin_score: 70.4
+  kin_score: 64.4
   mcp: *id013
   name: Oracle MICROS 3700
   slug: oracle
@@ -485,7 +489,7 @@ providers:
   agent_readiness: 28.2
   band: emerging
   in_catalog: true
-  kin_score: 19.6
+  kin_score: 20.1
   mcp: *id017
   name: Revel Systems
   slug: revel-systems
@@ -493,10 +497,10 @@ providers:
   tags: *id018
   url: /providers/revel-systems/
 - agent_band: agent-native
-  agent_readiness: 61.5
+  agent_readiness: 65.3
   band: exemplar
   in_catalog: true
-  kin_score: 78.2
+  kin_score: 75.7
   mcp: *id019
   name: Square
   slug: square
@@ -504,10 +508,10 @@ providers:
   tags: *id020
   url: /providers/square/
 - agent_band: agent-ready
-  agent_readiness: 38.8
-  band: exemplar
+  agent_readiness: 38.3
+  band: strong
   in_catalog: true
-  kin_score: 68.3
+  kin_score: 65.1
   mcp: *id021
   name: Toast
   slug: toast
@@ -518,7 +522,7 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 8.5
+  kin_score: 9.1
   mcp: *id023
   name: TouchBistro
   slug: touchbistro

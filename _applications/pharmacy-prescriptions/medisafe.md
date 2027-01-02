@@ -96,10 +96,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id002
       source: https://github.com/awslabs/mcp
       status: verified
@@ -127,10 +127,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 8.4
-    band: thin
+    agent_readiness: 9.3
+    band: developing
     in_catalog: true
-    kin_score: 38.5
+    kin_score: 40.1
     mcp: &id006
       status: unchecked
     slug: appnexus
@@ -160,7 +160,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 31.0
     mcp: &id008
       status: none
     slug: branch-io
@@ -184,10 +184,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 52.7
     band: exemplar
     in_catalog: true
-    kin_score: 76.3
+    kin_score: 76.8
     mcp: &id010
       source: https://github.com/SmartBear/smartbear-mcp
       status: verified
@@ -215,10 +215,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id012
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -260,11 +260,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.9
+    agent_band: agent-native
+    agent_readiness: 39.3
     band: strong
     in_catalog: true
-    kin_score: 55.6
+    kin_score: 54.8
     mcp: &id014
       source: https://github.com/IABTechLab/agentic-real-time-framework
       status: verified
@@ -295,7 +295,7 @@ integrations:
     agent_readiness: 7.0
     band: emerging
     in_catalog: true
-    kin_score: 25.6
+    kin_score: 25.7
     mcp: &id016
       source: https://ssl.scandit.com/mcp
       status: verified
@@ -323,10 +323,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id004
       status: none
     slug: apple
@@ -351,10 +351,10 @@ noindex: false
 permalink: /applications/pharmacy-prescriptions/medisafe/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id002
   name: Amazon Web Services (Mobile Analytics / Amplify)
   slug: amazon-web-services
@@ -362,10 +362,10 @@ providers:
   tags: *id003
   url: /providers/amazon-web-services/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id004
   name: Apple HealthKit
   slug: apple
@@ -373,10 +373,10 @@ providers:
   tags: *id005
   url: /providers/apple/
 - agent_band: agent-aware
-  agent_readiness: 8.4
-  band: thin
+  agent_readiness: 9.3
+  band: developing
   in_catalog: true
-  kin_score: 38.5
+  kin_score: 40.1
   mcp: *id006
   name: AppNexus
   slug: appnexus
@@ -387,7 +387,7 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 31.0
   mcp: *id008
   name: Branch
   slug: branch-io
@@ -395,10 +395,10 @@ providers:
   tags: *id009
   url: /providers/branch-io/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 52.7
   band: exemplar
   in_catalog: true
-  kin_score: 76.3
+  kin_score: 76.8
   mcp: *id010
   name: Bugsnag
   slug: bugsnag
@@ -406,21 +406,21 @@ providers:
   tags: *id011
   url: /providers/bugsnag/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id012
   name: Firebase
   slug: google-firebase
   status: profiled
   tags: *id013
   url: /providers/google-firebase/
-- agent_band: agent-ready
-  agent_readiness: 36.9
+- agent_band: agent-native
+  agent_readiness: 39.3
   band: strong
   in_catalog: true
-  kin_score: 55.6
+  kin_score: 54.8
   mcp: *id014
   name: IAB Tech Lab (Open Measurement)
   slug: iab-tech-lab
@@ -431,7 +431,7 @@ providers:
   agent_readiness: 7.0
   band: emerging
   in_catalog: true
-  kin_score: 25.6
+  kin_score: 25.7
   mcp: *id016
   name: Scandit
   slug: scandit

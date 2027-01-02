@@ -1654,14 +1654,14 @@ stack:
       via_parent: Talent Acquisition Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.8
+      agent_readiness: 57.8
       apps:
       - Planning Center
       - Pushpay
       - Rock RMS
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 57.5
       mcp:
         status: none
       name: Checkr
@@ -1679,14 +1679,14 @@ stack:
       tier: observed
       url: /providers/checkr/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Planning Center
       - Pushpay
       - Tithe.ly
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 2.4
       mcp:
         status: unchecked
       name: MinistrySafe
@@ -1704,13 +1704,13 @@ stack:
       tier: declared
       url: /providers/ministrysafe/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Planning Center
       - Pushpay
       band: minimal
       in_catalog: true
-      kin_score: 8.0
+      kin_score: 8.3
       mcp:
         status: unchecked
       name: Protect My Ministry
@@ -1732,7 +1732,7 @@ stack:
       - Planning Center
       band: emerging
       in_catalog: true
-      kin_score: 24.7
+      kin_score: 25.0
       mcp:
         status: none
       name: Verified First
@@ -1756,13 +1756,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Pushpay
       - Tithe.ly
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -1785,7 +1785,7 @@ stack:
       - Pushpay
       band: thin
       in_catalog: true
-      kin_score: 29.7
+      kin_score: 29.8
       mcp:
         status: none
       name: Aplos
@@ -1806,7 +1806,7 @@ stack:
       - Pushpay
       band: thin
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 27.6
       mcp:
         status: none
       name: Sage Intacct
@@ -1822,12 +1822,12 @@ stack:
       tier: declared
       url: /providers/sage-intacct/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Pushpay
       band: minimal
       in_catalog: true
-      kin_score: 5.5
+      kin_score: 5.8
       mcp: &id001
         status: unchecked
       name: Shelby Systems
@@ -1851,13 +1851,13 @@ stack:
       via_parent: Audio & Music
     providers:
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 1.1
       apps:
       - OpenLP
       - Planning Center
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 27.2
+      kin_score: 20.4
       mcp:
         status: unchecked
       name: CCLI SongSelect
@@ -1874,12 +1874,12 @@ stack:
       tier: observed
       url: /providers/ccli/
     - agent_band: agent-ready
-      agent_readiness: 37.2
+      agent_readiness: 39.7
       apps:
       - Planning Center
       band: thin
       in_catalog: true
-      kin_score: 39.0
+      kin_score: 35.4
       mcp:
         status: unchecked
       name: PraiseCharts
@@ -1900,7 +1900,7 @@ stack:
       - Planning Center
       band: thin
       in_catalog: true
-      kin_score: 28.5
+      kin_score: 29.1
       mcp:
         status: unchecked
       name: RehearsalMix
@@ -1924,12 +1924,12 @@ stack:
       via_parent: Video Platforms
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - OpenLP
       band: emerging
       in_catalog: true
-      kin_score: 13.2
+      kin_score: 12.1
       mcp:
         status: unchecked
       name: OBS Studio
@@ -1944,12 +1944,12 @@ stack:
       tier: observed
       url: /providers/obs-studio/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - ChurchCRM
       band: minimal
       in_catalog: true
-      kin_score: 9.4
+      kin_score: 9.7
       mcp:
         status: unchecked
       name: OpenLP
@@ -1965,12 +1965,12 @@ stack:
       tier: observed
       url: /providers/openlp/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Planning Center
       band: emerging
       in_catalog: true
-      kin_score: 16.4
+      kin_score: 16.7
       mcp:
         status: unchecked
       name: ProPresenter (Renewed Vision)
@@ -1999,7 +1999,7 @@ stack:
       - Planning Center
       band: thin
       in_catalog: true
-      kin_score: 35.1
+      kin_score: 35.2
       mcp:
         status: none
       name: BoxCast
@@ -2015,12 +2015,12 @@ stack:
       tier: declared
       url: /providers/boxcast/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Pushpay
       band: emerging
       in_catalog: true
-      kin_score: 15.6
+      kin_score: 16.1
       mcp:
         status: unchecked
       name: PRAY.COM
@@ -2066,7 +2066,7 @@ stack:
       - OpenLP
       band: emerging
       in_catalog: true
-      kin_score: 14.7
+      kin_score: 15.2
       mcp:
         status: unchecked
       name: Bible Gateway
@@ -2087,7 +2087,7 @@ stack:
       - OpenLP
       band: minimal
       in_catalog: true
-      kin_score: 6.7
+      kin_score: 7.0
       mcp:
         status: unchecked
       name: Bible Study Tools (Crosswalk)
@@ -2103,12 +2103,12 @@ stack:
       tier: observed
       url: /providers/biblestudytools/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - OpenLP
       band: minimal
       in_catalog: true
-      kin_score: 5.4
+      kin_score: 5.8
       mcp:
         status: unchecked
       name: BibleServer
@@ -2138,7 +2138,7 @@ stack:
       - Tithe.ly
       band: emerging
       in_catalog: true
-      kin_score: 19.6
+      kin_score: 19.7
       mcp:
         status: unchecked
       name: Engiven
@@ -2148,9 +2148,9 @@ stack:
       - https://pushpay.com/integrations/
       status: profiled
       tags:
-      - CryptoDonations
+      - Crypto Donations
       - Enterprise Software
-      - NonprofitTech
+      - Nonprofit Tech
       - Stock Donations
       tier: declared
       url: /providers/engiven/
@@ -2162,13 +2162,13 @@ stack:
       url: /capabilities/payment-processing-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Rock RMS
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -2185,12 +2185,12 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-native
-      agent_readiness: 43.6
+      agent_readiness: 51.0
       apps:
       - Rock RMS
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.1
+      kin_score: 56.6
       mcp:
         status: none
       name: NMI
@@ -2214,12 +2214,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.7
+      agent_readiness: 51.0
       apps:
       - Pushpay
       band: developing
       in_catalog: true
-      kin_score: 44.9
+      kin_score: 50.6
       mcp:
         status: none
       name: Gusto
@@ -2245,14 +2245,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 41.7
       apps:
       - OpenLP
       - Pushpay
       - Tithe.ly
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 33.9
+      kin_score: 57.8
       mcp:
         source: https://mcp.planningcenteronline.com/mcp
         status: verified
@@ -2271,13 +2271,13 @@ stack:
       tier: observed
       url: /providers/planning-center/
     - agent_band: agent-aware
-      agent_readiness: 18.0
+      agent_readiness: 19.2
       apps:
       - Pushpay
       - Tithe.ly
       band: emerging
       in_catalog: true
-      kin_score: 25.6
+      kin_score: 26.0
       mcp:
         status: unchecked
       name: Rock RMS
@@ -2300,7 +2300,7 @@ stack:
       - Tithe.ly
       band: emerging
       in_catalog: true
-      kin_score: 15.6
+      kin_score: 15.5
       mcp:
         status: unchecked
       name: FellowshipOne
@@ -2323,7 +2323,7 @@ stack:
       - Tithe.ly
       band: minimal
       in_catalog: true
-      kin_score: 9.1
+      kin_score: 9.2
       mcp:
         status: unchecked
       name: MinistryPlatform
@@ -2336,16 +2336,16 @@ stack:
       - Church
       - Company
       - Integration
-      - ManagementSoftware
+      - Management Software
       tier: declared
       url: /providers/ministryplatform/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 26.3
       apps:
       - Tithe.ly
       band: developing
       in_catalog: true
-      kin_score: 43.8
+      kin_score: 45.3
       mcp:
         status: unchecked
       name: Elvanto
@@ -2360,13 +2360,13 @@ stack:
       - Software-as-a-Service
       tier: declared
       url: /providers/elvanto/
-    - agent_band: agent-aware
-      agent_readiness: 21.0
+    - agent_band: human-only
+      agent_readiness: 2.8
       apps:
       - Tithe.ly
       band: emerging
       in_catalog: true
-      kin_score: 25.8
+      kin_score: 24.9
       mcp:
         status: unchecked
       name: Church Community Builder (Pushpay)
@@ -2382,12 +2382,12 @@ stack:
       tier: declared
       url: /providers/pushpay/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Tithe.ly
       band: minimal
       in_catalog: true
-      kin_score: 5.5
+      kin_score: 5.8
       mcp: *id001
       name: Shelby Systems
       slug: shelby-systems
@@ -2412,7 +2412,7 @@ stack:
       - Pushpay
       band: thin
       in_catalog: true
-      kin_score: 37.5
+      kin_score: 39.1
       mcp:
         status: unchecked
       name: Clearstream (church texting)
@@ -2429,12 +2429,12 @@ stack:
       tier: declared
       url: /providers/clearstream-io/
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Rock RMS
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -2451,12 +2451,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-ready
-      agent_readiness: 40.0
+      agent_readiness: 44.9
       apps:
       - ChurchCRM
       band: exemplar
       in_catalog: true
-      kin_score: 68.8
+      kin_score: 70.0
       mcp:
         source: https://github.com/Vonage/vonage-mcp-server-documentation
         status: verified
@@ -2473,12 +2473,12 @@ stack:
       tier: observed
       url: /providers/vonage/
     - agent_band: agent-ready
-      agent_readiness: 37.8
+      agent_readiness: 37.3
       apps:
       - Planning Center
       band: developing
       in_catalog: true
-      kin_score: 43.1
+      kin_score: 42.2
       mcp:
         status: unchecked
       name: Text In Church
@@ -2499,7 +2499,7 @@ stack:
       - Pushpay
       band: thin
       in_catalog: true
-      kin_score: 35.8
+      kin_score: 36.3
       mcp:
         status: unchecked
       name: Text-Em-All
@@ -2522,57 +2522,13 @@ stack:
       url: /capabilities/product-usage-analytics/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 42.9
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - ChurchCRM
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
-      mcp:
-        source: https://developers.google.com/analytics/devguides/MCP
-        status: verified
-      name: Google Analytics
-      slug: google-analytics
-      sources:
-      - https://github.com/ChurchCRM/CRM/tree/master/src/plugins/core/google-analytics
-      status: profiled
-      tags:
-      - Analytics
-      - Data
-      - Google
-      - Metrics
-      tier: observed
-      url: /providers/google-analytics/
-    - agent_band: agent-ready
-      agent_readiness: 39.9
-      apps:
-      - Planning Center
-      band: strong
-      in_catalog: true
-      kin_score: 62.0
-      mcp: &id003
-        source: https://firebase.google.com/docs/ai-assistance/mcp-server
-        status: verified
-      name: Firebase
-      slug: google-firebase
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.ministrycentered.PlanningCenter/latest/
-      status: profiled
-      tags: &id004
-      - Analytics
-      - Authentication
-      - Backend-as-a-Service
-      - Cloud Messaging
-      tier: observed
-      url: /providers/google-firebase/
-    - agent_band: agent-ready
-      agent_readiness: 56.2
-      apps:
-      - ChurchCRM
-      band: strong
-      in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -2589,12 +2545,56 @@ stack:
       tier: observed
       url: /providers/posthog/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 41.6
+      apps:
+      - ChurchCRM
+      band: exemplar
+      in_catalog: true
+      kin_score: 77.1
+      mcp:
+        source: https://developers.google.com/analytics/devguides/MCP
+        status: verified
+      name: Google Analytics
+      slug: google-analytics
+      sources:
+      - https://github.com/ChurchCRM/CRM/tree/master/src/plugins/core/google-analytics
+      status: profiled
+      tags:
+      - Analytics
+      - Data
+      - Google
+      - Metrics
+      tier: observed
+      url: /providers/google-analytics/
+    - agent_band: agent-ready
+      agent_readiness: 45.0
+      apps:
+      - Planning Center
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.9
+      mcp: &id003
+        source: https://firebase.google.com/docs/ai-assistance/mcp-server
+        status: verified
+      name: Firebase
+      slug: google-firebase
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.ministrycentered.PlanningCenter/latest/
+      status: profiled
+      tags: &id004
+      - Analytics
+      - Authentication
+      - Backend-as-a-Service
+      - Cloud Messaging
+      tier: observed
+      url: /providers/google-firebase/
+    - agent_band: agent-ready
+      agent_readiness: 34.3
       apps:
       - Planning Center
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 58.1
       mcp:
         source: https://support.pendo.io/hc/en-us/articles/41102236924955
         status: verified
@@ -2619,14 +2619,14 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - ChurchCRM
       - Planning Center
       - Pushpay
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp: &id005
         status: none
       name: Mailchimp
@@ -2652,12 +2652,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Planning Center
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2674,12 +2674,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Planning Center
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -2696,12 +2696,12 @@ stack:
       tier: observed
       url: /providers/bugsnag/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Planning Center
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase
       slug: google-firebase
@@ -2720,12 +2720,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Rock RMS
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -2742,12 +2742,12 @@ stack:
       tier: observed
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Rock RMS
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -2762,13 +2762,13 @@ stack:
       - Multi-Tenancy
       tier: observed
       url: /providers/google-identity-platform/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Rock RMS
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -2792,12 +2792,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 40.3
       apps:
       - Rock RMS
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
+      kin_score: 84.3
       mcp:
         status: none
       name: SendGrid
@@ -2813,12 +2813,12 @@ stack:
       tier: observed
       url: /providers/sendgrid/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Rock RMS
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp: *id005
       name: Mandrill (Mailchimp Transactional)
       slug: mailchimp
@@ -2829,12 +2829,12 @@ stack:
       tier: observed
       url: /providers/mailchimp/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - Rock RMS
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -2859,12 +2859,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Rock RMS
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -2881,12 +2881,12 @@ stack:
       tier: observed
       url: /providers/gcp-cloud-storage/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Rock RMS
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2911,12 +2911,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Tithe.ly
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2938,7 +2938,7 @@ stack:
       - Pushpay
       band: emerging
       in_catalog: true
-      kin_score: 13.1
+      kin_score: 13.5
       mcp:
         status: none
       name: Subsplash
@@ -2961,13 +2961,13 @@ stack:
       url: /capabilities/device-ip-location/
       via_parent: Device & IP Location
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.7
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - Rock RMS
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 33.9
       mcp:
         status: none
       name: MaxMind
@@ -2988,7 +2988,7 @@ stack:
       - Rock RMS
       band: thin
       in_catalog: true
-      kin_score: 27.1
+      kin_score: 29.0
       mcp:
         source: https://mcp.ipregistry.co/mcp
         status: verified
@@ -3013,12 +3013,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-aware
-      agent_readiness: 24.3
+      agent_readiness: 26.6
       apps:
       - Rock RMS
       band: thin
       in_catalog: true
-      kin_score: 37.1
+      kin_score: 39.0
       mcp:
         source: https://www.smarty.com/docs/mcp
         status: verified
@@ -3043,12 +3043,12 @@ stack:
       via_parent: Video Calling
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 37.6
       apps:
       - Pushpay
       band: developing
       in_catalog: true
-      kin_score: 42.4
+      kin_score: 43.8
       mcp:
         status: unchecked
       name: BombBomb
@@ -3077,7 +3077,7 @@ stack:
       - ChurchCRM
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 43.5
       mcp:
         source: https://github.com/Automattic/mcp-server-gravatar
         status: verified
@@ -3102,12 +3102,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Planning Center
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -3131,12 +3131,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 38.0
       apps:
       - Rock RMS
       band: exemplar
       in_catalog: true
-      kin_score: 77.2
+      kin_score: 76.2
       mcp:
         source: https://raw.githubusercontent.com/microsoft/mcp/main/servers/Azure.Mcp.Server/README.md
         status: verified
@@ -3161,12 +3161,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Rock RMS
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase Cloud Messaging
       slug: google-firebase
@@ -3185,12 +3185,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 26.2
+      agent_readiness: 27.9
       apps:
       - Rock RMS
       band: exemplar
       in_catalog: true
-      kin_score: 69.3
+      kin_score: 69.9
       mcp:
         source: https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/tools/azure-signalr
         status: verified
@@ -3214,13 +3214,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Planning Center
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -3244,12 +3244,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - ChurchCRM
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -3274,12 +3274,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.5
+      agent_readiness: 48.9
       apps:
       - Rock RMS
       band: exemplar
       in_catalog: true
-      kin_score: 71.8
+      kin_score: 85.0
       mcp:
         source: https://auth0.com/docs/get-started/auth0-mcp-server
         status: verified
@@ -3304,12 +3304,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Planning Center
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -3336,12 +3336,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Rock RMS
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -3366,12 +3366,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-aware
-      agent_readiness: 20.8
+      agent_readiness: 20.3
       apps:
       - Rock RMS
       band: strong
       in_catalog: true
-      kin_score: 54.5
+      kin_score: 54.9
       mcp:
         status: unknown
       name: Azure AI Document Intelligence
@@ -3398,7 +3398,7 @@ summary:
     unchecked: 24
     verified: 25
   mcp_verified: 25
-  mean_kin_score: 44.1
+  mean_kin_score: 46.5
   observed: 38
   queued: 1
   reference_apps: 6

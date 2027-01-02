@@ -37,10 +37,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.6
-    band: thin
+    agent_readiness: 27.1
+    band: strong
     in_catalog: true
-    kin_score: 32.7
+    kin_score: 60.5
     mcp: &id001
       status: none
     slug: nextcloud
@@ -65,10 +65,10 @@ noindex: false
 permalink: /applications/photo-management/nextcloud-memories/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 18.6
-  band: thin
+  agent_readiness: 27.1
+  band: strong
   in_catalog: true
-  kin_score: 32.7
+  kin_score: 60.5
   mcp: *id001
   name: nextcloud
   slug: nextcloud

@@ -55,10 +55,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id001
       status: none
     slug: google-identity-platform
@@ -84,11 +84,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id003
       source: https://github.com/PostHog/mcp
       status: verified
@@ -115,11 +115,11 @@ integrations:
     via_parent: Email
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 49.8
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 69.7
+    band: exemplar
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 69.7
     mcp: &id005
       source: https://resend.com/docs/mcp-server
       status: verified
@@ -145,32 +145,32 @@ noindex: false
 permalink: /applications/loyalty-rewards/refref/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id001
   name: Google sign-in
   slug: google-identity-platform
   status: profiled
   tags: *id002
   url: /providers/google-identity-platform/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id003
   name: PostHog
   slug: posthog
   status: profiled
   tags: *id004
   url: /providers/posthog/
-- agent_band: agent-ready
-  agent_readiness: 49.8
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 69.7
+  band: exemplar
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 69.7
   mcp: *id005
   name: Resend
   slug: resend

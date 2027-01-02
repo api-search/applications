@@ -87,10 +87,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id001
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -118,10 +118,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id003
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -152,7 +152,7 @@ integrations:
     agent_readiness: 32.7
     band: developing
     in_catalog: true
-    kin_score: 41.2
+    kin_score: 43.5
     mcp: &id005
       source: https://github.com/Automattic/mcp-server-gravatar
       status: verified
@@ -180,10 +180,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id007
       status: none
     slug: mailchimp
@@ -210,10 +210,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.4
+    kin_score: 9.7
     mcp: &id009
       status: unchecked
     slug: openlp
@@ -239,11 +239,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id011
       source: https://github.com/PostHog/mcp
       status: verified
@@ -271,10 +271,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.0
+    agent_readiness: 44.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.8
+    kin_score: 70.0
     mcp: &id013
       source: https://github.com/Vonage/vonage-mcp-server-documentation
       status: verified
@@ -300,10 +300,10 @@ noindex: false
 permalink: /applications/church-faith-management/churchcrm/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id001
   name: GitHub
   slug: github
@@ -311,10 +311,10 @@ providers:
   tags: *id002
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id003
   name: Google Analytics
   slug: google-analytics
@@ -325,7 +325,7 @@ providers:
   agent_readiness: 32.7
   band: developing
   in_catalog: true
-  kin_score: 41.2
+  kin_score: 43.5
   mcp: *id005
   name: Gravatar
   slug: gravatar
@@ -333,10 +333,10 @@ providers:
   tags: *id006
   url: /providers/gravatar/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id007
   name: Mailchimp
   slug: mailchimp
@@ -344,21 +344,21 @@ providers:
   tags: *id008
   url: /providers/mailchimp/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.4
+  kin_score: 9.7
   mcp: *id009
   name: OpenLP
   slug: openlp
   status: profiled
   tags: *id010
   url: /providers/openlp/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id011
   name: PostHog
   slug: posthog
@@ -366,10 +366,10 @@ providers:
   tags: *id012
   url: /providers/posthog/
 - agent_band: agent-ready
-  agent_readiness: 40.0
+  agent_readiness: 44.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.8
+  kin_score: 70.0
   mcp: *id013
   name: Vonage
   slug: vonage

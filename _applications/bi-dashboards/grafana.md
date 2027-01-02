@@ -132,10 +132,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 43.4
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.4
+    kin_score: 79.8
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -163,10 +163,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.7
+    agent_readiness: 33.0
     band: strong
     in_catalog: true
-    kin_score: 64.4
+    kin_score: 66.4
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -193,11 +193,11 @@ integrations:
     via_parent: IT Application Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.8
+    agent_band: agent-ready
+    agent_readiness: 28.9
     band: developing
     in_catalog: true
-    kin_score: 51.4
+    kin_score: 52.3
     mcp: &id005
       status: none
     slug: apache-kafka
@@ -253,7 +253,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.1
+    kin_score: 7.5
     mcp: &id009
       source: https://github.com/open-dingtalk/dingtalk-mcp
       status: verified
@@ -281,10 +281,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.6
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 52.7
     mcp: &id011
       status: none
     slug: discord
@@ -314,7 +314,7 @@ integrations:
     agent_readiness: 28.5
     band: exemplar
     in_catalog: true
-    kin_score: 78.4
+    kin_score: 76.2
     mcp: &id013
       source: https://www.elastic.co/docs/solutions/search/mcp
       status: verified
@@ -342,10 +342,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.0
+    agent_readiness: 45.4
     band: exemplar
     in_catalog: true
-    kin_score: 67.1
+    kin_score: 71.1
     mcp: &id015
       source: https://github.com/google/mcp
       status: verified
@@ -373,10 +373,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.2
-    band: strong
+    agent_readiness: 38.1
+    band: exemplar
     in_catalog: true
-    kin_score: 66.4
+    kin_score: 69.3
     mcp: &id017
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -404,10 +404,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.1
-    band: strong
+    agent_readiness: 36.1
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 70.9
     mcp: &id019
       source: https://graphite.dev/docs/gt-mcp
       status: verified
@@ -416,8 +416,8 @@ integrations:
     tags: &id020
     - AI Code Review
     - Code Review
+    - Merge Queue
     - Stacked PRs
-    - merge-queue
     url: /providers/graphite-com/
   layer: common
   name: Graphite
@@ -435,10 +435,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.6
-    band: thin
+    agent_readiness: 35.9
+    band: developing
     in_catalog: true
-    kin_score: 37.6
+    kin_score: 40.4
     mcp: &id021
       source: https://github.com/influxdata/influxdb3_mcp_server
       status: verified
@@ -469,7 +469,7 @@ integrations:
     agent_readiness: 18.6
     band: thin
     in_catalog: true
-    kin_score: 36.3
+    kin_score: 37.1
     mcp: &id023
       source: https://github.com/jaegertracing/jaeger
       status: verified
@@ -497,10 +497,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 64.4
+    agent_readiness: 68.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.4
+    kin_score: 91.0
     mcp: &id025
       source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
       status: verified
@@ -528,10 +528,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 47.0
+    agent_readiness: 46.8
     band: exemplar
     in_catalog: true
-    kin_score: 71.3
+    kin_score: 71.5
     mcp: &id027
       source: https://github.com/line/line-bot-mcp-server
       status: verified
@@ -559,10 +559,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.9
+    agent_readiness: 34.2
     band: exemplar
     in_catalog: true
-    kin_score: 67.0
+    kin_score: 68.4
     mcp: &id029
       source: https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/
       status: verified
@@ -590,10 +590,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: strong
+    agent_readiness: 42.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.4
     mcp: &id031
       status: none
     slug: microsoft-teams
@@ -623,7 +623,7 @@ integrations:
     agent_readiness: 19.2
     band: thin
     in_catalog: true
-    kin_score: 30.5
+    kin_score: 30.9
     mcp: &id033
       status: none
     slug: mysql
@@ -650,10 +650,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 12.7
+    agent_readiness: 13.3
     band: emerging
     in_catalog: true
-    kin_score: 20.1
+    kin_score: 20.7
     mcp: &id035
       status: unchecked
     slug: opentsdb
@@ -683,7 +683,7 @@ integrations:
     agent_readiness: 26.5
     band: developing
     in_catalog: true
-    kin_score: 48.6
+    kin_score: 49.1
     mcp: &id037
       status: none
     slug: opsgenie
@@ -710,10 +710,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 54.4
+    agent_readiness: 62.5
     band: developing
     in_catalog: true
-    kin_score: 52.1
+    kin_score: 53.7
     mcp: &id039
       source: https://github.com/PagerDuty/pagerduty-mcp-server
       status: verified
@@ -741,10 +741,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 14.5
+    agent_readiness: 15.0
     band: emerging
     in_catalog: true
-    kin_score: 19.7
+    kin_score: 21.0
     mcp: &id041
       status: unchecked
     slug: parca
@@ -774,7 +774,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.1
     mcp: &id043
       status: none
     slug: postgresql
@@ -801,10 +801,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.7
-    band: thin
+    agent_readiness: 27.2
+    band: developing
     in_catalog: true
-    kin_score: 35.9
+    kin_score: 46.7
     mcp: &id045
       source: https://github.com/prometheus/prometheus-mcp
       status: verified
@@ -835,7 +835,7 @@ integrations:
     agent_readiness: 21.6
     band: thin
     in_catalog: true
-    kin_score: 28.1
+    kin_score: 27.9
     mcp: &id047
       status: none
     slug: pushover
@@ -862,10 +862,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 3.7
     band: thin
     in_catalog: true
-    kin_score: 34.0
+    kin_score: 34.2
     mcp: &id049
       status: none
     slug: sensu
@@ -892,10 +892,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id051
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -922,11 +922,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: emerging
+    agent_band: agent-ready
+    agent_readiness: 34.3
+    band: developing
     in_catalog: true
-    kin_score: 18.1
+    kin_score: 47.4
     mcp: &id053
       status: none
     slug: victorops
@@ -953,10 +953,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id055
       status: none
     slug: telegram
@@ -986,7 +986,7 @@ integrations:
     agent_readiness: 2.8
     band: thin
     in_catalog: true
-    kin_score: 30.7
+    kin_score: 31.4
     mcp: &id057
       status: none
     slug: threema
@@ -1013,10 +1013,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.8
+    agent_readiness: 46.5
     band: strong
     in_catalog: true
-    kin_score: 66.1
+    kin_score: 65.0
     mcp: &id059
       source: https://github.com/WebexSamples/webex-messaging-mcp-server
       status: verified
@@ -1071,9 +1071,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 18.6
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 38.2
+    kin_score: 39.6
     mcp: &id063
       status: none
     slug: zipkin
@@ -1098,10 +1098,10 @@ noindex: false
 permalink: /applications/bi-dashboards/grafana/
 providers:
 - agent_band: agent-native
-  agent_readiness: 43.4
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.4
+  kin_score: 79.8
   mcp: *id001
   name: Amazon CloudWatch
   slug: amazon-cloudwatch
@@ -1109,21 +1109,21 @@ providers:
   tags: *id002
   url: /providers/amazon-cloudwatch/
 - agent_band: agent-ready
-  agent_readiness: 41.7
+  agent_readiness: 33.0
   band: strong
   in_catalog: true
-  kin_score: 64.4
+  kin_score: 66.4
   mcp: *id003
   name: Amazon SNS
   slug: amazon-sns
   status: profiled
   tags: *id004
   url: /providers/amazon-sns/
-- agent_band: agent-aware
-  agent_readiness: 27.8
+- agent_band: agent-ready
+  agent_readiness: 28.9
   band: developing
   in_catalog: true
-  kin_score: 51.4
+  kin_score: 52.3
   mcp: *id005
   name: Apache Kafka
   slug: apache-kafka
@@ -1145,7 +1145,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.1
+  kin_score: 7.5
   mcp: *id009
   name: DingTalk
   slug: dingtalk
@@ -1153,10 +1153,10 @@ providers:
   tags: *id010
   url: /providers/dingtalk/
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.6
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 52.7
   mcp: *id011
   name: Discord
   slug: discord
@@ -1167,7 +1167,7 @@ providers:
   agent_readiness: 28.5
   band: exemplar
   in_catalog: true
-  kin_score: 78.4
+  kin_score: 76.2
   mcp: *id013
   name: Elasticsearch
   slug: elastic
@@ -1175,10 +1175,10 @@ providers:
   tags: *id014
   url: /providers/elastic/
 - agent_band: agent-ready
-  agent_readiness: 41.0
+  agent_readiness: 45.4
   band: exemplar
   in_catalog: true
-  kin_score: 67.1
+  kin_score: 71.1
   mcp: *id015
   name: Google Chat
   slug: google-chat
@@ -1186,10 +1186,10 @@ providers:
   tags: *id016
   url: /providers/google-chat/
 - agent_band: agent-ready
-  agent_readiness: 37.2
-  band: strong
+  agent_readiness: 38.1
+  band: exemplar
   in_catalog: true
-  kin_score: 66.4
+  kin_score: 69.3
   mcp: *id017
   name: Google Cloud Monitoring
   slug: google-cloud-monitoring
@@ -1197,10 +1197,10 @@ providers:
   tags: *id018
   url: /providers/google-cloud-monitoring/
 - agent_band: agent-ready
-  agent_readiness: 29.1
-  band: strong
+  agent_readiness: 36.1
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 70.9
   mcp: *id019
   name: Graphite
   slug: graphite-com
@@ -1208,10 +1208,10 @@ providers:
   tags: *id020
   url: /providers/graphite-com/
 - agent_band: agent-ready
-  agent_readiness: 33.6
-  band: thin
+  agent_readiness: 35.9
+  band: developing
   in_catalog: true
-  kin_score: 37.6
+  kin_score: 40.4
   mcp: *id021
   name: InfluxDB
   slug: influxdb
@@ -1222,7 +1222,7 @@ providers:
   agent_readiness: 18.6
   band: thin
   in_catalog: true
-  kin_score: 36.3
+  kin_score: 37.1
   mcp: *id023
   name: Jaeger
   slug: jaeger
@@ -1230,10 +1230,10 @@ providers:
   tags: *id024
   url: /providers/jaeger/
 - agent_band: agent-ready
-  agent_readiness: 64.4
+  agent_readiness: 68.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.4
+  kin_score: 91.0
   mcp: *id025
   name: Jira (JQL)
   slug: jira
@@ -1241,10 +1241,10 @@ providers:
   tags: *id026
   url: /providers/jira/
 - agent_band: agent-native
-  agent_readiness: 47.0
+  agent_readiness: 46.8
   band: exemplar
   in_catalog: true
-  kin_score: 71.3
+  kin_score: 71.5
   mcp: *id027
   name: LINE
   slug: line
@@ -1252,10 +1252,10 @@ providers:
   tags: *id028
   url: /providers/line/
 - agent_band: agent-ready
-  agent_readiness: 31.9
+  agent_readiness: 34.2
   band: exemplar
   in_catalog: true
-  kin_score: 67.0
+  kin_score: 68.4
   mcp: *id029
   name: Microsoft SQL Server
   slug: microsoft-sql-server
@@ -1263,10 +1263,10 @@ providers:
   tags: *id030
   url: /providers/microsoft-sql-server/
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: strong
+  agent_readiness: 42.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   mcp: *id031
   name: Microsoft Teams
   slug: microsoft-teams
@@ -1277,7 +1277,7 @@ providers:
   agent_readiness: 19.2
   band: thin
   in_catalog: true
-  kin_score: 30.5
+  kin_score: 30.9
   mcp: *id033
   name: MySQL
   slug: mysql
@@ -1285,10 +1285,10 @@ providers:
   tags: *id034
   url: /providers/mysql/
 - agent_band: agent-aware
-  agent_readiness: 12.7
+  agent_readiness: 13.3
   band: emerging
   in_catalog: true
-  kin_score: 20.1
+  kin_score: 20.7
   mcp: *id035
   name: OpenTSDB
   slug: opentsdb
@@ -1299,7 +1299,7 @@ providers:
   agent_readiness: 26.5
   band: developing
   in_catalog: true
-  kin_score: 48.6
+  kin_score: 49.1
   mcp: *id037
   name: Opsgenie
   slug: opsgenie
@@ -1307,10 +1307,10 @@ providers:
   tags: *id038
   url: /providers/opsgenie/
 - agent_band: agent-ready
-  agent_readiness: 54.4
+  agent_readiness: 62.5
   band: developing
   in_catalog: true
-  kin_score: 52.1
+  kin_score: 53.7
   mcp: *id039
   name: PagerDuty
   slug: pagerduty
@@ -1318,10 +1318,10 @@ providers:
   tags: *id040
   url: /providers/pagerduty/
 - agent_band: agent-aware
-  agent_readiness: 14.5
+  agent_readiness: 15.0
   band: emerging
   in_catalog: true
-  kin_score: 19.7
+  kin_score: 21.0
   mcp: *id041
   name: Parca
   slug: parca
@@ -1332,7 +1332,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.1
   mcp: *id043
   name: PostgreSQL
   slug: postgresql
@@ -1340,10 +1340,10 @@ providers:
   tags: *id044
   url: /providers/postgresql/
 - agent_band: agent-aware
-  agent_readiness: 23.7
-  band: thin
+  agent_readiness: 27.2
+  band: developing
   in_catalog: true
-  kin_score: 35.9
+  kin_score: 46.7
   mcp: *id045
   name: Prometheus
   slug: prometheus-io
@@ -1354,7 +1354,7 @@ providers:
   agent_readiness: 21.6
   band: thin
   in_catalog: true
-  kin_score: 28.1
+  kin_score: 27.9
   mcp: *id047
   name: Pushover
   slug: pushover
@@ -1362,10 +1362,10 @@ providers:
   tags: *id048
   url: /providers/pushover/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 3.7
   band: thin
   in_catalog: true
-  kin_score: 34.0
+  kin_score: 34.2
   mcp: *id049
   name: Sensu
   slug: sensu
@@ -1373,21 +1373,21 @@ providers:
   tags: *id050
   url: /providers/sensu/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id051
   name: Slack
   slug: slack
   status: profiled
   tags: *id052
   url: /providers/slack/
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: emerging
+- agent_band: agent-ready
+  agent_readiness: 34.3
+  band: developing
   in_catalog: true
-  kin_score: 18.1
+  kin_score: 47.4
   mcp: *id053
   name: Splunk On-Call (VictorOps)
   slug: victorops
@@ -1395,10 +1395,10 @@ providers:
   tags: *id054
   url: /providers/victorops/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id055
   name: Telegram
   slug: telegram
@@ -1409,7 +1409,7 @@ providers:
   agent_readiness: 2.8
   band: thin
   in_catalog: true
-  kin_score: 30.7
+  kin_score: 31.4
   mcp: *id057
   name: Threema
   slug: threema
@@ -1417,10 +1417,10 @@ providers:
   tags: *id058
   url: /providers/threema/
 - agent_band: agent-ready
-  agent_readiness: 61.8
+  agent_readiness: 46.5
   band: strong
   in_catalog: true
-  kin_score: 66.1
+  kin_score: 65.0
   mcp: *id059
   name: Webex
   slug: webex
@@ -1440,9 +1440,9 @@ providers:
   url: null
 - agent_band: agent-aware
   agent_readiness: 18.6
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 38.2
+  kin_score: 39.6
   mcp: *id063
   name: Zipkin
   slug: zipkin

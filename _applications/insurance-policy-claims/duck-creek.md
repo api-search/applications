@@ -101,10 +101,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.3
+    kin_score: 7.6
     mcp: &id001
       status: unchecked
     slug: aais
@@ -160,7 +160,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.2
+    kin_score: 9.5
     mcp: &id005
       status: unknown
     slug: akur8
@@ -190,7 +190,7 @@ integrations:
     agent_readiness: 22.8
     band: developing
     in_catalog: true
-    kin_score: 41.6
+    kin_score: 42.7
     mcp: &id007
       status: unknown
     slug: arity
@@ -217,10 +217,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 14.4
+    agent_readiness: 26.8
     band: thin
     in_catalog: true
-    kin_score: 34.4
+    kin_score: 34.2
     mcp: &id009
       status: unknown
     slug: bitsight
@@ -250,7 +250,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 21.6
+    kin_score: 20.9
     mcp: &id011
       status: none
     slug: cambridge-mobile-telematics
@@ -278,9 +278,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 16.8
+    kin_score: 9.6
     mcp: &id013
       status: unknown
     slug: cape-analytics
@@ -310,7 +310,7 @@ integrations:
     agent_readiness: 13.3
     band: emerging
     in_catalog: true
-    kin_score: 18.2
+    kin_score: 20.5
     mcp: &id015
       status: none
     slug: carfax
@@ -337,10 +337,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.6
+    kin_score: 7.4
     mcp: &id017
       status: unchecked
     slug: carpe-data
@@ -370,7 +370,7 @@ integrations:
     agent_readiness: 18.2
     band: thin
     in_catalog: true
-    kin_score: 33.3
+    kin_score: 34.4
     mcp: &id019
       status: unknown
     slug: ccc-intelligent-solutions
@@ -400,7 +400,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 17.1
+    kin_score: 16.4
     mcp: &id021
       status: unknown
     slug: clara-analytics
@@ -425,10 +425,10 @@ noindex: false
 permalink: /applications/insurance-policy-claims/duck-creek/
 providers:
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.3
+  kin_score: 7.6
   mcp: *id001
   name: AAIS
   slug: aais
@@ -450,7 +450,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.2
+  kin_score: 9.5
   mcp: *id005
   name: Akur8
   slug: akur8
@@ -461,7 +461,7 @@ providers:
   agent_readiness: 22.8
   band: developing
   in_catalog: true
-  kin_score: 41.6
+  kin_score: 42.7
   mcp: *id007
   name: Arity
   slug: arity
@@ -469,10 +469,10 @@ providers:
   tags: *id008
   url: /providers/arity/
 - agent_band: agent-aware
-  agent_readiness: 14.4
+  agent_readiness: 26.8
   band: thin
   in_catalog: true
-  kin_score: 34.4
+  kin_score: 34.2
   mcp: *id009
   name: BitSight
   slug: bitsight
@@ -483,7 +483,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 21.6
+  kin_score: 20.9
   mcp: *id011
   name: Cambridge Mobile Telematics
   slug: cambridge-mobile-telematics
@@ -492,9 +492,9 @@ providers:
   url: /providers/cambridge-mobile-telematics/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 16.8
+  kin_score: 9.6
   mcp: *id013
   name: CAPE Analytics
   slug: cape-analytics
@@ -505,7 +505,7 @@ providers:
   agent_readiness: 13.3
   band: emerging
   in_catalog: true
-  kin_score: 18.2
+  kin_score: 20.5
   mcp: *id015
   name: CARFAX
   slug: carfax
@@ -513,10 +513,10 @@ providers:
   tags: *id016
   url: /providers/carfax/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.6
+  kin_score: 7.4
   mcp: *id017
   name: Carpe Data
   slug: carpe-data
@@ -527,7 +527,7 @@ providers:
   agent_readiness: 18.2
   band: thin
   in_catalog: true
-  kin_score: 33.3
+  kin_score: 34.4
   mcp: *id019
   name: CCC Intelligent Solutions
   slug: ccc-intelligent-solutions
@@ -538,7 +538,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 17.1
+  kin_score: 16.4
   mcp: *id021
   name: CLARA Analytics
   slug: clara-analytics

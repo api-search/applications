@@ -82,7 +82,7 @@ integrations:
     agent_readiness: 24.2
     band: thin
     in_catalog: true
-    kin_score: 28.8
+    kin_score: 27.9
     mcp: &id003
       source: https://github.com/cloudflare/mcp
       status: verified
@@ -110,10 +110,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: strong
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.7
     mcp: &id005
       status: none
     slug: google-recaptcha
@@ -141,9 +141,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 17.5
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 31.1
+    kin_score: 41.3
     mcp: &id007
       status: none
     slug: hcaptcha
@@ -170,10 +170,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.1
+    agent_readiness: 62.4
     band: exemplar
     in_catalog: true
-    kin_score: 79.9
+    kin_score: 77.9
     mcp: &id009
       source: https://github.com/mongodb-js/mongodb-mcp-server
       status: verified
@@ -204,7 +204,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.1
     mcp: &id011
       status: none
     slug: postgresql
@@ -231,10 +231,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 7.7
+    agent_readiness: 7.3
     band: emerging
     in_catalog: true
-    kin_score: 25.3
+    kin_score: 23.8
     mcp: &id013
       status: unknown
     slug: project-honeypot
@@ -261,10 +261,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.5
+    agent_readiness: 41.2
     band: developing
     in_catalog: true
-    kin_score: 46.5
+    kin_score: 49.5
     mcp: &id015
       source: https://github.com/redis/mcp-redis
       status: verified
@@ -295,7 +295,7 @@ integrations:
     agent_readiness: 1.1
     band: emerging
     in_catalog: true
-    kin_score: 15.2
+    kin_score: 15.4
     mcp: &id017
       status: unknown
     slug: stopforumspam
@@ -334,7 +334,7 @@ providers:
   agent_readiness: 24.2
   band: thin
   in_catalog: true
-  kin_score: 28.8
+  kin_score: 27.9
   mcp: *id003
   name: Cloudflare Turnstile
   slug: cloudflare-turnstile
@@ -342,10 +342,10 @@ providers:
   tags: *id004
   url: /providers/cloudflare-turnstile/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: strong
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.7
   mcp: *id005
   name: Google reCAPTCHA
   slug: google-recaptcha
@@ -354,9 +354,9 @@ providers:
   url: /providers/google-recaptcha/
 - agent_band: agent-aware
   agent_readiness: 17.5
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 31.1
+  kin_score: 41.3
   mcp: *id007
   name: hCaptcha
   slug: hcaptcha
@@ -364,10 +364,10 @@ providers:
   tags: *id008
   url: /providers/hcaptcha/
 - agent_band: agent-ready
-  agent_readiness: 59.1
+  agent_readiness: 62.4
   band: exemplar
   in_catalog: true
-  kin_score: 79.9
+  kin_score: 77.9
   mcp: *id009
   name: MongoDB
   slug: mongodb
@@ -378,7 +378,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.1
   mcp: *id011
   name: PostgreSQL
   slug: postgresql
@@ -386,10 +386,10 @@ providers:
   tags: *id012
   url: /providers/postgresql/
 - agent_band: agent-aware
-  agent_readiness: 7.7
+  agent_readiness: 7.3
   band: emerging
   in_catalog: true
-  kin_score: 25.3
+  kin_score: 23.8
   mcp: *id013
   name: Project Honey Pot
   slug: project-honeypot
@@ -397,10 +397,10 @@ providers:
   tags: *id014
   url: /providers/project-honeypot/
 - agent_band: agent-ready
-  agent_readiness: 41.5
+  agent_readiness: 41.2
   band: developing
   in_catalog: true
-  kin_score: 46.5
+  kin_score: 49.5
   mcp: *id015
   name: Redis
   slug: redis
@@ -411,7 +411,7 @@ providers:
   agent_readiness: 1.1
   band: emerging
   in_catalog: true
-  kin_score: 15.2
+  kin_score: 15.4
   mcp: *id017
   name: StopForumSpam
   slug: stopforumspam

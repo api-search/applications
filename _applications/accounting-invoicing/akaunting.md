@@ -67,10 +67,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 52.7
     band: exemplar
     in_catalog: true
-    kin_score: 76.3
+    kin_score: 76.8
     mcp: &id001
       source: https://github.com/SmartBear/smartbear-mcp
       status: verified
@@ -98,10 +98,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_readiness: 21.0
     band: thin
     in_catalog: true
-    kin_score: 31.6
+    kin_score: 33.4
     mcp: &id003
       source: https://github.com/mailgun/mailgun-mcp-server
       status: verified
@@ -128,11 +128,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id005
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -160,10 +160,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.5
+    kin_score: 70.9
     mcp: &id007
       source: https://github.com/ActiveCampaign/postmark-mcp
       status: verified
@@ -191,10 +191,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
+    agent_readiness: 40.3
     band: exemplar
     in_catalog: true
-    kin_score: 84.0
+    kin_score: 84.3
     mcp: &id009
       status: none
     slug: sendgrid
@@ -221,10 +221,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id011
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -252,10 +252,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id013
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -281,10 +281,10 @@ noindex: false
 permalink: /applications/accounting-invoicing/akaunting/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 52.7
   band: exemplar
   in_catalog: true
-  kin_score: 76.3
+  kin_score: 76.8
   mcp: *id001
   name: Bugsnag
   slug: bugsnag
@@ -292,21 +292,21 @@ providers:
   tags: *id002
   url: /providers/bugsnag/
 - agent_band: agent-aware
-  agent_readiness: 19.2
+  agent_readiness: 21.0
   band: thin
   in_catalog: true
-  kin_score: 31.6
+  kin_score: 33.4
   mcp: *id003
   name: Mailgun
   slug: mailgun
   status: profiled
   tags: *id004
   url: /providers/mailgun/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id005
   name: PayPal
   slug: paypal
@@ -314,10 +314,10 @@ providers:
   tags: *id006
   url: /providers/paypal/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.5
+  kin_score: 70.9
   mcp: *id007
   name: Postmark
   slug: postmark
@@ -325,10 +325,10 @@ providers:
   tags: *id008
   url: /providers/postmark/
 - agent_band: agent-ready
-  agent_readiness: 40.7
+  agent_readiness: 40.3
   band: exemplar
   in_catalog: true
-  kin_score: 84.0
+  kin_score: 84.3
   mcp: *id009
   name: SendGrid
   slug: sendgrid
@@ -336,10 +336,10 @@ providers:
   tags: *id010
   url: /providers/sendgrid/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id011
   name: Sentry
   slug: sentry-system
@@ -347,10 +347,10 @@ providers:
   tags: *id012
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id013
   name: Slack
   slug: slack

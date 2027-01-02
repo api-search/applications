@@ -103,10 +103,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 42.6
     band: exemplar
     in_catalog: true
-    kin_score: 69.0
+    kin_score: 72.1
     mcp: &id001
       source: https://github.com/autodesk-platform-services/aps-mcp-server-nodejs
       status: verified
@@ -134,10 +134,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.3
-    band: thin
+    agent_readiness: 44.9
+    band: strong
     in_catalog: true
-    kin_score: 33.7
+    kin_score: 56.2
     mcp: &id003
       status: none
     slug: bluebeam
@@ -164,10 +164,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.6
-    band: strong
+    agent_readiness: 55.6
+    band: exemplar
     in_catalog: true
-    kin_score: 63.0
+    kin_score: 78.7
     mcp: &id005
       source: https://developer.box.com/guides/box-mcp/
       status: verified
@@ -196,9 +196,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 28.2
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 39.5
     mcp: &id007
       status: unknown
     slug: cmic
@@ -224,11 +224,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 14.8
+    agent_band: human-only
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 20.5
+    kin_score: 20.7
     mcp: &id009
       source: https://learning.deltek.com/bundle/MCP_Server_Setup_Guide_for_REST_APIs/page/overview.html
       status: documented
@@ -255,11 +255,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 16.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 47.0
+    band: developing
     in_catalog: true
-    kin_score: 31.9
+    kin_score: 51.0
     mcp: &id011
       status: unknown
     slug: dronedeploy
@@ -286,10 +286,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
-    band: developing
+    agent_readiness: 67.7
+    band: exemplar
     in_catalog: true
-    kin_score: 45.9
+    kin_score: 71.1
     mcp: &id013
       source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
       status: verified
@@ -320,7 +320,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 16.7
+    kin_score: 15.7
     mcp: &id015
       status: unknown
     slug: earthcam
@@ -328,8 +328,8 @@ integrations:
     tags: &id016
     - Company
     - Construction
+    - Visual Data
     - Webcam
-    - visual-data
     url: /providers/earthcam/
   layer: domain
   name: EarthCam
@@ -346,11 +346,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.4
+    agent_band: agent-ready
+    agent_readiness: 29.8
     band: thin
     in_catalog: true
-    kin_score: 29.5
+    kin_score: 36.2
     mcp: &id017
       source: https://github.com/egnyte/egnyte-mcp-server
       status: verified
@@ -381,7 +381,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.9
+    kin_score: 18.5
     mcp: &id019
       status: unknown
     slug: foundation-software
@@ -408,10 +408,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 45.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.2
+    kin_score: 76.0
     mcp: &id021
       source: https://github.com/google/mcp
       status: verified
@@ -465,10 +465,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.9
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 50.9
+    kin_score: 54.1
     mcp: &id025
       status: none
     slug: microsoft-onedrive
@@ -495,10 +495,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.3
-    band: thin
+    agent_readiness: 36.3
+    band: developing
     in_catalog: true
-    kin_score: 37.8
+    kin_score: 53.1
     mcp: &id027
       status: none
     slug: paychex-developer
@@ -551,10 +551,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.1
+    agent_readiness: 38.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 68.1
     mcp: &id031
       status: none
     slug: procore
@@ -581,10 +581,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id033
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -612,10 +612,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.6
+    agent_readiness: 33.4
     band: developing
     in_catalog: true
-    kin_score: 41.7
+    kin_score: 50.3
     mcp: &id035
       status: none
     slug: sage
@@ -645,7 +645,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 26.5
+    kin_score: 27.6
     mcp: &id037
       status: none
     slug: sage-intacct
@@ -675,7 +675,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 23.8
+    kin_score: 22.7
     mcp: &id039
       status: none
     slug: truelook
@@ -702,10 +702,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
+    agent_readiness: 39.5
     band: exemplar
     in_catalog: true
-    kin_score: 66.6
+    kin_score: 76.1
     mcp: &id041
       status: none
     slug: trimble
@@ -730,10 +730,10 @@ noindex: false
 permalink: /applications/construction-management/raken/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 42.6
   band: exemplar
   in_catalog: true
-  kin_score: 69.0
+  kin_score: 72.1
   mcp: *id001
   name: Autodesk
   slug: autodesk-construction-cloud
@@ -741,10 +741,10 @@ providers:
   tags: *id002
   url: /providers/autodesk-construction-cloud/
 - agent_band: agent-ready
-  agent_readiness: 30.3
-  band: thin
+  agent_readiness: 44.9
+  band: strong
   in_catalog: true
-  kin_score: 33.7
+  kin_score: 56.2
   mcp: *id003
   name: Bluebeam
   slug: bluebeam
@@ -752,10 +752,10 @@ providers:
   tags: *id004
   url: /providers/bluebeam/
 - agent_band: agent-ready
-  agent_readiness: 56.6
-  band: strong
+  agent_readiness: 55.6
+  band: exemplar
   in_catalog: true
-  kin_score: 63.0
+  kin_score: 78.7
   mcp: *id005
   name: Box
   slug: box
@@ -764,31 +764,31 @@ providers:
   url: /providers/box/
 - agent_band: agent-aware
   agent_readiness: 28.2
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 39.5
   mcp: *id007
   name: CMiC
   slug: cmic
   status: profiled
   tags: *id008
   url: /providers/cmic/
-- agent_band: agent-aware
-  agent_readiness: 14.8
+- agent_band: human-only
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 20.5
+  kin_score: 20.7
   mcp: *id009
   name: Deltek ComputerEase
   slug: deltek
   status: profiled
   tags: *id010
   url: /providers/deltek/
-- agent_band: agent-aware
-  agent_readiness: 16.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 47.0
+  band: developing
   in_catalog: true
-  kin_score: 31.9
+  kin_score: 51.0
   mcp: *id011
   name: DroneDeploy
   slug: dronedeploy
@@ -796,10 +796,10 @@ providers:
   tags: *id012
   url: /providers/dronedeploy/
 - agent_band: agent-ready
-  agent_readiness: 44.8
-  band: developing
+  agent_readiness: 67.7
+  band: exemplar
   in_catalog: true
-  kin_score: 45.9
+  kin_score: 71.1
   mcp: *id013
   name: Dropbox
   slug: dropbox
@@ -810,18 +810,18 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 16.7
+  kin_score: 15.7
   mcp: *id015
   name: EarthCam
   slug: earthcam
   status: profiled
   tags: *id016
   url: /providers/earthcam/
-- agent_band: agent-aware
-  agent_readiness: 26.4
+- agent_band: agent-ready
+  agent_readiness: 29.8
   band: thin
   in_catalog: true
-  kin_score: 29.5
+  kin_score: 36.2
   mcp: *id017
   name: Egnyte
   slug: egnyte
@@ -832,7 +832,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.9
+  kin_score: 18.5
   mcp: *id019
   name: Foundation
   slug: foundation-software
@@ -840,10 +840,10 @@ providers:
   tags: *id020
   url: /providers/foundation-software/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 45.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.2
+  kin_score: 76.0
   mcp: *id021
   name: Google Drive
   slug: google-drive
@@ -862,10 +862,10 @@ providers:
   tags: *id024
   url: null
 - agent_band: agent-aware
-  agent_readiness: 25.9
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 50.9
+  kin_score: 54.1
   mcp: *id025
   name: OneDrive
   slug: microsoft-onedrive
@@ -873,10 +873,10 @@ providers:
   tags: *id026
   url: /providers/microsoft-onedrive/
 - agent_band: agent-ready
-  agent_readiness: 29.3
-  band: thin
+  agent_readiness: 36.3
+  band: developing
   in_catalog: true
-  kin_score: 37.8
+  kin_score: 53.1
   mcp: *id027
   name: Paychex
   slug: paychex-developer
@@ -895,10 +895,10 @@ providers:
   tags: *id030
   url: null
 - agent_band: agent-ready
-  agent_readiness: 36.1
+  agent_readiness: 38.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 68.1
   mcp: *id031
   name: Procore
   slug: procore
@@ -906,10 +906,10 @@ providers:
   tags: *id032
   url: /providers/procore/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id033
   name: QuickBooks Desktop/Online
   slug: quickbooks
@@ -917,10 +917,10 @@ providers:
   tags: *id034
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 30.6
+  agent_readiness: 33.4
   band: developing
   in_catalog: true
-  kin_score: 41.7
+  kin_score: 50.3
   mcp: *id035
   name: Sage 100 Contractor / Sage 300 CRE
   slug: sage
@@ -931,7 +931,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 26.5
+  kin_score: 27.6
   mcp: *id037
   name: Sage Intacct
   slug: sage-intacct
@@ -942,7 +942,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 23.8
+  kin_score: 22.7
   mcp: *id039
   name: TrueLook
   slug: truelook
@@ -950,10 +950,10 @@ providers:
   tags: *id040
   url: /providers/truelook/
 - agent_band: agent-ready
-  agent_readiness: 35.3
+  agent_readiness: 39.5
   band: exemplar
   in_catalog: true
-  kin_score: 66.6
+  kin_score: 76.1
   mcp: *id041
   name: Viewpoint Vista / Viewpoint Spectrum
   slug: trimble

@@ -233,7 +233,7 @@ integrations:
     agent_readiness: 53.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 60.2
     mcp: &id001
       source: https://github.com/amzn/selling-partner-agentic-toolkit
       status: verified
@@ -261,10 +261,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.7
+    agent_readiness: 31.5
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 76.4
     mcp: &id003
       status: none
     slug: amazon-polly
@@ -291,10 +291,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id005
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -322,10 +322,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id007
       status: none
     slug: apple
@@ -352,10 +352,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.6
+    agent_readiness: 21.3
     band: emerging
     in_catalog: true
-    kin_score: 14.7
+    kin_score: 20.1
     mcp: &id009
       status: unknown
     slug: august
@@ -385,7 +385,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.2
+    kin_score: 11.6
     mcp: &id011
       status: unknown
     slug: belkin
@@ -441,7 +441,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.2
+    kin_score: 2.4
     mcp: &id015
       status: unknown
     slug: daikin
@@ -467,11 +467,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 35.6
+    band: developing
     in_catalog: true
-    kin_score: 27.5
+    kin_score: 46.3
     mcp: &id017
       status: none
     slug: ecobee
@@ -501,7 +501,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.7
+    kin_score: 18.9
     mcp: &id019
       status: unknown
     slug: ezviz
@@ -528,10 +528,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id021
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -559,10 +559,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.5
+    agent_readiness: 30.7
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 48.4
     mcp: &id023
       status: unknown
     slug: google-assistant
@@ -589,10 +589,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id025
       status: none
     slug: google-gemini
@@ -619,10 +619,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 36.1
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 69.2
     mcp: &id027
       status: none
     slug: google-nest
@@ -649,10 +649,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.9
+    agent_readiness: 36.4
     band: exemplar
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 72.8
     mcp: &id029
       status: none
     slug: google-translate
@@ -678,11 +678,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.9
+    agent_band: agent-ready
+    agent_readiness: 33.8
     band: thin
     in_catalog: true
-    kin_score: 28.0
+    kin_score: 37.6
     mcp: &id031
       status: unknown
     slug: govee
@@ -709,10 +709,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.4
-    band: emerging
+    agent_readiness: 44.0
+    band: developing
     in_catalog: true
-    kin_score: 24.1
+    kin_score: 51.7
     mcp: &id033
       source: https://github.com/IFTTT/ifttt-plugins
       status: verified
@@ -740,10 +740,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.7
+    agent_readiness: 41.8
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 47.9
     mcp: &id035
       status: none
     slug: lifx
@@ -799,7 +799,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 17.9
+    kin_score: 18.0
     mcp: &id039
       status: unknown
     slug: mill-heat
@@ -808,7 +808,7 @@ integrations:
     - Company
     - Heating
     - IoT
-    - ScandinavianDesign
+    - Scandinavian Design
     url: /providers/mill-heat/
   layer: domain
   name: Mill (heaters)
@@ -825,11 +825,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.4
+    agent_band: agent-aware
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 17.3
+    kin_score: 17.7
     mcp: &id041
       source: https://nanoleaf.me
       status: documented
@@ -890,7 +890,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 20.5
+    kin_score: 20.7
     mcp: &id045
       status: none
     slug: netgear
@@ -917,10 +917,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.8
+    agent_readiness: 25.9
     band: thin
     in_catalog: true
-    kin_score: 30.2
+    kin_score: 31.1
     mcp: &id047
       status: none
     slug: nuki
@@ -947,10 +947,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.5
+    agent_readiness: 18.9
     band: thin
     in_catalog: true
-    kin_score: 32.1
+    kin_score: 29.5
     mcp: &id049
       status: none
     slug: octoprint
@@ -976,11 +976,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 41.3
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 50.8
     mcp: &id051
       status: none
     slug: ollama
@@ -1007,10 +1007,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id053
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -1038,10 +1038,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.0
+    agent_readiness: 31.3
     band: strong
     in_catalog: true
-    kin_score: 59.1
+    kin_score: 62.1
     mcp: &id055
       source: https://mcp.openweathermap.org/
       status: verified
@@ -1069,10 +1069,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 63.2
+    agent_readiness: 62.7
     band: strong
     in_catalog: true
-    kin_score: 56.7
+    kin_score: 58.2
     mcp: &id057
       status: none
     slug: plex
@@ -1102,7 +1102,7 @@ integrations:
     agent_readiness: 21.6
     band: thin
     in_catalog: true
-    kin_score: 28.1
+    kin_score: 27.9
     mcp: &id059
       status: none
     slug: pushover
@@ -1129,10 +1129,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.2
+    agent_readiness: 29.7
     band: strong
     in_catalog: true
-    kin_score: 58.5
+    kin_score: 55.5
     mcp: &id061
       status: unknown
     slug: rachio
@@ -1159,10 +1159,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.4
+    agent_readiness: 20.8
     band: thin
     in_catalog: true
-    kin_score: 30.7
+    kin_score: 37.6
     mcp: &id063
       status: none
     slug: reolink
@@ -1218,7 +1218,7 @@ integrations:
     agent_readiness: 33.4
     band: developing
     in_catalog: true
-    kin_score: 45.1
+    kin_score: 44.9
     mcp: &id067
       status: none
     slug: ring
@@ -1248,7 +1248,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.2
+    kin_score: 15.3
     mcp: &id069
       status: unknown
     slug: roborock
@@ -1274,11 +1274,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 36.2
+    band: developing
     in_catalog: true
-    kin_score: 29.0
+    kin_score: 48.3
     mcp: &id071
       status: none
     slug: smartthings
@@ -1305,10 +1305,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id073
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -1335,11 +1335,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.4
+    agent_band: agent-aware
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.0
     mcp: &id075
       source: https://shelly-api-docs.shelly.cloud/mcp
       status: verified
@@ -1370,7 +1370,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 18.3
+    kin_score: 18.7
     mcp: &id077
       status: unknown
     slug: signify
@@ -1400,7 +1400,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 23.1
+    kin_score: 23.6
     mcp: &id079
       status: none
     slug: simplisafe
@@ -1430,7 +1430,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.4
+    kin_score: 5.8
     mcp: &id081
       status: unknown
     slug: somfy
@@ -1457,10 +1457,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.1
+    agent_readiness: 22.5
     band: thin
     in_catalog: true
-    kin_score: 33.0
+    kin_score: 33.1
     mcp: &id083
       status: none
     slug: sonos
@@ -1487,10 +1487,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.7
-    band: developing
+    agent_readiness: 42.1
+    band: strong
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 62.0
     mcp: &id085
       status: none
     slug: spotify
@@ -1517,10 +1517,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 7.8
+    agent_readiness: 22.6
     band: minimal
     in_catalog: true
-    kin_score: 10.9
+    kin_score: 11.1
     mcp: &id087
       status: unknown
     slug: switchbot
@@ -1547,17 +1547,17 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.6
+    agent_readiness: 17.1
     band: thin
     in_catalog: true
-    kin_score: 36.0
+    kin_score: 36.8
     mcp: &id089
       status: unknown
     slug: tado
     status: profiled
     tags: &id090
     - Company
-    - EnergySaving
+    - Energy Saving
     - Heating
     - Smart Home
     url: /providers/tado/
@@ -1577,10 +1577,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id091
       status: none
     slug: telegram
@@ -1607,10 +1607,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.3
-    band: thin
+    agent_readiness: 26.3
+    band: developing
     in_catalog: true
-    kin_score: 34.8
+    kin_score: 40.2
     mcp: &id093
       status: none
     slug: tesla
@@ -1640,13 +1640,13 @@ integrations:
     agent_readiness: 25.6
     band: developing
     in_catalog: true
-    kin_score: 49.5
+    kin_score: 50.1
     mcp: &id095
       status: none
     slug: tibber
     status: profiled
     tags: &id096
-    - ElectricityPricing
+    - Electricity Pricing
     - Energy
     - Smart Home
     - Smart Meter
@@ -1670,7 +1670,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.4
+    kin_score: 10.0
     mcp: &id097
       status: unknown
     slug: tp-link
@@ -1697,10 +1697,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 20.4
     band: thin
     in_catalog: true
-    kin_score: 30.5
+    kin_score: 37.1
     mcp: &id099
       source: https://github.com/tuya/tuya-mcp-sdk
       status: verified
@@ -1728,10 +1728,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id101
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -1758,11 +1758,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 33.3
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 45.8
+    band: strong
     in_catalog: true
-    kin_score: 47.3
+    kin_score: 61.1
     mcp: &id103
       status: none
     slug: ubiquiti
@@ -1788,11 +1788,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 46.7
+    band: developing
     in_catalog: true
-    kin_score: 36.4
+    kin_score: 51.4
     mcp: &id105
       status: none
     slug: withings
@@ -1819,10 +1819,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.9
+    agent_readiness: 27.2
     band: thin
     in_catalog: true
-    kin_score: 35.6
+    kin_score: 35.2
     mcp: &id107
       status: none
     slug: xiaomi
@@ -1848,11 +1848,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.4
+    agent_band: agent-aware
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 13.5
+    kin_score: 13.9
     mcp: &id109
       status: unknown
     slug: yale-home
@@ -1861,7 +1861,7 @@ integrations:
     - Company
     - Home Security
     - IoT
-    - smart-locks
+    - Smart Locks
     url: /providers/yale-home/
   layer: domain
   name: Yale Home (smart locks)
@@ -1880,7 +1880,7 @@ providers:
   agent_readiness: 53.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 60.2
   mcp: *id001
   name: Amazon Alexa
   slug: amazon
@@ -1888,10 +1888,10 @@ providers:
   tags: *id002
   url: /providers/amazon/
 - agent_band: agent-ready
-  agent_readiness: 39.7
+  agent_readiness: 31.5
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 76.4
   mcp: *id003
   name: Amazon Polly
   slug: amazon-polly
@@ -1899,10 +1899,10 @@ providers:
   tags: *id004
   url: /providers/amazon-polly/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id005
   name: Anthropic
   slug: anthropic
@@ -1910,10 +1910,10 @@ providers:
   tags: *id006
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id007
   name: Apple HomeKit
   slug: apple
@@ -1921,10 +1921,10 @@ providers:
   tags: *id008
   url: /providers/apple/
 - agent_band: agent-aware
-  agent_readiness: 13.6
+  agent_readiness: 21.3
   band: emerging
   in_catalog: true
-  kin_score: 14.7
+  kin_score: 20.1
   mcp: *id009
   name: August Home
   slug: august
@@ -1935,7 +1935,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.2
+  kin_score: 11.6
   mcp: *id011
   name: Belkin WeMo
   slug: belkin
@@ -1957,18 +1957,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.2
+  kin_score: 2.4
   mcp: *id015
   name: Daikin
   slug: daikin
   status: profiled
   tags: *id016
   url: /providers/daikin/
-- agent_band: agent-aware
-  agent_readiness: 26.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 35.6
+  band: developing
   in_catalog: true
-  kin_score: 27.5
+  kin_score: 46.3
   mcp: *id017
   name: ecobee
   slug: ecobee
@@ -1979,7 +1979,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.7
+  kin_score: 18.9
   mcp: *id019
   name: EZVIZ
   slug: ezviz
@@ -1987,10 +1987,10 @@ providers:
   tags: *id020
   url: /providers/ezviz/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id021
   name: Firebase Cloud Messaging
   slug: google-firebase
@@ -1998,10 +1998,10 @@ providers:
   tags: *id022
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 29.5
+  agent_readiness: 30.7
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 48.4
   mcp: *id023
   name: Google Assistant / Google Home
   slug: google-assistant
@@ -2009,10 +2009,10 @@ providers:
   tags: *id024
   url: /providers/google-assistant/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id025
   name: Google Gemini
   slug: google-gemini
@@ -2020,10 +2020,10 @@ providers:
   tags: *id026
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 36.1
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 69.2
   mcp: *id027
   name: Google Nest (Smart Device Management)
   slug: google-nest
@@ -2031,21 +2031,21 @@ providers:
   tags: *id028
   url: /providers/google-nest/
 - agent_band: agent-ready
-  agent_readiness: 33.9
+  agent_readiness: 36.4
   band: exemplar
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 72.8
   mcp: *id029
   name: Google Translate TTS
   slug: google-translate
   status: profiled
   tags: *id030
   url: /providers/google-translate/
-- agent_band: agent-aware
-  agent_readiness: 23.9
+- agent_band: agent-ready
+  agent_readiness: 33.8
   band: thin
   in_catalog: true
-  kin_score: 28.0
+  kin_score: 37.6
   mcp: *id031
   name: Govee
   slug: govee
@@ -2053,10 +2053,10 @@ providers:
   tags: *id032
   url: /providers/govee/
 - agent_band: agent-ready
-  agent_readiness: 42.4
-  band: emerging
+  agent_readiness: 44.0
+  band: developing
   in_catalog: true
-  kin_score: 24.1
+  kin_score: 51.7
   mcp: *id033
   name: IFTTT
   slug: ifttt
@@ -2064,10 +2064,10 @@ providers:
   tags: *id034
   url: /providers/ifttt/
 - agent_band: agent-ready
-  agent_readiness: 30.7
+  agent_readiness: 41.8
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 47.9
   mcp: *id035
   name: LIFX
   slug: lifx
@@ -2089,18 +2089,18 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 17.9
+  kin_score: 18.0
   mcp: *id039
   name: Mill (heaters)
   slug: mill-heat
   status: profiled
   tags: *id040
   url: /providers/mill-heat/
-- agent_band: human-only
-  agent_readiness: 4.4
+- agent_band: agent-aware
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 17.3
+  kin_score: 17.7
   mcp: *id041
   name: Nanoleaf
   slug: nanoleaf
@@ -2122,7 +2122,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 20.5
+  kin_score: 20.7
   mcp: *id045
   name: NETGEAR
   slug: netgear
@@ -2130,10 +2130,10 @@ providers:
   tags: *id046
   url: /providers/netgear/
 - agent_band: agent-aware
-  agent_readiness: 24.8
+  agent_readiness: 25.9
   band: thin
   in_catalog: true
-  kin_score: 30.2
+  kin_score: 31.1
   mcp: *id047
   name: Nuki
   slug: nuki
@@ -2141,21 +2141,21 @@ providers:
   tags: *id048
   url: /providers/nuki/
 - agent_band: agent-aware
-  agent_readiness: 22.5
+  agent_readiness: 18.9
   band: thin
   in_catalog: true
-  kin_score: 32.1
+  kin_score: 29.5
   mcp: *id049
   name: OctoPrint
   slug: octoprint
   status: profiled
   tags: *id050
   url: /providers/octoprint/
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 41.3
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 50.8
   mcp: *id051
   name: Ollama
   slug: ollama
@@ -2163,10 +2163,10 @@ providers:
   tags: *id052
   url: /providers/ollama/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id053
   name: OpenAI
   slug: openai
@@ -2174,10 +2174,10 @@ providers:
   tags: *id054
   url: /providers/openai/
 - agent_band: agent-ready
-  agent_readiness: 30.0
+  agent_readiness: 31.3
   band: strong
   in_catalog: true
-  kin_score: 59.1
+  kin_score: 62.1
   mcp: *id055
   name: OpenWeatherMap
   slug: openweathermap
@@ -2185,10 +2185,10 @@ providers:
   tags: *id056
   url: /providers/openweathermap/
 - agent_band: agent-ready
-  agent_readiness: 63.2
+  agent_readiness: 62.7
   band: strong
   in_catalog: true
-  kin_score: 56.7
+  kin_score: 58.2
   mcp: *id057
   name: Plex
   slug: plex
@@ -2199,7 +2199,7 @@ providers:
   agent_readiness: 21.6
   band: thin
   in_catalog: true
-  kin_score: 28.1
+  kin_score: 27.9
   mcp: *id059
   name: Pushover
   slug: pushover
@@ -2207,10 +2207,10 @@ providers:
   tags: *id060
   url: /providers/pushover/
 - agent_band: agent-ready
-  agent_readiness: 30.2
+  agent_readiness: 29.7
   band: strong
   in_catalog: true
-  kin_score: 58.5
+  kin_score: 55.5
   mcp: *id061
   name: Rachio
   slug: rachio
@@ -2218,10 +2218,10 @@ providers:
   tags: *id062
   url: /providers/rachio/
 - agent_band: agent-aware
-  agent_readiness: 20.4
+  agent_readiness: 20.8
   band: thin
   in_catalog: true
-  kin_score: 30.7
+  kin_score: 37.6
   mcp: *id063
   name: Reolink
   slug: reolink
@@ -2243,7 +2243,7 @@ providers:
   agent_readiness: 33.4
   band: developing
   in_catalog: true
-  kin_score: 45.1
+  kin_score: 44.9
   mcp: *id067
   name: Ring
   slug: ring
@@ -2254,18 +2254,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.2
+  kin_score: 15.3
   mcp: *id069
   name: Roborock
   slug: roborock
   status: profiled
   tags: *id070
   url: /providers/roborock/
-- agent_band: agent-aware
-  agent_readiness: 25.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 36.2
+  band: developing
   in_catalog: true
-  kin_score: 29.0
+  kin_score: 48.3
   mcp: *id071
   name: Samsung SmartThings
   slug: smartthings
@@ -2273,21 +2273,21 @@ providers:
   tags: *id072
   url: /providers/smartthings/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id073
   name: Sentry
   slug: sentry-system
   status: profiled
   tags: *id074
   url: /providers/sentry-system/
-- agent_band: human-only
-  agent_readiness: 4.4
+- agent_band: agent-aware
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.0
   mcp: *id075
   name: Shelly
   slug: shelly
@@ -2298,7 +2298,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 18.3
+  kin_score: 18.7
   mcp: *id077
   name: Signify (Philips Hue, WiZ)
   slug: signify
@@ -2309,7 +2309,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 23.1
+  kin_score: 23.6
   mcp: *id079
   name: SimpliSafe
   slug: simplisafe
@@ -2320,7 +2320,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.4
+  kin_score: 5.8
   mcp: *id081
   name: Somfy (TaHoma / Overkiz)
   slug: somfy
@@ -2328,10 +2328,10 @@ providers:
   tags: *id082
   url: /providers/somfy/
 - agent_band: agent-aware
-  agent_readiness: 23.1
+  agent_readiness: 22.5
   band: thin
   in_catalog: true
-  kin_score: 33.0
+  kin_score: 33.1
   mcp: *id083
   name: Sonos
   slug: sonos
@@ -2339,10 +2339,10 @@ providers:
   tags: *id084
   url: /providers/sonos/
 - agent_band: agent-ready
-  agent_readiness: 32.7
-  band: developing
+  agent_readiness: 42.1
+  band: strong
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 62.0
   mcp: *id085
   name: Spotify
   slug: spotify
@@ -2350,10 +2350,10 @@ providers:
   tags: *id086
   url: /providers/spotify/
 - agent_band: agent-aware
-  agent_readiness: 7.8
+  agent_readiness: 22.6
   band: minimal
   in_catalog: true
-  kin_score: 10.9
+  kin_score: 11.1
   mcp: *id087
   name: SwitchBot
   slug: switchbot
@@ -2361,10 +2361,10 @@ providers:
   tags: *id088
   url: /providers/switchbot/
 - agent_band: agent-aware
-  agent_readiness: 23.6
+  agent_readiness: 17.1
   band: thin
   in_catalog: true
-  kin_score: 36.0
+  kin_score: 36.8
   mcp: *id089
   name: tado
   slug: tado
@@ -2372,10 +2372,10 @@ providers:
   tags: *id090
   url: /providers/tado/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id091
   name: Telegram Bot API
   slug: telegram
@@ -2383,10 +2383,10 @@ providers:
   tags: *id092
   url: /providers/telegram/
 - agent_band: agent-aware
-  agent_readiness: 22.3
-  band: thin
+  agent_readiness: 26.3
+  band: developing
   in_catalog: true
-  kin_score: 34.8
+  kin_score: 40.2
   mcp: *id093
   name: Tesla (Fleet API)
   slug: tesla
@@ -2397,7 +2397,7 @@ providers:
   agent_readiness: 25.6
   band: developing
   in_catalog: true
-  kin_score: 49.5
+  kin_score: 50.1
   mcp: *id095
   name: Tibber
   slug: tibber
@@ -2408,7 +2408,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.4
+  kin_score: 10.0
   mcp: *id097
   name: TP-Link (Kasa / Tapo)
   slug: tp-link
@@ -2416,10 +2416,10 @@ providers:
   tags: *id098
   url: /providers/tp-link/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 20.4
   band: thin
   in_catalog: true
-  kin_score: 30.5
+  kin_score: 37.1
   mcp: *id099
   name: Tuya
   slug: tuya
@@ -2427,32 +2427,32 @@ providers:
   tags: *id100
   url: /providers/tuya/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id101
   name: Twilio
   slug: twilio
   status: profiled
   tags: *id102
   url: /providers/twilio/
-- agent_band: agent-ready
-  agent_readiness: 33.3
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 45.8
+  band: strong
   in_catalog: true
-  kin_score: 47.3
+  kin_score: 61.1
   mcp: *id103
   name: Ubiquiti UniFi
   slug: ubiquiti
   status: profiled
   tags: *id104
   url: /providers/ubiquiti/
-- agent_band: agent-aware
-  agent_readiness: 25.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 46.7
+  band: developing
   in_catalog: true
-  kin_score: 36.4
+  kin_score: 51.4
   mcp: *id105
   name: Withings
   slug: withings
@@ -2460,21 +2460,21 @@ providers:
   tags: *id106
   url: /providers/withings/
 - agent_band: agent-aware
-  agent_readiness: 24.9
+  agent_readiness: 27.2
   band: thin
   in_catalog: true
-  kin_score: 35.6
+  kin_score: 35.2
   mcp: *id107
   name: Xiaomi (Mi Home)
   slug: xiaomi
   status: profiled
   tags: *id108
   url: /providers/xiaomi/
-- agent_band: human-only
-  agent_readiness: 4.4
+- agent_band: agent-aware
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 13.5
+  kin_score: 13.9
   mcp: *id109
   name: Yale Home (smart locks)
   slug: yale-home

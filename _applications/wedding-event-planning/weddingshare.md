@@ -41,7 +41,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.9
+    kin_score: 11.1
     mcp: &id001
       source: https://gotify.net/docs/mcp
       status: verified
@@ -72,7 +72,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.5
+    kin_score: 15.4
     mcp: &id003
       status: none
     slug: ntfy
@@ -100,7 +100,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.9
+  kin_score: 11.1
   mcp: *id001
   name: Gotify
   slug: gotify
@@ -111,7 +111,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.5
+  kin_score: 15.4
   mcp: *id003
   name: ntfy
   slug: ntfy

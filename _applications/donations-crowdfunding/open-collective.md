@@ -101,11 +101,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -136,7 +136,7 @@ integrations:
     agent_readiness: 69.4
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 89.9
     mcp: &id003
       source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
       status: verified
@@ -164,10 +164,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id005
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -198,7 +198,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.2
+    kin_score: 4.1
     mcp: &id007
       source: https://github.com/gocardless/gc-mcp
       status: verified
@@ -225,9 +225,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 17.5
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 31.1
+    kin_score: 41.3
     mcp: &id009
       status: none
     slug: hcaptcha
@@ -253,11 +253,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id011
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -285,10 +285,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 51.1
+    agent_readiness: 53.1
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 82.2
     mcp: &id013
       source: https://plaid.com/docs/resources/mcp/
       status: verified
@@ -316,10 +316,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id015
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -347,7 +347,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -378,10 +378,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 45.7
-    band: developing
+    agent_readiness: 48.7
+    band: strong
     in_catalog: true
-    kin_score: 40.1
+    kin_score: 66.0
     mcp: &id019
       status: none
     slug: wise
@@ -405,11 +405,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/donations-crowdfunding/open-collective/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -420,7 +420,7 @@ providers:
   agent_readiness: 69.4
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 89.9
   mcp: *id003
   name: Cloudflare
   slug: cloudflare
@@ -428,10 +428,10 @@ providers:
   tags: *id004
   url: /providers/cloudflare/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id005
   name: GitHub
   slug: github
@@ -442,7 +442,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.2
+  kin_score: 4.1
   mcp: *id007
   name: GoCardless Bank Account Data (Nordigen)
   slug: nordigen
@@ -451,20 +451,20 @@ providers:
   url: /providers/nordigen/
 - agent_band: agent-aware
   agent_readiness: 17.5
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 31.1
+  kin_score: 41.3
   mcp: *id009
   name: hCaptcha
   slug: hcaptcha
   status: profiled
   tags: *id010
   url: /providers/hcaptcha/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id011
   name: PayPal
   slug: paypal
@@ -472,10 +472,10 @@ providers:
   tags: *id012
   url: /providers/paypal/
 - agent_band: agent-native
-  agent_readiness: 51.1
+  agent_readiness: 53.1
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 82.2
   mcp: *id013
   name: Plaid
   slug: plaid
@@ -483,10 +483,10 @@ providers:
   tags: *id014
   url: /providers/plaid/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id015
   name: Sentry
   slug: sentry-system
@@ -494,7 +494,7 @@ providers:
   tags: *id016
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -505,10 +505,10 @@ providers:
   tags: *id018
   url: /providers/stripe/
 - agent_band: agent-native
-  agent_readiness: 45.7
-  band: developing
+  agent_readiness: 48.7
+  band: strong
   in_catalog: true
-  kin_score: 40.1
+  kin_score: 66.0
   mcp: *id019
   name: Wise (TransferWise)
   slug: wise

@@ -90,10 +90,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 84.3
     mcp: &id001
       status: none
     slug: amazon-ses
@@ -120,10 +120,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id003
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -151,10 +151,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id005
       status: none
     slug: mailchimp
@@ -180,11 +180,11 @@ integrations:
     via_parent: Device & IP Location
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.7
+    agent_band: agent-ready
+    agent_readiness: 28.6
     band: thin
     in_catalog: true
-    kin_score: 31.5
+    kin_score: 33.9
     mcp: &id007
       status: none
     slug: maxmind
@@ -211,10 +211,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.6
+    agent_readiness: 62.8
     band: exemplar
     in_catalog: true
-    kin_score: 78.1
+    kin_score: 78.6
     mcp: &id009
       source: https://support.optimizely.com/hc/en-us/articles/45320607594893
       status: documented
@@ -242,10 +242,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 32.9
     band: developing
     in_catalog: true
-    kin_score: 50.4
+    kin_score: 49.7
     mcp: &id011
       status: none
     slug: sailthru
@@ -275,7 +275,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id013
       status: none
     slug: segment
@@ -302,10 +302,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 44.9
+    agent_readiness: 49.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.3
+    kin_score: 81.9
     mcp: &id015
       source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
       status: verified
@@ -331,10 +331,10 @@ noindex: false
 permalink: /applications/online-courses-lms/open-edx/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 84.3
   mcp: *id001
   name: Amazon SES
   slug: amazon-ses
@@ -342,10 +342,10 @@ providers:
   tags: *id002
   url: /providers/amazon-ses/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id003
   name: Firebase
   slug: google-firebase
@@ -353,21 +353,21 @@ providers:
   tags: *id004
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id005
   name: Mailchimp
   slug: mailchimp
   status: profiled
   tags: *id006
   url: /providers/mailchimp/
-- agent_band: agent-aware
-  agent_readiness: 23.7
+- agent_band: agent-ready
+  agent_readiness: 28.6
   band: thin
   in_catalog: true
-  kin_score: 31.5
+  kin_score: 33.9
   mcp: *id007
   name: MaxMind
   slug: maxmind
@@ -375,10 +375,10 @@ providers:
   tags: *id008
   url: /providers/maxmind/
 - agent_band: agent-ready
-  agent_readiness: 61.6
+  agent_readiness: 62.8
   band: exemplar
   in_catalog: true
-  kin_score: 78.1
+  kin_score: 78.6
   mcp: *id009
   name: Optimizely
   slug: optimizely
@@ -386,10 +386,10 @@ providers:
   tags: *id010
   url: /providers/optimizely/
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 32.9
   band: developing
   in_catalog: true
-  kin_score: 50.4
+  kin_score: 49.7
   mcp: *id011
   name: Sailthru
   slug: sailthru
@@ -400,7 +400,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id013
   name: Segment
   slug: segment
@@ -408,10 +408,10 @@ providers:
   tags: *id014
   url: /providers/segment/
 - agent_band: agent-native
-  agent_readiness: 44.9
+  agent_readiness: 49.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.3
+  kin_score: 81.9
   mcp: *id015
   name: Snowflake
   slug: snowflake

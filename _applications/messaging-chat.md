@@ -1938,13 +1938,13 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Discord
       - Rocket.Chat
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -1962,12 +1962,12 @@ stack:
       tier: observed
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Discord
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: &id001
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -1984,12 +1984,12 @@ stack:
       tier: declared
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Discord
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -2004,34 +2004,13 @@ stack:
       - YouTube
       tier: declared
       url: /providers/youtube/
-    - agent_band: agent-aware
-      agent_readiness: 8.9
-      apps:
-      - Discord
-      band: strong
-      in_catalog: true
-      kin_score: 65.0
-      mcp:
-        status: none
-      name: Xbox
-      slug: microsoft-xbox
-      sources:
-      - https://github.com/discord/discord-api-docs/blob/main/developers/resources/user.mdx
-      status: profiled
-      tags:
-      - Gaming
-      - Microsoft
-      - PlayFab
-      - Xbox
-      tier: declared
-      url: /providers/microsoft-xbox/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.3
       apps:
       - Discord
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 65.5
       mcp:
         source: https://github.com/reddit/devvit-mcp
         status: verified
@@ -2047,13 +2026,13 @@ stack:
       - Reddit
       tier: declared
       url: /providers/reddit/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Discord
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -2070,12 +2049,12 @@ stack:
       tier: declared
       url: /providers/paypal/
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 42.1
       apps:
       - Discord
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 62.0
       mcp:
         status: none
       name: Spotify
@@ -2091,12 +2070,12 @@ stack:
       tier: declared
       url: /providers/spotify/
     - agent_band: agent-ready
-      agent_readiness: 31.3
+      agent_readiness: 39.7
       apps:
       - Discord
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.7
+      kin_score: 61.3
       mcp:
         source: https://github.com/eBay/npm-public-api-mcp
         status: verified
@@ -2112,13 +2091,56 @@ stack:
       - Product
       tier: declared
       url: /providers/ebay/
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 40.8
       apps:
       - Discord
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 61.2
+      mcp:
+        source: https://github.com/Roblox/studio-rust-mcp-server
+        status: verified
+      name: Roblox
+      slug: roblox
+      sources:
+      - https://github.com/discord/discord-api-docs/blob/main/developers/resources/user.mdx
+      status: profiled
+      tags:
+      - Assets
+      - Datastores
+      - Game Development
+      - Games
+      tier: declared
+      url: /providers/roblox/
+    - agent_band: agent-aware
+      agent_readiness: 8.4
+      apps:
+      - Discord
+      band: strong
+      in_catalog: true
+      kin_score: 57.6
+      mcp:
+        status: none
+      name: Xbox
+      slug: microsoft-xbox
+      sources:
+      - https://github.com/discord/discord-api-docs/blob/main/developers/resources/user.mdx
+      status: profiled
+      tags:
+      - Gaming
+      - Microsoft
+      - PlayFab
+      - Xbox
+      tier: declared
+      url: /providers/microsoft-xbox/
+    - agent_band: agent-ready
+      agent_readiness: 40.8
+      apps:
+      - Discord
+      band: strong
+      in_catalog: true
+      kin_score: 55.7
       mcp:
         status: none
       name: Twitch
@@ -2133,13 +2155,13 @@ stack:
       - Streaming
       tier: declared
       url: /providers/twitch/
-    - agent_band: agent-aware
-      agent_readiness: 25.7
+    - agent_band: agent-ready
+      agent_readiness: 38.8
       apps:
       - Discord
       band: developing
       in_catalog: true
-      kin_score: 46.3
+      kin_score: 51.8
       mcp:
         status: none
       name: Bluesky
@@ -2155,12 +2177,12 @@ stack:
       tier: declared
       url: /providers/bluesky/
     - agent_band: agent-aware
-      agent_readiness: 22.0
+      agent_readiness: 22.5
       apps:
       - Discord
       band: developing
       in_catalog: true
-      kin_score: 44.9
+      kin_score: 50.9
       mcp:
         status: none
       name: Epic Games
@@ -2175,13 +2197,13 @@ stack:
       - EOS
       tier: declared
       url: /providers/epic-games/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Discord
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -2196,13 +2218,13 @@ stack:
       - Fortune 500
       tier: declared
       url: /providers/facebook/
-    - agent_band: agent-aware
-      agent_readiness: 19.2
+    - agent_band: agent-ready
+      agent_readiness: 37.0
       apps:
       - Discord
       band: developing
       in_catalog: true
-      kin_score: 40.5
+      kin_score: 45.5
       mcp:
         status: none
       name: TikTok
@@ -2221,9 +2243,9 @@ stack:
       agent_readiness: 22.1
       apps:
       - Discord
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.5
+      kin_score: 40.3
       mcp:
         status: none
       name: Steam
@@ -2238,35 +2260,13 @@ stack:
       - Valve
       tier: declared
       url: /providers/steam/
-    - agent_band: human-only
-      agent_readiness: 3.1
-      apps:
-      - Discord
-      band: thin
-      in_catalog: true
-      kin_score: 31.3
-      mcp:
-        source: https://github.com/Roblox/studio-rust-mcp-server
-        status: verified
-      name: Roblox
-      slug: roblox
-      sources:
-      - https://github.com/discord/discord-api-docs/blob/main/developers/resources/user.mdx
-      status: profiled
-      tags:
-      - Assets
-      - Datastores
-      - Game Development
-      - Games
-      tier: declared
-      url: /providers/roblox/
     - agent_band: agent-aware
       agent_readiness: 22.0
       apps:
       - Discord
       band: emerging
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 26.0
       mcp:
         status: none
       name: Mastodon
@@ -2287,7 +2287,7 @@ stack:
       - Discord
       band: emerging
       in_catalog: true
-      kin_score: 22.9
+      kin_score: 23.0
       mcp:
         status: none
       name: Amazon Music
@@ -2308,7 +2308,7 @@ stack:
       - Discord
       band: emerging
       in_catalog: true
-      kin_score: 21.9
+      kin_score: 19.4
       mcp:
         status: none
       name: PlayStation Network
@@ -2323,13 +2323,13 @@ stack:
       - Gaming
       tier: declared
       url: /providers/playstation/
-    - agent_band: agent-aware
-      agent_readiness: 14.8
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Discord
       band: minimal
       in_catalog: true
-      kin_score: 7.6
+      kin_score: 7.8
       mcp:
         status: none
       name: Crunchyroll
@@ -2371,14 +2371,14 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Mattermost
       - Rocket.Chat
       - Zulip
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp: &id007
         status: none
       name: Google SSO
@@ -2396,13 +2396,13 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Mattermost
       - Zulip
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp: &id003
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -2420,13 +2420,13 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Rocket.Chat
       - Zulip
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id001
       name: GitHub
       slug: github
@@ -2438,13 +2438,13 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Mattermost
       - Zulip
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Office 365 / Entra ID SSO
@@ -2461,12 +2461,12 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Zulip
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -2490,13 +2490,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Mattermost
       - Slack
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -2514,12 +2514,12 @@ stack:
       tier: declared
       url: /providers/zoom/
     - agent_band: agent-aware
-      agent_readiness: 24.4
+      agent_readiness: 26.2
       apps:
       - Rocket.Chat
       band: thin
       in_catalog: true
-      kin_score: 34.3
+      kin_score: 35.8
       mcp:
         status: none
       name: LiveKit
@@ -2540,7 +2540,7 @@ stack:
       - Element / Matrix (Synapse)
       band: thin
       in_catalog: true
-      kin_score: 33.2
+      kin_score: 33.4
       mcp:
         status: none
       name: Jitsi
@@ -2561,7 +2561,7 @@ stack:
       - Mattermost
       band: thin
       in_catalog: true
-      kin_score: 31.7
+      kin_score: 31.8
       mcp:
         status: none
       name: Pexip
@@ -2585,13 +2585,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - Mattermost
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -2609,12 +2609,12 @@ stack:
       tier: declared
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 55.3
+      agent_readiness: 58.8
       apps:
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -2631,12 +2631,12 @@ stack:
       tier: declared
       url: /providers/asana/
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 65.0
       apps:
       - Slack
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 78.8
       mcp:
         source: https://developers.notion.com/docs/mcp
         status: verified
@@ -2661,34 +2661,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 55.6
       apps:
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
-      mcp:
-        source: https://github.com/google/mcp
-        status: verified
-      name: Google Drive
-      slug: google-drive
-      sources:
-      - https://slack.com/integrations
-      status: profiled
-      tags:
-      - Cloud Storage
-      - Collaboration
-      - Document Management
-      - Drives
-      tier: declared
-      url: /providers/google-drive/
-    - agent_band: agent-ready
-      agent_readiness: 56.6
-      apps:
-      - Slack
-      band: strong
-      in_catalog: true
-      kin_score: 63.0
+      kin_score: 78.7
       mcp:
         source: https://developer.box.com/guides/box-mcp/
         status: verified
@@ -2705,12 +2683,34 @@ stack:
       tier: declared
       url: /providers/box/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 45.5
       apps:
       - Slack
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 76.0
+      mcp:
+        source: https://github.com/google/mcp
+        status: verified
+      name: Google Drive
+      slug: google-drive
+      sources:
+      - https://slack.com/integrations
+      status: profiled
+      tags:
+      - Cloud Storage
+      - Collaboration
+      - Document Management
+      - Drives
+      tier: declared
+      url: /providers/google-drive/
+    - agent_band: agent-ready
+      agent_readiness: 67.7
+      apps:
+      - Slack
+      band: exemplar
+      in_catalog: true
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -2735,12 +2735,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -2755,13 +2755,13 @@ stack:
       - Sell
       tier: declared
       url: /providers/zendesk/
-    - agent_band: agent-native
-      agent_readiness: 50.0
+    - agent_band: agent-ready
+      agent_readiness: 53.1
       apps:
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 75.0
       mcp:
         status: none
       name: Salesforce Service Cloud
@@ -2782,7 +2782,7 @@ stack:
       - Slack
       band: thin
       in_catalog: true
-      kin_score: 29.7
+      kin_score: 30.4
       mcp:
         status: none
       name: Freshdesk
@@ -2805,35 +2805,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Slack
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp: &id011
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Claude
-      slug: anthropic
-      sources:
-      - https://slack.com/integrations
-      status: profiled
-      tags: &id012
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: declared
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp: &id009
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -2849,13 +2827,35 @@ stack:
       - OpenAI
       tier: declared
       url: /providers/openai/
-    - agent_band: agent-aware
-      agent_readiness: 27.1
+    - agent_band: agent-ready
+      agent_readiness: 52.5
       apps:
       - Slack
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 35.4
+      kin_score: 86.3
+      mcp: &id011
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Claude
+      slug: anthropic
+      sources:
+      - https://slack.com/integrations
+      status: profiled
+      tags: &id012
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: declared
+      url: /providers/anthropic/
+    - agent_band: agent-ready
+      agent_readiness: 68.5
+      apps:
+      - Slack
+      band: exemplar
+      in_catalog: true
+      kin_score: 67.4
       mcp:
         source: https://github.com/writer/writer-mcp
         status: verified
@@ -2880,13 +2880,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Mattermost
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id001
       name: GitHub
       slug: github
@@ -2898,12 +2898,12 @@ stack:
       tier: declared
       url: /providers/github/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp: *id003
       name: GitLab
       slug: gitlab
@@ -2922,12 +2922,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2944,12 +2944,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2974,12 +2974,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Rocket.Chat
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2996,12 +2996,12 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Mattermost
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -3025,12 +3025,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 41.1
+      agent_readiness: 40.4
       apps:
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 75.1
+      kin_score: 77.3
       mcp:
         status: none
       name: AWS Chatbot
@@ -3046,12 +3046,12 @@ stack:
       tier: declared
       url: /providers/amazon-q/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 53.6
       apps:
       - Mattermost
       band: strong
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 66.1
       mcp:
         status: none
       name: Splunk
@@ -3080,7 +3080,7 @@ stack:
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 67.1
       mcp:
         source: https://developers.miro.com/docs/miro-mcp
         status: verified
@@ -3105,12 +3105,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 62.5
       apps:
       - Slack
       band: developing
       in_catalog: true
-      kin_score: 52.1
+      kin_score: 53.7
       mcp:
         source: https://github.com/PagerDuty/pagerduty-mcp-server
         status: verified
@@ -3135,12 +3135,12 @@ stack:
       via_parent: Company & Contact Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 63.0
+      agent_readiness: 64.1
       apps:
       - Slack
       band: exemplar
       in_catalog: true
-      kin_score: 86.8
+      kin_score: 85.3
       mcp:
         source: https://github.com/Zoominfo/zoominfo-mcp-plugin
         status: verified
@@ -3165,12 +3165,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 44.4
       apps:
       - Mattermost
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
+      kin_score: 70.2
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3195,12 +3195,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 6.2
+      agent_readiness: 8.0
       apps:
       - Signal
       band: thin
       in_catalog: true
-      kin_score: 33.2
+      kin_score: 33.5
       mcp:
         status: none
       name: MobileCoin
@@ -3224,12 +3224,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Rocket.Chat
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -3259,7 +3259,7 @@ stack:
       - Slack
       band: developing
       in_catalog: true
-      kin_score: 45.6
+      kin_score: 43.9
       mcp:
         source: https://mcp.highspot.com/mcp
         status: verified
@@ -3284,12 +3284,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Slack
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -3314,7 +3314,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Discord
       - Element / Matrix (Synapse)
@@ -3323,7 +3323,7 @@ stack:
       - Zulip
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -3342,12 +3342,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Rocket.Chat
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -3364,12 +3364,12 @@ stack:
       tier: observed
       url: /providers/bugsnag/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Rocket.Chat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id005
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -3394,13 +3394,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Signal
       - Zulip
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id005
       name: Firebase Cloud Messaging
       slug: google-firebase
@@ -3412,13 +3412,13 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Rocket.Chat
       - Zulip
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple (APNs, Sign in with Apple)
@@ -3442,14 +3442,14 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Rocket.Chat
       - Zulip
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3467,12 +3467,12 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Rocket.Chat
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -3489,12 +3489,12 @@ stack:
       tier: observed
       url: /providers/gcp-cloud-storage/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Mattermost
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3519,13 +3519,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Element / Matrix (Synapse)
       - Mattermost
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -3550,7 +3550,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Signal
       - Zulip
@@ -3581,35 +3581,13 @@ stack:
       url: /capabilities/product-usage-analytics/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 42.9
-      apps:
-      - Discord
-      band: exemplar
-      in_catalog: true
-      kin_score: 79.7
-      mcp:
-        source: https://developers.google.com/analytics/devguides/MCP
-        status: verified
-      name: Google Analytics
-      slug: google-analytics
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.discord/latest/
-      status: profiled
-      tags:
-      - Analytics
-      - Data
-      - Google
-      - Metrics
-      tier: observed
-      url: /providers/google-analytics/
-    - agent_band: agent-ready
-      agent_readiness: 56.2
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - Element / Matrix (Synapse)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -3625,6 +3603,28 @@ stack:
       - Open Source
       tier: observed
       url: /providers/posthog/
+    - agent_band: agent-ready
+      agent_readiness: 41.6
+      apps:
+      - Discord
+      band: exemplar
+      in_catalog: true
+      kin_score: 77.1
+      mcp:
+        source: https://developers.google.com/analytics/devguides/MCP
+        status: verified
+      name: Google Analytics
+      slug: google-analytics
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.discord/latest/
+      status: profiled
+      tags:
+      - Analytics
+      - Data
+      - Google
+      - Metrics
+      tier: observed
+      url: /providers/google-analytics/
   - capability:
       attribution: API Evangelist extension
       id: AE-120.20.10
@@ -3634,12 +3634,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Signal
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -3664,12 +3664,12 @@ stack:
       via_parent: Consumer Payment Options
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 40.0
       apps:
       - Signal
       band: strong
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 66.2
       mcp:
         status: none
       name: Google Pay
@@ -3693,12 +3693,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 32.9
       apps:
       - Mattermost
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 70.9
       mcp:
         status: none
       name: Microsoft Intune
@@ -3721,13 +3721,13 @@ stack:
       url: /capabilities/feature-flag-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.9
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - Mattermost
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 44.4
       mcp:
         status: none
       name: Split (Harness FME)
@@ -3751,12 +3751,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - Signal
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp:
         status: none
       name: Google Play Billing
@@ -3780,12 +3780,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Discord
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -3810,12 +3810,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Signal
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp: *id007
       name: Google ID / Credential Manager
       slug: google-identity-platform
@@ -3834,12 +3834,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Mattermost
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3866,13 +3866,13 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Mattermost
       - Zulip
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp: *id009
       name: OpenAI
       slug: openai
@@ -3884,12 +3884,12 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - Mattermost
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp: *id011
       name: Anthropic
       slug: anthropic
@@ -3899,13 +3899,56 @@ stack:
       tags: *id012
       tier: observed
       url: /providers/anthropic/
-    - agent_band: agent-native
-      agent_readiness: 42.8
+    - agent_band: agent-ready
+      agent_readiness: 43.2
       apps:
       - Mattermost
       band: exemplar
       in_catalog: true
-      kin_score: 71.1
+      kin_score: 74.3
+      mcp:
+        status: none
+      name: Google Gemini
+      slug: google-gemini
+      sources:
+      - https://github.com/mattermost/mattermost-plugin-agents/blob/master/llm/service_types.go
+      status: profiled
+      tags:
+      - AI Agents
+      - Artificial Intelligence
+      - Code Generation
+      - Embeddings
+      tier: observed
+      url: /providers/google-gemini/
+    - agent_band: agent-ready
+      agent_readiness: 43.6
+      apps:
+      - Mattermost
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.2
+      mcp:
+        source: https://github.com/googleapis/gcloud-mcp
+        status: verified
+      name: Google Vertex AI
+      slug: google-vertex-ai
+      sources:
+      - https://github.com/mattermost/mattermost-plugin-agents/blob/master/llm/service_types.go
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Generative AI
+      - Google Cloud
+      - Machine Learning
+      tier: observed
+      url: /providers/google-vertex-ai/
+    - agent_band: agent-native
+      agent_readiness: 42.9
+      apps:
+      - Mattermost
+      band: exemplar
+      in_catalog: true
+      kin_score: 71.4
       mcp:
         status: none
       name: Scale AI
@@ -3920,35 +3963,13 @@ stack:
       - RLHF
       tier: observed
       url: /providers/scale-ai/
-    - agent_band: agent-ready
-      agent_readiness: 29.9
+    - agent_band: agent-native
+      agent_readiness: 40.3
       apps:
       - Mattermost
       band: exemplar
       in_catalog: true
-      kin_score: 68.3
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Azure OpenAI
-      slug: microsoft-azure-openai
-      sources:
-      - https://github.com/mattermost/mattermost-plugin-agents/blob/master/llm/service_types.go
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Embeddings
-      - GPT
-      - Generative AI
-      tier: observed
-      url: /providers/microsoft-azure-openai/
-    - agent_band: agent-native
-      agent_readiness: 48.3
-      apps:
-      - Mattermost
-      band: strong
-      in_catalog: true
-      kin_score: 64.3
+      kin_score: 67.0
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3965,55 +3986,34 @@ stack:
       tier: observed
       url: /providers/amazon-bedrock/
     - agent_band: agent-ready
-      agent_readiness: 42.2
+      agent_readiness: 30.7
       apps:
       - Mattermost
       band: strong
       in_catalog: true
-      kin_score: 63.2
+      kin_score: 63.5
       mcp:
-        source: https://github.com/googleapis/gcloud-mcp
+        source: https://github.com/microsoft/mcp
         status: verified
-      name: Google Vertex AI
-      slug: google-vertex-ai
+      name: Azure OpenAI
+      slug: microsoft-azure-openai
       sources:
       - https://github.com/mattermost/mattermost-plugin-agents/blob/master/llm/service_types.go
       status: profiled
       tags:
       - Artificial Intelligence
+      - Embeddings
+      - GPT
       - Generative AI
-      - Google Cloud
-      - Machine Learning
       tier: observed
-      url: /providers/google-vertex-ai/
+      url: /providers/microsoft-azure-openai/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 46.3
       apps:
       - Mattermost
       band: strong
       in_catalog: true
-      kin_score: 61.7
-      mcp:
-        status: none
-      name: Google Gemini
-      slug: google-gemini
-      sources:
-      - https://github.com/mattermost/mattermost-plugin-agents/blob/master/llm/service_types.go
-      status: profiled
-      tags:
-      - AI Agents
-      - Artificial Intelligence
-      - Code Generation
-      - Embeddings
-      tier: observed
-      url: /providers/google-gemini/
-    - agent_band: agent-aware
-      agent_readiness: 28.2
-      apps:
-      - Mattermost
-      band: developing
-      in_catalog: true
-      kin_score: 47.3
+      kin_score: 60.2
       mcp:
         status: none
       name: Mistral AI
@@ -4029,12 +4029,12 @@ stack:
       tier: observed
       url: /providers/mistral/
     - agent_band: agent-ready
-      agent_readiness: 40.6
+      agent_readiness: 43.6
       apps:
       - Mattermost
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 37.0
       mcp:
         status: none
       name: Cohere
@@ -4061,7 +4061,7 @@ summary:
     unchecked: 0
     verified: 41
   mcp_verified: 41
-  mean_kin_score: 59.1
+  mean_kin_score: 63.4
   observed: 36
   queued: 0
   reference_apps: 7

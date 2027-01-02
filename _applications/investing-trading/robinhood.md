@@ -95,10 +95,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.3
+    agent_readiness: 18.7
     band: thin
     in_catalog: true
-    kin_score: 30.9
+    kin_score: 31.0
     mcp: &id001
       status: none
     slug: adjust
@@ -128,7 +128,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 31.0
     mcp: &id003
       status: none
     slug: branch-io
@@ -152,10 +152,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id007
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -183,10 +183,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id015
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -214,10 +214,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.9
+    agent_readiness: 49.7
     band: strong
     in_catalog: true
-    kin_score: 65.9
+    kin_score: 65.7
     mcp: &id019
       status: none
     slug: singular
@@ -244,10 +244,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.1
+    agent_readiness: 40.8
     band: exemplar
     in_catalog: true
-    kin_score: 73.4
+    kin_score: 71.9
     mcp: &id005
       source: https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
       status: verified
@@ -275,10 +275,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id009
       status: none
     slug: google-identity-platform
@@ -305,10 +305,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.6
-    band: developing
+    agent_readiness: 54.3
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 65.1
     mcp: &id011
       status: none
     slug: persona
@@ -317,6 +317,7 @@ integrations:
     - Fraud Prevention
     - Identity Verification
     - KYC
+    - Verification
     url: /providers/persona/
   layer: common
   name: Persona
@@ -334,10 +335,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 51.1
+    agent_readiness: 53.1
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 82.2
     mcp: &id013
       source: https://plaid.com/docs/resources/mcp/
       status: verified
@@ -365,10 +366,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id017
       status: none
     slug: apple
@@ -393,10 +394,10 @@ noindex: false
 permalink: /applications/investing-trading/robinhood/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 23.3
+  agent_readiness: 18.7
   band: thin
   in_catalog: true
-  kin_score: 30.9
+  kin_score: 31.0
   mcp: *id001
   name: Adjust
   slug: adjust
@@ -407,7 +408,7 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 31.0
   mcp: *id003
   name: Branch
   slug: branch-io
@@ -415,10 +416,10 @@ providers:
   tags: *id004
   url: /providers/branch-io/
 - agent_band: agent-ready
-  agent_readiness: 42.1
+  agent_readiness: 40.8
   band: exemplar
   in_catalog: true
-  kin_score: 73.4
+  kin_score: 71.9
   mcp: *id005
   name: Google Ads
   slug: google-ads
@@ -426,10 +427,10 @@ providers:
   tags: *id006
   url: /providers/google-ads/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id007
   name: Google Firebase Analytics / Crashlytics
   slug: google-firebase
@@ -437,10 +438,10 @@ providers:
   tags: *id008
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id009
   name: Google sign-in
   slug: google-identity-platform
@@ -448,10 +449,10 @@ providers:
   tags: *id010
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 33.6
-  band: developing
+  agent_readiness: 54.3
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 65.1
   mcp: *id011
   name: Persona
   slug: persona
@@ -459,10 +460,10 @@ providers:
   tags: *id012
   url: /providers/persona/
 - agent_band: agent-native
-  agent_readiness: 51.1
+  agent_readiness: 53.1
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 82.2
   mcp: *id013
   name: Plaid
   slug: plaid
@@ -470,10 +471,10 @@ providers:
   tags: *id014
   url: /providers/plaid/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id015
   name: Sentry
   slug: sentry-system
@@ -481,10 +482,10 @@ providers:
   tags: *id016
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id017
   name: Sign in with Apple
   slug: apple
@@ -492,10 +493,10 @@ providers:
   tags: *id018
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 48.9
+  agent_readiness: 49.7
   band: strong
   in_catalog: true
-  kin_score: 65.9
+  kin_score: 65.7
   mcp: *id019
   name: Singular
   slug: singular

@@ -43,7 +43,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.1
+    kin_score: 4.3
     mcp: &id001
       status: none
     slug: espn
@@ -69,11 +69,11 @@ integrations:
     via_parent: Sports, Betting & Fantasy
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 5.6
+    agent_band: human-only
+    agent_readiness: 3.7
     band: minimal
     in_catalog: true
-    kin_score: 5.4
+    kin_score: 4.2
     mcp: &id003
       status: unknown
     slug: sportsnet
@@ -101,18 +101,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.1
+  kin_score: 4.3
   mcp: *id001
   name: ESPN site API scoreboards (site.api.espn.com)
   slug: espn
   status: profiled
   tags: *id002
   url: /providers/espn/
-- agent_band: agent-aware
-  agent_readiness: 5.6
+- agent_band: human-only
+  agent_readiness: 3.7
   band: minimal
   in_catalog: true
-  kin_score: 5.4
+  kin_score: 4.2
   mcp: *id003
   name: Sportsnet stats ticker (mobile-statsv2.sportsnet.ca)
   slug: sportsnet

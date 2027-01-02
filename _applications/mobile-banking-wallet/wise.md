@@ -83,11 +83,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id004
       status: none
     slug: facebook
@@ -114,10 +114,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id006
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -160,10 +160,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.7
-    band: strong
+    agent_readiness: 46.9
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 67.1
     mcp: &id012
       source: https://docs.mixpanel.com/docs/features/mcp
       status: verified
@@ -191,10 +191,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.9
+    agent_readiness: 49.7
     band: strong
     in_catalog: true
-    kin_score: 65.9
+    kin_score: 65.7
     mcp: &id022
       status: none
     slug: singular
@@ -224,7 +224,7 @@ integrations:
     agent_readiness: 29.7
     band: thin
     in_catalog: true
-    kin_score: 27.8
+    kin_score: 28.0
     mcp: &id002
       source: https://mcp.hellobonsai.com/mcp
       status: verified
@@ -255,7 +255,7 @@ integrations:
     agent_readiness: 25.1
     band: developing
     in_catalog: true
-    kin_score: 39.7
+    kin_score: 41.2
     mcp: &id008
       status: none
     slug: freeagent
@@ -282,10 +282,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
+    agent_readiness: 43.9
     band: exemplar
     in_catalog: true
-    kin_score: 73.1
+    kin_score: 75.4
     mcp: &id010
       status: none
     slug: microsoft-dynamics-365-business-central
@@ -315,7 +315,7 @@ integrations:
     agent_readiness: 17.5
     band: thin
     in_catalog: true
-    kin_score: 27.6
+    kin_score: 29.6
     mcp: &id014
       status: none
     slug: odoo
@@ -345,7 +345,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 11.8
     mcp: &id016
       status: none
     slug: netsuite
@@ -372,10 +372,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id018
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -403,10 +403,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.6
+    agent_readiness: 33.4
     band: developing
     in_catalog: true
-    kin_score: 41.7
+    kin_score: 50.3
     mcp: &id020
       status: none
     slug: sage
@@ -436,7 +436,7 @@ integrations:
     agent_readiness: 15.8
     band: thin
     in_catalog: true
-    kin_score: 26.9
+    kin_score: 28.6
     mcp: &id024
       status: none
     slug: wave-financial
@@ -463,10 +463,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.0
+    agent_readiness: 67.5
     band: exemplar
     in_catalog: true
-    kin_score: 87.1
+    kin_score: 88.1
     mcp: &id026
       source: https://github.com/XeroAPI/xero-mcp-server
       status: verified
@@ -493,11 +493,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 18.6
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 43.3
+    band: strong
     in_catalog: true
-    kin_score: 47.5
+    kin_score: 61.2
     mcp: &id028
       source: https://www.zoho.com/mcp/
       status: documented
@@ -526,18 +526,18 @@ providers:
   agent_readiness: 29.7
   band: thin
   in_catalog: true
-  kin_score: 27.8
+  kin_score: 28.0
   mcp: *id002
   name: Bonsai
   slug: bonsai
   status: profiled
   tags: *id003
   url: /providers/bonsai/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id004
   name: Facebook Login
   slug: facebook
@@ -545,10 +545,10 @@ providers:
   tags: *id005
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id006
   name: Firebase Crashlytics
   slug: google-firebase
@@ -559,7 +559,7 @@ providers:
   agent_readiness: 25.1
   band: developing
   in_catalog: true
-  kin_score: 39.7
+  kin_score: 41.2
   mcp: *id008
   name: FreeAgent
   slug: freeagent
@@ -567,10 +567,10 @@ providers:
   tags: *id009
   url: /providers/freeagent/
 - agent_band: agent-ready
-  agent_readiness: 39.9
+  agent_readiness: 43.9
   band: exemplar
   in_catalog: true
-  kin_score: 73.1
+  kin_score: 75.4
   mcp: *id010
   name: Microsoft Dynamics 365 Business Central
   slug: microsoft-dynamics-365-business-central
@@ -578,10 +578,10 @@ providers:
   tags: *id011
   url: /providers/microsoft-dynamics-365-business-central/
 - agent_band: agent-ready
-  agent_readiness: 47.7
-  band: strong
+  agent_readiness: 46.9
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 67.1
   mcp: *id012
   name: Mixpanel
   slug: mixpanel
@@ -592,7 +592,7 @@ providers:
   agent_readiness: 17.5
   band: thin
   in_catalog: true
-  kin_score: 27.6
+  kin_score: 29.6
   mcp: *id014
   name: Odoo
   slug: odoo
@@ -603,7 +603,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 11.8
   mcp: *id016
   name: Oracle NetSuite
   slug: netsuite
@@ -611,10 +611,10 @@ providers:
   tags: *id017
   url: /providers/netsuite/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id018
   name: QuickBooks
   slug: quickbooks
@@ -622,10 +622,10 @@ providers:
   tags: *id019
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 30.6
+  agent_readiness: 33.4
   band: developing
   in_catalog: true
-  kin_score: 41.7
+  kin_score: 50.3
   mcp: *id020
   name: Sage Business Cloud Accounting
   slug: sage
@@ -633,10 +633,10 @@ providers:
   tags: *id021
   url: /providers/sage/
 - agent_band: agent-ready
-  agent_readiness: 48.9
+  agent_readiness: 49.7
   band: strong
   in_catalog: true
-  kin_score: 65.9
+  kin_score: 65.7
   mcp: *id022
   name: Singular
   slug: singular
@@ -647,7 +647,7 @@ providers:
   agent_readiness: 15.8
   band: thin
   in_catalog: true
-  kin_score: 26.9
+  kin_score: 28.6
   mcp: *id024
   name: Wave
   slug: wave-financial
@@ -655,21 +655,21 @@ providers:
   tags: *id025
   url: /providers/wave-financial/
 - agent_band: agent-native
-  agent_readiness: 60.0
+  agent_readiness: 67.5
   band: exemplar
   in_catalog: true
-  kin_score: 87.1
+  kin_score: 88.1
   mcp: *id026
   name: Xero
   slug: xero
   status: profiled
   tags: *id027
   url: /providers/xero/
-- agent_band: agent-aware
-  agent_readiness: 18.6
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 43.3
+  band: strong
   in_catalog: true
-  kin_score: 47.5
+  kin_score: 61.2
   mcp: *id028
   name: Zoho Books
   slug: zoho-books

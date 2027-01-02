@@ -1366,13 +1366,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 46.9
       apps:
       - Fleetbase
       - Rose Rocket
       band: thin
       in_catalog: true
-      kin_score: 36.9
+      kin_score: 38.5
       mcp:
         source: https://mcp.geotab.com/mygeotab
         status: verified
@@ -1389,34 +1389,13 @@ stack:
       - Vehicle Tracking
       tier: observed
       url: /providers/geotab/
-    - agent_band: agent-aware
-      agent_readiness: 23.0
+    - agent_band: agent-ready
+      agent_readiness: 45.0
       apps:
       - Fleetbase
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 43.5
-      mcp:
-        status: unchecked
-      name: flespi
-      slug: flespi
-      sources:
-      - https://github.com/fleetbase/fleetops/tree/main/server/src/Support/Telematics/Providers
-      status: profiled
-      tags:
-      - Data Ingestion
-      - IoT
-      - Real-Time Analytics
-      - Telematics
-      tier: observed
-      url: /providers/flespi/
-    - agent_band: agent-aware
-      agent_readiness: 19.9
-      apps:
-      - Fleetbase
-      band: thin
-      in_catalog: true
-      kin_score: 32.0
+      kin_score: 56.7
       mcp:
         source: https://mcp.samsara.com/mcp
         status: documented
@@ -1433,12 +1412,33 @@ stack:
       tier: observed
       url: /providers/samsara/
     - agent_band: agent-aware
-      agent_readiness: 21.4
+      agent_readiness: 26.4
+      apps:
+      - Fleetbase
+      band: developing
+      in_catalog: true
+      kin_score: 47.5
+      mcp:
+        status: unchecked
+      name: flespi
+      slug: flespi
+      sources:
+      - https://github.com/fleetbase/fleetops/tree/main/server/src/Support/Telematics/Providers
+      status: profiled
+      tags:
+      - Data Ingestion
+      - IoT
+      - Real-Time Analytics
+      - Telematics
+      tier: observed
+      url: /providers/flespi/
+    - agent_band: agent-aware
+      agent_readiness: 18.3
       apps:
       - Fleetbase
       band: minimal
       in_catalog: true
-      kin_score: 8.3
+      kin_score: 9.2
       mcp:
         status: unchecked
       name: Safee
@@ -1459,7 +1459,7 @@ stack:
       - Fleetbase
       band: minimal
       in_catalog: true
-      kin_score: 4.5
+      kin_score: 4.8
       mcp:
         status: unchecked
       name: Afaqy
@@ -1475,12 +1475,12 @@ stack:
       tier: observed
       url: /providers/afaqy/
     - agent_band: agent-ready
-      agent_readiness: 47.0
+      agent_readiness: 43.4
       apps:
       - Rose Rocket
       band: developing
       in_catalog: true
-      kin_score: 52.5
+      kin_score: 54.1
       mcp:
         status: unchecked
       name: Terminal (withterminal.com)
@@ -1501,7 +1501,7 @@ stack:
       - Revenova TMS
       band: emerging
       in_catalog: true
-      kin_score: 17.2
+      kin_score: 18.4
       mcp:
         status: unchecked
       name: Drumkit
@@ -1517,12 +1517,12 @@ stack:
       tier: declared
       url: /providers/drumkit/
     - agent_band: agent-aware
-      agent_readiness: 21.4
+      agent_readiness: 19.4
       apps:
       - 3G TMS
       band: emerging
       in_catalog: true
-      kin_score: 15.7
+      kin_score: 16.7
       mcp:
         status: unchecked
       name: IntelliShift
@@ -1546,13 +1546,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.9
+      agent_readiness: 26.6
       apps:
       - Descartes Aljex
       - Rose Rocket
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 46.3
       mcp:
         source: https://developer.dat.com/mcp
         status: verified
@@ -1570,12 +1570,12 @@ stack:
       tier: declared
       url: /providers/dat-freight/
     - agent_band: agent-aware
-      agent_readiness: 23.1
+      agent_readiness: 26.5
       apps:
       - Fleetbase
       band: developing
       in_catalog: true
-      kin_score: 44.0
+      kin_score: 51.1
       mcp:
         status: none
       name: Lalamove
@@ -1591,54 +1591,12 @@ stack:
       tier: observed
       url: /providers/lalamove/
     - agent_band: agent-ready
-      agent_readiness: 29.0
-      apps:
-      - Descartes Aljex
-      band: thin
-      in_catalog: true
-      kin_score: 31.9
-      mcp:
-        status: unchecked
-      name: Direct Freight
-      slug: direct-freight
-      sources:
-      - https://www.aljex.com/integrations/
-      status: profiled
-      tags:
-      - Carrier
-      - Freight Brokers
-      - Load Board
-      - Shippers
-      tier: declared
-      url: /providers/direct-freight/
-    - agent_band: human-only
-      agent_readiness: 3.0
-      apps:
-      - Descartes Aljex
-      band: emerging
-      in_catalog: true
-      kin_score: 23.5
-      mcp:
-        status: unchecked
-      name: 123Loadboard
-      slug: 123loadboard
-      sources:
-      - https://www.aljex.com/integrations/
-      status: profiled
-      tags:
-      - Freight
-      - Load Board
-      - Logistics
-      - Marketplace
-      tier: declared
-      url: /providers/123loadboard/
-    - agent_band: agent-aware
-      agent_readiness: 13.3
+      agent_readiness: 30.5
       apps:
       - Rose Rocket
-      band: emerging
+      band: strong
       in_catalog: true
-      kin_score: 17.7
+      kin_score: 54.8
       mcp:
         source: https://mcp.truckstop.com/mcp
         status: documented
@@ -1654,13 +1612,55 @@ stack:
       - Trucking
       tier: declared
       url: /providers/truckstop/
+    - agent_band: agent-ready
+      agent_readiness: 32.9
+      apps:
+      - Descartes Aljex
+      band: thin
+      in_catalog: true
+      kin_score: 34.9
+      mcp:
+        status: unchecked
+      name: Direct Freight
+      slug: direct-freight
+      sources:
+      - https://www.aljex.com/integrations/
+      status: profiled
+      tags:
+      - Carrier
+      - Freight Brokers
+      - Load Board
+      - Shippers
+      tier: declared
+      url: /providers/direct-freight/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Descartes Aljex
+      band: emerging
+      in_catalog: true
+      kin_score: 22.9
+      mcp:
+        status: unchecked
+      name: 123Loadboard
+      slug: 123loadboard
+      sources:
+      - https://www.aljex.com/integrations/
+      status: profiled
+      tags:
+      - Freight
+      - Load Board
+      - Logistics
+      - Marketplace
+      tier: declared
+      url: /providers/123loadboard/
     - agent_band: agent-aware
       agent_readiness: 18.3
       apps:
       - Descartes Aljex
       band: emerging
       in_catalog: true
-      kin_score: 12.9
+      kin_score: 12.0
       mcp:
         status: unchecked
       name: FleetWorks
@@ -1691,7 +1691,7 @@ stack:
       - Rose Rocket
       band: developing
       in_catalog: true
-      kin_score: 42.2
+      kin_score: 45.0
       mcp:
         status: unknown
       name: Descartes Systems Group
@@ -1709,12 +1709,12 @@ stack:
       tier: declared
       url: /providers/descartes/
     - agent_band: agent-ready
-      agent_readiness: 49.5
+      agent_readiness: 51.3
       apps:
       - Revenova TMS
       band: developing
       in_catalog: true
-      kin_score: 54.0
+      kin_score: 51.1
       mcp:
         status: unchecked
       name: OpenTrack
@@ -1730,12 +1730,12 @@ stack:
       tier: declared
       url: /providers/opentrack/
     - agent_band: agent-ready
-      agent_readiness: 46.7
+      agent_readiness: 38.0
       apps:
       - Rose Rocket
       band: emerging
       in_catalog: true
-      kin_score: 17.1
+      kin_score: 19.1
       mcp:
         status: unchecked
       name: Trucker Tools
@@ -1756,7 +1756,7 @@ stack:
       - Rose Rocket
       band: minimal
       in_catalog: true
-      kin_score: 6.5
+      kin_score: 6.8
       mcp:
         source: https://www.fourkites.ai/engineering-blog/mcp-gateway
         status: documented
@@ -1798,13 +1798,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Descartes Aljex
       - Rose Rocket
       band: emerging
       in_catalog: true
-      kin_score: 18.0
+      kin_score: 18.3
       mcp:
         status: unchecked
       name: EpayManager
@@ -1821,12 +1821,12 @@ stack:
       tier: declared
       url: /providers/epaymanager/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 24.7
       apps:
       - Descartes Aljex
       band: developing
       in_catalog: true
-      kin_score: 49.4
+      kin_score: 50.9
       mcp:
         status: unknown
       name: Denim
@@ -1842,12 +1842,12 @@ stack:
       tier: declared
       url: /providers/denim/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Rose Rocket
       band: emerging
       in_catalog: true
-      kin_score: 12.8
+      kin_score: 13.2
       mcp:
         status: unchecked
       name: TriumphPay
@@ -1863,12 +1863,12 @@ stack:
       tier: declared
       url: /providers/triumphpay/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Descartes Aljex
       band: emerging
       in_catalog: true
-      kin_score: 11.0
+      kin_score: 11.7
       mcp:
         status: unchecked
       name: HaulPay
@@ -1884,12 +1884,12 @@ stack:
       tier: declared
       url: /providers/haulpay/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Descartes Aljex
       band: minimal
       in_catalog: true
-      kin_score: 8.9
+      kin_score: 9.3
       mcp:
         status: unchecked
       name: Breakthrough Fuel
@@ -1913,13 +1913,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 17.8
+      agent_readiness: 16.0
       apps:
       - Revenova TMS
       - Rose Rocket
       band: minimal
       in_catalog: true
-      kin_score: 7.7
+      kin_score: 8.2
       mcp:
         status: unchecked
       name: SMC3
@@ -1936,12 +1936,12 @@ stack:
       tier: declared
       url: /providers/smc3/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Descartes Aljex
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 15.6
       mcp:
         status: unchecked
       name: Carrier1
@@ -1998,14 +1998,14 @@ stack:
       url: /capabilities/carrier-vetting-fraud-monitoring/
       via_parent: null
     providers:
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: agent-aware
+      agent_readiness: 10.6
       apps:
       - Descartes Aljex
       - Rose Rocket
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: emerging
+      in_catalog: true
+      kin_score: 19.6
       mcp:
         status: unchecked
       name: Highway
@@ -2013,10 +2013,14 @@ stack:
       sources:
       - https://www.aljex.com/integrations/
       - https://www.roserocket.com/integrations
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Carrier Identity
+      - Compliance
+      - Freight
+      - Transportation
       tier: declared
-      url: null
+      url: /providers/highway/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -2043,13 +2047,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Revenova TMS
       - Rose Rocket
       band: minimal
       in_catalog: true
-      kin_score: 6.7
+      kin_score: 2.6
       mcp:
         status: unchecked
       name: BorderConnect
@@ -2076,7 +2080,7 @@ stack:
       - Fleetbase
       band: emerging
       in_catalog: true
-      kin_score: 12.1
+      kin_score: 12.3
       mcp:
         status: unchecked
       name: VROOM (Vehicle Routing Open-source Optimization Machine)
@@ -2100,12 +2104,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - 3G TMS
       band: minimal
       in_catalog: true
-      kin_score: 6.0
+      kin_score: 6.2
       mcp:
         status: unchecked
       name: PITT OHIO
@@ -2131,7 +2135,7 @@ stack:
       - Rose Rocket
       band: thin
       in_catalog: true
-      kin_score: 34.2
+      kin_score: 35.8
       mcp:
         status: unchecked
       name: CartonCloud
@@ -2157,12 +2161,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 43.9
       apps:
       - Rose Rocket
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 75.4
       mcp:
         status: none
       name: Microsoft Dynamics 365 Business Central
@@ -2178,12 +2182,12 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365-business-central/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 37.9
       apps:
       - Descartes Aljex
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 68.1
       mcp:
         source: https://github.com/microsoft/Dataverse-MCP
         status: verified
@@ -2200,12 +2204,12 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Rose Rocket
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2227,7 +2231,7 @@ stack:
       - 3G TMS
       band: minimal
       in_catalog: true
-      kin_score: 10.6
+      kin_score: 9.7
       mcp:
         status: unchecked
       name: Cavallo
@@ -2251,12 +2255,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 40.3
       apps:
       - Fleetbase
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
+      kin_score: 84.3
       mcp:
         status: none
       name: SendGrid
@@ -2272,12 +2276,12 @@ stack:
       tier: observed
       url: /providers/sendgrid/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 43.4
       apps:
       - Fleetbase
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 70.9
       mcp:
         source: https://github.com/ActiveCampaign/postmark-mcp
         status: verified
@@ -2293,13 +2297,13 @@ stack:
       - Transactional Email
       tier: observed
       url: /providers/postmark/
-    - agent_band: agent-ready
-      agent_readiness: 49.8
+    - agent_band: agent-native
+      agent_readiness: 69.7
       apps:
       - Fleetbase
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 69.7
       mcp:
         source: https://resend.com/docs/mcp-server
         status: verified
@@ -2316,12 +2320,12 @@ stack:
       tier: observed
       url: /providers/resend/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - Fleetbase
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -2346,12 +2350,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.4
+      agent_readiness: 51.2
       apps:
       - Rose Rocket
       band: strong
       in_catalog: true
-      kin_score: 59.5
+      kin_score: 57.0
       mcp:
         status: none
       name: SPS Commerce
@@ -2367,12 +2371,12 @@ stack:
       tier: declared
       url: /providers/sps-commerce/
     - agent_band: agent-ready
-      agent_readiness: 44.0
+      agent_readiness: 47.5
       apps:
       - Rose Rocket
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 39.6
+      kin_score: 38.5
       mcp:
         status: unchecked
       name: Bitfreighter
@@ -2393,7 +2397,7 @@ stack:
       - Descartes Aljex
       band: emerging
       in_catalog: true
-      kin_score: 12.5
+      kin_score: 13.2
       mcp:
         status: unchecked
       name: Kleinschmidt
@@ -2423,7 +2427,7 @@ stack:
       - Rose Rocket
       band: minimal
       in_catalog: true
-      kin_score: 6.9
+      kin_score: 7.5
       mcp:
         status: unknown
       name: Corpay
@@ -2445,7 +2449,7 @@ stack:
       - Descartes Aljex
       band: minimal
       in_catalog: true
-      kin_score: 9.7
+      kin_score: 10.2
       mcp:
         status: none
       name: WEX
@@ -2470,7 +2474,7 @@ stack:
       - Fleetbase
       band: emerging
       in_catalog: true
-      kin_score: 24.4
+      kin_score: 26.2
       mcp:
         status: none
       name: Valhalla
@@ -2486,12 +2490,33 @@ stack:
       tier: observed
       url: /providers/valhalla/
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 39.5
       apps:
       - Rose Rocket
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 76.1
+      mcp:
+        status: none
+      name: Trimble
+      slug: trimble
+      sources:
+      - https://www.roserocket.com/integrations
+      status: profiled
+      tags:
+      - Construction
+      - GPS
+      - Geospatial
+      - Transportation
+      tier: declared
+      url: /providers/trimble/
+    - agent_band: agent-ready
+      agent_readiness: 33.3
+      apps:
+      - Rose Rocket
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.7
       mcp: &id001
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -2507,27 +2532,6 @@ stack:
       - Maps
       tier: declared
       url: /providers/google-maps/
-    - agent_band: agent-ready
-      agent_readiness: 35.3
-      apps:
-      - Rose Rocket
-      band: exemplar
-      in_catalog: true
-      kin_score: 66.6
-      mcp:
-        status: none
-      name: Trimble
-      slug: trimble
-      sources:
-      - https://www.roserocket.com/integrations
-      status: profiled
-      tags:
-      - Construction
-      - GPS
-      - Geospatial
-      - Transportation
-      tier: declared
-      url: /providers/trimble/
   - capability:
       attribution: Turbo EA
       id: BC-610.50
@@ -2537,12 +2541,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 44.9
+      agent_readiness: 49.0
       apps:
       - Rose Rocket
       band: exemplar
       in_catalog: true
-      kin_score: 82.3
+      kin_score: 81.9
       mcp:
         source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
         status: verified
@@ -2564,7 +2568,7 @@ stack:
       - Rose Rocket
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 60.8
       mcp:
         source: https://cloud.google.com/bigquery/docs/use-bigquery-mcp
         status: verified
@@ -2589,12 +2593,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Rose Rocket
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2611,12 +2615,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Revenova TMS
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2641,7 +2645,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Fleetbase
       band: exemplar
@@ -2663,12 +2667,12 @@ stack:
       tier: observed
       url: /providers/stripe/
     - agent_band: agent-native
-      agent_readiness: 41.8
+      agent_readiness: 41.3
       apps:
       - Rose Rocket
       band: strong
       in_catalog: true
-      kin_score: 65.7
+      kin_score: 63.3
       mcp:
         status: unknown
       name: Rainforest
@@ -2691,13 +2695,13 @@ stack:
       url: /capabilities/accounts-payable-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 29.7
+    - agent_band: agent-native
+      agent_readiness: 38.7
       apps:
       - Descartes Aljex
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 51.7
+      kin_score: 56.5
       mcp:
         source: https://developer.bill.com/docs/bill-mcp-server
         status: verified
@@ -2722,12 +2726,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Fleetbase
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp: *id001
       name: Google Maps Platform
       slug: google-maps
@@ -2746,12 +2750,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Rose Rocket
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2775,13 +2779,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Fleetbase
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -2805,12 +2809,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Rose Rocket
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -2834,13 +2838,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Fleetbase
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2887,19 +2891,19 @@ stack:
       url: /providers/1099-pro/
   layer: common
 summary:
-  coverage_pct: 91.9
+  coverage_pct: 93.5
   declared_only: 46
   distinct_providers: 62
-  in_catalog: 57
+  in_catalog: 58
   mcp:
     documented: 3
     none: 8
     unchecked: 30
     verified: 17
   mcp_verified: 17
-  mean_kin_score: 39.3
+  mean_kin_score: 41.7
   observed: 16
-  queued: 5
+  queued: 4
   reference_apps: 5
 title: 'Freight & Transportation Management: application blueprint'
 ---

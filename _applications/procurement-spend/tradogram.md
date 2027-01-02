@@ -109,7 +109,7 @@ integrations:
     agent_readiness: 26.7
     band: developing
     in_catalog: true
-    kin_score: 39.8
+    kin_score: 40.8
     mcp: &id001
       source: https://docs.business.amazon.com/
       status: documented
@@ -140,7 +140,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.7
     mcp: &id003
       status: unchecked
     slug: b-h-photo-video
@@ -164,10 +164,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.3
+    agent_readiness: 29.5
     band: developing
     in_catalog: true
-    kin_score: 50.1
+    kin_score: 51.2
     mcp: &id005
       status: none
     slug: best-buy
@@ -193,11 +193,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 29.7
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 38.7
+    band: strong
     in_catalog: true
-    kin_score: 51.7
+    kin_score: 56.5
     mcp: &id007
       source: https://developer.bill.com/docs/bill-mcp-server
       status: verified
@@ -225,10 +225,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.6
-    band: strong
+    agent_readiness: 36.3
+    band: developing
     in_catalog: true
-    kin_score: 55.3
+    kin_score: 52.1
     mcp: &id009
       status: none
     slug: blackbaud
@@ -258,7 +258,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 9.7
+    kin_score: 10.3
     mcp: &id011
       status: unknown
     slug: cdw
@@ -284,11 +284,11 @@ integrations:
     via_parent: Purchase Order Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.5
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 31.7
+    band: strong
     in_catalog: true
-    kin_score: 53.9
+    kin_score: 54.9
     mcp: &id013
       status: none
     slug: digi-key
@@ -341,10 +341,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id017
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -375,7 +375,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 7.3
+    kin_score: 7.7
     mcp: &id019
       status: unknown
     slug: ww-grainger
@@ -402,10 +402,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.4
+    kin_score: 13.8
     mcp: &id021
       status: unchecked
     slug: mcmaster-carr
@@ -432,10 +432,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id023
       status: none
     slug: microsoft-entra
@@ -462,10 +462,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.6
+    agent_readiness: 37.9
     band: exemplar
     in_catalog: true
-    kin_score: 67.7
+    kin_score: 68.1
     mcp: &id025
       source: https://github.com/microsoft/Dataverse-MCP
       status: verified
@@ -493,10 +493,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
+    agent_readiness: 43.9
     band: exemplar
     in_catalog: true
-    kin_score: 73.1
+    kin_score: 75.4
     mcp: &id027
       status: none
     slug: microsoft-dynamics-365-business-central
@@ -523,10 +523,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.8
+    kin_score: 70.2
     mcp: &id029
       source: https://github.com/microsoft/mcp
       status: verified
@@ -580,10 +580,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 15.1
+    agent_readiness: 28.4
     band: emerging
     in_catalog: true
-    kin_score: 22.5
+    kin_score: 22.6
     mcp: &id033
       status: none
     slug: myob
@@ -613,7 +613,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 11.8
     mcp: &id035
       status: none
     slug: netsuite
@@ -643,7 +643,7 @@ integrations:
     agent_readiness: 2.5
     band: thin
     in_catalog: true
-    kin_score: 29.5
+    kin_score: 29.6
     mcp: &id037
       status: none
     slug: newegg
@@ -673,7 +673,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.1
+    kin_score: 6.1
     mcp: &id039
       status: none
     slug: office-depot
@@ -703,7 +703,7 @@ integrations:
     agent_readiness: 24.3
     band: thin
     in_catalog: true
-    kin_score: 29.5
+    kin_score: 31.1
     mcp: &id041
       source: https://github.com/onelogin/onelogin-mcp
       status: verified
@@ -731,10 +731,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.8
-    band: exemplar
+    agent_readiness: 42.4
+    band: strong
     in_catalog: true
-    kin_score: 70.4
+    kin_score: 64.4
     mcp: &id043
       source: https://github.com/oracle/mcp
       status: verified
@@ -761,11 +761,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.3
+    agent_band: agent-ready
+    agent_readiness: 32.2
     band: exemplar
     in_catalog: true
-    kin_score: 76.0
+    kin_score: 77.1
     mcp: &id045
       source: https://github.com/microsoft/powerbi-modeling-mcp
       status: verified
@@ -793,10 +793,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id047
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -827,7 +827,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.2
+    kin_score: 8.8
     mcp: &id049
       status: unchecked
     slug: quill-com
@@ -854,10 +854,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.6
+    agent_readiness: 33.4
     band: developing
     in_catalog: true
-    kin_score: 41.7
+    kin_score: 50.3
     mcp: &id051
       status: none
     slug: sage
@@ -887,7 +887,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 26.5
+    kin_score: 27.6
     mcp: &id053
       status: none
     slug: sage-intacct
@@ -914,10 +914,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.7
+    agent_readiness: 52.0
     band: strong
     in_catalog: true
-    kin_score: 58.3
+    kin_score: 59.6
     mcp: &id055
       source: https://github.com/SAP/mdk-mcp-server
       status: verified
@@ -945,10 +945,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_readiness: 18.6
     band: thin
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 32.6
     mcp: &id057
       status: none
     slug: staples
@@ -975,10 +975,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.3
+    agent_readiness: 28.2
     band: thin
     in_catalog: true
-    kin_score: 26.4
+    kin_score: 28.2
     mcp: &id059
       status: unknown
     slug: thermo-fisher-scientific
@@ -1005,10 +1005,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.0
+    kin_score: 7.4
     mcp: &id061
       status: unchecked
     slug: uline
@@ -1035,10 +1035,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.0
+    agent_readiness: 67.5
     band: exemplar
     in_catalog: true
-    kin_score: 87.1
+    kin_score: 88.1
     mcp: &id063
       source: https://github.com/XeroAPI/xero-mcp-server
       status: verified
@@ -1067,7 +1067,7 @@ providers:
   agent_readiness: 26.7
   band: developing
   in_catalog: true
-  kin_score: 39.8
+  kin_score: 40.8
   mcp: *id001
   name: Amazon
   slug: amazon-business
@@ -1078,7 +1078,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.7
   mcp: *id003
   name: B&H
   slug: b-h-photo-video
@@ -1086,21 +1086,21 @@ providers:
   tags: *id004
   url: /providers/b-h-photo-video/
 - agent_band: agent-ready
-  agent_readiness: 30.3
+  agent_readiness: 29.5
   band: developing
   in_catalog: true
-  kin_score: 50.1
+  kin_score: 51.2
   mcp: *id005
   name: Best Buy Business
   slug: best-buy
   status: profiled
   tags: *id006
   url: /providers/best-buy/
-- agent_band: agent-ready
-  agent_readiness: 29.7
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 38.7
+  band: strong
   in_catalog: true
-  kin_score: 51.7
+  kin_score: 56.5
   mcp: *id007
   name: Bill.com
   slug: bill
@@ -1108,10 +1108,10 @@ providers:
   tags: *id008
   url: /providers/bill/
 - agent_band: agent-ready
-  agent_readiness: 31.6
-  band: strong
+  agent_readiness: 36.3
+  band: developing
   in_catalog: true
-  kin_score: 55.3
+  kin_score: 52.1
   mcp: *id009
   name: Blackbaud
   slug: blackbaud
@@ -1122,18 +1122,18 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 9.7
+  kin_score: 10.3
   mcp: *id011
   name: CDW
   slug: cdw
   status: profiled
   tags: *id012
   url: /providers/cdw/
-- agent_band: agent-aware
-  agent_readiness: 27.5
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 31.7
+  band: strong
   in_catalog: true
-  kin_score: 53.9
+  kin_score: 54.9
   mcp: *id013
   name: DigiKey
   slug: digi-key
@@ -1152,10 +1152,10 @@ providers:
   tags: *id016
   url: null
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id017
   name: Gmail
   slug: google-gmail
@@ -1166,7 +1166,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 7.3
+  kin_score: 7.7
   mcp: *id019
   name: Grainger
   slug: ww-grainger
@@ -1174,10 +1174,10 @@ providers:
   tags: *id020
   url: /providers/ww-grainger/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.4
+  kin_score: 13.8
   mcp: *id021
   name: McMaster-Carr
   slug: mcmaster-carr
@@ -1185,10 +1185,10 @@ providers:
   tags: *id022
   url: /providers/mcmaster-carr/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id023
   name: Microsoft Azure AD
   slug: microsoft-entra
@@ -1196,10 +1196,10 @@ providers:
   tags: *id024
   url: /providers/microsoft-entra/
 - agent_band: agent-ready
-  agent_readiness: 37.6
+  agent_readiness: 37.9
   band: exemplar
   in_catalog: true
-  kin_score: 67.7
+  kin_score: 68.1
   mcp: *id025
   name: Microsoft Dynamics
   slug: microsoft-dynamics-365
@@ -1207,10 +1207,10 @@ providers:
   tags: *id026
   url: /providers/microsoft-dynamics-365/
 - agent_band: agent-ready
-  agent_readiness: 39.9
+  agent_readiness: 43.9
   band: exemplar
   in_catalog: true
-  kin_score: 73.1
+  kin_score: 75.4
   mcp: *id027
   name: Microsoft Dynamics 365 Business Central
   slug: microsoft-dynamics-365-business-central
@@ -1218,10 +1218,10 @@ providers:
   tags: *id028
   url: /providers/microsoft-dynamics-365-business-central/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.8
+  kin_score: 70.2
   mcp: *id029
   name: Microsoft Outlook
   slug: microsoft-outlook
@@ -1240,10 +1240,10 @@ providers:
   tags: *id032
   url: null
 - agent_band: agent-aware
-  agent_readiness: 15.1
+  agent_readiness: 28.4
   band: emerging
   in_catalog: true
-  kin_score: 22.5
+  kin_score: 22.6
   mcp: *id033
   name: MYOB
   slug: myob
@@ -1254,7 +1254,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 11.8
   mcp: *id035
   name: NetSuite
   slug: netsuite
@@ -1265,7 +1265,7 @@ providers:
   agent_readiness: 2.5
   band: thin
   in_catalog: true
-  kin_score: 29.5
+  kin_score: 29.6
   mcp: *id037
   name: Newegg Business
   slug: newegg
@@ -1276,7 +1276,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.1
+  kin_score: 6.1
   mcp: *id039
   name: Office Depot
   slug: office-depot
@@ -1287,7 +1287,7 @@ providers:
   agent_readiness: 24.3
   band: thin
   in_catalog: true
-  kin_score: 29.5
+  kin_score: 31.1
   mcp: *id041
   name: OneLogin
   slug: onelogin
@@ -1295,21 +1295,21 @@ providers:
   tags: *id042
   url: /providers/onelogin/
 - agent_band: agent-ready
-  agent_readiness: 59.8
-  band: exemplar
+  agent_readiness: 42.4
+  band: strong
   in_catalog: true
-  kin_score: 70.4
+  kin_score: 64.4
   mcp: *id043
   name: Oracle
   slug: oracle
   status: profiled
   tags: *id044
   url: /providers/oracle/
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.2
   band: exemplar
   in_catalog: true
-  kin_score: 76.0
+  kin_score: 77.1
   mcp: *id045
   name: Power BI
   slug: power-bi
@@ -1317,10 +1317,10 @@ providers:
   tags: *id046
   url: /providers/power-bi/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id047
   name: QuickBooks Online / Desktop
   slug: quickbooks
@@ -1331,7 +1331,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.2
+  kin_score: 8.8
   mcp: *id049
   name: Quill
   slug: quill-com
@@ -1339,10 +1339,10 @@ providers:
   tags: *id050
   url: /providers/quill-com/
 - agent_band: agent-ready
-  agent_readiness: 30.6
+  agent_readiness: 33.4
   band: developing
   in_catalog: true
-  kin_score: 41.7
+  kin_score: 50.3
   mcp: *id051
   name: Sage 50 / Sage 300
   slug: sage
@@ -1353,7 +1353,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 26.5
+  kin_score: 27.6
   mcp: *id053
   name: Sage Intacct
   slug: sage-intacct
@@ -1361,10 +1361,10 @@ providers:
   tags: *id054
   url: /providers/sage-intacct/
 - agent_band: agent-ready
-  agent_readiness: 58.7
+  agent_readiness: 52.0
   band: strong
   in_catalog: true
-  kin_score: 58.3
+  kin_score: 59.6
   mcp: *id055
   name: SAP
   slug: sap
@@ -1372,10 +1372,10 @@ providers:
   tags: *id056
   url: /providers/sap/
 - agent_band: agent-aware
-  agent_readiness: 19.2
+  agent_readiness: 18.6
   band: thin
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 32.6
   mcp: *id057
   name: Staples
   slug: staples
@@ -1383,10 +1383,10 @@ providers:
   tags: *id058
   url: /providers/staples/
 - agent_band: agent-aware
-  agent_readiness: 20.3
+  agent_readiness: 28.2
   band: thin
   in_catalog: true
-  kin_score: 26.4
+  kin_score: 28.2
   mcp: *id059
   name: Thermo Fisher / Fisher Scientific
   slug: thermo-fisher-scientific
@@ -1394,10 +1394,10 @@ providers:
   tags: *id060
   url: /providers/thermo-fisher-scientific/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.0
+  kin_score: 7.4
   mcp: *id061
   name: Uline
   slug: uline
@@ -1405,10 +1405,10 @@ providers:
   tags: *id062
   url: /providers/uline/
 - agent_band: agent-native
-  agent_readiness: 60.0
+  agent_readiness: 67.5
   band: exemplar
   in_catalog: true
-  kin_score: 87.1
+  kin_score: 88.1
   mcp: *id063
   name: Xero
   slug: xero

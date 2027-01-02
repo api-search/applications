@@ -117,10 +117,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
-    band: developing
+    agent_readiness: 67.7
+    band: exemplar
     in_catalog: true
-    kin_score: 45.9
+    kin_score: 71.1
     mcp: &id003
       source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
       status: verified
@@ -148,10 +148,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.6
-    band: thin
+    agent_readiness: 27.1
+    band: strong
     in_catalog: true
-    kin_score: 32.7
+    kin_score: 60.5
     mcp: &id015
       status: none
     slug: nextcloud
@@ -178,7 +178,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -209,10 +209,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.6
+    agent_readiness: 23.9
     band: thin
     in_catalog: true
-    kin_score: 30.8
+    kin_score: 39.1
     mcp: &id025
       status: none
     slug: usda
@@ -239,10 +239,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.2
+    agent_readiness: 37.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.1
+    kin_score: 70.9
     mcp: &id001
       status: none
     slug: authentik
@@ -269,10 +269,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id005
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -300,10 +300,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id007
       status: none
     slug: google-gemini
@@ -330,10 +330,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id009
       status: none
     slug: google-identity-platform
@@ -391,10 +391,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.3
-    band: thin
+    agent_readiness: 18.0
+    band: developing
     in_catalog: true
-    kin_score: 35.3
+    kin_score: 48.4
     mcp: &id013
       status: none
     slug: keycloak
@@ -421,10 +421,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id017
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -451,11 +451,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 46.4
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 68.5
+    band: exemplar
     in_catalog: true
-    kin_score: 54.8
+    kin_score: 76.6
     mcp: &id019
       source: https://openrouter.ai/docs/guides/overview/mcp-server
       status: verified
@@ -483,10 +483,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id023
       status: none
     slug: telegram
@@ -511,10 +511,10 @@ noindex: false
 permalink: /applications/recipe-meal-planning/tandoor-recipes/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 37.2
+  agent_readiness: 37.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.1
+  kin_score: 70.9
   mcp: *id001
   name: authentik
   slug: authentik
@@ -522,10 +522,10 @@ providers:
   tags: *id002
   url: /providers/authentik/
 - agent_band: agent-ready
-  agent_readiness: 44.8
-  band: developing
+  agent_readiness: 67.7
+  band: exemplar
   in_catalog: true
-  kin_score: 45.9
+  kin_score: 71.1
   mcp: *id003
   name: dropbox
   slug: dropbox
@@ -533,10 +533,10 @@ providers:
   tags: *id004
   url: /providers/dropbox/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id005
   name: github
   slug: github
@@ -544,10 +544,10 @@ providers:
   tags: *id006
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id007
   name: google-gemini
   slug: google-gemini
@@ -555,10 +555,10 @@ providers:
   tags: *id008
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id009
   name: google-identity-platform
   slug: google-identity-platform
@@ -577,10 +577,10 @@ providers:
   tags: *id012
   url: /providers/home-assistant/
 - agent_band: agent-aware
-  agent_readiness: 17.3
-  band: thin
+  agent_readiness: 18.0
+  band: developing
   in_catalog: true
-  kin_score: 35.3
+  kin_score: 48.4
   mcp: *id013
   name: keycloak
   slug: keycloak
@@ -588,10 +588,10 @@ providers:
   tags: *id014
   url: /providers/keycloak/
 - agent_band: agent-aware
-  agent_readiness: 18.6
-  band: thin
+  agent_readiness: 27.1
+  band: strong
   in_catalog: true
-  kin_score: 32.7
+  kin_score: 60.5
   mcp: *id015
   name: nextcloud
   slug: nextcloud
@@ -599,21 +599,21 @@ providers:
   tags: *id016
   url: /providers/nextcloud/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id017
   name: openai
   slug: openai
   status: profiled
   tags: *id018
   url: /providers/openai/
-- agent_band: agent-ready
-  agent_readiness: 46.4
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 68.5
+  band: exemplar
   in_catalog: true
-  kin_score: 54.8
+  kin_score: 76.6
   mcp: *id019
   name: openrouter
   slug: openrouter
@@ -621,7 +621,7 @@ providers:
   tags: *id020
   url: /providers/openrouter/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -632,10 +632,10 @@ providers:
   tags: *id022
   url: /providers/stripe/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id023
   name: telegram
   slug: telegram
@@ -643,10 +643,10 @@ providers:
   tags: *id024
   url: /providers/telegram/
 - agent_band: agent-aware
-  agent_readiness: 20.6
+  agent_readiness: 23.9
   band: thin
   in_catalog: true
-  kin_score: 30.8
+  kin_score: 39.1
   mcp: *id025
   name: usda
   slug: usda

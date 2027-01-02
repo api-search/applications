@@ -112,10 +112,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.3
+    agent_readiness: 34.3
     band: strong
     in_catalog: true
-    kin_score: 56.4
+    kin_score: 57.3
     mcp: &id001
       status: none
     slug: airthings
@@ -142,10 +142,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.6
+    agent_readiness: 21.3
     band: emerging
     in_catalog: true
-    kin_score: 14.7
+    kin_score: 20.1
     mcp: &id003
       status: unknown
     slug: august
@@ -201,7 +201,7 @@ integrations:
     agent_readiness: 12.7
     band: thin
     in_catalog: true
-    kin_score: 33.2
+    kin_score: 34.0
     mcp: &id007
       status: none
     slug: bond-home
@@ -231,7 +231,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.2
+    kin_score: 2.7
     mcp: &id009
       status: unknown
     slug: chamberlain
@@ -261,7 +261,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.2
+    kin_score: 2.4
     mcp: &id011
       status: unknown
     slug: daikin
@@ -291,7 +291,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.8
+    kin_score: 12.2
     mcp: &id013
       source: https://github.com/ecovacs-ai/ecovacs-mcp
       status: verified
@@ -319,10 +319,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.2
-    band: exemplar
+    agent_readiness: 34.7
+    band: strong
     in_catalog: true
-    kin_score: 68.6
+    kin_score: 65.1
     mcp: &id015
       status: none
     slug: enphase
@@ -352,7 +352,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.3
+    kin_score: 14.6
     mcp: &id017
       status: unknown
     slug: anker-innovations
@@ -380,9 +380,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 4.4
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 16.7
+    kin_score: 10.9
     mcp: &id019
       status: none
     slug: ewelink
@@ -412,7 +412,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.7
+    kin_score: 18.9
     mcp: &id021
       status: unknown
     slug: ezviz
@@ -439,10 +439,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 36.1
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 69.2
     mcp: &id023
       status: none
     slug: google-nest
@@ -468,11 +468,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.9
+    agent_band: agent-ready
+    agent_readiness: 33.8
     band: thin
     in_catalog: true
-    kin_score: 28.0
+    kin_score: 37.6
     mcp: &id025
       status: unknown
     slug: govee
@@ -498,11 +498,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.0
+    agent_band: agent-ready
+    agent_readiness: 32.7
     band: thin
     in_catalog: true
-    kin_score: 30.4
+    kin_score: 32.1
     mcp: &id027
       status: unknown
     slug: home-connect
@@ -531,7 +531,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 5.4
     mcp: &id029
       status: unknown
     slug: irobot
@@ -561,7 +561,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.8
+    kin_score: 4.0
     mcp: &id031
       status: unknown
     slug: lg-electronics
@@ -588,10 +588,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.7
+    agent_readiness: 41.8
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 47.9
     mcp: &id033
       status: none
     slug: lifx
@@ -621,7 +621,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.5
+    kin_score: 2.8
     mcp: &id035
       status: unknown
     slug: lutron
@@ -649,9 +649,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 4.4
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 18.4
+    kin_score: 9.9
     mcp: &id037
       status: unknown
     slug: meross
@@ -681,7 +681,7 @@ integrations:
     agent_readiness: 18.6
     band: thin
     in_catalog: true
-    kin_score: 31.2
+    kin_score: 30.5
     mcp: &id039
       status: unknown
     slug: miele
@@ -708,10 +708,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.8
+    agent_readiness: 25.9
     band: thin
     in_catalog: true
-    kin_score: 30.2
+    kin_score: 31.1
     mcp: &id041
       status: none
     slug: nuki
@@ -738,10 +738,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 63.2
+    agent_readiness: 62.7
     band: strong
     in_catalog: true
-    kin_score: 56.7
+    kin_score: 58.2
     mcp: &id043
       status: none
     slug: plex
@@ -768,10 +768,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.2
+    agent_readiness: 29.7
     band: strong
     in_catalog: true
-    kin_score: 58.5
+    kin_score: 55.5
     mcp: &id045
       status: unknown
     slug: rachio
@@ -801,7 +801,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.2
+    kin_score: 19.6
     mcp: &id047
       status: unknown
     slug: rainbird
@@ -857,7 +857,7 @@ integrations:
     agent_readiness: 33.4
     band: developing
     in_catalog: true
-    kin_score: 45.1
+    kin_score: 44.9
     mcp: &id051
       status: none
     slug: ring
@@ -883,11 +883,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 36.2
+    band: developing
     in_catalog: true
-    kin_score: 29.0
+    kin_score: 48.3
     mcp: &id053
       status: none
     slug: smartthings
@@ -914,10 +914,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.6
+    agent_readiness: 45.1
     band: thin
     in_catalog: true
-    kin_score: 28.8
+    kin_score: 29.9
     mcp: &id055
       status: none
     slug: sensibo
@@ -943,11 +943,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.4
+    agent_band: agent-aware
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.0
     mcp: &id057
       source: https://shelly-api-docs.shelly.cloud/mcp
       status: verified
@@ -978,7 +978,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 18.3
+    kin_score: 18.7
     mcp: &id059
       status: unknown
     slug: signify
@@ -1008,7 +1008,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 23.1
+    kin_score: 23.6
     mcp: &id061
       status: none
     slug: simplisafe
@@ -1035,10 +1035,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.1
+    agent_readiness: 22.5
     band: thin
     in_catalog: true
-    kin_score: 33.0
+    kin_score: 33.1
     mcp: &id063
       status: none
     slug: sonos
@@ -1065,10 +1065,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 7.8
+    agent_readiness: 22.6
     band: minimal
     in_catalog: true
-    kin_score: 10.9
+    kin_score: 11.1
     mcp: &id065
       status: unknown
     slug: switchbot
@@ -1095,17 +1095,17 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.6
+    agent_readiness: 17.1
     band: thin
     in_catalog: true
-    kin_score: 36.0
+    kin_score: 36.8
     mcp: &id067
       status: unknown
     slug: tado
     status: profiled
     tags: &id068
     - Company
-    - EnergySaving
+    - Energy Saving
     - Heating
     - Smart Home
     url: /providers/tado/
@@ -1125,10 +1125,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.3
-    band: thin
+    agent_readiness: 26.3
+    band: developing
     in_catalog: true
-    kin_score: 34.8
+    kin_score: 40.2
     mcp: &id069
       status: none
     slug: tesla
@@ -1158,13 +1158,13 @@ integrations:
     agent_readiness: 25.6
     band: developing
     in_catalog: true
-    kin_score: 49.5
+    kin_score: 50.1
     mcp: &id071
       status: none
     slug: tibber
     status: profiled
     tags: &id072
-    - ElectricityPricing
+    - Electricity Pricing
     - Energy
     - Smart Home
     - Smart Meter
@@ -1188,7 +1188,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.4
+    kin_score: 10.0
     mcp: &id073
       status: unknown
     slug: tp-link
@@ -1215,10 +1215,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 20.4
     band: thin
     in_catalog: true
-    kin_score: 30.5
+    kin_score: 37.1
     mcp: &id075
       source: https://github.com/tuya/tuya-mcp-sdk
       status: verified
@@ -1244,10 +1244,10 @@ noindex: false
 permalink: /applications/smart-home-iot/homebridge/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 33.3
+  agent_readiness: 34.3
   band: strong
   in_catalog: true
-  kin_score: 56.4
+  kin_score: 57.3
   mcp: *id001
   name: Airthings
   slug: airthings
@@ -1255,10 +1255,10 @@ providers:
   tags: *id002
   url: /providers/airthings/
 - agent_band: agent-aware
-  agent_readiness: 13.6
+  agent_readiness: 21.3
   band: emerging
   in_catalog: true
-  kin_score: 14.7
+  kin_score: 20.1
   mcp: *id003
   name: August Home
   slug: august
@@ -1280,7 +1280,7 @@ providers:
   agent_readiness: 12.7
   band: thin
   in_catalog: true
-  kin_score: 33.2
+  kin_score: 34.0
   mcp: *id007
   name: Bond (fan / shade bridge)
   slug: bond-home
@@ -1291,7 +1291,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.2
+  kin_score: 2.7
   mcp: *id009
   name: Chamberlain myQ
   slug: chamberlain
@@ -1302,7 +1302,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.2
+  kin_score: 2.4
   mcp: *id011
   name: Daikin
   slug: daikin
@@ -1313,7 +1313,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.8
+  kin_score: 12.2
   mcp: *id013
   name: ECOVACS
   slug: ecovacs-robotics
@@ -1321,10 +1321,10 @@ providers:
   tags: *id014
   url: /providers/ecovacs-robotics/
 - agent_band: agent-ready
-  agent_readiness: 35.2
-  band: exemplar
+  agent_readiness: 34.7
+  band: strong
   in_catalog: true
-  kin_score: 68.6
+  kin_score: 65.1
   mcp: *id015
   name: Enphase Envoy
   slug: enphase
@@ -1335,7 +1335,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.3
+  kin_score: 14.6
   mcp: *id017
   name: eufy (Anker)
   slug: anker-innovations
@@ -1344,9 +1344,9 @@ providers:
   url: /providers/anker-innovations/
 - agent_band: human-only
   agent_readiness: 4.4
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 16.7
+  kin_score: 10.9
   mcp: *id019
   name: eWeLink (ITEAD / Sonoff)
   slug: ewelink
@@ -1357,7 +1357,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.7
+  kin_score: 18.9
   mcp: *id021
   name: EZVIZ
   slug: ezviz
@@ -1365,32 +1365,32 @@ providers:
   tags: *id022
   url: /providers/ezviz/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 36.1
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 69.2
   mcp: *id023
   name: Google Nest (Smart Device Management)
   slug: google-nest
   status: profiled
   tags: *id024
   url: /providers/google-nest/
-- agent_band: agent-aware
-  agent_readiness: 23.9
+- agent_band: agent-ready
+  agent_readiness: 33.8
   band: thin
   in_catalog: true
-  kin_score: 28.0
+  kin_score: 37.6
   mcp: *id025
   name: Govee
   slug: govee
   status: profiled
   tags: *id026
   url: /providers/govee/
-- agent_band: agent-aware
-  agent_readiness: 28.0
+- agent_band: agent-ready
+  agent_readiness: 32.7
   band: thin
   in_catalog: true
-  kin_score: 30.4
+  kin_score: 32.1
   mcp: *id027
   name: Home Connect (BSH appliances)
   slug: home-connect
@@ -1401,7 +1401,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 5.4
   mcp: *id029
   name: iRobot
   slug: irobot
@@ -1412,7 +1412,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.8
+  kin_score: 4.0
   mcp: *id031
   name: LG ThinQ
   slug: lg-electronics
@@ -1420,10 +1420,10 @@ providers:
   tags: *id032
   url: /providers/lg-electronics/
 - agent_band: agent-ready
-  agent_readiness: 30.7
+  agent_readiness: 41.8
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 47.9
   mcp: *id033
   name: LIFX
   slug: lifx
@@ -1434,7 +1434,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.5
+  kin_score: 2.8
   mcp: *id035
   name: Lutron (Caseta)
   slug: lutron
@@ -1443,9 +1443,9 @@ providers:
   url: /providers/lutron/
 - agent_band: human-only
   agent_readiness: 4.4
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 18.4
+  kin_score: 9.9
   mcp: *id037
   name: Meross
   slug: meross
@@ -1456,7 +1456,7 @@ providers:
   agent_readiness: 18.6
   band: thin
   in_catalog: true
-  kin_score: 31.2
+  kin_score: 30.5
   mcp: *id039
   name: Miele
   slug: miele
@@ -1464,10 +1464,10 @@ providers:
   tags: *id040
   url: /providers/miele/
 - agent_band: agent-aware
-  agent_readiness: 24.8
+  agent_readiness: 25.9
   band: thin
   in_catalog: true
-  kin_score: 30.2
+  kin_score: 31.1
   mcp: *id041
   name: Nuki
   slug: nuki
@@ -1475,10 +1475,10 @@ providers:
   tags: *id042
   url: /providers/nuki/
 - agent_band: agent-ready
-  agent_readiness: 63.2
+  agent_readiness: 62.7
   band: strong
   in_catalog: true
-  kin_score: 56.7
+  kin_score: 58.2
   mcp: *id043
   name: Plex
   slug: plex
@@ -1486,10 +1486,10 @@ providers:
   tags: *id044
   url: /providers/plex/
 - agent_band: agent-ready
-  agent_readiness: 30.2
+  agent_readiness: 29.7
   band: strong
   in_catalog: true
-  kin_score: 58.5
+  kin_score: 55.5
   mcp: *id045
   name: Rachio
   slug: rachio
@@ -1500,7 +1500,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.2
+  kin_score: 19.6
   mcp: *id047
   name: Rain Bird
   slug: rainbird
@@ -1522,18 +1522,18 @@ providers:
   agent_readiness: 33.4
   band: developing
   in_catalog: true
-  kin_score: 45.1
+  kin_score: 44.9
   mcp: *id051
   name: Ring
   slug: ring
   status: profiled
   tags: *id052
   url: /providers/ring/
-- agent_band: agent-aware
-  agent_readiness: 25.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 36.2
+  band: developing
   in_catalog: true
-  kin_score: 29.0
+  kin_score: 48.3
   mcp: *id053
   name: Samsung SmartThings
   slug: smartthings
@@ -1541,21 +1541,21 @@ providers:
   tags: *id054
   url: /providers/smartthings/
 - agent_band: agent-ready
-  agent_readiness: 29.6
+  agent_readiness: 45.1
   band: thin
   in_catalog: true
-  kin_score: 28.8
+  kin_score: 29.9
   mcp: *id055
   name: Sensibo
   slug: sensibo
   status: profiled
   tags: *id056
   url: /providers/sensibo/
-- agent_band: human-only
-  agent_readiness: 4.4
+- agent_band: agent-aware
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.0
   mcp: *id057
   name: Shelly
   slug: shelly
@@ -1566,7 +1566,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 18.3
+  kin_score: 18.7
   mcp: *id059
   name: Signify (Philips Hue, WiZ)
   slug: signify
@@ -1577,7 +1577,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 23.1
+  kin_score: 23.6
   mcp: *id061
   name: SimpliSafe
   slug: simplisafe
@@ -1585,10 +1585,10 @@ providers:
   tags: *id062
   url: /providers/simplisafe/
 - agent_band: agent-aware
-  agent_readiness: 23.1
+  agent_readiness: 22.5
   band: thin
   in_catalog: true
-  kin_score: 33.0
+  kin_score: 33.1
   mcp: *id063
   name: Sonos
   slug: sonos
@@ -1596,10 +1596,10 @@ providers:
   tags: *id064
   url: /providers/sonos/
 - agent_band: agent-aware
-  agent_readiness: 7.8
+  agent_readiness: 22.6
   band: minimal
   in_catalog: true
-  kin_score: 10.9
+  kin_score: 11.1
   mcp: *id065
   name: SwitchBot
   slug: switchbot
@@ -1607,10 +1607,10 @@ providers:
   tags: *id066
   url: /providers/switchbot/
 - agent_band: agent-aware
-  agent_readiness: 23.6
+  agent_readiness: 17.1
   band: thin
   in_catalog: true
-  kin_score: 36.0
+  kin_score: 36.8
   mcp: *id067
   name: tado
   slug: tado
@@ -1618,10 +1618,10 @@ providers:
   tags: *id068
   url: /providers/tado/
 - agent_band: agent-aware
-  agent_readiness: 22.3
-  band: thin
+  agent_readiness: 26.3
+  band: developing
   in_catalog: true
-  kin_score: 34.8
+  kin_score: 40.2
   mcp: *id069
   name: Tesla (Fleet API)
   slug: tesla
@@ -1632,7 +1632,7 @@ providers:
   agent_readiness: 25.6
   band: developing
   in_catalog: true
-  kin_score: 49.5
+  kin_score: 50.1
   mcp: *id071
   name: Tibber
   slug: tibber
@@ -1643,7 +1643,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.4
+  kin_score: 10.0
   mcp: *id073
   name: TP-Link (Kasa / Tapo)
   slug: tp-link
@@ -1651,10 +1651,10 @@ providers:
   tags: *id074
   url: /providers/tp-link/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 20.4
   band: thin
   in_catalog: true
-  kin_score: 30.5
+  kin_score: 37.1
   mcp: *id075
   name: Tuya
   slug: tuya

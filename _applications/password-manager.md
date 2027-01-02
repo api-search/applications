@@ -1485,13 +1485,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - 1Password
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -1515,7 +1515,7 @@ stack:
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 78.4
+      kin_score: 76.2
       mcp:
         source: https://www.elastic.co/docs/solutions/search/mcp
         status: verified
@@ -1532,14 +1532,61 @@ stack:
       - Security
       tier: declared
       url: /providers/elastic/
-    - agent_band: agent-aware
-      agent_readiness: 27.2
+    - agent_band: agent-ready
+      agent_readiness: 53.6
       apps:
       - 1Password
       - Bitwarden
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 67.3
+      kin_score: 66.1
+      mcp:
+        status: none
+      name: Splunk
+      slug: splunk
+      sources:
+      - https://bitwarden.com/integrations/
+      - https://support.1password.com/events-reporting/
+      status: profiled
+      tags:
+      - Analytics
+      - Data Analysis
+      - Logging
+      - Machine Data
+      tier: declared
+      url: /providers/splunk/
+    - agent_band: agent-ready
+      agent_readiness: 52.6
+      apps:
+      - 1Password
+      - Bitwarden
+      band: strong
+      in_catalog: true
+      kin_score: 64.9
+      mcp:
+        source: https://docs.sumologic.com/docs/search/mobot/
+        status: documented
+      name: Sumo Logic
+      slug: sumo-logic
+      sources:
+      - https://bitwarden.com/integrations/
+      - https://support.1password.com/events-reporting/
+      status: profiled
+      tags:
+      - Logging
+      - Monitoring
+      - Observability
+      - Security
+      tier: declared
+      url: /providers/sumo-logic/
+    - agent_band: agent-aware
+      agent_readiness: 27.7
+      apps:
+      - 1Password
+      - Bitwarden
+      band: strong
+      in_catalog: true
+      kin_score: 64.3
       mcp:
         source: https://github.com/microsoft/sentinel-data-exploration-mcp
         status: verified
@@ -1557,36 +1604,13 @@ stack:
       tier: declared
       url: /providers/microsoft-sentinel/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 38.7
       apps:
       - 1Password
       - Bitwarden
       band: strong
       in_catalog: true
-      kin_score: 63.1
-      mcp:
-        status: none
-      name: Splunk
-      slug: splunk
-      sources:
-      - https://bitwarden.com/integrations/
-      - https://support.1password.com/events-reporting/
-      status: profiled
-      tags:
-      - Analytics
-      - Data Analysis
-      - Logging
-      - Machine Data
-      tier: declared
-      url: /providers/splunk/
-    - agent_band: agent-ready
-      agent_readiness: 34.0
-      apps:
-      - 1Password
-      - Bitwarden
-      band: strong
-      in_catalog: true
-      kin_score: 61.3
+      kin_score: 61.8
       mcp:
         status: none
       name: Blumira
@@ -1603,13 +1627,13 @@ stack:
       tier: declared
       url: /providers/blumira/
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 36.1
       apps:
       - 1Password
       - Bitwarden
       band: strong
       in_catalog: true
-      kin_score: 56.9
+      kin_score: 57.4
       mcp:
         source: https://github.com/panther-labs/mcp-panther
         status: verified
@@ -1627,31 +1651,7 @@ stack:
       tier: declared
       url: /providers/panther/
     - agent_band: agent-ready
-      agent_readiness: 48.2
-      apps:
-      - 1Password
-      - Bitwarden
-      band: developing
-      in_catalog: true
-      kin_score: 47.3
-      mcp:
-        source: https://docs.sumologic.com/docs/search/mobot/
-        status: documented
-      name: Sumo Logic
-      slug: sumo-logic
-      sources:
-      - https://bitwarden.com/integrations/
-      - https://support.1password.com/events-reporting/
-      status: profiled
-      tags:
-      - Logging
-      - Monitoring
-      - Observability
-      - Security
-      tier: declared
-      url: /providers/sumo-logic/
-    - agent_band: agent-ready
-      agent_readiness: 28.8
+      agent_readiness: 32.9
       apps:
       - 1Password
       - Bitwarden
@@ -1675,12 +1675,33 @@ stack:
       tier: declared
       url: /providers/rapid7/
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 52.4
+      apps:
+      - Bitwarden
+      band: exemplar
+      in_catalog: true
+      kin_score: 68.3
+      mcp:
+        status: none
+      name: Huntress
+      slug: huntress
+      sources:
+      - https://bitwarden.com/integrations/
+      status: profiled
+      tags:
+      - Company
+      - Cybersecurity
+      - Managed Detection and Response
+      - Security
+      tier: declared
+      url: /providers/huntress/
+    - agent_band: agent-ready
+      agent_readiness: 36.7
       apps:
       - 1Password
       band: exemplar
       in_catalog: true
-      kin_score: 67.2
+      kin_score: 67.3
       mcp:
         source: https://github.com/CrowdStrike/falcon-mcp
         status: verified
@@ -1696,27 +1717,6 @@ stack:
       - Threat Intelligence
       tier: declared
       url: /providers/crowdstrike/
-    - agent_band: agent-ready
-      agent_readiness: 55.3
-      apps:
-      - Bitwarden
-      band: strong
-      in_catalog: true
-      kin_score: 63.5
-      mcp:
-        status: none
-      name: Huntress
-      slug: huntress
-      sources:
-      - https://bitwarden.com/integrations/
-      status: profiled
-      tags:
-      - Company
-      - Cybersecurity
-      - Managed Detection and Response
-      - Security
-      tier: declared
-      url: /providers/huntress/
   - capability:
       attribution: Turbo EA
       id: BC-4230.50
@@ -1726,13 +1726,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - 1Password
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -1750,13 +1750,13 @@ stack:
       tier: declared
       url: /providers/okta/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - 1Password
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft Entra ID
@@ -1773,13 +1773,13 @@ stack:
       tier: declared
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 31.3
+      agent_readiness: 48.2
       apps:
       - 1Password
       - Bitwarden
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 33.6
+      kin_score: 66.0
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=jumpcloud
         status: verified
@@ -1803,7 +1803,7 @@ stack:
       - Bitwarden
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 31.1
       mcp:
         source: https://github.com/onelogin/onelogin-mcp
         status: verified
@@ -1821,12 +1821,12 @@ stack:
       tier: declared
       url: /providers/onelogin/
     - agent_band: agent-ready
-      agent_readiness: 39.5
+      agent_readiness: 48.9
       apps:
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 71.8
+      kin_score: 85.0
       mcp:
         source: https://auth0.com/docs/get-started/auth0-mcp-server
         status: verified
@@ -1843,12 +1843,12 @@ stack:
       tier: declared
       url: /providers/auth0/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -1864,34 +1864,13 @@ stack:
       - Productivity
       tier: declared
       url: /providers/google-workspace/
-    - agent_band: agent-aware
-      agent_readiness: 17.3
-      apps:
-      - Bitwarden
-      band: thin
-      in_catalog: true
-      kin_score: 35.3
-      mcp:
-        status: none
-      name: Keycloak
-      slug: keycloak
-      sources:
-      - https://bitwarden.com/integrations/
-      status: profiled
-      tags:
-      - Authentication
-      - Authorization
-      - Identity and Access Management
-      - OAuth
-      tier: declared
-      url: /providers/keycloak/
-    - agent_band: agent-aware
-      agent_readiness: 20.9
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - 1Password
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 66.0
       mcp: &id001
         status: none
       name: Duo Security
@@ -1906,6 +1885,27 @@ stack:
       - Zero Trust
       tier: declared
       url: /providers/duo-security/
+    - agent_band: agent-aware
+      agent_readiness: 18.0
+      apps:
+      - Bitwarden
+      band: developing
+      in_catalog: true
+      kin_score: 48.4
+      mcp:
+        status: none
+      name: Keycloak
+      slug: keycloak
+      sources:
+      - https://bitwarden.com/integrations/
+      status: profiled
+      tags:
+      - Authentication
+      - Authorization
+      - Identity and Access Management
+      - OAuth
+      tier: declared
+      url: /providers/keycloak/
   - capability:
       attribution: API Evangelist extension
       id: AE-160.10.20
@@ -1914,8 +1914,8 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.0
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - Bitwarden
       - Passbolt
@@ -1923,7 +1923,28 @@ stack:
       - Vaultwarden
       band: strong
       in_catalog: true
-      kin_score: 58.0
+      kin_score: 66.0
+      mcp: *id001
+      name: Duo Security
+      slug: duo-security
+      sources:
+      - https://github.com/passbolt/passbolt_api/tree/master/plugins/PassboltCe/MultiFactorAuthentication/src/Utility
+      - https://gitlab.com/esaqa/psono/psono-server/-/raw/master/requirements.txt
+      - https://raw.githubusercontent.com/bitwarden/server/main/src/Core/Core.csproj
+      status: profiled
+      tags: *id002
+      tier: observed
+      url: /providers/duo-security/
+    - agent_band: agent-aware
+      agent_readiness: 25.6
+      apps:
+      - Bitwarden
+      - Passbolt
+      - Psono
+      - Vaultwarden
+      band: strong
+      in_catalog: true
+      kin_score: 60.1
       mcp:
         status: none
       name: Yubico
@@ -1941,33 +1962,12 @@ stack:
       tier: observed
       url: /providers/yubico/
     - agent_band: agent-aware
-      agent_readiness: 20.9
-      apps:
-      - Bitwarden
-      - Passbolt
-      - Psono
-      - Vaultwarden
-      band: thin
-      in_catalog: true
-      kin_score: 34.7
-      mcp: *id001
-      name: Duo Security
-      slug: duo-security
-      sources:
-      - https://github.com/passbolt/passbolt_api/tree/master/plugins/PassboltCe/MultiFactorAuthentication/src/Utility
-      - https://gitlab.com/esaqa/psono/psono-server/-/raw/master/requirements.txt
-      - https://raw.githubusercontent.com/bitwarden/server/main/src/Core/Core.csproj
-      status: profiled
-      tags: *id002
-      tier: observed
-      url: /providers/duo-security/
-    - agent_band: agent-aware
-      agent_readiness: 17.2
+      agent_readiness: 14.8
       apps:
       - Psono
       band: thin
       in_catalog: true
-      kin_score: 31.3
+      kin_score: 32.0
       mcp:
         status: unknown
       name: iVALT
@@ -1991,13 +1991,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - 1Password
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -2015,13 +2015,13 @@ stack:
       tier: declared
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 29.7
+      agent_readiness: 30.7
       apps:
       - 1Password
       - Bitwarden
       band: developing
       in_catalog: true
-      kin_score: 42.5
+      kin_score: 44.8
       mcp:
         source: https://github.com/hashicorp/terraform-mcp-server
         status: verified
@@ -2039,12 +2039,12 @@ stack:
       tier: declared
       url: /providers/terraform/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -2061,12 +2061,12 @@ stack:
       tier: declared
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 56.3
+      agent_readiness: 54.7
       apps:
       - 1Password
       band: exemplar
       in_catalog: true
-      kin_score: 73.5
+      kin_score: 72.6
       mcp:
         source: https://github.com/CircleCI-Public/mcp-server-circleci
         status: verified
@@ -2091,14 +2091,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.8
+      agent_readiness: 55.4
       apps:
       - Bitwarden
       - KeePassXC
       - Vaultwarden
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.5
+      kin_score: 60.8
       mcp:
         status: none
       name: Have I Been Pwned
@@ -2124,13 +2124,13 @@ stack:
       via_parent: Web Data
     providers:
     - agent_band: agent-aware
-      agent_readiness: 20.2
+      agent_readiness: 22.2
       apps:
       - KeePassXC
       - Vaultwarden
       band: developing
       in_catalog: true
-      kin_score: 39.4
+      kin_score: 47.0
       mcp:
         status: none
       name: DuckDuckGo
@@ -2147,12 +2147,12 @@ stack:
       tier: observed
       url: /providers/duckduckgo/
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Vaultwarden
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2177,12 +2177,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 32.9
       apps:
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 70.9
       mcp:
         status: none
       name: Microsoft Intune
@@ -2205,13 +2205,13 @@ stack:
       url: /capabilities/identity-access-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.5
+    - agent_band: agent-ready
+      agent_readiness: 41.6
       apps:
       - Bitwarden
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 32.8
+      kin_score: 51.5
       mcp:
         status: none
       name: Rippling
@@ -2237,36 +2237,13 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 45.2
       apps:
       - Bitwarden
       - Psono
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
-      mcp:
-        status: none
-      name: SendGrid
-      slug: sendgrid
-      sources:
-      - https://gitlab.com/esaqa/psono/psono-server/-/raw/master/psono/psono/settings.py
-      - https://raw.githubusercontent.com/bitwarden/server/main/src/Core/Core.csproj
-      status: profiled
-      tags:
-      - Email
-      - Email API
-      - Marketing Email
-      - SMTP
-      tier: observed
-      url: /providers/sendgrid/
-    - agent_band: agent-ready
-      agent_readiness: 38.0
-      apps:
-      - Bitwarden
-      - Psono
-      band: exemplar
-      in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -2283,12 +2260,35 @@ stack:
       tier: observed
       url: /providers/amazon-ses/
     - agent_band: agent-ready
-      agent_readiness: 56.4
+      agent_readiness: 40.3
+      apps:
+      - Bitwarden
+      - Psono
+      band: exemplar
+      in_catalog: true
+      kin_score: 84.3
+      mcp:
+        status: none
+      name: SendGrid
+      slug: sendgrid
+      sources:
+      - https://gitlab.com/esaqa/psono/psono-server/-/raw/master/psono/psono/settings.py
+      - https://raw.githubusercontent.com/bitwarden/server/main/src/Core/Core.csproj
+      status: profiled
+      tags:
+      - Email
+      - Email API
+      - Marketing Email
+      - SMTP
+      tier: observed
+      url: /providers/sendgrid/
+    - agent_band: agent-ready
+      agent_readiness: 58.9
       apps:
       - Psono
       band: exemplar
       in_catalog: true
-      kin_score: 81.3
+      kin_score: 81.0
       mcp:
         source: https://developers.brevo.com/docs/mcp-protocol
         status: verified
@@ -2305,12 +2305,12 @@ stack:
       tier: observed
       url: /providers/brevo/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Psono
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp (Mandrill)
@@ -2326,12 +2326,12 @@ stack:
       tier: observed
       url: /providers/mailchimp/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 43.4
       apps:
       - Psono
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 70.9
       mcp:
         source: https://github.com/ActiveCampaign/postmark-mcp
         status: verified
@@ -2348,12 +2348,12 @@ stack:
       tier: observed
       url: /providers/postmark/
     - agent_band: agent-aware
-      agent_readiness: 22.9
+      agent_readiness: 23.9
       apps:
       - Psono
       band: developing
       in_catalog: true
-      kin_score: 50.5
+      kin_score: 52.2
       mcp:
         source: https://github.com/mailgun/mailjet-mcp-server
         status: verified
@@ -2370,12 +2370,12 @@ stack:
       tier: observed
       url: /providers/mailjet/
     - agent_band: agent-aware
-      agent_readiness: 25.6
+      agent_readiness: 27.9
       apps:
       - Psono
       band: thin
       in_catalog: true
-      kin_score: 37.1
+      kin_score: 38.7
       mcp:
         status: none
       name: SparkPost
@@ -2391,12 +2391,12 @@ stack:
       tier: observed
       url: /providers/sparkpost/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - Psono
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -2421,12 +2421,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 38.0
       apps:
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 77.2
+      kin_score: 76.2
       mcp:
         source: https://raw.githubusercontent.com/microsoft/mcp/main/servers/Azure.Mcp.Server/README.md
         status: verified
@@ -2443,12 +2443,12 @@ stack:
       tier: observed
       url: /providers/azure-service-bus/
     - agent_band: agent-ready
-      agent_readiness: 45.0
+      agent_readiness: 54.2
       apps:
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 76.0
+      kin_score: 74.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2465,12 +2465,12 @@ stack:
       tier: observed
       url: /providers/microsoft-azure/
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 36.9
       apps:
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 73.3
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2495,13 +2495,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - 1Password
       - Psono
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2519,12 +2519,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Bitwarden
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2549,13 +2549,13 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Bitwarden
       - Psono
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2573,12 +2573,12 @@ stack:
       tier: observed
       url: /providers/microsoft-azure-blob-storage/
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Psono
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -2603,7 +2603,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Bitwarden
       band: exemplar
@@ -2625,12 +2625,12 @@ stack:
       tier: observed
       url: /providers/stripe/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 56.0
       apps:
       - Bitwarden
       band: developing
       in_catalog: true
-      kin_score: 44.7
+      kin_score: 45.6
       mcp:
         status: none
       name: Braintree
@@ -2654,12 +2654,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 20.5
+      agent_readiness: 23.5
       apps:
       - Bitwarden
       band: strong
       in_catalog: true
-      kin_score: 55.7
+      kin_score: 58.2
       mcp:
         status: unknown
       name: Azure Notification Hubs
@@ -2674,13 +2674,13 @@ stack:
       - Notification
       tier: observed
       url: /providers/microsoft-azure-notification-hubs/
-    - agent_band: agent-aware
-      agent_readiness: 26.6
+    - agent_band: agent-ready
+      agent_readiness: 34.3
       apps:
       - Vaultwarden
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 35.7
       mcp:
         source: https://github.com/bitwarden/mcp-server
         status: verified
@@ -2705,12 +2705,12 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2727,12 +2727,12 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Bitwarden
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -2756,12 +2756,12 @@ stack:
       via_parent: Stablecoin Payments
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.9
+      agent_readiness: 33.2
       apps:
       - Bitwarden
       band: thin
       in_catalog: true
-      kin_score: 33.9
+      kin_score: 34.9
       mcp:
         status: none
       name: BitPay
@@ -2785,12 +2785,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.7
+      agent_readiness: 63.1
       apps:
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 84.5
+      kin_score: 85.0
       mcp:
         source: https://launchdarkly.com/docs/home/getting-started/mcp
         status: verified
@@ -2815,12 +2815,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Bitwarden
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple
@@ -2844,12 +2844,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.9
+      agent_readiness: 33.4
       apps:
       - Bitwarden
       band: exemplar
       in_catalog: true
-      kin_score: 69.4
+      kin_score: 70.6
       mcp:
         source: https://raw.githubusercontent.com/microsoft/mcp/main/servers/Azure.Mcp.Server/README.md
         status: verified
@@ -2877,7 +2877,7 @@ summary:
     unchecked: 0
     verified: 32
   mcp_verified: 32
-  mean_kin_score: 61.2
+  mean_kin_score: 64.8
   observed: 31
   queued: 0
   reference_apps: 6

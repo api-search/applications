@@ -145,10 +145,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.3
+    agent_readiness: 52.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.2
+    kin_score: 75.9
     mcp: &id002
       source: https://github.com/Airtable/airtable-mcp-cli
       status: verified
@@ -175,11 +175,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id004
       source: https://github.com/awslabs/mcp
       status: verified
@@ -207,10 +207,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.0
+    agent_readiness: 38.3
     band: developing
     in_catalog: true
-    kin_score: 51.6
+    kin_score: 54.2
     mcp: &id006
       source: https://github.com/appsignal/appsignal-mcp
       status: verified
@@ -238,10 +238,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
+    agent_readiness: 36.9
     band: exemplar
     in_catalog: true
-    kin_score: 76.8
+    kin_score: 79.4
     mcp: &id008
       status: none
     slug: amazon-kms
@@ -271,7 +271,7 @@ integrations:
     agent_readiness: 24.2
     band: thin
     in_catalog: true
-    kin_score: 28.8
+    kin_score: 27.9
     mcp: &id010
       source: https://github.com/cloudflare/mcp
       status: verified
@@ -298,11 +298,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.5
-    band: thin
+    agent_band: agent-native
+    agent_readiness: 39.6
+    band: developing
     in_catalog: true
-    kin_score: 35.7
+    kin_score: 50.1
     mcp: &id012
       status: none
     slug: column
@@ -329,10 +329,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.6
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 52.7
     mcp: &id014
       status: none
     slug: discord
@@ -359,10 +359,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 46.6
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 74.7
     mcp: &id016
       source: https://github.com/gemini-cli-extensions/workspace
       status: verified
@@ -390,10 +390,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 51.1
+    agent_readiness: 53.1
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 82.2
     mcp: &id018
       source: https://plaid.com/docs/resources/mcp/
       status: verified
@@ -421,7 +421,7 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -468,9 +468,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 16.9
-    band: developing
+    band: thin
     in_catalog: true
-    kin_score: 43.6
+    kin_score: 31.3
     mcp: &id022
       status: none
     slug: taxbandits
@@ -497,10 +497,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id024
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -526,21 +526,21 @@ noindex: false
 permalink: /applications/donations-crowdfunding/hcb-hack-club-bank/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 52.3
+  agent_readiness: 52.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.2
+  kin_score: 75.9
   mcp: *id002
   name: Airtable
   slug: airtable
   status: profiled
   tags: *id003
   url: /providers/airtable/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id004
   name: Amazon S3
   slug: amazon-s3
@@ -548,10 +548,10 @@ providers:
   tags: *id005
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 36.0
+  agent_readiness: 38.3
   band: developing
   in_catalog: true
-  kin_score: 51.6
+  kin_score: 54.2
   mcp: *id006
   name: AppSignal
   slug: appsignal
@@ -559,10 +559,10 @@ providers:
   tags: *id007
   url: /providers/appsignal/
 - agent_band: agent-ready
-  agent_readiness: 44.1
+  agent_readiness: 36.9
   band: exemplar
   in_catalog: true
-  kin_score: 76.8
+  kin_score: 79.4
   mcp: *id008
   name: AWS KMS
   slug: amazon-kms
@@ -573,18 +573,18 @@ providers:
   agent_readiness: 24.2
   band: thin
   in_catalog: true
-  kin_score: 28.8
+  kin_score: 27.9
   mcp: *id010
   name: Cloudflare Turnstile
   slug: cloudflare-turnstile
   status: profiled
   tags: *id011
   url: /providers/cloudflare-turnstile/
-- agent_band: agent-aware
-  agent_readiness: 25.5
-  band: thin
+- agent_band: agent-native
+  agent_readiness: 39.6
+  band: developing
   in_catalog: true
-  kin_score: 35.7
+  kin_score: 50.1
   mcp: *id012
   name: Column
   slug: column
@@ -592,10 +592,10 @@ providers:
   tags: *id013
   url: /providers/column/
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.6
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 52.7
   mcp: *id014
   name: Discord
   slug: discord
@@ -603,10 +603,10 @@ providers:
   tags: *id015
   url: /providers/discord/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 46.6
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 74.7
   mcp: *id016
   name: Google Workspace
   slug: google-workspace
@@ -614,10 +614,10 @@ providers:
   tags: *id017
   url: /providers/google-workspace/
 - agent_band: agent-native
-  agent_readiness: 51.1
+  agent_readiness: 53.1
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 82.2
   mcp: *id018
   name: Plaid
   slug: plaid
@@ -625,7 +625,7 @@ providers:
   tags: *id019
   url: /providers/plaid/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -637,9 +637,9 @@ providers:
   url: /providers/stripe/
 - agent_band: agent-aware
   agent_readiness: 16.9
-  band: developing
+  band: thin
   in_catalog: true
-  kin_score: 43.6
+  kin_score: 31.3
   mcp: *id022
   name: TaxBandits
   slug: taxbandits
@@ -647,10 +647,10 @@ providers:
   tags: *id023
   url: /providers/taxbandits/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id024
   name: Twilio
   slug: twilio

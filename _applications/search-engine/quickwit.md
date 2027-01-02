@@ -52,10 +52,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.6
+    agent_readiness: 34.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 73.7
     mcp: &id001
       status: none
     slug: kinesis
@@ -81,11 +81,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -113,10 +113,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.4
+    agent_readiness: 36.9
     band: exemplar
     in_catalog: true
-    kin_score: 70.5
+    kin_score: 73.3
     mcp: &id005
       source: https://github.com/awslabs/mcp
       status: verified
@@ -143,11 +143,11 @@ integrations:
     via_parent: IT Application Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.8
+    agent_band: agent-ready
+    agent_readiness: 28.9
     band: developing
     in_catalog: true
-    kin_score: 51.4
+    kin_score: 52.3
     mcp: &id007
       status: none
     slug: apache-kafka
@@ -177,7 +177,7 @@ integrations:
     agent_readiness: 17.3
     band: thin
     in_catalog: true
-    kin_score: 30.7
+    kin_score: 31.5
     mcp: &id009
       status: none
     slug: apache-pulsar
@@ -204,10 +204,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id011
       source: https://github.com/microsoft/mcp
       status: verified
@@ -235,10 +235,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
-    band: strong
+    agent_readiness: 42.5
+    band: exemplar
     in_catalog: true
-    kin_score: 64.1
+    kin_score: 73.7
     mcp: &id013
       source: https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp
       status: verified
@@ -266,10 +266,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id015
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -295,21 +295,21 @@ noindex: false
 permalink: /applications/search-engine/quickwit/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 44.6
+  agent_readiness: 34.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 73.7
   mcp: *id001
   name: Amazon Kinesis
   slug: kinesis
   status: profiled
   tags: *id002
   url: /providers/kinesis/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id003
   name: Amazon S3
   slug: amazon-s3
@@ -317,21 +317,21 @@ providers:
   tags: *id004
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 34.4
+  agent_readiness: 36.9
   band: exemplar
   in_catalog: true
-  kin_score: 70.5
+  kin_score: 73.3
   mcp: *id005
   name: Amazon SQS
   slug: amazon-sqs
   status: profiled
   tags: *id006
   url: /providers/amazon-sqs/
-- agent_band: agent-aware
-  agent_readiness: 27.8
+- agent_band: agent-ready
+  agent_readiness: 28.9
   band: developing
   in_catalog: true
-  kin_score: 51.4
+  kin_score: 52.3
   mcp: *id007
   name: Apache Kafka
   slug: apache-kafka
@@ -342,7 +342,7 @@ providers:
   agent_readiness: 17.3
   band: thin
   in_catalog: true
-  kin_score: 30.7
+  kin_score: 31.5
   mcp: *id009
   name: Apache Pulsar
   slug: apache-pulsar
@@ -350,10 +350,10 @@ providers:
   tags: *id010
   url: /providers/apache-pulsar/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id011
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -361,10 +361,10 @@ providers:
   tags: *id012
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-ready
-  agent_readiness: 38.0
-  band: strong
+  agent_readiness: 42.5
+  band: exemplar
   in_catalog: true
-  kin_score: 64.1
+  kin_score: 73.7
   mcp: *id013
   name: Google Cloud Pub/Sub
   slug: google-cloud-pubsub
@@ -372,10 +372,10 @@ providers:
   tags: *id014
   url: /providers/google-cloud-pubsub/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id015
   name: Google Cloud Storage
   slug: gcp-cloud-storage

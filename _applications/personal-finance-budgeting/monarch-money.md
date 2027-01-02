@@ -66,10 +66,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
-    band: strong
+    agent_readiness: 60.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 73.1
     mcp: &id001
       source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
       status: verified
@@ -96,11 +96,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id003
       status: none
     slug: facebook
@@ -127,10 +127,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id005
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -158,10 +158,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.0
+    agent_readiness: 31.9
     band: thin
     in_catalog: true
-    kin_score: 37.4
+    kin_score: 39.0
     mcp: &id007
       source: https://developer.fullstory.com/mcp/introduction/
       status: documented
@@ -192,7 +192,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id009
       status: none
     slug: segment
@@ -219,10 +219,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id011
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -250,10 +250,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.9
+    agent_readiness: 49.7
     band: strong
     in_catalog: true
-    kin_score: 65.9
+    kin_score: 65.7
     mcp: &id013
       status: none
     slug: singular
@@ -278,21 +278,21 @@ noindex: false
 permalink: /applications/personal-finance-budgeting/monarch-money/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 56.9
-  band: strong
+  agent_readiness: 60.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   mcp: *id001
   name: Amplitude
   slug: amplitude
   status: profiled
   tags: *id002
   url: /providers/amplitude/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id003
   name: Facebook
   slug: facebook
@@ -300,10 +300,10 @@ providers:
   tags: *id004
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id005
   name: Firebase
   slug: google-firebase
@@ -311,10 +311,10 @@ providers:
   tags: *id006
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 30.0
+  agent_readiness: 31.9
   band: thin
   in_catalog: true
-  kin_score: 37.4
+  kin_score: 39.0
   mcp: *id007
   name: FullStory
   slug: fullstory
@@ -325,7 +325,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id009
   name: Segment
   slug: segment
@@ -333,10 +333,10 @@ providers:
   tags: *id010
   url: /providers/segment/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id011
   name: Sentry
   slug: sentry-system
@@ -344,10 +344,10 @@ providers:
   tags: *id012
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 48.9
+  agent_readiness: 49.7
   band: strong
   in_catalog: true
-  kin_score: 65.9
+  kin_score: 65.7
   mcp: *id013
   name: Singular
   slug: singular

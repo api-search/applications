@@ -79,10 +79,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 43.4
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.4
+    kin_score: 79.8
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -109,11 +109,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 42.2
+    agent_band: agent-ready
+    agent_readiness: 31.0
     band: exemplar
     in_catalog: true
-    kin_score: 73.8
+    kin_score: 77.1
     mcp: &id003
       source: https://docs.aws.amazon.com/agent-toolkit/latest/userguide/mcp-server.html
       status: documented
@@ -140,11 +140,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 42.9
+    agent_band: agent-ready
+    agent_readiness: 35.0
     band: exemplar
     in_catalog: true
-    kin_score: 71.1
+    kin_score: 72.3
     mcp: &id005
       status: none
     slug: amazon-inspector
@@ -171,10 +171,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.8
+    agent_readiness: 32.5
     band: exemplar
     in_catalog: true
-    kin_score: 80.1
+    kin_score: 85.1
     mcp: &id009
       source: https://github.com/awslabs/mcp
       status: verified
@@ -183,7 +183,7 @@ integrations:
     tags: &id010
     - Amazon Web Services
     - Audit
-    - CloudTrail
+    - Cloud Trail
     - Compliance
     url: /providers/amazon-cloudtrail/
   layer: domain
@@ -202,10 +202,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 52.8
     band: exemplar
     in_catalog: true
-    kin_score: 67.5
+    kin_score: 69.0
     mcp: &id017
       source: https://github.com/googleapis/mcp-toolbox
       status: verified
@@ -233,10 +233,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.2
+    kin_score: 4.5
     mcp: &id019
       status: unchecked
     slug: maltiverse
@@ -244,8 +244,8 @@ integrations:
     tags: &id020
     - Company
     - Cybersecurity
+    - Threat Feed
     - Threat Intelligence
-    - threat-feed
     url: /providers/maltiverse/
   layer: domain
   name: Maltiverse
@@ -263,10 +263,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.0
+    agent_readiness: 54.2
     band: exemplar
     in_catalog: true
-    kin_score: 76.0
+    kin_score: 74.5
     mcp: &id021
       source: https://github.com/microsoft/mcp
       status: verified
@@ -294,10 +294,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 54.4
+    agent_readiness: 62.5
     band: developing
     in_catalog: true
-    kin_score: 52.1
+    kin_score: 53.7
     mcp: &id027
       source: https://github.com/PagerDuty/pagerduty-mcp-server
       status: verified
@@ -328,7 +328,7 @@ integrations:
     agent_readiness: 18.6
     band: developing
     in_catalog: true
-    kin_score: 42.7
+    kin_score: 44.4
     mcp: &id029
       status: unknown
     slug: shuffle
@@ -355,10 +355,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id031
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -385,11 +385,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.1
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 36.6
+    band: developing
     in_catalog: true
-    kin_score: 39.0
+    kin_score: 49.3
     mcp: &id033
       source: https://github.com/VirusTotal/virustotal-mcp
       status: verified
@@ -420,7 +420,7 @@ integrations:
     agent_readiness: 25.9
     band: exemplar
     in_catalog: true
-    kin_score: 74.6
+    kin_score: 75.7
     mcp: &id007
       source: https://docs.aws.amazon.com/agent-toolkit/latest/userguide/mcp-server.html
       status: documented
@@ -447,11 +447,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 49.8
+    agent_band: agent-ready
+    agent_readiness: 36.6
     band: exemplar
     in_catalog: true
-    kin_score: 66.5
+    kin_score: 68.7
     mcp: &id011
       status: unknown
     slug: aws-security-hub
@@ -478,10 +478,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.4
-    band: developing
+    agent_readiness: 38.3
+    band: strong
     in_catalog: true
-    kin_score: 51.7
+    kin_score: 55.1
     mcp: &id013
       source: https://github.com/docker/mcp-gateway
       status: verified
@@ -509,10 +509,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id015
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -540,10 +540,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.0
+    agent_readiness: 42.6
     band: exemplar
     in_catalog: true
-    kin_score: 69.7
+    kin_score: 70.1
     mcp: &id023
       source: https://github.com/microsoft/mcp
       status: verified
@@ -571,10 +571,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.8
+    agent_readiness: 47.3
     band: exemplar
     in_catalog: true
-    kin_score: 70.1
+    kin_score: 72.4
     mcp: &id025
       source: https://learn.microsoft.com/en-us/microsoft-agent-365/tooling-servers-overview
       status: verified
@@ -600,32 +600,32 @@ noindex: false
 permalink: /applications/security-scanning/wazuh/
 providers:
 - agent_band: agent-native
-  agent_readiness: 43.4
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.4
+  kin_score: 79.8
   mcp: *id001
   name: Amazon CloudWatch Logs
   slug: amazon-cloudwatch
   status: profiled
   tags: *id002
   url: /providers/amazon-cloudwatch/
-- agent_band: agent-native
-  agent_readiness: 42.2
+- agent_band: agent-ready
+  agent_readiness: 31.0
   band: exemplar
   in_catalog: true
-  kin_score: 73.8
+  kin_score: 77.1
   mcp: *id003
   name: Amazon GuardDuty
   slug: amazon-guardduty
   status: profiled
   tags: *id004
   url: /providers/amazon-guardduty/
-- agent_band: agent-native
-  agent_readiness: 42.9
+- agent_band: agent-ready
+  agent_readiness: 35.0
   band: exemplar
   in_catalog: true
-  kin_score: 71.1
+  kin_score: 72.3
   mcp: *id005
   name: Amazon Inspector
   slug: amazon-inspector
@@ -636,7 +636,7 @@ providers:
   agent_readiness: 25.9
   band: exemplar
   in_catalog: true
-  kin_score: 74.6
+  kin_score: 75.7
   mcp: *id007
   name: Amazon Security Lake
   slug: amazon-security-lake
@@ -644,21 +644,21 @@ providers:
   tags: *id008
   url: /providers/amazon-security-lake/
 - agent_band: agent-ready
-  agent_readiness: 29.8
+  agent_readiness: 32.5
   band: exemplar
   in_catalog: true
-  kin_score: 80.1
+  kin_score: 85.1
   mcp: *id009
   name: AWS CloudTrail
   slug: amazon-cloudtrail
   status: profiled
   tags: *id010
   url: /providers/amazon-cloudtrail/
-- agent_band: agent-native
-  agent_readiness: 49.8
+- agent_band: agent-ready
+  agent_readiness: 36.6
   band: exemplar
   in_catalog: true
-  kin_score: 66.5
+  kin_score: 68.7
   mcp: *id011
   name: AWS Security Hub
   slug: aws-security-hub
@@ -666,10 +666,10 @@ providers:
   tags: *id012
   url: /providers/aws-security-hub/
 - agent_band: agent-ready
-  agent_readiness: 32.4
-  band: developing
+  agent_readiness: 38.3
+  band: strong
   in_catalog: true
-  kin_score: 51.7
+  kin_score: 55.1
   mcp: *id013
   name: Docker
   slug: docker
@@ -677,10 +677,10 @@ providers:
   tags: *id014
   url: /providers/docker/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id015
   name: GitHub
   slug: github
@@ -688,10 +688,10 @@ providers:
   tags: *id016
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 52.8
   band: exemplar
   in_catalog: true
-  kin_score: 67.5
+  kin_score: 69.0
   mcp: *id017
   name: Google Cloud
   slug: google-cloud-platform
@@ -699,10 +699,10 @@ providers:
   tags: *id018
   url: /providers/google-cloud-platform/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.2
+  kin_score: 4.5
   mcp: *id019
   name: Maltiverse
   slug: maltiverse
@@ -710,10 +710,10 @@ providers:
   tags: *id020
   url: /providers/maltiverse/
 - agent_band: agent-ready
-  agent_readiness: 45.0
+  agent_readiness: 54.2
   band: exemplar
   in_catalog: true
-  kin_score: 76.0
+  kin_score: 74.5
   mcp: *id021
   name: Microsoft Azure
   slug: microsoft-azure
@@ -721,10 +721,10 @@ providers:
   tags: *id022
   url: /providers/microsoft-azure/
 - agent_band: agent-ready
-  agent_readiness: 39.0
+  agent_readiness: 42.6
   band: exemplar
   in_catalog: true
-  kin_score: 69.7
+  kin_score: 70.1
   mcp: *id023
   name: Microsoft Graph
   slug: microsoft-graph
@@ -732,10 +732,10 @@ providers:
   tags: *id024
   url: /providers/microsoft-graph/
 - agent_band: agent-ready
-  agent_readiness: 42.8
+  agent_readiness: 47.3
   band: exemplar
   in_catalog: true
-  kin_score: 70.1
+  kin_score: 72.4
   mcp: *id025
   name: Office 365
   slug: microsoft-office-365
@@ -743,10 +743,10 @@ providers:
   tags: *id026
   url: /providers/microsoft-office-365/
 - agent_band: agent-ready
-  agent_readiness: 54.4
+  agent_readiness: 62.5
   band: developing
   in_catalog: true
-  kin_score: 52.1
+  kin_score: 53.7
   mcp: *id027
   name: PagerDuty
   slug: pagerduty
@@ -757,7 +757,7 @@ providers:
   agent_readiness: 18.6
   band: developing
   in_catalog: true
-  kin_score: 42.7
+  kin_score: 44.4
   mcp: *id029
   name: Shuffle
   slug: shuffle
@@ -765,21 +765,21 @@ providers:
   tags: *id030
   url: /providers/shuffle/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id031
   name: Slack
   slug: slack
   status: profiled
   tags: *id032
   url: /providers/slack/
-- agent_band: agent-aware
-  agent_readiness: 26.1
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 36.6
+  band: developing
   in_catalog: true
-  kin_score: 39.0
+  kin_score: 49.3
   mcp: *id033
   name: VirusTotal
   slug: virustotal

@@ -137,7 +137,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 31.0
     mcp: &id001
       status: none
     slug: branch-io
@@ -161,10 +161,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id007
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -192,10 +192,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.6
+    agent_readiness: 62.8
     band: exemplar
     in_catalog: true
-    kin_score: 78.1
+    kin_score: 78.6
     mcp: &id011
       source: https://support.optimizely.com/hc/en-us/articles/45320607594893
       status: documented
@@ -223,10 +223,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.6
+    agent_readiness: 22.0
     band: developing
     in_catalog: true
-    kin_score: 45.7
+    kin_score: 46.2
     mcp: &id013
       status: none
     slug: qualtrics
@@ -256,7 +256,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id025
       status: none
     slug: segment
@@ -283,10 +283,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 70.0
+    agent_readiness: 72.2
     band: exemplar
     in_catalog: true
-    kin_score: 87.3
+    kin_score: 84.6
     mcp: &id003
       source: https://www.canva.dev/docs/mcp/
       status: verified
@@ -313,11 +313,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id005
       status: none
     slug: facebook
@@ -344,10 +344,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.5
+    agent_readiness: 46.0
     band: exemplar
     in_catalog: true
-    kin_score: 77.8
+    kin_score: 78.0
     mcp: &id009
       status: none
     slug: linkedin
@@ -374,10 +374,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.6
+    agent_readiness: 52.1
     band: exemplar
     in_catalog: true
-    kin_score: 88.0
+    kin_score: 88.6
     mcp: &id015
       source: https://github.com/salesforcecli/mcp
       status: verified
@@ -405,10 +405,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 85.0
     mcp: &id017
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
@@ -436,10 +436,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 61.5
+    agent_readiness: 65.3
     band: exemplar
     in_catalog: true
-    kin_score: 78.2
+    kin_score: 75.7
     mcp: &id019
       source: https://developer.squareup.com/docs/mcp
       status: verified
@@ -467,10 +467,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 48.5
+    agent_readiness: 48.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.7
+    kin_score: 68.4
     mcp: &id021
       status: none
     slug: squarespace
@@ -497,7 +497,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -528,10 +528,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.2
+    agent_readiness: 46.0
     band: thin
     in_catalog: true
-    kin_score: 35.5
+    kin_score: 35.8
     mcp: &id027
       source: https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp
       status: verified
@@ -559,10 +559,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 37.7
     band: strong
     in_catalog: true
-    kin_score: 54.6
+    kin_score: 55.9
     mcp: &id029
       source: https://developer.woocommerce.com/docs/features/mcp/
       status: verified
@@ -590,10 +590,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.9
+    agent_readiness: 31.6
     band: developing
     in_catalog: true
-    kin_score: 46.6
+    kin_score: 46.9
     mcp: &id031
       source: https://github.com/WordPress/mcp-adapter
       status: verified
@@ -621,10 +621,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id033
       source: https://zapier.com/mcp
       status: verified
@@ -653,7 +653,7 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 31.0
   mcp: *id001
   name: Branch (branch.io)
   slug: branch-io
@@ -661,21 +661,21 @@ providers:
   tags: *id002
   url: /providers/branch-io/
 - agent_band: agent-native
-  agent_readiness: 70.0
+  agent_readiness: 72.2
   band: exemplar
   in_catalog: true
-  kin_score: 87.3
+  kin_score: 84.6
   mcp: *id003
   name: Canva
   slug: canva
   status: profiled
   tags: *id004
   url: /providers/canva/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id005
   name: Facebook
   slug: facebook
@@ -683,10 +683,10 @@ providers:
   tags: *id006
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id007
   name: Firebase (Crashlytics + Analytics)
   slug: google-firebase
@@ -694,10 +694,10 @@ providers:
   tags: *id008
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 46.5
+  agent_readiness: 46.0
   band: exemplar
   in_catalog: true
-  kin_score: 77.8
+  kin_score: 78.0
   mcp: *id009
   name: LinkedIn Lead Gen Forms
   slug: linkedin
@@ -705,10 +705,10 @@ providers:
   tags: *id010
   url: /providers/linkedin/
 - agent_band: agent-ready
-  agent_readiness: 61.6
+  agent_readiness: 62.8
   band: exemplar
   in_catalog: true
-  kin_score: 78.1
+  kin_score: 78.6
   mcp: *id011
   name: Optimizely
   slug: optimizely
@@ -716,10 +716,10 @@ providers:
   tags: *id012
   url: /providers/optimizely/
 - agent_band: agent-aware
-  agent_readiness: 19.6
+  agent_readiness: 22.0
   band: developing
   in_catalog: true
-  kin_score: 45.7
+  kin_score: 46.2
   mcp: *id013
   name: Qualtrics
   slug: qualtrics
@@ -727,10 +727,10 @@ providers:
   tags: *id014
   url: /providers/qualtrics/
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 52.1
   band: exemplar
   in_catalog: true
-  kin_score: 88.0
+  kin_score: 88.6
   mcp: *id015
   name: Salesforce
   slug: salesforce
@@ -738,10 +738,10 @@ providers:
   tags: *id016
   url: /providers/salesforce/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   mcp: *id017
   name: Shopify
   slug: shopify
@@ -749,10 +749,10 @@ providers:
   tags: *id018
   url: /providers/shopify/
 - agent_band: agent-native
-  agent_readiness: 61.5
+  agent_readiness: 65.3
   band: exemplar
   in_catalog: true
-  kin_score: 78.2
+  kin_score: 75.7
   mcp: *id019
   name: Square
   slug: square
@@ -760,10 +760,10 @@ providers:
   tags: *id020
   url: /providers/square/
 - agent_band: agent-native
-  agent_readiness: 48.5
+  agent_readiness: 48.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.7
+  kin_score: 68.4
   mcp: *id021
   name: Squarespace
   slug: squarespace
@@ -771,7 +771,7 @@ providers:
   tags: *id022
   url: /providers/squarespace/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -785,7 +785,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id025
   name: Twilio Segment
   slug: segment
@@ -793,10 +793,10 @@ providers:
   tags: *id026
   url: /providers/segment/
 - agent_band: agent-ready
-  agent_readiness: 47.2
+  agent_readiness: 46.0
   band: thin
   in_catalog: true
-  kin_score: 35.5
+  kin_score: 35.8
   mcp: *id027
   name: Wix
   slug: wix
@@ -804,10 +804,10 @@ providers:
   tags: *id028
   url: /providers/wix/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 37.7
   band: strong
   in_catalog: true
-  kin_score: 54.6
+  kin_score: 55.9
   mcp: *id029
   name: WooCommerce
   slug: woocommerce
@@ -815,10 +815,10 @@ providers:
   tags: *id030
   url: /providers/woocommerce/
 - agent_band: agent-ready
-  agent_readiness: 31.9
+  agent_readiness: 31.6
   band: developing
   in_catalog: true
-  kin_score: 46.6
+  kin_score: 46.9
   mcp: *id031
   name: WordPress
   slug: wordpress
@@ -826,10 +826,10 @@ providers:
   tags: *id032
   url: /providers/wordpress/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id033
   name: Zapier
   slug: zapier

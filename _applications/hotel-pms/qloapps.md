@@ -50,7 +50,7 @@ integrations:
     agent_readiness: 1.1
     band: thin
     in_catalog: true
-    kin_score: 26.4
+    kin_score: 26.8
     mcp: &id001
       status: unknown
     slug: duitku
@@ -77,10 +77,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id003
       source: https://github.com/google/mcp
       status: verified
@@ -107,11 +107,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id005
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -140,7 +140,7 @@ providers:
   agent_readiness: 1.1
   band: thin
   in_catalog: true
-  kin_score: 26.4
+  kin_score: 26.8
   mcp: *id001
   name: Duitku
   slug: duitku
@@ -148,21 +148,21 @@ providers:
   tags: *id002
   url: /providers/duitku/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id003
   name: Google Hotel Ads
   slug: google
   status: profiled
   tags: *id004
   url: /providers/google/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id005
   name: PayPal
   slug: paypal

@@ -102,10 +102,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -136,7 +136,7 @@ integrations:
     agent_readiness: 0.7
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 11.5
     mcp: &id003
       status: unchecked
     slug: cloverleaf-analytics
@@ -163,10 +163,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.1
+    agent_readiness: 21.7
     band: thin
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 33.4
     mcp: &id005
       status: unchecked
     slug: coherent-global
@@ -193,10 +193,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 50.1
     band: exemplar
     in_catalog: true
-    kin_score: 71.5
+    kin_score: 79.7
     mcp: &id007
       source: https://www.docusign.com/products/mcp
       status: documented
@@ -227,7 +227,7 @@ integrations:
     agent_readiness: 18.3
     band: minimal
     in_catalog: true
-    kin_score: 8.8
+    kin_score: 9.1
     mcp: &id009
       status: unchecked
     slug: five-sigma
@@ -254,10 +254,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.8
+    agent_readiness: 14.8
     band: thin
     in_catalog: true
-    kin_score: 29.3
+    kin_score: 29.4
     mcp: &id011
       status: unchecked
     slug: floatbot
@@ -287,7 +287,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.2
+    kin_score: 5.5
     mcp: &id013
       status: unchecked
     slug: quantee
@@ -317,7 +317,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.7
+    kin_score: 10.1
     mcp: &id015
       status: unknown
     slug: reserv
@@ -374,10 +374,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.7
+    kin_score: 7.6
     mcp: &id019
       status: unchecked
     slug: splice-software
@@ -404,10 +404,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.4
+    agent_readiness: 40.9
     band: strong
     in_catalog: true
-    kin_score: 64.8
+    kin_score: 63.6
     mcp: &id021
       status: unknown
     slug: unqork
@@ -434,10 +434,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 45.1
-    band: developing
+    agent_readiness: 47.0
+    band: strong
     in_catalog: true
-    kin_score: 48.9
+    kin_score: 62.5
     mcp: &id023
       status: none
     slug: worldpay
@@ -462,10 +462,10 @@ noindex: false
 permalink: /applications/insurance-policy-claims/socotra/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id001
   name: Amazon Web Services
   slug: amazon-web-services
@@ -476,7 +476,7 @@ providers:
   agent_readiness: 0.7
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 11.5
   mcp: *id003
   name: Cloverleaf Analytics
   slug: cloverleaf-analytics
@@ -484,10 +484,10 @@ providers:
   tags: *id004
   url: /providers/cloverleaf-analytics/
 - agent_band: agent-aware
-  agent_readiness: 24.1
+  agent_readiness: 21.7
   band: thin
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 33.4
   mcp: *id005
   name: Coherent
   slug: coherent-global
@@ -495,10 +495,10 @@ providers:
   tags: *id006
   url: /providers/coherent-global/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 50.1
   band: exemplar
   in_catalog: true
-  kin_score: 71.5
+  kin_score: 79.7
   mcp: *id007
   name: DocuSign
   slug: docusign
@@ -509,7 +509,7 @@ providers:
   agent_readiness: 18.3
   band: minimal
   in_catalog: true
-  kin_score: 8.8
+  kin_score: 9.1
   mcp: *id009
   name: Five Sigma
   slug: five-sigma
@@ -517,10 +517,10 @@ providers:
   tags: *id010
   url: /providers/five-sigma/
 - agent_band: agent-aware
-  agent_readiness: 17.8
+  agent_readiness: 14.8
   band: thin
   in_catalog: true
-  kin_score: 29.3
+  kin_score: 29.4
   mcp: *id011
   name: Floatbot
   slug: floatbot
@@ -531,7 +531,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.2
+  kin_score: 5.5
   mcp: *id013
   name: Quantee
   slug: quantee
@@ -542,7 +542,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.7
+  kin_score: 10.1
   mcp: *id015
   name: Reserv
   slug: reserv
@@ -561,10 +561,10 @@ providers:
   tags: *id018
   url: /providers/snapsheet/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.7
+  kin_score: 7.6
   mcp: *id019
   name: Splice Software
   slug: splice-software
@@ -572,10 +572,10 @@ providers:
   tags: *id020
   url: /providers/splice-software/
 - agent_band: agent-ready
-  agent_readiness: 41.4
+  agent_readiness: 40.9
   band: strong
   in_catalog: true
-  kin_score: 64.8
+  kin_score: 63.6
   mcp: *id021
   name: Unqork
   slug: unqork
@@ -583,10 +583,10 @@ providers:
   tags: *id022
   url: /providers/unqork/
 - agent_band: agent-native
-  agent_readiness: 45.1
-  band: developing
+  agent_readiness: 47.0
+  band: strong
   in_catalog: true
-  kin_score: 48.9
+  kin_score: 62.5
   mcp: *id023
   name: Worldpay
   slug: worldpay

@@ -110,10 +110,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id001
       status: none
     slug: microsoft-entra
@@ -143,7 +143,7 @@ integrations:
     agent_readiness: 26.3
     band: developing
     in_catalog: true
-    kin_score: 40.7
+    kin_score: 41.1
     mcp: &id003
       source: https://documentation.bamboohr.com/docs/mcp-server
       status: verified
@@ -171,10 +171,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.6
-    band: strong
+    agent_readiness: 55.6
+    band: exemplar
     in_catalog: true
-    kin_score: 63.0
+    kin_score: 78.7
     mcp: &id005
       source: https://developer.box.com/guides/box-mcp/
       status: verified
@@ -202,10 +202,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 50.1
     band: exemplar
     in_catalog: true
-    kin_score: 71.5
+    kin_score: 79.7
     mcp: &id007
       source: https://www.docusign.com/products/mcp
       status: documented
@@ -233,10 +233,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
-    band: developing
+    agent_readiness: 67.7
+    band: exemplar
     in_catalog: true
-    kin_score: 45.9
+    kin_score: 71.1
     mcp: &id009
       source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
       status: verified
@@ -264,10 +264,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
+    agent_readiness: 43.6
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 56.6
     mcp: &id011
       source: https://github.com/ChromeDevTools/chrome-devtools-mcp
       status: verified
@@ -295,10 +295,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 45.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.2
+    kin_score: 76.0
     mcp: &id013
       source: https://github.com/google/mcp
       status: verified
@@ -326,10 +326,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 46.6
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 74.7
     mcp: &id015
       source: https://github.com/gemini-cli-extensions/workspace
       status: verified
@@ -357,10 +357,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.7
+    agent_readiness: 51.0
     band: developing
     in_catalog: true
-    kin_score: 44.9
+    kin_score: 50.6
     mcp: &id017
       status: none
     slug: gusto
@@ -387,10 +387,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
+    agent_readiness: 44.6
     band: developing
     in_catalog: true
-    kin_score: 52.3
+    kin_score: 53.2
     mcp: &id019
       status: none
     slug: ironclad
@@ -398,8 +398,8 @@ integrations:
     tags: &id020
     - Contract Lifecycle Management
     - Contracts
+    - Legal Ops
     - Legal Tech
-    - LegalOps
     url: /providers/ironclad/
   layer: domain
   name: Ironclad
@@ -417,10 +417,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 64.4
+    agent_readiness: 68.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.4
+    kin_score: 91.0
     mcp: &id021
       source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
       status: verified
@@ -448,10 +448,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.3
-    band: thin
+    agent_readiness: 48.2
+    band: strong
     in_catalog: true
-    kin_score: 33.6
+    kin_score: 66.0
     mcp: &id023
       source: https://registry.modelcontextprotocol.io/v0/servers?search=jumpcloud
       status: verified
@@ -479,10 +479,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.9
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 50.9
+    kin_score: 54.1
     mcp: &id025
       status: none
     slug: microsoft-onedrive
@@ -512,7 +512,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 11.8
     mcp: &id027
       status: none
     slug: netsuite
@@ -539,10 +539,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.1
+    agent_readiness: 46.9
     band: exemplar
     in_catalog: true
-    kin_score: 81.8
+    kin_score: 79.3
     mcp: &id029
       source: https://developer.okta.com/docs/concepts/mcp-server/
       status: verified
@@ -573,7 +573,7 @@ integrations:
     agent_readiness: 24.3
     band: thin
     in_catalog: true
-    kin_score: 29.5
+    kin_score: 31.1
     mcp: &id031
       source: https://github.com/onelogin/onelogin-mcp
       status: verified
@@ -601,10 +601,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id033
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -635,7 +635,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 26.5
+    kin_score: 27.6
     mcp: &id035
       status: none
     slug: sage-intacct
@@ -662,10 +662,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id037
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -693,10 +693,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 36.8
     band: strong
     in_catalog: true
-    kin_score: 54.7
+    kin_score: 62.0
     mcp: &id039
       status: none
     slug: workday
@@ -721,10 +721,10 @@ noindex: false
 permalink: /applications/procurement-spend/vendr/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id001
   name: Azure Active Directory
   slug: microsoft-entra
@@ -735,7 +735,7 @@ providers:
   agent_readiness: 26.3
   band: developing
   in_catalog: true
-  kin_score: 40.7
+  kin_score: 41.1
   mcp: *id003
   name: BambooHR
   slug: bamboohr
@@ -743,10 +743,10 @@ providers:
   tags: *id004
   url: /providers/bamboohr/
 - agent_band: agent-ready
-  agent_readiness: 56.6
-  band: strong
+  agent_readiness: 55.6
+  band: exemplar
   in_catalog: true
-  kin_score: 63.0
+  kin_score: 78.7
   mcp: *id005
   name: Box
   slug: box
@@ -754,10 +754,10 @@ providers:
   tags: *id006
   url: /providers/box/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 50.1
   band: exemplar
   in_catalog: true
-  kin_score: 71.5
+  kin_score: 79.7
   mcp: *id007
   name: DocuSign
   slug: docusign
@@ -765,10 +765,10 @@ providers:
   tags: *id008
   url: /providers/docusign/
 - agent_band: agent-ready
-  agent_readiness: 44.8
-  band: developing
+  agent_readiness: 67.7
+  band: exemplar
   in_catalog: true
-  kin_score: 45.9
+  kin_score: 71.1
   mcp: *id009
   name: Dropbox
   slug: dropbox
@@ -776,10 +776,10 @@ providers:
   tags: *id010
   url: /providers/dropbox/
 - agent_band: agent-ready
-  agent_readiness: 39.9
+  agent_readiness: 43.6
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 56.6
   mcp: *id011
   name: Google Chrome
   slug: google-chrome
@@ -787,10 +787,10 @@ providers:
   tags: *id012
   url: /providers/google-chrome/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 45.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.2
+  kin_score: 76.0
   mcp: *id013
   name: Google Drive
   slug: google-drive
@@ -798,10 +798,10 @@ providers:
   tags: *id014
   url: /providers/google-drive/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 46.6
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 74.7
   mcp: *id015
   name: Google Workspace
   slug: google-workspace
@@ -809,10 +809,10 @@ providers:
   tags: *id016
   url: /providers/google-workspace/
 - agent_band: agent-ready
-  agent_readiness: 31.7
+  agent_readiness: 51.0
   band: developing
   in_catalog: true
-  kin_score: 44.9
+  kin_score: 50.6
   mcp: *id017
   name: Gusto
   slug: gusto
@@ -820,10 +820,10 @@ providers:
   tags: *id018
   url: /providers/gusto/
 - agent_band: agent-ready
-  agent_readiness: 35.0
+  agent_readiness: 44.6
   band: developing
   in_catalog: true
-  kin_score: 52.3
+  kin_score: 53.2
   mcp: *id019
   name: Ironclad
   slug: ironclad
@@ -831,10 +831,10 @@ providers:
   tags: *id020
   url: /providers/ironclad/
 - agent_band: agent-ready
-  agent_readiness: 64.4
+  agent_readiness: 68.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.4
+  kin_score: 91.0
   mcp: *id021
   name: Jira Service Management
   slug: jira
@@ -842,10 +842,10 @@ providers:
   tags: *id022
   url: /providers/jira/
 - agent_band: agent-ready
-  agent_readiness: 31.3
-  band: thin
+  agent_readiness: 48.2
+  band: strong
   in_catalog: true
-  kin_score: 33.6
+  kin_score: 66.0
   mcp: *id023
   name: JumpCloud
   slug: jumpcloud
@@ -853,10 +853,10 @@ providers:
   tags: *id024
   url: /providers/jumpcloud/
 - agent_band: agent-aware
-  agent_readiness: 25.9
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 50.9
+  kin_score: 54.1
   mcp: *id025
   name: Microsoft OneDrive
   slug: microsoft-onedrive
@@ -867,7 +867,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 11.8
   mcp: *id027
   name: NetSuite
   slug: netsuite
@@ -875,10 +875,10 @@ providers:
   tags: *id028
   url: /providers/netsuite/
 - agent_band: agent-ready
-  agent_readiness: 47.1
+  agent_readiness: 46.9
   band: exemplar
   in_catalog: true
-  kin_score: 81.8
+  kin_score: 79.3
   mcp: *id029
   name: Okta
   slug: okta
@@ -889,7 +889,7 @@ providers:
   agent_readiness: 24.3
   band: thin
   in_catalog: true
-  kin_score: 29.5
+  kin_score: 31.1
   mcp: *id031
   name: OneLogin
   slug: onelogin
@@ -897,10 +897,10 @@ providers:
   tags: *id032
   url: /providers/onelogin/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id033
   name: QuickBooks
   slug: quickbooks
@@ -911,7 +911,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 26.5
+  kin_score: 27.6
   mcp: *id035
   name: Sage Intacct
   slug: sage-intacct
@@ -919,10 +919,10 @@ providers:
   tags: *id036
   url: /providers/sage-intacct/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id037
   name: Slack
   slug: slack
@@ -930,10 +930,10 @@ providers:
   tags: *id038
   url: /providers/slack/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 36.8
   band: strong
   in_catalog: true
-  kin_score: 54.7
+  kin_score: 62.0
   mcp: *id039
   name: Workday
   slug: workday

@@ -81,11 +81,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -113,10 +113,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id003
       source: https://github.com/microsoft/mcp
       status: verified
@@ -144,10 +144,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.1
-    band: strong
+    agent_readiness: 44.5
+    band: exemplar
     in_catalog: true
-    kin_score: 61.4
+    kin_score: 76.1
     mcp: &id005
       source: https://github.com/DeepL/deepl-mcp-server
       status: verified
@@ -178,7 +178,7 @@ integrations:
     agent_readiness: 28.5
     band: exemplar
     in_catalog: true
-    kin_score: 78.4
+    kin_score: 76.2
     mcp: &id007
       source: https://www.elastic.co/docs/solutions/search/mcp
       status: verified
@@ -207,9 +207,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 17.5
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 31.1
+    kin_score: 41.3
     mcp: &id009
       status: none
     slug: hcaptcha
@@ -236,10 +236,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.3
+    agent_readiness: 25.7
     band: emerging
     in_catalog: true
-    kin_score: 24.3
+    kin_score: 24.1
     mcp: &id011
       source: https://github.com/LibreTranslate/LibreTranslate-MCP
       status: verified
@@ -270,7 +270,7 @@ integrations:
     agent_readiness: 19.2
     band: thin
     in_catalog: true
-    kin_score: 34.5
+    kin_score: 36.0
     mcp: &id013
       status: none
     slug: openstack
@@ -300,7 +300,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.1
     mcp: &id015
       status: none
     slug: postgresql
@@ -327,10 +327,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.5
+    agent_readiness: 41.2
     band: developing
     in_catalog: true
-    kin_score: 46.5
+    kin_score: 49.5
     mcp: &id017
       source: https://github.com/redis/mcp-redis
       status: verified
@@ -355,11 +355,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/social-network/mastodon/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -367,10 +367,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id003
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -378,10 +378,10 @@ providers:
   tags: *id004
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-ready
-  agent_readiness: 36.1
-  band: strong
+  agent_readiness: 44.5
+  band: exemplar
   in_catalog: true
-  kin_score: 61.4
+  kin_score: 76.1
   mcp: *id005
   name: DeepL
   slug: deepl
@@ -392,7 +392,7 @@ providers:
   agent_readiness: 28.5
   band: exemplar
   in_catalog: true
-  kin_score: 78.4
+  kin_score: 76.2
   mcp: *id007
   name: Elasticsearch
   slug: elastic
@@ -401,9 +401,9 @@ providers:
   url: /providers/elastic/
 - agent_band: agent-aware
   agent_readiness: 17.5
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 31.1
+  kin_score: 41.3
   mcp: *id009
   name: hCaptcha
   slug: hcaptcha
@@ -411,10 +411,10 @@ providers:
   tags: *id010
   url: /providers/hcaptcha/
 - agent_band: agent-aware
-  agent_readiness: 23.3
+  agent_readiness: 25.7
   band: emerging
   in_catalog: true
-  kin_score: 24.3
+  kin_score: 24.1
   mcp: *id011
   name: LibreTranslate
   slug: libre-translate
@@ -425,7 +425,7 @@ providers:
   agent_readiness: 19.2
   band: thin
   in_catalog: true
-  kin_score: 34.5
+  kin_score: 36.0
   mcp: *id013
   name: OpenStack Swift
   slug: openstack
@@ -436,7 +436,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.1
   mcp: *id015
   name: PostgreSQL
   slug: postgresql
@@ -444,10 +444,10 @@ providers:
   tags: *id016
   url: /providers/postgresql/
 - agent_band: agent-ready
-  agent_readiness: 41.5
+  agent_readiness: 41.2
   band: developing
   in_catalog: true
-  kin_score: 46.5
+  kin_score: 49.5
   mcp: *id017
   name: Redis
   slug: redis

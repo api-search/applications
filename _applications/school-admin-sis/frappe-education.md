@@ -45,11 +45,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_band: agent-ready
+    agent_readiness: 29.4
     band: thin
     in_catalog: true
-    kin_score: 33.4
+    kin_score: 34.5
     mcp: &id001
       source: https://github.com/frappe/mcp
       status: verified
@@ -76,11 +76,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.7
+    agent_band: agent-ready
+    agent_readiness: 45.2
     band: developing
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 52.1
     mcp: &id003
       source: https://github.com/razorpay/razorpay-mcp-server
       status: verified
@@ -105,22 +105,22 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/school-admin-sis/frappe-education/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 25.7
+- agent_band: agent-ready
+  agent_readiness: 29.4
   band: thin
   in_catalog: true
-  kin_score: 33.4
+  kin_score: 34.5
   mcp: *id001
   name: ERPNext
   slug: erpnext
   status: profiled
   tags: *id002
   url: /providers/erpnext/
-- agent_band: agent-aware
-  agent_readiness: 27.7
+- agent_band: agent-ready
+  agent_readiness: 45.2
   band: developing
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 52.1
   mcp: *id003
   name: Razorpay
   slug: razorpay

@@ -64,10 +64,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id002
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -95,10 +95,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id004
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -126,10 +126,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id006
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -172,10 +172,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id008
       status: none
     slug: google-tag-manager
@@ -200,10 +200,10 @@ noindex: false
 permalink: /applications/loyalty-rewards/honey/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id002
   name: AppsFlyer
   slug: appsflyer
@@ -211,10 +211,10 @@ providers:
   tags: *id003
   url: /providers/appsflyer/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id004
   name: Google Analytics
   slug: google-analytics
@@ -222,10 +222,10 @@ providers:
   tags: *id005
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id006
   name: Google CrashLytics
   slug: google-firebase
@@ -233,10 +233,10 @@ providers:
   tags: *id007
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id008
   name: Google Tag Manager
   slug: google-tag-manager

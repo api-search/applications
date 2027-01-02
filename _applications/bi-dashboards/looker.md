@@ -84,10 +84,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.8
+    agent_readiness: 44.1
     band: strong
     in_catalog: true
-    kin_score: 60.7
+    kin_score: 62.6
     mcp: &id001
       source: https://docs.actian.com/mcp-server/
       status: verified
@@ -140,11 +140,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 44.8
-    band: strong
+    agent_band: agent-ready
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.3
+    kin_score: 66.9
     mcp: &id005
       source: https://github.com/awslabs/mcp
       status: verified
@@ -172,10 +172,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
+    agent_readiness: 35.4
     band: strong
     in_catalog: true
-    kin_score: 65.7
+    kin_score: 66.4
     mcp: &id007
       source: https://github.com/awslabs/mcp
       status: documented
@@ -202,11 +202,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 44.5
+    agent_band: agent-ready
+    agent_readiness: 36.2
     band: exemplar
     in_catalog: true
-    kin_score: 75.1
+    kin_score: 78.1
     mcp: &id009
       source: https://github.com/awslabs/mcp/tree/main/src/redshift-mcp-server
       status: verified
@@ -235,9 +235,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 19.0
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 38.7
+    kin_score: 41.2
     mcp: &id011
       status: none
     slug: apache-druid
@@ -264,10 +264,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 16.8
+    agent_readiness: 21.6
     band: thin
     in_catalog: true
-    kin_score: 32.9
+    kin_score: 34.7
     mcp: &id013
       status: none
     slug: apache-hive
@@ -294,10 +294,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.8
+    kin_score: 14.2
     mcp: &id015
       status: unchecked
     slug: apache-impala
@@ -325,9 +325,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 18.6
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 38.3
+    kin_score: 40.4
     mcp: &id017
       status: none
     slug: apache-spark
@@ -354,10 +354,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.8
-    band: strong
+    agent_readiness: 27.6
+    band: exemplar
     in_catalog: true
-    kin_score: 62.9
+    kin_score: 69.0
     mcp: &id019
       status: none
     slug: microsoft-azure-synapse-analytics
@@ -384,10 +384,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.5
+    agent_readiness: 59.8
     band: exemplar
     in_catalog: true
-    kin_score: 77.1
+    kin_score: 75.6
     mcp: &id021
       source: https://github.com/ClickHouse/mcp-clickhouse
       status: verified
@@ -441,10 +441,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 65.5
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 58.7
+    kin_score: 60.6
     mcp: &id025
       source: https://docs.databricks.com/aws/en/generative-ai/mcp/
       status: verified
@@ -472,10 +472,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 16.5
+    agent_readiness: 15.2
     band: thin
     in_catalog: true
-    kin_score: 34.7
+    kin_score: 37.4
     mcp: &id027
       source: https://community.denodo.com/docs/html/document/denodoconnects/9.1/en/Denodo%20MCP%20Server%20-%20User%20Manual
       status: verified
@@ -503,10 +503,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 5.8
+    agent_readiness: 10.0
     band: developing
     in_catalog: true
-    kin_score: 51.5
+    kin_score: 52.9
     mcp: &id029
       source: https://github.com/dremio/dremio-mcp
       status: verified
@@ -534,10 +534,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 15.5
+    agent_readiness: 17.4
     band: emerging
     in_catalog: true
-    kin_score: 22.6
+    kin_score: 25.2
     mcp: &id031
       status: unchecked
     slug: exasol
@@ -567,7 +567,7 @@ integrations:
     agent_readiness: 40.8
     band: strong
     in_catalog: true
-    kin_score: 57.1
+    kin_score: 60.8
     mcp: &id033
       source: https://cloud.google.com/bigquery/docs/use-bigquery-mcp
       status: verified
@@ -595,10 +595,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.1
-    band: strong
+    agent_readiness: 42.1
+    band: exemplar
     in_catalog: true
-    kin_score: 64.4
+    kin_score: 69.2
     mcp: &id035
       source: https://github.com/googleapis/mcp-toolbox
       status: verified
@@ -626,10 +626,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.9
-    band: strong
+    agent_readiness: 38.7
+    band: exemplar
     in_catalog: true
-    kin_score: 65.9
+    kin_score: 70.6
     mcp: &id037
       source: https://sqladmin.googleapis.com/mcp
       status: verified
@@ -684,9 +684,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 22.6
+    kin_score: 27.0
     mcp: &id041
       status: none
     slug: netezza
@@ -713,10 +713,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.8
+    agent_readiness: 27.9
     band: developing
     in_catalog: true
-    kin_score: 41.2
+    kin_score: 42.4
     mcp: &id043
       status: unchecked
     slug: mariadb
@@ -743,10 +743,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.9
+    agent_readiness: 34.2
     band: exemplar
     in_catalog: true
-    kin_score: 67.0
+    kin_score: 68.4
     mcp: &id045
       source: https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/
       status: verified
@@ -774,10 +774,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.1
+    agent_readiness: 62.4
     band: exemplar
     in_catalog: true
-    kin_score: 79.9
+    kin_score: 77.9
     mcp: &id047
       source: https://github.com/mongodb-js/mongodb-mcp-server
       status: verified
@@ -808,7 +808,7 @@ integrations:
     agent_readiness: 19.2
     band: thin
     in_catalog: true
-    kin_score: 30.5
+    kin_score: 30.9
     mcp: &id049
       status: none
     slug: mysql
@@ -835,10 +835,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.8
-    band: exemplar
+    agent_readiness: 42.4
+    band: strong
     in_catalog: true
-    kin_score: 70.4
+    kin_score: 64.4
     mcp: &id051
       source: https://github.com/oracle/mcp
       status: verified
@@ -869,7 +869,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.1
     mcp: &id053
       status: none
     slug: postgresql
@@ -899,7 +899,7 @@ integrations:
     agent_readiness: 27.2
     band: thin
     in_catalog: true
-    kin_score: 34.3
+    kin_score: 35.4
     mcp: &id055
       status: none
     slug: presto-foundation
@@ -929,7 +929,7 @@ integrations:
     agent_readiness: 31.3
     band: developing
     in_catalog: true
-    kin_score: 44.8
+    kin_score: 46.0
     mcp: &id057
       status: none
     slug: sap-hana
@@ -959,7 +959,7 @@ integrations:
     agent_readiness: 31.6
     band: developing
     in_catalog: true
-    kin_score: 50.9
+    kin_score: 52.7
     mcp: &id059
       source: https://github.com/singlestore-labs/mcp-server-singlestore
       status: verified
@@ -987,10 +987,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 44.9
+    agent_readiness: 49.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.3
+    kin_score: 81.9
     mcp: &id061
       source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
       status: verified
@@ -1017,11 +1017,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.7
+    agent_band: agent-ready
+    agent_readiness: 30.6
     band: developing
     in_catalog: true
-    kin_score: 52.8
+    kin_score: 54.0
     mcp: &id063
       source: https://github.com/Teradata/teradata-mcp-server
       status: verified
@@ -1049,10 +1049,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.3
+    agent_readiness: 26.5
     band: thin
     in_catalog: true
-    kin_score: 33.3
+    kin_score: 35.0
     mcp: &id065
       status: none
     slug: trino
@@ -1082,7 +1082,7 @@ integrations:
     agent_readiness: 26.4
     band: emerging
     in_catalog: true
-    kin_score: 22.9
+    kin_score: 23.6
     mcp: &id067
       status: none
     slug: vertica
@@ -1107,10 +1107,10 @@ noindex: false
 permalink: /applications/bi-dashboards/looker/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 43.8
+  agent_readiness: 44.1
   band: strong
   in_catalog: true
-  kin_score: 60.7
+  kin_score: 62.6
   mcp: *id001
   name: Actian (Avalanche / Vector)
   slug: actian
@@ -1128,11 +1128,11 @@ providers:
   status: queued for profiling
   tags: *id004
   url: null
-- agent_band: agent-native
-  agent_readiness: 44.8
-  band: strong
+- agent_band: agent-ready
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.3
+  kin_score: 66.9
   mcp: *id005
   name: Amazon Athena
   slug: amazon-athena
@@ -1140,21 +1140,21 @@ providers:
   tags: *id006
   url: /providers/amazon-athena/
 - agent_band: agent-ready
-  agent_readiness: 34.9
+  agent_readiness: 35.4
   band: strong
   in_catalog: true
-  kin_score: 65.7
+  kin_score: 66.4
   mcp: *id007
   name: Amazon Aurora
   slug: amazon-aurora
   status: profiled
   tags: *id008
   url: /providers/amazon-aurora/
-- agent_band: agent-native
-  agent_readiness: 44.5
+- agent_band: agent-ready
+  agent_readiness: 36.2
   band: exemplar
   in_catalog: true
-  kin_score: 75.1
+  kin_score: 78.1
   mcp: *id009
   name: Amazon Redshift
   slug: amazon-redshift
@@ -1163,9 +1163,9 @@ providers:
   url: /providers/amazon-redshift/
 - agent_band: agent-aware
   agent_readiness: 19.0
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 38.7
+  kin_score: 41.2
   mcp: *id011
   name: Apache Druid
   slug: apache-druid
@@ -1173,10 +1173,10 @@ providers:
   tags: *id012
   url: /providers/apache-druid/
 - agent_band: agent-aware
-  agent_readiness: 16.8
+  agent_readiness: 21.6
   band: thin
   in_catalog: true
-  kin_score: 32.9
+  kin_score: 34.7
   mcp: *id013
   name: Apache Hive
   slug: apache-hive
@@ -1184,10 +1184,10 @@ providers:
   tags: *id014
   url: /providers/apache-hive/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.8
+  kin_score: 14.2
   mcp: *id015
   name: Apache Impala
   slug: apache-impala
@@ -1196,9 +1196,9 @@ providers:
   url: /providers/apache-impala/
 - agent_band: agent-aware
   agent_readiness: 18.6
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 38.3
+  kin_score: 40.4
   mcp: *id017
   name: Apache Spark SQL
   slug: apache-spark
@@ -1206,10 +1206,10 @@ providers:
   tags: *id018
   url: /providers/apache-spark/
 - agent_band: agent-aware
-  agent_readiness: 24.8
-  band: strong
+  agent_readiness: 27.6
+  band: exemplar
   in_catalog: true
-  kin_score: 62.9
+  kin_score: 69.0
   mcp: *id019
   name: Azure Synapse Analytics
   slug: microsoft-azure-synapse-analytics
@@ -1217,10 +1217,10 @@ providers:
   tags: *id020
   url: /providers/microsoft-azure-synapse-analytics/
 - agent_band: agent-ready
-  agent_readiness: 58.5
+  agent_readiness: 59.8
   band: exemplar
   in_catalog: true
-  kin_score: 77.1
+  kin_score: 75.6
   mcp: *id021
   name: ClickHouse
   slug: clickhouse
@@ -1239,10 +1239,10 @@ providers:
   tags: *id024
   url: null
 - agent_band: agent-native
-  agent_readiness: 65.5
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 58.7
+  kin_score: 60.6
   mcp: *id025
   name: Databricks
   slug: databricks
@@ -1250,10 +1250,10 @@ providers:
   tags: *id026
   url: /providers/databricks/
 - agent_band: agent-aware
-  agent_readiness: 16.5
+  agent_readiness: 15.2
   band: thin
   in_catalog: true
-  kin_score: 34.7
+  kin_score: 37.4
   mcp: *id027
   name: Denodo
   slug: denodo
@@ -1261,10 +1261,10 @@ providers:
   tags: *id028
   url: /providers/denodo/
 - agent_band: agent-aware
-  agent_readiness: 5.8
+  agent_readiness: 10.0
   band: developing
   in_catalog: true
-  kin_score: 51.5
+  kin_score: 52.9
   mcp: *id029
   name: Dremio
   slug: dremio
@@ -1272,10 +1272,10 @@ providers:
   tags: *id030
   url: /providers/dremio/
 - agent_band: agent-aware
-  agent_readiness: 15.5
+  agent_readiness: 17.4
   band: emerging
   in_catalog: true
-  kin_score: 22.6
+  kin_score: 25.2
   mcp: *id031
   name: Exasol
   slug: exasol
@@ -1286,7 +1286,7 @@ providers:
   agent_readiness: 40.8
   band: strong
   in_catalog: true
-  kin_score: 57.1
+  kin_score: 60.8
   mcp: *id033
   name: Google BigQuery
   slug: google-bigquery
@@ -1294,10 +1294,10 @@ providers:
   tags: *id034
   url: /providers/google-bigquery/
 - agent_band: agent-ready
-  agent_readiness: 37.1
-  band: strong
+  agent_readiness: 42.1
+  band: exemplar
   in_catalog: true
-  kin_score: 64.4
+  kin_score: 69.2
   mcp: *id035
   name: Google Cloud Spanner
   slug: google-cloud-spanner
@@ -1305,10 +1305,10 @@ providers:
   tags: *id036
   url: /providers/google-cloud-spanner/
 - agent_band: agent-ready
-  agent_readiness: 36.9
-  band: strong
+  agent_readiness: 38.7
+  band: exemplar
   in_catalog: true
-  kin_score: 65.9
+  kin_score: 70.6
   mcp: *id037
   name: Google Cloud SQL
   slug: google-cloud-sql
@@ -1328,9 +1328,9 @@ providers:
   url: null
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 22.6
+  kin_score: 27.0
   mcp: *id041
   name: IBM Netezza
   slug: netezza
@@ -1338,10 +1338,10 @@ providers:
   tags: *id042
   url: /providers/netezza/
 - agent_band: agent-aware
-  agent_readiness: 24.8
+  agent_readiness: 27.9
   band: developing
   in_catalog: true
-  kin_score: 41.2
+  kin_score: 42.4
   mcp: *id043
   name: MariaDB
   slug: mariadb
@@ -1349,10 +1349,10 @@ providers:
   tags: *id044
   url: /providers/mariadb/
 - agent_band: agent-ready
-  agent_readiness: 31.9
+  agent_readiness: 34.2
   band: exemplar
   in_catalog: true
-  kin_score: 67.0
+  kin_score: 68.4
   mcp: *id045
   name: Microsoft SQL Server
   slug: microsoft-sql-server
@@ -1360,10 +1360,10 @@ providers:
   tags: *id046
   url: /providers/microsoft-sql-server/
 - agent_band: agent-ready
-  agent_readiness: 59.1
+  agent_readiness: 62.4
   band: exemplar
   in_catalog: true
-  kin_score: 79.9
+  kin_score: 77.9
   mcp: *id047
   name: MongoDB
   slug: mongodb
@@ -1374,7 +1374,7 @@ providers:
   agent_readiness: 19.2
   band: thin
   in_catalog: true
-  kin_score: 30.5
+  kin_score: 30.9
   mcp: *id049
   name: MySQL
   slug: mysql
@@ -1382,10 +1382,10 @@ providers:
   tags: *id050
   url: /providers/mysql/
 - agent_band: agent-ready
-  agent_readiness: 59.8
-  band: exemplar
+  agent_readiness: 42.4
+  band: strong
   in_catalog: true
-  kin_score: 70.4
+  kin_score: 64.4
   mcp: *id051
   name: Oracle Database
   slug: oracle
@@ -1396,7 +1396,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.1
   mcp: *id053
   name: PostgreSQL
   slug: postgresql
@@ -1407,7 +1407,7 @@ providers:
   agent_readiness: 27.2
   band: thin
   in_catalog: true
-  kin_score: 34.3
+  kin_score: 35.4
   mcp: *id055
   name: Presto (PrestoDB)
   slug: presto-foundation
@@ -1418,7 +1418,7 @@ providers:
   agent_readiness: 31.3
   band: developing
   in_catalog: true
-  kin_score: 44.8
+  kin_score: 46.0
   mcp: *id057
   name: SAP HANA
   slug: sap-hana
@@ -1429,7 +1429,7 @@ providers:
   agent_readiness: 31.6
   band: developing
   in_catalog: true
-  kin_score: 50.9
+  kin_score: 52.7
   mcp: *id059
   name: SingleStore
   slug: singlestore
@@ -1437,21 +1437,21 @@ providers:
   tags: *id060
   url: /providers/singlestore/
 - agent_band: agent-native
-  agent_readiness: 44.9
+  agent_readiness: 49.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.3
+  kin_score: 81.9
   mcp: *id061
   name: Snowflake
   slug: snowflake
   status: profiled
   tags: *id062
   url: /providers/snowflake/
-- agent_band: agent-aware
-  agent_readiness: 27.7
+- agent_band: agent-ready
+  agent_readiness: 30.6
   band: developing
   in_catalog: true
-  kin_score: 52.8
+  kin_score: 54.0
   mcp: *id063
   name: Teradata
   slug: teradata
@@ -1459,10 +1459,10 @@ providers:
   tags: *id064
   url: /providers/teradata/
 - agent_band: agent-aware
-  agent_readiness: 24.3
+  agent_readiness: 26.5
   band: thin
   in_catalog: true
-  kin_score: 33.3
+  kin_score: 35.0
   mcp: *id065
   name: Trino
   slug: trino
@@ -1473,7 +1473,7 @@ providers:
   agent_readiness: 26.4
   band: emerging
   in_catalog: true
-  kin_score: 22.9
+  kin_score: 23.6
   mcp: *id067
   name: Vertica
   slug: vertica

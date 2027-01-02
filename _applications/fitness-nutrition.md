@@ -1580,8 +1580,8 @@ apps:
   url: https://www.loseit.com/
 author: API Evangelist
 candidates:
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.3
   band: developing
   capability:
     attribution: Turbo EA
@@ -1591,7 +1591,7 @@ candidates:
     url: /capabilities/geospatial-survey-management/
     via_parent: null
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 53.8
   mcp:
     status: none
   name: openstreetmap
@@ -1769,17 +1769,17 @@ stack:
       url: /capabilities/wearable-health-data-sync/
       via_parent: null
     providers:
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 16.9
       apps:
       - Cronometer
       - Endurain
       - MyFitnessPal
       - SparkyFitness
       - Strava
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 28.5
       mcp:
         status: none
       name: garmin
@@ -1797,7 +1797,7 @@ stack:
       tier: observed
       url: /providers/garmin/
     - agent_band: agent-ready
-      agent_readiness: 30.7
+      agent_readiness: 29.9
       apps:
       - Cronometer
       - MyFitnessPal
@@ -1805,7 +1805,7 @@ stack:
       - Strava
       band: strong
       in_catalog: true
-      kin_score: 61.5
+      kin_score: 61.1
       mcp:
         status: none
       name: fitbit
@@ -1823,7 +1823,7 @@ stack:
       tier: declared
       url: /providers/fitbit/
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 33.0
       apps:
       - Cronometer
       - MyFitnessPal
@@ -1831,7 +1831,7 @@ stack:
       - Strava
       band: developing
       in_catalog: true
-      kin_score: 43.9
+      kin_score: 53.5
       mcp:
         status: unknown
       name: polar
@@ -1849,14 +1849,14 @@ stack:
       tier: declared
       url: /providers/polar/
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Lose It!
       - MyFitnessPal
       - SparkyFitness
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp: &id005
         source: https://github.com/google/mcp
         status: verified
@@ -1875,39 +1875,14 @@ stack:
       tier: declared
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 36.5
-      apps:
-      - Cronometer
-      - Lose It!
-      - SparkyFitness
-      band: developing
-      in_catalog: true
-      kin_score: 52.9
-      mcp:
-        status: none
-      name: apple
-      slug: apple
-      sources:
-      - https://cronometer.com/
-      - https://raw.githubusercontent.com/CodeWithCJ/SparkyFitness/main/README.md
-      - https://www.loseit.com/
-      status: profiled
-      tags:
-      - Apple
-      - Developers
-      - iOS
-      - macOS
-      tier: declared
-      url: /providers/apple/
-    - agent_band: agent-aware
-      agent_readiness: 27.5
+      agent_readiness: 39.2
       apps:
       - Cronometer
       - SparkyFitness
       - Strava
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.4
+      kin_score: 57.7
       mcp:
         status: none
       name: oura-ring
@@ -1924,15 +1899,40 @@ stack:
       - Fitness
       tier: declared
       url: /providers/oura-ring/
-    - agent_band: agent-aware
-      agent_readiness: 25.4
+    - agent_band: agent-ready
+      agent_readiness: 39.9
+      apps:
+      - Cronometer
+      - Lose It!
+      - SparkyFitness
+      band: strong
+      in_catalog: true
+      kin_score: 57.6
+      mcp:
+        status: none
+      name: apple
+      slug: apple
+      sources:
+      - https://cronometer.com/
+      - https://raw.githubusercontent.com/CodeWithCJ/SparkyFitness/main/README.md
+      - https://www.loseit.com/
+      status: profiled
+      tags:
+      - Apple
+      - Developers
+      - iOS
+      - macOS
+      tier: declared
+      url: /providers/apple/
+    - agent_band: agent-ready
+      agent_readiness: 46.7
       apps:
       - Cronometer
       - MyFitnessPal
       - SparkyFitness
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.4
+      kin_score: 51.4
       mcp:
         status: none
       name: withings
@@ -1950,13 +1950,13 @@ stack:
       tier: declared
       url: /providers/withings/
     - agent_band: agent-ready
-      agent_readiness: 34.3
+      agent_readiness: 38.5
       apps:
       - Cronometer
       - Strava
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.1
+      kin_score: 57.2
       mcp:
         status: none
       name: whoop
@@ -1972,14 +1972,14 @@ stack:
       - Wearables
       tier: declared
       url: /providers/whoop/
-    - agent_band: agent-aware
-      agent_readiness: 27.7
+    - agent_band: agent-ready
+      agent_readiness: 33.2
       apps:
       - SparkyFitness
       - Strava
       band: thin
       in_catalog: true
-      kin_score: 35.8
+      kin_score: 36.1
       mcp:
         source: https://github.com/coroslab/COROS-MCP
         status: verified
@@ -1996,34 +1996,13 @@ stack:
       - Wearables
       tier: declared
       url: /providers/coros/
-    - agent_band: agent-aware
-      agent_readiness: 17.1
-      apps:
-      - Strava
-      band: thin
-      in_catalog: true
-      kin_score: 34.3
-      mcp:
-        status: none
-      name: suunto
-      slug: suunto
-      sources:
-      - https://support.strava.com/hc/en-us/articles/223297187
-      status: profiled
-      tags:
-      - Company
-      - Outdoor
-      - Sports
-      - Wearables
-      tier: declared
-      url: /providers/suunto/
     - agent_band: agent-ready
-      agent_readiness: 36.6
+      agent_readiness: 41.4
       apps:
       - Strava
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.2
+      kin_score: 39.7
       mcp:
         status: none
       name: samsung
@@ -2038,6 +2017,27 @@ stack:
       - Mobile
       tier: declared
       url: /providers/samsung/
+    - agent_band: agent-aware
+      agent_readiness: 17.1
+      apps:
+      - Strava
+      band: thin
+      in_catalog: true
+      kin_score: 35.4
+      mcp:
+        status: none
+      name: suunto
+      slug: suunto
+      sources:
+      - https://support.strava.com/hc/en-us/articles/223297187
+      status: profiled
+      tags:
+      - Company
+      - Outdoor
+      - Sports
+      - Wearables
+      tier: declared
+      url: /providers/suunto/
   - capability:
       attribution: API Evangelist extension
       id: AE-130.30.10
@@ -2047,13 +2047,13 @@ stack:
       via_parent: Nutrition & Food Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 30.0
       apps:
       - SparkyFitness
       - wger
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 66.2
+      kin_score: 67.2
       mcp:
         status: none
       name: open-food-facts
@@ -2070,12 +2070,12 @@ stack:
       tier: observed
       url: /providers/open-food-facts/
     - agent_band: agent-ready
-      agent_readiness: 31.2
+      agent_readiness: 33.1
       apps:
       - SparkyFitness
       band: developing
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 52.4
       mcp:
         status: none
       name: fatsecret
@@ -2091,12 +2091,12 @@ stack:
       tier: declared
       url: /providers/fatsecret/
     - agent_band: agent-aware
-      agent_readiness: 22.3
+      agent_readiness: 21.8
       apps:
       - SparkyFitness
       band: developing
       in_catalog: true
-      kin_score: 39.7
+      kin_score: 40.1
       mcp:
         status: none
       name: swiss-food-composition-database
@@ -2106,39 +2106,18 @@ stack:
       status: profiled
       tags:
       - Food
+      - Food Composition
       - Health
       - Nutrition
-      - food-composition
       tier: declared
       url: /providers/swiss-food-composition-database/
     - agent_band: agent-aware
-      agent_readiness: 25.8
+      agent_readiness: 23.9
       apps:
       - SparkyFitness
       band: thin
       in_catalog: true
-      kin_score: 32.6
-      mcp:
-        status: none
-      name: nutritionix
-      slug: nutritionix
-      sources:
-      - https://raw.githubusercontent.com/CodeWithCJ/SparkyFitness/main/README.md
-      status: profiled
-      tags:
-      - Food
-      - Health
-      - Nutrition
-      - Restaurant
-      tier: declared
-      url: /providers/nutritionix/
-    - agent_band: agent-aware
-      agent_readiness: 20.6
-      apps:
-      - SparkyFitness
-      band: thin
-      in_catalog: true
-      kin_score: 30.8
+      kin_score: 39.1
       mcp:
         status: none
       name: usda
@@ -2153,13 +2132,34 @@ stack:
       - Statistics
       tier: declared
       url: /providers/usda/
+    - agent_band: agent-aware
+      agent_readiness: 25.8
+      apps:
+      - SparkyFitness
+      band: thin
+      in_catalog: true
+      kin_score: 31.2
+      mcp:
+        status: none
+      name: nutritionix
+      slug: nutritionix
+      sources:
+      - https://raw.githubusercontent.com/CodeWithCJ/SparkyFitness/main/README.md
+      status: profiled
+      tags:
+      - Food
+      - Health
+      - Nutrition
+      - Restaurant
+      tier: declared
+      url: /providers/nutritionix/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 4.9
       apps:
       - SparkyFitness
       band: emerging
       in_catalog: true
-      kin_score: 14.3
+      kin_score: 20.1
       mcp:
         status: none
       name: yazio
@@ -2180,7 +2180,7 @@ stack:
       - SparkyFitness
       band: minimal
       in_catalog: true
-      kin_score: 5.2
+      kin_score: 3.9
       mcp:
         status: none
       name: livsmedelsverket
@@ -2201,7 +2201,7 @@ stack:
       - SparkyFitness
       band: minimal
       in_catalog: true
-      kin_score: 2.6
+      kin_score: 2.8
       mcp:
         status: unknown
       name: health-canada
@@ -2225,14 +2225,14 @@ stack:
       via_parent: Activity & Fitness Tracking
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.3
+      agent_readiness: 54.7
       apps:
       - Endurain
       - MyFitnessPal
       - SparkyFitness
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.0
+      kin_score: 61.8
       mcp:
         status: none
       name: strava
@@ -2255,7 +2255,7 @@ stack:
       - MyFitnessPal
       band: thin
       in_catalog: true
-      kin_score: 35.6
+      kin_score: 35.8
       mcp:
         status: none
       name: under-armour
@@ -2271,12 +2271,12 @@ stack:
       tier: declared
       url: /providers/under-armour/
     - agent_band: agent-ready
-      agent_readiness: 28.6
+      agent_readiness: 32.1
       apps:
       - MyFitnessPal
       band: thin
       in_catalog: true
-      kin_score: 29.4
+      kin_score: 32.0
       mcp:
         status: none
       name: trainingpeaks
@@ -2312,13 +2312,13 @@ stack:
       - Tracking
       tier: declared
       url: /providers/runkeeper/
-    - agent_band: human-only
-      agent_readiness: 0.6
+    - agent_band: agent-aware
+      agent_readiness: 15.9
       apps:
       - Strava
-      band: minimal
+      band: emerging
       in_catalog: true
-      kin_score: 7.7
+      kin_score: 12.0
       mcp:
         status: none
       name: nike
@@ -2341,13 +2341,13 @@ stack:
       url: /capabilities/activity-fitness-tracking/
       via_parent: Activity & Fitness Tracking
     providers:
-    - agent_band: human-only
-      agent_readiness: 4.4
+    - agent_band: agent-aware
+      agent_readiness: 19.2
       apps:
       - MyFitnessPal
       band: emerging
       in_catalog: true
-      kin_score: 14.8
+      kin_score: 15.1
       mcp:
         status: unknown
       name: renpho
@@ -2368,28 +2368,7 @@ stack:
       - MyFitnessPal
       band: minimal
       in_catalog: true
-      kin_score: 8.3
-      mcp:
-        status: unknown
-      name: vesync
-      slug: vesync
-      sources:
-      - https://www.myfitnesspal.com/apps
-      status: profiled
-      tags:
-      - Company
-      - Consumer Electronics
-      - IoT
-      - Smart Home
-      tier: declared
-      url: /providers/vesync/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - MyFitnessPal
-      band: minimal
-      in_catalog: true
-      kin_score: 7.6
+      kin_score: 7.9
       mcp:
         status: unknown
       name: accupedo
@@ -2404,6 +2383,27 @@ stack:
       - Mobile App
       tier: declared
       url: /providers/accupedo/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - MyFitnessPal
+      band: minimal
+      in_catalog: true
+      kin_score: 7.7
+      mcp:
+        status: unknown
+      name: vesync
+      slug: vesync
+      sources:
+      - https://www.myfitnesspal.com/apps
+      status: profiled
+      tags:
+      - Company
+      - Consumer Electronics
+      - IoT
+      - Smart Home
+      tier: declared
+      url: /providers/vesync/
   - capability:
       attribution: API Evangelist extension
       id: AE-130.10.40
@@ -2412,13 +2412,13 @@ stack:
       url: /capabilities/activity-fitness-tracking/
       via_parent: Activity & Fitness Tracking
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.1
+    - agent_band: agent-ready
+      agent_readiness: 31.8
       apps:
       - Strava
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 49.7
       mcp:
         status: none
       name: wahoo
@@ -2433,34 +2433,13 @@ stack:
       - Fitness
       tier: declared
       url: /providers/wahoo/
-    - agent_band: agent-aware
-      agent_readiness: 12.2
-      apps:
-      - Strava
-      band: minimal
-      in_catalog: true
-      kin_score: 8.0
-      mcp:
-        status: none
-      name: peloton
-      slug: peloton
-      sources:
-      - https://support.strava.com/hc/en-us/articles/223297187
-      status: profiled
-      tags:
-      - Connected Fitness
-      - Fitness
-      - Subscription
-      - Wellness
-      tier: declared
-      url: /providers/peloton/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Strava
-      band: minimal
+      band: emerging
       in_catalog: true
-      kin_score: 6.0
+      kin_score: 12.4
       mcp:
         status: none
       name: zwift
@@ -2475,6 +2454,27 @@ stack:
       - Smart Trainers
       tier: declared
       url: /providers/zwift/
+    - agent_band: agent-aware
+      agent_readiness: 12.2
+      apps:
+      - Strava
+      band: minimal
+      in_catalog: true
+      kin_score: 8.4
+      mcp:
+        status: none
+      name: peloton
+      slug: peloton
+      sources:
+      - https://support.strava.com/hc/en-us/articles/223297187
+      status: profiled
+      tags:
+      - Connected Fitness
+      - Fitness
+      - Subscription
+      - Wellness
+      tier: declared
+      url: /providers/peloton/
   - capability:
       attribution: Turbo EA
       id: BC-4070.10
@@ -2484,12 +2484,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 26.2
+      agent_readiness: 25.7
       apps:
       - SparkyFitness
       band: strong
       in_catalog: true
-      kin_score: 59.5
+      kin_score: 58.2
       mcp:
         status: none
       name: tandoor
@@ -2505,12 +2505,12 @@ stack:
       tier: declared
       url: /providers/tandoor/
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 30.9
       apps:
       - SparkyFitness
       band: developing
       in_catalog: true
-      kin_score: 41.7
+      kin_score: 46.2
       mcp:
         status: none
       name: mealie
@@ -2526,12 +2526,12 @@ stack:
       tier: declared
       url: /providers/mealie/
     - agent_band: agent-aware
-      agent_readiness: 9.0
+      agent_readiness: 8.5
       apps:
       - SparkyFitness
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 24.7
+      kin_score: 26.9
       mcp:
         status: none
       name: norish
@@ -2555,12 +2555,12 @@ stack:
       via_parent: Activity & Fitness Tracking
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 37.7
       apps:
       - SparkyFitness
       band: developing
       in_catalog: true
-      kin_score: 47.7
+      kin_score: 47.9
       mcp:
         source: https://github.com/wger-project/mcp-server
         status: verified
@@ -2577,12 +2577,12 @@ stack:
       tier: declared
       url: /providers/wger/
     - agent_band: agent-aware
-      agent_readiness: 21.2
+      agent_readiness: 23.1
       apps:
       - SparkyFitness
       band: developing
       in_catalog: true
-      kin_score: 45.7
+      kin_score: 47.3
       mcp:
         status: none
       name: hevy
@@ -2603,7 +2603,7 @@ stack:
       - SparkyFitness
       band: emerging
       in_catalog: true
-      kin_score: 23.6
+      kin_score: 24.1
       mcp:
         status: none
       name: free-exercise-db
@@ -2626,13 +2626,13 @@ stack:
       url: /capabilities/health-information-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.9
+    - agent_band: agent-ready
+      agent_readiness: 38.6
       apps:
       - Cronometer
       band: thin
       in_catalog: true
-      kin_score: 33.5
+      kin_score: 39.0
       mcp:
         status: none
       name: dexcom
@@ -2683,15 +2683,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Cronometer
       - Lose It!
       - MyFitnessPal
       - Strava
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2710,14 +2710,14 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Cronometer
       - Lose It!
       - MyFitnessPal
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -2735,14 +2735,14 @@ stack:
       - Feature Flags
       tier: observed
       url: /providers/amplitude/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - MyFitnessPal
       - Strava
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id003
         status: none
       name: facebook
@@ -2767,14 +2767,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Cronometer
       - Lose It!
       - MyFitnessPal
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: google-admob
@@ -2798,7 +2798,7 @@ stack:
       - MyFitnessPal
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -2816,12 +2816,12 @@ stack:
       tier: observed
       url: /providers/amazon/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 27.4
       apps:
       - MyFitnessPal
       band: exemplar
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 76.6
       mcp:
         source: https://github.com/Unity-Technologies/industry-ai-workflows
         status: verified
@@ -2837,13 +2837,13 @@ stack:
       - Real-Time 3D
       tier: observed
       url: /providers/unity/
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - MyFitnessPal
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 54.8
       mcp:
         source: https://github.com/IABTechLab/agentic-real-time-framework
         status: verified
@@ -2885,14 +2885,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Cronometer
       - Lose It!
       - MyFitnessPal
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: firebase
       slug: google-firebase
@@ -2905,12 +2905,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Strava
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2927,12 +2927,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 45.7
       apps:
       - Lose It!
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.1
+      kin_score: 66.4
       mcp:
         source: https://github.com/rollbar/rollbar-mcp-server
         status: verified
@@ -2957,12 +2957,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - MyFitnessPal
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -2979,12 +2979,12 @@ stack:
       tier: observed
       url: /providers/appsflyer/
     - agent_band: agent-ready
-      agent_readiness: 48.9
+      agent_readiness: 49.7
       apps:
       - Lose It!
       band: strong
       in_catalog: true
-      kin_score: 65.9
+      kin_score: 65.7
       mcp:
         status: none
       name: singular
@@ -3000,30 +3000,12 @@ stack:
       tier: observed
       url: /providers/singular/
     - agent_band: agent-aware
-      agent_readiness: 21.9
-      apps:
-      - Strava
-      band: thin
-      in_catalog: true
-      kin_score: 33.8
-      mcp:
-        status: none
-      name: branch-io
-      slug: branch-io
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.strava/latest/
-      status: profiled
-      tags:
-      - Company
-      tier: observed
-      url: /providers/branch-io/
-    - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 18.7
       apps:
       - Cronometer
       band: thin
       in_catalog: true
-      kin_score: 30.9
+      kin_score: 31.0
       mcp:
         status: none
       name: adjust
@@ -3038,6 +3020,24 @@ stack:
       - Measurements
       tier: observed
       url: /providers/adjust/
+    - agent_band: agent-aware
+      agent_readiness: 21.9
+      apps:
+      - Strava
+      band: thin
+      in_catalog: true
+      kin_score: 31.0
+      mcp:
+        status: none
+      name: branch-io
+      slug: branch-io
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.strava/latest/
+      status: profiled
+      tags:
+      - Company
+      tier: observed
+      url: /providers/branch-io/
   - capability:
       attribution: Turbo EA
       id: BC-3710.30
@@ -3047,14 +3047,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Endurain
       - Tandoor Recipes
       - wger
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3080,14 +3080,14 @@ stack:
       url: /capabilities/identity-access-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - MyFitnessPal
       - Strava
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: facebook
       slug: facebook
@@ -3107,12 +3107,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 21.7
+      agent_readiness: 24.6
       apps:
       - SparkyFitness
       band: thin
       in_catalog: true
-      kin_score: 34.3
+      kin_score: 35.1
       mcp:
         status: none
       name: zenith-hosting
@@ -3133,7 +3133,7 @@ stack:
       - SparkyFitness
       band: thin
       in_catalog: true
-      kin_score: 27.4
+      kin_score: 27.8
       mcp:
         status: none
       name: pikapods
@@ -3156,13 +3156,13 @@ stack:
       url: /capabilities/maps-tiles/
       via_parent: Maps & Tiles
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.3
       apps:
       - FitTrackee
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 53.8
       mcp:
         status: none
       name: openstreetmap
@@ -3185,13 +3185,13 @@ stack:
       url: /capabilities/feature-flag-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.9
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - MyFitnessPal
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 44.4
       mcp:
         status: none
       name: split
@@ -3215,7 +3215,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Tandoor Recipes
       band: exemplar
@@ -3245,12 +3245,12 @@ stack:
       via_parent: Video Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.5
+      agent_readiness: 33.8
       apps:
       - MyFitnessPal
       band: thin
       in_catalog: true
-      kin_score: 33.3
+      kin_score: 35.1
       mcp:
         status: none
       name: brightcove
@@ -3276,13 +3276,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Mealie
       - SparkyFitness
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -3300,12 +3300,12 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - SparkyFitness
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -3322,12 +3322,12 @@ stack:
       tier: observed
       url: /providers/anthropic/
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - SparkyFitness
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp: *id005
       name: google
       slug: google
@@ -3349,7 +3349,7 @@ summary:
     unchecked: 2
     verified: 15
   mcp_verified: 15
-  mean_kin_score: 42.0
+  mean_kin_score: 45.3
   observed: 24
   queued: 2
   reference_apps: 10

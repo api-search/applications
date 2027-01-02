@@ -69,7 +69,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.7
+    kin_score: 15.2
     mcp: &id001
       status: unchecked
     slug: biblegateway
@@ -99,7 +99,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.7
+    kin_score: 7.0
     mcp: &id003
       status: unchecked
     slug: biblestudytools
@@ -126,10 +126,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.4
+    kin_score: 5.8
     mcp: &id005
       status: unchecked
     slug: bibleserver
@@ -156,10 +156,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 0.0
-    band: thin
+    agent_readiness: 1.1
+    band: emerging
     in_catalog: true
-    kin_score: 27.2
+    kin_score: 20.4
     mcp: &id007
       status: unchecked
     slug: ccli
@@ -186,10 +186,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.2
+    kin_score: 12.1
     mcp: &id009
       status: unchecked
     slug: obs-studio
@@ -215,10 +215,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.6
-    band: thin
+    agent_readiness: 41.7
+    band: strong
     in_catalog: true
-    kin_score: 33.9
+    kin_score: 57.8
     mcp: &id011
       source: https://mcp.planningcenteronline.com/mcp
       status: verified
@@ -247,7 +247,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.7
+  kin_score: 15.2
   mcp: *id001
   name: Bible Gateway
   slug: biblegateway
@@ -258,7 +258,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.7
+  kin_score: 7.0
   mcp: *id003
   name: Bible Study Tools (Crosswalk)
   slug: biblestudytools
@@ -266,10 +266,10 @@ providers:
   tags: *id004
   url: /providers/biblestudytools/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.4
+  kin_score: 5.8
   mcp: *id005
   name: BibleServer
   slug: bibleserver
@@ -277,10 +277,10 @@ providers:
   tags: *id006
   url: /providers/bibleserver/
 - agent_band: human-only
-  agent_readiness: 0.0
-  band: thin
+  agent_readiness: 1.1
+  band: emerging
   in_catalog: true
-  kin_score: 27.2
+  kin_score: 20.4
   mcp: *id007
   name: CCLI SongSelect
   slug: ccli
@@ -288,10 +288,10 @@ providers:
   tags: *id008
   url: /providers/ccli/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.2
+  kin_score: 12.1
   mcp: *id009
   name: OBS Studio
   slug: obs-studio
@@ -299,10 +299,10 @@ providers:
   tags: *id010
   url: /providers/obs-studio/
 - agent_band: agent-ready
-  agent_readiness: 37.6
-  band: thin
+  agent_readiness: 41.7
+  band: strong
   in_catalog: true
-  kin_score: 33.9
+  kin_score: 57.8
   mcp: *id011
   name: Planning Center
   slug: planning-center

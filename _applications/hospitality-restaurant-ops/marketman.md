@@ -105,10 +105,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.9
+    agent_readiness: 24.3
     band: thin
     in_catalog: true
-    kin_score: 26.8
+    kin_score: 30.5
     mcp: &id001
       status: none
     slug: ncr
@@ -135,10 +135,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.1
     band: developing
     in_catalog: true
-    kin_score: 41.3
+    kin_score: 47.7
     mcp: &id003
       status: none
     slug: clover
@@ -168,7 +168,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 24.6
+    kin_score: 24.9
     mcp: &id005
       status: none
     slug: gordon-food-service
@@ -198,7 +198,7 @@ integrations:
     agent_readiness: 22.4
     band: emerging
     in_catalog: true
-    kin_score: 18.2
+    kin_score: 19.1
     mcp: &id007
       status: none
     slug: lavu
@@ -225,10 +225,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.1
+    agent_readiness: 44.8
     band: exemplar
     in_catalog: true
-    kin_score: 84.5
+    kin_score: 84.7
     mcp: &id009
       status: none
     slug: lightspeed
@@ -255,10 +255,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.8
-    band: exemplar
+    agent_readiness: 42.4
+    band: strong
     in_catalog: true
-    kin_score: 70.4
+    kin_score: 64.4
     mcp: &id011
       source: https://github.com/oracle/mcp
       status: verified
@@ -286,10 +286,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.1
-    band: thin
+    agent_readiness: 40.5
+    band: developing
     in_catalog: true
-    kin_score: 32.6
+    kin_score: 49.5
     mcp: &id013
       source: https://help.otter.ai/api/v2/help_center/en-us/articles/35287607569687.json
       status: verified
@@ -320,7 +320,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.9
+    kin_score: 0.8
     mcp: &id015
       status: unknown
     slug: paperchase
@@ -370,10 +370,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.6
+    agent_readiness: 16.7
     band: developing
     in_catalog: true
-    kin_score: 42.5
+    kin_score: 41.3
     mcp: &id019
       status: none
     slug: push-operations
@@ -426,10 +426,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id023
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -460,7 +460,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.8
+    kin_score: 10.1
     mcp: &id025
       status: unknown
     slug: redcat
@@ -469,7 +469,7 @@ integrations:
     - Hospitality
     - Loyalty
     - Ordering
-    - RestaurantTech
+    - Restaurant Tech
     url: /providers/redcat/
   layer: domain
   name: Redcat
@@ -490,7 +490,7 @@ integrations:
     agent_readiness: 28.2
     band: emerging
     in_catalog: true
-    kin_score: 19.6
+    kin_score: 20.1
     mcp: &id027
       status: none
     slug: revel-systems
@@ -518,9 +518,9 @@ integrations:
   facts:
     agent_band: agent-native
     agent_readiness: 50.9
-    band: exemplar
+    band: strong
     in_catalog: true
-    kin_score: 69.6
+    kin_score: 66.0
     mcp: &id029
       status: none
     slug: revolut
@@ -550,7 +550,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.7
+    kin_score: 6.0
     mcp: &id031
       status: unknown
     slug: shamrock-foods
@@ -577,10 +577,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.1
+    agent_readiness: 53.6
     band: developing
     in_catalog: true
-    kin_score: 50.8
+    kin_score: 48.4
     mcp: &id033
       status: none
     slug: shift4
@@ -610,7 +610,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.4
+    kin_score: 9.8
     mcp: &id035
       status: unknown
     slug: silverware
@@ -637,10 +637,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 61.5
+    agent_readiness: 65.3
     band: exemplar
     in_catalog: true
-    kin_score: 78.2
+    kin_score: 75.7
     mcp: &id037
       source: https://developer.squareup.com/docs/mcp
       status: verified
@@ -667,11 +667,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 14.8
+    agent_band: human-only
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.4
+    kin_score: 13.0
     mcp: &id039
       status: unknown
     slug: squirrel-systems
@@ -698,10 +698,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.2
+    agent_readiness: 61.7
     band: developing
     in_catalog: true
-    kin_score: 44.0
+    kin_score: 48.3
     mcp: &id041
       source: https://github.com/sumup/sumup-mcp
       status: verified
@@ -729,10 +729,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.2
-    band: thin
+    agent_readiness: 21.9
+    band: developing
     in_catalog: true
-    kin_score: 34.0
+    kin_score: 50.4
     mcp: &id043
       status: unknown
     slug: sysco
@@ -762,7 +762,7 @@ integrations:
     agent_readiness: 13.3
     band: emerging
     in_catalog: true
-    kin_score: 14.7
+    kin_score: 15.8
     mcp: &id045
       status: unknown
     slug: tabit
@@ -789,10 +789,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 26.8
+    agent_readiness: 27.8
     band: thin
     in_catalog: true
-    kin_score: 30.0
+    kin_score: 30.2
     mcp: &id047
       status: none
     slug: tenzo
@@ -819,10 +819,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.8
-    band: exemplar
+    agent_readiness: 38.3
+    band: strong
     in_catalog: true
-    kin_score: 68.3
+    kin_score: 65.1
     mcp: &id049
       status: none
     slug: toast
@@ -852,7 +852,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 8.5
+    kin_score: 9.1
     mcp: &id051
       status: none
     slug: touchbistro
@@ -882,7 +882,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 12.1
+    kin_score: 13.1
     mcp: &id053
       status: unknown
     slug: us-foods
@@ -912,7 +912,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.1
+    kin_score: 7.7
     mcp: &id055
       status: unknown
     slug: webstaurantstore
@@ -942,7 +942,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.5
+    kin_score: 7.8
     mcp: &id057
       status: unknown
     slug: wenodo
@@ -969,10 +969,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.0
+    agent_readiness: 67.5
     band: exemplar
     in_catalog: true
-    kin_score: 87.1
+    kin_score: 88.1
     mcp: &id059
       source: https://github.com/XeroAPI/xero-mcp-server
       status: verified
@@ -1003,7 +1003,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.8
+    kin_score: 20.3
     mcp: &id061
       status: none
     slug: zenchef
@@ -1028,10 +1028,10 @@ noindex: false
 permalink: /applications/hospitality-restaurant-ops/marketman/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 23.9
+  agent_readiness: 24.3
   band: thin
   in_catalog: true
-  kin_score: 26.8
+  kin_score: 30.5
   mcp: *id001
   name: Aloha (NCR Voyix)
   slug: ncr
@@ -1039,10 +1039,10 @@ providers:
   tags: *id002
   url: /providers/ncr/
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.1
   band: developing
   in_catalog: true
-  kin_score: 41.3
+  kin_score: 47.7
   mcp: *id003
   name: Clover
   slug: clover
@@ -1053,7 +1053,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 24.6
+  kin_score: 24.9
   mcp: *id005
   name: Gordon Food Service
   slug: gordon-food-service
@@ -1064,7 +1064,7 @@ providers:
   agent_readiness: 22.4
   band: emerging
   in_catalog: true
-  kin_score: 18.2
+  kin_score: 19.1
   mcp: *id007
   name: Lavu
   slug: lavu
@@ -1072,10 +1072,10 @@ providers:
   tags: *id008
   url: /providers/lavu/
 - agent_band: agent-ready
-  agent_readiness: 42.1
+  agent_readiness: 44.8
   band: exemplar
   in_catalog: true
-  kin_score: 84.5
+  kin_score: 84.7
   mcp: *id009
   name: Lightspeed
   slug: lightspeed
@@ -1083,10 +1083,10 @@ providers:
   tags: *id010
   url: /providers/lightspeed/
 - agent_band: agent-ready
-  agent_readiness: 59.8
-  band: exemplar
+  agent_readiness: 42.4
+  band: strong
   in_catalog: true
-  kin_score: 70.4
+  kin_score: 64.4
   mcp: *id011
   name: Oracle MICROS
   slug: oracle
@@ -1094,10 +1094,10 @@ providers:
   tags: *id012
   url: /providers/oracle/
 - agent_band: agent-ready
-  agent_readiness: 37.1
-  band: thin
+  agent_readiness: 40.5
+  band: developing
   in_catalog: true
-  kin_score: 32.6
+  kin_score: 49.5
   mcp: *id013
   name: Otter
   slug: otter
@@ -1108,7 +1108,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.9
+  kin_score: 0.8
   mcp: *id015
   name: Paperchase
   slug: paperchase
@@ -1127,10 +1127,10 @@ providers:
   tags: *id018
   url: null
 - agent_band: agent-aware
-  agent_readiness: 17.6
+  agent_readiness: 16.7
   band: developing
   in_catalog: true
-  kin_score: 42.5
+  kin_score: 41.3
   mcp: *id019
   name: Push Operations
   slug: push-operations
@@ -1149,10 +1149,10 @@ providers:
   tags: *id022
   url: null
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id023
   name: QuickBooks
   slug: quickbooks
@@ -1163,7 +1163,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.8
+  kin_score: 10.1
   mcp: *id025
   name: Redcat
   slug: redcat
@@ -1174,7 +1174,7 @@ providers:
   agent_readiness: 28.2
   band: emerging
   in_catalog: true
-  kin_score: 19.6
+  kin_score: 20.1
   mcp: *id027
   name: Revel Systems
   slug: revel-systems
@@ -1183,9 +1183,9 @@ providers:
   url: /providers/revel-systems/
 - agent_band: agent-native
   agent_readiness: 50.9
-  band: exemplar
+  band: strong
   in_catalog: true
-  kin_score: 69.6
+  kin_score: 66.0
   mcp: *id029
   name: Revolut POS
   slug: revolut
@@ -1196,7 +1196,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.7
+  kin_score: 6.0
   mcp: *id031
   name: Shamrock Foods
   slug: shamrock-foods
@@ -1204,10 +1204,10 @@ providers:
   tags: *id032
   url: /providers/shamrock-foods/
 - agent_band: agent-native
-  agent_readiness: 54.1
+  agent_readiness: 53.6
   band: developing
   in_catalog: true
-  kin_score: 50.8
+  kin_score: 48.4
   mcp: *id033
   name: Shift4
   slug: shift4
@@ -1218,7 +1218,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.4
+  kin_score: 9.8
   mcp: *id035
   name: Silverware
   slug: silverware
@@ -1226,21 +1226,21 @@ providers:
   tags: *id036
   url: /providers/silverware/
 - agent_band: agent-native
-  agent_readiness: 61.5
+  agent_readiness: 65.3
   band: exemplar
   in_catalog: true
-  kin_score: 78.2
+  kin_score: 75.7
   mcp: *id037
   name: Square
   slug: square
   status: profiled
   tags: *id038
   url: /providers/square/
-- agent_band: agent-aware
-  agent_readiness: 14.8
+- agent_band: human-only
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.4
+  kin_score: 13.0
   mcp: *id039
   name: Squirrel Systems
   slug: squirrel-systems
@@ -1248,10 +1248,10 @@ providers:
   tags: *id040
   url: /providers/squirrel-systems/
 - agent_band: agent-ready
-  agent_readiness: 53.2
+  agent_readiness: 61.7
   band: developing
   in_catalog: true
-  kin_score: 44.0
+  kin_score: 48.3
   mcp: *id041
   name: SumUp
   slug: sumup
@@ -1259,10 +1259,10 @@ providers:
   tags: *id042
   url: /providers/sumup/
 - agent_band: agent-aware
-  agent_readiness: 20.2
-  band: thin
+  agent_readiness: 21.9
+  band: developing
   in_catalog: true
-  kin_score: 34.0
+  kin_score: 50.4
   mcp: *id043
   name: Sysco
   slug: sysco
@@ -1273,7 +1273,7 @@ providers:
   agent_readiness: 13.3
   band: emerging
   in_catalog: true
-  kin_score: 14.7
+  kin_score: 15.8
   mcp: *id045
   name: Tabit
   slug: tabit
@@ -1281,10 +1281,10 @@ providers:
   tags: *id046
   url: /providers/tabit/
 - agent_band: agent-aware
-  agent_readiness: 26.8
+  agent_readiness: 27.8
   band: thin
   in_catalog: true
-  kin_score: 30.0
+  kin_score: 30.2
   mcp: *id047
   name: Tenzo
   slug: tenzo
@@ -1292,10 +1292,10 @@ providers:
   tags: *id048
   url: /providers/tenzo/
 - agent_band: agent-ready
-  agent_readiness: 38.8
-  band: exemplar
+  agent_readiness: 38.3
+  band: strong
   in_catalog: true
-  kin_score: 68.3
+  kin_score: 65.1
   mcp: *id049
   name: Toast
   slug: toast
@@ -1306,7 +1306,7 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 8.5
+  kin_score: 9.1
   mcp: *id051
   name: TouchBistro
   slug: touchbistro
@@ -1317,7 +1317,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 12.1
+  kin_score: 13.1
   mcp: *id053
   name: US Foods
   slug: us-foods
@@ -1328,7 +1328,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.1
+  kin_score: 7.7
   mcp: *id055
   name: WebstaurantStore
   slug: webstaurantstore
@@ -1339,7 +1339,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.5
+  kin_score: 7.8
   mcp: *id057
   name: Wenodo
   slug: wenodo
@@ -1347,10 +1347,10 @@ providers:
   tags: *id058
   url: /providers/wenodo/
 - agent_band: agent-native
-  agent_readiness: 60.0
+  agent_readiness: 67.5
   band: exemplar
   in_catalog: true
-  kin_score: 87.1
+  kin_score: 88.1
   mcp: *id059
   name: Xero
   slug: xero
@@ -1361,7 +1361,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.8
+  kin_score: 20.3
   mcp: *id061
   name: Zenchef
   slug: zenchef

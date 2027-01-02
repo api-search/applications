@@ -105,10 +105,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id001
       status: none
     slug: apple
@@ -135,10 +135,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -166,10 +166,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id005
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -197,10 +197,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id007
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -228,10 +228,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.3
-    band: strong
+    agent_readiness: 45.1
+    band: exemplar
     in_catalog: true
-    kin_score: 62.4
+    kin_score: 72.9
     mcp: &id009
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -259,10 +259,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.0
+    agent_readiness: 42.6
     band: exemplar
     in_catalog: true
-    kin_score: 69.7
+    kin_score: 70.1
     mcp: &id011
       source: https://github.com/microsoft/mcp
       status: verified
@@ -290,10 +290,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id013
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -321,7 +321,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -352,10 +352,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id017
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -381,10 +381,10 @@ noindex: false
 permalink: /applications/ride-hailing-mobility/fleetbase-fleet-ops/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id001
   name: Apple (APNs)
   slug: apple
@@ -392,10 +392,10 @@ providers:
   tags: *id002
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id003
   name: AWS
   slug: amazon-web-services
@@ -403,10 +403,10 @@ providers:
   tags: *id004
   url: /providers/amazon-web-services/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id005
   name: Firebase
   slug: google-firebase
@@ -414,10 +414,10 @@ providers:
   tags: *id006
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id007
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -425,10 +425,10 @@ providers:
   tags: *id008
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 40.3
-  band: strong
+  agent_readiness: 45.1
+  band: exemplar
   in_catalog: true
-  kin_score: 62.4
+  kin_score: 72.9
   mcp: *id009
   name: Google Places
   slug: google-places
@@ -436,10 +436,10 @@ providers:
   tags: *id010
   url: /providers/google-places/
 - agent_band: agent-ready
-  agent_readiness: 39.0
+  agent_readiness: 42.6
   band: exemplar
   in_catalog: true
-  kin_score: 69.7
+  kin_score: 70.1
   mcp: *id011
   name: Microsoft Graph
   slug: microsoft-graph
@@ -447,10 +447,10 @@ providers:
   tags: *id012
   url: /providers/microsoft-graph/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id013
   name: Sentry
   slug: sentry-system
@@ -458,7 +458,7 @@ providers:
   tags: *id014
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -469,10 +469,10 @@ providers:
   tags: *id016
   url: /providers/stripe/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id017
   name: Twilio
   slug: twilio

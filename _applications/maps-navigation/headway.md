@@ -63,11 +63,11 @@ integrations:
     via_parent: Maps & Tiles
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.3
+    agent_band: agent-ready
+    agent_readiness: 32.3
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 53.8
     mcp: &id001
       status: none
     slug: openstreetmap
@@ -97,7 +97,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.2
+    kin_score: 5.3
     mcp: &id003
       status: none
     slug: opentripplanner
@@ -127,7 +127,7 @@ integrations:
     agent_readiness: 33.3
     band: emerging
     in_catalog: true
-    kin_score: 22.9
+    kin_score: 24.0
     mcp: &id005
       status: none
     slug: pelias
@@ -157,7 +157,7 @@ integrations:
     agent_readiness: 29.0
     band: emerging
     in_catalog: true
-    kin_score: 24.4
+    kin_score: 26.2
     mcp: &id007
       status: none
     slug: valhalla
@@ -181,11 +181,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/maps-navigation/headway/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.3
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 53.8
   mcp: *id001
   name: OpenStreetMap
   slug: openstreetmap
@@ -196,7 +196,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.2
+  kin_score: 5.3
   mcp: *id003
   name: OpenTripPlanner
   slug: opentripplanner
@@ -207,7 +207,7 @@ providers:
   agent_readiness: 33.3
   band: emerging
   in_catalog: true
-  kin_score: 22.9
+  kin_score: 24.0
   mcp: *id005
   name: Pelias
   slug: pelias
@@ -218,7 +218,7 @@ providers:
   agent_readiness: 29.0
   band: emerging
   in_catalog: true
-  kin_score: 24.4
+  kin_score: 26.2
   mcp: *id007
   name: Valhalla
   slug: valhalla

@@ -43,11 +43,11 @@ integrations:
     via_parent: Device & IP Location
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.7
+    agent_band: agent-ready
+    agent_readiness: 28.6
     band: thin
     in_catalog: true
-    kin_score: 31.5
+    kin_score: 33.9
     mcp: &id001
       status: none
     slug: maxmind
@@ -74,10 +74,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id003
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -102,11 +102,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/cloud-storage-file-sync/syncthing/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 23.7
+- agent_band: agent-ready
+  agent_readiness: 28.6
   band: thin
   in_catalog: true
-  kin_score: 31.5
+  kin_score: 33.9
   mcp: *id001
   name: MaxMind
   slug: maxmind
@@ -114,10 +114,10 @@ providers:
   tags: *id002
   url: /providers/maxmind/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id003
   name: Sentry
   slug: sentry-system

@@ -100,11 +100,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -135,7 +135,7 @@ integrations:
     agent_readiness: 24.2
     band: thin
     in_catalog: true
-    kin_score: 28.8
+    kin_score: 27.9
     mcp: &id003
       source: https://github.com/cloudflare/mcp
       status: verified
@@ -163,10 +163,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.1
-    band: strong
+    agent_readiness: 44.5
+    band: exemplar
     in_catalog: true
-    kin_score: 61.4
+    kin_score: 76.1
     mcp: &id005
       source: https://github.com/DeepL/deepl-mcp-server
       status: verified
@@ -194,10 +194,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id007
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -225,10 +225,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: strong
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.7
     mcp: &id009
       status: none
     slug: google-recaptcha
@@ -256,9 +256,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 17.5
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 31.1
+    kin_score: 41.3
     mcp: &id011
       status: none
     slug: hcaptcha
@@ -285,10 +285,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 12.7
+    agent_readiness: 14.7
     band: thin
     in_catalog: true
-    kin_score: 30.1
+    kin_score: 31.3
     mcp: &id013
       status: none
     slug: mcaptcha
@@ -314,11 +314,11 @@ integrations:
     via_parent: Knowledge Curation & Taxonomy Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 28.7
+    band: strong
     in_catalog: true
-    kin_score: 52.5
+    kin_score: 55.6
     mcp: &id015
       source: https://github.com/meilisearch/meilisearch-mcp
       status: verified
@@ -349,7 +349,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.1
     mcp: &id017
       status: none
     slug: postgresql
@@ -376,10 +376,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.5
+    agent_readiness: 41.2
     band: developing
     in_catalog: true
-    kin_score: 46.5
+    kin_score: 49.5
     mcp: &id019
       source: https://github.com/redis/mcp-redis
       status: verified
@@ -407,10 +407,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id021
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -435,11 +435,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/social-network/misskey/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -450,7 +450,7 @@ providers:
   agent_readiness: 24.2
   band: thin
   in_catalog: true
-  kin_score: 28.8
+  kin_score: 27.9
   mcp: *id003
   name: Cloudflare Turnstile
   slug: cloudflare-turnstile
@@ -458,10 +458,10 @@ providers:
   tags: *id004
   url: /providers/cloudflare-turnstile/
 - agent_band: agent-ready
-  agent_readiness: 36.1
-  band: strong
+  agent_readiness: 44.5
+  band: exemplar
   in_catalog: true
-  kin_score: 61.4
+  kin_score: 76.1
   mcp: *id005
   name: DeepL
   slug: deepl
@@ -469,10 +469,10 @@ providers:
   tags: *id006
   url: /providers/deepl/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id007
   name: Google Analytics
   slug: google-analytics
@@ -480,10 +480,10 @@ providers:
   tags: *id008
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: strong
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.7
   mcp: *id009
   name: Google reCAPTCHA
   slug: google-recaptcha
@@ -492,9 +492,9 @@ providers:
   url: /providers/google-recaptcha/
 - agent_band: agent-aware
   agent_readiness: 17.5
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 31.1
+  kin_score: 41.3
   mcp: *id011
   name: hCaptcha
   slug: hcaptcha
@@ -502,21 +502,21 @@ providers:
   tags: *id012
   url: /providers/hcaptcha/
 - agent_band: agent-aware
-  agent_readiness: 12.7
+  agent_readiness: 14.7
   band: thin
   in_catalog: true
-  kin_score: 30.1
+  kin_score: 31.3
   mcp: *id013
   name: mCaptcha
   slug: mcaptcha
   status: profiled
   tags: *id014
   url: /providers/mcaptcha/
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 28.7
+  band: strong
   in_catalog: true
-  kin_score: 52.5
+  kin_score: 55.6
   mcp: *id015
   name: Meilisearch
   slug: meilisearch
@@ -527,7 +527,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.1
   mcp: *id017
   name: PostgreSQL
   slug: postgresql
@@ -535,10 +535,10 @@ providers:
   tags: *id018
   url: /providers/postgresql/
 - agent_band: agent-ready
-  agent_readiness: 41.5
+  agent_readiness: 41.2
   band: developing
   in_catalog: true
-  kin_score: 46.5
+  kin_score: 49.5
   mcp: *id019
   name: Redis
   slug: redis
@@ -546,10 +546,10 @@ providers:
   tags: *id020
   url: /providers/redis/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id021
   name: Sentry
   slug: sentry-system

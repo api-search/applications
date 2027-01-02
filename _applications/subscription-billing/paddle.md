@@ -78,10 +78,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.6
+    agent_readiness: 56.0
     band: developing
     in_catalog: true
-    kin_score: 44.7
+    kin_score: 45.6
     mcp: &id001
       status: none
     slug: braintree
@@ -108,10 +108,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.0
-    band: strong
+    agent_readiness: 61.2
+    band: exemplar
     in_catalog: true
-    kin_score: 59.9
+    kin_score: 75.2
     mcp: &id003
       source: https://www.chargebee.com/docs/billing/2.0/ai-in-chargebee/chargebee-mcp
       status: verified
@@ -142,7 +142,7 @@ integrations:
     agent_readiness: 24.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 59.3
     mcp: &id005
       source: https://github.com/databox/databox-mcp
       status: verified
@@ -170,10 +170,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 57.2
     band: exemplar
     in_catalog: true
-    kin_score: 91.9
+    kin_score: 94.3
     mcp: &id007
       source: https://developers.hubspot.com/mcp
       status: verified
@@ -201,10 +201,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.5
+    agent_readiness: 36.2
     band: developing
     in_catalog: true
-    kin_score: 51.0
+    kin_score: 49.9
     mcp: &id009
       source: https://developers.intercom.com/docs/guides/mcp
       status: verified
@@ -232,10 +232,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 42.0
+    agent_readiness: 42.3
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.3
     mcp: &id011
       status: none
     slug: maxio
@@ -263,9 +263,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 26.4
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 25.9
+    kin_score: 30.3
     mcp: &id013
       source: https://registry.modelcontextprotocol.io/v0/servers?search=rechargeapps
       status: verified
@@ -293,10 +293,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 51.2
+    agent_readiness: 66.7
     band: exemplar
     in_catalog: true
-    kin_score: 83.2
+    kin_score: 77.6
     mcp: &id015
       status: none
     slug: recurly
@@ -322,11 +322,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 45.0
+    band: strong
     in_catalog: true
-    kin_score: 27.4
+    kin_score: 57.8
     mcp: &id017
       source: https://www.revenuecat.com/docs/tools/mcp
       status: verified
@@ -354,7 +354,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -416,10 +416,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.0
+    agent_readiness: 72.8
     band: thin
     in_catalog: true
-    kin_score: 36.1
+    kin_score: 38.5
     mcp: &id023
       source: https://docs.zuora.com/en/zuora-platform/system-management/zuora-ai/zuora-mcp-server
       status: verified
@@ -445,10 +445,10 @@ noindex: false
 permalink: /applications/subscription-billing/paddle/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 56.0
   band: developing
   in_catalog: true
-  kin_score: 44.7
+  kin_score: 45.6
   mcp: *id001
   name: Braintree
   slug: braintree
@@ -456,10 +456,10 @@ providers:
   tags: *id002
   url: /providers/braintree/
 - agent_band: agent-ready
-  agent_readiness: 53.0
-  band: strong
+  agent_readiness: 61.2
+  band: exemplar
   in_catalog: true
-  kin_score: 59.9
+  kin_score: 75.2
   mcp: *id003
   name: Chargebee
   slug: chargebee
@@ -470,7 +470,7 @@ providers:
   agent_readiness: 24.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 59.3
   mcp: *id005
   name: Databox
   slug: databox
@@ -478,10 +478,10 @@ providers:
   tags: *id006
   url: /providers/databox/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 57.2
   band: exemplar
   in_catalog: true
-  kin_score: 91.9
+  kin_score: 94.3
   mcp: *id007
   name: HubSpot
   slug: hubspot
@@ -489,10 +489,10 @@ providers:
   tags: *id008
   url: /providers/hubspot/
 - agent_band: agent-ready
-  agent_readiness: 32.5
+  agent_readiness: 36.2
   band: developing
   in_catalog: true
-  kin_score: 51.0
+  kin_score: 49.9
   mcp: *id009
   name: Intercom
   slug: intercom
@@ -500,10 +500,10 @@ providers:
   tags: *id010
   url: /providers/intercom/
 - agent_band: agent-native
-  agent_readiness: 42.0
+  agent_readiness: 42.3
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.3
   mcp: *id011
   name: Maxio
   slug: maxio
@@ -512,9 +512,9 @@ providers:
   url: /providers/maxio/
 - agent_band: agent-aware
   agent_readiness: 26.4
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 25.9
+  kin_score: 30.3
   mcp: *id013
   name: Recharge
   slug: recharge-payments
@@ -522,21 +522,21 @@ providers:
   tags: *id014
   url: /providers/recharge-payments/
 - agent_band: agent-native
-  agent_readiness: 51.2
+  agent_readiness: 66.7
   band: exemplar
   in_catalog: true
-  kin_score: 83.2
+  kin_score: 77.6
   mcp: *id015
   name: Recurly
   slug: recurly
   status: profiled
   tags: *id016
   url: /providers/recurly/
-- agent_band: agent-aware
-  agent_readiness: 23.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 45.0
+  band: strong
   in_catalog: true
-  kin_score: 27.4
+  kin_score: 57.8
   mcp: *id017
   name: RevenueCat
   slug: revenuecat
@@ -544,7 +544,7 @@ providers:
   tags: *id018
   url: /providers/revenuecat/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -566,10 +566,10 @@ providers:
   tags: *id022
   url: /providers/uscreen/
 - agent_band: agent-native
-  agent_readiness: 57.0
+  agent_readiness: 72.8
   band: thin
   in_catalog: true
-  kin_score: 36.1
+  kin_score: 38.5
   mcp: *id023
   name: Zuora
   slug: zuora

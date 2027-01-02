@@ -1049,13 +1049,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Medito
       - Pixy Mood Tracker
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple HealthKit
@@ -1078,7 +1078,7 @@ stack:
       - Sleep as Android
       band: emerging
       in_catalog: true
-      kin_score: 16.1
+      kin_score: 16.4
       mcp:
         status: none
       name: Google Health Connect
@@ -1095,12 +1095,12 @@ stack:
       tier: observed
       url: /providers/health-connect/
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Sleep as Android
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1117,12 +1117,12 @@ stack:
       tier: declared
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 34.0
       apps:
       - Sleep as Android
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 51.4
+      kin_score: 55.0
       mcp:
         status: none
       name: Google Fit
@@ -1137,34 +1137,13 @@ stack:
       - Health
       tier: declared
       url: /providers/google-fitness/
-    - agent_band: agent-aware
-      agent_readiness: 24.9
-      apps:
-      - Sleep as Android
-      band: thin
-      in_catalog: true
-      kin_score: 35.6
-      mcp:
-        status: none
-      name: Xiaomi Mi Band
-      slug: xiaomi
-      sources:
-      - https://sleep.urbandroid.org/docs/services/
-      status: profiled
-      tags:
-      - Consumer Electronics
-      - IoT
-      - Mobile
-      - Smart Home
-      tier: declared
-      url: /providers/xiaomi/
     - agent_band: agent-ready
-      agent_readiness: 36.6
+      agent_readiness: 41.4
       apps:
       - Sleep as Android
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.2
+      kin_score: 39.7
       mcp:
         status: none
       name: Samsung Health
@@ -1180,12 +1159,33 @@ stack:
       tier: declared
       url: /providers/samsung/
     - agent_band: agent-aware
-      agent_readiness: 6.9
+      agent_readiness: 27.2
       apps:
       - Sleep as Android
       band: thin
       in_catalog: true
-      kin_score: 29.7
+      kin_score: 35.2
+      mcp:
+        status: none
+      name: Xiaomi Mi Band
+      slug: xiaomi
+      sources:
+      - https://sleep.urbandroid.org/docs/services/
+      status: profiled
+      tags:
+      - Consumer Electronics
+      - IoT
+      - Mobile
+      - Smart Home
+      tier: declared
+      url: /providers/xiaomi/
+    - agent_band: agent-aware
+      agent_readiness: 21.8
+      apps:
+      - Sleep as Android
+      band: thin
+      in_catalog: true
+      kin_score: 28.7
       mcp:
         status: none
       name: Pebble smartwatch
@@ -1200,34 +1200,13 @@ stack:
       - Wearables
       tier: declared
       url: /providers/repebble/
-    - agent_band: human-only
-      agent_readiness: 4.4
+    - agent_band: agent-aware
+      agent_readiness: 16.9
       apps:
       - Sleep as Android
       band: thin
       in_catalog: true
-      kin_score: 27.2
-      mcp:
-        status: unknown
-      name: Amazfit (Zepp Health)
-      slug: zepp-health
-      sources:
-      - https://sleep.urbandroid.org/docs/services/
-      status: profiled
-      tags:
-      - Company
-      - Health
-      - IoT
-      - Wearables
-      tier: declared
-      url: /providers/zepp-health/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Sleep as Android
-      band: emerging
-      in_catalog: true
-      kin_score: 20.0
+      kin_score: 28.5
       mcp:
         status: none
       name: Garmin
@@ -1242,6 +1221,27 @@ stack:
       - Wearables
       tier: declared
       url: /providers/garmin/
+    - agent_band: agent-aware
+      agent_readiness: 6.8
+      apps:
+      - Sleep as Android
+      band: thin
+      in_catalog: true
+      kin_score: 27.6
+      mcp:
+        status: unknown
+      name: Amazfit (Zepp Health)
+      slug: zepp-health
+      sources:
+      - https://sleep.urbandroid.org/docs/services/
+      status: profiled
+      tags:
+      - Company
+      - Health
+      - IoT
+      - Wearables
+      tier: declared
+      url: /providers/zepp-health/
   - capability:
       attribution: API Evangelist extension
       id: AE-170.20.10
@@ -1251,13 +1251,13 @@ stack:
       via_parent: Audio & Music
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 42.1
       apps:
       - Baseline
       - Sleep as Android
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 62.0
       mcp:
         status: none
       name: Spotify embeds
@@ -1309,7 +1309,7 @@ stack:
       - Sleep as Android
       band: emerging
       in_catalog: true
-      kin_score: 15.4
+      kin_score: 12.6
       mcp:
         status: none
       name: MQTT
@@ -1333,12 +1333,12 @@ stack:
       via_parent: Smart Home
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.5
+      agent_readiness: 30.7
       apps:
       - Sleep as Android
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 48.4
       mcp:
         status: unknown
       name: Google Assistant (App Actions)
@@ -1364,16 +1364,16 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Baseline
       - BetterHelp
       - Calm
       - Medito
       - Sleep as Android
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1392,14 +1392,14 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Calm
       - Headspace
       - Heylinda
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -1417,14 +1417,14 @@ stack:
       - Feature Flags
       tier: observed
       url: /providers/amplitude/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Calm
       - Medito
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id003
         status: none
       name: Facebook App Events
@@ -1440,13 +1440,13 @@ stack:
       - Fortune 500
       tier: observed
       url: /providers/facebook/
-    - agent_band: agent-ready
-      agent_readiness: 56.2
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - Pixy Mood Tracker
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -1471,14 +1471,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Baseline
       - Headspace
       - Pixy Mood Tracker
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -1497,14 +1497,14 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - BetterHelp
       - Calm
       - Medito
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase Crashlytics
       slug: google-firebase
@@ -1525,13 +1525,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - BetterHelp
       - Calm
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -1554,7 +1554,7 @@ stack:
       - Headspace
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -1575,12 +1575,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.4
+      agent_readiness: 44.0
       apps:
       - Sleep as Android
-      band: emerging
+      band: developing
       in_catalog: true
-      kin_score: 24.1
+      kin_score: 51.7
       mcp:
         source: https://github.com/IFTTT/ifttt-plugins
         status: verified
@@ -1602,7 +1602,7 @@ stack:
       - Sleep as Android
       band: minimal
       in_catalog: true
-      kin_score: 5.7
+      kin_score: 5.8
       mcp:
         status: none
       name: Automate (LlamaLab)
@@ -1643,12 +1643,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Sleep as Android
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -1663,13 +1663,13 @@ stack:
       - App Monetization
       tier: observed
       url: /providers/google-admob/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Sleep as Android
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook Ads
       slug: facebook
@@ -1688,12 +1688,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - Baseline
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -1710,12 +1710,12 @@ stack:
       tier: observed
       url: /providers/google-gmail/
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Sleep as Android
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1740,13 +1740,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Baseline
       - Medito
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase Cloud Messaging
       slug: google-firebase
@@ -1766,12 +1766,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.6
+      agent_readiness: 22.0
       apps:
       - Headspace
       band: developing
       in_catalog: true
-      kin_score: 45.7
+      kin_score: 46.2
       mcp:
         status: none
       name: Qualtrics
@@ -1795,12 +1795,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Baseline
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase Authentication
       slug: google-firebase
@@ -1819,12 +1819,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 30.2
       apps:
       - Pixy Mood Tracker
       band: strong
       in_catalog: true
-      kin_score: 62.6
+      kin_score: 63.3
       mcp:
         source: https://superwall.com/docs/agents/mcp
         status: verified
@@ -1849,12 +1849,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 42.5
       apps:
       - Baseline
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.1
+      kin_score: 73.7
       mcp:
         source: https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp
         status: verified
@@ -1879,7 +1879,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Medito
       band: exemplar
@@ -1908,13 +1908,13 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Calm
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook Login
       slug: facebook
@@ -1933,12 +1933,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Baseline
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -1964,7 +1964,7 @@ summary:
     unchecked: 1
     verified: 13
   mcp_verified: 13
-  mean_kin_score: 48.1
+  mean_kin_score: 52.3
   observed: 17
   queued: 1
   reference_apps: 8

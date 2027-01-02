@@ -115,9 +115,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 24.9
-    band: developing
+    band: thin
     in_catalog: true
-    kin_score: 39.8
+    kin_score: 39.2
     mcp: &id001
       status: none
     slug: accuweather
@@ -147,7 +147,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.3
+    kin_score: 4.0
     mcp: &id003
       status: unknown
     slug: aemet
@@ -175,7 +175,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.8
+    kin_score: 3.1
     mcp: &id005
       status: none
     slug: atmo-france
@@ -202,10 +202,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 5.8
+    agent_readiness: 8.3
     band: emerging
     in_catalog: true
-    kin_score: 17.4
+    kin_score: 18.7
     mcp: &id007
       source: https://github.com/baidu-maps/mcp
       status: verified
@@ -236,7 +236,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.7
+    kin_score: 3.0
     mcp: &id009
       status: unknown
     slug: bangladesh-meteorological-department
@@ -266,7 +266,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.9
+    kin_score: 6.0
     mcp: &id011
       status: unknown
     slug: bmkg
@@ -292,11 +292,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.0
+    agent_band: agent-ready
+    agent_readiness: 30.6
     band: thin
     in_catalog: true
-    kin_score: 28.4
+    kin_score: 30.0
     mcp: &id013
       status: unknown
     slug: bright-sky
@@ -326,7 +326,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.2
+    kin_score: 2.5
     mcp: &id015
       status: unknown
     slug: climweb
@@ -356,7 +356,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 1.0
     mcp: &id017
       status: unknown
     slug: central-weather-administration
@@ -383,7 +383,7 @@ integrations:
     agent_readiness: 22.1
     band: thin
     in_catalog: true
-    kin_score: 29.5
+    kin_score: 31.6
     mcp: &id019
       status: none
     slug: danish-meteorological-institutes
@@ -413,7 +413,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.3
+    kin_score: 5.8
     mcp: &id021
       status: none
     slug: environment-and-climate-change-canada
@@ -503,7 +503,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.2
+    kin_score: 6.5
     mcp: &id027
       status: none
     slug: finnish-meteorological-institute
@@ -530,10 +530,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 15.1
+    agent_readiness: 14.3
     band: emerging
     in_catalog: true
-    kin_score: 19.4
+    kin_score: 19.9
     mcp: &id029
       status: unknown
     slug: foss-public-alert-server
@@ -563,7 +563,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.3
+    kin_score: 3.7
     mcp: &id031
       status: none
     slug: geonames
@@ -591,7 +591,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.4
+    kin_score: 3.2
     mcp: &id033
       status: unknown
     slug: geosphere-austria
@@ -621,7 +621,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.3
+    kin_score: 4.2
     mcp: &id035
       status: unknown
     slug: hong-kong-obervatory
@@ -649,7 +649,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.7
+    kin_score: 5.8
     mcp: &id037
       status: unknown
     slug: ilmateenistus
@@ -679,7 +679,7 @@ integrations:
     agent_readiness: 7.7
     band: emerging
     in_catalog: true
-    kin_score: 17.7
+    kin_score: 16.6
     mcp: &id039
       status: unknown
     slug: india-meteorological-department
@@ -706,10 +706,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: minimal
     in_catalog: true
-    kin_score: 4.3
+    kin_score: 3.3
     mcp: &id041
       status: unknown
     slug: israel-meteorological-service
@@ -736,10 +736,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.7
+    agent_readiness: 37.1
     band: developing
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 51.4
     mcp: &id043
       status: none
     slug: infoplaza
@@ -769,7 +769,7 @@ integrations:
     agent_readiness: 18.0
     band: thin
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 30.2
     mcp: &id045
       status: unknown
     slug: ip-sb
@@ -799,7 +799,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.3
+    kin_score: 3.9
     mcp: &id047
       status: unknown
     slug: ipma
@@ -824,10 +824,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: minimal
     in_catalog: true
-    kin_score: 4.3
+    kin_score: 2.8
     mcp: &id049
       status: unknown
     slug: japan-meteorological-agency
@@ -883,7 +883,7 @@ integrations:
     agent_readiness: 12.4
     band: emerging
     in_catalog: true
-    kin_score: 13.0
+    kin_score: 13.9
     mcp: &id053
       status: unknown
     slug: lhmt
@@ -913,7 +913,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.7
     mcp: &id055
       status: unknown
     slug: lvgmc
@@ -940,7 +940,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.5
+    kin_score: 8.3
     mcp: &id057
       status: unknown
     slug: met-eireann
@@ -970,7 +970,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.3
+    kin_score: 7.6
     mcp: &id059
       status: none
     slug: meteorologisk-institutt
@@ -995,10 +995,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.4
+    agent_readiness: 30.9
     band: strong
     in_catalog: true
-    kin_score: 64.3
+    kin_score: 64.5
     mcp: &id061
       status: none
     slug: met-office
@@ -1025,10 +1025,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 0.0
+    agent_readiness: 3.2
     band: minimal
     in_catalog: true
-    kin_score: 4.7
+    kin_score: 5.9
     mcp: &id063
       status: none
     slug: meteo-france
@@ -1058,7 +1058,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.6
+    kin_score: 8.3
     mcp: &id065
       status: unknown
     slug: meteolux
@@ -1088,7 +1088,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.6
+    kin_score: 3.1
     mcp: &id067
       status: unknown
     slug: mgm
@@ -1118,7 +1118,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.5
+    kin_score: 2.8
     mcp: &id069
       status: unknown
     slug: namem
@@ -1145,10 +1145,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.8
-    band: thin
+    agent_readiness: 27.4
+    band: developing
     in_catalog: true
-    kin_score: 35.6
+    kin_score: 45.2
     mcp: &id071
       status: none
     slug: weather-gov
@@ -1178,7 +1178,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.5
+    kin_score: 2.6
     mcp: &id073
       status: unknown
     slug: ncdr
@@ -1208,7 +1208,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.8
     mcp: &id075
       status: unknown
     slug: nlsc
@@ -1232,10 +1232,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.1
-    band: thin
+    agent_readiness: 38.2
+    band: developing
     in_catalog: true
-    kin_score: 38.9
+    kin_score: 47.8
     mcp: &id077
       status: unknown
     slug: noaa-gov
@@ -1262,10 +1262,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 44.6
     mcp: &id079
       status: none
     slug: nominatim
@@ -1292,10 +1292,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.4
-    band: thin
+    agent_readiness: 28.2
+    band: developing
     in_catalog: true
-    kin_score: 28.3
+    kin_score: 42.1
     mcp: &id081
       status: none
     slug: open-meteo
@@ -1322,10 +1322,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.0
+    agent_readiness: 31.3
     band: strong
     in_catalog: true
-    kin_score: 59.1
+    kin_score: 62.1
     mcp: &id083
       source: https://mcp.openweathermap.org/
       status: verified
@@ -1356,7 +1356,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.6
+    kin_score: 6.1
     mcp: &id085
       status: unknown
     slug: pagasa
@@ -1386,7 +1386,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.4
+    kin_score: 1.8
     mcp: &id087
       source: https://pirateweather.net/
       status: documented
@@ -1501,7 +1501,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.3
+    kin_score: 1.6
     mcp: &id095
       status: unknown
     slug: smg-macao
@@ -1528,7 +1528,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.5
+    kin_score: 12.8
     mcp: &id097
       status: none
     slug: smhi
@@ -1588,7 +1588,7 @@ integrations:
     agent_readiness: 26.9
     band: thin
     in_catalog: true
-    kin_score: 31.8
+    kin_score: 34.1
     mcp: &id101
       status: unknown
     slug: wmo
@@ -1614,9 +1614,9 @@ permalink: /applications/weather/breezy-weather/
 providers:
 - agent_band: agent-aware
   agent_readiness: 24.9
-  band: developing
+  band: thin
   in_catalog: true
-  kin_score: 39.8
+  kin_score: 39.2
   mcp: *id001
   name: AccuWeather
   slug: accuweather
@@ -1627,7 +1627,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.3
+  kin_score: 4.0
   mcp: *id003
   name: AEMET
   slug: aemet
@@ -1638,7 +1638,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.8
+  kin_score: 3.1
   mcp: *id005
   name: Atmo France
   slug: atmo-france
@@ -1646,10 +1646,10 @@ providers:
   tags: *id006
   url: /providers/atmo-france/
 - agent_band: agent-aware
-  agent_readiness: 5.8
+  agent_readiness: 8.3
   band: emerging
   in_catalog: true
-  kin_score: 17.4
+  kin_score: 18.7
   mcp: *id007
   name: Baidu IP location
   slug: baidu
@@ -1660,7 +1660,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.7
+  kin_score: 3.0
   mcp: *id009
   name: BMD
   slug: bangladesh-meteorological-department
@@ -1671,18 +1671,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.9
+  kin_score: 6.0
   mcp: *id011
   name: BMKG
   slug: bmkg
   status: profiled
   tags: *id012
   url: /providers/bmkg/
-- agent_band: agent-aware
-  agent_readiness: 25.0
+- agent_band: agent-ready
+  agent_readiness: 30.6
   band: thin
   in_catalog: true
-  kin_score: 28.4
+  kin_score: 30.0
   mcp: *id013
   name: Bright Sky (DWD open data)
   slug: bright-sky
@@ -1693,7 +1693,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.2
+  kin_score: 2.5
   mcp: *id015
   name: ClimWeb (WMO NMHS sites)
   slug: climweb
@@ -1704,7 +1704,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 1.0
   mcp: *id017
   name: CWA (Taiwan)
   slug: central-weather-administration
@@ -1715,7 +1715,7 @@ providers:
   agent_readiness: 22.1
   band: thin
   in_catalog: true
-  kin_score: 29.5
+  kin_score: 31.6
   mcp: *id019
   name: DMI
   slug: danish-meteorological-institutes
@@ -1726,7 +1726,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.3
+  kin_score: 5.8
   mcp: *id021
   name: ECCC
   slug: environment-and-climate-change-canada
@@ -1759,7 +1759,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.2
+  kin_score: 6.5
   mcp: *id027
   name: FMI
   slug: finnish-meteorological-institute
@@ -1767,10 +1767,10 @@ providers:
   tags: *id028
   url: /providers/finnish-meteorological-institute/
 - agent_band: agent-aware
-  agent_readiness: 15.1
+  agent_readiness: 14.3
   band: emerging
   in_catalog: true
-  kin_score: 19.4
+  kin_score: 19.9
   mcp: *id029
   name: FOSS Public Alert Server
   slug: foss-public-alert-server
@@ -1781,7 +1781,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.3
+  kin_score: 3.7
   mcp: *id031
   name: GeoNames
   slug: geonames
@@ -1792,7 +1792,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.4
+  kin_score: 3.2
   mcp: *id033
   name: GeoSphere Austria
   slug: geosphere-austria
@@ -1803,7 +1803,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.3
+  kin_score: 4.2
   mcp: *id035
   name: Hong Kong Observatory
   slug: hong-kong-obervatory
@@ -1814,7 +1814,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.7
+  kin_score: 5.8
   mcp: *id037
   name: Ilmateenistus (Estonia)
   slug: ilmateenistus
@@ -1825,7 +1825,7 @@ providers:
   agent_readiness: 7.7
   band: emerging
   in_catalog: true
-  kin_score: 17.7
+  kin_score: 16.6
   mcp: *id039
   name: IMD
   slug: india-meteorological-department
@@ -1833,10 +1833,10 @@ providers:
   tags: *id040
   url: /providers/india-meteorological-department/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: minimal
   in_catalog: true
-  kin_score: 4.3
+  kin_score: 3.3
   mcp: *id041
   name: IMS
   slug: israel-meteorological-service
@@ -1844,10 +1844,10 @@ providers:
   tags: *id042
   url: /providers/israel-meteorological-service/
 - agent_band: agent-ready
-  agent_readiness: 37.7
+  agent_readiness: 37.1
   band: developing
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 51.4
   mcp: *id043
   name: Infoplaza
   slug: infoplaza
@@ -1858,7 +1858,7 @@ providers:
   agent_readiness: 18.0
   band: thin
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 30.2
   mcp: *id045
   name: IP.SB
   slug: ip-sb
@@ -1869,7 +1869,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.3
+  kin_score: 3.9
   mcp: *id047
   name: IPMA
   slug: ipma
@@ -1877,10 +1877,10 @@ providers:
   tags: *id048
   url: /providers/ipma/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: minimal
   in_catalog: true
-  kin_score: 4.3
+  kin_score: 2.8
   mcp: *id049
   name: JMA
   slug: japan-meteorological-agency
@@ -1902,7 +1902,7 @@ providers:
   agent_readiness: 12.4
   band: emerging
   in_catalog: true
-  kin_score: 13.0
+  kin_score: 13.9
   mcp: *id053
   name: LHMT (Lithuania)
   slug: lhmt
@@ -1913,7 +1913,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.7
   mcp: *id055
   name: LVGMC (Latvia)
   slug: lvgmc
@@ -1924,7 +1924,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.5
+  kin_score: 8.3
   mcp: *id057
   name: Met Eireann
   slug: met-eireann
@@ -1935,7 +1935,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.3
+  kin_score: 7.6
   mcp: *id059
   name: MET Norway
   slug: meteorologisk-institutt
@@ -1943,10 +1943,10 @@ providers:
   tags: *id060
   url: /providers/meteorologisk-institutt/
 - agent_band: agent-ready
-  agent_readiness: 33.4
+  agent_readiness: 30.9
   band: strong
   in_catalog: true
-  kin_score: 64.3
+  kin_score: 64.5
   mcp: *id061
   name: Met Office
   slug: met-office
@@ -1954,10 +1954,10 @@ providers:
   tags: *id062
   url: /providers/met-office/
 - agent_band: human-only
-  agent_readiness: 0.0
+  agent_readiness: 3.2
   band: minimal
   in_catalog: true
-  kin_score: 4.7
+  kin_score: 5.9
   mcp: *id063
   name: Meteo-France
   slug: meteo-france
@@ -1968,7 +1968,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.6
+  kin_score: 8.3
   mcp: *id065
   name: MeteoLux
   slug: meteolux
@@ -1979,7 +1979,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.6
+  kin_score: 3.1
   mcp: *id067
   name: Meteoroloji Genel Mudurlugu
   slug: mgm
@@ -1990,7 +1990,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.5
+  kin_score: 2.8
   mcp: *id069
   name: NAMEM (Mongolia)
   slug: namem
@@ -1998,10 +1998,10 @@ providers:
   tags: *id070
   url: /providers/namem/
 - agent_band: agent-aware
-  agent_readiness: 22.8
-  band: thin
+  agent_readiness: 27.4
+  band: developing
   in_catalog: true
-  kin_score: 35.6
+  kin_score: 45.2
   mcp: *id071
   name: National Weather Service
   slug: weather-gov
@@ -2012,7 +2012,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.5
+  kin_score: 2.6
   mcp: *id073
   name: NCDR (Taiwan)
   slug: ncdr
@@ -2023,7 +2023,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.8
   mcp: *id075
   name: NLSC (Taiwan)
   slug: nlsc
@@ -2031,10 +2031,10 @@ providers:
   tags: *id076
   url: /providers/nlsc/
 - agent_band: agent-ready
-  agent_readiness: 32.1
-  band: thin
+  agent_readiness: 38.2
+  band: developing
   in_catalog: true
-  kin_score: 38.9
+  kin_score: 47.8
   mcp: *id077
   name: NOAA NCEI
   slug: noaa-gov
@@ -2042,10 +2042,10 @@ providers:
   tags: *id078
   url: /providers/noaa-gov/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 44.6
   mcp: *id079
   name: Nominatim
   slug: nominatim
@@ -2053,10 +2053,10 @@ providers:
   tags: *id080
   url: /providers/nominatim/
 - agent_band: agent-aware
-  agent_readiness: 17.4
-  band: thin
+  agent_readiness: 28.2
+  band: developing
   in_catalog: true
-  kin_score: 28.3
+  kin_score: 42.1
   mcp: *id081
   name: Open-Meteo
   slug: open-meteo
@@ -2064,10 +2064,10 @@ providers:
   tags: *id082
   url: /providers/open-meteo/
 - agent_band: agent-ready
-  agent_readiness: 30.0
+  agent_readiness: 31.3
   band: strong
   in_catalog: true
-  kin_score: 59.1
+  kin_score: 62.1
   mcp: *id083
   name: OpenWeather
   slug: openweathermap
@@ -2078,7 +2078,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.6
+  kin_score: 6.1
   mcp: *id085
   name: PAGASA
   slug: pagasa
@@ -2089,7 +2089,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.4
+  kin_score: 1.8
   mcp: *id087
   name: Pirate Weather
   slug: pirate-weather
@@ -2133,7 +2133,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.3
+  kin_score: 1.6
   mcp: *id095
   name: SMG (Macao)
   slug: smg-macao
@@ -2144,7 +2144,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.5
+  kin_score: 12.8
   mcp: *id097
   name: SMHI
   slug: smhi
@@ -2166,7 +2166,7 @@ providers:
   agent_readiness: 26.9
   band: thin
   in_catalog: true
-  kin_score: 31.8
+  kin_score: 34.1
   mcp: *id101
   name: WMO Severe Weather
   slug: wmo

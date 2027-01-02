@@ -112,9 +112,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 18.6
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 25.8
+    kin_score: 27.6
     mcp: &id001
       status: none
     slug: airbrake
@@ -140,11 +140,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -172,10 +172,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 84.3
     mcp: &id005
       status: none
     slug: amazon-ses
@@ -201,11 +201,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id007
       status: none
     slug: facebook
@@ -235,7 +235,7 @@ integrations:
     agent_readiness: 14.5
     band: thin
     in_catalog: true
-    kin_score: 28.0
+    kin_score: 28.8
     mcp: &id009
       status: unchecked
     slug: flying-sphinx
@@ -262,10 +262,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: strong
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.7
     mcp: &id011
       status: none
     slug: google-recaptcha
@@ -292,10 +292,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id013
       status: none
     slug: google-identity-platform
@@ -322,10 +322,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.5
+    agent_readiness: 36.2
     band: developing
     in_catalog: true
-    kin_score: 51.0
+    kin_score: 49.9
     mcp: &id015
       source: https://developers.intercom.com/docs/guides/mcp
       status: verified
@@ -353,10 +353,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
+    agent_readiness: 59.7
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 74.9
     mcp: &id017
       source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
       status: verified
@@ -383,11 +383,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id019
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -415,10 +415,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.5
+    agent_readiness: 41.2
     band: developing
     in_catalog: true
-    kin_score: 46.5
+    kin_score: 49.5
     mcp: &id021
       source: https://github.com/redis/mcp-redis
       status: verified
@@ -446,10 +446,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.7
+    kin_score: 11.8
     mcp: &id023
       status: unchecked
     slug: sphinx-search
@@ -476,7 +476,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -506,20 +506,20 @@ permalink: /applications/home-services-marketplace/sharetribe-go/
 providers:
 - agent_band: agent-aware
   agent_readiness: 18.6
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 25.8
+  kin_score: 27.6
   mcp: *id001
   name: Airbrake
   slug: airbrake
   status: profiled
   tags: *id002
   url: /providers/airbrake/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id003
   name: Amazon S3
   slug: amazon-s3
@@ -527,21 +527,21 @@ providers:
   tags: *id004
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 84.3
   mcp: *id005
   name: Amazon SES
   slug: amazon-ses
   status: profiled
   tags: *id006
   url: /providers/amazon-ses/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id007
   name: Facebook
   slug: facebook
@@ -552,7 +552,7 @@ providers:
   agent_readiness: 14.5
   band: thin
   in_catalog: true
-  kin_score: 28.0
+  kin_score: 28.8
   mcp: *id009
   name: Flying Sphinx
   slug: flying-sphinx
@@ -560,10 +560,10 @@ providers:
   tags: *id010
   url: /providers/flying-sphinx/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: strong
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.7
   mcp: *id011
   name: Google reCAPTCHA
   slug: google-recaptcha
@@ -571,10 +571,10 @@ providers:
   tags: *id012
   url: /providers/google-recaptcha/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id013
   name: Google sign-in
   slug: google-identity-platform
@@ -582,10 +582,10 @@ providers:
   tags: *id014
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 32.5
+  agent_readiness: 36.2
   band: developing
   in_catalog: true
-  kin_score: 51.0
+  kin_score: 49.9
   mcp: *id015
   name: Intercom
   slug: intercom
@@ -593,21 +593,21 @@ providers:
   tags: *id016
   url: /providers/intercom/
 - agent_band: agent-ready
-  agent_readiness: 44.8
+  agent_readiness: 59.7
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 74.9
   mcp: *id017
   name: New Relic
   slug: new-relic
   status: profiled
   tags: *id018
   url: /providers/new-relic/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id019
   name: PayPal
   slug: paypal
@@ -615,10 +615,10 @@ providers:
   tags: *id020
   url: /providers/paypal/
 - agent_band: agent-ready
-  agent_readiness: 41.5
+  agent_readiness: 41.2
   band: developing
   in_catalog: true
-  kin_score: 46.5
+  kin_score: 49.5
   mcp: *id021
   name: Redis
   slug: redis
@@ -626,10 +626,10 @@ providers:
   tags: *id022
   url: /providers/redis/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.7
+  kin_score: 11.8
   mcp: *id023
   name: Sphinx Search
   slug: sphinx-search
@@ -637,7 +637,7 @@ providers:
   tags: *id024
   url: /providers/sphinx-search/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

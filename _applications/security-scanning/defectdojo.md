@@ -65,10 +65,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.1
+    agent_readiness: 18.9
     band: developing
     in_catalog: true
-    kin_score: 48.7
+    kin_score: 48.4
     mcp: &id001
       source: https://github.com/blackducksoftware/mcp-server
       status: verified
@@ -99,7 +99,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.7
+    kin_score: 10.4
     mcp: &id003
       source: https://docs.bugcrowd.com/customers/ai-capabilities/ai-connect/
       status: documented
@@ -130,7 +130,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 23.5
+    kin_score: 24.0
     mcp: &id005
       status: unknown
     slug: cobalt-io
@@ -160,7 +160,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 15.8
+    kin_score: 16.1
     mcp: &id007
       status: unknown
     slug: edgescan
@@ -187,10 +187,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id009
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -218,10 +218,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.5
+    agent_readiness: 67.0
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 83.7
     mcp: &id011
       source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
       status: verified
@@ -249,10 +249,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 64.4
+    agent_readiness: 68.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.4
+    kin_score: 91.0
     mcp: &id013
       source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
       status: verified
@@ -280,10 +280,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: strong
+    agent_readiness: 42.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.4
     mcp: &id015
       status: none
     slug: microsoft-teams
@@ -310,10 +310,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id017
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -341,10 +341,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
+    agent_readiness: 41.5
     band: exemplar
     in_catalog: true
-    kin_score: 72.4
+    kin_score: 73.5
     mcp: &id019
       source: https://github.com/SonarSource/sonarqube-mcp-server
       status: verified
@@ -372,10 +372,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.1
+    agent_readiness: 21.7
     band: developing
     in_catalog: true
-    kin_score: 46.1
+    kin_score: 47.5
     mcp: &id021
       status: unchecked
     slug: vulners
@@ -400,10 +400,10 @@ noindex: false
 permalink: /applications/security-scanning/defectdojo/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 18.1
+  agent_readiness: 18.9
   band: developing
   in_catalog: true
-  kin_score: 48.7
+  kin_score: 48.4
   mcp: *id001
   name: Black Duck
   slug: black-duck
@@ -414,7 +414,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.7
+  kin_score: 10.4
   mcp: *id003
   name: Bugcrowd
   slug: bugcrowd
@@ -425,7 +425,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 23.5
+  kin_score: 24.0
   mcp: *id005
   name: Cobalt (pentest)
   slug: cobalt-io
@@ -436,7 +436,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 15.8
+  kin_score: 16.1
   mcp: *id007
   name: Edgescan
   slug: edgescan
@@ -444,10 +444,10 @@ providers:
   tags: *id008
   url: /providers/edgescan/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id009
   name: GitHub
   slug: github
@@ -455,10 +455,10 @@ providers:
   tags: *id010
   url: /providers/github/
 - agent_band: agent-native
-  agent_readiness: 54.5
+  agent_readiness: 67.0
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 83.7
   mcp: *id011
   name: GitLab
   slug: gitlab
@@ -466,10 +466,10 @@ providers:
   tags: *id012
   url: /providers/gitlab/
 - agent_band: agent-ready
-  agent_readiness: 64.4
+  agent_readiness: 68.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.4
+  kin_score: 91.0
   mcp: *id013
   name: Jira
   slug: jira
@@ -477,10 +477,10 @@ providers:
   tags: *id014
   url: /providers/jira/
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: strong
+  agent_readiness: 42.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   mcp: *id015
   name: Microsoft Teams
   slug: microsoft-teams
@@ -488,10 +488,10 @@ providers:
   tags: *id016
   url: /providers/microsoft-teams/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id017
   name: Slack
   slug: slack
@@ -499,10 +499,10 @@ providers:
   tags: *id018
   url: /providers/slack/
 - agent_band: agent-ready
-  agent_readiness: 35.0
+  agent_readiness: 41.5
   band: exemplar
   in_catalog: true
-  kin_score: 72.4
+  kin_score: 73.5
   mcp: *id019
   name: SonarQube
   slug: sonarqube
@@ -510,10 +510,10 @@ providers:
   tags: *id020
   url: /providers/sonarqube/
 - agent_band: agent-aware
-  agent_readiness: 20.1
+  agent_readiness: 21.7
   band: developing
   in_catalog: true
-  kin_score: 46.1
+  kin_score: 47.5
   mcp: *id021
   name: Vulners
   slug: vulners

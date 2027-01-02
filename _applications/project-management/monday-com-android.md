@@ -63,10 +63,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id001
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -94,10 +94,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id003
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -124,11 +124,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.3
+    band: developing
     in_catalog: true
-    kin_score: 38.0
+    kin_score: 52.1
     mcp: &id005
       status: none
     slug: pusher
@@ -155,10 +155,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id007
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -184,10 +184,10 @@ noindex: false
 permalink: /applications/project-management/monday-com-android/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id001
   name: AppsFlyer
   slug: appsflyer
@@ -195,21 +195,21 @@ providers:
   tags: *id002
   url: /providers/appsflyer/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id003
   name: Firebase (Analytics/Crashlytics)
   slug: google-firebase
   status: profiled
   tags: *id004
   url: /providers/google-firebase/
-- agent_band: agent-aware
-  agent_readiness: 25.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.3
+  band: developing
   in_catalog: true
-  kin_score: 38.0
+  kin_score: 52.1
   mcp: *id005
   name: Pusher
   slug: pusher
@@ -217,10 +217,10 @@ providers:
   tags: *id006
   url: /providers/pusher/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id007
   name: Sentry
   slug: sentry-system

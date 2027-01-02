@@ -57,10 +57,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.6
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 52.7
     mcp: &id001
       status: none
     slug: discord
@@ -86,11 +86,11 @@ integrations:
     via_parent: Device & IP Location
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.7
+    agent_band: agent-ready
+    agent_readiness: 28.6
     band: thin
     in_catalog: true
-    kin_score: 31.5
+    kin_score: 33.9
     mcp: &id003
       status: none
     slug: maxmind
@@ -116,11 +116,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 53.7
+    agent_band: agent-ready
+    agent_readiness: 55.6
     band: exemplar
     in_catalog: true
-    kin_score: 75.6
+    kin_score: 76.6
     mcp: &id005
       source: https://github.com/oracle/mcp
       status: verified
@@ -146,32 +146,32 @@ noindex: false
 permalink: /applications/video-streaming-media-server/owncast/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.6
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 52.7
   mcp: *id001
   name: Discord
   slug: discord
   status: profiled
   tags: *id002
   url: /providers/discord/
-- agent_band: agent-aware
-  agent_readiness: 23.7
+- agent_band: agent-ready
+  agent_readiness: 28.6
   band: thin
   in_catalog: true
-  kin_score: 31.5
+  kin_score: 33.9
   mcp: *id003
   name: MaxMind GeoIP
   slug: maxmind
   status: profiled
   tags: *id004
   url: /providers/maxmind/
-- agent_band: agent-native
-  agent_readiness: 53.7
+- agent_band: agent-ready
+  agent_readiness: 55.6
   band: exemplar
   in_catalog: true
-  kin_score: 75.6
+  kin_score: 76.6
   mcp: *id005
   name: Oracle Cloud Object Storage
   slug: oracle-cloud

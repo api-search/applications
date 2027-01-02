@@ -61,10 +61,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.9
+    agent_readiness: 34.2
     band: thin
     in_catalog: true
-    kin_score: 37.6
+    kin_score: 38.0
     mcp: &id001
       status: unchecked
     slug: bare-bitcoin
@@ -91,10 +91,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.9
-    band: thin
+    agent_readiness: 32.4
+    band: developing
     in_catalog: true
-    kin_score: 38.9
+    kin_score: 41.6
     mcp: &id003
       status: none
     slug: binance
@@ -121,10 +121,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 14.8
+    agent_readiness: 16.7
     band: emerging
     in_catalog: true
-    kin_score: 25.4
+    kin_score: 23.4
     mcp: &id005
       source: https://github.com/bitbankinc/bitbank-mcp-server
       status: verified
@@ -152,10 +152,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.2
+    kin_score: 3.5
     mcp: &id007
       status: unchecked
     slug: bitcoin-kenya
@@ -182,10 +182,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.7
+    agent_readiness: 14.5
     band: emerging
     in_catalog: true
-    kin_score: 17.3
+    kin_score: 17.0
     mcp: &id009
       status: none
     slug: bitfinex
@@ -214,7 +214,7 @@ integrations:
     agent_readiness: 21.7
     band: emerging
     in_catalog: true
-    kin_score: 18.1
+    kin_score: 18.9
     mcp: &id011
       status: unknown
     slug: bitflyer
@@ -244,7 +244,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.4
+    kin_score: 1.7
     mcp: &id013
       status: unchecked
     slug: bitmynt
@@ -271,10 +271,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 49.8
+    agent_readiness: 52.7
     band: developing
     in_catalog: true
-    kin_score: 49.9
+    kin_score: 52.3
     mcp: &id015
       status: unchecked
     slug: bitnob
@@ -301,10 +301,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.9
+    agent_readiness: 33.2
     band: thin
     in_catalog: true
-    kin_score: 33.9
+    kin_score: 34.9
     mcp: &id017
       status: none
     slug: bitpay
@@ -334,7 +334,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.3
+    kin_score: 7.1
     mcp: &id019
       status: unknown
     slug: btcturk
@@ -359,10 +359,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.2
+    agent_readiness: 15.3
     band: thin
     in_catalog: true
-    kin_score: 34.0
+    kin_score: 35.6
     mcp: &id021
       status: unchecked
     slug: buda
@@ -389,7 +389,7 @@ integrations:
     agent_readiness: 2.8
     band: emerging
     in_catalog: true
-    kin_score: 11.9
+    kin_score: 13.0
     mcp: &id023
       status: unchecked
     slug: bylls
@@ -416,10 +416,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 50.8
+    agent_readiness: 60.7
     band: strong
     in_catalog: true
-    kin_score: 57.2
+    kin_score: 60.2
     mcp: &id025
       source: https://github.com/coinbase/payments-mcp
       status: verified
@@ -450,7 +450,7 @@ integrations:
     agent_readiness: 13.7
     band: emerging
     in_catalog: true
-    kin_score: 16.9
+    kin_score: 16.8
     mcp: &id027
       status: unknown
     slug: coindcx
@@ -475,11 +475,11 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.4
+    agent_band: agent-ready
+    agent_readiness: 31.0
     band: thin
     in_catalog: true
-    kin_score: 32.4
+    kin_score: 35.2
     mcp: &id029
       status: unchecked
     slug: coinmate
@@ -536,10 +536,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.0
+    agent_readiness: 33.3
     band: developing
     in_catalog: true
-    kin_score: 40.5
+    kin_score: 43.1
     mcp: &id033
       status: none
     slug: hitbtc
@@ -566,10 +566,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.5
-    band: strong
+    agent_readiness: 54.3
+    band: exemplar
     in_catalog: true
-    kin_score: 63.1
+    kin_score: 68.8
     mcp: &id035
       source: https://github.com/krakenfx/kraken-cli
       status: verified
@@ -597,10 +597,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 26.3
+    agent_readiness: 27.1
     band: developing
     in_catalog: true
-    kin_score: 49.7
+    kin_score: 49.8
     mcp: &id037
       source: https://github.com/luno/luno-mcp
       status: verified
@@ -631,7 +631,7 @@ integrations:
     agent_readiness: 26.6
     band: emerging
     in_catalog: true
-    kin_score: 24.8
+    kin_score: 25.9
     mcp: &id039
       status: unknown
     slug: ndax
@@ -657,11 +657,11 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 30.9
+    agent_band: agent-aware
+    agent_readiness: 15.0
     band: thin
     in_catalog: true
-    kin_score: 34.2
+    kin_score: 35.0
     mcp: &id041
       status: unchecked
     slug: notbank
@@ -687,11 +687,11 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 15.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.0
+    band: developing
     in_catalog: true
-    kin_score: 28.9
+    kin_score: 39.8
     mcp: &id043
       source: https://github.com/okx/agent-trade-kit
       status: verified
@@ -719,10 +719,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.7
+    agent_readiness: 13.0
     band: emerging
     in_catalog: true
-    kin_score: 15.4
+    kin_score: 18.5
     mcp: &id045
       status: none
     slug: poloniex
@@ -748,10 +748,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.8
+    agent_readiness: 35.6
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 57.1
     mcp: &id047
       status: none
     slug: ripio
@@ -777,11 +777,11 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_band: agent-ready
+    agent_readiness: 29.4
     band: thin
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 34.4
     mcp: &id049
       status: unchecked
     slug: yadio
@@ -803,10 +803,10 @@ noindex: false
 permalink: /applications/crypto-wallet-exchange/btcpay-server/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 29.9
+  agent_readiness: 34.2
   band: thin
   in_catalog: true
-  kin_score: 37.6
+  kin_score: 38.0
   mcp: *id001
   name: Bare Bitcoin
   slug: bare-bitcoin
@@ -814,10 +814,10 @@ providers:
   tags: *id002
   url: /providers/bare-bitcoin/
 - agent_band: agent-ready
-  agent_readiness: 29.9
-  band: thin
+  agent_readiness: 32.4
+  band: developing
   in_catalog: true
-  kin_score: 38.9
+  kin_score: 41.6
   mcp: *id003
   name: Binance
   slug: binance
@@ -825,10 +825,10 @@ providers:
   tags: *id004
   url: /providers/binance/
 - agent_band: agent-aware
-  agent_readiness: 14.8
+  agent_readiness: 16.7
   band: emerging
   in_catalog: true
-  kin_score: 25.4
+  kin_score: 23.4
   mcp: *id005
   name: Bitbank
   slug: bitbank
@@ -836,10 +836,10 @@ providers:
   tags: *id006
   url: /providers/bitbank/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.2
+  kin_score: 3.5
   mcp: *id007
   name: Bitcoin Kenya
   slug: bitcoin-kenya
@@ -847,10 +847,10 @@ providers:
   tags: *id008
   url: /providers/bitcoin-kenya/
 - agent_band: agent-aware
-  agent_readiness: 13.7
+  agent_readiness: 14.5
   band: emerging
   in_catalog: true
-  kin_score: 17.3
+  kin_score: 17.0
   mcp: *id009
   name: Bitfinex
   slug: bitfinex
@@ -861,7 +861,7 @@ providers:
   agent_readiness: 21.7
   band: emerging
   in_catalog: true
-  kin_score: 18.1
+  kin_score: 18.9
   mcp: *id011
   name: bitFlyer
   slug: bitflyer
@@ -872,7 +872,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.4
+  kin_score: 1.7
   mcp: *id013
   name: Bitmynt
   slug: bitmynt
@@ -880,10 +880,10 @@ providers:
   tags: *id014
   url: /providers/bitmynt/
 - agent_band: agent-native
-  agent_readiness: 49.8
+  agent_readiness: 52.7
   band: developing
   in_catalog: true
-  kin_score: 49.9
+  kin_score: 52.3
   mcp: *id015
   name: Bitnob
   slug: bitnob
@@ -891,10 +891,10 @@ providers:
   tags: *id016
   url: /providers/bitnob/
 - agent_band: agent-ready
-  agent_readiness: 35.9
+  agent_readiness: 33.2
   band: thin
   in_catalog: true
-  kin_score: 33.9
+  kin_score: 34.9
   mcp: *id017
   name: BitPay
   slug: bitpay
@@ -905,7 +905,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.3
+  kin_score: 7.1
   mcp: *id019
   name: BtcTurk
   slug: btcturk
@@ -913,10 +913,10 @@ providers:
   tags: *id020
   url: /providers/btcturk/
 - agent_band: agent-aware
-  agent_readiness: 18.2
+  agent_readiness: 15.3
   band: thin
   in_catalog: true
-  kin_score: 34.0
+  kin_score: 35.6
   mcp: *id021
   name: Buda
   slug: buda
@@ -927,7 +927,7 @@ providers:
   agent_readiness: 2.8
   band: emerging
   in_catalog: true
-  kin_score: 11.9
+  kin_score: 13.0
   mcp: *id023
   name: Bylls
   slug: bylls
@@ -935,10 +935,10 @@ providers:
   tags: *id024
   url: /providers/bylls/
 - agent_band: agent-native
-  agent_readiness: 50.8
+  agent_readiness: 60.7
   band: strong
   in_catalog: true
-  kin_score: 57.2
+  kin_score: 60.2
   mcp: *id025
   name: Coinbase
   slug: coinbase
@@ -949,18 +949,18 @@ providers:
   agent_readiness: 13.7
   band: emerging
   in_catalog: true
-  kin_score: 16.9
+  kin_score: 16.8
   mcp: *id027
   name: CoinDCX
   slug: coindcx
   status: profiled
   tags: *id028
   url: /providers/coindcx/
-- agent_band: agent-aware
-  agent_readiness: 27.4
+- agent_band: agent-ready
+  agent_readiness: 31.0
   band: thin
   in_catalog: true
-  kin_score: 32.4
+  kin_score: 35.2
   mcp: *id029
   name: Coinmate
   slug: coinmate
@@ -979,10 +979,10 @@ providers:
   tags: *id032
   url: /providers/freecurrencyrates/
 - agent_band: agent-ready
-  agent_readiness: 31.0
+  agent_readiness: 33.3
   band: developing
   in_catalog: true
-  kin_score: 40.5
+  kin_score: 43.1
   mcp: *id033
   name: HitBTC
   slug: hitbtc
@@ -990,10 +990,10 @@ providers:
   tags: *id034
   url: /providers/hitbtc/
 - agent_band: agent-ready
-  agent_readiness: 37.5
-  band: strong
+  agent_readiness: 54.3
+  band: exemplar
   in_catalog: true
-  kin_score: 63.1
+  kin_score: 68.8
   mcp: *id035
   name: Kraken
   slug: kraken
@@ -1001,10 +1001,10 @@ providers:
   tags: *id036
   url: /providers/kraken/
 - agent_band: agent-aware
-  agent_readiness: 26.3
+  agent_readiness: 27.1
   band: developing
   in_catalog: true
-  kin_score: 49.7
+  kin_score: 49.8
   mcp: *id037
   name: Luno
   slug: luno
@@ -1015,29 +1015,29 @@ providers:
   agent_readiness: 26.6
   band: emerging
   in_catalog: true
-  kin_score: 24.8
+  kin_score: 25.9
   mcp: *id039
   name: NDAX
   slug: ndax
   status: profiled
   tags: *id040
   url: /providers/ndax/
-- agent_band: agent-ready
-  agent_readiness: 30.9
+- agent_band: agent-aware
+  agent_readiness: 15.0
   band: thin
   in_catalog: true
-  kin_score: 34.2
+  kin_score: 35.0
   mcp: *id041
   name: Notbank
   slug: notbank
   status: profiled
   tags: *id042
   url: /providers/notbank/
-- agent_band: agent-aware
-  agent_readiness: 15.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.0
+  band: developing
   in_catalog: true
-  kin_score: 28.9
+  kin_score: 39.8
   mcp: *id043
   name: OKX
   slug: okx
@@ -1045,10 +1045,10 @@ providers:
   tags: *id044
   url: /providers/okx/
 - agent_band: agent-aware
-  agent_readiness: 13.7
+  agent_readiness: 13.0
   band: emerging
   in_catalog: true
-  kin_score: 15.4
+  kin_score: 18.5
   mcp: *id045
   name: Poloniex
   slug: poloniex
@@ -1056,21 +1056,21 @@ providers:
   tags: *id046
   url: /providers/poloniex/
 - agent_band: agent-ready
-  agent_readiness: 33.8
+  agent_readiness: 35.6
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 57.1
   mcp: *id047
   name: Ripio
   slug: ripio
   status: profiled
   tags: *id048
   url: /providers/ripio/
-- agent_band: agent-aware
-  agent_readiness: 25.7
+- agent_band: agent-ready
+  agent_readiness: 29.4
   band: thin
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 34.4
   mcp: *id049
   name: Yadio
   slug: yadio

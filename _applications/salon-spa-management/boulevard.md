@@ -141,7 +141,7 @@ integrations:
     agent_readiness: 34.5
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 34.5
     mcp: &id001
       status: none
     slug: affirm
@@ -168,10 +168,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -197,11 +197,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id005
       status: none
     slug: facebook
@@ -228,10 +228,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id007
       source: https://github.com/google/mcp
       status: verified
@@ -262,7 +262,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.8
+    kin_score: 7.0
     mcp: &id009
       status: unchecked
     slug: green-circle-salons
@@ -289,10 +289,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.6
+    agent_readiness: 38.1
     band: exemplar
     in_catalog: true
-    kin_score: 67.8
+    kin_score: 69.0
     mcp: &id011
       status: none
     slug: instagram
@@ -319,10 +319,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 45.1
+    agent_readiness: 46.9
     band: exemplar
     in_catalog: true
-    kin_score: 73.1
+    kin_score: 68.8
     mcp: &id013
       status: none
     slug: klarna
@@ -349,10 +349,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.1
+    agent_readiness: 46.9
     band: exemplar
     in_catalog: true
-    kin_score: 81.8
+    kin_score: 79.3
     mcp: &id015
       source: https://developer.okta.com/docs/concepts/mcp-server/
       status: verified
@@ -380,10 +380,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.1
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.0
+    kin_score: 80.9
     mcp: &id017
       status: none
     slug: oracle-hospitality
@@ -410,10 +410,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id019
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -467,10 +467,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id023
       source: https://github.com/google/mcp
       status: verified
@@ -498,10 +498,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 85.0
     mcp: &id025
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
@@ -558,7 +558,7 @@ integrations:
     agent_readiness: 14.5
     band: thin
     in_catalog: true
-    kin_score: 35.7
+    kin_score: 34.3
     mcp: &id029
       status: unchecked
     slug: widewail
@@ -585,10 +585,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id031
       source: https://zapier.com/mcp
       status: verified
@@ -617,7 +617,7 @@ providers:
   agent_readiness: 34.5
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 34.5
   mcp: *id001
   name: Affirm
   slug: affirm
@@ -625,21 +625,21 @@ providers:
   tags: *id002
   url: /providers/affirm/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple Calendar
   slug: apple
   status: profiled
   tags: *id004
   url: /providers/apple/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id005
   name: Facebook (Book Now)
   slug: facebook
@@ -647,10 +647,10 @@ providers:
   tags: *id006
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id007
   name: Google Calendar
   slug: google-calendar
@@ -661,7 +661,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.8
+  kin_score: 7.0
   mcp: *id009
   name: Green Circle Salons
   slug: green-circle-salons
@@ -669,10 +669,10 @@ providers:
   tags: *id010
   url: /providers/green-circle-salons/
 - agent_band: agent-ready
-  agent_readiness: 38.6
+  agent_readiness: 38.1
   band: exemplar
   in_catalog: true
-  kin_score: 67.8
+  kin_score: 69.0
   mcp: *id011
   name: Instagram (Book Now)
   slug: instagram
@@ -680,10 +680,10 @@ providers:
   tags: *id012
   url: /providers/instagram/
 - agent_band: agent-native
-  agent_readiness: 45.1
+  agent_readiness: 46.9
   band: exemplar
   in_catalog: true
-  kin_score: 73.1
+  kin_score: 68.8
   mcp: *id013
   name: Klarna
   slug: klarna
@@ -691,10 +691,10 @@ providers:
   tags: *id014
   url: /providers/klarna/
 - agent_band: agent-ready
-  agent_readiness: 47.1
+  agent_readiness: 46.9
   band: exemplar
   in_catalog: true
-  kin_score: 81.8
+  kin_score: 79.3
   mcp: *id015
   name: Okta
   slug: okta
@@ -702,10 +702,10 @@ providers:
   tags: *id016
   url: /providers/okta/
 - agent_band: agent-ready
-  agent_readiness: 31.1
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.0
+  kin_score: 80.9
   mcp: *id017
   name: OPERA PMS
   slug: oracle-hospitality
@@ -713,10 +713,10 @@ providers:
   tags: *id018
   url: /providers/oracle-hospitality/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id019
   name: QuickBooks Online
   slug: quickbooks
@@ -735,10 +735,10 @@ providers:
   tags: *id022
   url: null
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id023
   name: Reserve with Google
   slug: google
@@ -746,10 +746,10 @@ providers:
   tags: *id024
   url: /providers/google/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   mcp: *id025
   name: Shopify
   slug: shopify
@@ -771,7 +771,7 @@ providers:
   agent_readiness: 14.5
   band: thin
   in_catalog: true
-  kin_score: 35.7
+  kin_score: 34.3
   mcp: *id029
   name: Widewail
   slug: widewail
@@ -779,10 +779,10 @@ providers:
   tags: *id030
   url: /providers/widewail/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id031
   name: Zapier
   slug: zapier

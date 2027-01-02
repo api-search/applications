@@ -287,10 +287,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.0
+    agent_readiness: 31.9
     band: thin
     in_catalog: true
-    kin_score: 37.4
+    kin_score: 39.0
     mcp: &id057
       source: https://developer.fullstory.com/mcp/introduction/
       status: documented
@@ -318,10 +318,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id059
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -348,11 +348,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.3
+    band: developing
     in_catalog: true
-    kin_score: 38.0
+    kin_score: 52.1
     mcp: &id123
       status: none
     slug: pusher
@@ -379,10 +379,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id133
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -413,7 +413,7 @@ integrations:
     agent_readiness: 19.2
     band: thin
     in_catalog: true
-    kin_score: 28.3
+    kin_score: 30.2
     mcp: &id153
       source: https://github.com/urbanairship/agent-tools
       status: verified
@@ -444,7 +444,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.9
+    kin_score: 10.3
     mcp: &id001
       status: none
     slug: 9spokes
@@ -471,10 +471,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.8
+    agent_readiness: 43.4
     band: developing
     in_catalog: true
-    kin_score: 45.6
+    kin_score: 48.6
     mcp: &id003
       status: none
     slug: adp
@@ -504,7 +504,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.5
+    kin_score: 9.9
     mcp: &id005
       status: none
     slug: airplus
@@ -532,9 +532,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 16.8
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 25.2
+    kin_score: 27.1
     mcp: &id007
       status: none
     slug: american-airlines
@@ -564,7 +564,7 @@ integrations:
     agent_readiness: 3.1
     band: emerging
     in_catalog: true
-    kin_score: 20.3
+    kin_score: 22.6
     mcp: &id009
       status: none
     slug: american-express
@@ -591,10 +591,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.8
-    band: developing
+    agent_readiness: 32.0
+    band: strong
     in_catalog: true
-    kin_score: 49.8
+    kin_score: 57.5
     mcp: &id011
       status: none
     slug: anz
@@ -624,7 +624,7 @@ integrations:
     agent_readiness: 26.3
     band: developing
     in_catalog: true
-    kin_score: 40.7
+    kin_score: 41.1
     mcp: &id013
       source: https://documentation.bamboohr.com/docs/mcp-server
       status: verified
@@ -652,10 +652,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.2
+    agent_readiness: 29.5
     band: thin
     in_catalog: true
-    kin_score: 36.3
+    kin_score: 38.6
     mcp: &id015
       status: none
     slug: bank-of-america
@@ -682,10 +682,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_readiness: 24.8
+    band: developing
     in_catalog: true
-    kin_score: 32.2
+    kin_score: 46.4
     mcp: &id017
       status: none
     slug: bolt-eu
@@ -715,7 +715,7 @@ integrations:
     agent_readiness: 19.7
     band: thin
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 32.4
     mcp: &id019
       status: none
     slug: breathe-hr
@@ -741,11 +741,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 54.4
+    agent_band: agent-native
+    agent_readiness: 57.5
     band: strong
     in_catalog: true
-    kin_score: 55.0
+    kin_score: 60.6
     mcp: &id021
       source: https://docs.campfire.ai/guides/ai-integration
       status: verified
@@ -772,11 +772,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 3.1
+    agent_band: agent-aware
+    agent_readiness: 17.7
     band: thin
     in_catalog: true
-    kin_score: 34.0
+    kin_score: 35.6
     mcp: &id023
       status: none
     slug: capital-one
@@ -802,11 +802,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 3.1
+    agent_band: agent-aware
+    agent_readiness: 6.3
     band: emerging
     in_catalog: true
-    kin_score: 12.7
+    kin_score: 14.3
     mcp: &id025
       status: none
     slug: certinia
@@ -833,10 +833,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
-    band: thin
+    agent_readiness: 26.1
+    band: developing
     in_catalog: true
-    kin_score: 34.9
+    kin_score: 45.4
     mcp: &id027
       status: none
     slug: chase
@@ -863,10 +863,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id029
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -894,10 +894,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 51.8
+    agent_readiness: 51.3
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 57.9
     mcp: &id031
       status: none
     slug: citi
@@ -924,10 +924,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id033
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -958,7 +958,7 @@ integrations:
     agent_readiness: 13.0
     band: emerging
     in_catalog: true
-    kin_score: 18.6
+    kin_score: 18.7
     mcp: &id035
       status: none
     slug: flight-centre
@@ -988,7 +988,7 @@ integrations:
     agent_readiness: 17.3
     band: thin
     in_catalog: true
-    kin_score: 30.9
+    kin_score: 30.6
     mcp: &id037
       status: none
     slug: corporate-travel-management
@@ -1018,7 +1018,7 @@ integrations:
     agent_readiness: 28.5
     band: strong
     in_catalog: true
-    kin_score: 60.0
+    kin_score: 58.7
     mcp: &id039
       status: none
     slug: cursor
@@ -1044,11 +1044,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 14.8
+    agent_band: human-only
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 20.1
+    kin_score: 20.4
     mcp: &id041
       status: none
     slug: dayforce
@@ -1075,10 +1075,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 52.0
-    band: strong
+    agent_readiness: 66.7
+    band: exemplar
     in_catalog: true
-    kin_score: 60.9
+    kin_score: 77.8
     mcp: &id043
       source: https://developer.deel.com/docs/mcp
       status: documented
@@ -1107,9 +1107,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.6
-    band: minimal
+    band: emerging
     in_catalog: true
-    kin_score: 10.9
+    kin_score: 11.2
     mcp: &id045
       status: none
     slug: delta-airlines
@@ -1136,10 +1136,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_readiness: 36.8
     band: exemplar
     in_catalog: true
-    kin_score: 76.3
+    kin_score: 76.7
     mcp: &id047
       status: none
     slug: doordash
@@ -1166,10 +1166,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.9
+    agent_readiness: 53.1
     band: developing
     in_catalog: true
-    kin_score: 49.1
+    kin_score: 51.1
     mcp: &id049
       source: https://docs.dualentry.com/developers/guides/integrations-and-tools/mcp
       status: documented
@@ -1226,7 +1226,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 21.0
+    kin_score: 21.2
     mcp: &id053
       status: unknown
     slug: fintua
@@ -1254,9 +1254,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 26.5
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 26.1
+    kin_score: 27.3
     mcp: &id055
       status: none
     slug: freshteam
@@ -1282,11 +1282,11 @@ integrations:
     via_parent: Ground Transport
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 20.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 35.7
+    band: developing
     in_catalog: true
-    kin_score: 26.5
+    kin_score: 49.1
     mcp: &id061
       status: none
     slug: grab
@@ -1313,10 +1313,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 60.3
+    agent_readiness: 58.3
     band: exemplar
     in_catalog: true
-    kin_score: 77.9
+    kin_score: 71.6
     mcp: &id063
       status: none
     slug: greenhouse
@@ -1343,10 +1343,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.4
-    band: thin
+    agent_readiness: 48.9
+    band: exemplar
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 67.9
     mcp: &id065
       status: none
     slug: xai
@@ -1373,10 +1373,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.7
+    agent_readiness: 51.0
     band: developing
     in_catalog: true
-    kin_score: 44.9
+    kin_score: 50.6
     mcp: &id067
       status: none
     slug: gusto
@@ -1402,11 +1402,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 19.3
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 47.1
+    band: developing
     in_catalog: true
-    kin_score: 29.3
+    kin_score: 51.5
     mcp: &id069
       source: https://apidocs.hibob.com/docs/hibob-mcp-server
       status: verified
@@ -1434,10 +1434,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 26.7
+    agent_readiness: 26.1
     band: strong
     in_catalog: true
-    kin_score: 64.0
+    kin_score: 61.3
     mcp: &id071
       status: none
     slug: hotel-engine
@@ -1467,7 +1467,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.4
+    kin_score: 15.0
     mcp: &id073
       status: none
     slug: hr-cloud
@@ -1497,7 +1497,7 @@ integrations:
     agent_readiness: 44.3
     band: developing
     in_catalog: true
-    kin_score: 52.0
+    kin_score: 51.8
     mcp: &id075
       status: none
     slug: humaans-io
@@ -1524,10 +1524,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 10.6
+    agent_readiness: 26.4
     band: emerging
     in_catalog: true
-    kin_score: 14.6
+    kin_score: 14.7
     mcp: &id077
       status: none
     slug: insperity
@@ -1583,7 +1583,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 17.0
+    kin_score: 17.3
     mcp: &id081
       status: unknown
     slug: iris-software
@@ -1610,10 +1610,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.3
-    band: thin
+    agent_readiness: 48.2
+    band: strong
     in_catalog: true
-    kin_score: 33.6
+    kin_score: 66.0
     mcp: &id083
       source: https://registry.modelcontextprotocol.io/v0/servers?search=jumpcloud
       status: verified
@@ -1641,10 +1641,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.9
-    band: developing
+    agent_readiness: 50.0
+    band: strong
     in_catalog: true
-    kin_score: 45.7
+    kin_score: 60.5
     mcp: &id085
       status: none
     slug: justworks
@@ -1674,7 +1674,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.8
+    kin_score: 17.3
     mcp: &id087
       status: unknown
     slug: kallidus
@@ -1704,7 +1704,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.7
+    kin_score: 22.9
     mcp: &id089
       status: none
     slug: kayak
@@ -1731,10 +1731,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.8
-    band: thin
+    agent_readiness: 52.7
+    band: developing
     in_catalog: true
-    kin_score: 28.9
+    kin_score: 49.0
     mcp: &id091
       status: none
     slug: keka
@@ -1764,7 +1764,7 @@ integrations:
     agent_readiness: 3.0
     band: minimal
     in_catalog: true
-    kin_score: 2.0
+    kin_score: 2.3
     mcp: &id093
       status: unknown
     slug: kiwibank
@@ -1817,10 +1817,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.3
+    agent_readiness: 35.3
     band: developing
     in_catalog: true
-    kin_score: 47.3
+    kin_score: 50.2
     mcp: &id097
       status: none
     slug: lucca
@@ -1847,10 +1847,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_readiness: 35.8
     band: developing
     in_catalog: true
-    kin_score: 52.3
+    kin_score: 52.7
     mcp: &id099
       status: none
     slug: lyft
@@ -1877,10 +1877,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.6
+    agent_readiness: 37.9
     band: exemplar
     in_catalog: true
-    kin_score: 67.7
+    kin_score: 68.1
     mcp: &id101
       source: https://github.com/microsoft/Dataverse-MCP
       status: verified
@@ -1907,11 +1907,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_band: agent-ready
+    agent_readiness: 40.3
     band: strong
     in_catalog: true
-    kin_score: 59.4
+    kin_score: 61.4
     mcp: &id103
       status: none
     slug: namely
@@ -1941,7 +1941,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 11.8
     mcp: &id105
       status: none
     slug: netsuite
@@ -1968,10 +1968,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.8
-    band: exemplar
+    agent_readiness: 42.4
+    band: strong
     in_catalog: true
-    kin_score: 70.4
+    kin_score: 64.4
     mcp: &id107
       source: https://github.com/oracle/mcp
       status: verified
@@ -1999,10 +1999,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.5
+    agent_readiness: 34.8
     band: thin
     in_catalog: true
-    kin_score: 33.4
+    kin_score: 34.5
     mcp: &id109
       status: none
     slug: parkwhiz
@@ -2029,10 +2029,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.3
-    band: thin
+    agent_readiness: 36.3
+    band: developing
     in_catalog: true
-    kin_score: 37.8
+    kin_score: 53.1
     mcp: &id111
       status: none
     slug: paychex-developer
@@ -2062,7 +2062,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 9.8
+    kin_score: 10.1
     mcp: &id113
       status: none
     slug: paycor
@@ -2092,7 +2092,7 @@ integrations:
     agent_readiness: 23.4
     band: thin
     in_catalog: true
-    kin_score: 32.4
+    kin_score: 34.9
     mcp: &id115
       status: none
     slug: paylocity
@@ -2122,7 +2122,7 @@ integrations:
     agent_readiness: 14.5
     band: thin
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 31.4
     mcp: &id117
       status: unknown
     slug: peoplehr
@@ -2149,10 +2149,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.7
+    agent_readiness: 36.2
     band: exemplar
     in_catalog: true
-    kin_score: 70.2
+    kin_score: 69.9
     mcp: &id119
       status: none
     slug: perk
@@ -2182,7 +2182,7 @@ integrations:
     agent_readiness: 1.7
     band: minimal
     in_catalog: true
-    kin_score: 7.7
+    kin_score: 8.0
     mcp: &id121
       status: none
     slug: playroll
@@ -2209,10 +2209,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id125
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -2243,7 +2243,7 @@ integrations:
     agent_readiness: 28.2
     band: emerging
     in_catalog: true
-    kin_score: 19.6
+    kin_score: 20.1
     mcp: &id127
       status: none
     slug: revel-systems
@@ -2270,10 +2270,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 50.4
+    agent_readiness: 52.2
     band: strong
     in_catalog: true
-    kin_score: 57.2
+    kin_score: 58.0
     mcp: &id129
       status: none
     slug: rillet
@@ -2303,7 +2303,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 26.5
+    kin_score: 27.6
     mcp: &id131
       status: none
     slug: sage-intacct
@@ -2333,7 +2333,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.9
+    kin_score: 17.4
     mcp: &id135
       status: none
     slug: simployer
@@ -2360,10 +2360,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 57.5
     band: thin
     in_catalog: true
-    kin_score: 30.8
+    kin_score: 35.2
     mcp: &id137
       status: none
     slug: spothero
@@ -2390,10 +2390,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.1
+    agent_readiness: 47.9
     band: developing
     in_catalog: true
-    kin_score: 52.0
+    kin_score: 50.3
     mcp: &id139
       status: none
     slug: spotnana
@@ -2423,7 +2423,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.1
+    kin_score: 1.5
     mcp: &id141
       status: unknown
     slug: the-parking-spot
@@ -2447,10 +2447,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.1
-    band: exemplar
+    agent_readiness: 40.2
+    band: strong
     in_catalog: true
-    kin_score: 66.9
+    kin_score: 63.9
     mcp: &id143
       status: none
     slug: thomson-reuters
@@ -2480,7 +2480,7 @@ integrations:
     agent_readiness: 3.1
     band: emerging
     in_catalog: true
-    kin_score: 18.0
+    kin_score: 18.1
     mcp: &id145
       status: none
     slug: trinet-group
@@ -2532,11 +2532,11 @@ integrations:
     via_parent: Ground Transport
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 21.3
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 48.1
+    band: strong
     in_catalog: true
-    kin_score: 49.0
+    kin_score: 61.3
     mcp: &id149
       status: none
     slug: uber
@@ -2562,11 +2562,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.3
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 38.6
+    band: developing
     in_catalog: true
-    kin_score: 30.4
+    kin_score: 42.4
     mcp: &id151
       status: none
     slug: ukg
@@ -2596,7 +2596,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 16.5
+    kin_score: 14.7
     mcp: &id155
       status: unknown
     slug: vat-it
@@ -2623,10 +2623,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.8
+    agent_readiness: 27.1
     band: developing
     in_catalog: true
-    kin_score: 43.4
+    kin_score: 51.6
     mcp: &id157
       status: none
     slug: wells-fargo
@@ -2634,6 +2634,7 @@ integrations:
     tags: &id158
     - Banking
     - Consumer Banking
+    - Finance
     - Fortune 100
     url: /providers/wells-fargo/
   layer: domain
@@ -2678,10 +2679,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 36.8
     band: strong
     in_catalog: true
-    kin_score: 54.7
+    kin_score: 62.0
     mcp: &id161
       status: none
     slug: workday
@@ -2708,10 +2709,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.0
+    agent_readiness: 67.5
     band: exemplar
     in_catalog: true
-    kin_score: 87.1
+    kin_score: 88.1
     mcp: &id163
       source: https://github.com/XeroAPI/xero-mcp-server
       status: verified
@@ -2740,7 +2741,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.9
+  kin_score: 10.3
   mcp: *id001
   name: 9Spokes
   slug: 9spokes
@@ -2748,10 +2749,10 @@ providers:
   tags: *id002
   url: /providers/9spokes/
 - agent_band: agent-ready
-  agent_readiness: 39.8
+  agent_readiness: 43.4
   band: developing
   in_catalog: true
-  kin_score: 45.6
+  kin_score: 48.6
   mcp: *id003
   name: ADP
   slug: adp
@@ -2762,7 +2763,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.5
+  kin_score: 9.9
   mcp: *id005
   name: AirPlus International
   slug: airplus
@@ -2771,9 +2772,9 @@ providers:
   url: /providers/airplus/
 - agent_band: agent-aware
   agent_readiness: 16.8
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 25.2
+  kin_score: 27.1
   mcp: *id007
   name: American Airlines
   slug: american-airlines
@@ -2784,7 +2785,7 @@ providers:
   agent_readiness: 3.1
   band: emerging
   in_catalog: true
-  kin_score: 20.3
+  kin_score: 22.6
   mcp: *id009
   name: American Express
   slug: american-express
@@ -2792,10 +2793,10 @@ providers:
   tags: *id010
   url: /providers/american-express/
 - agent_band: agent-ready
-  agent_readiness: 28.8
-  band: developing
+  agent_readiness: 32.0
+  band: strong
   in_catalog: true
-  kin_score: 49.8
+  kin_score: 57.5
   mcp: *id011
   name: ANZ
   slug: anz
@@ -2806,7 +2807,7 @@ providers:
   agent_readiness: 26.3
   band: developing
   in_catalog: true
-  kin_score: 40.7
+  kin_score: 41.1
   mcp: *id013
   name: BambooHR
   slug: bamboohr
@@ -2814,10 +2815,10 @@ providers:
   tags: *id014
   url: /providers/bamboohr/
 - agent_band: agent-ready
-  agent_readiness: 29.2
+  agent_readiness: 29.5
   band: thin
   in_catalog: true
-  kin_score: 36.3
+  kin_score: 38.6
   mcp: *id015
   name: Bank of America
   slug: bank-of-america
@@ -2825,10 +2826,10 @@ providers:
   tags: *id016
   url: /providers/bank-of-america/
 - agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+  agent_readiness: 24.8
+  band: developing
   in_catalog: true
-  kin_score: 32.2
+  kin_score: 46.4
   mcp: *id017
   name: Bolt
   slug: bolt-eu
@@ -2839,40 +2840,40 @@ providers:
   agent_readiness: 19.7
   band: thin
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 32.4
   mcp: *id019
   name: Breathe
   slug: breathe-hr
   status: profiled
   tags: *id020
   url: /providers/breathe-hr/
-- agent_band: agent-ready
-  agent_readiness: 54.4
+- agent_band: agent-native
+  agent_readiness: 57.5
   band: strong
   in_catalog: true
-  kin_score: 55.0
+  kin_score: 60.6
   mcp: *id021
   name: Campfire AI
   slug: campfire
   status: profiled
   tags: *id022
   url: /providers/campfire/
-- agent_band: human-only
-  agent_readiness: 3.1
+- agent_band: agent-aware
+  agent_readiness: 17.7
   band: thin
   in_catalog: true
-  kin_score: 34.0
+  kin_score: 35.6
   mcp: *id023
   name: Capital One
   slug: capital-one
   status: profiled
   tags: *id024
   url: /providers/capital-one/
-- agent_band: human-only
-  agent_readiness: 3.1
+- agent_band: agent-aware
+  agent_readiness: 6.3
   band: emerging
   in_catalog: true
-  kin_score: 12.7
+  kin_score: 14.3
   mcp: *id025
   name: Certinia
   slug: certinia
@@ -2880,10 +2881,10 @@ providers:
   tags: *id026
   url: /providers/certinia/
 - agent_band: agent-aware
-  agent_readiness: 25.7
-  band: thin
+  agent_readiness: 26.1
+  band: developing
   in_catalog: true
-  kin_score: 34.9
+  kin_score: 45.4
   mcp: *id027
   name: Chase
   slug: chase
@@ -2891,10 +2892,10 @@ providers:
   tags: *id028
   url: /providers/chase/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id029
   name: ChatGPT
   slug: openai
@@ -2902,10 +2903,10 @@ providers:
   tags: *id030
   url: /providers/openai/
 - agent_band: agent-native
-  agent_readiness: 51.8
+  agent_readiness: 51.3
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 57.9
   mcp: *id031
   name: Citi
   slug: citi
@@ -2913,10 +2914,10 @@ providers:
   tags: *id032
   url: /providers/citi/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id033
   name: Claude
   slug: anthropic
@@ -2927,7 +2928,7 @@ providers:
   agent_readiness: 13.0
   band: emerging
   in_catalog: true
-  kin_score: 18.6
+  kin_score: 18.7
   mcp: *id035
   name: Corporate Traveler
   slug: flight-centre
@@ -2938,7 +2939,7 @@ providers:
   agent_readiness: 17.3
   band: thin
   in_catalog: true
-  kin_score: 30.9
+  kin_score: 30.6
   mcp: *id037
   name: CTM
   slug: corporate-travel-management
@@ -2949,18 +2950,18 @@ providers:
   agent_readiness: 28.5
   band: strong
   in_catalog: true
-  kin_score: 60.0
+  kin_score: 58.7
   mcp: *id039
   name: Cursor
   slug: cursor
   status: profiled
   tags: *id040
   url: /providers/cursor/
-- agent_band: agent-aware
-  agent_readiness: 14.8
+- agent_band: human-only
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 20.1
+  kin_score: 20.4
   mcp: *id041
   name: Dayforce
   slug: dayforce
@@ -2968,10 +2969,10 @@ providers:
   tags: *id042
   url: /providers/dayforce/
 - agent_band: agent-native
-  agent_readiness: 52.0
-  band: strong
+  agent_readiness: 66.7
+  band: exemplar
   in_catalog: true
-  kin_score: 60.9
+  kin_score: 77.8
   mcp: *id043
   name: Deel
   slug: deel-com
@@ -2980,9 +2981,9 @@ providers:
   url: /providers/deel-com/
 - agent_band: human-only
   agent_readiness: 0.6
-  band: minimal
+  band: emerging
   in_catalog: true
-  kin_score: 10.9
+  kin_score: 11.2
   mcp: *id045
   name: Delta
   slug: delta-airlines
@@ -2990,10 +2991,10 @@ providers:
   tags: *id046
   url: /providers/delta-airlines/
 - agent_band: agent-ready
-  agent_readiness: 34.8
+  agent_readiness: 36.8
   band: exemplar
   in_catalog: true
-  kin_score: 76.3
+  kin_score: 76.7
   mcp: *id047
   name: DoorDash
   slug: doordash
@@ -3001,10 +3002,10 @@ providers:
   tags: *id048
   url: /providers/doordash/
 - agent_band: agent-ready
-  agent_readiness: 48.9
+  agent_readiness: 53.1
   band: developing
   in_catalog: true
-  kin_score: 49.1
+  kin_score: 51.1
   mcp: *id049
   name: DualEntry
   slug: dualentry
@@ -3026,7 +3027,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 21.0
+  kin_score: 21.2
   mcp: *id053
   name: Fintua
   slug: fintua
@@ -3035,9 +3036,9 @@ providers:
   url: /providers/fintua/
 - agent_band: agent-aware
   agent_readiness: 26.5
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 26.1
+  kin_score: 27.3
   mcp: *id055
   name: Freshteam
   slug: freshteam
@@ -3045,10 +3046,10 @@ providers:
   tags: *id056
   url: /providers/freshteam/
 - agent_band: agent-ready
-  agent_readiness: 30.0
+  agent_readiness: 31.9
   band: thin
   in_catalog: true
-  kin_score: 37.4
+  kin_score: 39.0
   mcp: *id057
   name: FullStory
   slug: fullstory
@@ -3056,21 +3057,21 @@ providers:
   tags: *id058
   url: /providers/fullstory/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id059
   name: Google Firebase Analytics
   slug: google-firebase
   status: profiled
   tags: *id060
   url: /providers/google-firebase/
-- agent_band: agent-aware
-  agent_readiness: 20.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 35.7
+  band: developing
   in_catalog: true
-  kin_score: 26.5
+  kin_score: 49.1
   mcp: *id061
   name: Grab
   slug: grab
@@ -3078,10 +3079,10 @@ providers:
   tags: *id062
   url: /providers/grab/
 - agent_band: agent-ready
-  agent_readiness: 60.3
+  agent_readiness: 58.3
   band: exemplar
   in_catalog: true
-  kin_score: 77.9
+  kin_score: 71.6
   mcp: *id063
   name: Greenhouse
   slug: greenhouse
@@ -3089,10 +3090,10 @@ providers:
   tags: *id064
   url: /providers/greenhouse/
 - agent_band: agent-ready
-  agent_readiness: 39.4
-  band: thin
+  agent_readiness: 48.9
+  band: exemplar
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 67.9
   mcp: *id065
   name: Grok
   slug: xai
@@ -3100,21 +3101,21 @@ providers:
   tags: *id066
   url: /providers/xai/
 - agent_band: agent-ready
-  agent_readiness: 31.7
+  agent_readiness: 51.0
   band: developing
   in_catalog: true
-  kin_score: 44.9
+  kin_score: 50.6
   mcp: *id067
   name: Gusto
   slug: gusto
   status: profiled
   tags: *id068
   url: /providers/gusto/
-- agent_band: agent-aware
-  agent_readiness: 19.3
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 47.1
+  band: developing
   in_catalog: true
-  kin_score: 29.3
+  kin_score: 51.5
   mcp: *id069
   name: HiBob
   slug: bob
@@ -3122,10 +3123,10 @@ providers:
   tags: *id070
   url: /providers/bob/
 - agent_band: agent-aware
-  agent_readiness: 26.7
+  agent_readiness: 26.1
   band: strong
   in_catalog: true
-  kin_score: 64.0
+  kin_score: 61.3
   mcp: *id071
   name: Hotel Engine
   slug: hotel-engine
@@ -3136,7 +3137,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.4
+  kin_score: 15.0
   mcp: *id073
   name: HR Cloud
   slug: hr-cloud
@@ -3147,7 +3148,7 @@ providers:
   agent_readiness: 44.3
   band: developing
   in_catalog: true
-  kin_score: 52.0
+  kin_score: 51.8
   mcp: *id075
   name: Humaans
   slug: humaans-io
@@ -3155,10 +3156,10 @@ providers:
   tags: *id076
   url: /providers/humaans-io/
 - agent_band: agent-aware
-  agent_readiness: 10.6
+  agent_readiness: 26.4
   band: emerging
   in_catalog: true
-  kin_score: 14.6
+  kin_score: 14.7
   mcp: *id077
   name: Insperity
   slug: insperity
@@ -3180,7 +3181,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 17.0
+  kin_score: 17.3
   mcp: *id081
   name: IRIS Practice Engine
   slug: iris-software
@@ -3188,10 +3189,10 @@ providers:
   tags: *id082
   url: /providers/iris-software/
 - agent_band: agent-ready
-  agent_readiness: 31.3
-  band: thin
+  agent_readiness: 48.2
+  band: strong
   in_catalog: true
-  kin_score: 33.6
+  kin_score: 66.0
   mcp: *id083
   name: JumpCloud
   slug: jumpcloud
@@ -3199,10 +3200,10 @@ providers:
   tags: *id084
   url: /providers/jumpcloud/
 - agent_band: agent-ready
-  agent_readiness: 44.9
-  band: developing
+  agent_readiness: 50.0
+  band: strong
   in_catalog: true
-  kin_score: 45.7
+  kin_score: 60.5
   mcp: *id085
   name: Justworks
   slug: justworks
@@ -3213,7 +3214,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.8
+  kin_score: 17.3
   mcp: *id087
   name: Kallidus
   slug: kallidus
@@ -3224,7 +3225,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.7
+  kin_score: 22.9
   mcp: *id089
   name: KAYAK for Business
   slug: kayak
@@ -3232,10 +3233,10 @@ providers:
   tags: *id090
   url: /providers/kayak/
 - agent_band: agent-ready
-  agent_readiness: 46.8
-  band: thin
+  agent_readiness: 52.7
+  band: developing
   in_catalog: true
-  kin_score: 28.9
+  kin_score: 49.0
   mcp: *id091
   name: Keka
   slug: keka
@@ -3246,7 +3247,7 @@ providers:
   agent_readiness: 3.0
   band: minimal
   in_catalog: true
-  kin_score: 2.0
+  kin_score: 2.3
   mcp: *id093
   name: Kiwibank
   slug: kiwibank
@@ -3265,10 +3266,10 @@ providers:
   tags: *id096
   url: null
 - agent_band: agent-ready
-  agent_readiness: 42.3
+  agent_readiness: 35.3
   band: developing
   in_catalog: true
-  kin_score: 47.3
+  kin_score: 50.2
   mcp: *id097
   name: Lucca
   slug: lucca
@@ -3276,10 +3277,10 @@ providers:
   tags: *id098
   url: /providers/lucca/
 - agent_band: agent-ready
-  agent_readiness: 36.3
+  agent_readiness: 35.8
   band: developing
   in_catalog: true
-  kin_score: 52.3
+  kin_score: 52.7
   mcp: *id099
   name: Lyft
   slug: lyft
@@ -3287,21 +3288,21 @@ providers:
   tags: *id100
   url: /providers/lyft/
 - agent_band: agent-ready
-  agent_readiness: 37.6
+  agent_readiness: 37.9
   band: exemplar
   in_catalog: true
-  kin_score: 67.7
+  kin_score: 68.1
   mcp: *id101
   name: Microsoft Dynamics
   slug: microsoft-dynamics-365
   status: profiled
   tags: *id102
   url: /providers/microsoft-dynamics-365/
-- agent_band: agent-aware
-  agent_readiness: 25.3
+- agent_band: agent-ready
+  agent_readiness: 40.3
   band: strong
   in_catalog: true
-  kin_score: 59.4
+  kin_score: 61.4
   mcp: *id103
   name: Namely
   slug: namely
@@ -3312,7 +3313,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 11.8
   mcp: *id105
   name: NetSuite
   slug: netsuite
@@ -3320,10 +3321,10 @@ providers:
   tags: *id106
   url: /providers/netsuite/
 - agent_band: agent-ready
-  agent_readiness: 59.8
-  band: exemplar
+  agent_readiness: 42.4
+  band: strong
   in_catalog: true
-  kin_score: 70.4
+  kin_score: 64.4
   mcp: *id107
   name: Oracle
   slug: oracle
@@ -3331,10 +3332,10 @@ providers:
   tags: *id108
   url: /providers/oracle/
 - agent_band: agent-ready
-  agent_readiness: 32.5
+  agent_readiness: 34.8
   band: thin
   in_catalog: true
-  kin_score: 33.4
+  kin_score: 34.5
   mcp: *id109
   name: ParkWhiz
   slug: parkwhiz
@@ -3342,10 +3343,10 @@ providers:
   tags: *id110
   url: /providers/parkwhiz/
 - agent_band: agent-ready
-  agent_readiness: 29.3
-  band: thin
+  agent_readiness: 36.3
+  band: developing
   in_catalog: true
-  kin_score: 37.8
+  kin_score: 53.1
   mcp: *id111
   name: Paychex
   slug: paychex-developer
@@ -3356,7 +3357,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 9.8
+  kin_score: 10.1
   mcp: *id113
   name: Paycor
   slug: paycor
@@ -3367,7 +3368,7 @@ providers:
   agent_readiness: 23.4
   band: thin
   in_catalog: true
-  kin_score: 32.4
+  kin_score: 34.9
   mcp: *id115
   name: Paylocity
   slug: paylocity
@@ -3378,7 +3379,7 @@ providers:
   agent_readiness: 14.5
   band: thin
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 31.4
   mcp: *id117
   name: PeopleHR
   slug: peoplehr
@@ -3386,10 +3387,10 @@ providers:
   tags: *id118
   url: /providers/peoplehr/
 - agent_band: agent-ready
-  agent_readiness: 36.7
+  agent_readiness: 36.2
   band: exemplar
   in_catalog: true
-  kin_score: 70.2
+  kin_score: 69.9
   mcp: *id119
   name: Perk
   slug: perk
@@ -3400,18 +3401,18 @@ providers:
   agent_readiness: 1.7
   band: minimal
   in_catalog: true
-  kin_score: 7.7
+  kin_score: 8.0
   mcp: *id121
   name: Playroll
   slug: playroll
   status: profiled
   tags: *id122
   url: /providers/playroll/
-- agent_band: agent-aware
-  agent_readiness: 25.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.3
+  band: developing
   in_catalog: true
-  kin_score: 38.0
+  kin_score: 52.1
   mcp: *id123
   name: Pusher
   slug: pusher
@@ -3419,10 +3420,10 @@ providers:
   tags: *id124
   url: /providers/pusher/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id125
   name: QuickBooks
   slug: quickbooks
@@ -3433,7 +3434,7 @@ providers:
   agent_readiness: 28.2
   band: emerging
   in_catalog: true
-  kin_score: 19.6
+  kin_score: 20.1
   mcp: *id127
   name: Revel Systems
   slug: revel-systems
@@ -3441,10 +3442,10 @@ providers:
   tags: *id128
   url: /providers/revel-systems/
 - agent_band: agent-native
-  agent_readiness: 50.4
+  agent_readiness: 52.2
   band: strong
   in_catalog: true
-  kin_score: 57.2
+  kin_score: 58.0
   mcp: *id129
   name: Rillet
   slug: rillet
@@ -3455,7 +3456,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 26.5
+  kin_score: 27.6
   mcp: *id131
   name: Sage Intacct
   slug: sage-intacct
@@ -3463,10 +3464,10 @@ providers:
   tags: *id132
   url: /providers/sage-intacct/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id133
   name: Sentry
   slug: sentry-system
@@ -3477,7 +3478,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.9
+  kin_score: 17.4
   mcp: *id135
   name: Simployer
   slug: simployer
@@ -3485,10 +3486,10 @@ providers:
   tags: *id136
   url: /providers/simployer/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 57.5
   band: thin
   in_catalog: true
-  kin_score: 30.8
+  kin_score: 35.2
   mcp: *id137
   name: SpotHero
   slug: spothero
@@ -3496,10 +3497,10 @@ providers:
   tags: *id138
   url: /providers/spothero/
 - agent_band: agent-ready
-  agent_readiness: 46.1
+  agent_readiness: 47.9
   band: developing
   in_catalog: true
-  kin_score: 52.0
+  kin_score: 50.3
   mcp: *id139
   name: Spotnana
   slug: spotnana
@@ -3510,7 +3511,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.1
+  kin_score: 1.5
   mcp: *id141
   name: The Parking Spot
   slug: the-parking-spot
@@ -3518,10 +3519,10 @@ providers:
   tags: *id142
   url: /providers/the-parking-spot/
 - agent_band: agent-ready
-  agent_readiness: 38.1
-  band: exemplar
+  agent_readiness: 40.2
+  band: strong
   in_catalog: true
-  kin_score: 66.9
+  kin_score: 63.9
   mcp: *id143
   name: Thomson Reuters
   slug: thomson-reuters
@@ -3532,7 +3533,7 @@ providers:
   agent_readiness: 3.1
   band: emerging
   in_catalog: true
-  kin_score: 18.0
+  kin_score: 18.1
   mcp: *id145
   name: TriNet
   slug: trinet-group
@@ -3550,22 +3551,22 @@ providers:
   status: queued for profiling
   tags: *id148
   url: null
-- agent_band: agent-aware
-  agent_readiness: 21.3
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 48.1
+  band: strong
   in_catalog: true
-  kin_score: 49.0
+  kin_score: 61.3
   mcp: *id149
   name: Uber
   slug: uber
   status: profiled
   tags: *id150
   url: /providers/uber/
-- agent_band: agent-aware
-  agent_readiness: 24.3
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 38.6
+  band: developing
   in_catalog: true
-  kin_score: 30.4
+  kin_score: 42.4
   mcp: *id151
   name: UKG
   slug: ukg
@@ -3576,7 +3577,7 @@ providers:
   agent_readiness: 19.2
   band: thin
   in_catalog: true
-  kin_score: 28.3
+  kin_score: 30.2
   mcp: *id153
   name: Urbanairship
   slug: airship
@@ -3587,7 +3588,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 16.5
+  kin_score: 14.7
   mcp: *id155
   name: VAT IT
   slug: vat-it
@@ -3595,10 +3596,10 @@ providers:
   tags: *id156
   url: /providers/vat-it/
 - agent_band: agent-aware
-  agent_readiness: 24.8
+  agent_readiness: 27.1
   band: developing
   in_catalog: true
-  kin_score: 43.4
+  kin_score: 51.6
   mcp: *id157
   name: Wells Fargo
   slug: wells-fargo
@@ -3617,10 +3618,10 @@ providers:
   tags: *id160
   url: null
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 36.8
   band: strong
   in_catalog: true
-  kin_score: 54.7
+  kin_score: 62.0
   mcp: *id161
   name: Workday
   slug: workday
@@ -3628,10 +3629,10 @@ providers:
   tags: *id162
   url: /providers/workday/
 - agent_band: agent-native
-  agent_readiness: 60.0
+  agent_readiness: 67.5
   band: exemplar
   in_catalog: true
-  kin_score: 87.1
+  kin_score: 88.1
   mcp: *id163
   name: Xero
   slug: xero

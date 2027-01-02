@@ -112,11 +112,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -144,10 +144,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 84.3
     mcp: &id003
       status: none
     slug: amazon-ses
@@ -174,19 +174,19 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.1
+    agent_readiness: 31.9
     band: strong
     in_catalog: true
-    kin_score: 59.1
+    kin_score: 58.5
     mcp: &id007
       status: none
     slug: dosespot
     status: profiled
     tags: &id008
+    - E RX
     - Electronic Health Records
     - Healthcare
     - e-Prescribing
-    - eRx
     url: /providers/dosespot/
   layer: domain
   name: DoseSpot
@@ -204,10 +204,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.5
+    agent_readiness: 46.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.7
+    kin_score: 75.2
     mcp: &id011
       status: none
     slug: health-gorilla
@@ -237,7 +237,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.6
     mcp: &id013
       status: unknown
     slug: scriptsure
@@ -261,10 +261,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.6
-    band: exemplar
+    agent_readiness: 34.9
+    band: strong
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 66.2
     mcp: &id005
       status: none
     slug: candid-health
@@ -291,10 +291,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.8
+    agent_readiness: 36.3
     band: strong
     in_catalog: true
-    kin_score: 60.5
+    kin_score: 61.2
     mcp: &id009
       status: none
     slug: epic-systems
@@ -321,10 +321,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
+    agent_readiness: 40.3
     band: exemplar
     in_catalog: true
-    kin_score: 84.0
+    kin_score: 84.3
     mcp: &id015
       status: none
     slug: sendgrid
@@ -354,7 +354,7 @@ integrations:
     agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 78.2
+    kin_score: 77.0
     mcp: &id017
       source: https://www.stedi.com/docs/healthcare/mcp-server
       status: verified
@@ -382,7 +382,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -413,10 +413,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id021
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -441,11 +441,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/pharmacy-prescriptions/medplum/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -453,10 +453,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 84.3
   mcp: *id003
   name: Amazon SES
   slug: amazon-ses
@@ -464,10 +464,10 @@ providers:
   tags: *id004
   url: /providers/amazon-ses/
 - agent_band: agent-ready
-  agent_readiness: 36.6
-  band: exemplar
+  agent_readiness: 34.9
+  band: strong
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 66.2
   mcp: *id005
   name: Candid Health
   slug: candid-health
@@ -475,10 +475,10 @@ providers:
   tags: *id006
   url: /providers/candid-health/
 - agent_band: agent-ready
-  agent_readiness: 30.1
+  agent_readiness: 31.9
   band: strong
   in_catalog: true
-  kin_score: 59.1
+  kin_score: 58.5
   mcp: *id007
   name: DoseSpot
   slug: dosespot
@@ -486,10 +486,10 @@ providers:
   tags: *id008
   url: /providers/dosespot/
 - agent_band: agent-ready
-  agent_readiness: 36.8
+  agent_readiness: 36.3
   band: strong
   in_catalog: true
-  kin_score: 60.5
+  kin_score: 61.2
   mcp: *id009
   name: Epic
   slug: epic-systems
@@ -497,10 +497,10 @@ providers:
   tags: *id010
   url: /providers/epic-systems/
 - agent_band: agent-ready
-  agent_readiness: 42.5
+  agent_readiness: 46.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.7
+  kin_score: 75.2
   mcp: *id011
   name: Health Gorilla
   slug: health-gorilla
@@ -511,7 +511,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.6
   mcp: *id013
   name: ScriptSure
   slug: scriptsure
@@ -519,10 +519,10 @@ providers:
   tags: *id014
   url: /providers/scriptsure/
 - agent_band: agent-ready
-  agent_readiness: 40.7
+  agent_readiness: 40.3
   band: exemplar
   in_catalog: true
-  kin_score: 84.0
+  kin_score: 84.3
   mcp: *id015
   name: SendGrid
   slug: sendgrid
@@ -533,7 +533,7 @@ providers:
   agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 78.2
+  kin_score: 77.0
   mcp: *id017
   name: Stedi
   slug: stedi
@@ -541,7 +541,7 @@ providers:
   tags: *id018
   url: /providers/stedi/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -552,10 +552,10 @@ providers:
   tags: *id020
   url: /providers/stripe/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id021
   name: Twilio
   slug: twilio

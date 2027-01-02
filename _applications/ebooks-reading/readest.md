@@ -116,10 +116,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id001
       status: none
     slug: apple
@@ -146,10 +146,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.0
+    agent_readiness: 54.2
     band: exemplar
     in_catalog: true
-    kin_score: 76.0
+    kin_score: 74.5
     mcp: &id003
       source: https://github.com/microsoft/mcp
       status: verified
@@ -180,7 +180,7 @@ integrations:
     agent_readiness: 69.4
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 89.9
     mcp: &id005
       source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
       status: verified
@@ -208,10 +208,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.1
-    band: strong
+    agent_readiness: 44.5
+    band: exemplar
     in_catalog: true
-    kin_score: 61.4
+    kin_score: 76.1
     mcp: &id007
       source: https://github.com/DeepL/deepl-mcp-server
       status: verified
@@ -239,10 +239,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 45.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.2
+    kin_score: 76.0
     mcp: &id009
       source: https://github.com/google/mcp
       status: verified
@@ -270,10 +270,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.7
+    agent_readiness: 43.5
     band: developing
     in_catalog: true
-    kin_score: 51.3
+    kin_score: 54.1
     mcp: &id011
       status: none
     slug: google-play
@@ -300,10 +300,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.9
+    agent_readiness: 36.4
     band: exemplar
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 72.8
     mcp: &id013
       status: none
     slug: google-translate
@@ -329,11 +329,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 41.3
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 50.8
     mcp: &id015
       status: none
     slug: ollama
@@ -360,10 +360,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.9
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 50.9
+    kin_score: 54.1
     mcp: &id017
       status: none
     slug: microsoft-onedrive
@@ -389,11 +389,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id019
       source: https://github.com/PostHog/mcp
       status: verified
@@ -421,10 +421,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id021
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -452,7 +452,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -482,11 +482,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 48.2
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 61.8
+    band: exemplar
     in_catalog: true
-    kin_score: 49.4
+    kin_score: 77.3
     mcp: &id025
       source: https://github.com/supabase/mcp
       status: verified
@@ -517,7 +517,7 @@ integrations:
     agent_readiness: 29.9
     band: thin
     in_catalog: true
-    kin_score: 36.5
+    kin_score: 37.7
     mcp: &id027
       status: none
     slug: yandex-translate
@@ -542,10 +542,10 @@ noindex: false
 permalink: /applications/ebooks-reading/readest/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id001
   name: Apple (iCloud)
   slug: apple
@@ -553,10 +553,10 @@ providers:
   tags: *id002
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 45.0
+  agent_readiness: 54.2
   band: exemplar
   in_catalog: true
-  kin_score: 76.0
+  kin_score: 74.5
   mcp: *id003
   name: Azure Translator
   slug: microsoft-azure
@@ -567,7 +567,7 @@ providers:
   agent_readiness: 69.4
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 89.9
   mcp: *id005
   name: Cloudflare
   slug: cloudflare
@@ -575,10 +575,10 @@ providers:
   tags: *id006
   url: /providers/cloudflare/
 - agent_band: agent-ready
-  agent_readiness: 36.1
-  band: strong
+  agent_readiness: 44.5
+  band: exemplar
   in_catalog: true
-  kin_score: 61.4
+  kin_score: 76.1
   mcp: *id007
   name: DeepL
   slug: deepl
@@ -586,10 +586,10 @@ providers:
   tags: *id008
   url: /providers/deepl/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 45.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.2
+  kin_score: 76.0
   mcp: *id009
   name: Google Drive
   slug: google-drive
@@ -597,10 +597,10 @@ providers:
   tags: *id010
   url: /providers/google-drive/
 - agent_band: agent-ready
-  agent_readiness: 38.7
+  agent_readiness: 43.5
   band: developing
   in_catalog: true
-  kin_score: 51.3
+  kin_score: 54.1
   mcp: *id011
   name: Google Play
   slug: google-play
@@ -608,21 +608,21 @@ providers:
   tags: *id012
   url: /providers/google-play/
 - agent_band: agent-ready
-  agent_readiness: 33.9
+  agent_readiness: 36.4
   band: exemplar
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 72.8
   mcp: *id013
   name: Google Translate
   slug: google-translate
   status: profiled
   tags: *id014
   url: /providers/google-translate/
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 41.3
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 50.8
   mcp: *id015
   name: Ollama
   slug: ollama
@@ -630,21 +630,21 @@ providers:
   tags: *id016
   url: /providers/ollama/
 - agent_band: agent-aware
-  agent_readiness: 25.9
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 50.9
+  kin_score: 54.1
   mcp: *id017
   name: OneDrive
   slug: microsoft-onedrive
   status: profiled
   tags: *id018
   url: /providers/microsoft-onedrive/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id019
   name: PostHog
   slug: posthog
@@ -652,10 +652,10 @@ providers:
   tags: *id020
   url: /providers/posthog/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id021
   name: Sentry
   slug: sentry-system
@@ -663,7 +663,7 @@ providers:
   tags: *id022
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -673,11 +673,11 @@ providers:
   status: profiled
   tags: *id024
   url: /providers/stripe/
-- agent_band: agent-ready
-  agent_readiness: 48.2
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 61.8
+  band: exemplar
   in_catalog: true
-  kin_score: 49.4
+  kin_score: 77.3
   mcp: *id025
   name: Supabase
   slug: supabase
@@ -688,7 +688,7 @@ providers:
   agent_readiness: 29.9
   band: thin
   in_catalog: true
-  kin_score: 36.5
+  kin_score: 37.7
   mcp: *id027
   name: Yandex Translate
   slug: yandex-translate

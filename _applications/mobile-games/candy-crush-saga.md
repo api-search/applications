@@ -89,7 +89,7 @@ integrations:
     agent_readiness: 53.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 60.2
     mcp: &id002
       source: https://github.com/amzn/selling-partner-agentic-toolkit
       status: verified
@@ -117,10 +117,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.5
-    band: thin
+    agent_readiness: 36.7
+    band: developing
     in_catalog: true
-    kin_score: 37.6
+    kin_score: 39.9
     mcp: &id004
       status: none
     slug: applovin
@@ -150,7 +150,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.0
+    kin_score: 2.2
     mcp: &id006
       status: none
     slug: chartboost
@@ -173,11 +173,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id008
       status: none
     slug: facebook
@@ -234,10 +234,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
-    band: strong
+    agent_readiness: 34.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 70.8
     mcp: &id010
       status: none
     slug: google-admob
@@ -264,10 +264,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id014
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -294,11 +294,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.9
+    agent_band: agent-native
+    agent_readiness: 39.3
     band: strong
     in_catalog: true
-    kin_score: 55.6
+    kin_score: 54.8
     mcp: &id016
       source: https://github.com/IABTechLab/agentic-real-time-framework
       status: verified
@@ -329,7 +329,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 10.2
+    kin_score: 10.4
     mcp: &id018
       status: none
     slug: ironsource
@@ -356,10 +356,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 14.8
+    agent_readiness: 12.4
     band: thin
     in_catalog: true
-    kin_score: 32.1
+    kin_score: 28.8
     mcp: &id020
       status: unknown
     slug: pubnative
@@ -386,10 +386,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 27.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.5
+    kin_score: 76.6
     mcp: &id024
       source: https://github.com/Unity-Technologies/industry-ai-workflows
       status: verified
@@ -417,10 +417,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id012
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -448,10 +448,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id022
       status: none
     slug: apple
@@ -478,10 +478,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 36.6
     band: exemplar
     in_catalog: true
-    kin_score: 72.4
+    kin_score: 77.2
     mcp: &id026
       status: none
     slug: zendesk
@@ -509,7 +509,7 @@ providers:
   agent_readiness: 53.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 60.2
   mcp: *id002
   name: Amazon Advertisement
   slug: amazon
@@ -517,10 +517,10 @@ providers:
   tags: *id003
   url: /providers/amazon/
 - agent_band: agent-ready
-  agent_readiness: 35.5
-  band: thin
+  agent_readiness: 36.7
+  band: developing
   in_catalog: true
-  kin_score: 37.6
+  kin_score: 39.9
   mcp: *id004
   name: AppLovin (MAX and SparkLabs)
   slug: applovin
@@ -531,18 +531,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.0
+  kin_score: 2.2
   mcp: *id006
   name: Chartboost
   slug: chartboost
   status: profiled
   tags: *id007
   url: /providers/chartboost/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id008
   name: Facebook Ads
   slug: facebook
@@ -550,10 +550,10 @@ providers:
   tags: *id009
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 35.3
-  band: strong
+  agent_readiness: 34.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   mcp: *id010
   name: Google AdMob
   slug: google-admob
@@ -561,10 +561,10 @@ providers:
   tags: *id011
   url: /providers/google-admob/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id012
   name: Google Analytics (websites)
   slug: google-analytics
@@ -572,21 +572,21 @@ providers:
   tags: *id013
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id014
   name: Google Firebase Analytics
   slug: google-firebase
   status: profiled
   tags: *id015
   url: /providers/google-firebase/
-- agent_band: agent-ready
-  agent_readiness: 36.9
+- agent_band: agent-native
+  agent_readiness: 39.3
   band: strong
   in_catalog: true
-  kin_score: 55.6
+  kin_score: 54.8
   mcp: *id016
   name: IAB Open Measurement
   slug: iab-tech-lab
@@ -597,7 +597,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 10.2
+  kin_score: 10.4
   mcp: *id018
   name: ironSource
   slug: ironsource
@@ -605,10 +605,10 @@ providers:
   tags: *id019
   url: /providers/ironsource/
 - agent_band: agent-aware
-  agent_readiness: 14.8
+  agent_readiness: 12.4
   band: thin
   in_catalog: true
-  kin_score: 32.1
+  kin_score: 28.8
   mcp: *id020
   name: PubNative
   slug: pubnative
@@ -616,10 +616,10 @@ providers:
   tags: *id021
   url: /providers/pubnative/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id022
   name: Sign in with Apple
   slug: apple
@@ -627,10 +627,10 @@ providers:
   tags: *id023
   url: /providers/apple/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 27.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.5
+  kin_score: 76.6
   mcp: *id024
   name: Unity3d Ads
   slug: unity
@@ -638,10 +638,10 @@ providers:
   tags: *id025
   url: /providers/unity/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 36.6
   band: exemplar
   in_catalog: true
-  kin_score: 72.4
+  kin_score: 77.2
   mcp: *id026
   name: Zendesk (King Care help centre, kingcare.zendesk.com)
   slug: zendesk

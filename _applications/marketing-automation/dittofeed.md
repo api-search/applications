@@ -107,11 +107,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -139,10 +139,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 84.3
     mcp: &id003
       status: none
     slug: amazon-ses
@@ -169,10 +169,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id005
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -200,10 +200,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id007
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -231,10 +231,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.0
+    agent_readiness: 38.4
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 68.7
     mcp: &id011
       status: none
     slug: hyperdx
@@ -261,10 +261,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id013
       status: none
     slug: mailchimp
@@ -291,10 +291,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.5
+    kin_score: 70.9
     mcp: &id017
       source: https://github.com/ActiveCampaign/postmark-mcp
       status: verified
@@ -321,11 +321,11 @@ integrations:
     via_parent: Email
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 49.8
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 69.7
+    band: exemplar
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 69.7
     mcp: &id019
       source: https://resend.com/docs/mcp-server
       status: verified
@@ -353,10 +353,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
+    agent_readiness: 40.3
     band: exemplar
     in_catalog: true
-    kin_score: 84.0
+    kin_score: 84.3
     mcp: &id023
       status: none
     slug: sendgrid
@@ -383,10 +383,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 74.2
+    kin_score: 74.8
     mcp: &id025
       status: none
     slug: signalwire
@@ -413,10 +413,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id027
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -444,10 +444,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 57.2
     band: exemplar
     in_catalog: true
-    kin_score: 91.9
+    kin_score: 94.3
     mcp: &id009
       source: https://developers.hubspot.com/mcp
       status: verified
@@ -478,7 +478,7 @@ integrations:
     agent_readiness: 37.4
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 47.3
     mcp: &id015
       source: https://github.com/polytomic/mcp-connector
       status: verified
@@ -509,7 +509,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id021
       status: none
     slug: segment
@@ -533,11 +533,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/marketing-automation/dittofeed/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -545,10 +545,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 84.3
   mcp: *id003
   name: Amazon SES
   slug: amazon-ses
@@ -556,10 +556,10 @@ providers:
   tags: *id004
   url: /providers/amazon-ses/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id005
   name: Firebase Cloud Messaging
   slug: google-firebase
@@ -567,10 +567,10 @@ providers:
   tags: *id006
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id007
   name: Gmail
   slug: google-gmail
@@ -578,10 +578,10 @@ providers:
   tags: *id008
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 57.2
   band: exemplar
   in_catalog: true
-  kin_score: 91.9
+  kin_score: 94.3
   mcp: *id009
   name: HubSpot
   slug: hubspot
@@ -589,10 +589,10 @@ providers:
   tags: *id010
   url: /providers/hubspot/
 - agent_band: agent-ready
-  agent_readiness: 37.0
+  agent_readiness: 38.4
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 68.7
   mcp: *id011
   name: HyperDX
   slug: hyperdx
@@ -600,10 +600,10 @@ providers:
   tags: *id012
   url: /providers/hyperdx/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id013
   name: Mailchimp (Mandrill)
   slug: mailchimp
@@ -614,7 +614,7 @@ providers:
   agent_readiness: 37.4
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 47.3
   mcp: *id015
   name: Polytomic
   slug: polytomic
@@ -622,21 +622,21 @@ providers:
   tags: *id016
   url: /providers/polytomic/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.5
+  kin_score: 70.9
   mcp: *id017
   name: Postmark
   slug: postmark
   status: profiled
   tags: *id018
   url: /providers/postmark/
-- agent_band: agent-ready
-  agent_readiness: 49.8
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 69.7
+  band: exemplar
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 69.7
   mcp: *id019
   name: Resend
   slug: resend
@@ -647,7 +647,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id021
   name: Segment
   slug: segment
@@ -655,10 +655,10 @@ providers:
   tags: *id022
   url: /providers/segment/
 - agent_band: agent-ready
-  agent_readiness: 40.7
+  agent_readiness: 40.3
   band: exemplar
   in_catalog: true
-  kin_score: 84.0
+  kin_score: 84.3
   mcp: *id023
   name: SendGrid
   slug: sendgrid
@@ -666,10 +666,10 @@ providers:
   tags: *id024
   url: /providers/sendgrid/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 74.2
+  kin_score: 74.8
   mcp: *id025
   name: SignalWire
   slug: signalwire
@@ -677,10 +677,10 @@ providers:
   tags: *id026
   url: /providers/signalwire/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id027
   name: Twilio
   slug: twilio

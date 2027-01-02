@@ -74,10 +74,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.5
+    agent_readiness: 50.9
     band: developing
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 51.8
     mcp: &id001
       source: https://github.com/alphavantage/alpha_vantage_mcp
       status: verified
@@ -108,7 +108,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.2
+    kin_score: 11.8
     mcp: &id003
       status: unknown
     slug: amfi-india
@@ -135,10 +135,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.9
-    band: thin
+    agent_readiness: 32.4
+    band: developing
     in_catalog: true
-    kin_score: 38.9
+    kin_score: 41.6
     mcp: &id005
       status: none
     slug: binance
@@ -165,10 +165,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.7
+    agent_readiness: 14.5
     band: emerging
     in_catalog: true
-    kin_score: 17.3
+    kin_score: 17.0
     mcp: &id007
       status: none
     slug: bitfinex
@@ -194,10 +194,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.4
-    band: developing
+    agent_readiness: 72.9
+    band: strong
     in_catalog: true
-    kin_score: 52.4
+    kin_score: 64.2
     mcp: &id009
       source: https://docs.coingecko.com/reference/mcp-server
       status: verified
@@ -228,7 +228,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.5
+    kin_score: 22.7
     mcp: &id011
       status: none
     slug: divvydiary
@@ -258,7 +258,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.0
+    kin_score: 11.2
     mcp: &id013
       status: none
     slug: european-central-bank
@@ -285,10 +285,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.1
+    agent_readiness: 51.6
     band: strong
     in_catalog: true
-    kin_score: 60.7
+    kin_score: 64.6
     mcp: &id015
       source: https://github.com/EodHistoricalData/EODHD-MCP-Server
       status: verified
@@ -319,7 +319,7 @@ integrations:
     agent_readiness: 26.1
     band: thin
     in_catalog: true
-    kin_score: 31.9
+    kin_score: 39.1
     mcp: &id017
       status: none
     slug: eurostat
@@ -345,11 +345,11 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.1
+    agent_band: agent-ready
+    agent_readiness: 30.3
     band: developing
     in_catalog: true
-    kin_score: 42.5
+    kin_score: 47.4
     mcp: &id019
       source: https://finnhub.io/docs/api
       status: documented
@@ -377,10 +377,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.5
-    band: strong
+    agent_readiness: 54.3
+    band: exemplar
     in_catalog: true
-    kin_score: 63.1
+    kin_score: 68.8
     mcp: &id021
       source: https://github.com/krakenfx/kraken-cli
       status: verified
@@ -433,11 +433,11 @@ integrations:
     via_parent: Retail Investing
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 20.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 36.7
+    band: developing
     in_catalog: true
-    kin_score: 32.7
+    kin_score: 41.0
     mcp: &id025
       status: none
     slug: mexc
@@ -463,11 +463,11 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.0
+    agent_band: agent-ready
+    agent_readiness: 29.1
     band: thin
     in_catalog: true
-    kin_score: 36.2
+    kin_score: 33.6
     mcp: &id027
       status: none
     slug: nasdaq-data-link
@@ -494,10 +494,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.5
+    agent_readiness: 60.1
     band: exemplar
     in_catalog: true
-    kin_score: 66.9
+    kin_score: 71.1
     mcp: &id029
       source: https://github.com/twelvedata/mcp
       status: verified
@@ -528,7 +528,7 @@ integrations:
     agent_readiness: 15.8
     band: developing
     in_catalog: true
-    kin_score: 42.6
+    kin_score: 42.5
     mcp: &id031
       status: none
     slug: yahoo
@@ -553,10 +553,10 @@ noindex: false
 permalink: /applications/investing-trading/portfolio-performance/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 50.5
+  agent_readiness: 50.9
   band: developing
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 51.8
   mcp: *id001
   name: Alpha Vantage
   slug: alpha-vantage
@@ -567,7 +567,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.2
+  kin_score: 11.8
   mcp: *id003
   name: AMFI India
   slug: amfi-india
@@ -575,10 +575,10 @@ providers:
   tags: *id004
   url: /providers/amfi-india/
 - agent_band: agent-ready
-  agent_readiness: 29.9
-  band: thin
+  agent_readiness: 32.4
+  band: developing
   in_catalog: true
-  kin_score: 38.9
+  kin_score: 41.6
   mcp: *id005
   name: Binance
   slug: binance
@@ -586,10 +586,10 @@ providers:
   tags: *id006
   url: /providers/binance/
 - agent_band: agent-aware
-  agent_readiness: 13.7
+  agent_readiness: 14.5
   band: emerging
   in_catalog: true
-  kin_score: 17.3
+  kin_score: 17.0
   mcp: *id007
   name: Bitfinex
   slug: bitfinex
@@ -597,10 +597,10 @@ providers:
   tags: *id008
   url: /providers/bitfinex/
 - agent_band: agent-ready
-  agent_readiness: 47.4
-  band: developing
+  agent_readiness: 72.9
+  band: strong
   in_catalog: true
-  kin_score: 52.4
+  kin_score: 64.2
   mcp: *id009
   name: CoinGecko
   slug: coingecko
@@ -611,7 +611,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.5
+  kin_score: 22.7
   mcp: *id011
   name: DivvyDiary
   slug: divvydiary
@@ -622,7 +622,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.0
+  kin_score: 11.2
   mcp: *id013
   name: ECB Data Portal
   slug: european-central-bank
@@ -630,10 +630,10 @@ providers:
   tags: *id014
   url: /providers/european-central-bank/
 - agent_band: agent-ready
-  agent_readiness: 53.1
+  agent_readiness: 51.6
   band: strong
   in_catalog: true
-  kin_score: 60.7
+  kin_score: 64.6
   mcp: *id015
   name: EODHD
   slug: eodhd
@@ -644,18 +644,18 @@ providers:
   agent_readiness: 26.1
   band: thin
   in_catalog: true
-  kin_score: 31.9
+  kin_score: 39.1
   mcp: *id017
   name: Eurostat (HICP)
   slug: eurostat
   status: profiled
   tags: *id018
   url: /providers/eurostat/
-- agent_band: agent-aware
-  agent_readiness: 23.1
+- agent_band: agent-ready
+  agent_readiness: 30.3
   band: developing
   in_catalog: true
-  kin_score: 42.5
+  kin_score: 47.4
   mcp: *id019
   name: Finnhub
   slug: finnhub
@@ -663,10 +663,10 @@ providers:
   tags: *id020
   url: /providers/finnhub/
 - agent_band: agent-ready
-  agent_readiness: 37.5
-  band: strong
+  agent_readiness: 54.3
+  band: exemplar
   in_catalog: true
-  kin_score: 63.1
+  kin_score: 68.8
   mcp: *id021
   name: Kraken
   slug: kraken
@@ -684,22 +684,22 @@ providers:
   status: queued for profiling
   tags: *id024
   url: null
-- agent_band: agent-aware
-  agent_readiness: 20.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 36.7
+  band: developing
   in_catalog: true
-  kin_score: 32.7
+  kin_score: 41.0
   mcp: *id025
   name: MEXC
   slug: mexc
   status: profiled
   tags: *id026
   url: /providers/mexc/
-- agent_band: agent-aware
-  agent_readiness: 27.0
+- agent_band: agent-ready
+  agent_readiness: 29.1
   band: thin
   in_catalog: true
-  kin_score: 36.2
+  kin_score: 33.6
   mcp: *id027
   name: Nasdaq Data Link (Quandl)
   slug: nasdaq-data-link
@@ -707,10 +707,10 @@ providers:
   tags: *id028
   url: /providers/nasdaq-data-link/
 - agent_band: agent-ready
-  agent_readiness: 59.5
+  agent_readiness: 60.1
   band: exemplar
   in_catalog: true
-  kin_score: 66.9
+  kin_score: 71.1
   mcp: *id029
   name: Twelve Data
   slug: twelvedata
@@ -721,7 +721,7 @@ providers:
   agent_readiness: 15.8
   band: developing
   in_catalog: true
-  kin_score: 42.6
+  kin_score: 42.5
   mcp: *id031
   name: Yahoo Finance
   slug: yahoo

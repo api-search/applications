@@ -76,7 +76,7 @@ integrations:
     agent_readiness: 69.4
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 89.9
     mcp: &id002
       source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
       status: verified
@@ -165,7 +165,7 @@ providers:
   agent_readiness: 69.4
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 89.9
   mcp: *id002
   name: Cloudflare Access
   slug: cloudflare

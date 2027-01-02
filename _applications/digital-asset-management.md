@@ -3895,7 +3895,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 31.6
       apps:
       - Bynder
       - Canto
@@ -3904,7 +3904,7 @@ stack:
       - ResourceSpace
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.9
       mcp:
         source: https://github.com/WordPress/mcp-adapter
         status: verified
@@ -3923,7 +3923,7 @@ stack:
       tier: declared
       url: /providers/wordpress/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 30.4
       apps:
       - Bynder
       - Canto
@@ -3931,7 +3931,7 @@ stack:
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.4
       mcp:
         source: https://registry.npmjs.org/@contentstack/mcp
         status: verified
@@ -3950,15 +3950,15 @@ stack:
       tier: declared
       url: /providers/contentstack/
     - agent_band: agent-ready
-      agent_readiness: 44.3
+      agent_readiness: 45.8
       apps:
       - Bynder
       - Canto
       - Cloudinary
       - Frontify
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.9
+      kin_score: 56.2
       mcp:
         status: none
       name: Drupal
@@ -3976,14 +3976,14 @@ stack:
       tier: declared
       url: /providers/drupal/
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 42.4
       apps:
       - Bynder
       - Cloudinary
       - Frontify
       band: strong
       in_catalog: true
-      kin_score: 55.1
+      kin_score: 57.6
       mcp:
         source: https://github.com/storyblok/mcp-server
         status: verified
@@ -4002,14 +4002,14 @@ stack:
       tier: declared
       url: /providers/storyblok/
     - agent_band: agent-ready
-      agent_readiness: 55.2
+      agent_readiness: 55.8
       apps:
       - Bynder
       - Cloudinary
       - Frontify
       band: developing
       in_catalog: true
-      kin_score: 43.9
+      kin_score: 44.8
       mcp:
         source: https://github.com/contentful/contentful-mcp-server
         status: verified
@@ -4027,15 +4027,15 @@ stack:
       - Headless CMS
       tier: declared
       url: /providers/contentful/
-    - agent_band: agent-aware
-      agent_readiness: 25.3
+    - agent_band: agent-ready
+      agent_readiness: 33.1
       apps:
       - Bynder
       - Cloudinary
       - Frontify
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.4
+      kin_score: 40.4
       mcp:
         status: unknown
       name: Sitefinity CMS
@@ -4053,13 +4053,13 @@ stack:
       tier: declared
       url: /providers/sitefinity-cms/
     - agent_band: agent-ready
-      agent_readiness: 61.6
+      agent_readiness: 62.8
       apps:
       - Bynder
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.6
       mcp:
         source: https://support.optimizely.com/hc/en-us/articles/45320607594893
         status: documented
@@ -4077,13 +4077,13 @@ stack:
       tier: declared
       url: /providers/optimizely/
     - agent_band: agent-ready
-      agent_readiness: 63.1
+      agent_readiness: 65.5
       apps:
       - Bynder
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 73.9
+      kin_score: 67.0
       mcp:
         source: https://github.com/bloomreach/loomi-alpha-mcp-google-adk
         status: documented
@@ -4101,13 +4101,13 @@ stack:
       tier: declared
       url: /providers/bloomreach/
     - agent_band: agent-ready
-      agent_readiness: 46.9
+      agent_readiness: 45.8
       apps:
       - Bynder
       - Cloudinary
       band: strong
       in_catalog: true
-      kin_score: 56.6
+      kin_score: 56.7
       mcp:
         source: https://www.sanity.io/docs/compute-and-ai/mcp-server
         status: verified
@@ -4125,13 +4125,13 @@ stack:
       tier: declared
       url: /providers/sanity/
     - agent_band: agent-native
-      agent_readiness: 62.9
+      agent_readiness: 66.3
       apps:
       - Bynder
       - Cloudinary
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 40.7
       mcp:
         source: https://mcp.builder.io/mcp/publish
         status: verified
@@ -4149,13 +4149,13 @@ stack:
       tier: declared
       url: /providers/builder-io/
     - agent_band: agent-aware
-      agent_readiness: 20.1
+      agent_readiness: 24.4
       apps:
       - Canto
       - Frontify
       band: thin
       in_catalog: true
-      kin_score: 36.5
+      kin_score: 39.3
       mcp:
         status: none
       name: TYPO3
@@ -4171,14 +4171,14 @@ stack:
       - PHP
       tier: declared
       url: /providers/typo3/
-    - agent_band: agent-aware
-      agent_readiness: 28.2
+    - agent_band: agent-ready
+      agent_readiness: 30.5
       apps:
       - Bynder
       - Frontify
       band: thin
       in_catalog: true
-      kin_score: 32.6
+      kin_score: 33.2
       mcp:
         source: https://www.sitecore.com/platform/use-cases/connect-ai-assistants-with-mcp
         status: verified
@@ -4201,7 +4201,7 @@ stack:
       - Cloudinary
       band: thin
       in_catalog: true
-      kin_score: 29.9
+      kin_score: 31.7
       mcp:
         source: https://github.com/kontent-ai/mcp-server
         status: verified
@@ -4225,7 +4225,7 @@ stack:
       - Frontify
       band: thin
       in_catalog: true
-      kin_score: 28.0
+      kin_score: 29.3
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -4243,13 +4243,13 @@ stack:
       tier: declared
       url: /providers/adobe-experience-manager/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 42.7
       apps:
       - Bynder
       - Cloudinary
       band: emerging
       in_catalog: true
-      kin_score: 21.7
+      kin_score: 23.3
       mcp:
         status: none
       name: Hygraph
@@ -4285,12 +4285,12 @@ stack:
       tier: declared
       url: null
     - agent_band: agent-ready
-      agent_readiness: 62.5
+      agent_readiness: 61.2
       apps:
       - Frontify
       band: strong
       in_catalog: true
-      kin_score: 60.5
+      kin_score: 60.7
       mcp:
         source: https://developers.webflow.com/mcp/reference/overview
         status: verified
@@ -4307,12 +4307,12 @@ stack:
       tier: declared
       url: /providers/webflow/
     - agent_band: agent-ready
-      agent_readiness: 36.6
+      agent_readiness: 36.4
       apps:
       - Bynder
       band: strong
       in_catalog: true
-      kin_score: 57.4
+      kin_score: 57.5
       mcp:
         source: https://docs.kentico.com/mcp
         status: verified
@@ -4332,9 +4332,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - Bynder
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 12.4
+      kin_score: 10.8
       mcp:
         status: unchecked
       name: Crownpeak
@@ -4358,7 +4358,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 70.0
+      agent_readiness: 72.2
       apps:
       - Bynder
       - Canto
@@ -4367,7 +4367,7 @@ stack:
       - ResourceSpace
       band: exemplar
       in_catalog: true
-      kin_score: 87.3
+      kin_score: 84.6
       mcp:
         source: https://www.canva.dev/docs/mcp/
         status: verified
@@ -4386,7 +4386,7 @@ stack:
       tier: declared
       url: /providers/canva/
     - agent_band: agent-ready
-      agent_readiness: 62.9
+      agent_readiness: 72.5
       apps:
       - Bynder
       - Cloudinary
@@ -4394,7 +4394,7 @@ stack:
       - ResourceSpace
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 84.5
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -4413,7 +4413,7 @@ stack:
       tier: declared
       url: /providers/adobe/
     - agent_band: agent-ready
-      agent_readiness: 59.2
+      agent_readiness: 61.3
       apps:
       - Bynder
       - Canto
@@ -4421,7 +4421,7 @@ stack:
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 75.1
+      kin_score: 76.7
       mcp:
         source: https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server
         status: verified
@@ -4440,39 +4440,39 @@ stack:
       tier: declared
       url: /providers/figma/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 72.5
       apps:
       - Bynder
       - Cloudinary
       - Frontify
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 53.7
+      kin_score: 84.5
       mcp:
-        source: https://blog.developer.adobe.com/en/publish/2025/09/introducing-the-adobe-express-add-on-dev-mcp-server-beta
-        status: documented
+        source: https://github.com/adobe/cq-quickstart-mcp-server
+        status: verified
       name: Adobe Creative Cloud
-      slug: adobe-creative-cloud
+      slug: adobe
       sources:
       - https://cloudinary.com/integrations
       - https://www.bynder.com/en/integrations/
       - https://www.frontify.com/en/integrations
       status: profiled
       tags:
-      - Artificial Intelligence
-      - Cloud
-      - Creative
-      - Design
+      - Adobe
+      - Analytics
+      - E-Signature
+      - Fortune 1000
       tier: declared
-      url: /providers/adobe-creative-cloud/
-    - agent_band: human-only
-      agent_readiness: 3.5
+      url: /providers/adobe/
+    - agent_band: agent-aware
+      agent_readiness: 6.7
       apps:
       - Cloudinary
       - Frontify
       band: emerging
       in_catalog: true
-      kin_score: 18.0
+      kin_score: 19.3
       mcp:
         source: https://github.com/sketch-hq/sketch-mcp-bundle
         status: verified
@@ -4490,12 +4490,34 @@ stack:
       tier: declared
       url: /providers/sketch/
     - agent_band: agent-ready
-      agent_readiness: 50.5
+      agent_readiness: 72.5
+      apps:
+      - Canto
+      band: exemplar
+      in_catalog: true
+      kin_score: 84.5
+      mcp:
+        source: https://github.com/adobe/cq-quickstart-mcp-server
+        status: verified
+      name: Adobe Photoshop
+      slug: adobe
+      sources:
+      - https://www.canto.com/integrations/
+      status: profiled
+      tags:
+      - Adobe
+      - Analytics
+      - E-Signature
+      - Fortune 1000
+      tier: declared
+      url: /providers/adobe/
+    - agent_band: agent-ready
+      agent_readiness: 48.8
       apps:
       - Bynder
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.8
+      kin_score: 67.1
       mcp:
         source: https://mcp.frame.io/v1/mcp
         status: verified
@@ -4511,34 +4533,13 @@ stack:
       - Video
       tier: declared
       url: /providers/frameio/
-    - agent_band: agent-ready
-      agent_readiness: 44.5
-      apps:
-      - Canto
-      band: developing
-      in_catalog: true
-      kin_score: 49.7
-      mcp:
-        status: unknown
-      name: Adobe Photoshop
-      slug: adobe-photoshop
-      sources:
-      - https://www.canto.com/integrations/
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Creative Cloud
-      - Image Editing
-      - Photoshop
-      tier: declared
-      url: /providers/adobe-photoshop/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Cloudinary
       band: thin
       in_catalog: true
-      kin_score: 30.9
+      kin_score: 31.1
       mcp:
         status: unchecked
       name: Ziflow
@@ -4562,7 +4563,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.0
+      agent_readiness: 57.9
       apps:
       - Bynder
       - Canto
@@ -4570,7 +4571,7 @@ stack:
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 70.2
+      kin_score: 68.5
       mcp:
         source: https://experienceleague.adobe.com/en/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview
         status: verified
@@ -4589,7 +4590,7 @@ stack:
       tier: declared
       url: /providers/workfront/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 44.1
       apps:
       - Bynder
       - Canto
@@ -4597,7 +4598,7 @@ stack:
       - Frontify
       band: developing
       in_catalog: true
-      kin_score: 50.0
+      kin_score: 53.2
       mcp:
         source: https://github.com/wrike/datahub-mcp
         status: verified
@@ -4616,7 +4617,7 @@ stack:
       tier: declared
       url: /providers/wrike/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 54.1
       apps:
       - Bynder
       - Canto
@@ -4624,7 +4625,7 @@ stack:
       - Frontify
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -4643,37 +4644,13 @@ stack:
       tier: declared
       url: /providers/monday-com/
     - agent_band: agent-ready
-      agent_readiness: 30.8
-      apps:
-      - Bynder
-      - Frontify
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.8
-      mcp:
-        source: https://github.com/atlassian/trello-mcp-server
-        status: verified
-      name: Trello
-      slug: trello
-      sources:
-      - https://www.bynder.com/en/integrations/
-      - https://www.frontify.com/en/integrations
-      status: profiled
-      tags:
-      - Collaboration
-      - Kanban
-      - Project Management
-      - Task Management
-      tier: declared
-      url: /providers/trello/
-    - agent_band: agent-ready
-      agent_readiness: 55.3
+      agent_readiness: 58.8
       apps:
       - Canto
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -4691,12 +4668,36 @@ stack:
       tier: declared
       url: /providers/asana/
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 30.3
+      apps:
+      - Bynder
+      - Frontify
+      band: exemplar
+      in_catalog: true
+      kin_score: 76.0
+      mcp:
+        source: https://github.com/atlassian/trello-mcp-server
+        status: verified
+      name: Trello
+      slug: trello
+      sources:
+      - https://www.bynder.com/en/integrations/
+      - https://www.frontify.com/en/integrations
+      status: profiled
+      tags:
+      - Collaboration
+      - Kanban
+      - Project Management
+      - Task Management
+      tier: declared
+      url: /providers/trello/
+    - agent_band: agent-ready
+      agent_readiness: 68.0
       apps:
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -4729,7 +4730,7 @@ stack:
       - ResourceSpace
       band: developing
       in_catalog: true
-      kin_score: 42.6
+      kin_score: 44.0
       mcp:
         status: none
       name: Shutterstock
@@ -4747,14 +4748,14 @@ stack:
       tier: declared
       url: /providers/shutterstock/
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 32.5
       apps:
       - Bynder
       - Cloudinary
       - Frontify
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 55.8
       mcp:
         source: https://developer.gettyimages.com/mcp/
         status: verified
@@ -4773,13 +4774,13 @@ stack:
       tier: declared
       url: /providers/getty-images/
     - agent_band: agent-ready
-      agent_readiness: 52.6
+      agent_readiness: 56.1
       apps:
       - Bynder
       - Cloudinary
       band: developing
       in_catalog: true
-      kin_score: 39.4
+      kin_score: 45.2
       mcp:
         status: none
       name: Unsplash
@@ -4802,7 +4803,7 @@ stack:
       - Cloudinary
       band: thin
       in_catalog: true
-      kin_score: 28.4
+      kin_score: 29.7
       mcp:
         source: https://developer.gettyimages.com/mcp/
         status: verified
@@ -4819,13 +4820,13 @@ stack:
       - Video
       tier: declared
       url: /providers/istock/
-    - agent_band: human-only
-      agent_readiness: 0.6
+    - agent_band: agent-aware
+      agent_readiness: 13.3
       apps:
       - ResourceSpace
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 31.1
       mcp:
         status: none
       name: Pixabay
@@ -4841,12 +4842,12 @@ stack:
       tier: declared
       url: /providers/pixabay/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Bynder
       band: minimal
       in_catalog: true
-      kin_score: 3.7
+      kin_score: 2.2
       mcp:
         status: unchecked
       name: Vecteezy
@@ -4867,15 +4868,15 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Bynder
       - Canto
       - Cloudinary
       - Frontify
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -4894,37 +4895,13 @@ stack:
       tier: declared
       url: /providers/dropbox/
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 55.6
       apps:
       - Bynder
       - Canto
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
-      mcp:
-        source: https://github.com/google/mcp
-        status: verified
-      name: Google Drive
-      slug: google-drive
-      sources:
-      - https://www.bynder.com/en/integrations/
-      - https://www.canto.com/integrations/
-      status: profiled
-      tags:
-      - Cloud Storage
-      - Collaboration
-      - Document Management
-      - Drives
-      tier: declared
-      url: /providers/google-drive/
-    - agent_band: agent-ready
-      agent_readiness: 56.6
-      apps:
-      - Bynder
-      - Canto
-      band: strong
-      in_catalog: true
-      kin_score: 63.0
+      kin_score: 78.7
       mcp:
         source: https://developer.box.com/guides/box-mcp/
         status: verified
@@ -4941,14 +4918,38 @@ stack:
       - Documents
       tier: declared
       url: /providers/box/
+    - agent_band: agent-ready
+      agent_readiness: 45.5
+      apps:
+      - Bynder
+      - Canto
+      band: exemplar
+      in_catalog: true
+      kin_score: 76.0
+      mcp:
+        source: https://github.com/google/mcp
+        status: verified
+      name: Google Drive
+      slug: google-drive
+      sources:
+      - https://www.bynder.com/en/integrations/
+      - https://www.canto.com/integrations/
+      status: profiled
+      tags:
+      - Cloud Storage
+      - Collaboration
+      - Document Management
+      - Drives
+      tier: declared
+      url: /providers/google-drive/
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 28.4
       apps:
       - Bynder
       - Canto
       band: developing
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 54.1
       mcp:
         status: none
       name: Microsoft OneDrive
@@ -4964,13 +4965,13 @@ stack:
       - Microsoft
       tier: declared
       url: /providers/microsoft-onedrive/
-    - agent_band: agent-aware
-      agent_readiness: 26.4
+    - agent_band: agent-ready
+      agent_readiness: 29.8
       apps:
       - Canto
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 36.2
       mcp:
         source: https://github.com/egnyte/egnyte-mcp-server
         status: verified
@@ -4995,7 +4996,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 54.1
       apps:
       - Bynder
       - Canto
@@ -5003,7 +5004,7 @@ stack:
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 77.6
+      kin_score: 76.8
       mcp:
         status: none
       name: Salesforce Marketing Cloud
@@ -5021,13 +5022,13 @@ stack:
       tier: declared
       url: /providers/salesforce-marketing-cloud/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Canto
       - Cloudinary
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -5044,13 +5045,13 @@ stack:
       tier: declared
       url: /providers/mailchimp/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 29.9
       apps:
       - Bynder
       - Cloudinary
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 57.8
       mcp:
         status: none
       name: Marketo
@@ -5067,12 +5068,12 @@ stack:
       tier: declared
       url: /providers/marketo/
     - agent_band: agent-native
-      agent_readiness: 58.7
+      agent_readiness: 63.6
       apps:
       - Cloudinary
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.0
       mcp:
         source: https://developers.klaviyo.com/en/docs/klaviyo_mcp_server
         status: verified
@@ -5089,12 +5090,12 @@ stack:
       tier: declared
       url: /providers/klaviyo/
     - agent_band: agent-ready
-      agent_readiness: 58.4
+      agent_readiness: 57.9
       apps:
       - Cloudinary
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 71.6
       mcp:
         source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
         status: verified
@@ -5111,12 +5112,12 @@ stack:
       tier: declared
       url: /providers/braze/
     - agent_band: agent-ready
-      agent_readiness: 38.2
+      agent_readiness: 37.7
       apps:
       - Bynder
       band: exemplar
       in_catalog: true
-      kin_score: 69.8
+      kin_score: 67.9
       mcp:
         status: none
       name: Dotdigital
@@ -5140,14 +5141,14 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Canto
       - Cloudinary
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -5166,14 +5167,14 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 51.9
       apps:
       - Bynder
       - Cloudinary
       - Frontify
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.0
+      kin_score: 66.6
       mcp:
         source: https://mcp.ci-hub.com/.well-known/oauth-protected-resource
         status: verified
@@ -5192,13 +5193,13 @@ stack:
       tier: declared
       url: /providers/ci-hub/
     - agent_band: agent-ready
-      agent_readiness: 60.3
+      agent_readiness: 60.6
       apps:
       - Bynder
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 89.5
+      kin_score: 86.9
       mcp:
         source: https://docs.tray.ai/
         status: documented
@@ -5216,12 +5217,12 @@ stack:
       tier: declared
       url: /providers/tray-ai/
     - agent_band: agent-ready
-      agent_readiness: 53.8
+      agent_readiness: 55.7
       apps:
       - Bynder
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 69.4
       mcp:
         source: https://docs.workato.com/mcp.html
         status: verified
@@ -5238,12 +5239,12 @@ stack:
       tier: declared
       url: /providers/workato/
     - agent_band: agent-ready
-      agent_readiness: 35.7
+      agent_readiness: 38.6
       apps:
       - Cloudinary
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 69.3
       mcp:
         source: https://docs.n8n.io/advanced-ai/accessing-n8n-mcp-server/
         status: verified
@@ -5260,12 +5261,12 @@ stack:
       tier: declared
       url: /providers/n8n/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - Cloudinary
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -5290,7 +5291,7 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - Bynder
       - Canto
@@ -5298,7 +5299,7 @@ stack:
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -5316,37 +5317,14 @@ stack:
       - Retail
       tier: declared
       url: /providers/shopify/
-    - agent_band: agent-aware
-      agent_readiness: 22.8
+    - agent_band: agent-ready
+      agent_readiness: 52.6
       apps:
       - Bynder
       - Cloudinary
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.1
-      mcp:
-        status: unknown
-      name: SAP Commerce Cloud
-      slug: sap-commerce-cloud
-      sources:
-      - https://cloudinary.com/integrations
-      - https://www.bynder.com/en/integrations/
-      status: profiled
-      tags:
-      - B2B
-      - Commerce
-      - Consumer
-      - Customer Experience
-      tier: declared
-      url: /providers/sap-commerce-cloud/
-    - agent_band: agent-aware
-      agent_readiness: 21.7
-      apps:
-      - Bynder
-      - Cloudinary
-      band: thin
-      in_catalog: true
-      kin_score: 35.0
+      kin_score: 65.1
       mcp:
         source: https://github.com/SalesforceCommerceCloud/b2c-developer-tooling
         status: verified
@@ -5363,6 +5341,29 @@ stack:
       - Salesforce
       tier: declared
       url: /providers/salesforce-commerce-cloud/
+    - agent_band: agent-ready
+      agent_readiness: 35.9
+      apps:
+      - Bynder
+      - Cloudinary
+      band: developing
+      in_catalog: true
+      kin_score: 52.3
+      mcp:
+        status: unknown
+      name: SAP Commerce Cloud
+      slug: sap-commerce-cloud
+      sources:
+      - https://cloudinary.com/integrations
+      - https://www.bynder.com/en/integrations/
+      status: profiled
+      tags:
+      - B2B
+      - Commerce
+      - Consumer
+      - Customer Experience
+      tier: declared
+      url: /providers/sap-commerce-cloud/
     - agent_band: human-only
       agent_readiness: 2.5
       apps:
@@ -5370,7 +5371,7 @@ stack:
       - Cloudinary
       band: emerging
       in_catalog: true
-      kin_score: 18.0
+      kin_score: 18.1
       mcp:
         status: none
       name: Adobe Commerce
@@ -5403,7 +5404,7 @@ stack:
       - Frontify
       band: developing
       in_catalog: true
-      kin_score: 42.3
+      kin_score: 43.6
       mcp:
         source: https://api.akeneo.com/mcp/overview.html
         status: verified
@@ -5422,13 +5423,13 @@ stack:
       tier: declared
       url: /providers/akeneo/
     - agent_band: agent-ready
-      agent_readiness: 49.5
+      agent_readiness: 50.7
       apps:
       - Bynder
       - Frontify
       band: strong
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 66.1
       mcp:
         source: https://www.salsify.com/press-release-salsify-unveils-salsifyiq-first-pxm-intelligence-layer-for-agentic-commerce
         status: documented
@@ -5445,14 +5446,14 @@ stack:
       - Product Information Management
       tier: declared
       url: /providers/salsify/
-    - agent_band: agent-aware
-      agent_readiness: 14.8
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Bynder
       - Cloudinary
       band: emerging
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 20.7
       mcp:
         status: unchecked
       name: Stibo Systems
@@ -5474,7 +5475,7 @@ stack:
       - Cloudinary
       band: thin
       in_catalog: true
-      kin_score: 35.0
+      kin_score: 33.8
       mcp:
         status: unknown
       name: Syndigo
@@ -5490,12 +5491,12 @@ stack:
       tier: declared
       url: /providers/syndigo/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Bynder
       band: emerging
       in_catalog: true
-      kin_score: 15.2
+      kin_score: 16.2
       mcp:
         status: unchecked
       name: inriver
@@ -5519,7 +5520,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Canto
       - Frontify
@@ -5527,7 +5528,7 @@ stack:
       - ResourceSpace
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -5553,7 +5554,7 @@ stack:
       - ResourceSpace
       band: thin
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 38.1
       mcp:
         source: https://developer.vimeo.com/api/mcp-server
         status: documented
@@ -5572,12 +5573,12 @@ stack:
       tier: declared
       url: /providers/vimeo/
     - agent_band: human-only
-      agent_readiness: 3.8
+      agent_readiness: 1.0
       apps:
       - Phraseanet
       band: minimal
       in_catalog: true
-      kin_score: 8.2
+      kin_score: 7.9
       mcp:
         status: none
       name: Dailymotion
@@ -5607,7 +5608,7 @@ stack:
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 72.8
+      kin_score: 73.0
       mcp:
         status: none
       name: Hootsuite
@@ -5624,14 +5625,14 @@ stack:
       - Social Media Management
       tier: declared
       url: /providers/hootsuite/
-    - agent_band: agent-aware
-      agent_readiness: 28.0
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - Bynder
       - Frontify
       band: developing
       in_catalog: true
-      kin_score: 46.3
+      kin_score: 46.2
       mcp:
         source: https://mcp.sprinklr.com/mcp
         status: verified
@@ -5649,12 +5650,12 @@ stack:
       tier: declared
       url: /providers/sprinklr/
     - agent_band: agent-ready
-      agent_readiness: 39.2
+      agent_readiness: 38.7
       apps:
       - ResourceSpace
       band: strong
       in_catalog: true
-      kin_score: 57.5
+      kin_score: 60.0
       mcp: &id005
         status: unknown
       name: Brandwatch
@@ -5675,7 +5676,7 @@ stack:
       - Bynder
       band: strong
       in_catalog: true
-      kin_score: 54.8
+      kin_score: 55.0
       mcp:
         status: none
       name: Sprout Social
@@ -5699,14 +5700,14 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 42.5
       apps:
       - Bynder
       - Cloudinary
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 75.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -5725,14 +5726,14 @@ stack:
       tier: declared
       url: /providers/microsoft-365/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - Bynder
       - Cloudinary
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -5759,7 +5760,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Bynder
       - Canto
@@ -5767,7 +5768,7 @@ stack:
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -5786,13 +5787,13 @@ stack:
       tier: declared
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Bynder
       - Canto
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -5817,13 +5818,13 @@ stack:
       via_parent: Sales Operations Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.3
+      agent_readiness: 46.0
       apps:
       - Bynder
       - Frontify
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 66.5
       mcp:
         source: https://developer.showpad.com/news/mcp-tools
         status: verified
@@ -5847,7 +5848,7 @@ stack:
       - Frontify
       band: developing
       in_catalog: true
-      kin_score: 45.6
+      kin_score: 43.9
       mcp:
         source: https://mcp.highspot.com/mcp
         status: verified
@@ -5865,12 +5866,12 @@ stack:
       tier: declared
       url: /providers/highspot/
     - agent_band: agent-ready
-      agent_readiness: 51.7
+      agent_readiness: 56.5
       apps:
       - Bynder
       band: exemplar
       in_catalog: true
-      kin_score: 76.2
+      kin_score: 76.7
       mcp:
         source: https://developer.seismic.com/seismicsoftware/docs/seismic-mcp-server
         status: verified
@@ -5887,12 +5888,12 @@ stack:
       tier: declared
       url: /providers/seismic/
     - agent_band: agent-ready
-      agent_readiness: 32.2
+      agent_readiness: 34.1
       apps:
       - Bynder
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 63.0
       mcp:
         status: unknown
       name: Bigtincan
@@ -5916,14 +5917,14 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.3
+      agent_readiness: 36.5
       apps:
       - Bynder
       - Canto
       - Frontify
       band: strong
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 63.7
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -5941,14 +5942,14 @@ stack:
       - Intranet
       tier: declared
       url: /providers/sharepoint/
-    - agent_band: agent-aware
-      agent_readiness: 25.7
+    - agent_band: agent-ready
+      agent_readiness: 31.0
       apps:
       - Bynder
       - Frontify
       band: strong
       in_catalog: true
-      kin_score: 57.5
+      kin_score: 60.4
       mcp:
         source: https://www.templafy.com/
         status: verified
@@ -5974,12 +5975,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Canto
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp: &id001
         status: none
       name: LinkedIn
@@ -5995,12 +5996,12 @@ stack:
       tier: declared
       url: /providers/linkedin/
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Canto
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -6017,12 +6018,12 @@ stack:
       tier: declared
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 38.1
       apps:
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 67.8
+      kin_score: 69.0
       mcp:
         status: none
       name: Instagram
@@ -6038,12 +6039,12 @@ stack:
       tier: declared
       url: /providers/instagram/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 42.3
       apps:
       - Canto
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.7
+      kin_score: 59.5
       mcp:
         source: https://developers.pinterest.com/about-pinterest-mcp/
         status: verified
@@ -6059,13 +6060,13 @@ stack:
       - Video
       tier: declared
       url: /providers/pinterest/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Canto
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id003
         status: none
       name: Facebook
@@ -6089,7 +6090,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Bynder
       - Canto
@@ -6097,7 +6098,7 @@ stack:
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -6124,13 +6125,13 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Cloudinary
       - ResourceSpace
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -6148,12 +6149,12 @@ stack:
       tier: declared
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - Cloudinary
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -6170,12 +6171,12 @@ stack:
       tier: declared
       url: /providers/anthropic/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 43.2
       apps:
       - Cloudinary
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 74.3
       mcp:
         status: none
       name: Google Gemini
@@ -6199,14 +6200,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Bynder
       - Canto
       - ResourceSpace
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -6225,12 +6226,12 @@ stack:
       tier: declared
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 46.7
+      agent_readiness: 48.5
       apps:
       - Cloudinary
       band: thin
       in_catalog: true
-      kin_score: 33.0
+      kin_score: 35.8
       mcp:
         status: none
       name: Contentsquare
@@ -6254,12 +6255,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Phraseanet
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -6276,12 +6277,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Phraseanet
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp: *id001
       name: LinkedIn
       slug: linkedin
@@ -6291,13 +6292,13 @@ stack:
       tags: *id002
       tier: observed
       url: /providers/linkedin/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Phraseanet
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook
       slug: facebook
@@ -6308,12 +6309,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Bynder
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google Identity Platform
@@ -6337,13 +6338,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Bynder
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Azure Active Directory / Microsoft Entra ID
@@ -6360,12 +6361,12 @@ stack:
       tier: declared
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -6387,7 +6388,7 @@ stack:
       - Frontify
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 31.1
       mcp:
         source: https://github.com/onelogin/onelogin-mcp
         status: verified
@@ -6412,12 +6413,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 40.4
       apps:
       - Bynder
       band: exemplar
       in_catalog: true
-      kin_score: 79.6
+      kin_score: 82.0
       mcp:
         status: none
       name: Amazon CloudFront
@@ -6433,12 +6434,12 @@ stack:
       tier: declared
       url: /providers/cloudfront/
     - agent_band: agent-ready
-      agent_readiness: 36.0
+      agent_readiness: 36.4
       apps:
       - Cloudinary
       band: exemplar
       in_catalog: true
-      kin_score: 67.1
+      kin_score: 71.2
       mcp:
         status: unknown
       name: Google Cloud CDN
@@ -6454,12 +6455,12 @@ stack:
       tier: declared
       url: /providers/google-cloud-cdn/
     - agent_band: agent-ready
-      agent_readiness: 40.0
+      agent_readiness: 39.3
       apps:
       - Bynder
       band: developing
       in_catalog: true
-      kin_score: 53.8
+      kin_score: 46.6
       mcp:
         status: none
       name: Akamai
@@ -6488,7 +6489,7 @@ stack:
       - ResourceSpace
       band: emerging
       in_catalog: true
-      kin_score: 18.7
+      kin_score: 19.8
       mcp:
         status: unchecked
       name: zetcom (MuseumPlus)
@@ -6501,13 +6502,13 @@ stack:
       - Museum Software
       tier: declared
       url: /providers/zetcom/
-    - agent_band: agent-aware
-      agent_readiness: 20.6
+    - agent_band: human-only
+      agent_readiness: 2.8
       apps:
       - ResourceSpace
       band: emerging
       in_catalog: true
-      kin_score: 14.7
+      kin_score: 15.7
       mcp:
         status: unchecked
       name: Gallery Systems (TMS)
@@ -6523,12 +6524,12 @@ stack:
       tier: declared
       url: /providers/gallery-systems/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - ResourceSpace
       band: minimal
       in_catalog: true
-      kin_score: 5.8
+      kin_score: 6.0
       mcp:
         status: unchecked
       name: Axiell (KE EMu)
@@ -6552,12 +6553,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.9
+      agent_readiness: 46.6
       apps:
       - Frontify
       band: exemplar
       in_catalog: true
-      kin_score: 77.9
+      kin_score: 75.4
       mcp:
         status: none
       name: Bynder
@@ -6578,7 +6579,7 @@ stack:
       - Frontify
       band: emerging
       in_catalog: true
-      kin_score: 12.8
+      kin_score: 13.1
       mcp:
         status: unchecked
       name: CELUM
@@ -6602,12 +6603,12 @@ stack:
       via_parent: Knowledge Curation & Taxonomy Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 26.6
       apps:
       - Phraseanet
       band: developing
       in_catalog: true
-      kin_score: 43.6
+      kin_score: 44.7
       mcp:
         source: https://github.com/elastic/mcp-server-elasticsearch
         status: verified
@@ -6624,12 +6625,12 @@ stack:
       tier: observed
       url: /providers/elasticsearch/
     - agent_band: agent-ready
-      agent_readiness: 47.3
+      agent_readiness: 58.5
       apps:
       - ResourceSpace
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 39.2
+      kin_score: 50.0
       mcp:
         source: https://typesense.org/docs/guide/typesense-cloud/mcp-server.html
         status: verified
@@ -6654,12 +6655,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Cloudinary
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -6676,12 +6677,12 @@ stack:
       tier: declared
       url: /providers/gcp-cloud-storage/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Cloudinary
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -6711,7 +6712,7 @@ stack:
       - Frontify
       band: emerging
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 18.5
       mcp:
         status: none
       name: Loom
@@ -6735,12 +6736,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Phraseanet
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -6769,7 +6770,7 @@ stack:
       - Frontify
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Twilio Segment
@@ -6793,12 +6794,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Frontify
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -6823,12 +6824,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.9
+      agent_readiness: 56.8
       apps:
       - Cloudinary
       band: exemplar
       in_catalog: true
-      kin_score: 72.2
+      kin_score: 73.4
       mcp:
         source: https://github.com/netlify/netlify-mcp
         status: verified
@@ -6858,7 +6859,7 @@ stack:
       - Phraseanet
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 3.7
       mcp:
         status: none
       name: GeoNames
@@ -6880,12 +6881,12 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.5
+      agent_readiness: 39.5
       apps:
       - Cloudinary
       band: strong
       in_catalog: true
-      kin_score: 61.5
+      kin_score: 61.7
       mcp:
         source: https://github.com/commercetools/mcp-essentials
         status: verified
@@ -6910,12 +6911,12 @@ stack:
       via_parent: Vision
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 35.2
       apps:
       - ResourceSpace
       band: exemplar
       in_catalog: true
-      kin_score: 70.0
+      kin_score: 74.5
       mcp:
         status: unknown
       name: Google Cloud Vision
@@ -6939,12 +6940,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.9
+      agent_readiness: 36.4
       apps:
       - Cloudinary
       band: exemplar
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 72.8
       mcp:
         status: none
       name: Google Cloud Translation API
@@ -6967,13 +6968,13 @@ stack:
       url: /capabilities/photo-image-libraries/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.1
+    - agent_band: agent-ready
+      agent_readiness: 29.9
       apps:
       - Phraseanet
       band: developing
       in_catalog: true
-      kin_score: 49.1
+      kin_score: 47.4
       mcp:
         status: none
       name: Flickr
@@ -6996,13 +6997,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Phraseanet
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -7026,12 +7027,12 @@ stack:
       via_parent: Digital Marketing Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.2
+      agent_readiness: 38.7
       apps:
       - Bynder
       band: strong
       in_catalog: true
-      kin_score: 57.5
+      kin_score: 60.0
       mcp: *id005
       name: Brandwatch
       slug: brandwatch
@@ -7050,12 +7051,12 @@ stack:
       via_parent: Video Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.5
+      agent_readiness: 33.8
       apps:
       - Bynder
       band: thin
       in_catalog: true
-      kin_score: 33.3
+      kin_score: 35.1
       mcp:
         status: none
       name: Brightcove
@@ -7079,12 +7080,12 @@ stack:
       via_parent: Design & Creative Editing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.0
+      agent_readiness: 29.9
       apps:
       - Frontify
       band: thin
       in_catalog: true
-      kin_score: 29.4
+      kin_score: 28.7
       mcp:
         status: unchecked
       name: Monotype
@@ -7102,16 +7103,16 @@ stack:
   layer: domain
 summary:
   coverage_pct: 99.2
-  declared_only: 113
-  distinct_providers: 123
-  in_catalog: 122
+  declared_only: 111
+  distinct_providers: 121
+  in_catalog: 120
   mcp:
-    documented: 6
+    documented: 5
     none: 35
     unchecked: 11
     verified: 63
   mcp_verified: 63
-  mean_kin_score: 53.8
+  mean_kin_score: 56.0
   observed: 10
   queued: 1
   reference_apps: 6

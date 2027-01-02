@@ -69,10 +69,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 47.9
+    agent_readiness: 38.8
     band: exemplar
     in_catalog: true
-    kin_score: 76.0
+    kin_score: 75.6
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -103,7 +103,7 @@ integrations:
     agent_readiness: 24.9
     band: thin
     in_catalog: true
-    kin_score: 37.5
+    kin_score: 33.5
     mcp: &id003
       status: none
     slug: apache-zookeeper
@@ -130,10 +130,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.6
+    agent_readiness: 53.7
     band: exemplar
     in_catalog: true
-    kin_score: 80.0
+    kin_score: 80.5
     mcp: &id005
       source: https://github.com/datadog-labs/mcp-server
       status: verified
@@ -161,10 +161,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.4
-    band: developing
+    agent_readiness: 38.3
+    band: strong
     in_catalog: true
-    kin_score: 51.7
+    kin_score: 55.1
     mcp: &id007
       source: https://github.com/docker/mcp-gateway
       status: verified
@@ -195,7 +195,7 @@ integrations:
     agent_readiness: 24.7
     band: developing
     in_catalog: true
-    kin_score: 48.2
+    kin_score: 49.1
     mcp: &id009
       status: none
     slug: etcd
@@ -225,7 +225,7 @@ integrations:
     agent_readiness: 20.2
     band: thin
     in_catalog: true
-    kin_score: 36.9
+    kin_score: 38.5
     mcp: &id011
       source: https://github.com/hashicorp/consul-mcp-server
       status: verified
@@ -253,10 +253,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.4
+    agent_readiness: 37.9
     band: strong
     in_catalog: true
-    kin_score: 63.3
+    kin_score: 64.8
     mcp: &id013
       source: https://github.com/influxdata/influxdb3_mcp_server
       status: verified
@@ -284,10 +284,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.6
+    agent_readiness: 33.5
     band: developing
     in_catalog: true
-    kin_score: 48.7
+    kin_score: 49.7
     mcp: &id015
       status: none
     slug: kubernetes
@@ -317,7 +317,7 @@ integrations:
     agent_readiness: 16.8
     band: emerging
     in_catalog: true
-    kin_score: 23.7
+    kin_score: 25.1
     mcp: &id017
       status: none
     slug: lets-encrypt
@@ -347,7 +347,7 @@ integrations:
     agent_readiness: 26.6
     band: developing
     in_catalog: true
-    kin_score: 40.7
+    kin_score: 40.3
     mcp: &id019
       status: none
     slug: nomad
@@ -375,9 +375,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 27.3
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 39.0
+    kin_score: 39.5
     mcp: &id021
       status: none
     slug: opentelemetry
@@ -404,10 +404,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.7
-    band: thin
+    agent_readiness: 27.2
+    band: developing
     in_catalog: true
-    kin_score: 35.9
+    kin_score: 46.7
     mcp: &id023
       source: https://github.com/prometheus/prometheus-mcp
       status: verified
@@ -435,10 +435,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.5
+    agent_readiness: 41.2
     band: developing
     in_catalog: true
-    kin_score: 46.5
+    kin_score: 49.5
     mcp: &id025
       source: https://github.com/redis/mcp-redis
       status: verified
@@ -466,10 +466,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.7
+    agent_readiness: 22.1
     band: thin
     in_catalog: true
-    kin_score: 29.0
+    kin_score: 29.8
     mcp: &id027
       status: none
     slug: statsd
@@ -496,10 +496,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.0
+    agent_readiness: 25.5
     band: developing
     in_catalog: true
-    kin_score: 40.8
+    kin_score: 45.2
     mcp: &id029
       status: none
     slug: tailscale
@@ -507,7 +507,7 @@ integrations:
     tags: &id030
     - Mesh Networking
     - VPN
-    - WireGuard
+    - Wire Guard
     - Zero Trust
     url: /providers/tailscale/
   layer: common
@@ -524,10 +524,10 @@ noindex: false
 permalink: /applications/api-management-gateway/traefik-proxy/
 providers:
 - agent_band: agent-native
-  agent_readiness: 47.9
+  agent_readiness: 38.8
   band: exemplar
   in_catalog: true
-  kin_score: 76.0
+  kin_score: 75.6
   mcp: *id001
   name: Amazon ECS
   slug: amazon-ecs
@@ -538,7 +538,7 @@ providers:
   agent_readiness: 24.9
   band: thin
   in_catalog: true
-  kin_score: 37.5
+  kin_score: 33.5
   mcp: *id003
   name: Apache ZooKeeper
   slug: apache-zookeeper
@@ -546,10 +546,10 @@ providers:
   tags: *id004
   url: /providers/apache-zookeeper/
 - agent_band: agent-ready
-  agent_readiness: 48.6
+  agent_readiness: 53.7
   band: exemplar
   in_catalog: true
-  kin_score: 80.0
+  kin_score: 80.5
   mcp: *id005
   name: Datadog
   slug: datadog
@@ -557,10 +557,10 @@ providers:
   tags: *id006
   url: /providers/datadog/
 - agent_band: agent-ready
-  agent_readiness: 32.4
-  band: developing
+  agent_readiness: 38.3
+  band: strong
   in_catalog: true
-  kin_score: 51.7
+  kin_score: 55.1
   mcp: *id007
   name: Docker
   slug: docker
@@ -571,7 +571,7 @@ providers:
   agent_readiness: 24.7
   band: developing
   in_catalog: true
-  kin_score: 48.2
+  kin_score: 49.1
   mcp: *id009
   name: etcd
   slug: etcd
@@ -582,7 +582,7 @@ providers:
   agent_readiness: 20.2
   band: thin
   in_catalog: true
-  kin_score: 36.9
+  kin_score: 38.5
   mcp: *id011
   name: HashiCorp Consul
   slug: consul
@@ -590,10 +590,10 @@ providers:
   tags: *id012
   url: /providers/consul/
 - agent_band: agent-ready
-  agent_readiness: 34.4
+  agent_readiness: 37.9
   band: strong
   in_catalog: true
-  kin_score: 63.3
+  kin_score: 64.8
   mcp: *id013
   name: InfluxDB
   slug: influxdata
@@ -601,10 +601,10 @@ providers:
   tags: *id014
   url: /providers/influxdata/
 - agent_band: agent-ready
-  agent_readiness: 32.6
+  agent_readiness: 33.5
   band: developing
   in_catalog: true
-  kin_score: 48.7
+  kin_score: 49.7
   mcp: *id015
   name: Kubernetes
   slug: kubernetes
@@ -615,7 +615,7 @@ providers:
   agent_readiness: 16.8
   band: emerging
   in_catalog: true
-  kin_score: 23.7
+  kin_score: 25.1
   mcp: *id017
   name: Let's Encrypt
   slug: lets-encrypt
@@ -626,7 +626,7 @@ providers:
   agent_readiness: 26.6
   band: developing
   in_catalog: true
-  kin_score: 40.7
+  kin_score: 40.3
   mcp: *id019
   name: Nomad
   slug: nomad
@@ -635,9 +635,9 @@ providers:
   url: /providers/nomad/
 - agent_band: agent-aware
   agent_readiness: 27.3
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 39.0
+  kin_score: 39.5
   mcp: *id021
   name: OpenTelemetry
   slug: opentelemetry
@@ -645,10 +645,10 @@ providers:
   tags: *id022
   url: /providers/opentelemetry/
 - agent_band: agent-aware
-  agent_readiness: 23.7
-  band: thin
+  agent_readiness: 27.2
+  band: developing
   in_catalog: true
-  kin_score: 35.9
+  kin_score: 46.7
   mcp: *id023
   name: Prometheus
   slug: prometheus-io
@@ -656,10 +656,10 @@ providers:
   tags: *id024
   url: /providers/prometheus-io/
 - agent_band: agent-ready
-  agent_readiness: 41.5
+  agent_readiness: 41.2
   band: developing
   in_catalog: true
-  kin_score: 46.5
+  kin_score: 49.5
   mcp: *id025
   name: Redis
   slug: redis
@@ -667,10 +667,10 @@ providers:
   tags: *id026
   url: /providers/redis/
 - agent_band: agent-aware
-  agent_readiness: 19.7
+  agent_readiness: 22.1
   band: thin
   in_catalog: true
-  kin_score: 29.0
+  kin_score: 29.8
   mcp: *id027
   name: StatsD
   slug: statsd
@@ -678,10 +678,10 @@ providers:
   tags: *id028
   url: /providers/statsd/
 - agent_band: agent-aware
-  agent_readiness: 21.0
+  agent_readiness: 25.5
   band: developing
   in_catalog: true
-  kin_score: 40.8
+  kin_score: 45.2
   mcp: *id029
   name: Tailscale
   slug: tailscale

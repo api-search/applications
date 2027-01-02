@@ -99,10 +99,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.4
+    agent_readiness: 34.6
     band: developing
     in_catalog: true
-    kin_score: 44.1
+    kin_score: 53.3
     mcp: &id001
       status: none
     slug: airbnb
@@ -129,10 +129,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.2
+    agent_readiness: 49.5
     band: strong
     in_catalog: true
-    kin_score: 56.0
+    kin_score: 64.8
     mcp: &id003
       status: none
     slug: beyond-pricing
@@ -159,10 +159,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.9
+    agent_readiness: 44.6
     band: exemplar
     in_catalog: true
-    kin_score: 66.6
+    kin_score: 67.4
     mcp: &id005
       status: none
     slug: booking-com
@@ -189,10 +189,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.6
+    agent_readiness: 56.0
     band: developing
     in_catalog: true
-    kin_score: 44.7
+    kin_score: 45.6
     mcp: &id007
       status: none
     slug: braintree
@@ -222,7 +222,7 @@ integrations:
     agent_readiness: 19.4
     band: developing
     in_catalog: true
-    kin_score: 43.3
+    kin_score: 39.8
     mcp: &id009
       status: unknown
     slug: breezeway
@@ -249,10 +249,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 7.7
-    band: developing
+    agent_readiness: 7.3
+    band: thin
     in_catalog: true
-    kin_score: 39.4
+    kin_score: 36.0
     mcp: &id011
       status: unknown
     slug: chargeautomation
@@ -279,10 +279,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.2
-    band: thin
+    agent_readiness: 32.9
+    band: developing
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 51.7
     mcp: &id013
       source: https://github.com/ExpediaGroup/expedia-travel-recommendations-mcp
       status: verified
@@ -310,10 +310,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id015
       source: https://github.com/google/mcp
       status: verified
@@ -340,11 +340,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 17.3
+    agent_band: human-only
+    agent_readiness: 2.3
     band: emerging
     in_catalog: true
-    kin_score: 20.0
+    kin_score: 18.5
     mcp: &id017
       status: none
     slug: operto
@@ -370,17 +370,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: agent-ready
+    agent_readiness: 49.3
+    band: strong
+    in_catalog: true
+    kin_score: 63.7
     mcp: &id019
       status: unchecked
     slug: pricelabs
-    status: queued for profiling
-    tags: &id020 []
-    url: null
+    status: profiled
+    tags: &id020
+    - Company
+    - Dynamic Pricing
+    - Revenue Management
+    - Vacation Rentals
+    url: /providers/pricelabs/
   layer: domain
   name: PriceLabs
   provider: pricelabs
@@ -397,10 +401,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.0
+    agent_readiness: 20.8
     band: emerging
     in_catalog: true
-    kin_score: 23.5
+    kin_score: 22.8
     mcp: &id021
       status: none
     slug: remotelock
@@ -409,7 +413,7 @@ integrations:
     - Access Control
     - IoT
     - Property Management
-    - smart-locks
+    - Smart Locks
     url: /providers/remotelock/
   layer: domain
   name: RemoteLock
@@ -430,7 +434,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.0
+    kin_score: 14.3
     mcp: &id023
       status: unknown
     slug: safely
@@ -457,7 +461,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -487,17 +491,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: agent-aware
+    agent_readiness: 19.9
+    band: thin
+    in_catalog: true
+    kin_score: 27.0
     mcp: &id027
       status: unchecked
     slug: turno
-    status: queued for profiling
-    tags: &id028 []
-    url: null
+    status: profiled
+    tags: &id028
+    - Cleaning
+    - Company
+    - Short-Term Rental
+    - Vacation Rentals
+    url: /providers/turno/
   layer: domain
   name: Turno
   provider: turno
@@ -514,10 +522,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.1
+    kin_score: 5.3
     mcp: &id029
       status: unchecked
     slug: vrbo
@@ -568,9 +576,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 24.1
+    kin_score: 5.4
     mcp: &id033
       status: unknown
     slug: ximplifi
@@ -595,10 +603,10 @@ noindex: false
 permalink: /applications/property-management/hostaway/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 30.4
+  agent_readiness: 34.6
   band: developing
   in_catalog: true
-  kin_score: 44.1
+  kin_score: 53.3
   mcp: *id001
   name: Airbnb
   slug: airbnb
@@ -606,10 +614,10 @@ providers:
   tags: *id002
   url: /providers/airbnb/
 - agent_band: agent-ready
-  agent_readiness: 46.2
+  agent_readiness: 49.5
   band: strong
   in_catalog: true
-  kin_score: 56.0
+  kin_score: 64.8
   mcp: *id003
   name: Beyond
   slug: beyond-pricing
@@ -617,10 +625,10 @@ providers:
   tags: *id004
   url: /providers/beyond-pricing/
 - agent_band: agent-ready
-  agent_readiness: 44.9
+  agent_readiness: 44.6
   band: exemplar
   in_catalog: true
-  kin_score: 66.6
+  kin_score: 67.4
   mcp: *id005
   name: Booking.com
   slug: booking-com
@@ -628,10 +636,10 @@ providers:
   tags: *id006
   url: /providers/booking-com/
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 56.0
   band: developing
   in_catalog: true
-  kin_score: 44.7
+  kin_score: 45.6
   mcp: *id007
   name: Braintree
   slug: braintree
@@ -642,7 +650,7 @@ providers:
   agent_readiness: 19.4
   band: developing
   in_catalog: true
-  kin_score: 43.3
+  kin_score: 39.8
   mcp: *id009
   name: Breezeway
   slug: breezeway
@@ -650,10 +658,10 @@ providers:
   tags: *id010
   url: /providers/breezeway/
 - agent_band: agent-aware
-  agent_readiness: 7.7
-  band: developing
+  agent_readiness: 7.3
+  band: thin
   in_catalog: true
-  kin_score: 39.4
+  kin_score: 36.0
   mcp: *id011
   name: ChargeAutomation
   slug: chargeautomation
@@ -661,10 +669,10 @@ providers:
   tags: *id012
   url: /providers/chargeautomation/
 - agent_band: agent-ready
-  agent_readiness: 30.2
-  band: thin
+  agent_readiness: 32.9
+  band: developing
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 51.7
   mcp: *id013
   name: Expedia
   slug: expedia-group
@@ -672,43 +680,43 @@ providers:
   tags: *id014
   url: /providers/expedia-group/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id015
   name: Google Vacation Rentals
   slug: google
   status: profiled
   tags: *id016
   url: /providers/google/
-- agent_band: agent-aware
-  agent_readiness: 17.3
+- agent_band: human-only
+  agent_readiness: 2.3
   band: emerging
   in_catalog: true
-  kin_score: 20.0
+  kin_score: 18.5
   mcp: *id017
   name: Operto
   slug: operto
   status: profiled
   tags: *id018
   url: /providers/operto/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: agent-ready
+  agent_readiness: 49.3
+  band: strong
+  in_catalog: true
+  kin_score: 63.7
   mcp: *id019
   name: PriceLabs
   slug: pricelabs
-  status: queued for profiling
+  status: profiled
   tags: *id020
-  url: null
+  url: /providers/pricelabs/
 - agent_band: agent-aware
-  agent_readiness: 25.0
+  agent_readiness: 20.8
   band: emerging
   in_catalog: true
-  kin_score: 23.5
+  kin_score: 22.8
   mcp: *id021
   name: RemoteLock
   slug: remotelock
@@ -719,7 +727,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.0
+  kin_score: 14.3
   mcp: *id023
   name: Safely
   slug: safely
@@ -727,7 +735,7 @@ providers:
   tags: *id024
   url: /providers/safely/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -737,22 +745,22 @@ providers:
   status: profiled
   tags: *id026
   url: /providers/stripe/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: agent-aware
+  agent_readiness: 19.9
+  band: thin
+  in_catalog: true
+  kin_score: 27.0
   mcp: *id027
   name: Turno
   slug: turno
-  status: queued for profiling
+  status: profiled
   tags: *id028
-  url: null
+  url: /providers/turno/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.1
+  kin_score: 5.3
   mcp: *id029
   name: Vrbo
   slug: vrbo
@@ -772,9 +780,9 @@ providers:
   url: null
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 24.1
+  kin_score: 5.4
   mcp: *id033
   name: Ximplifi
   slug: ximplifi

@@ -1345,13 +1345,13 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 45.5
       apps:
       - Adobe Acrobat
       - Stirling-PDF
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1369,12 +1369,34 @@ stack:
       tier: observed
       url: /providers/google-drive/
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 55.6
       apps:
       - Adobe Acrobat
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 78.7
+      mcp:
+        source: https://developer.box.com/guides/box-mcp/
+        status: verified
+      name: Box
+      slug: box
+      sources:
+      - https://www.adobe.com/acrobat/business/integrations.html
+      status: profiled
+      tags:
+      - Cloud Storage
+      - Collaboration
+      - Content Management
+      - Documents
+      tier: declared
+      url: /providers/box/
+    - agent_band: agent-ready
+      agent_readiness: 42.5
+      apps:
+      - Adobe Acrobat
+      band: exemplar
+      in_catalog: true
+      kin_score: 75.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1391,55 +1413,12 @@ stack:
       tier: declared
       url: /providers/microsoft-365/
     - agent_band: agent-ready
-      agent_readiness: 56.6
+      agent_readiness: 67.7
       apps:
       - Adobe Acrobat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.0
-      mcp:
-        source: https://developer.box.com/guides/box-mcp/
-        status: verified
-      name: Box
-      slug: box
-      sources:
-      - https://www.adobe.com/acrobat/business/integrations.html
-      status: profiled
-      tags:
-      - Cloud Storage
-      - Collaboration
-      - Content Management
-      - Documents
-      tier: declared
-      url: /providers/box/
-    - agent_band: agent-aware
-      agent_readiness: 25.9
-      apps:
-      - Adobe Acrobat
-      band: developing
-      in_catalog: true
-      kin_score: 50.9
-      mcp:
-        status: none
-      name: Microsoft OneDrive
-      slug: microsoft-onedrive
-      sources:
-      - https://www.adobe.com/acrobat/business/integrations.html
-      status: profiled
-      tags:
-      - Cloud Storage
-      - File
-      - File Storage
-      - Microsoft
-      tier: declared
-      url: /providers/microsoft-onedrive/
-    - agent_band: agent-ready
-      agent_readiness: 44.8
-      apps:
-      - Adobe Acrobat
-      band: developing
-      in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -1456,12 +1435,33 @@ stack:
       tier: declared
       url: /providers/dropbox/
     - agent_band: agent-aware
-      agent_readiness: 26.4
+      agent_readiness: 28.4
+      apps:
+      - Adobe Acrobat
+      band: developing
+      in_catalog: true
+      kin_score: 54.1
+      mcp:
+        status: none
+      name: Microsoft OneDrive
+      slug: microsoft-onedrive
+      sources:
+      - https://www.adobe.com/acrobat/business/integrations.html
+      status: profiled
+      tags:
+      - Cloud Storage
+      - File
+      - File Storage
+      - Microsoft
+      tier: declared
+      url: /providers/microsoft-onedrive/
+    - agent_band: agent-ready
+      agent_readiness: 29.8
       apps:
       - Adobe Acrobat
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 36.2
       mcp:
         source: https://github.com/egnyte/egnyte-mcp-server
         status: verified
@@ -1483,7 +1483,7 @@ stack:
       - Adobe Acrobat
       band: emerging
       in_catalog: true
-      kin_score: 23.7
+      kin_score: 23.1
       mcp:
         source: https://www.zoho.com/workdrive/mcp.html
         status: verified
@@ -1508,14 +1508,14 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Paperless-ngx
       - Papra
       - paperless-gpt
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -1534,13 +1534,13 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - Papra
       - paperless-gpt
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -1558,12 +1558,12 @@ stack:
       tier: observed
       url: /providers/anthropic/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 43.2
       apps:
       - paperless-gpt
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 74.3
       mcp:
         status: none
       name: Google Gemini
@@ -1587,12 +1587,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.3
+      agent_readiness: 36.5
       apps:
       - Adobe Acrobat
       band: strong
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 63.7
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1609,12 +1609,12 @@ stack:
       tier: declared
       url: /providers/sharepoint/
     - agent_band: agent-aware
-      agent_readiness: 14.8
+      agent_readiness: 16.7
       apps:
       - Adobe Acrobat
       band: developing
       in_catalog: true
-      kin_score: 48.3
+      kin_score: 49.8
       mcp:
         status: none
       name: Laser Fiche
@@ -1635,7 +1635,7 @@ stack:
       - Adobe Acrobat
       band: thin
       in_catalog: true
-      kin_score: 35.6
+      kin_score: 35.5
       mcp:
         status: none
       name: M-Files
@@ -1656,7 +1656,7 @@ stack:
       - paperless-gpt
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         status: none
       name: Paperless-ngx
@@ -1694,13 +1694,13 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.0
+      agent_readiness: 54.2
       apps:
       - Paperless-ngx
       - paperless-gpt
       band: exemplar
       in_catalog: true
-      kin_score: 76.0
+      kin_score: 74.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1718,12 +1718,12 @@ stack:
       tier: observed
       url: /providers/microsoft-azure/
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 36.8
       apps:
       - paperless-gpt
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.3
+      kin_score: 70.6
       mcp:
         status: none
       name: Google Document AI
@@ -1738,13 +1738,13 @@ stack:
       - Google Cloud
       tier: observed
       url: /providers/google-cloud-document-ai/
-    - agent_band: agent-aware
-      agent_readiness: 28.2
+    - agent_band: agent-ready
+      agent_readiness: 46.3
       apps:
       - paperless-gpt
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.3
+      kin_score: 60.2
       mcp:
         status: none
       name: Mistral AI
@@ -1760,12 +1760,12 @@ stack:
       tier: declared
       url: /providers/mistral/
     - agent_band: agent-aware
-      agent_readiness: 24.1
+      agent_readiness: 27.1
       apps:
       - paperless-gpt
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.9
+      kin_score: 41.9
       mcp:
         source: https://github.com/docling-project/docling-mcp
         status: verified
@@ -1790,12 +1790,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 44.6
       apps:
       - Adobe Acrobat
       band: developing
       in_catalog: true
-      kin_score: 52.3
+      kin_score: 53.2
       mcp:
         status: none
       name: Ironclad
@@ -1806,17 +1806,17 @@ stack:
       tags:
       - Contract Lifecycle Management
       - Contracts
+      - Legal Ops
       - Legal Tech
-      - LegalOps
       tier: declared
       url: /providers/ironclad/
     - agent_band: agent-ready
-      agent_readiness: 31.5
+      agent_readiness: 31.0
       apps:
       - Adobe Acrobat
       band: developing
       in_catalog: true
-      kin_score: 52.1
+      kin_score: 51.7
       mcp:
         status: none
       name: Agiloft
@@ -1837,7 +1837,7 @@ stack:
       - Adobe Acrobat
       band: emerging
       in_catalog: true
-      kin_score: 12.9
+      kin_score: 19.6
       mcp:
         status: none
       name: Icertis
@@ -1860,14 +1860,14 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 41.3
       apps:
       - Paperless-ngx
       - paperless-gpt
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 50.8
       mcp:
         status: none
       name: Ollama
@@ -1884,12 +1884,12 @@ stack:
       tier: observed
       url: /providers/ollama/
     - agent_band: agent-aware
-      agent_readiness: 22.5
+      agent_readiness: 24.7
       apps:
       - paperless-gpt
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.8
       mcp:
         status: none
       name: LM Studio
@@ -1912,35 +1912,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 29.9
+    - agent_band: agent-native
+      agent_readiness: 64.9
       apps:
       - paperless-gpt
       band: exemplar
       in_catalog: true
-      kin_score: 68.3
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Azure OpenAI
-      slug: microsoft-azure-openai
-      sources:
-      - https://github.com/icereed/paperless-gpt
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Embeddings
-      - GPT
-      - Generative AI
-      tier: declared
-      url: /providers/microsoft-azure-openai/
-    - agent_band: agent-ready
-      agent_readiness: 40.0
-      apps:
-      - paperless-gpt
-      band: thin
-      in_catalog: true
-      kin_score: 34.4
+      kin_score: 72.2
       mcp:
         source: https://docs.together.ai/docs/mcp
         status: verified
@@ -1956,13 +1934,13 @@ stack:
       - LLM
       tier: declared
       url: /providers/together-ai/
-    - agent_band: agent-aware
-      agent_readiness: 21.2
+    - agent_band: agent-ready
+      agent_readiness: 30.6
       apps:
       - paperless-gpt
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 66.8
       mcp:
         source: https://github.com/groq/groq-mcp-server
         status: verified
@@ -1978,6 +1956,28 @@ stack:
       - LPU
       tier: declared
       url: /providers/groq/
+    - agent_band: agent-ready
+      agent_readiness: 30.7
+      apps:
+      - paperless-gpt
+      band: strong
+      in_catalog: true
+      kin_score: 63.5
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Azure OpenAI
+      slug: microsoft-azure-openai
+      sources:
+      - https://github.com/icereed/paperless-gpt
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Embeddings
+      - GPT
+      - Generative AI
+      tier: declared
+      url: /providers/microsoft-azure-openai/
   - capability:
       attribution: API Evangelist extension
       id: AE-918
@@ -1992,7 +1992,7 @@ stack:
       - Paperless-ngx
       band: thin
       in_catalog: true
-      kin_score: 33.1
+      kin_score: 35.4
       mcp:
         status: none
       name: Apache Tika
@@ -2013,7 +2013,7 @@ stack:
       - Paperless-ngx
       band: emerging
       in_catalog: true
-      kin_score: 23.4
+      kin_score: 22.5
       mcp:
         status: none
       name: Gotenberg
@@ -2037,12 +2037,12 @@ stack:
       via_parent: Retrieval & Embeddings
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 52.4
       apps:
       - Paperless-ngx
       band: exemplar
       in_catalog: true
-      kin_score: 69.1
+      kin_score: 86.3
       mcp:
         source: https://github.com/huggingface/hf-mcp-server
         status: verified
@@ -2072,7 +2072,7 @@ stack:
       - Papra
       band: emerging
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 20.1
       mcp:
         status: none
       name: OwlRelay
@@ -2095,13 +2095,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.4
+    - agent_band: agent-native
+      agent_readiness: 68.5
       apps:
       - paperless-gpt
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 54.8
+      kin_score: 76.6
       mcp:
         source: https://openrouter.ai/docs/guides/overview/mcp-server
         status: verified
@@ -2126,12 +2126,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Stirling-PDF
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -2156,14 +2156,14 @@ stack:
       url: /capabilities/product-usage-analytics/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 56.2
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - Papra
       - Stirling-PDF
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -2181,12 +2181,34 @@ stack:
       tier: observed
       url: /providers/posthog/
     - agent_band: agent-ready
-      agent_readiness: 53.0
+      agent_readiness: 45.0
+      apps:
+      - Adobe Acrobat
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.9
+      mcp:
+        source: https://firebase.google.com/docs/ai-assistance/mcp-server
+        status: verified
+      name: Firebase (Crashlytics / Analytics)
+      slug: google-firebase
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.adobe.reader/latest/
+      status: profiled
+      tags:
+      - Analytics
+      - Authentication
+      - Backend-as-a-Service
+      - Cloud Messaging
+      tier: observed
+      url: /providers/google-firebase/
+    - agent_band: agent-ready
+      agent_readiness: 52.2
       apps:
       - Adobe Acrobat
       band: strong
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 65.6
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -2203,34 +2225,12 @@ stack:
       tier: observed
       url: /providers/adobe-experience-cloud/
     - agent_band: agent-ready
-      agent_readiness: 39.9
-      apps:
-      - Adobe Acrobat
-      band: strong
-      in_catalog: true
-      kin_score: 62.0
-      mcp:
-        source: https://firebase.google.com/docs/ai-assistance/mcp-server
-        status: verified
-      name: Firebase (Crashlytics / Analytics)
-      slug: google-firebase
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.adobe.reader/latest/
-      status: profiled
-      tags:
-      - Analytics
-      - Authentication
-      - Backend-as-a-Service
-      - Cloud Messaging
-      tier: observed
-      url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+      agent_readiness: 29.3
       apps:
       - Adobe Acrobat
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id001
         status: none
       name: Facebook Analytics
@@ -2254,12 +2254,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.5
+      agent_readiness: 48.3
       apps:
       - Adobe Acrobat
       band: exemplar
       in_catalog: true
-      kin_score: 71.0
+      kin_score: 72.6
       mcp:
         source: https://github.com/UiPath/uipath-mcp-python
         status: verified
@@ -2276,12 +2276,12 @@ stack:
       tier: declared
       url: /providers/uipath/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - Adobe Acrobat
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -2303,7 +2303,7 @@ stack:
       - Adobe Acrobat
       band: thin
       in_catalog: true
-      kin_score: 28.9
+      kin_score: 30.5
       mcp:
         status: none
       name: ProcessMaker
@@ -2324,7 +2324,7 @@ stack:
       - Adobe Acrobat
       band: emerging
       in_catalog: true
-      kin_score: 19.9
+      kin_score: 20.0
       mcp:
         status: none
       name: Nintex Workflow Cloud
@@ -2348,12 +2348,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Adobe Acrobat
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2370,12 +2370,12 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 37.9
       apps:
       - Adobe Acrobat
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 68.1
       mcp:
         source: https://github.com/microsoft/Dataverse-MCP
         status: verified
@@ -2400,34 +2400,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 43.4
       apps:
       - Paperless-ngx
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Outlook
-      slug: microsoft-outlook
-      sources:
-      - https://github.com/paperless-ngx/paperless-ngx/blob/dev/docs/configuration.md
-      status: profiled
-      tags:
-      - Calendar
-      - Contacts
-      - Email
-      - Enterprise
-      tier: declared
-      url: /providers/microsoft-outlook/
-    - agent_band: agent-ready
-      agent_readiness: 43.2
-      apps:
-      - Paperless-ngx
-      band: exemplar
-      in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -2443,6 +2421,28 @@ stack:
       - Google
       tier: declared
       url: /providers/google-gmail/
+    - agent_band: agent-ready
+      agent_readiness: 44.4
+      apps:
+      - Paperless-ngx
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.2
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Outlook
+      slug: microsoft-outlook
+      sources:
+      - https://github.com/paperless-ngx/paperless-ngx/blob/dev/docs/configuration.md
+      status: profiled
+      tags:
+      - Calendar
+      - Contacts
+      - Email
+      - Enterprise
+      tier: declared
+      url: /providers/microsoft-outlook/
   - capability:
       attribution: Turbo EA
       id: BC-1340.20
@@ -2452,7 +2452,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Papra
       - Stirling-PDF
@@ -2484,12 +2484,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Adobe Acrobat
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2514,12 +2514,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 36.8
       apps:
       - Adobe Acrobat
       band: strong
       in_catalog: true
-      kin_score: 54.7
+      kin_score: 62.0
       mcp:
         status: none
       name: Workday
@@ -2543,12 +2543,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.3
+      agent_readiness: 42.4
       apps:
       - Adobe Acrobat
       band: strong
       in_catalog: true
-      kin_score: 61.9
+      kin_score: 62.8
       mcp:
         status: none
       name: ServiceNow
@@ -2572,12 +2572,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Adobe Acrobat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -2600,13 +2600,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 48.2
+    - agent_band: agent-native
+      agent_readiness: 61.8
       apps:
       - Stirling-PDF
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 49.4
+      kin_score: 77.3
       mcp:
         source: https://github.com/supabase/mcp
         status: verified
@@ -2636,7 +2636,7 @@ stack:
       - Adobe Acrobat
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -2657,12 +2657,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Mayan EDMS
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2687,12 +2687,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.0
+      agent_readiness: 42.3
       apps:
       - Adobe Acrobat
       band: developing
       in_catalog: true
-      kin_score: 45.7
+      kin_score: 49.0
       mcp:
         status: none
       name: SAP Ariba
@@ -2715,13 +2715,13 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Adobe Acrobat
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook Login / Share
       slug: facebook
@@ -2740,12 +2740,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Papra
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2770,12 +2770,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Adobe Acrobat
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -2799,13 +2799,13 @@ stack:
       url: /capabilities/email/
       via_parent: Email
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 49.8
+    - agent_band: agent-native
+      agent_readiness: 69.7
       apps:
       - Papra
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 69.7
       mcp:
         source: https://resend.com/docs/mcp-server
         status: verified
@@ -2833,7 +2833,7 @@ summary:
     unchecked: 1
     verified: 32
   mcp_verified: 32
-  mean_kin_score: 53.5
+  mean_kin_score: 59.2
   observed: 23
   queued: 1
   reference_apps: 7

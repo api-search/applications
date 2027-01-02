@@ -3673,8 +3673,8 @@ stack:
       url: /capabilities/social-networks-community/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Buffer
       - Hootsuite
@@ -3685,7 +3685,7 @@ stack:
       - Sprout Social
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -3703,7 +3703,7 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Buffer
       - Hootsuite
@@ -3713,7 +3713,7 @@ stack:
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -3732,7 +3732,7 @@ stack:
       tier: observed
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Buffer
       - Hootsuite
@@ -3741,7 +3741,7 @@ stack:
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -3759,7 +3759,7 @@ stack:
       tier: observed
       url: /providers/linkedin/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 38.1
       apps:
       - Buffer
       - Hootsuite
@@ -3768,7 +3768,7 @@ stack:
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 67.8
+      kin_score: 69.0
       mcp:
         status: none
       name: Instagram
@@ -3786,16 +3786,16 @@ stack:
       tier: observed
       url: /providers/instagram/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 42.3
       apps:
       - Buffer
       - Hootsuite
       - Postiz
       - Socioboard
       - Sprout Social
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.7
+      kin_score: 59.5
       mcp:
         source: https://developers.pinterest.com/about-pinterest-mcp/
         status: verified
@@ -3813,8 +3813,8 @@ stack:
       - Video
       tier: observed
       url: /providers/pinterest/
-    - agent_band: agent-aware
-      agent_readiness: 19.2
+    - agent_band: agent-ready
+      agent_readiness: 37.0
       apps:
       - Buffer
       - Hootsuite
@@ -3823,7 +3823,7 @@ stack:
       - Sprout Social
       band: developing
       in_catalog: true
-      kin_score: 40.5
+      kin_score: 45.5
       mcp:
         status: none
       name: TikTok
@@ -3840,8 +3840,8 @@ stack:
       - TikTok
       tier: observed
       url: /providers/tiktok/
-    - agent_band: agent-aware
-      agent_readiness: 25.7
+    - agent_band: agent-ready
+      agent_readiness: 38.8
       apps:
       - Buffer
       - Hootsuite
@@ -3849,7 +3849,7 @@ stack:
       - Sprout Social
       band: developing
       in_catalog: true
-      kin_score: 46.3
+      kin_score: 51.8
       mcp:
         status: none
       name: Bluesky
@@ -3867,7 +3867,7 @@ stack:
       tier: observed
       url: /providers/bluesky/
     - agent_band: agent-aware
-      agent_readiness: 28.3
+      agent_readiness: 25.8
       apps:
       - Buffer
       - Hootsuite
@@ -3875,7 +3875,7 @@ stack:
       - Sprout Social
       band: developing
       in_catalog: true
-      kin_score: 43.2
+      kin_score: 49.6
       mcp:
         status: none
       name: Threads
@@ -3900,7 +3900,7 @@ stack:
       - Postiz
       band: emerging
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 26.0
       mcp:
         status: none
       name: Mastodon
@@ -3917,15 +3917,15 @@ stack:
       - Social Network
       tier: observed
       url: /providers/mastodon/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 6.3
       apps:
       - Postiz
       - Socioboard
       - Sprout Social
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 8.3
       mcp:
         status: none
       name: Tumblr
@@ -3941,13 +3941,13 @@ stack:
       tier: observed
       url: /providers/tumblr/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.3
       apps:
       - Postiz
       - Sprout Social
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 65.5
       mcp:
         source: https://github.com/reddit/devvit-mcp
         status: verified
@@ -3965,12 +3965,12 @@ stack:
       tier: observed
       url: /providers/reddit/
     - agent_band: agent-native
-      agent_readiness: 41.3
+      agent_readiness: 47.6
       apps:
       - Postiz
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 36.4
+      kin_score: 54.9
       mcp:
         status: none
       name: Neynar
@@ -3986,33 +3986,12 @@ stack:
       tier: observed
       url: /providers/neynar/
     - agent_band: agent-aware
-      agent_readiness: 20.4
+      agent_readiness: 24.9
       apps:
       - Postiz
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.9
-      mcp:
-        status: none
-      name: Lemmy
-      slug: lemmy
-      sources:
-      - https://github.com/gitroomhq/postiz-app/tree/main/libraries/nestjs-libraries/src/integrations/social
-      status: profiled
-      tags:
-      - Community
-      - Federated
-      - Fediverse
-      - Link Aggregator
-      tier: observed
-      url: /providers/lemmy/
-    - agent_band: agent-aware
-      agent_readiness: 18.0
-      apps:
-      - Postiz
-      band: emerging
-      in_catalog: true
-      kin_score: 23.3
+      kin_score: 49.5
       mcp:
         status: none
       name: Farcaster
@@ -4027,13 +4006,34 @@ stack:
       - Social
       tier: observed
       url: /providers/farcaster/
+    - agent_band: agent-aware
+      agent_readiness: 24.4
+      apps:
+      - Postiz
+      band: thin
+      in_catalog: true
+      kin_score: 38.9
+      mcp:
+        status: none
+      name: Lemmy
+      slug: lemmy
+      sources:
+      - https://github.com/gitroomhq/postiz-app/tree/main/libraries/nestjs-libraries/src/integrations/social
+      status: profiled
+      tags:
+      - Community
+      - Federated
+      - Fediverse
+      - Link Aggregator
+      tier: observed
+      url: /providers/lemmy/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Postiz
       band: emerging
       in_catalog: true
-      kin_score: 22.6
+      kin_score: 23.2
       mcp:
         status: unknown
       name: Moltbook
@@ -4052,9 +4052,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - Postiz
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 19.5
+      kin_score: 9.9
       mcp:
         status: unknown
       name: MeWe
@@ -4075,7 +4075,7 @@ stack:
       - Postiz
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 4.3
       mcp:
         status: none
       name: VK
@@ -4089,12 +4089,12 @@ stack:
       tier: observed
       url: /providers/vk/
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 49.0
       apps:
       - Sprout Social
       band: strong
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 66.0
       mcp:
         status: none
       name: Snapchat
@@ -4118,14 +4118,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.7
+      agent_readiness: 38.5
       apps:
       - Buffer
       - Hootsuite
       - Postiz
       band: strong
       in_catalog: true
-      kin_score: 56.9
+      kin_score: 59.7
       mcp:
         status: none
       name: Google Business Profile
@@ -4143,12 +4143,12 @@ stack:
       tier: observed
       url: /providers/google-business-profile/
     - agent_band: agent-native
-      agent_readiness: 46.7
+      agent_readiness: 47.7
       apps:
       - Sprout Social
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 66.4
       mcp:
         source: https://github.com/Yelp/yelp-mcp
         status: verified
@@ -4164,34 +4164,13 @@ stack:
       - Reviews
       tier: declared
       url: /providers/yelp/
-    - agent_band: agent-aware
-      agent_readiness: 24.6
-      apps:
-      - Hootsuite
-      band: strong
-      in_catalog: true
-      kin_score: 55.1
-      mcp:
-        status: none
-      name: ReviewTrackers
-      slug: reviewtrackers
-      sources:
-      - https://www.hootsuite.com/platform/integrations
-      status: profiled
-      tags:
-      - Customer Feedback
-      - Reputation Management
-      - Review Monitoring
-      - Sentiment Analytics
-      tier: declared
-      url: /providers/reviewtrackers/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Sprout Social
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: &id001
         status: none
       name: Apple
@@ -4207,12 +4186,12 @@ stack:
       tier: declared
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - Sprout Social
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp:
         status: none
       name: Google Play (reviews)
@@ -4228,12 +4207,33 @@ stack:
       tier: declared
       url: /providers/google-play/
     - agent_band: agent-aware
+      agent_readiness: 24.6
+      apps:
+      - Hootsuite
+      band: developing
+      in_catalog: true
+      kin_score: 53.1
+      mcp:
+        status: none
+      name: ReviewTrackers
+      slug: reviewtrackers
+      sources:
+      - https://www.hootsuite.com/platform/integrations
+      status: profiled
+      tags:
+      - Customer Feedback
+      - Reputation Management
+      - Review Monitoring
+      - Sentiment Analytics
+      tier: declared
+      url: /providers/reviewtrackers/
+    - agent_band: agent-aware
       agent_readiness: 21.3
       apps:
       - Sprout Social
       band: developing
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 49.2
       mcp:
         status: none
       name: Trustpilot
@@ -4248,13 +4248,13 @@ stack:
       - Trust
       tier: declared
       url: /providers/trustpilot/
-    - agent_band: agent-aware
-      agent_readiness: 23.9
+    - agent_band: agent-ready
+      agent_readiness: 29.8
       apps:
       - Sprout Social
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.7
+      kin_score: 41.5
       mcp:
         status: none
       name: Tripadvisor
@@ -4275,7 +4275,7 @@ stack:
       - Sprout Social
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 12.0
       mcp:
         status: none
       name: Glassdoor
@@ -4299,7 +4299,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 70.0
+      agent_readiness: 72.2
       apps:
       - Buffer
       - Hootsuite
@@ -4307,7 +4307,7 @@ stack:
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 87.3
+      kin_score: 84.6
       mcp:
         source: https://www.canva.dev/docs/mcp/
         status: verified
@@ -4350,7 +4350,7 @@ stack:
       - Postiz
       band: emerging
       in_catalog: true
-      kin_score: 26.0
+      kin_score: 25.8
       mcp:
         source: https://polotno.com/docs/build-with-ai
         status: documented
@@ -4367,12 +4367,12 @@ stack:
       tier: observed
       url: /providers/polotno/
     - agent_band: agent-ready
-      agent_readiness: 59.2
+      agent_readiness: 61.3
       apps:
       - Hootsuite
       band: exemplar
       in_catalog: true
-      kin_score: 75.1
+      kin_score: 76.7
       mcp:
         source: https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server
         status: verified
@@ -4394,7 +4394,7 @@ stack:
       - Hootsuite
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 67.1
       mcp:
         source: https://developers.miro.com/docs/miro-mcp
         status: verified
@@ -4419,14 +4419,14 @@ stack:
       via_parent: Digital Marketing Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.2
+      agent_readiness: 60.4
       apps:
       - Buffer
       - Socioboard
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 73.0
+      kin_score: 73.1
       mcp:
         source: https://dev.bitly.com/bitly-mcp/
         status: verified
@@ -4445,12 +4445,12 @@ stack:
       tier: observed
       url: /providers/bitly/
     - agent_band: agent-aware
-      agent_readiness: 27.4
+      agent_readiness: 26.9
       apps:
       - Postiz
       band: strong
       in_catalog: true
-      kin_score: 62.1
+      kin_score: 64.3
       mcp:
         source: https://docs.short.io/articles/integrations-and-extensions/direct-integrations/how-to-integrate-and-use-short.io-with-your-mcp-enabled-service.md
         status: verified
@@ -4466,13 +4466,13 @@ stack:
       - URL Shortening
       tier: observed
       url: /providers/short-io/
-    - agent_band: agent-aware
-      agent_readiness: 28.4
+    - agent_band: agent-ready
+      agent_readiness: 30.7
       apps:
       - Postiz
       band: strong
       in_catalog: true
-      kin_score: 59.3
+      kin_score: 62.5
       mcp:
         source: https://dub.co/docs/mcp-server.md
         status: verified
@@ -4494,7 +4494,7 @@ stack:
       - Postiz
       band: emerging
       in_catalog: true
-      kin_score: 20.7
+      kin_score: 20.5
       mcp:
         status: unknown
       name: LinkDrip
@@ -4515,7 +4515,7 @@ stack:
       - Socioboard
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 4.6
       mcp:
         status: none
       name: TinyURL
@@ -4534,7 +4534,7 @@ stack:
       - Postiz
       band: minimal
       in_catalog: true
-      kin_score: 3.3
+      kin_score: 2.6
       mcp:
         status: none
       name: Kutt
@@ -4573,7 +4573,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Buffer
       - Hootsuite
@@ -4582,7 +4582,7 @@ stack:
       - Sprout Social
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -4600,12 +4600,12 @@ stack:
       tier: observed
       url: /providers/youtube/
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 40.8
       apps:
       - Postiz
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 55.7
       mcp:
         status: none
       name: Twitch
@@ -4624,9 +4624,9 @@ stack:
       agent_readiness: 8.3
       apps:
       - Postiz
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 26.8
+      kin_score: 25.6
       mcp:
         status: unknown
       name: Kick (kick.com)
@@ -4642,12 +4642,12 @@ stack:
       tier: observed
       url: /providers/kick-com/
     - agent_band: human-only
-      agent_readiness: 3.8
+      agent_readiness: 1.0
       apps:
       - Socioboard
       band: minimal
       in_catalog: true
-      kin_score: 8.2
+      kin_score: 7.9
       mcp:
         status: none
       name: Dailymotion
@@ -4669,13 +4669,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.6
+      agent_readiness: 56.1
       apps:
       - Buffer
       - Mixpost
       band: developing
       in_catalog: true
-      kin_score: 39.4
+      kin_score: 45.2
       mcp:
         status: none
       name: Unsplash
@@ -4691,13 +4691,13 @@ stack:
       - Stock Photos
       tier: observed
       url: /providers/unsplash/
-    - agent_band: agent-aware
-      agent_readiness: 26.8
+    - agent_band: agent-ready
+      agent_readiness: 32.2
       apps:
       - Socioboard
       band: strong
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 63.8
       mcp:
         status: none
       name: GIPHY
@@ -4713,12 +4713,33 @@ stack:
       tier: observed
       url: /providers/giphy/
     - agent_band: agent-aware
+      agent_readiness: 26.6
+      apps:
+      - Socioboard
+      band: developing
+      in_catalog: true
+      kin_score: 52.2
+      mcp:
+        status: none
+      name: Imgur
+      slug: imgur
+      sources:
+      - https://github.com/socioboard/Socioboard-5.0/tree/master/socioboard-api/Common/Cluster/trends.cluster.js
+      status: profiled
+      tags:
+      - Albums
+      - Image
+      - Image Hosting
+      - Photography
+      tier: observed
+      url: /providers/imgur/
+    - agent_band: agent-aware
       agent_readiness: 27.1
       apps:
       - Mixpost
       band: developing
       in_catalog: true
-      kin_score: 49.2
+      kin_score: 50.3
       mcp:
         status: none
       name: Tenor
@@ -4733,13 +4754,13 @@ stack:
       - Search
       tier: observed
       url: /providers/tenor/
-    - agent_band: agent-aware
-      agent_readiness: 25.1
+    - agent_band: agent-ready
+      agent_readiness: 29.9
       apps:
       - Socioboard
       band: developing
       in_catalog: true
-      kin_score: 49.1
+      kin_score: 47.4
       mcp:
         status: none
       name: Flickr
@@ -4755,33 +4776,12 @@ stack:
       tier: observed
       url: /providers/flickr/
     - agent_band: agent-aware
-      agent_readiness: 20.8
+      agent_readiness: 13.3
       apps:
       - Socioboard
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 47.2
-      mcp:
-        status: none
-      name: Imgur
-      slug: imgur
-      sources:
-      - https://github.com/socioboard/Socioboard-5.0/tree/master/socioboard-api/Common/Cluster/trends.cluster.js
-      status: profiled
-      tags:
-      - Albums
-      - Image
-      - Image Hosting
-      - Photography
-      tier: observed
-      url: /providers/imgur/
-    - agent_band: human-only
-      agent_readiness: 0.6
-      apps:
-      - Socioboard
-      band: emerging
-      in_catalog: true
-      kin_score: 13.7
+      kin_score: 31.1
       mcp:
         status: none
       name: Pixabay
@@ -4805,14 +4805,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 31.6
       apps:
       - Buffer
       - Hootsuite
       - Postiz
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.9
       mcp:
         source: https://github.com/WordPress/mcp-adapter
         status: verified
@@ -4831,12 +4831,12 @@ stack:
       tier: observed
       url: /providers/wordpress/
     - agent_band: agent-ready
-      agent_readiness: 46.9
+      agent_readiness: 47.9
       apps:
       - Buffer
       band: developing
       in_catalog: true
-      kin_score: 41.0
+      kin_score: 41.3
       mcp:
         source: https://www.writestack.io/mcp
         status: verified
@@ -4879,7 +4879,7 @@ stack:
       - Buffer
       band: minimal
       in_catalog: true
-      kin_score: 1.1
+      kin_score: 1.3
       mcp:
         status: unknown
       name: Nelio Content
@@ -4900,13 +4900,13 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 45.5
       apps:
       - Buffer
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -4924,13 +4924,13 @@ stack:
       tier: declared
       url: /providers/google-drive/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Buffer
       - Sprout Social
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -4948,12 +4948,12 @@ stack:
       tier: declared
       url: /providers/dropbox/
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 28.4
       apps:
       - Buffer
       band: developing
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 54.1
       mcp:
         status: none
       name: Microsoft OneDrive
@@ -4983,7 +4983,7 @@ stack:
       - Socioboard
       band: thin
       in_catalog: true
-      kin_score: 36.0
+      kin_score: 37.7
       mcp:
         status: none
       name: Medium
@@ -5000,7 +5000,7 @@ stack:
       tier: observed
       url: /providers/medium/
     - agent_band: agent-ready
-      agent_readiness: 29.8
+      agent_readiness: 29.3
       apps:
       - Postiz
       band: strong
@@ -5021,12 +5021,12 @@ stack:
       tier: observed
       url: /providers/dev-to/
     - agent_band: agent-ready
-      agent_readiness: 53.5
+      agent_readiness: 53.9
       apps:
       - Postiz
       band: strong
       in_catalog: true
-      kin_score: 56.5
+      kin_score: 57.0
       mcp:
         status: none
       name: Hashnode
@@ -5047,7 +5047,7 @@ stack:
       - Buffer
       band: developing
       in_catalog: true
-      kin_score: 43.9
+      kin_score: 42.3
       mcp:
         source: https://mcp.substack.com/api/v1/mcp
         status: verified
@@ -5078,7 +5078,7 @@ stack:
       - Postiz
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 4.3
       mcp:
         status: none
       name: Dribbble
@@ -5093,12 +5093,12 @@ stack:
       tier: observed
       url: /providers/dribbble/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Postiz
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -5114,12 +5114,12 @@ stack:
       tier: observed
       url: /providers/discord/
     - agent_band: agent-ready
-      agent_readiness: 49.9
+      agent_readiness: 55.6
       apps:
       - Postiz
-      band: emerging
+      band: developing
       in_catalog: true
-      kin_score: 25.1
+      kin_score: 45.4
       mcp:
         source: https://github.com/whopio/whop-mcp-server
         status: verified
@@ -5139,9 +5139,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - Postiz
-      band: minimal
+      band: emerging
       in_catalog: true
-      kin_score: 6.2
+      kin_score: 14.4
       mcp:
         status: none
       name: Skool
@@ -5165,14 +5165,14 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Hootsuite
       - Postiz
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -5191,12 +5191,12 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Sprout Social
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -5220,12 +5220,12 @@ stack:
       via_parent: Generative Media
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.9
+      agent_readiness: 57.0
       apps:
       - Postiz
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.6
+      kin_score: 65.8
       mcp:
         source: https://developers.heygen.com/mcp/overview.md
         status: verified
@@ -5241,13 +5241,13 @@ stack:
       - Video
       tier: observed
       url: /providers/heygen/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 18.3
       apps:
       - Postiz
       band: emerging
       in_catalog: true
-      kin_score: 16.2
+      kin_score: 16.3
       mcp:
         status: unknown
       name: ReelFarm
@@ -5280,12 +5280,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 47.7
       apps:
       - Hootsuite
       band: developing
       in_catalog: true
-      kin_score: 39.5
+      kin_score: 41.2
       mcp:
         status: none
       name: Lumen5
@@ -5306,12 +5306,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 61.6
+      agent_readiness: 62.8
       apps:
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.6
       mcp:
         source: https://support.optimizely.com/hc/en-us/articles/45320607594893
         status: documented
@@ -5328,12 +5328,12 @@ stack:
       tier: declared
       url: /providers/optimizely/
     - agent_band: agent-ready
-      agent_readiness: 62.7
+      agent_readiness: 63.8
       apps:
       - Hootsuite
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 71.0
       mcp:
         status: none
       name: Acquia
@@ -5349,12 +5349,12 @@ stack:
       tier: declared
       url: /providers/acquia/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 29.7
       apps:
       - Sprout Social
       band: developing
       in_catalog: true
-      kin_score: 53.0
+      kin_score: 53.9
       mcp:
         source: https://github.com/opalsecurity/opal-mcp
         status: verified
@@ -5379,13 +5379,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.9
+      agent_readiness: 46.6
       apps:
       - Hootsuite
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 77.9
+      kin_score: 75.4
       mcp:
         status: none
       name: Bynder
@@ -5407,7 +5407,7 @@ stack:
       - Sprout Social
       band: thin
       in_catalog: true
-      kin_score: 28.0
+      kin_score: 29.3
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -5432,12 +5432,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -5454,12 +5454,12 @@ stack:
       tier: declared
       url: /providers/shopify/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 37.7
       apps:
       - Sprout Social
       band: strong
       in_catalog: true
-      kin_score: 54.6
+      kin_score: 55.9
       mcp:
         source: https://developer.woocommerce.com/docs/features/mcp/
         status: verified
@@ -5479,9 +5479,9 @@ stack:
       agent_readiness: 18.3
       apps:
       - Hootsuite
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 29.1
+      kin_score: 24.9
       mcp:
         status: none
       name: Upfluence
@@ -5505,12 +5505,12 @@ stack:
       via_parent: Digital Marketing Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 27.8
+      agent_readiness: 27.2
       apps:
       - Hootsuite
       band: developing
       in_catalog: true
-      kin_score: 52.6
+      kin_score: 51.8
       mcp:
         status: none
       name: Talkwalker
@@ -5531,7 +5531,7 @@ stack:
       - Hootsuite
       band: minimal
       in_catalog: true
-      kin_score: 7.9
+      kin_score: 8.3
       mcp:
         source: https://mcp.fedica.com/.well-known/oauth-protected-resource/mcp
         status: verified
@@ -5553,7 +5553,7 @@ stack:
       - Hootsuite
       band: minimal
       in_catalog: true
-      kin_score: 1.3
+      kin_score: 1.5
       mcp:
         status: unknown
       name: Panoramiq Insights
@@ -5574,12 +5574,12 @@ stack:
       via_parent: Video Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 28.9
       apps:
       - Hootsuite
       band: exemplar
       in_catalog: true
-      kin_score: 67.5
+      kin_score: 67.6
       mcp:
         status: none
       name: Vidyard
@@ -5600,7 +5600,7 @@ stack:
       - Hootsuite
       band: thin
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 38.1
       mcp:
         source: https://developer.vimeo.com/api/mcp-server
         status: documented
@@ -5617,12 +5617,12 @@ stack:
       tier: declared
       url: /providers/vimeo/
     - agent_band: agent-ready
-      agent_readiness: 29.5
+      agent_readiness: 33.8
       apps:
       - Hootsuite
       band: thin
       in_catalog: true
-      kin_score: 33.3
+      kin_score: 35.1
       mcp:
         status: none
       name: Brightcove
@@ -5646,13 +5646,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Hootsuite
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -5669,12 +5669,12 @@ stack:
       tier: declared
       url: /providers/whatsapp/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Postiz
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -5701,9 +5701,9 @@ stack:
       agent_readiness: 64.0
       apps:
       - Buffer
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 66.4
       mcp:
         status: none
       name: Feedly
@@ -5719,12 +5719,12 @@ stack:
       tier: declared
       url: /providers/feedly/
     - agent_band: human-only
-      agent_readiness: 3.8
+      agent_readiness: 1.0
       apps:
       - Buffer
       band: emerging
       in_catalog: true
-      kin_score: 18.9
+      kin_score: 19.1
       mcp:
         status: unknown
       name: Quuu
@@ -5747,13 +5747,13 @@ stack:
       url: /capabilities/photo-image-libraries/
       via_parent: Photo & Image Libraries
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 14.0
+    - agent_band: agent-ready
+      agent_readiness: 31.6
       apps:
       - Postiz
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.6
+      kin_score: 27.7
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=transloadit
         status: verified
@@ -5770,12 +5770,12 @@ stack:
       tier: observed
       url: /providers/transloadit/
     - agent_band: agent-ready
-      agent_readiness: 53.5
+      agent_readiness: 51.8
       apps:
       - Hootsuite
       band: exemplar
       in_catalog: true
-      kin_score: 82.0
+      kin_score: 85.6
       mcp:
         source: https://cloudinary.com/documentation/cloudinary_llm_mcp
         status: verified
@@ -5800,12 +5800,12 @@ stack:
       via_parent: News & Publishing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.6
+      agent_readiness: 60.1
       apps:
       - Postiz
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 72.8
       mcp:
         source: https://github.com/beehiiv/agents
         status: verified
@@ -5822,12 +5822,12 @@ stack:
       tier: observed
       url: /providers/beehiiv/
     - agent_band: agent-ready
-      agent_readiness: 29.8
+      agent_readiness: 29.1
       apps:
       - Postiz
       band: developing
       in_catalog: true
-      kin_score: 45.8
+      kin_score: 49.6
       mcp:
         status: none
       name: listmonk
@@ -5851,12 +5851,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 8.4
+      agent_readiness: 9.3
       apps:
       - Hootsuite
       band: developing
       in_catalog: true
-      kin_score: 41.3
+      kin_score: 41.7
       mcp:
         status: none
       name: Proofpoint
@@ -5880,12 +5880,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.5
+      agent_readiness: 44.4
       apps:
       - Hootsuite
       band: developing
       in_catalog: true
-      kin_score: 47.3
+      kin_score: 46.8
       mcp:
         source: https://www.trueloyal.com/mcp
         status: documented
@@ -5910,12 +5910,12 @@ stack:
       via_parent: News & Publishing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.4
+      agent_readiness: 34.6
       apps:
       - Socioboard
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.7
+      kin_score: 45.5
       mcp:
         status: none
       name: NewsAPI
@@ -5939,12 +5939,12 @@ stack:
       via_parent: Photo & Image Libraries
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 36.1
       apps:
       - Buffer
       band: strong
       in_catalog: true
-      kin_score: 55.2
+      kin_score: 58.6
       mcp:
         status: none
       name: Google Photos
@@ -5970,14 +5970,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Hootsuite
       - Planoly
       - Sprout Social
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -5996,13 +5996,13 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Planoly
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -6020,13 +6020,13 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 47.7
+      agent_readiness: 46.9
       apps:
       - Hootsuite
       - Sprout Social
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -6043,13 +6043,13 @@ stack:
       - Product Analytics
       tier: observed
       url: /providers/mixpanel/
-    - agent_band: agent-aware
-      agent_readiness: 22.6
+    - agent_band: agent-ready
+      agent_readiness: 36.6
       apps:
       - Postiz
       band: strong
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 66.2
       mcp:
         status: none
       name: Plausible
@@ -6065,12 +6065,12 @@ stack:
       tier: observed
       url: /providers/plausible/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 34.3
       apps:
       - Hootsuite
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 58.1
       mcp:
         source: https://support.pendo.io/hc/en-us/articles/41102236924955
         status: verified
@@ -6092,7 +6092,7 @@ stack:
       - Buffer
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -6113,7 +6113,7 @@ stack:
       - Hootsuite
       band: thin
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 31.1
       mcp:
         status: none
       name: Wootric
@@ -6137,13 +6137,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Postiz
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -6161,13 +6161,13 @@ stack:
       tier: observed
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Hootsuite
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -6185,12 +6185,12 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 37.9
       apps:
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 68.1
       mcp:
         source: https://github.com/microsoft/Dataverse-MCP
         status: verified
@@ -6207,12 +6207,12 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365/
     - agent_band: agent-ready
-      agent_readiness: 30.9
+      agent_readiness: 41.6
       apps:
       - Sprout Social
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.2
+      kin_score: 67.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -6237,12 +6237,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Buffer
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -6259,12 +6259,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 35.7
+      agent_readiness: 38.6
       apps:
       - Buffer
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 69.3
       mcp:
         source: https://docs.n8n.io/advanced-ai/accessing-n8n-mcp-server/
         status: verified
@@ -6281,12 +6281,12 @@ stack:
       tier: declared
       url: /providers/n8n/
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 33.6
       apps:
       - Buffer
       band: strong
       in_catalog: true
-      kin_score: 62.1
+      kin_score: 62.7
       mcp:
         status: none
       name: Microsoft Power Automate
@@ -6302,12 +6302,34 @@ stack:
       tier: declared
       url: /providers/microsoft-power-automate/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.0
       apps:
       - Buffer
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 51.7
+      mcp:
+        source: https://github.com/IFTTT/ifttt-plugins
+        status: verified
+      name: IFTTT
+      slug: ifttt
+      sources:
+      - https://buffer.com/integrations
+      status: profiled
+      tags:
+      - Automation
+      - No-Code
+      - Webhook
+      - iPaaS
+      tier: declared
+      url: /providers/ifttt/
+    - agent_band: agent-ready
+      agent_readiness: 44.5
+      apps:
+      - Buffer
+      band: developing
+      in_catalog: true
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -6327,9 +6349,9 @@ stack:
       agent_readiness: 13.3
       apps:
       - Buffer
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.2
+      kin_score: 26.5
       mcp:
         status: none
       name: Raycast
@@ -6344,28 +6366,6 @@ stack:
       - SDK
       tier: declared
       url: /providers/raycast/
-    - agent_band: agent-ready
-      agent_readiness: 42.4
-      apps:
-      - Buffer
-      band: emerging
-      in_catalog: true
-      kin_score: 24.1
-      mcp:
-        source: https://github.com/IFTTT/ifttt-plugins
-        status: verified
-      name: IFTTT
-      slug: ifttt
-      sources:
-      - https://buffer.com/integrations
-      status: profiled
-      tags:
-      - Automation
-      - No-Code
-      - Webhook
-      - iPaaS
-      tier: declared
-      url: /providers/ifttt/
   - capability:
       attribution: API Evangelist extension
       id: AE-110.10.10
@@ -6375,13 +6375,13 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Buffer
       - Postiz
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -6399,12 +6399,12 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 32.4
+      agent_readiness: 47.0
       apps:
       - Postiz
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 54.3
+      kin_score: 66.9
       mcp:
         source: https://github.com/runpod/runpod-mcp
         status: verified
@@ -6421,12 +6421,12 @@ stack:
       tier: observed
       url: /providers/runpod/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - Buffer
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -6443,12 +6443,12 @@ stack:
       tier: declared
       url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 66.6
+      agent_readiness: 62.4
       apps:
       - Buffer
       band: strong
       in_catalog: true
-      kin_score: 65.7
+      kin_score: 64.4
       mcp:
         source: https://github.com/perplexityai/modelcontextprotocol
         status: verified
@@ -6473,13 +6473,13 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Postiz
       - Socioboard
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -6497,12 +6497,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Socioboard
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -6518,12 +6518,12 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Postiz
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: *id001
       name: Apple
       slug: apple
@@ -6542,13 +6542,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Buffer
       - Postiz
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -6566,12 +6566,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Planoly
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -6596,12 +6596,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 54.1
       apps:
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 77.6
+      kin_score: 76.8
       mcp:
         status: none
       name: Salesforce Agentforce Marketing / Marketing Intelligence
@@ -6617,12 +6617,12 @@ stack:
       tier: declared
       url: /providers/salesforce-marketing-cloud/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 29.9
       apps:
       - Sprout Social
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 57.8
       mcp:
         status: none
       name: Marketo
@@ -6646,12 +6646,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 44.1
       apps:
       - Hootsuite
       band: developing
       in_catalog: true
-      kin_score: 50.0
+      kin_score: 53.2
       mcp:
         source: https://github.com/wrike/datahub-mcp
         status: verified
@@ -6668,12 +6668,12 @@ stack:
       tier: declared
       url: /providers/wrike/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 54.1
       apps:
       - Hootsuite
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -6697,14 +6697,14 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Buffer
       - Hootsuite
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -6729,12 +6729,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 40.3
       apps:
       - Socioboard
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
+      kin_score: 84.3
       mcp:
         status: none
       name: SendGrid
@@ -6749,13 +6749,13 @@ stack:
       - SMTP
       tier: observed
       url: /providers/sendgrid/
-    - agent_band: agent-ready
-      agent_readiness: 49.8
+    - agent_band: agent-native
+      agent_readiness: 69.7
       apps:
       - Postiz
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 69.7
       mcp:
         source: https://resend.com/docs/mcp-server
         status: verified
@@ -6780,12 +6780,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.0
+      agent_readiness: 54.4
       apps:
       - Sprout Social
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.9
+      kin_score: 56.0
       mcp:
         source: https://github.com/tableau/tableau-mcp
         status: verified
@@ -6810,12 +6810,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Postiz
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -6839,12 +6839,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Sprout Social
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -6867,13 +6867,13 @@ stack:
       url: /capabilities/feature-flag-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.9
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - Buffer
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 44.4
       mcp:
         status: none
       name: Split
@@ -6900,9 +6900,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - Planoly
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 14.1
+      kin_score: 4.5
       mcp:
         status: none
       name: Pangle
@@ -6925,13 +6925,13 @@ stack:
       url: /capabilities/in-app-purchases-app-store-billing/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.8
+    - agent_band: agent-ready
+      agent_readiness: 45.0
       apps:
       - Postiz
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 27.4
+      kin_score: 57.8
       mcp:
         source: https://www.revenuecat.com/docs/tools/mcp
         status: verified
@@ -6956,12 +6956,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Planoly
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -6986,7 +6986,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Postiz
       band: exemplar
@@ -7016,12 +7016,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 27.5
+      agent_readiness: 27.4
       apps:
       - Planoly
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 39.2
+      kin_score: 40.5
       mcp:
         source: https://github.com/flagship-io/mcp-server
         status: verified
@@ -7051,7 +7051,7 @@ stack:
       - Hootsuite
       band: thin
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 30.2
       mcp:
         source: https://github.com/urbanairship/agent-tools
         status: verified
@@ -7076,12 +7076,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Socioboard
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -7106,12 +7106,12 @@ stack:
       via_parent: Speech & Voice
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.9
+      agent_readiness: 59.1
       apps:
       - Postiz
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 66.9
       mcp:
         source: https://github.com/deepgram/mcp
         status: verified
@@ -7136,12 +7136,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 31.1
       apps:
       - Postiz
       band: thin
       in_catalog: true
-      kin_score: 35.8
+      kin_score: 37.7
       mcp:
         source: https://raw.githubusercontent.com/cloudflare/mcp/main/README.md
         status: verified
@@ -7171,7 +7171,7 @@ stack:
       - Socioboard
       band: emerging
       in_catalog: true
-      kin_score: 25.1
+      kin_score: 25.3
       mcp:
         status: unknown
       name: aMember
@@ -7195,12 +7195,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Planoly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -7224,12 +7224,12 @@ stack:
       via_parent: Web Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.6
+      agent_readiness: 50.3
       apps:
       - Postiz
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.1
+      kin_score: 57.9
       mcp:
         source: https://github.com/tavily-ai/tavily-mcp
         status: verified
@@ -7261,7 +7261,7 @@ stack:
       - Buffer
       band: strong
       in_catalog: true
-      kin_score: 60.0
+      kin_score: 58.7
       mcp:
         status: none
       name: Cursor
@@ -7288,7 +7288,7 @@ summary:
     unchecked: 3
     verified: 58
   mcp_verified: 58
-  mean_kin_score: 49.3
+  mean_kin_score: 52.4
   observed: 85
   queued: 3
   reference_apps: 7

@@ -85,11 +85,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -117,10 +117,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 84.3
     mcp: &id003
       status: none
     slug: amazon-ses
@@ -147,10 +147,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id005
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -178,10 +178,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id007
       source: https://github.com/microsoft/mcp
       status: verified
@@ -209,10 +209,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.7
-    band: developing
+    agent_readiness: 53.9
+    band: exemplar
     in_catalog: true
-    kin_score: 46.3
+    kin_score: 67.9
     mcp: &id009
       source: https://www.braintrust.dev/docs/integrations/developer-tools/mcp
       status: verified
@@ -240,10 +240,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.5
+    agent_readiness: 51.8
     band: exemplar
     in_catalog: true
-    kin_score: 82.0
+    kin_score: 85.6
     mcp: &id011
       source: https://cloudinary.com/documentation/cloudinary_llm_mcp
       status: verified
@@ -271,10 +271,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id013
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -302,10 +302,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id015
       status: none
     slug: google-gemini
@@ -332,10 +332,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.9
-    band: thin
+    agent_readiness: 40.0
+    band: strong
     in_catalog: true
-    kin_score: 36.5
+    kin_score: 65.9
     mcp: &id017
       source: https://github.com/langfuse/mcp-server-langfuse
       status: verified
@@ -363,10 +363,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.9
+    agent_readiness: 56.8
     band: exemplar
     in_catalog: true
-    kin_score: 72.2
+    kin_score: 73.4
     mcp: &id019
       source: https://github.com/netlify/netlify-mcp
       status: verified
@@ -394,10 +394,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id021
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -424,11 +424,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 48.2
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 61.8
+    band: exemplar
     in_catalog: true
-    kin_score: 49.4
+    kin_score: 77.3
     mcp: &id023
       source: https://github.com/supabase/mcp
       status: verified
@@ -453,11 +453,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/website-builder-cms/directus/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -465,10 +465,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 84.3
   mcp: *id003
   name: Amazon SES
   slug: amazon-ses
@@ -476,10 +476,10 @@ providers:
   tags: *id004
   url: /providers/amazon-ses/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id005
   name: Anthropic
   slug: anthropic
@@ -487,10 +487,10 @@ providers:
   tags: *id006
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id007
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -498,10 +498,10 @@ providers:
   tags: *id008
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-ready
-  agent_readiness: 51.7
-  band: developing
+  agent_readiness: 53.9
+  band: exemplar
   in_catalog: true
-  kin_score: 46.3
+  kin_score: 67.9
   mcp: *id009
   name: Braintrust
   slug: braintrust
@@ -509,10 +509,10 @@ providers:
   tags: *id010
   url: /providers/braintrust/
 - agent_band: agent-ready
-  agent_readiness: 53.5
+  agent_readiness: 51.8
   band: exemplar
   in_catalog: true
-  kin_score: 82.0
+  kin_score: 85.6
   mcp: *id011
   name: Cloudinary
   slug: cloudinary
@@ -520,10 +520,10 @@ providers:
   tags: *id012
   url: /providers/cloudinary/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id013
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -531,10 +531,10 @@ providers:
   tags: *id014
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id015
   name: Google Gemini
   slug: google-gemini
@@ -542,10 +542,10 @@ providers:
   tags: *id016
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 35.9
-  band: thin
+  agent_readiness: 40.0
+  band: strong
   in_catalog: true
-  kin_score: 36.5
+  kin_score: 65.9
   mcp: *id017
   name: Langfuse
   slug: langfuse
@@ -553,10 +553,10 @@ providers:
   tags: *id018
   url: /providers/langfuse/
 - agent_band: agent-ready
-  agent_readiness: 58.9
+  agent_readiness: 56.8
   band: exemplar
   in_catalog: true
-  kin_score: 72.2
+  kin_score: 73.4
   mcp: *id019
   name: Netlify
   slug: netlify
@@ -564,21 +564,21 @@ providers:
   tags: *id020
   url: /providers/netlify/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id021
   name: OpenAI
   slug: openai
   status: profiled
   tags: *id022
   url: /providers/openai/
-- agent_band: agent-ready
-  agent_readiness: 48.2
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 61.8
+  band: exemplar
   in_catalog: true
-  kin_score: 49.4
+  kin_score: 77.3
   mcp: *id023
   name: Supabase Storage
   slug: supabase

@@ -1279,12 +1279,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 0.7
+      agent_readiness: 3.8
       apps:
       - Remotion
       band: emerging
       in_catalog: true
-      kin_score: 23.6
+      kin_score: 25.2
       mcp:
         status: none
       name: Rive
@@ -1300,12 +1300,12 @@ stack:
       tier: observed
       url: /providers/rive/
     - agent_band: agent-ready
-      agent_readiness: 62.9
+      agent_readiness: 72.5
       apps:
       - Descript
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 84.5
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -1322,7 +1322,7 @@ stack:
       tier: declared
       url: /providers/adobe/
     - agent_band: agent-ready
-      agent_readiness: 36.8
+      agent_readiness: 36.3
       apps:
       - Descript
       band: strong
@@ -1343,12 +1343,12 @@ stack:
       tier: declared
       url: /providers/adobe-premiere/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Descript
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Final Cut Pro / Apple Logic
@@ -1385,7 +1385,7 @@ stack:
       tier: declared
       url: /providers/ecamm/
     - agent_band: agent-aware
-      agent_readiness: 14.8
+      agent_readiness: 10.6
       apps:
       - Descript
       band: thin
@@ -1411,7 +1411,7 @@ stack:
       - Descript
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.0
       mcp:
         status: none
       name: DaVinci Resolve
@@ -1432,7 +1432,7 @@ stack:
       - Descript
       band: minimal
       in_catalog: true
-      kin_score: 9.6
+      kin_score: 9.8
       mcp:
         status: unknown
       name: REAPER
@@ -1453,7 +1453,7 @@ stack:
       - Descript
       band: minimal
       in_catalog: true
-      kin_score: 2.2
+      kin_score: 2.4
       mcp:
         status: unknown
       name: Headliner
@@ -1477,12 +1477,12 @@ stack:
       via_parent: Audio & Music
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.8
+      agent_readiness: 36.3
       apps:
       - Descript
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 53.4
       mcp:
         status: unknown
       name: Blubrry
@@ -1498,12 +1498,54 @@ stack:
       tier: declared
       url: /providers/blubrry-api-restful-api-for-podcast-publishing-statistics/
     - agent_band: agent-ready
-      agent_readiness: 37.4
+      agent_readiness: 53.7
       apps:
       - Descript
       band: developing
       in_catalog: true
-      kin_score: 48.7
+      kin_score: 50.4
+      mcp:
+        status: none
+      name: Podbean
+      slug: podbean
+      sources:
+      - https://www.descript.com/integrations
+      status: profiled
+      tags:
+      - Audio
+      - Media
+      - Podcast Hosting
+      - Podcasts
+      tier: declared
+      url: /providers/podbean/
+    - agent_band: agent-ready
+      agent_readiness: 39.3
+      apps:
+      - Descript
+      band: developing
+      in_catalog: true
+      kin_score: 47.0
+      mcp:
+        status: unknown
+      name: Buzzsprout
+      slug: buzzsprout
+      sources:
+      - https://www.descript.com/integrations
+      status: profiled
+      tags:
+      - Audio
+      - Media
+      - Podcast Hosting
+      - Podcasts
+      tier: declared
+      url: /providers/buzzsprout/
+    - agent_band: agent-ready
+      agent_readiness: 35.3
+      apps:
+      - Descript
+      band: developing
+      in_catalog: true
+      kin_score: 46.0
       mcp:
         status: unknown
       name: Podcast.co
@@ -1519,12 +1561,12 @@ stack:
       tier: declared
       url: /providers/podcast-co/
     - agent_band: agent-aware
-      agent_readiness: 11.3
+      agent_readiness: 13.9
       apps:
       - Descript
       band: developing
       in_catalog: true
-      kin_score: 45.1
+      kin_score: 43.3
       mcp:
         status: none
       name: Hello Audio
@@ -1540,12 +1582,12 @@ stack:
       tier: declared
       url: /providers/hello-audio/
     - agent_band: agent-ready
-      agent_readiness: 50.0
+      agent_readiness: 47.7
       apps:
       - Descript
       band: developing
       in_catalog: true
-      kin_score: 39.8
+      kin_score: 42.5
       mcp:
         source: https://mcp.transistor.fm/
         status: verified
@@ -1561,13 +1603,13 @@ stack:
       - Podcasts
       tier: declared
       url: /providers/transistor/
-    - agent_band: human-only
-      agent_readiness: 4.5
+    - agent_band: agent-aware
+      agent_readiness: 7.7
       apps:
       - Descript
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 35.1
       mcp:
         status: unknown
       name: Castos
@@ -1582,34 +1624,13 @@ stack:
       - Podcasts
       tier: declared
       url: /providers/castos/
-    - agent_band: agent-ready
-      agent_readiness: 48.5
-      apps:
-      - Descript
-      band: thin
-      in_catalog: true
-      kin_score: 31.4
-      mcp:
-        status: none
-      name: Podbean
-      slug: podbean
-      sources:
-      - https://www.descript.com/integrations
-      status: profiled
-      tags:
-      - Audio
-      - Media
-      - Podcast Hosting
-      - Podcasts
-      tier: declared
-      url: /providers/podbean/
     - agent_band: agent-aware
       agent_readiness: 27.2
       apps:
       - Descript
       band: thin
       in_catalog: true
-      kin_score: 29.6
+      kin_score: 31.5
       mcp:
         status: none
       name: Captivate
@@ -1624,27 +1645,6 @@ stack:
       - Podcasts
       tier: declared
       url: /providers/captivate-fm/
-    - agent_band: agent-aware
-      agent_readiness: 23.9
-      apps:
-      - Descript
-      band: thin
-      in_catalog: true
-      kin_score: 27.6
-      mcp:
-        status: unknown
-      name: Buzzsprout
-      slug: buzzsprout
-      sources:
-      - https://www.descript.com/integrations
-      status: profiled
-      tags:
-      - Audio
-      - Media
-      - Podcast Hosting
-      - Podcasts
-      tier: declared
-      url: /providers/buzzsprout/
   - capability:
       attribution: API Evangelist extension
       id: AE-170.10.10
@@ -1654,12 +1654,12 @@ stack:
       via_parent: Video Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Descript
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -1676,12 +1676,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 40.6
+      agent_readiness: 57.2
       apps:
       - Descript
       band: exemplar
       in_catalog: true
-      kin_score: 75.5
+      kin_score: 76.2
       mcp:
         source: https://docs.wistia.com/docs/mcp-server-guide
         status: documented
@@ -1698,12 +1698,12 @@ stack:
       tier: declared
       url: /providers/wistia/
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Descript
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -1719,12 +1719,12 @@ stack:
       tier: declared
       url: /providers/youtube/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 49.3
       apps:
       - Descript
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.4
+      kin_score: 39.5
       mcp:
         source: https://github.com/restreamio/cursor-mcp-plugin
         status: verified
@@ -1741,7 +1741,7 @@ stack:
       tier: declared
       url: /providers/restream/
     - agent_band: agent-aware
-      agent_readiness: 22.1
+      agent_readiness: 19.3
       apps:
       - Descript
       band: thin
@@ -1770,12 +1770,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Penpot
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -1792,12 +1792,12 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Penpot
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -1814,12 +1814,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Penpot
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -1843,12 +1843,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Descript
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -1864,13 +1864,13 @@ stack:
       - Zoom
       tier: declared
       url: /providers/zoom/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 37.8
       apps:
       - Descript
       band: developing
       in_catalog: true
-      kin_score: 47.4
+      kin_score: 49.4
       mcp:
         source: https://github.com/riversidefm/riverside-mcp-public
         status: verified
@@ -1915,9 +1915,9 @@ stack:
       agent_readiness: 22.1
       apps:
       - Kdenlive
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.4
+      kin_score: 43.1
       mcp:
         status: none
       name: Pexels
@@ -1931,13 +1931,13 @@ stack:
       - Video
       tier: observed
       url: /providers/pexels/
-    - agent_band: human-only
-      agent_readiness: 0.6
+    - agent_band: agent-aware
+      agent_readiness: 13.3
       apps:
       - Kdenlive
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 31.1
       mcp:
         status: none
       name: Pixabay
@@ -1961,12 +1961,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-native
-      agent_readiness: 45.6
+      agent_readiness: 47.9
       apps:
       - Remotion
       band: exemplar
       in_catalog: true
-      kin_score: 74.9
+      kin_score: 76.4
       mcp:
         source: https://github.com/awslabs/mcp/tree/main/src/lambda-tool-mcp-server
         status: verified
@@ -1983,12 +1983,12 @@ stack:
       tier: observed
       url: /providers/aws-lambda/
     - agent_band: agent-ready
-      agent_readiness: 38.9
+      agent_readiness: 42.3
       apps:
       - Remotion
       band: exemplar
       in_catalog: true
-      kin_score: 67.0
+      kin_score: 73.2
       mcp:
         source: https://github.com/GoogleCloudPlatform/cloud-run-mcp
         status: verified
@@ -2012,13 +2012,13 @@ stack:
       url: /capabilities/speech-voice/
       via_parent: Speech & Voice
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 60.4
+    - agent_band: agent-native
+      agent_readiness: 71.5
       apps:
       - Remotion
       band: exemplar
       in_catalog: true
-      kin_score: 83.2
+      kin_score: 90.6
       mcp:
         source: https://github.com/elevenlabs/elevenlabs-mcp
         status: verified
@@ -2035,12 +2035,12 @@ stack:
       tier: observed
       url: /providers/elevenlabs/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Remotion
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp: &id005
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -2070,26 +2070,7 @@ stack:
       - Kdenlive
       band: minimal
       in_catalog: true
-      kin_score: 4.8
-      mcp:
-        status: none
-      name: Freesound
-      slug: freesound
-      sources:
-      - https://github.com/KDE/kdenlive/tree/master/data/resourceproviders/freesound.json
-      status: profiled
-      tags:
-      - Music
-      - Public APIs
-      tier: observed
-      url: /providers/freesound/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Kdenlive
-      band: minimal
-      in_catalog: true
-      kin_score: 4.0
+      kin_score: 4.5
       mcp:
         status: none
       name: Internet Archive
@@ -2104,6 +2085,25 @@ stack:
       - Open Access
       tier: observed
       url: /providers/internet-archive/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Kdenlive
+      band: minimal
+      in_catalog: true
+      kin_score: 4.3
+      mcp:
+        status: none
+      name: Freesound
+      slug: freesound
+      sources:
+      - https://github.com/KDE/kdenlive/tree/master/data/resourceproviders/freesound.json
+      status: profiled
+      tags:
+      - Music
+      - Public APIs
+      tier: observed
+      url: /providers/freesound/
   - capability:
       attribution: API Evangelist extension
       id: AE-120.20.10
@@ -2113,12 +2113,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 35.5
       apps:
       - Remotion
       band: developing
       in_catalog: true
-      kin_score: 41.0
+      kin_score: 44.6
       mcp:
         status: none
       name: MapTiler
@@ -2142,12 +2142,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 45.5
       apps:
       - Descript
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2172,12 +2172,12 @@ stack:
       via_parent: Engineering Productivity Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.0
+      agent_readiness: 57.1
       apps:
       - Remotion
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 70.9
       mcp:
         source: https://vercel.com/docs/mcp/vercel-mcp
         status: verified
@@ -2207,7 +2207,7 @@ stack:
       - Descript
       band: thin
       in_catalog: true
-      kin_score: 36.0
+      kin_score: 36.6
       mcp:
         source: https://www.typeform.com/developers/mcp
         status: verified
@@ -2232,12 +2232,12 @@ stack:
       via_parent: Design & Creative Editing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.7
+      agent_readiness: 30.8
       apps:
       - Remotion
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.2
+      kin_score: 58.8
       mcp:
         status: none
       name: Google Fonts
@@ -2263,12 +2263,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - CapCut
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -2289,7 +2289,7 @@ stack:
       - CapCut
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -2305,13 +2305,13 @@ stack:
       - E-Commerce
       tier: observed
       url: /providers/amazon/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - CapCut
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id001
         status: none
       name: Facebook Ads
@@ -2327,12 +2327,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 35.5
+      agent_readiness: 36.7
       apps:
       - CapCut
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 39.9
       mcp:
         status: none
       name: AppLovin
@@ -2372,9 +2372,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - CapCut
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 14.1
+      kin_score: 4.5
       mcp:
         status: none
       name: Pangle
@@ -2398,13 +2398,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Canva
       - CapCut
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2421,13 +2421,13 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - CapCut
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook Analytics
       slug: facebook
@@ -2443,7 +2443,7 @@ stack:
       - Canva
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Twilio Segment
@@ -2467,13 +2467,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Canva
       - Excalidraw
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2491,12 +2491,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Canva
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase Crashlytics
       slug: google-firebase
@@ -2515,13 +2515,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Canva
       - CapCut
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -2546,14 +2546,14 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Canva
       - CapCut
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook Login
       slug: facebook
@@ -2573,34 +2573,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 51.0
       apps:
       - Remotion
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
-      mcp:
-        source: https://github.com/awslabs/mcp
-        status: verified
-      name: Amazon S3
-      slug: amazon-s3
-      sources:
-      - https://raw.githubusercontent.com/remotion-dev/remotion/main/packages/lambda/package.json
-      status: profiled
-      tags:
-      - Amazon Web Services
-      - Archives
-      - Backup
-      - Cloud Storage
-      tier: observed
-      url: /providers/amazon-s3/
-    - agent_band: agent-ready
-      agent_readiness: 45.1
-      apps:
-      - Remotion
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -2616,6 +2594,28 @@ stack:
       - Cloud Storage
       tier: observed
       url: /providers/gcp-cloud-storage/
+    - agent_band: agent-native
+      agent_readiness: 43.3
+      apps:
+      - Remotion
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.2
+      mcp:
+        source: https://github.com/awslabs/mcp
+        status: verified
+      name: Amazon S3
+      slug: amazon-s3
+      sources:
+      - https://raw.githubusercontent.com/remotion-dev/remotion/main/packages/lambda/package.json
+      status: profiled
+      tags:
+      - Amazon Web Services
+      - Archives
+      - Backup
+      - Cloud Storage
+      tier: observed
+      url: /providers/amazon-s3/
   - capability:
       attribution: API Evangelist extension
       id: AE-910
@@ -2625,12 +2625,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Descript
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2650,9 +2650,9 @@ stack:
       agent_readiness: 13.3
       apps:
       - Descript
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.2
+      kin_score: 26.5
       mcp:
         status: none
       name: Raycast
@@ -2676,12 +2676,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Excalidraw
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase
       slug: google-firebase
@@ -2699,13 +2699,13 @@ stack:
       url: /capabilities/programmatic-sales-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - CapCut
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 54.8
       mcp:
         source: https://github.com/IABTechLab/agentic-real-time-framework
         status: verified
@@ -2731,13 +2731,29 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
+    - agent_band: agent-native
+      agent_readiness: 58.9
       apps:
       - Descript
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 87.7
+      mcp: *id005
+      name: ChatGPT
+      slug: openai
+      sources:
+      - https://www.descript.com/integrations
+      status: profiled
+      tags: *id006
+      tier: declared
+      url: /providers/openai/
+    - agent_band: agent-ready
+      agent_readiness: 52.5
+      apps:
+      - Descript
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -2753,22 +2769,6 @@ stack:
       - LLM
       tier: declared
       url: /providers/anthropic/
-    - agent_band: agent-native
-      agent_readiness: 57.5
-      apps:
-      - Descript
-      band: exemplar
-      in_catalog: true
-      kin_score: 82.5
-      mcp: *id005
-      name: ChatGPT
-      slug: openai
-      sources:
-      - https://www.descript.com/integrations
-      status: profiled
-      tags: *id006
-      tier: declared
-      url: /providers/openai/
   layer: agent
 summary:
   coverage_pct: 98.2
@@ -2781,7 +2781,7 @@ summary:
     unchecked: 1
     verified: 24
   mcp_verified: 24
-  mean_kin_score: 49.2
+  mean_kin_score: 51.8
   observed: 27
   queued: 1
   reference_apps: 7

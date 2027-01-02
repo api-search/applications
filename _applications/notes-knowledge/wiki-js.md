@@ -103,10 +103,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id001
       source: https://github.com/microsoft/mcp
       status: verified
@@ -134,10 +134,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 5.8
+    agent_readiness: 8.3
     band: emerging
     in_catalog: true
-    kin_score: 17.4
+    kin_score: 18.7
     mcp: &id003
       source: https://github.com/baidu-maps/mcp
       status: verified
@@ -165,10 +165,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.7
+    agent_readiness: 48.5
     band: thin
     in_catalog: true
-    kin_score: 33.0
+    kin_score: 35.8
     mcp: &id005
       status: none
     slug: contentsquare
@@ -195,10 +195,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.6
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 52.7
     mcp: &id007
       status: none
     slug: discord
@@ -225,10 +225,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.3
+    agent_readiness: 23.3
     band: thin
     in_catalog: true
-    kin_score: 36.9
+    kin_score: 33.6
     mcp: &id009
       source: https://github.com/discourse/discourse-mcp
       status: verified
@@ -255,10 +255,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.7
-    band: thin
+    agent_readiness: 23.8
+    band: strong
     in_catalog: true
-    kin_score: 37.5
+    kin_score: 57.3
     mcp: &id011
       status: none
     slug: disqus
@@ -288,7 +288,7 @@ integrations:
     agent_readiness: 28.5
     band: exemplar
     in_catalog: true
-    kin_score: 78.4
+    kin_score: 76.2
     mcp: &id013
       source: https://www.elastic.co/docs/solutions/search/mcp
       status: verified
@@ -319,7 +319,7 @@ integrations:
     agent_readiness: 30.3
     band: developing
     in_catalog: true
-    kin_score: 47.7
+    kin_score: 49.0
     mcp: &id015
       status: none
     slug: fathom
@@ -346,10 +346,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id017
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -377,10 +377,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id019
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -408,10 +408,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id021
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -439,10 +439,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id023
       status: none
     slug: google-identity-platform
@@ -469,10 +469,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id025
       status: none
     slug: google-tag-manager
@@ -502,7 +502,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 28.8
+    kin_score: 29.0
     mcp: &id027
       status: none
     slug: hyvor-talk
@@ -529,10 +529,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.3
+    agent_readiness: 50.9
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 73.3
     mcp: &id029
       source: https://github.com/matomo-org/plugin-McpServer
       status: verified
@@ -560,10 +560,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.9
-    band: strong
+    agent_readiness: 35.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 66.9
     mcp: &id031
       source: https://github.com/microsoft/clarity-mcp-server
       status: verified
@@ -591,10 +591,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id033
       status: none
     slug: microsoft-entra
@@ -620,11 +620,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 22.6
+    agent_band: agent-ready
+    agent_readiness: 36.6
     band: strong
     in_catalog: true
-    kin_score: 65.3
+    kin_score: 66.2
     mcp: &id035
       status: none
     slug: plausible
@@ -654,7 +654,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 19.2
+    kin_score: 19.5
     mcp: &id037
       source: https://statcounter.com/api/docs/mcp
       status: verified
@@ -682,10 +682,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.6
+    agent_readiness: 37.5
     band: exemplar
     in_catalog: true
-    kin_score: 72.8
+    kin_score: 75.6
     mcp: &id039
       status: none
     slug: umami
@@ -715,7 +715,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.8
+    kin_score: 14.9
     mcp: &id041
       status: none
     slug: yandex-metrica
@@ -740,10 +740,10 @@ noindex: false
 permalink: /applications/notes-knowledge/wiki-js/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id001
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -751,10 +751,10 @@ providers:
   tags: *id002
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-aware
-  agent_readiness: 5.8
+  agent_readiness: 8.3
   band: emerging
   in_catalog: true
-  kin_score: 17.4
+  kin_score: 18.7
   mcp: *id003
   name: Baidu Tongji
   slug: baidu
@@ -762,10 +762,10 @@ providers:
   tags: *id004
   url: /providers/baidu/
 - agent_band: agent-ready
-  agent_readiness: 46.7
+  agent_readiness: 48.5
   band: thin
   in_catalog: true
-  kin_score: 33.0
+  kin_score: 35.8
   mcp: *id005
   name: Contentsquare
   slug: contentsquare
@@ -773,10 +773,10 @@ providers:
   tags: *id006
   url: /providers/contentsquare/
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.6
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 52.7
   mcp: *id007
   name: Discord
   slug: discord
@@ -784,10 +784,10 @@ providers:
   tags: *id008
   url: /providers/discord/
 - agent_band: agent-aware
-  agent_readiness: 20.3
+  agent_readiness: 23.3
   band: thin
   in_catalog: true
-  kin_score: 36.9
+  kin_score: 33.6
   mcp: *id009
   name: Discourse
   slug: discourse
@@ -795,10 +795,10 @@ providers:
   tags: *id010
   url: /providers/discourse/
 - agent_band: agent-aware
-  agent_readiness: 20.7
-  band: thin
+  agent_readiness: 23.8
+  band: strong
   in_catalog: true
-  kin_score: 37.5
+  kin_score: 57.3
   mcp: *id011
   name: Disqus
   slug: disqus
@@ -809,7 +809,7 @@ providers:
   agent_readiness: 28.5
   band: exemplar
   in_catalog: true
-  kin_score: 78.4
+  kin_score: 76.2
   mcp: *id013
   name: Elastic APM
   slug: elastic
@@ -820,7 +820,7 @@ providers:
   agent_readiness: 30.3
   band: developing
   in_catalog: true
-  kin_score: 47.7
+  kin_score: 49.0
   mcp: *id015
   name: Fathom Analytics
   slug: fathom
@@ -828,10 +828,10 @@ providers:
   tags: *id016
   url: /providers/fathom/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id017
   name: GitHub
   slug: github
@@ -839,10 +839,10 @@ providers:
   tags: *id018
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id019
   name: Google Analytics
   slug: google-analytics
@@ -850,10 +850,10 @@ providers:
   tags: *id020
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id021
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -861,10 +861,10 @@ providers:
   tags: *id022
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id023
   name: Google sign-in
   slug: google-identity-platform
@@ -872,10 +872,10 @@ providers:
   tags: *id024
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id025
   name: Google Tag Manager
   slug: google-tag-manager
@@ -886,7 +886,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 28.8
+  kin_score: 29.0
   mcp: *id027
   name: Hyvor Talk
   slug: hyvor-talk
@@ -894,10 +894,10 @@ providers:
   tags: *id028
   url: /providers/hyvor-talk/
 - agent_band: agent-ready
-  agent_readiness: 41.3
+  agent_readiness: 50.9
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 73.3
   mcp: *id029
   name: Matomo
   slug: matomo
@@ -905,10 +905,10 @@ providers:
   tags: *id030
   url: /providers/matomo/
 - agent_band: agent-ready
-  agent_readiness: 29.9
-  band: strong
+  agent_readiness: 35.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 66.9
   mcp: *id031
   name: Microsoft Clarity
   slug: microsoft-clarity
@@ -916,21 +916,21 @@ providers:
   tags: *id032
   url: /providers/microsoft-clarity/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id033
   name: Microsoft Entra ID
   slug: microsoft-entra
   status: profiled
   tags: *id034
   url: /providers/microsoft-entra/
-- agent_band: agent-aware
-  agent_readiness: 22.6
+- agent_band: agent-ready
+  agent_readiness: 36.6
   band: strong
   in_catalog: true
-  kin_score: 65.3
+  kin_score: 66.2
   mcp: *id035
   name: Plausible
   slug: plausible
@@ -941,7 +941,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 19.2
+  kin_score: 19.5
   mcp: *id037
   name: StatCounter
   slug: statcounter
@@ -949,10 +949,10 @@ providers:
   tags: *id038
   url: /providers/statcounter/
 - agent_band: agent-ready
-  agent_readiness: 38.6
+  agent_readiness: 37.5
   band: exemplar
   in_catalog: true
-  kin_score: 72.8
+  kin_score: 75.6
   mcp: *id039
   name: Umami
   slug: umami
@@ -963,7 +963,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.8
+  kin_score: 14.9
   mcp: *id041
   name: Yandex Metrica
   slug: yandex-metrica

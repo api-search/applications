@@ -87,11 +87,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -122,7 +122,7 @@ integrations:
     agent_readiness: 32.7
     band: developing
     in_catalog: true
-    kin_score: 41.2
+    kin_score: 43.5
     mcp: &id003
       source: https://github.com/Automattic/mcp-server-gravatar
       status: verified
@@ -150,10 +150,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.9
+    agent_readiness: 27.7
     band: strong
     in_catalog: true
-    kin_score: 58.2
+    kin_score: 56.7
     mcp: &id005
       status: none
     slug: microsoft-to-do
@@ -180,10 +180,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id007
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -214,7 +214,7 @@ integrations:
     agent_readiness: 14.8
     band: emerging
     in_catalog: true
-    kin_score: 25.5
+    kin_score: 25.8
     mcp: &id009
       source: https://help.ticktick.com/articles/7438129581631995904
       status: verified
@@ -241,11 +241,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 22.2
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 44.8
+    band: strong
     in_catalog: true
-    kin_score: 53.8
+    kin_score: 63.2
     mcp: &id011
       source: https://developer.todoist.com/api/v1/#tag/MCP
       status: verified
@@ -273,10 +273,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.8
+    agent_readiness: 30.3
     band: exemplar
     in_catalog: true
-    kin_score: 74.8
+    kin_score: 76.0
     mcp: &id013
       source: https://github.com/atlassian/trello-mcp-server
       status: verified
@@ -304,10 +304,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.6
+    agent_readiness: 56.1
     band: developing
     in_catalog: true
-    kin_score: 39.4
+    kin_score: 45.2
     mcp: &id015
       status: none
     slug: unsplash
@@ -331,11 +331,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/project-management/vikunja/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -346,7 +346,7 @@ providers:
   agent_readiness: 32.7
   band: developing
   in_catalog: true
-  kin_score: 41.2
+  kin_score: 43.5
   mcp: *id003
   name: Gravatar
   slug: gravatar
@@ -354,10 +354,10 @@ providers:
   tags: *id004
   url: /providers/gravatar/
 - agent_band: agent-aware
-  agent_readiness: 25.9
+  agent_readiness: 27.7
   band: strong
   in_catalog: true
-  kin_score: 58.2
+  kin_score: 56.7
   mcp: *id005
   name: Microsoft To Do
   slug: microsoft-to-do
@@ -365,10 +365,10 @@ providers:
   tags: *id006
   url: /providers/microsoft-to-do/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id007
   name: Sentry
   slug: sentry-system
@@ -379,18 +379,18 @@ providers:
   agent_readiness: 14.8
   band: emerging
   in_catalog: true
-  kin_score: 25.5
+  kin_score: 25.8
   mcp: *id009
   name: TickTick
   slug: ticktick
   status: profiled
   tags: *id010
   url: /providers/ticktick/
-- agent_band: agent-aware
-  agent_readiness: 22.2
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 44.8
+  band: strong
   in_catalog: true
-  kin_score: 53.8
+  kin_score: 63.2
   mcp: *id011
   name: Todoist
   slug: todoist
@@ -398,10 +398,10 @@ providers:
   tags: *id012
   url: /providers/todoist/
 - agent_band: agent-ready
-  agent_readiness: 30.8
+  agent_readiness: 30.3
   band: exemplar
   in_catalog: true
-  kin_score: 74.8
+  kin_score: 76.0
   mcp: *id013
   name: Trello
   slug: trello
@@ -409,10 +409,10 @@ providers:
   tags: *id014
   url: /providers/trello/
 - agent_band: agent-ready
-  agent_readiness: 52.6
+  agent_readiness: 56.1
   band: developing
   in_catalog: true
-  kin_score: 39.4
+  kin_score: 45.2
   mcp: *id015
   name: Unsplash
   slug: unsplash

@@ -123,10 +123,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.9
+    agent_readiness: 72.5
     band: exemplar
     in_catalog: true
-    kin_score: 76.1
+    kin_score: 84.5
     mcp: &id001
       source: https://github.com/adobe/cq-quickstart-mcp-server
       status: verified
@@ -154,10 +154,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.8
+    kin_score: 6.0
     mcp: &id003
       status: unchecked
     slug: axiell
@@ -184,10 +184,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.2
+    agent_readiness: 38.7
     band: strong
     in_catalog: true
-    kin_score: 57.5
+    kin_score: 60.0
     mcp: &id005
       status: unknown
     slug: brandwatch
@@ -214,10 +214,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 70.0
+    agent_readiness: 72.2
     band: exemplar
     in_catalog: true
-    kin_score: 87.3
+    kin_score: 84.6
     mcp: &id007
       source: https://www.canva.dev/docs/mcp/
       status: verified
@@ -244,11 +244,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 20.6
+    agent_band: human-only
+    agent_readiness: 2.8
     band: emerging
     in_catalog: true
-    kin_score: 14.7
+    kin_score: 15.7
     mcp: &id009
       status: unchecked
     slug: gallery-systems
@@ -275,10 +275,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id011
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -306,10 +306,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 35.2
     band: exemplar
     in_catalog: true
-    kin_score: 70.0
+    kin_score: 74.5
     mcp: &id013
       status: unknown
     slug: google-cloud-vision
@@ -336,10 +336,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id015
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -366,11 +366,11 @@ integrations:
     via_parent: Photo & Image Libraries
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.6
-    band: emerging
+    agent_band: agent-aware
+    agent_readiness: 13.3
+    band: thin
     in_catalog: true
-    kin_score: 13.7
+    kin_score: 31.1
     mcp: &id017
       status: none
     slug: pixabay
@@ -400,7 +400,7 @@ integrations:
     agent_readiness: 29.6
     band: developing
     in_catalog: true
-    kin_score: 42.6
+    kin_score: 44.0
     mcp: &id019
       status: none
     slug: shutterstock
@@ -427,10 +427,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.3
-    band: thin
+    agent_readiness: 58.5
+    band: developing
     in_catalog: true
-    kin_score: 39.2
+    kin_score: 50.0
     mcp: &id021
       source: https://typesense.org/docs/guide/typesense-cloud/mcp-server.html
       status: verified
@@ -461,7 +461,7 @@ integrations:
     agent_readiness: 47.8
     band: thin
     in_catalog: true
-    kin_score: 37.6
+    kin_score: 38.1
     mcp: &id023
       source: https://developer.vimeo.com/api/mcp-server
       status: documented
@@ -489,10 +489,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.9
+    agent_readiness: 31.6
     band: developing
     in_catalog: true
-    kin_score: 46.6
+    kin_score: 46.9
     mcp: &id025
       source: https://github.com/WordPress/mcp-adapter
       status: verified
@@ -520,10 +520,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.4
+    agent_readiness: 40.9
     band: strong
     in_catalog: true
-    kin_score: 65.4
+    kin_score: 66.0
     mcp: &id027
       status: none
     slug: youtube
@@ -553,7 +553,7 @@ integrations:
     agent_readiness: 12.7
     band: emerging
     in_catalog: true
-    kin_score: 18.7
+    kin_score: 19.8
     mcp: &id029
       status: unchecked
     slug: zetcom
@@ -576,10 +576,10 @@ noindex: false
 permalink: /applications/digital-asset-management/resourcespace/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 62.9
+  agent_readiness: 72.5
   band: exemplar
   in_catalog: true
-  kin_score: 76.1
+  kin_score: 84.5
   mcp: *id001
   name: Adobe
   slug: adobe
@@ -587,10 +587,10 @@ providers:
   tags: *id002
   url: /providers/adobe/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.8
+  kin_score: 6.0
   mcp: *id003
   name: Axiell (KE EMu)
   slug: axiell
@@ -598,10 +598,10 @@ providers:
   tags: *id004
   url: /providers/axiell/
 - agent_band: agent-ready
-  agent_readiness: 39.2
+  agent_readiness: 38.7
   band: strong
   in_catalog: true
-  kin_score: 57.5
+  kin_score: 60.0
   mcp: *id005
   name: Brandwatch
   slug: brandwatch
@@ -609,21 +609,21 @@ providers:
   tags: *id006
   url: /providers/brandwatch/
 - agent_band: agent-native
-  agent_readiness: 70.0
+  agent_readiness: 72.2
   band: exemplar
   in_catalog: true
-  kin_score: 87.3
+  kin_score: 84.6
   mcp: *id007
   name: Canva
   slug: canva
   status: profiled
   tags: *id008
   url: /providers/canva/
-- agent_band: agent-aware
-  agent_readiness: 20.6
+- agent_band: human-only
+  agent_readiness: 2.8
   band: emerging
   in_catalog: true
-  kin_score: 14.7
+  kin_score: 15.7
   mcp: *id009
   name: Gallery Systems (TMS)
   slug: gallery-systems
@@ -631,10 +631,10 @@ providers:
   tags: *id010
   url: /providers/gallery-systems/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id011
   name: Google Analytics
   slug: google-analytics
@@ -642,10 +642,10 @@ providers:
   tags: *id012
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 35.2
   band: exemplar
   in_catalog: true
-  kin_score: 70.0
+  kin_score: 74.5
   mcp: *id013
   name: Google Cloud Vision
   slug: google-cloud-vision
@@ -653,21 +653,21 @@ providers:
   tags: *id014
   url: /providers/google-cloud-vision/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id015
   name: OpenAI
   slug: openai
   status: profiled
   tags: *id016
   url: /providers/openai/
-- agent_band: human-only
-  agent_readiness: 0.6
-  band: emerging
+- agent_band: agent-aware
+  agent_readiness: 13.3
+  band: thin
   in_catalog: true
-  kin_score: 13.7
+  kin_score: 31.1
   mcp: *id017
   name: Pixabay
   slug: pixabay
@@ -678,7 +678,7 @@ providers:
   agent_readiness: 29.6
   band: developing
   in_catalog: true
-  kin_score: 42.6
+  kin_score: 44.0
   mcp: *id019
   name: Shutterstock
   slug: shutterstock
@@ -686,10 +686,10 @@ providers:
   tags: *id020
   url: /providers/shutterstock/
 - agent_band: agent-ready
-  agent_readiness: 47.3
-  band: thin
+  agent_readiness: 58.5
+  band: developing
   in_catalog: true
-  kin_score: 39.2
+  kin_score: 50.0
   mcp: *id021
   name: Typesense
   slug: typesense
@@ -700,7 +700,7 @@ providers:
   agent_readiness: 47.8
   band: thin
   in_catalog: true
-  kin_score: 37.6
+  kin_score: 38.1
   mcp: *id023
   name: Vimeo
   slug: vimeo
@@ -708,10 +708,10 @@ providers:
   tags: *id024
   url: /providers/vimeo/
 - agent_band: agent-ready
-  agent_readiness: 31.9
+  agent_readiness: 31.6
   band: developing
   in_catalog: true
-  kin_score: 46.6
+  kin_score: 46.9
   mcp: *id025
   name: WordPress
   slug: wordpress
@@ -719,10 +719,10 @@ providers:
   tags: *id026
   url: /providers/wordpress/
 - agent_band: agent-ready
-  agent_readiness: 41.4
+  agent_readiness: 40.9
   band: strong
   in_catalog: true
-  kin_score: 65.4
+  kin_score: 66.0
   mcp: *id027
   name: YouTube
   slug: youtube
@@ -733,7 +733,7 @@ providers:
   agent_readiness: 12.7
   band: emerging
   in_catalog: true
-  kin_score: 18.7
+  kin_score: 19.8
   mcp: *id029
   name: zetcom (MuseumPlus)
   slug: zetcom

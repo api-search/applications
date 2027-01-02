@@ -74,11 +74,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 5.6
-    band: thin
+    agent_band: human-only
+    agent_readiness: 3.7
+    band: emerging
     in_catalog: true
-    kin_score: 26.4
+    kin_score: 24.3
     mcp: &id001
       status: none
     slug: acv-auctions
@@ -108,7 +108,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.7
+    kin_score: 5.8
     mcp: &id003
       status: none
     slug: automate
@@ -135,10 +135,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.4
+    agent_readiness: 38.9
     band: strong
     in_catalog: true
-    kin_score: 60.9
+    kin_score: 61.9
     mcp: &id005
       status: none
     slug: experian
@@ -168,7 +168,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 11.1
+    kin_score: 12.2
     mcp: &id007
       status: unchecked
     slug: autosoft
@@ -177,7 +177,7 @@ integrations:
     - Automotive
     - Company
     - Dealership
-    - ManagementSoftware
+    - Management Software
     url: /providers/autosoft/
   layer: domain
   name: Autosoft
@@ -198,7 +198,7 @@ integrations:
     agent_readiness: 13.3
     band: emerging
     in_catalog: true
-    kin_score: 18.2
+    kin_score: 20.5
     mcp: &id009
       status: none
     slug: carfax
@@ -224,11 +224,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.5
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.9
+    band: developing
     in_catalog: true
-    kin_score: 39.0
+    kin_score: 40.1
     mcp: &id011
       source: https://www.cdkglobal.com/
       status: documented
@@ -256,10 +256,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.4
+    kin_score: 6.7
     mcp: &id013
       status: unchecked
     slug: dealerslink
@@ -289,7 +289,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 10.8
+    kin_score: 11.0
     mcp: &id015
       status: unknown
     slug: dealertrack
@@ -316,10 +316,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.9
+    kin_score: 23.4
     mcp: &id017
       status: unchecked
     slug: dominion-dms
@@ -349,7 +349,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.6
     mcp: &id019
       status: unchecked
     slug: firstlook
@@ -376,7 +376,7 @@ integrations:
     agent_readiness: 3.1
     band: emerging
     in_catalog: true
-    kin_score: 13.3
+    kin_score: 22.8
     mcp: &id021
       status: unknown
     slug: kbb
@@ -403,10 +403,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.9
+    kin_score: 13.4
     mcp: &id023
       status: unchecked
     slug: manheim
@@ -433,10 +433,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.9
+    agent_readiness: 1.9
     band: minimal
     in_catalog: true
-    kin_score: 9.6
+    kin_score: 10.7
     mcp: &id025
       status: unchecked
     slug: pbs-systems
@@ -464,9 +464,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: minimal
+    band: emerging
     in_catalog: true
-    kin_score: 9.3
+    kin_score: 15.5
     mcp: &id027
       status: unknown
     slug: reynolds-reynolds
@@ -496,7 +496,7 @@ integrations:
     agent_readiness: 0.6
     band: thin
     in_catalog: true
-    kin_score: 30.3
+    kin_score: 29.2
     mcp: &id029
       status: unknown
     slug: tekion
@@ -526,7 +526,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.1
+    kin_score: 10.3
     mcp: &id031
       status: unknown
     slug: vauto
@@ -553,10 +553,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.0
+    kin_score: 6.1
     mcp: &id033
       status: unchecked
     slug: vincue
@@ -580,11 +580,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/auto-dealership/autohub/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 5.6
-  band: thin
+- agent_band: human-only
+  agent_readiness: 3.7
+  band: emerging
   in_catalog: true
-  kin_score: 26.4
+  kin_score: 24.3
   mcp: *id001
   name: ACV MAX
   slug: acv-auctions
@@ -595,7 +595,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.7
+  kin_score: 5.8
   mcp: *id003
   name: Auto/Mate
   slug: automate
@@ -603,10 +603,10 @@ providers:
   tags: *id004
   url: /providers/automate/
 - agent_band: agent-ready
-  agent_readiness: 39.4
+  agent_readiness: 38.9
   band: strong
   in_catalog: true
-  kin_score: 60.9
+  kin_score: 61.9
   mcp: *id005
   name: AutoCheck (Experian)
   slug: experian
@@ -617,7 +617,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 11.1
+  kin_score: 12.2
   mcp: *id007
   name: Autosoft
   slug: autosoft
@@ -628,18 +628,18 @@ providers:
   agent_readiness: 13.3
   band: emerging
   in_catalog: true
-  kin_score: 18.2
+  kin_score: 20.5
   mcp: *id009
   name: CARFAX
   slug: carfax
   status: profiled
   tags: *id010
   url: /providers/carfax/
-- agent_band: agent-aware
-  agent_readiness: 26.5
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.9
+  band: developing
   in_catalog: true
-  kin_score: 39.0
+  kin_score: 40.1
   mcp: *id011
   name: CDK
   slug: cdk-global
@@ -647,10 +647,10 @@ providers:
   tags: *id012
   url: /providers/cdk-global/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.4
+  kin_score: 6.7
   mcp: *id013
   name: DealersLink
   slug: dealerslink
@@ -661,7 +661,7 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 10.8
+  kin_score: 11.0
   mcp: *id015
   name: Dealertrack DMS
   slug: dealertrack
@@ -669,10 +669,10 @@ providers:
   tags: *id016
   url: /providers/dealertrack/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.9
+  kin_score: 23.4
   mcp: *id017
   name: Dominion DMS
   slug: dominion-dms
@@ -683,7 +683,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.6
   mcp: *id019
   name: FirstLook
   slug: firstlook
@@ -694,7 +694,7 @@ providers:
   agent_readiness: 3.1
   band: emerging
   in_catalog: true
-  kin_score: 13.3
+  kin_score: 22.8
   mcp: *id021
   name: Kelley Blue Book
   slug: kbb
@@ -702,10 +702,10 @@ providers:
   tags: *id022
   url: /providers/kbb/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.9
+  kin_score: 13.4
   mcp: *id023
   name: Manheim Market Report
   slug: manheim
@@ -713,10 +713,10 @@ providers:
   tags: *id024
   url: /providers/manheim/
 - agent_band: human-only
-  agent_readiness: 3.9
+  agent_readiness: 1.9
   band: minimal
   in_catalog: true
-  kin_score: 9.6
+  kin_score: 10.7
   mcp: *id025
   name: PBS Systems
   slug: pbs-systems
@@ -725,9 +725,9 @@ providers:
   url: /providers/pbs-systems/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: minimal
+  band: emerging
   in_catalog: true
-  kin_score: 9.3
+  kin_score: 15.5
   mcp: *id027
   name: Reynolds & Reynolds
   slug: reynolds-reynolds
@@ -738,7 +738,7 @@ providers:
   agent_readiness: 0.6
   band: thin
   in_catalog: true
-  kin_score: 30.3
+  kin_score: 29.2
   mcp: *id029
   name: Tekion
   slug: tekion
@@ -749,7 +749,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.1
+  kin_score: 10.3
   mcp: *id031
   name: vAuto
   slug: vauto
@@ -757,10 +757,10 @@ providers:
   tags: *id032
   url: /providers/vauto/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.0
+  kin_score: 6.1
   mcp: *id033
   name: VinCue
   slug: vincue

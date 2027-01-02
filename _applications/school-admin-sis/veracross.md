@@ -70,11 +70,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 14.8
+    agent_band: human-only
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 17.3
+    kin_score: 17.7
     mcp: &id001
       status: unchecked
     slug: digistorm
@@ -82,7 +82,7 @@ integrations:
     tags: &id002
     - Education
     - K-12
-    - SchoolSoftware
+    - School Software
     - Software-as-a-Service
     url: /providers/digistorm/
   layer: domain
@@ -102,9 +102,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 18.3
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 25.6
+    kin_score: 30.4
     mcp: &id003
       status: unknown
     slug: double-the-donation
@@ -131,10 +131,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.8
+    kin_score: 10.0
     mcp: &id005
       status: unchecked
     slug: epraise
@@ -143,7 +143,7 @@ integrations:
     - Education
     - Engagement
     - Rewards
-    - SchoolTech
+    - School Tech
     url: /providers/epraise/
   layer: domain
   name: Epraise
@@ -160,11 +160,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 17.8
+    agent_band: human-only
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.9
+    kin_score: 8.1
     mcp: &id007
       status: unchecked
     slug: firefly-learning
@@ -191,10 +191,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 16.9
+    agent_readiness: 18.7
     band: developing
     in_catalog: true
-    kin_score: 43.1
+    kin_score: 43.7
     mcp: &id009
       status: unchecked
     slug: intellischool
@@ -218,11 +218,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/school-admin-sis/veracross/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 14.8
+- agent_band: human-only
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 17.3
+  kin_score: 17.7
   mcp: *id001
   name: Digistorm Websites
   slug: digistorm
@@ -231,9 +231,9 @@ providers:
   url: /providers/digistorm/
 - agent_band: agent-aware
   agent_readiness: 18.3
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 25.6
+  kin_score: 30.4
   mcp: *id003
   name: Double the Donation
   slug: double-the-donation
@@ -241,21 +241,21 @@ providers:
   tags: *id004
   url: /providers/double-the-donation/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.8
+  kin_score: 10.0
   mcp: *id005
   name: Epraise
   slug: epraise
   status: profiled
   tags: *id006
   url: /providers/epraise/
-- agent_band: agent-aware
-  agent_readiness: 17.8
+- agent_band: human-only
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.9
+  kin_score: 8.1
   mcp: *id007
   name: Firefly
   slug: firefly-learning
@@ -263,10 +263,10 @@ providers:
   tags: *id008
   url: /providers/firefly-learning/
 - agent_band: agent-aware
-  agent_readiness: 16.9
+  agent_readiness: 18.7
   band: developing
   in_catalog: true
-  kin_score: 43.1
+  kin_score: 43.7
   mcp: *id009
   name: Intellischool
   slug: intellischool

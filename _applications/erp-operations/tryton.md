@@ -87,10 +87,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.6
+    agent_readiness: 56.0
     band: developing
     in_catalog: true
-    kin_score: 44.7
+    kin_score: 45.6
     mcp: &id001
       status: none
     slug: braintree
@@ -120,7 +120,7 @@ integrations:
     agent_readiness: 19.7
     band: emerging
     in_catalog: true
-    kin_score: 17.7
+    kin_score: 18.5
     mcp: &id003
       status: unknown
     slug: chorus-pro
@@ -150,7 +150,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.0
+    kin_score: 4.3
     mcp: &id005
       status: none
     slug: dpd
@@ -177,10 +177,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.3
+    agent_readiness: 16.9
     band: thin
     in_catalog: true
-    kin_score: 30.0
+    kin_score: 30.8
     mcp: &id007
       status: none
     slug: eagle-doc
@@ -207,10 +207,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.6
-    band: emerging
+    agent_readiness: 28.7
+    band: thin
     in_catalog: true
-    kin_score: 25.8
+    kin_score: 36.7
     mcp: &id009
       status: none
     slug: gls-group
@@ -236,11 +236,11 @@ integrations:
     via_parent: Indirect Tax Management
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.2
-    band: emerging
+    agent_band: agent-aware
+    agent_readiness: 26.7
+    band: thin
     in_catalog: true
-    kin_score: 21.2
+    kin_score: 30.6
     mcp: &id011
       status: unknown
     slug: peppyrus
@@ -267,10 +267,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.2
-    band: strong
+    agent_readiness: 63.9
+    band: exemplar
     in_catalog: true
-    kin_score: 65.6
+    kin_score: 81.8
     mcp: &id013
       status: none
     slug: sendcloud
@@ -297,10 +297,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 85.0
     mcp: &id015
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
@@ -328,7 +328,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -362,7 +362,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 18.4
+    kin_score: 18.7
     mcp: &id019
       status: none
     slug: typless
@@ -389,18 +389,18 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.2
-    band: thin
+    agent_readiness: 31.9
+    band: developing
     in_catalog: true
-    kin_score: 27.9
+    kin_score: 40.6
     mcp: &id021
       source: https://github.com/UPS-API/ups-mcp
       status: verified
     slug: ups
     status: profiled
     tags: &id022
-    - Fortune 500
     - Logistics
+    - Package Delivery
     - Shipping
     - Supply Chain
     url: /providers/ups/
@@ -470,10 +470,10 @@ noindex: false
 permalink: /applications/erp-operations/tryton/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 56.0
   band: developing
   in_catalog: true
-  kin_score: 44.7
+  kin_score: 45.6
   mcp: *id001
   name: Braintree
   slug: braintree
@@ -484,7 +484,7 @@ providers:
   agent_readiness: 19.7
   band: emerging
   in_catalog: true
-  kin_score: 17.7
+  kin_score: 18.5
   mcp: *id003
   name: Chorus Pro
   slug: chorus-pro
@@ -495,7 +495,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.0
+  kin_score: 4.3
   mcp: *id005
   name: DPD
   slug: dpd
@@ -503,10 +503,10 @@ providers:
   tags: *id006
   url: /providers/dpd/
 - agent_band: agent-aware
-  agent_readiness: 19.3
+  agent_readiness: 16.9
   band: thin
   in_catalog: true
-  kin_score: 30.0
+  kin_score: 30.8
   mcp: *id007
   name: Eagle Doc
   slug: eagle-doc
@@ -514,21 +514,21 @@ providers:
   tags: *id008
   url: /providers/eagle-doc/
 - agent_band: agent-ready
-  agent_readiness: 28.6
-  band: emerging
+  agent_readiness: 28.7
+  band: thin
   in_catalog: true
-  kin_score: 25.8
+  kin_score: 36.7
   mcp: *id009
   name: GLS (MyGLS)
   slug: gls-group
   status: profiled
   tags: *id010
   url: /providers/gls-group/
-- agent_band: human-only
-  agent_readiness: 4.2
-  band: emerging
+- agent_band: agent-aware
+  agent_readiness: 26.7
+  band: thin
   in_catalog: true
-  kin_score: 21.2
+  kin_score: 30.6
   mcp: *id011
   name: Peppyrus
   slug: peppyrus
@@ -536,10 +536,10 @@ providers:
   tags: *id012
   url: /providers/peppyrus/
 - agent_band: agent-ready
-  agent_readiness: 48.2
-  band: strong
+  agent_readiness: 63.9
+  band: exemplar
   in_catalog: true
-  kin_score: 65.6
+  kin_score: 81.8
   mcp: *id013
   name: Sendcloud
   slug: sendcloud
@@ -547,10 +547,10 @@ providers:
   tags: *id014
   url: /providers/sendcloud/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   mcp: *id015
   name: Shopify
   slug: shopify
@@ -558,7 +558,7 @@ providers:
   tags: *id016
   url: /providers/shopify/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -572,7 +572,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 18.4
+  kin_score: 18.7
   mcp: *id019
   name: Typless
   slug: typless
@@ -580,10 +580,10 @@ providers:
   tags: *id020
   url: /providers/typless/
 - agent_band: agent-ready
-  agent_readiness: 29.2
-  band: thin
+  agent_readiness: 31.9
+  band: developing
   in_catalog: true
-  kin_score: 27.9
+  kin_score: 40.6
   mcp: *id021
   name: UPS
   slug: ups

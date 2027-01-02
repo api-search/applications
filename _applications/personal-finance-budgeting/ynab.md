@@ -70,10 +70,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
-    band: strong
+    agent_readiness: 60.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 73.1
     mcp: &id001
       source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
       status: verified
@@ -101,10 +101,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 52.7
     band: exemplar
     in_catalog: true
-    kin_score: 76.3
+    kin_score: 76.8
     mcp: &id005
       source: https://github.com/SmartBear/smartbear-mcp
       status: verified
@@ -132,10 +132,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id007
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -163,10 +163,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -192,11 +192,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.6
+    agent_band: agent-ready
+    agent_readiness: 30.2
     band: exemplar
     in_catalog: true
-    kin_score: 66.7
+    kin_score: 67.3
     mcp: &id009
       status: none
     slug: mx-technologies
@@ -223,10 +223,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 51.1
+    agent_readiness: 53.1
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 82.2
     mcp: &id011
       source: https://plaid.com/docs/resources/mcp/
       status: verified
@@ -254,10 +254,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id013
       source: https://zapier.com/mcp
       status: verified
@@ -283,10 +283,10 @@ noindex: false
 permalink: /applications/personal-finance-budgeting/ynab/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 56.9
-  band: strong
+  agent_readiness: 60.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   mcp: *id001
   name: Amplitude
   slug: amplitude
@@ -294,10 +294,10 @@ providers:
   tags: *id002
   url: /providers/amplitude/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple (Apple Wallet)
   slug: apple
@@ -305,10 +305,10 @@ providers:
   tags: *id004
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 52.7
   band: exemplar
   in_catalog: true
-  kin_score: 76.3
+  kin_score: 76.8
   mcp: *id005
   name: Bugsnag
   slug: bugsnag
@@ -316,21 +316,21 @@ providers:
   tags: *id006
   url: /providers/bugsnag/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id007
   name: Firebase
   slug: google-firebase
   status: profiled
   tags: *id008
   url: /providers/google-firebase/
-- agent_band: agent-aware
-  agent_readiness: 26.6
+- agent_band: agent-ready
+  agent_readiness: 30.2
   band: exemplar
   in_catalog: true
-  kin_score: 66.7
+  kin_score: 67.3
   mcp: *id009
   name: MX
   slug: mx-technologies
@@ -338,10 +338,10 @@ providers:
   tags: *id010
   url: /providers/mx-technologies/
 - agent_band: agent-native
-  agent_readiness: 51.1
+  agent_readiness: 53.1
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 82.2
   mcp: *id011
   name: Plaid
   slug: plaid
@@ -349,10 +349,10 @@ providers:
   tags: *id012
   url: /providers/plaid/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id013
   name: Zapier
   slug: zapier

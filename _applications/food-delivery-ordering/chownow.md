@@ -88,10 +88,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.1
     band: developing
     in_catalog: true
-    kin_score: 41.3
+    kin_score: 47.7
     mcp: &id003
       status: none
     slug: clover
@@ -118,10 +118,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_readiness: 36.8
     band: exemplar
     in_catalog: true
-    kin_score: 76.3
+    kin_score: 76.7
     mcp: &id005
       status: none
     slug: doordash
@@ -148,10 +148,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id007
       source: https://github.com/google/mcp
       status: verified
@@ -179,10 +179,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.8
+    agent_readiness: 46.3
     band: strong
     in_catalog: true
-    kin_score: 61.3
+    kin_score: 58.5
     mcp: &id009
       status: none
     slug: grubhub
@@ -212,7 +212,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 15.0
+    kin_score: 15.1
     mcp: &id011
       source: https://github.com/globalpayments/mcp-server
       status: verified
@@ -243,7 +243,7 @@ integrations:
     agent_readiness: 28.2
     band: emerging
     in_catalog: true
-    kin_score: 19.6
+    kin_score: 20.1
     mcp: &id013
       status: none
     slug: revel-systems
@@ -269,17 +269,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: emerging
+    in_catalog: true
+    kin_score: 15.5
     mcp: &id015
       status: unchecked
     slug: skytab
-    status: queued for profiling
-    tags: &id016 []
-    url: null
+    status: profiled
+    tags: &id016
+    - Company
+    - Hospitality
+    - Point-of-Sale
+    - Restaurant
+    url: /providers/skytab/
   layer: domain
   name: SkyTab (Shift4)
   provider: skytab
@@ -296,10 +300,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 61.5
+    agent_readiness: 65.3
     band: exemplar
     in_catalog: true
-    kin_score: 78.2
+    kin_score: 75.7
     mcp: &id017
       source: https://developer.squareup.com/docs/mcp
       status: verified
@@ -327,10 +331,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.8
-    band: exemplar
+    agent_readiness: 38.3
+    band: strong
     in_catalog: true
-    kin_score: 68.3
+    kin_score: 65.1
     mcp: &id019
       status: none
     slug: toast
@@ -357,10 +361,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.1
-    band: developing
+    agent_readiness: 41.6
+    band: strong
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 57.0
     mcp: &id021
       status: none
     slug: uber-eats
@@ -387,10 +391,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 46.7
-    band: exemplar
+    agent_readiness: 47.7
+    band: strong
     in_catalog: true
-    kin_score: 68.2
+    kin_score: 66.4
     mcp: &id023
       source: https://github.com/Yelp/yelp-mcp
       status: verified
@@ -427,10 +431,10 @@ providers:
   tags: *id002
   url: null
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.1
   band: developing
   in_catalog: true
-  kin_score: 41.3
+  kin_score: 47.7
   mcp: *id003
   name: Clover
   slug: clover
@@ -438,10 +442,10 @@ providers:
   tags: *id004
   url: /providers/clover/
 - agent_band: agent-ready
-  agent_readiness: 34.8
+  agent_readiness: 36.8
   band: exemplar
   in_catalog: true
-  kin_score: 76.3
+  kin_score: 76.7
   mcp: *id005
   name: DoorDash
   slug: doordash
@@ -449,10 +453,10 @@ providers:
   tags: *id006
   url: /providers/doordash/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id007
   name: Google (Order with Google)
   slug: google
@@ -460,10 +464,10 @@ providers:
   tags: *id008
   url: /providers/google/
 - agent_band: agent-ready
-  agent_readiness: 46.8
+  agent_readiness: 46.3
   band: strong
   in_catalog: true
-  kin_score: 61.3
+  kin_score: 58.5
   mcp: *id009
   name: Grubhub
   slug: grubhub
@@ -474,7 +478,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 15.0
+  kin_score: 15.1
   mcp: *id011
   name: Heartland Genius
   slug: heartland-payment-systems
@@ -485,29 +489,29 @@ providers:
   agent_readiness: 28.2
   band: emerging
   in_catalog: true
-  kin_score: 19.6
+  kin_score: 20.1
   mcp: *id013
   name: Revel
   slug: revel-systems
   status: profiled
   tags: *id014
   url: /providers/revel-systems/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: emerging
+  in_catalog: true
+  kin_score: 15.5
   mcp: *id015
   name: SkyTab (Shift4)
   slug: skytab
-  status: queued for profiling
+  status: profiled
   tags: *id016
-  url: null
+  url: /providers/skytab/
 - agent_band: agent-native
-  agent_readiness: 61.5
+  agent_readiness: 65.3
   band: exemplar
   in_catalog: true
-  kin_score: 78.2
+  kin_score: 75.7
   mcp: *id017
   name: Square
   slug: square
@@ -515,10 +519,10 @@ providers:
   tags: *id018
   url: /providers/square/
 - agent_band: agent-ready
-  agent_readiness: 38.8
-  band: exemplar
+  agent_readiness: 38.3
+  band: strong
   in_catalog: true
-  kin_score: 68.3
+  kin_score: 65.1
   mcp: *id019
   name: Toast
   slug: toast
@@ -526,10 +530,10 @@ providers:
   tags: *id020
   url: /providers/toast/
 - agent_band: agent-ready
-  agent_readiness: 31.1
-  band: developing
+  agent_readiness: 41.6
+  band: strong
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 57.0
   mcp: *id021
   name: Uber Eats
   slug: uber-eats
@@ -537,10 +541,10 @@ providers:
   tags: *id022
   url: /providers/uber-eats/
 - agent_band: agent-native
-  agent_readiness: 46.7
-  band: exemplar
+  agent_readiness: 47.7
+  band: strong
   in_catalog: true
-  kin_score: 68.2
+  kin_score: 66.4
   mcp: *id023
   name: Yelp
   slug: yelp

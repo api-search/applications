@@ -84,10 +84,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id001
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -118,7 +118,7 @@ integrations:
     agent_readiness: 24.2
     band: thin
     in_catalog: true
-    kin_score: 28.8
+    kin_score: 27.9
     mcp: &id003
       source: https://github.com/cloudflare/mcp
       status: verified
@@ -146,10 +146,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.3
-    band: strong
+    agent_readiness: 45.1
+    band: exemplar
     in_catalog: true
-    kin_score: 62.4
+    kin_score: 72.9
     mcp: &id005
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -177,10 +177,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.5
+    kin_score: 70.9
     mcp: &id007
       source: https://github.com/ActiveCampaign/postmark-mcp
       status: verified
@@ -208,10 +208,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id009
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -239,7 +239,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -268,10 +268,10 @@ noindex: false
 permalink: /applications/event-ticketing/hi-events/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id001
   name: Anthropic
   slug: anthropic
@@ -282,7 +282,7 @@ providers:
   agent_readiness: 24.2
   band: thin
   in_catalog: true
-  kin_score: 28.8
+  kin_score: 27.9
   mcp: *id003
   name: Cloudflare Turnstile
   slug: cloudflare-turnstile
@@ -290,10 +290,10 @@ providers:
   tags: *id004
   url: /providers/cloudflare-turnstile/
 - agent_band: agent-ready
-  agent_readiness: 40.3
-  band: strong
+  agent_readiness: 45.1
+  band: exemplar
   in_catalog: true
-  kin_score: 62.4
+  kin_score: 72.9
   mcp: *id005
   name: Google Places
   slug: google-places
@@ -301,10 +301,10 @@ providers:
   tags: *id006
   url: /providers/google-places/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.5
+  kin_score: 70.9
   mcp: *id007
   name: Postmark
   slug: postmark
@@ -312,10 +312,10 @@ providers:
   tags: *id008
   url: /providers/postmark/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id009
   name: Sentry
   slug: sentry-system
@@ -323,7 +323,7 @@ providers:
   tags: *id010
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

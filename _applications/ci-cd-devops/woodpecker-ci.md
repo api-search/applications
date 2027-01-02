@@ -39,10 +39,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
+    agent_readiness: 55.4
     band: exemplar
     in_catalog: true
-    kin_score: 71.9
+    kin_score: 94.9
     mcp: &id001
       source: https://github.com/atlassian/atlassian-mcp-server
       status: verified
@@ -70,10 +70,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id003
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -101,10 +101,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.5
+    agent_readiness: 67.0
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 83.7
     mcp: &id005
       source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
       status: verified
@@ -130,10 +130,10 @@ noindex: false
 permalink: /applications/ci-cd-devops/woodpecker-ci/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 35.3
+  agent_readiness: 55.4
   band: exemplar
   in_catalog: true
-  kin_score: 71.9
+  kin_score: 94.9
   mcp: *id001
   name: Bitbucket Cloud + Data Center forges
   slug: bitbucket
@@ -141,10 +141,10 @@ providers:
   tags: *id002
   url: /providers/bitbucket/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id003
   name: GitHub forge (go-github)
   slug: github
@@ -152,10 +152,10 @@ providers:
   tags: *id004
   url: /providers/github/
 - agent_band: agent-native
-  agent_readiness: 54.5
+  agent_readiness: 67.0
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 83.7
   mcp: *id005
   name: GitLab forge (gitlab client-go)
   slug: gitlab

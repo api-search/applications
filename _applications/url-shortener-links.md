@@ -1981,12 +1981,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 40.3
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
+      kin_score: 84.3
       mcp:
         status: none
       name: SendGrid
@@ -2007,7 +2007,7 @@ stack:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 81.1
+      kin_score: 80.8
       mcp:
         source: https://developers.activecampaign.com/page/mcp
         status: documented
@@ -2024,12 +2024,12 @@ stack:
       tier: declared
       url: /providers/activecampaign/
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 64.0
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 80.4
+      kin_score: 80.1
       mcp:
         status: none
       name: Kit
@@ -2045,12 +2045,12 @@ stack:
       tier: declared
       url: /providers/convertkit/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -2066,55 +2066,12 @@ stack:
       tier: declared
       url: /providers/mailchimp/
     - agent_band: agent-ready
-      agent_readiness: 48.9
+      agent_readiness: 54.5
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 74.7
-      mcp:
-        status: none
-      name: GetResponse
-      slug: getresponse
-      sources:
-      - https://bitly.com/solutions/integrations/
-      status: profiled
-      tags:
-      - Email Marketing
-      - Landing Pages
-      - Marketing Automation
-      - Webinars
-      tier: declared
-      url: /providers/getresponse/
-    - agent_band: agent-ready
-      agent_readiness: 41.8
-      apps:
-      - Bitly
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.7
-      mcp:
-        source: https://github.com/aweber/aweber-mcp
-        status: verified
-      name: AWeber
-      slug: aweber
-      sources:
-      - https://bitly.com/solutions/integrations/
-      status: profiled
-      tags:
-      - Email
-      - Email Marketing
-      - Marketing Automation
-      - Newsletters
-      tier: declared
-      url: /providers/aweber/
-    - agent_band: agent-ready
-      agent_readiness: 53.4
-      apps:
-      - Bitly
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.4
+      kin_score: 72.3
       mcp:
         source: https://developers.mailerlite.com/
         status: documented
@@ -2131,12 +2088,55 @@ stack:
       tier: declared
       url: /providers/mailerlite/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 41.3
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 71.1
+      mcp:
+        source: https://github.com/aweber/aweber-mcp
+        status: verified
+      name: AWeber
+      slug: aweber
+      sources:
+      - https://bitly.com/solutions/integrations/
+      status: profiled
+      tags:
+      - Email
+      - Email Marketing
+      - Marketing Automation
+      - Newsletters
+      tier: declared
+      url: /providers/aweber/
+    - agent_band: agent-ready
+      agent_readiness: 53.3
+      apps:
+      - Bitly
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.3
+      mcp:
+        status: none
+      name: GetResponse
+      slug: getresponse
+      sources:
+      - https://bitly.com/solutions/integrations/
+      status: profiled
+      tags:
+      - Email Marketing
+      - Landing Pages
+      - Marketing Automation
+      - Webinars
+      tier: declared
+      url: /providers/getresponse/
+    - agent_band: agent-ready
+      agent_readiness: 33.3
+      apps:
+      - Bitly
+      band: strong
+      in_catalog: true
+      kin_score: 64.4
       mcp:
         status: none
       name: Constant Contact
@@ -2160,7 +2160,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 36.2
       apps:
       - Bitly
       band: exemplar
@@ -2181,12 +2181,12 @@ stack:
       tier: declared
       url: /providers/ghost-org/
     - agent_band: agent-ready
-      agent_readiness: 62.5
+      agent_readiness: 61.2
       apps:
       - Bitly
       band: strong
       in_catalog: true
-      kin_score: 60.5
+      kin_score: 60.7
       mcp:
         source: https://developers.webflow.com/mcp/reference/overview
         status: verified
@@ -2203,12 +2203,12 @@ stack:
       tier: declared
       url: /providers/webflow/
     - agent_band: agent-ready
-      agent_readiness: 49.5
+      agent_readiness: 50.2
       apps:
       - Bitly
       band: strong
       in_catalog: true
-      kin_score: 58.6
+      kin_score: 58.3
       mcp:
         status: unknown
       name: Leadpages
@@ -2224,12 +2224,12 @@ stack:
       tier: declared
       url: /providers/leadpages/
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 31.6
       apps:
       - Bitly
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.9
       mcp:
         source: https://github.com/WordPress/mcp-adapter
         status: verified
@@ -2246,12 +2246,12 @@ stack:
       tier: declared
       url: /providers/wordpress/
     - agent_band: agent-ready
-      agent_readiness: 55.2
+      agent_readiness: 55.8
       apps:
       - Bitly
       band: developing
       in_catalog: true
-      kin_score: 43.9
+      kin_score: 44.8
       mcp:
         source: https://github.com/contentful/contentful-mcp-server
         status: verified
@@ -2276,7 +2276,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Dub
       band: exemplar
@@ -2298,12 +2298,12 @@ stack:
       tier: observed
       url: /providers/stripe/
     - agent_band: agent-ready
-      agent_readiness: 42.1
+      agent_readiness: 40.8
       apps:
       - Dub
       band: exemplar
       in_catalog: true
-      kin_score: 73.4
+      kin_score: 71.9
       mcp:
         source: https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
         status: verified
@@ -2320,12 +2320,12 @@ stack:
       tier: observed
       url: /providers/google-ads/
     - agent_band: agent-native
-      agent_readiness: 58.7
+      agent_readiness: 63.6
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.0
       mcp:
         source: https://developers.klaviyo.com/en/docs/klaviyo_mcp_server
         status: verified
@@ -2342,12 +2342,12 @@ stack:
       tier: declared
       url: /providers/klaviyo/
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 28.6
       apps:
       - Short.io
       band: developing
       in_catalog: true
-      kin_score: 51.1
+      kin_score: 51.2
       mcp:
         status: none
       name: AdRoll
@@ -2362,13 +2362,13 @@ stack:
       - Retargeting
       tier: declared
       url: /providers/adroll/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Short.io
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Meta Pixel
@@ -2392,13 +2392,13 @@ stack:
       via_parent: Digital Marketing Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.2
+      agent_readiness: 60.4
       apps:
       - Dub
       - Shlink
       band: exemplar
       in_catalog: true
-      kin_score: 73.0
+      kin_score: 73.1
       mcp:
         source: https://dev.bitly.com/bitly-mcp/
         status: verified
@@ -2421,7 +2421,7 @@ stack:
       - Shlink
       band: emerging
       in_catalog: true
-      kin_score: 20.4
+      kin_score: 20.5
       mcp:
         status: none
       name: YOURLS
@@ -2442,7 +2442,7 @@ stack:
       - Shlink
       band: minimal
       in_catalog: true
-      kin_score: 3.3
+      kin_score: 2.6
       mcp:
         status: none
       name: Kutt
@@ -2464,12 +2464,12 @@ stack:
       via_parent: Customer Feedback Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.6
+      agent_readiness: 49.0
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 70.2
+      kin_score: 70.7
       mcp:
         source: https://github.com/jotform/mcp-server
         status: verified
@@ -2486,12 +2486,12 @@ stack:
       tier: declared
       url: /providers/jotform/
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Bitly
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.1
+      kin_score: 65.6
       mcp:
         status: none
       name: Google Forms
@@ -2512,7 +2512,7 @@ stack:
       - Bitly
       band: thin
       in_catalog: true
-      kin_score: 36.0
+      kin_score: 36.6
       mcp:
         source: https://www.typeform.com/developers/mcp
         status: verified
@@ -2529,12 +2529,12 @@ stack:
       tier: declared
       url: /providers/typeform/
     - agent_band: agent-ready
-      agent_readiness: 46.9
+      agent_readiness: 48.7
       apps:
       - Bitly
       band: thin
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 36.5
       mcp:
         source: https://www.surveymonkey.com/apps/
         status: documented
@@ -2559,13 +2559,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Bitly
       - Short.io
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -2583,12 +2583,12 @@ stack:
       tier: declared
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 41.3
+      agent_readiness: 50.9
       apps:
       - Shlink
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 73.3
       mcp:
         source: https://github.com/matomo-org/plugin-McpServer
         status: verified
@@ -2610,7 +2610,7 @@ stack:
       - Bitly
       band: strong
       in_catalog: true
-      kin_score: 65.0
+      kin_score: 63.9
       mcp:
         status: none
       name: Adobe Analytics
@@ -2639,7 +2639,7 @@ stack:
       - Sink
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp: &id003
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -2656,12 +2656,12 @@ stack:
       tier: observed
       url: /providers/cloudflare/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 37.5
       apps:
       - Dub
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 46.4
+      kin_score: 71.6
       mcp:
         source: https://www.tinybird.co/docs/forward/analytics-agents/mcp
         status: verified
@@ -2710,7 +2710,7 @@ stack:
       - Short.io
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Twilio Segment
@@ -2736,13 +2736,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Bitly
       - Dub
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2760,12 +2760,12 @@ stack:
       tier: observed
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2789,15 +2789,15 @@ stack:
       url: /capabilities/device-ip-location/
       via_parent: Device & IP Location
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.7
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - Kutt
       - Shlink
       - YOURLS
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 33.9
       mcp:
         status: none
       name: MaxMind GeoLite2
@@ -2823,12 +2823,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 29.0
       apps:
       - Bitly
       band: strong
       in_catalog: true
-      kin_score: 60.7
+      kin_score: 61.7
       mcp:
         status: none
       name: Pardot
@@ -2844,12 +2844,12 @@ stack:
       tier: declared
       url: /providers/pardot/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 29.9
       apps:
       - Bitly
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 57.8
       mcp:
         status: none
       name: Marketo
@@ -2865,12 +2865,12 @@ stack:
       tier: declared
       url: /providers/marketo/
     - agent_band: agent-ready
-      agent_readiness: 34.2
+      agent_readiness: 31.3
       apps:
       - Bitly
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 57.0
       mcp:
         status: none
       name: Oracle Eloqua
@@ -2899,7 +2899,7 @@ stack:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 72.8
+      kin_score: 73.0
       mcp:
         status: none
       name: Hootsuite
@@ -2915,12 +2915,12 @@ stack:
       tier: declared
       url: /providers/hootsuite/
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 46.2
       apps:
       - Bitly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.9
+      kin_score: 67.4
       mcp:
         status: none
       name: Buffer
@@ -2941,7 +2941,7 @@ stack:
       - Bitly
       band: strong
       in_catalog: true
-      kin_score: 54.8
+      kin_score: 55.0
       mcp:
         status: none
       name: Sprout Social
@@ -2965,12 +2965,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.0
+      agent_readiness: 57.1
       apps:
       - Dub
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 70.9
       mcp:
         source: https://vercel.com/docs/mcp/vercel-mcp
         status: verified
@@ -3017,13 +3017,13 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - Bitly
       - Dub
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -3049,12 +3049,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Dub
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -3071,12 +3071,12 @@ stack:
       tier: observed
       url: /providers/appsflyer/
     - agent_band: agent-ready
-      agent_readiness: 48.9
+      agent_readiness: 49.7
       apps:
       - Dub
       band: strong
       in_catalog: true
-      kin_score: 65.9
+      kin_score: 65.7
       mcp:
         status: none
       name: Singular
@@ -3100,7 +3100,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Bitly
       band: exemplar
@@ -3115,13 +3115,13 @@ stack:
       tags: *id002
       tier: declared
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Bitly
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -3146,12 +3146,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -3167,12 +3167,12 @@ stack:
       tier: declared
       url: /providers/linkedin/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.3
       apps:
       - Bitly
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 65.5
       mcp:
         source: https://github.com/reddit/devvit-mcp
         status: verified
@@ -3197,12 +3197,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Bitly
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -3218,12 +3218,12 @@ stack:
       tier: declared
       url: /providers/youtube/
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 40.8
       apps:
       - Bitly
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 55.7
       mcp:
         status: none
       name: Twitch
@@ -3247,12 +3247,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.6
+      agent_readiness: 22.0
       apps:
       - Bitly
       band: developing
       in_catalog: true
-      kin_score: 45.7
+      kin_score: 46.2
       mcp:
         status: none
       name: Qualtrics
@@ -3276,12 +3276,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.4
+      agent_readiness: 57.9
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 71.6
       mcp:
         source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
         status: verified
@@ -3306,12 +3306,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 70.0
+      agent_readiness: 72.2
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 87.3
+      kin_score: 84.6
       mcp:
         source: https://www.canva.dev/docs/mcp/
         status: verified
@@ -3335,13 +3335,13 @@ stack:
       url: /capabilities/market-financial-data/
       via_parent: Market & Financial Data
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 32.8
+    - agent_band: agent-native
+      agent_readiness: 49.9
       apps:
       - Dub
       band: thin
       in_catalog: true
-      kin_score: 30.5
+      kin_score: 33.0
       mcp:
         source: https://currencyapi.com/docs/mcp
         status: verified
@@ -3366,12 +3366,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -3396,12 +3396,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Short.io
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -3427,14 +3427,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Bitly
       - Dub
       - Short.io
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -3453,12 +3453,12 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Bitly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -3474,12 +3474,12 @@ stack:
       tier: declared
       url: /providers/microsoft-teams/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Bitly
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -3503,14 +3503,14 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Bitly
       - Dub
       - Short.io
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -3529,34 +3529,12 @@ stack:
       tier: observed
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 43.0
-      apps:
-      - Short.io
-      band: developing
-      in_catalog: true
-      kin_score: 43.4
-      mcp:
-        source: https://github.com/integromat/make-mcp-server
-        status: verified
-      name: Make
-      slug: make
-      sources:
-      - https://short.io/integrations/
-      status: profiled
-      tags:
-      - Automation
-      - Integration
-      - No-Code
-      - iPaaS
-      tier: declared
-      url: /providers/make/
-    - agent_band: agent-ready
-      agent_readiness: 42.4
+      agent_readiness: 44.0
       apps:
       - Bitly
-      band: emerging
+      band: developing
       in_catalog: true
-      kin_score: 24.1
+      kin_score: 51.7
       mcp:
         source: https://github.com/IFTTT/ifttt-plugins
         status: verified
@@ -3572,6 +3550,28 @@ stack:
       - iPaaS
       tier: declared
       url: /providers/ifttt/
+    - agent_band: agent-ready
+      agent_readiness: 44.5
+      apps:
+      - Short.io
+      band: developing
+      in_catalog: true
+      kin_score: 45.1
+      mcp:
+        source: https://github.com/integromat/make-mcp-server
+        status: verified
+      name: Make
+      slug: make
+      sources:
+      - https://short.io/integrations/
+      status: profiled
+      tags:
+      - Automation
+      - Integration
+      - No-Code
+      - iPaaS
+      tier: declared
+      url: /providers/make/
   - capability:
       attribution: Turbo EA
       id: BC-900.30
@@ -3581,34 +3581,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 58.8
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 72.6
-      mcp:
-        source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
-        status: verified
-      name: ClickUp
-      slug: clickup
-      sources:
-      - https://bitly.com/solutions/integrations/
-      status: profiled
-      tags:
-      - Collaboration
-      - Productivity
-      - Project Management
-      - Work Management
-      tier: declared
-      url: /providers/clickup/
-    - agent_band: agent-ready
-      agent_readiness: 55.3
-      apps:
-      - Bitly
-      band: exemplar
-      in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -3624,13 +3602,35 @@ stack:
       - Project Management
       tier: declared
       url: /providers/asana/
+    - agent_band: agent-ready
+      agent_readiness: 58.1
+      apps:
+      - Bitly
+      band: exemplar
+      in_catalog: true
+      kin_score: 72.5
+      mcp:
+        source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
+        status: verified
+      name: ClickUp
+      slug: clickup
+      sources:
+      - https://bitly.com/solutions/integrations/
+      status: profiled
+      tags:
+      - Collaboration
+      - Productivity
+      - Project Management
+      - Work Management
+      tier: declared
+      url: /providers/clickup/
     - agent_band: agent-aware
       agent_readiness: 20.7
       apps:
       - Bitly
       band: developing
       in_catalog: true
-      kin_score: 41.4
+      kin_score: 43.0
       mcp:
         source: https://github.com/smartsheet-platform/smar-mcp
         status: verified
@@ -3647,12 +3647,12 @@ stack:
       tier: declared
       url: /providers/smartsheet/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 54.1
       apps:
       - Bitly
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -3682,7 +3682,7 @@ stack:
       - Sink
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp: *id003
       name: Cloudflare Workers KV/D1
       slug: cloudflare
@@ -3693,12 +3693,12 @@ stack:
       tier: observed
       url: /providers/cloudflare/
     - agent_band: agent-ready
-      agent_readiness: 46.7
+      agent_readiness: 48.5
       apps:
       - Dub
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 38.1
       mcp:
         source: https://github.com/upstash/mcp-server
         status: verified
@@ -3715,12 +3715,12 @@ stack:
       tier: observed
       url: /providers/upstash/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 30.5
       apps:
       - Dub
       band: thin
       in_catalog: true
-      kin_score: 28.0
+      kin_score: 32.1
       mcp:
         source: https://github.com/planetscale/mcp-server
         status: verified
@@ -3745,34 +3745,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 65.0
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 67.2
-      mcp:
-        source: https://docs.cloud.google.com/mcp/supported-products
-        status: verified
-      name: Google Docs
-      slug: google-docs
-      sources:
-      - https://bitly.com/solutions/integrations/
-      status: profiled
-      tags:
-      - Collaboration
-      - Documents
-      - Google Workspace
-      - Productivity
-      tier: declared
-      url: /providers/google-docs/
-    - agent_band: agent-ready
-      agent_readiness: 56.8
-      apps:
-      - Bitly
-      band: strong
-      in_catalog: true
-      kin_score: 65.3
+      kin_score: 78.8
       mcp:
         source: https://developers.notion.com/docs/mcp
         status: verified
@@ -3788,6 +3766,28 @@ stack:
       - Notes
       tier: declared
       url: /providers/notion/
+    - agent_band: agent-ready
+      agent_readiness: 45.5
+      apps:
+      - Bitly
+      band: exemplar
+      in_catalog: true
+      kin_score: 73.3
+      mcp:
+        source: https://docs.cloud.google.com/mcp/supported-products
+        status: verified
+      name: Google Docs
+      slug: google-docs
+      sources:
+      - https://bitly.com/solutions/integrations/
+      status: profiled
+      tags:
+      - Collaboration
+      - Documents
+      - Google Workspace
+      - Productivity
+      tier: declared
+      url: /providers/google-docs/
   - capability:
       attribution: API Evangelist extension
       id: AE-160.10.30
@@ -3797,12 +3797,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Dub
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -3819,12 +3819,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Dub
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -3848,12 +3848,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 52.9
       apps:
       - Bitly
       band: exemplar
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 75.9
       mcp:
         source: https://github.com/Airtable/airtable-mcp-cli
         status: verified
@@ -3870,12 +3870,12 @@ stack:
       tier: declared
       url: /providers/airtable/
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Bitly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -3898,12 +3898,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 52.6
       apps:
       - Dub
       band: strong
       in_catalog: true
-      kin_score: 61.8
+      kin_score: 62.3
       mcp:
         source: https://github.com/team-plain/cursor-plugin-mcp
         status: verified
@@ -3933,7 +3933,7 @@ stack:
       - Shlink
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 29.4
       mcp:
         status: none
       name: RabbitMQ
@@ -3957,12 +3957,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.7
+      agent_readiness: 55.8
       apps:
       - Dub
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 37.3
+      kin_score: 62.0
       mcp:
         source: https://github.com/axiomhq/mcp-server-axiom
         status: verified
@@ -3987,7 +3987,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Dub
       band: exemplar
@@ -4011,12 +4011,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.6
+      agent_readiness: 56.1
       apps:
       - Dub
       band: developing
       in_catalog: true
-      kin_score: 39.4
+      kin_score: 45.2
       mcp:
         status: none
       name: Unsplash
@@ -4040,12 +4040,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Bitly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -4075,7 +4075,7 @@ stack:
       - Sink
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp: *id003
       name: Cloudflare R2
       slug: cloudflare
@@ -4099,7 +4099,7 @@ stack:
       - Sink
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp: *id003
       name: Cloudflare Access
       slug: cloudflare
@@ -4117,13 +4117,13 @@ stack:
       url: /capabilities/email/
       via_parent: Email
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 49.8
+    - agent_band: agent-native
+      agent_readiness: 69.7
       apps:
       - Dub
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 69.7
       mcp:
         source: https://resend.com/docs/mcp-server
         status: verified
@@ -4148,12 +4148,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Bitly
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -4178,12 +4178,12 @@ stack:
       via_parent: Web Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 62.1
       apps:
       - Dub
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 64.3
       mcp:
         source: https://docs.firecrawl.dev/mcp-server
         status: verified
@@ -4209,13 +4209,29 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
+    - agent_band: agent-native
+      agent_readiness: 69.4
+      apps:
+      - Sink
+      band: exemplar
+      in_catalog: true
+      kin_score: 89.9
+      mcp: *id003
+      name: Cloudflare Workers AI
+      slug: cloudflare
+      sources:
+      - https://github.com/ccbikai/Sink/blob/master/wrangler.jsonc
+      status: profiled
+      tags: *id004
+      tier: observed
+      url: /providers/cloudflare/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - Dub
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -4231,22 +4247,6 @@ stack:
       - LLM
       tier: observed
       url: /providers/anthropic/
-    - agent_band: agent-native
-      agent_readiness: 69.4
-      apps:
-      - Sink
-      band: exemplar
-      in_catalog: true
-      kin_score: 82.5
-      mcp: *id003
-      name: Cloudflare Workers AI
-      slug: cloudflare
-      sources:
-      - https://github.com/ccbikai/Sink/blob/master/wrangler.jsonc
-      status: profiled
-      tags: *id004
-      tier: observed
-      url: /providers/cloudflare/
   layer: agent
 summary:
   coverage_pct: 98.8
@@ -4259,7 +4259,7 @@ summary:
     unchecked: 1
     verified: 47
   mcp_verified: 47
-  mean_kin_score: 60.0
+  mean_kin_score: 63.0
   observed: 32
   queued: 1
   reference_apps: 7

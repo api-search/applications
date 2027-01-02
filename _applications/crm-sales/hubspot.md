@@ -67,10 +67,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id002
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -113,10 +113,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
+    agent_readiness: 59.7
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 74.9
     mcp: &id008
       source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
       status: verified
@@ -147,7 +147,7 @@ integrations:
     agent_readiness: 25.6
     band: thin
     in_catalog: true
-    kin_score: 32.4
+    kin_score: 31.1
     mcp: &id010
       status: none
     slug: wootric
@@ -174,10 +174,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id004
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -205,10 +205,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.8
+    kin_score: 70.2
     mcp: &id006
       source: https://github.com/microsoft/mcp
       status: verified
@@ -234,10 +234,10 @@ noindex: false
 permalink: /applications/crm-sales/hubspot/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id002
   name: Firebase (Analytics)
   slug: google-firebase
@@ -245,10 +245,10 @@ providers:
   tags: *id003
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id004
   name: Gmail
   slug: google-gmail
@@ -256,10 +256,10 @@ providers:
   tags: *id005
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.8
+  kin_score: 70.2
   mcp: *id006
   name: Microsoft Outlook
   slug: microsoft-outlook
@@ -267,10 +267,10 @@ providers:
   tags: *id007
   url: /providers/microsoft-outlook/
 - agent_band: agent-ready
-  agent_readiness: 44.8
+  agent_readiness: 59.7
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 74.9
   mcp: *id008
   name: New Relic
   slug: new-relic
@@ -281,7 +281,7 @@ providers:
   agent_readiness: 25.6
   band: thin
   in_catalog: true
-  kin_score: 32.4
+  kin_score: 31.1
   mcp: *id010
   name: Wootric
   slug: wootric

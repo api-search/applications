@@ -213,10 +213,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.8
-    band: thin
+    agent_readiness: 38.1
+    band: developing
     in_catalog: true
-    kin_score: 38.5
+    kin_score: 46.9
     mcp: &id004
       status: unknown
     slug: acko
@@ -246,7 +246,7 @@ integrations:
     agent_readiness: 41.2
     band: thin
     in_catalog: true
-    kin_score: 35.3
+    kin_score: 35.5
     mcp: &id006
       status: unknown
     slug: billdesk
@@ -273,10 +273,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.8
-    band: thin
+    agent_readiness: 57.8
+    band: strong
     in_catalog: true
-    kin_score: 32.4
+    kin_score: 57.5
     mcp: &id008
       status: none
     slug: checkr
@@ -303,10 +303,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.6
+    agent_readiness: 47.3
     band: strong
     in_catalog: true
-    kin_score: 61.4
+    kin_score: 61.8
     mcp: &id010
       source: https://docs.clevertap.com/docs/clevertap-mcp
       status: documented
@@ -337,7 +337,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.2
+    kin_score: 16.8
     mcp: &id012
       status: unknown
     slug: digilocker
@@ -364,7 +364,7 @@ integrations:
     agent_readiness: 25.8
     band: thin
     in_catalog: true
-    kin_score: 27.7
+    kin_score: 27.9
     mcp: &id014
       source: https://github.com/exotel/ExotelMCP
       status: verified
@@ -407,10 +407,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id016
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -438,10 +438,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.9
+    agent_readiness: 36.4
     band: exemplar
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 72.8
     mcp: &id018
       status: none
     slug: google-translate
@@ -468,10 +468,10 @@ integrations:
   credit: null
   facts: &id002
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id020
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -514,10 +514,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.0
+    agent_readiness: 34.6
     band: developing
     in_catalog: true
-    kin_score: 51.0
+    kin_score: 51.7
     mcp: &id022
       status: unknown
     slug: gridline
@@ -543,11 +543,11 @@ integrations:
     via_parent: SMS & Messaging Apps
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.7
-    band: emerging
+    agent_band: agent-ready
+    agent_readiness: 29.6
+    band: thin
     in_catalog: true
-    kin_score: 24.9
+    kin_score: 26.8
     mcp: &id024
       status: none
     slug: gupshup
@@ -603,11 +603,11 @@ integrations:
     via_parent: Identity Verification
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.2
+    agent_band: agent-ready
+    agent_readiness: 29.6
     band: thin
     in_catalog: true
-    kin_score: 32.9
+    kin_score: 34.5
     mcp: &id028
       status: none
     slug: hyperverge
@@ -633,17 +633,21 @@ integrations:
     via_parent: Identity Verification
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: emerging
+    in_catalog: true
+    kin_score: 18.8
     mcp: &id030
       status: unchecked
     slug: idfy
-    status: queued for profiling
-    tags: &id031 []
-    url: null
+    status: profiled
+    tags: &id031
+    - Compliance
+    - Fraud Prevention
+    - Identity Verification
+    - Trust Stack
+    url: /providers/idfy/
   layer: domain
   name: IDfy
   provider: idfy
@@ -663,7 +667,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.8
+    kin_score: 14.0
     mcp: &id032
       status: unknown
     slug: iffco-tokio
@@ -690,10 +694,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.3
+    agent_readiness: 64.9
     band: exemplar
     in_catalog: true
-    kin_score: 86.9
+    kin_score: 85.6
     mcp: &id034
       source: https://www.infobip.com/docs/mcp
       status: verified
@@ -720,11 +724,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.4
-    band: emerging
+    agent_band: agent-ready
+    agent_readiness: 29.3
+    band: thin
     in_catalog: true
-    kin_score: 25.2
+    kin_score: 27.6
     mcp: &id036
       source: https://github.com/juspay/juspay-mcp
       status: verified
@@ -752,10 +756,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
-    band: developing
+    agent_readiness: 30.6
+    band: strong
     in_catalog: true
-    kin_score: 47.3
+    kin_score: 55.8
     mcp: &id038
       status: none
     slug: kaleyra
@@ -782,10 +786,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 27.2
-    band: developing
+    agent_readiness: 24.8
+    band: thin
     in_catalog: true
-    kin_score: 39.4
+    kin_score: 38.7
     mcp: &id040
       status: none
     slug: kapture-cx
@@ -841,7 +845,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.7
+    kin_score: 7.0
     mcp: &id044
       status: none
     slug: mappls
@@ -868,10 +872,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 65.1
+    agent_readiness: 65.2
     band: exemplar
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 66.8
     mcp: &id046
       status: none
     slug: moengage
@@ -901,7 +905,7 @@ integrations:
     agent_readiness: 12.4
     band: thin
     in_catalog: true
-    kin_score: 35.4
+    kin_score: 36.5
     mcp: &id048
       source: https://github.com/nextbillion-ai/nextbillion-mcp
       status: verified
@@ -932,7 +936,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.2
+    kin_score: 5.3
     mcp: &id050
       status: none
     slug: opentripplanner
@@ -962,7 +966,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.5
+    kin_score: 4.7
     mcp: &id052
       status: none
     slug: osrm
@@ -989,10 +993,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 26.9
+    agent_readiness: 27.7
     band: thin
     in_catalog: true
-    kin_score: 35.0
+    kin_score: 36.2
     mcp: &id054
       status: unknown
     slug: ozonetel
@@ -1022,7 +1026,7 @@ integrations:
     agent_readiness: 23.3
     band: emerging
     in_catalog: true
-    kin_score: 24.4
+    kin_score: 26.3
     mcp: &id056
       source: https://registry.modelcontextprotocol.io/v0/servers?search=paytm
       status: verified
@@ -1050,10 +1054,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.7
+    agent_readiness: 52.0
     band: strong
     in_catalog: true
-    kin_score: 58.3
+    kin_score: 59.6
     mcp: &id058
       source: https://github.com/SAP/mdk-mcp-server
       status: verified
@@ -1081,10 +1085,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.3
+    agent_readiness: 24.9
     band: strong
     in_catalog: true
-    kin_score: 56.5
+    kin_score: 62.9
     mcp: &id060
       status: none
     slug: signzy
@@ -1111,10 +1115,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id062
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -1142,7 +1146,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -1173,10 +1177,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.7
+    agent_readiness: 33.3
     band: strong
     in_catalog: true
-    kin_score: 57.4
+    kin_score: 56.6
     mcp: &id066
       status: unknown
     slug: tata-communications
@@ -1203,10 +1207,10 @@ integrations:
   credit: null
   facts: &id003
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id068
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -1248,17 +1252,18 @@ integrations:
     via_parent: SMS & Messaging Apps
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: minimal
+    in_catalog: true
+    kin_score: 0.4
     mcp: &id070
       status: unchecked
     slug: valuefirst
-    status: queued for profiling
-    tags: &id071 []
-    url: null
+    status: profiled
+    tags: &id071
+    - Company
+    url: /providers/valuefirst/
   layer: common
   name: ValueFirst
   provider: valuefirst
@@ -1275,10 +1280,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.0
+    agent_readiness: 44.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.8
+    kin_score: 70.0
     mcp: &id072
       source: https://github.com/Vonage/vonage-mcp-server-documentation
       status: verified
@@ -1306,10 +1311,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 50.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.3
+    kin_score: 73.7
     mcp: &id074
       status: none
     slug: whatsapp
@@ -1362,10 +1367,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 36.6
     band: exemplar
     in_catalog: true
-    kin_score: 72.4
+    kin_score: 77.2
     mcp: &id078
       status: none
     slug: zendesk
@@ -1390,10 +1395,10 @@ noindex: false
 permalink: /applications/ride-hailing-mobility/namma-yatri/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 29.8
-  band: thin
+  agent_readiness: 38.1
+  band: developing
   in_catalog: true
-  kin_score: 38.5
+  kin_score: 46.9
   mcp: *id004
   name: Acko
   slug: acko
@@ -1404,7 +1409,7 @@ providers:
   agent_readiness: 41.2
   band: thin
   in_catalog: true
-  kin_score: 35.3
+  kin_score: 35.5
   mcp: *id006
   name: BillDesk
   slug: billdesk
@@ -1412,10 +1417,10 @@ providers:
   tags: *id007
   url: /providers/billdesk/
 - agent_band: agent-ready
-  agent_readiness: 52.8
-  band: thin
+  agent_readiness: 57.8
+  band: strong
   in_catalog: true
-  kin_score: 32.4
+  kin_score: 57.5
   mcp: *id008
   name: Checkr
   slug: checkr
@@ -1423,10 +1428,10 @@ providers:
   tags: *id009
   url: /providers/checkr/
 - agent_band: agent-ready
-  agent_readiness: 47.6
+  agent_readiness: 47.3
   band: strong
   in_catalog: true
-  kin_score: 61.4
+  kin_score: 61.8
   mcp: *id010
   name: CleverTap
   slug: clevertap
@@ -1437,7 +1442,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.2
+  kin_score: 16.8
   mcp: *id012
   name: DigiLocker
   slug: digilocker
@@ -1448,7 +1453,7 @@ providers:
   agent_readiness: 25.8
   band: thin
   in_catalog: true
-  kin_score: 27.7
+  kin_score: 27.9
   mcp: *id014
   name: Exotel
   slug: exotel
@@ -1456,10 +1461,10 @@ providers:
   tags: *id015
   url: /providers/exotel/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id016
   name: Firebase
   slug: google-firebase
@@ -1467,10 +1472,10 @@ providers:
   tags: *id017
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 33.9
+  agent_readiness: 36.4
   band: exemplar
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 72.8
   mcp: *id018
   name: Google Cloud Translation
   slug: google-translate
@@ -1478,10 +1483,10 @@ providers:
   tags: *id019
   url: /providers/google-translate/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id020
   name: Google Maps Platform
   slug: google-maps
@@ -1489,21 +1494,21 @@ providers:
   tags: *id021
   url: /providers/google-maps/
 - agent_band: agent-ready
-  agent_readiness: 37.0
+  agent_readiness: 34.6
   band: developing
   in_catalog: true
-  kin_score: 51.0
+  kin_score: 51.7
   mcp: *id022
   name: Gridline
   slug: gridline
   status: profiled
   tags: *id023
   url: /providers/gridline/
-- agent_band: agent-aware
-  agent_readiness: 24.7
-  band: emerging
+- agent_band: agent-ready
+  agent_readiness: 29.6
+  band: thin
   in_catalog: true
-  kin_score: 24.9
+  kin_score: 26.8
   mcp: *id024
   name: Gupshup
   slug: gupshup
@@ -1521,33 +1526,33 @@ providers:
   status: profiled
   tags: *id027
   url: /providers/hdfc-bank/
-- agent_band: agent-aware
-  agent_readiness: 27.2
+- agent_band: agent-ready
+  agent_readiness: 29.6
   band: thin
   in_catalog: true
-  kin_score: 32.9
+  kin_score: 34.5
   mcp: *id028
   name: HyperVerge
   slug: hyperverge
   status: profiled
   tags: *id029
   url: /providers/hyperverge/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
-  mcp: *id030
-  name: IDfy
-  slug: idfy
-  status: queued for profiling
-  tags: *id031
-  url: null
 - agent_band: human-only
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.8
+  kin_score: 18.8
+  mcp: *id030
+  name: IDfy
+  slug: idfy
+  status: profiled
+  tags: *id031
+  url: /providers/idfy/
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: emerging
+  in_catalog: true
+  kin_score: 14.0
   mcp: *id032
   name: IFFCO-Tokio General Insurance
   slug: iffco-tokio
@@ -1555,21 +1560,21 @@ providers:
   tags: *id033
   url: /providers/iffco-tokio/
 - agent_band: agent-ready
-  agent_readiness: 61.3
+  agent_readiness: 64.9
   band: exemplar
   in_catalog: true
-  kin_score: 86.9
+  kin_score: 85.6
   mcp: *id034
   name: Infobip
   slug: infobip
   status: profiled
   tags: *id035
   url: /providers/infobip/
-- agent_band: agent-aware
-  agent_readiness: 26.4
-  band: emerging
+- agent_band: agent-ready
+  agent_readiness: 29.3
+  band: thin
   in_catalog: true
-  kin_score: 25.2
+  kin_score: 27.6
   mcp: *id036
   name: Juspay
   slug: juspay
@@ -1577,10 +1582,10 @@ providers:
   tags: *id037
   url: /providers/juspay/
 - agent_band: agent-ready
-  agent_readiness: 28.7
-  band: developing
+  agent_readiness: 30.6
+  band: strong
   in_catalog: true
-  kin_score: 47.3
+  kin_score: 55.8
   mcp: *id038
   name: Kaleyra
   slug: kaleyra
@@ -1588,10 +1593,10 @@ providers:
   tags: *id039
   url: /providers/kaleyra/
 - agent_band: agent-aware
-  agent_readiness: 27.2
-  band: developing
+  agent_readiness: 24.8
+  band: thin
   in_catalog: true
-  kin_score: 39.4
+  kin_score: 38.7
   mcp: *id040
   name: Kapture CX
   slug: kapture-cx
@@ -1613,7 +1618,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.7
+  kin_score: 7.0
   mcp: *id044
   name: MapmyIndia (Mappls)
   slug: mappls
@@ -1621,10 +1626,10 @@ providers:
   tags: *id045
   url: /providers/mappls/
 - agent_band: agent-native
-  agent_readiness: 65.1
+  agent_readiness: 65.2
   band: exemplar
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 66.8
   mcp: *id046
   name: MoEngage
   slug: moengage
@@ -1635,7 +1640,7 @@ providers:
   agent_readiness: 12.4
   band: thin
   in_catalog: true
-  kin_score: 35.4
+  kin_score: 36.5
   mcp: *id048
   name: NextBillion.ai
   slug: nextbillion-ai
@@ -1646,7 +1651,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.2
+  kin_score: 5.3
   mcp: *id050
   name: OpenTripPlanner (self-hosted)
   slug: opentripplanner
@@ -1657,7 +1662,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.5
+  kin_score: 4.7
   mcp: *id052
   name: OSRM (Project OSRM, self-hosted)
   slug: osrm
@@ -1665,10 +1670,10 @@ providers:
   tags: *id053
   url: /providers/osrm/
 - agent_band: agent-aware
-  agent_readiness: 26.9
+  agent_readiness: 27.7
   band: thin
   in_catalog: true
-  kin_score: 35.0
+  kin_score: 36.2
   mcp: *id054
   name: Ozonetel
   slug: ozonetel
@@ -1679,7 +1684,7 @@ providers:
   agent_readiness: 23.3
   band: emerging
   in_catalog: true
-  kin_score: 24.4
+  kin_score: 26.3
   mcp: *id056
   name: Paytm
   slug: paytm
@@ -1687,10 +1692,10 @@ providers:
   tags: *id057
   url: /providers/paytm/
 - agent_band: agent-ready
-  agent_readiness: 58.7
+  agent_readiness: 52.0
   band: strong
   in_catalog: true
-  kin_score: 58.3
+  kin_score: 59.6
   mcp: *id058
   name: SAP
   slug: sap
@@ -1698,10 +1703,10 @@ providers:
   tags: *id059
   url: /providers/sap/
 - agent_band: agent-aware
-  agent_readiness: 21.3
+  agent_readiness: 24.9
   band: strong
   in_catalog: true
-  kin_score: 56.5
+  kin_score: 62.9
   mcp: *id060
   name: Signzy
   slug: signzy
@@ -1709,10 +1714,10 @@ providers:
   tags: *id061
   url: /providers/signzy/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id062
   name: Slack
   slug: slack
@@ -1720,7 +1725,7 @@ providers:
   tags: *id063
   url: /providers/slack/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -1731,10 +1736,10 @@ providers:
   tags: *id065
   url: /providers/stripe/
 - agent_band: agent-ready
-  agent_readiness: 32.7
+  agent_readiness: 33.3
   band: strong
   in_catalog: true
-  kin_score: 57.4
+  kin_score: 56.6
   mcp: *id066
   name: Tata Communications
   slug: tata-communications
@@ -1742,32 +1747,32 @@ providers:
   tags: *id067
   url: /providers/tata-communications/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id068
   name: Twilio
   slug: twilio
   status: profiled
   tags: *id069
   url: /providers/twilio/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: minimal
+  in_catalog: true
+  kin_score: 0.4
   mcp: *id070
   name: ValueFirst
   slug: valuefirst
-  status: queued for profiling
+  status: profiled
   tags: *id071
-  url: null
+  url: /providers/valuefirst/
 - agent_band: agent-ready
-  agent_readiness: 40.0
+  agent_readiness: 44.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.8
+  kin_score: 70.0
   mcp: *id072
   name: Vonage
   slug: vonage
@@ -1775,10 +1780,10 @@ providers:
   tags: *id073
   url: /providers/vonage/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 50.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.3
+  kin_score: 73.7
   mcp: *id074
   name: WhatsApp Business Platform (Meta)
   slug: whatsapp
@@ -1797,10 +1802,10 @@ providers:
   tags: *id077
   url: null
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 36.6
   band: exemplar
   in_catalog: true
-  kin_score: 72.4
+  kin_score: 77.2
   mcp: *id078
   name: Zendesk
   slug: zendesk

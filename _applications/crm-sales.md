@@ -1388,14 +1388,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - EspoCRM
       - HubSpot
       - Twenty
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -1414,13 +1414,13 @@ stack:
       tier: observed
       url: /providers/google-gmail/
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - EspoCRM
       - Twenty
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1438,13 +1438,13 @@ stack:
       tier: observed
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 44.4
       apps:
       - EspoCRM
       - HubSpot
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
+      kin_score: 70.2
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1462,34 +1462,12 @@ stack:
       tier: declared
       url: /providers/microsoft-outlook/
     - agent_band: agent-ready
-      agent_readiness: 39.0
-      apps:
-      - Twenty
-      band: exemplar
-      in_catalog: true
-      kin_score: 69.7
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Microsoft Graph
-      slug: microsoft-graph
-      sources:
-      - https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-server/package.json
-      status: profiled
-      tags:
-      - Azure AD
-      - Collaboration
-      - Contacts
-      - Microsoft Graph
-      tier: observed
-      url: /providers/microsoft-graph/
-    - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - SuiteCRM
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1505,6 +1483,28 @@ stack:
       - Google
       tier: observed
       url: /providers/google/
+    - agent_band: agent-ready
+      agent_readiness: 42.6
+      apps:
+      - Twenty
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.1
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Microsoft Graph
+      slug: microsoft-graph
+      sources:
+      - https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-server/package.json
+      status: profiled
+      tags:
+      - Azure AD
+      - Collaboration
+      - Contacts
+      - Microsoft Graph
+      tier: observed
+      url: /providers/microsoft-graph/
   - capability:
       attribution: Turbo EA
       id: BC-430.30
@@ -1514,12 +1514,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - EspoCRM
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -1541,7 +1541,7 @@ stack:
       - EspoCRM
       band: thin
       in_catalog: true
-      kin_score: 29.0
+      kin_score: 27.5
       mcp:
         status: none
       name: 3CX
@@ -1562,7 +1562,7 @@ stack:
       - EspoCRM
       band: minimal
       in_catalog: true
-      kin_score: 9.1
+      kin_score: 9.3
       mcp:
         status: unknown
       name: Starface
@@ -1583,7 +1583,7 @@ stack:
       - EspoCRM
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 5.1
       mcp:
         status: unknown
       name: Binotel
@@ -1607,12 +1607,12 @@ stack:
       via_parent: Company & Contact Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.2
+      agent_readiness: 57.7
       apps:
       - SuiteCRM
       band: exemplar
       in_catalog: true
-      kin_score: 70.1
+      kin_score: 67.2
       mcp:
         source: https://developer.demandbase.com/docs/mcp
         status: documented
@@ -1629,12 +1629,12 @@ stack:
       tier: observed
       url: /providers/demandbase/
     - agent_band: agent-ready
-      agent_readiness: 55.3
+      agent_readiness: 57.6
       apps:
       - Pipedrive
       band: exemplar
       in_catalog: true
-      kin_score: 78.0
+      kin_score: 74.2
       mcp:
         source: https://developers.surfe.com/mcp
         status: verified
@@ -1651,12 +1651,12 @@ stack:
       tier: declared
       url: /providers/surfe/
     - agent_band: agent-ready
-      agent_readiness: 58.0
+      agent_readiness: 58.1
       apps:
       - Pipedrive
       band: exemplar
       in_catalog: true
-      kin_score: 68.6
+      kin_score: 69.5
       mcp:
         source: https://docs.apollo.io/docs/apollo-mcp
         status: verified
@@ -1681,12 +1681,12 @@ stack:
       via_parent: Contract Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 50.1
       apps:
       - Pipedrive
       band: exemplar
       in_catalog: true
-      kin_score: 71.5
+      kin_score: 79.7
       mcp:
         source: https://www.docusign.com/products/mcp
         status: documented
@@ -1708,7 +1708,7 @@ stack:
       - Pipedrive
       band: thin
       in_catalog: true
-      kin_score: 31.1
+      kin_score: 32.4
       mcp:
         status: none
       name: Oneflow
@@ -1732,13 +1732,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.2
+      agent_readiness: 36.2
       apps:
       - EspoCRM
       - Krayin CRM
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 60.5
       mcp:
         source: https://docs.cloud.google.com/mcp/supported-products
         status: verified
@@ -1764,12 +1764,12 @@ stack:
       via_parent: Digital Marketing Management
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - SuiteCRM
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -1785,13 +1785,13 @@ stack:
       - X
       tier: observed
       url: /providers/x/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - SuiteCRM
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -1815,12 +1815,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - EspoCRM
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -1837,12 +1837,12 @@ stack:
       tier: declared
       url: /providers/zoom/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Pipedrive
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 55.6
       mcp:
         status: none
       name: Google Meet
@@ -1866,12 +1866,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Pipedrive
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -1895,12 +1895,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - EspoCRM
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -1924,12 +1924,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Pipedrive
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -1953,12 +1953,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Pipedrive
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -1983,12 +1983,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Pipedrive
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp Business
@@ -2014,13 +2014,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Pipedrive
       - Twenty
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2038,13 +2038,13 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - HubSpot
       - Pipedrive
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -2062,13 +2062,13 @@ stack:
       tier: observed
       url: /providers/new-relic/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - HubSpot
       - Pipedrive
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2086,12 +2086,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Salesforce
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -2115,15 +2115,15 @@ stack:
       url: /capabilities/media-asset-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - EspoCRM
       - SuiteCRM
       - Twenty
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2142,12 +2142,12 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - SuiteCRM
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -2164,12 +2164,12 @@ stack:
       tier: observed
       url: /providers/gcp-cloud-storage/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - SuiteCRM
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2194,7 +2194,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - EspoCRM
       - Pipedrive
@@ -2228,12 +2228,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Pipedrive
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -2250,12 +2250,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - HubSpot
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase (Analytics)
       slug: google-firebase
@@ -2271,7 +2271,7 @@ stack:
       - Pipedrive
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Twilio Segment
@@ -2295,13 +2295,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - EspoCRM
       - SuiteCRM
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -2326,12 +2326,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Twenty
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft Entra ID
@@ -2347,12 +2347,12 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Twenty
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -2381,7 +2381,7 @@ stack:
       - HubSpot
       band: thin
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 31.1
       mcp:
         status: none
       name: Wootric
@@ -2410,7 +2410,7 @@ stack:
       - Twenty
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -2435,12 +2435,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - EspoCRM
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp: &id003
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -2465,12 +2465,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 36.9
       apps:
       - SuiteCRM
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 73.3
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2495,12 +2495,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - SuiteCRM
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp: *id003
       name: Google Maps
       slug: google-maps
@@ -2519,12 +2519,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.3
+      agent_readiness: 58.8
       apps:
       - Pipedrive
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -2549,12 +2549,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-native
-      agent_readiness: 45.6
+      agent_readiness: 47.9
       apps:
       - Twenty
       band: exemplar
       in_catalog: true
-      kin_score: 74.9
+      kin_score: 76.4
       mcp:
         source: https://github.com/awslabs/mcp/tree/main/src/lambda-tool-mcp-server
         status: verified
@@ -2579,12 +2579,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - Twenty
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -2608,12 +2608,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Pipedrive
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2639,35 +2639,13 @@ stack:
       url: /capabilities/artificial-intelligence-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Twenty
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Anthropic
-      slug: anthropic
-      sources:
-      - https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-server/package.json
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: observed
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Twenty
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -2684,34 +2662,76 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 29.9
+      agent_readiness: 52.5
       apps:
       - Twenty
       band: exemplar
       in_catalog: true
-      kin_score: 68.3
+      kin_score: 86.3
       mcp:
-        source: https://github.com/microsoft/mcp
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
-      name: Azure OpenAI
-      slug: microsoft-azure-openai
+      name: Anthropic
+      slug: anthropic
+      sources:
+      - https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-server/package.json
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: observed
+      url: /providers/anthropic/
+    - agent_band: agent-ready
+      agent_readiness: 43.2
+      apps:
+      - Twenty
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.3
+      mcp:
+        status: none
+      name: Google Gemini
+      slug: google-gemini
+      sources:
+      - https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-server/package.json
+      status: profiled
+      tags:
+      - AI Agents
+      - Artificial Intelligence
+      - Code Generation
+      - Embeddings
+      tier: observed
+      url: /providers/google-gemini/
+    - agent_band: agent-ready
+      agent_readiness: 48.9
+      apps:
+      - Twenty
+      band: exemplar
+      in_catalog: true
+      kin_score: 67.9
+      mcp:
+        status: none
+      name: xAI
+      slug: xai
       sources:
       - https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-server/package.json
       status: profiled
       tags:
       - Artificial Intelligence
-      - Embeddings
-      - GPT
-      - Generative AI
+      - Foundation Models
+      - Grok
+      - LLM
       tier: observed
-      url: /providers/microsoft-azure-openai/
+      url: /providers/xai/
     - agent_band: agent-native
-      agent_readiness: 48.3
+      agent_readiness: 40.3
       apps:
       - Twenty
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.3
+      kin_score: 67.0
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2728,33 +2748,34 @@ stack:
       tier: observed
       url: /providers/amazon-bedrock/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 30.7
       apps:
       - Twenty
       band: strong
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 63.5
       mcp:
-        status: none
-      name: Google Gemini
-      slug: google-gemini
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Azure OpenAI
+      slug: microsoft-azure-openai
       sources:
       - https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-server/package.json
       status: profiled
       tags:
-      - AI Agents
       - Artificial Intelligence
-      - Code Generation
       - Embeddings
+      - GPT
+      - Generative AI
       tier: observed
-      url: /providers/google-gemini/
+      url: /providers/microsoft-azure-openai/
     - agent_band: agent-ready
-      agent_readiness: 40.0
+      agent_readiness: 48.3
       apps:
       - Twenty
       band: strong
       in_catalog: true
-      kin_score: 59.7
+      kin_score: 62.8
       mcp:
         status: none
       name: TypeSafe AI
@@ -2769,13 +2790,13 @@ stack:
       - Machine Learning
       tier: observed
       url: /providers/typesafe-ai/
-    - agent_band: agent-aware
-      agent_readiness: 28.2
+    - agent_band: agent-ready
+      agent_readiness: 46.3
       apps:
       - Twenty
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.3
+      kin_score: 60.2
       mcp:
         status: none
       name: Mistral AI
@@ -2790,27 +2811,6 @@ stack:
       - OCR
       tier: observed
       url: /providers/mistral/
-    - agent_band: agent-ready
-      agent_readiness: 39.4
-      apps:
-      - Twenty
-      band: thin
-      in_catalog: true
-      kin_score: 32.3
-      mcp:
-        status: none
-      name: xAI
-      slug: xai
-      sources:
-      - https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-server/package.json
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Foundation Models
-      - Grok
-      - LLM
-      tier: observed
-      url: /providers/xai/
   - capability:
       attribution: API Evangelist extension
       id: AE-906
@@ -2820,12 +2820,12 @@ stack:
       via_parent: Engineering Productivity Management
     providers:
     - agent_band: agent-native
-      agent_readiness: 39.1
+      agent_readiness: 52.5
       apps:
       - Twenty
       band: exemplar
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 80.0
       mcp:
         source: https://github.com/e2b-dev/mcp-server
         status: verified
@@ -2853,7 +2853,7 @@ summary:
     unchecked: 0
     verified: 32
   mcp_verified: 32
-  mean_kin_score: 64.0
+  mean_kin_score: 67.1
   observed: 36
   queued: 0
   reference_apps: 8

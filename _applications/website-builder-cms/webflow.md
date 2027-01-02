@@ -147,10 +147,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.4
+    agent_readiness: 29.9
     band: strong
     in_catalog: true
-    kin_score: 57.2
+    kin_score: 57.8
     mcp: &id001
       status: none
     slug: marketo
@@ -177,10 +177,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.9
+    agent_readiness: 66.8
     band: exemplar
     in_catalog: true
-    kin_score: 81.1
+    kin_score: 83.3
     mcp: &id003
       status: none
     slug: algolia
@@ -207,10 +207,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id005
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -238,10 +238,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.2
+    agent_readiness: 61.3
     band: exemplar
     in_catalog: true
-    kin_score: 75.1
+    kin_score: 76.7
     mcp: &id007
       source: https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server
       status: verified
@@ -269,10 +269,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 10.6
+    agent_readiness: 11.8
     band: emerging
     in_catalog: true
-    kin_score: 25.2
+    kin_score: 24.4
     mcp: &id009
       status: none
     slug: finsweet
@@ -299,10 +299,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id011
       status: none
     slug: google-gemini
@@ -329,10 +329,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.1
+    agent_readiness: 40.8
     band: exemplar
     in_catalog: true
-    kin_score: 73.4
+    kin_score: 71.9
     mcp: &id013
       source: https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
       status: verified
@@ -360,10 +360,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 57.2
     band: exemplar
     in_catalog: true
-    kin_score: 91.9
+    kin_score: 94.3
     mcp: &id015
       source: https://developers.hubspot.com/mcp
       status: verified
@@ -390,11 +390,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 12.0
+    agent_band: agent-ready
+    agent_readiness: 29.9
     band: emerging
     in_catalog: true
-    kin_score: 16.6
+    kin_score: 16.5
     mcp: &id017
       status: unknown
     slug: lottiefiles
@@ -421,10 +421,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 44.5
     band: developing
     in_catalog: true
-    kin_score: 43.4
+    kin_score: 45.1
     mcp: &id019
       source: https://github.com/integromat/make-mcp-server
       status: verified
@@ -452,10 +452,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.6
+    agent_readiness: 20.5
     band: developing
     in_catalog: true
-    kin_score: 41.5
+    kin_score: 40.7
     mcp: &id021
       source: https://developers.memberstack.com/mcp-server
       status: verified
@@ -483,10 +483,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.9
-    band: strong
+    agent_readiness: 35.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 66.9
     mcp: &id023
       source: https://github.com/microsoft/clarity-mcp-server
       status: verified
@@ -517,7 +517,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 30.1
+    kin_score: 30.2
     mcp: &id025
       source: https://relume.ai/mcp
       status: verified
@@ -545,10 +545,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id027
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -576,10 +576,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.6
+    agent_readiness: 56.1
     band: developing
     in_catalog: true
-    kin_score: 39.4
+    kin_score: 45.2
     mcp: &id029
       status: none
     slug: unsplash
@@ -606,10 +606,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.6
+    agent_readiness: 57.2
     band: exemplar
     in_catalog: true
-    kin_score: 75.5
+    kin_score: 76.2
     mcp: &id031
       source: https://docs.wistia.com/docs/mcp-server-guide
       status: documented
@@ -637,10 +637,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id033
       source: https://zapier.com/mcp
       status: verified
@@ -666,10 +666,10 @@ noindex: false
 permalink: /applications/website-builder-cms/webflow/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 30.4
+  agent_readiness: 29.9
   band: strong
   in_catalog: true
-  kin_score: 57.2
+  kin_score: 57.8
   mcp: *id001
   name: Adobe Marketo Engage
   slug: marketo
@@ -677,10 +677,10 @@ providers:
   tags: *id002
   url: /providers/marketo/
 - agent_band: agent-ready
-  agent_readiness: 61.9
+  agent_readiness: 66.8
   band: exemplar
   in_catalog: true
-  kin_score: 81.1
+  kin_score: 83.3
   mcp: *id003
   name: Algolia
   slug: algolia
@@ -688,10 +688,10 @@ providers:
   tags: *id004
   url: /providers/algolia/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id005
   name: Claude MCP connector
   slug: anthropic
@@ -699,10 +699,10 @@ providers:
   tags: *id006
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 59.2
+  agent_readiness: 61.3
   band: exemplar
   in_catalog: true
-  kin_score: 75.1
+  kin_score: 76.7
   mcp: *id007
   name: Figma
   slug: figma
@@ -710,10 +710,10 @@ providers:
   tags: *id008
   url: /providers/figma/
 - agent_band: agent-aware
-  agent_readiness: 10.6
+  agent_readiness: 11.8
   band: emerging
   in_catalog: true
-  kin_score: 25.2
+  kin_score: 24.4
   mcp: *id009
   name: Finsweet
   slug: finsweet
@@ -721,10 +721,10 @@ providers:
   tags: *id010
   url: /providers/finsweet/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id011
   name: Gemini MCP connector
   slug: google-gemini
@@ -732,10 +732,10 @@ providers:
   tags: *id012
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 42.1
+  agent_readiness: 40.8
   band: exemplar
   in_catalog: true
-  kin_score: 73.4
+  kin_score: 71.9
   mcp: *id013
   name: Google Ads
   slug: google-ads
@@ -743,21 +743,21 @@ providers:
   tags: *id014
   url: /providers/google-ads/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 57.2
   band: exemplar
   in_catalog: true
-  kin_score: 91.9
+  kin_score: 94.3
   mcp: *id015
   name: HubSpot
   slug: hubspot
   status: profiled
   tags: *id016
   url: /providers/hubspot/
-- agent_band: agent-aware
-  agent_readiness: 12.0
+- agent_band: agent-ready
+  agent_readiness: 29.9
   band: emerging
   in_catalog: true
-  kin_score: 16.6
+  kin_score: 16.5
   mcp: *id017
   name: LottieFiles
   slug: lottiefiles
@@ -765,10 +765,10 @@ providers:
   tags: *id018
   url: /providers/lottiefiles/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 44.5
   band: developing
   in_catalog: true
-  kin_score: 43.4
+  kin_score: 45.1
   mcp: *id019
   name: Make
   slug: make
@@ -776,10 +776,10 @@ providers:
   tags: *id020
   url: /providers/make/
 - agent_band: agent-aware
-  agent_readiness: 23.6
+  agent_readiness: 20.5
   band: developing
   in_catalog: true
-  kin_score: 41.5
+  kin_score: 40.7
   mcp: *id021
   name: Memberstack
   slug: memberstack
@@ -787,10 +787,10 @@ providers:
   tags: *id022
   url: /providers/memberstack/
 - agent_band: agent-ready
-  agent_readiness: 29.9
-  band: strong
+  agent_readiness: 35.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 66.9
   mcp: *id023
   name: Microsoft Clarity
   slug: microsoft-clarity
@@ -801,7 +801,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 30.1
+  kin_score: 30.2
   mcp: *id025
   name: Relume
   slug: relume
@@ -809,10 +809,10 @@ providers:
   tags: *id026
   url: /providers/relume/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id027
   name: Slack
   slug: slack
@@ -820,10 +820,10 @@ providers:
   tags: *id028
   url: /providers/slack/
 - agent_band: agent-ready
-  agent_readiness: 52.6
+  agent_readiness: 56.1
   band: developing
   in_catalog: true
-  kin_score: 39.4
+  kin_score: 45.2
   mcp: *id029
   name: Unsplash
   slug: unsplash
@@ -831,10 +831,10 @@ providers:
   tags: *id030
   url: /providers/unsplash/
 - agent_band: agent-ready
-  agent_readiness: 40.6
+  agent_readiness: 57.2
   band: exemplar
   in_catalog: true
-  kin_score: 75.5
+  kin_score: 76.2
   mcp: *id031
   name: Wistia
   slug: wistia
@@ -842,10 +842,10 @@ providers:
   tags: *id032
   url: /providers/wistia/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id033
   name: Zapier
   slug: zapier

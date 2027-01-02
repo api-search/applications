@@ -68,10 +68,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.2
+    agent_readiness: 60.4
     band: exemplar
     in_catalog: true
-    kin_score: 73.0
+    kin_score: 73.1
     mcp: &id001
       source: https://dev.bitly.com/bitly-mcp/
       status: verified
@@ -102,7 +102,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.3
+    kin_score: 2.6
     mcp: &id003
       status: none
     slug: kutt
@@ -127,10 +127,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.3
+    agent_readiness: 50.9
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 73.3
     mcp: &id005
       source: https://github.com/matomo-org/plugin-McpServer
       status: verified
@@ -157,11 +157,11 @@ integrations:
     via_parent: Device & IP Location
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.7
+    agent_band: agent-ready
+    agent_readiness: 28.6
     band: thin
     in_catalog: true
-    kin_score: 31.5
+    kin_score: 33.9
     mcp: &id007
       status: none
     slug: maxmind
@@ -191,7 +191,7 @@ integrations:
     agent_readiness: 19.6
     band: thin
     in_catalog: true
-    kin_score: 28.8
+    kin_score: 29.4
     mcp: &id009
       status: none
     slug: rabbitmq
@@ -221,7 +221,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 20.4
+    kin_score: 20.5
     mcp: &id011
       status: none
     slug: yourls
@@ -246,10 +246,10 @@ noindex: false
 permalink: /applications/url-shortener-links/shlink/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 58.2
+  agent_readiness: 60.4
   band: exemplar
   in_catalog: true
-  kin_score: 73.0
+  kin_score: 73.1
   mcp: *id001
   name: Bitly
   slug: bitly
@@ -260,7 +260,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.3
+  kin_score: 2.6
   mcp: *id003
   name: Kutt
   slug: kutt
@@ -268,21 +268,21 @@ providers:
   tags: *id004
   url: /providers/kutt/
 - agent_band: agent-ready
-  agent_readiness: 41.3
+  agent_readiness: 50.9
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 73.3
   mcp: *id005
   name: Matomo
   slug: matomo
   status: profiled
   tags: *id006
   url: /providers/matomo/
-- agent_band: agent-aware
-  agent_readiness: 23.7
+- agent_band: agent-ready
+  agent_readiness: 28.6
   band: thin
   in_catalog: true
-  kin_score: 31.5
+  kin_score: 33.9
   mcp: *id007
   name: MaxMind GeoLite2
   slug: maxmind
@@ -293,7 +293,7 @@ providers:
   agent_readiness: 19.6
   band: thin
   in_catalog: true
-  kin_score: 28.8
+  kin_score: 29.4
   mcp: *id009
   name: RabbitMQ
   slug: rabbitmq
@@ -304,7 +304,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 20.4
+  kin_score: 20.5
   mcp: *id011
   name: YOURLS
   slug: yourls

@@ -53,10 +53,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id001
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -84,10 +84,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.7
+    agent_readiness: 43.5
     band: developing
     in_catalog: true
-    kin_score: 51.3
+    kin_score: 54.1
     mcp: &id003
       status: none
     slug: google-play
@@ -114,10 +114,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id005
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -143,10 +143,10 @@ noindex: false
 permalink: /applications/email-client/proton-mail-android/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id001
   name: Firebase Cloud Messaging
   slug: google-firebase
@@ -154,10 +154,10 @@ providers:
   tags: *id002
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 38.7
+  agent_readiness: 43.5
   band: developing
   in_catalog: true
-  kin_score: 51.3
+  kin_score: 54.1
   mcp: *id003
   name: Google Play Billing
   slug: google-play
@@ -165,10 +165,10 @@ providers:
   tags: *id004
   url: /providers/google-play/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id005
   name: Sentry
   slug: sentry-system

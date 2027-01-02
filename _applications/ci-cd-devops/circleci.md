@@ -194,10 +194,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.5
+    agent_readiness: 30.5
     band: exemplar
     in_catalog: true
-    kin_score: 75.2
+    kin_score: 77.8
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -224,11 +224,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id005
       source: https://github.com/awslabs/mcp
       status: verified
@@ -259,7 +259,7 @@ integrations:
     agent_readiness: 21.5
     band: thin
     in_catalog: true
-    kin_score: 35.8
+    kin_score: 37.7
     mcp: &id007
       source: https://github.com/anchore/grype-mcp
       status: verified
@@ -287,10 +287,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.0
-    band: exemplar
+    agent_readiness: 35.5
+    band: strong
     in_catalog: true
-    kin_score: 69.5
+    kin_score: 63.9
     mcp: &id009
       status: none
     slug: anecdotes
@@ -316,11 +316,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.7
+    agent_band: agent-ready
+    agent_readiness: 36.8
     band: developing
     in_catalog: true
-    kin_score: 40.1
+    kin_score: 40.3
     mcp: &id011
       source: https://github.com/aquasecurity/trivy-mcp
       status: verified
@@ -348,10 +348,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.4
+    agent_readiness: 39.4
     band: strong
     in_catalog: true
-    kin_score: 62.1
+    kin_score: 61.6
     mcp: &id013
       source: https://github.com/Checkmarx/cx-agentic-ai
       status: verified
@@ -382,7 +382,7 @@ integrations:
     agent_readiness: 27.3
     band: thin
     in_catalog: true
-    kin_score: 32.0
+    kin_score: 32.4
     mcp: &id015
       source: https://docs.cloudsmith.com/integrations/integrating-with-mcp
       status: verified
@@ -410,10 +410,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.3
+    agent_readiness: 25.3
     band: strong
     in_catalog: true
-    kin_score: 59.7
+    kin_score: 61.2
     mcp: &id017
       status: none
     slug: codecov
@@ -440,10 +440,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 1.8
+    agent_readiness: 3.0
     band: thin
     in_catalog: true
-    kin_score: 26.2
+    kin_score: 27.5
     mcp: &id019
       source: https://github.com/codescene-oss/codescene-mcp-server
       status: verified
@@ -471,10 +471,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 12.7
+    agent_readiness: 16.2
     band: developing
     in_catalog: true
-    kin_score: 43.2
+    kin_score: 44.9
     mcp: &id021
       source: https://github.com/configcat/mcp-server
       status: verified
@@ -502,10 +502,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.2
+    agent_readiness: 66.9
     band: strong
     in_catalog: true
-    kin_score: 60.7
+    kin_score: 63.4
     mcp: &id023
       source: https://github.com/Contrast-Security-OSS/mcp-contrast
       status: verified
@@ -533,10 +533,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.6
-    band: exemplar
+    agent_readiness: 49.5
+    band: strong
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 63.6
     mcp: &id025
       source: https://coralogix.com/docs/user-guides/mcp-server/overview/
       status: verified
@@ -567,7 +567,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 31.6
+    kin_score: 31.2
     mcp: &id027
       status: unknown
     slug: coveralls
@@ -594,10 +594,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.6
+    agent_readiness: 53.7
     band: exemplar
     in_catalog: true
-    kin_score: 80.0
+    kin_score: 80.5
     mcp: &id029
       source: https://github.com/datadog-labs/mcp-server
       status: verified
@@ -681,10 +681,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.2
-    band: developing
+    agent_readiness: 20.6
+    band: strong
     in_catalog: true
-    kin_score: 53.5
+    kin_score: 54.9
     mcp: &id035
       status: none
     slug: fortanix
@@ -711,10 +711,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.2
+    agent_readiness: 28.0
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 56.7
     mcp: &id037
       status: none
     slug: fossa
@@ -741,10 +741,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.0
+    agent_readiness: 27.8
     band: minimal
     in_catalog: true
-    kin_score: 6.2
+    kin_score: 5.9
     mcp: &id039
       source: https://github.com/GitGuardian/ggmcp
       status: verified
@@ -770,10 +770,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.7
-    band: strong
+    agent_readiness: 39.4
+    band: exemplar
     in_catalog: true
-    kin_score: 65.4
+    kin_score: 71.8
     mcp: &id041
       status: none
     slug: google-artifact-registry
@@ -800,10 +800,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.4
+    agent_readiness: 46.6
     band: thin
     in_catalog: true
-    kin_score: 33.4
+    kin_score: 35.5
     mcp: &id043
       source: https://github.com/honeybadger-io/honeybadger-mcp-server
       status: verified
@@ -831,10 +831,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 55.5
+    agent_readiness: 59.3
     band: exemplar
     in_catalog: true
-    kin_score: 71.6
+    kin_score: 70.1
     mcp: &id045
       source: https://docs.honeycomb.io/integrations/mcp/
       status: verified
@@ -888,10 +888,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 15.1
+    agent_readiness: 17.5
     band: emerging
     in_catalog: true
-    kin_score: 22.7
+    kin_score: 25.8
     mcp: &id049
       status: none
     slug: lacework
@@ -943,11 +943,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.1
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 56.1
+    band: strong
     in_catalog: true
-    kin_score: 43.4
+    kin_score: 66.4
     mcp: &id053
       source: https://github.com/mezmo/mezmo-mcp
       status: verified
@@ -974,11 +974,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.9
-    band: strong
+    agent_band: agent-ready
+    agent_readiness: 43.5
+    band: exemplar
     in_catalog: true
-    kin_score: 63.3
+    kin_score: 67.9
     mcp: &id055
       status: none
     slug: logz-io
@@ -1005,10 +1005,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.6
+    agent_readiness: 25.9
     band: emerging
     in_catalog: true
-    kin_score: 23.7
+    kin_score: 25.2
     mcp: &id057
       status: none
     slug: neuvector
@@ -1035,10 +1035,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
+    agent_readiness: 59.7
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 74.9
     mcp: &id059
       source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
       status: verified
@@ -1066,10 +1066,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.3
+    agent_readiness: 25.3
     band: developing
     in_catalog: true
-    kin_score: 41.4
+    kin_score: 43.0
     mcp: &id061
       status: none
     slug: nightfall-ai
@@ -1098,7 +1098,7 @@ integrations:
     agent_readiness: 26.5
     band: developing
     in_catalog: true
-    kin_score: 48.6
+    kin_score: 49.1
     mcp: &id063
       status: none
     slug: opsgenie
@@ -1128,7 +1128,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 17.5
+    kin_score: 18.8
     mcp: &id065
       status: none
     slug: packagecloud
@@ -1184,7 +1184,7 @@ integrations:
     agent_readiness: 22.2
     band: thin
     in_catalog: true
-    kin_score: 30.4
+    kin_score: 32.5
     mcp: &id069
       status: none
     slug: prisma-cloud
@@ -1214,7 +1214,7 @@ integrations:
     agent_readiness: 2.8
     band: thin
     in_catalog: true
-    kin_score: 27.5
+    kin_score: 26.8
     mcp: &id071
       source: https://developers.probely.com/mcp/mcp-server-overview
       status: verified
@@ -1291,10 +1291,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.2
-    band: developing
+    agent_readiness: 45.7
+    band: strong
     in_catalog: true
-    kin_score: 48.1
+    kin_score: 66.4
     mcp: &id077
       source: https://github.com/rollbar/rollbar-mcp-server
       status: verified
@@ -1325,7 +1325,7 @@ integrations:
     agent_readiness: 32.2
     band: strong
     in_catalog: true
-    kin_score: 58.7
+    kin_score: 57.7
     mcp: &id079
       status: none
     slug: qwiet-ai
@@ -1351,17 +1351,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: minimal
+    in_catalog: true
+    kin_score: 0.0
     mcp: &id081
       status: unchecked
     slug: sken-ai
-    status: queued for profiling
-    tags: &id082 []
-    url: null
+    status: profiled
+    tags: &id082
+    - Application Security
+    - Company
+    - Defunct
+    - DevSecOps
+    url: /providers/sken-ai/
   layer: domain
   name: Sken.ai
   provider: sken-ai
@@ -1378,10 +1382,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id083
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -1409,10 +1413,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.8
+    agent_readiness: 51.3
     band: exemplar
     in_catalog: true
-    kin_score: 80.8
+    kin_score: 81.6
     mcp: &id085
       source: https://github.com/snyk/studio-mcp
       status: verified
@@ -1440,10 +1444,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.9
+    agent_readiness: 33.6
     band: strong
     in_catalog: true
-    kin_score: 56.1
+    kin_score: 57.3
     mcp: &id087
       source: https://github.com/SonarSource/sonarqube-mcp-server
       status: verified
@@ -1471,10 +1475,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.4
+    agent_readiness: 32.9
     band: strong
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 65.6
     mcp: &id089
       source: https://github.com/sonatype/dependency-management-mcp-server
       status: verified
@@ -1501,17 +1505,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: minimal
+    in_catalog: true
+    kin_score: 0.0
     mcp: &id091
       status: unchecked
     slug: soos
-    status: queued for profiling
-    tags: &id092 []
-    url: null
+    status: profiled
+    tags: &id092
+    - Company
+    - Open Source Security
+    - Security
+    - Software Composition Analysis
+    url: /providers/soos/
   layer: domain
   name: SOOS
   provider: soos
@@ -1527,17 +1535,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: agent-aware
+    agent_readiness: 19.3
+    band: emerging
+    in_catalog: true
+    kin_score: 22.9
     mcp: &id093
       status: unchecked
     slug: spectralops
-    status: queued for profiling
-    tags: &id094 []
-    url: null
+    status: profiled
+    tags: &id094
+    - Code Security
+    - Company
+    - DevSecOps
+    - Secrets Detection
+    url: /providers/spectralops/
   layer: domain
   name: Spectral (SpectralOps, Check Point)
   provider: spectralops
@@ -1557,7 +1569,7 @@ integrations:
     agent_readiness: 18.6
     band: thin
     in_catalog: true
-    kin_score: 26.6
+    kin_score: 28.4
     mcp: &id095
       status: none
     slug: squadcast
@@ -1584,10 +1596,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.9
+    agent_readiness: 26.9
     band: developing
     in_catalog: true
-    kin_score: 45.7
+    kin_score: 48.0
     mcp: &id097
       source: https://github.com/stackhawk/stackhawk-mcp
       status: verified
@@ -1645,10 +1657,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id101
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -1676,10 +1688,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.0
-    band: thin
+    agent_readiness: 34.8
+    band: developing
     in_catalog: true
-    kin_score: 37.5
+    kin_score: 40.3
     mcp: &id103
       status: none
     slug: wallarm
@@ -1705,11 +1717,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.6
+    agent_band: agent-ready
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 67.0
+    kin_score: 69.9
     mcp: &id105
       status: none
     slug: mend
@@ -1739,7 +1751,7 @@ integrations:
     agent_readiness: 18.6
     band: emerging
     in_catalog: true
-    kin_score: 22.5
+    kin_score: 22.9
     mcp: &id107
       status: none
     slug: xmatters
@@ -1775,21 +1787,21 @@ providers:
   tags: *id002
   url: null
 - agent_band: agent-ready
-  agent_readiness: 29.5
+  agent_readiness: 30.5
   band: exemplar
   in_catalog: true
-  kin_score: 75.2
+  kin_score: 77.8
   mcp: *id003
   name: Amazon ECR
   slug: amazon-ecr
   status: profiled
   tags: *id004
   url: /providers/amazon-ecr/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id005
   name: Amazon S3
   slug: amazon-s3
@@ -1800,7 +1812,7 @@ providers:
   agent_readiness: 21.5
   band: thin
   in_catalog: true
-  kin_score: 35.8
+  kin_score: 37.7
   mcp: *id007
   name: Anchore
   slug: anchore
@@ -1808,21 +1820,21 @@ providers:
   tags: *id008
   url: /providers/anchore/
 - agent_band: agent-ready
-  agent_readiness: 36.0
-  band: exemplar
+  agent_readiness: 35.5
+  band: strong
   in_catalog: true
-  kin_score: 69.5
+  kin_score: 63.9
   mcp: *id009
   name: Anecdotes
   slug: anecdotes
   status: profiled
   tags: *id010
   url: /providers/anecdotes/
-- agent_band: agent-aware
-  agent_readiness: 27.7
+- agent_band: agent-ready
+  agent_readiness: 36.8
   band: developing
   in_catalog: true
-  kin_score: 40.1
+  kin_score: 40.3
   mcp: *id011
   name: Aqua Security
   slug: aqua-security
@@ -1830,10 +1842,10 @@ providers:
   tags: *id012
   url: /providers/aqua-security/
 - agent_band: agent-ready
-  agent_readiness: 38.4
+  agent_readiness: 39.4
   band: strong
   in_catalog: true
-  kin_score: 62.1
+  kin_score: 61.6
   mcp: *id013
   name: CheckMarx
   slug: checkmarx
@@ -1844,7 +1856,7 @@ providers:
   agent_readiness: 27.3
   band: thin
   in_catalog: true
-  kin_score: 32.0
+  kin_score: 32.4
   mcp: *id015
   name: Cloudsmith
   slug: cloudsmith
@@ -1852,10 +1864,10 @@ providers:
   tags: *id016
   url: /providers/cloudsmith/
 - agent_band: agent-aware
-  agent_readiness: 20.3
+  agent_readiness: 25.3
   band: strong
   in_catalog: true
-  kin_score: 59.7
+  kin_score: 61.2
   mcp: *id017
   name: Codecov
   slug: codecov
@@ -1863,10 +1875,10 @@ providers:
   tags: *id018
   url: /providers/codecov/
 - agent_band: human-only
-  agent_readiness: 1.8
+  agent_readiness: 3.0
   band: thin
   in_catalog: true
-  kin_score: 26.2
+  kin_score: 27.5
   mcp: *id019
   name: CodeScene
   slug: codescene
@@ -1874,10 +1886,10 @@ providers:
   tags: *id020
   url: /providers/codescene/
 - agent_band: agent-aware
-  agent_readiness: 12.7
+  agent_readiness: 16.2
   band: developing
   in_catalog: true
-  kin_score: 43.2
+  kin_score: 44.9
   mcp: *id021
   name: ConfigCat
   slug: configcat
@@ -1885,10 +1897,10 @@ providers:
   tags: *id022
   url: /providers/configcat/
 - agent_band: agent-native
-  agent_readiness: 59.2
+  agent_readiness: 66.9
   band: strong
   in_catalog: true
-  kin_score: 60.7
+  kin_score: 63.4
   mcp: *id023
   name: Contrast
   slug: contrast-security
@@ -1896,10 +1908,10 @@ providers:
   tags: *id024
   url: /providers/contrast-security/
 - agent_band: agent-ready
-  agent_readiness: 43.6
-  band: exemplar
+  agent_readiness: 49.5
+  band: strong
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 63.6
   mcp: *id025
   name: Coralogix
   slug: coralogix
@@ -1910,7 +1922,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 31.6
+  kin_score: 31.2
   mcp: *id027
   name: Coveralls
   slug: coveralls
@@ -1918,10 +1930,10 @@ providers:
   tags: *id028
   url: /providers/coveralls/
 - agent_band: agent-ready
-  agent_readiness: 48.6
+  agent_readiness: 53.7
   band: exemplar
   in_catalog: true
-  kin_score: 80.0
+  kin_score: 80.5
   mcp: *id029
   name: Datadog
   slug: datadog
@@ -1951,10 +1963,10 @@ providers:
   tags: *id034
   url: /providers/deepfactor/
 - agent_band: agent-aware
-  agent_readiness: 20.2
-  band: developing
+  agent_readiness: 20.6
+  band: strong
   in_catalog: true
-  kin_score: 53.5
+  kin_score: 54.9
   mcp: *id035
   name: Fortanix
   slug: fortanix
@@ -1962,10 +1974,10 @@ providers:
   tags: *id036
   url: /providers/fortanix/
 - agent_band: agent-aware
-  agent_readiness: 22.2
+  agent_readiness: 28.0
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 56.7
   mcp: *id037
   name: Fossa
   slug: fossa
@@ -1973,10 +1985,10 @@ providers:
   tags: *id038
   url: /providers/fossa/
 - agent_band: agent-aware
-  agent_readiness: 13.0
+  agent_readiness: 27.8
   band: minimal
   in_catalog: true
-  kin_score: 6.2
+  kin_score: 5.9
   mcp: *id039
   name: GitGuardian
   slug: gitguardian
@@ -1984,10 +1996,10 @@ providers:
   tags: *id040
   url: /providers/gitguardian/
 - agent_band: agent-ready
-  agent_readiness: 37.7
-  band: strong
+  agent_readiness: 39.4
+  band: exemplar
   in_catalog: true
-  kin_score: 65.4
+  kin_score: 71.8
   mcp: *id041
   name: Google Cloud GCR
   slug: google-artifact-registry
@@ -1995,10 +2007,10 @@ providers:
   tags: *id042
   url: /providers/google-artifact-registry/
 - agent_band: agent-ready
-  agent_readiness: 43.4
+  agent_readiness: 46.6
   band: thin
   in_catalog: true
-  kin_score: 33.4
+  kin_score: 35.5
   mcp: *id043
   name: Honeybadger
   slug: honeybadger
@@ -2006,10 +2018,10 @@ providers:
   tags: *id044
   url: /providers/honeybadger/
 - agent_band: agent-ready
-  agent_readiness: 55.5
+  agent_readiness: 59.3
   band: exemplar
   in_catalog: true
-  kin_score: 71.6
+  kin_score: 70.1
   mcp: *id045
   name: Honeycomb
   slug: honeycomb
@@ -2028,10 +2040,10 @@ providers:
   tags: *id048
   url: null
 - agent_band: agent-aware
-  agent_readiness: 15.1
+  agent_readiness: 17.5
   band: emerging
   in_catalog: true
-  kin_score: 22.7
+  kin_score: 25.8
   mcp: *id049
   name: Lacework
   slug: lacework
@@ -2049,22 +2061,22 @@ providers:
   status: queued for profiling
   tags: *id052
   url: null
-- agent_band: agent-aware
-  agent_readiness: 27.1
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 56.1
+  band: strong
   in_catalog: true
-  kin_score: 43.4
+  kin_score: 66.4
   mcp: *id053
   name: LogDNA (now Mezmo)
   slug: mezmo
   status: profiled
   tags: *id054
   url: /providers/mezmo/
-- agent_band: agent-aware
-  agent_readiness: 25.9
-  band: strong
+- agent_band: agent-ready
+  agent_readiness: 43.5
+  band: exemplar
   in_catalog: true
-  kin_score: 63.3
+  kin_score: 67.9
   mcp: *id055
   name: Logz.io
   slug: logz-io
@@ -2072,10 +2084,10 @@ providers:
   tags: *id056
   url: /providers/logz-io/
 - agent_band: agent-aware
-  agent_readiness: 23.6
+  agent_readiness: 25.9
   band: emerging
   in_catalog: true
-  kin_score: 23.7
+  kin_score: 25.2
   mcp: *id057
   name: NeuVector
   slug: neuvector
@@ -2083,10 +2095,10 @@ providers:
   tags: *id058
   url: /providers/neuvector/
 - agent_band: agent-ready
-  agent_readiness: 44.8
+  agent_readiness: 59.7
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 74.9
   mcp: *id059
   name: New Relic
   slug: new-relic
@@ -2094,10 +2106,10 @@ providers:
   tags: *id060
   url: /providers/new-relic/
 - agent_band: agent-aware
-  agent_readiness: 20.3
+  agent_readiness: 25.3
   band: developing
   in_catalog: true
-  kin_score: 41.4
+  kin_score: 43.0
   mcp: *id061
   name: Nightfall
   slug: nightfall-ai
@@ -2108,7 +2120,7 @@ providers:
   agent_readiness: 26.5
   band: developing
   in_catalog: true
-  kin_score: 48.6
+  kin_score: 49.1
   mcp: *id063
   name: OpsGenie
   slug: opsgenie
@@ -2119,7 +2131,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 17.5
+  kin_score: 18.8
   mcp: *id065
   name: packagecloud
   slug: packagecloud
@@ -2141,7 +2153,7 @@ providers:
   agent_readiness: 22.2
   band: thin
   in_catalog: true
-  kin_score: 30.4
+  kin_score: 32.5
   mcp: *id069
   name: Prisma Cloud
   slug: prisma-cloud
@@ -2152,7 +2164,7 @@ providers:
   agent_readiness: 2.8
   band: thin
   in_catalog: true
-  kin_score: 27.5
+  kin_score: 26.8
   mcp: *id071
   name: Probely
   slug: probely
@@ -2182,10 +2194,10 @@ providers:
   tags: *id076
   url: null
 - agent_band: agent-ready
-  agent_readiness: 30.2
-  band: developing
+  agent_readiness: 45.7
+  band: strong
   in_catalog: true
-  kin_score: 48.1
+  kin_score: 66.4
   mcp: *id077
   name: Rollbar
   slug: rollbar
@@ -2196,29 +2208,29 @@ providers:
   agent_readiness: 32.2
   band: strong
   in_catalog: true
-  kin_score: 58.7
+  kin_score: 57.7
   mcp: *id079
   name: Shiftleft (now Qwiet AI)
   slug: qwiet-ai
   status: profiled
   tags: *id080
   url: /providers/qwiet-ai/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: minimal
+  in_catalog: true
+  kin_score: 0.0
   mcp: *id081
   name: Sken.ai
   slug: sken-ai
-  status: queued for profiling
+  status: profiled
   tags: *id082
-  url: null
+  url: /providers/sken-ai/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id083
   name: Slack
   slug: slack
@@ -2226,10 +2238,10 @@ providers:
   tags: *id084
   url: /providers/slack/
 - agent_band: agent-ready
-  agent_readiness: 45.8
+  agent_readiness: 51.3
   band: exemplar
   in_catalog: true
-  kin_score: 80.8
+  kin_score: 81.6
   mcp: *id085
   name: Snyk
   slug: snyk
@@ -2237,10 +2249,10 @@ providers:
   tags: *id086
   url: /providers/snyk/
 - agent_band: agent-ready
-  agent_readiness: 32.9
+  agent_readiness: 33.6
   band: strong
   in_catalog: true
-  kin_score: 56.1
+  kin_score: 57.3
   mcp: *id087
   name: SonarSource
   slug: sonarsource
@@ -2248,43 +2260,43 @@ providers:
   tags: *id088
   url: /providers/sonarsource/
 - agent_band: agent-ready
-  agent_readiness: 33.4
+  agent_readiness: 32.9
   band: strong
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 65.6
   mcp: *id089
   name: Sonatype
   slug: sonatype
   status: profiled
   tags: *id090
   url: /providers/sonatype/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: minimal
+  in_catalog: true
+  kin_score: 0.0
   mcp: *id091
   name: SOOS
   slug: soos
-  status: queued for profiling
+  status: profiled
   tags: *id092
-  url: null
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+  url: /providers/soos/
+- agent_band: agent-aware
+  agent_readiness: 19.3
+  band: emerging
+  in_catalog: true
+  kin_score: 22.9
   mcp: *id093
   name: Spectral (SpectralOps, Check Point)
   slug: spectralops
-  status: queued for profiling
+  status: profiled
   tags: *id094
-  url: null
+  url: /providers/spectralops/
 - agent_band: agent-aware
   agent_readiness: 18.6
   band: thin
   in_catalog: true
-  kin_score: 26.6
+  kin_score: 28.4
   mcp: *id095
   name: Squadcast
   slug: squadcast
@@ -2292,10 +2304,10 @@ providers:
   tags: *id096
   url: /providers/squadcast/
 - agent_band: agent-aware
-  agent_readiness: 23.9
+  agent_readiness: 26.9
   band: developing
   in_catalog: true
-  kin_score: 45.7
+  kin_score: 48.0
   mcp: *id097
   name: StackHawk
   slug: stackhawk
@@ -2314,10 +2326,10 @@ providers:
   tags: *id100
   url: /providers/thundra/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id101
   name: Twilio
   slug: twilio
@@ -2325,21 +2337,21 @@ providers:
   tags: *id102
   url: /providers/twilio/
 - agent_band: agent-ready
-  agent_readiness: 31.0
-  band: thin
+  agent_readiness: 34.8
+  band: developing
   in_catalog: true
-  kin_score: 37.5
+  kin_score: 40.3
   mcp: *id103
   name: Wallarm
   slug: wallarm
   status: profiled
   tags: *id104
   url: /providers/wallarm/
-- agent_band: agent-aware
-  agent_readiness: 26.6
+- agent_band: agent-ready
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 67.0
+  kin_score: 69.9
   mcp: *id105
   name: WhiteSource (now Mend)
   slug: mend
@@ -2350,7 +2362,7 @@ providers:
   agent_readiness: 18.6
   band: emerging
   in_catalog: true
-  kin_score: 22.5
+  kin_score: 22.9
   mcp: *id107
   name: xMatters
   slug: xmatters

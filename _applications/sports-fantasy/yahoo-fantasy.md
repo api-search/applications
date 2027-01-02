@@ -67,10 +67,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 12.0
+    agent_readiness: 26.8
     band: emerging
     in_catalog: true
-    kin_score: 17.9
+    kin_score: 21.6
     mcp: &id001
       status: none
     slug: comscore
@@ -100,7 +100,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 18.6
+    kin_score: 19.0
     mcp: &id003
       status: none
     slug: flurry
@@ -127,10 +127,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
-    band: strong
+    agent_readiness: 34.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 70.8
     mcp: &id005
       status: none
     slug: google-admob
@@ -157,10 +157,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id007
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -188,10 +188,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id009
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -219,10 +219,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id011
       status: none
     slug: google-tag-manager
@@ -248,11 +248,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.9
+    agent_band: agent-native
+    agent_readiness: 39.3
     band: strong
     in_catalog: true
-    kin_score: 55.6
+    kin_score: 54.8
     mcp: &id013
       source: https://github.com/IABTechLab/agentic-real-time-framework
       status: verified
@@ -280,10 +280,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.7
+    agent_readiness: 45.7
     band: exemplar
     in_catalog: true
-    kin_score: 69.5
+    kin_score: 71.5
     mcp: &id015
       source: https://github.com/taboola/realize-mcp
       status: verified
@@ -309,10 +309,10 @@ noindex: false
 permalink: /applications/sports-fantasy/yahoo-fantasy/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 12.0
+  agent_readiness: 26.8
   band: emerging
   in_catalog: true
-  kin_score: 17.9
+  kin_score: 21.6
   mcp: *id001
   name: Comscore
   slug: comscore
@@ -323,7 +323,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 18.6
+  kin_score: 19.0
   mcp: *id003
   name: Flurry
   slug: flurry
@@ -331,10 +331,10 @@ providers:
   tags: *id004
   url: /providers/flurry/
 - agent_band: agent-ready
-  agent_readiness: 35.3
-  band: strong
+  agent_readiness: 34.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   mcp: *id005
   name: Google AdMob
   slug: google-admob
@@ -342,10 +342,10 @@ providers:
   tags: *id006
   url: /providers/google-admob/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id007
   name: Google Analytics
   slug: google-analytics
@@ -353,10 +353,10 @@ providers:
   tags: *id008
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id009
   name: Google Firebase Analytics
   slug: google-firebase
@@ -364,21 +364,21 @@ providers:
   tags: *id010
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id011
   name: Google Tag Manager
   slug: google-tag-manager
   status: profiled
   tags: *id012
   url: /providers/google-tag-manager/
-- agent_band: agent-ready
-  agent_readiness: 36.9
+- agent_band: agent-native
+  agent_readiness: 39.3
   band: strong
   in_catalog: true
-  kin_score: 55.6
+  kin_score: 54.8
   mcp: *id013
   name: IAB Open Measurement
   slug: iab-tech-lab
@@ -386,10 +386,10 @@ providers:
   tags: *id014
   url: /providers/iab-tech-lab/
 - agent_band: agent-ready
-  agent_readiness: 30.7
+  agent_readiness: 45.7
   band: exemplar
   in_catalog: true
-  kin_score: 69.5
+  kin_score: 71.5
   mcp: *id015
   name: Taboola
   slug: taboola

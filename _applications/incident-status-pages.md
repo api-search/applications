@@ -2110,14 +2110,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.7
+      agent_readiness: 27.2
       apps:
       - FireHydrant
       - GoAlert
       - Grafana OnCall
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 46.7
       mcp:
         source: https://github.com/prometheus/prometheus-mcp
         status: verified
@@ -2136,14 +2136,14 @@ stack:
       tier: observed
       url: /providers/prometheus-io/
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - Atlassian Statuspage
       - FireHydrant
       - PagerDuty
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -2162,14 +2162,14 @@ stack:
       tier: declared
       url: /providers/datadog/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - FireHydrant
       - PagerDuty
       - incident.io
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2187,14 +2187,14 @@ stack:
       - Networks
       tier: declared
       url: /providers/amazon-web-services/
-    - agent_band: agent-aware
-      agent_readiness: 27.6
+    - agent_band: agent-ready
+      agent_readiness: 30.8
       apps:
       - FireHydrant
       - GoAlert
       band: strong
       in_catalog: true
-      kin_score: 66.0
+      kin_score: 64.7
       mcp:
         source: https://github.com/grafana/mcp-grafana
         status: verified
@@ -2211,14 +2211,14 @@ stack:
       - Observability
       tier: observed
       url: /providers/grafana-com/
-    - agent_band: agent-aware
-      agent_readiness: 24.7
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - FireHydrant
       - GoAlert
       band: developing
       in_catalog: true
-      kin_score: 40.7
+      kin_score: 42.9
       mcp:
         source: https://www.site24x7.com/help/aiops/mcp-server.html
         status: documented
@@ -2236,13 +2236,13 @@ stack:
       tier: observed
       url: /providers/site24x7/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - FireHydrant
       - incident.io
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2260,13 +2260,13 @@ stack:
       tier: declared
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Atlassian Statuspage
       - FireHydrant
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -2284,12 +2284,12 @@ stack:
       tier: declared
       url: /providers/new-relic/
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 37.9
       apps:
       - Grafana OnCall
       band: strong
       in_catalog: true
-      kin_score: 63.3
+      kin_score: 64.8
       mcp:
         source: https://github.com/influxdata/influxdb3_mcp_server
         status: verified
@@ -2311,7 +2311,7 @@ stack:
       - Grafana OnCall
       band: thin
       in_catalog: true
-      kin_score: 34.0
+      kin_score: 33.6
       mcp:
         status: none
       name: Zabbix
@@ -2332,7 +2332,7 @@ stack:
       - Grafana OnCall
       band: thin
       in_catalog: true
-      kin_score: 33.1
+      kin_score: 33.0
       mcp:
         status: unchecked
       name: PRTG
@@ -2353,7 +2353,7 @@ stack:
       - Grafana OnCall
       band: minimal
       in_catalog: true
-      kin_score: 2.2
+      kin_score: 2.5
       mcp:
         status: unchecked
       name: ElastAlert
@@ -2369,12 +2369,12 @@ stack:
       tier: observed
       url: /providers/elastalert/
     - agent_band: agent-native
-      agent_readiness: 43.4
+      agent_readiness: 41.4
       apps:
       - FireHydrant
       band: exemplar
       in_catalog: true
-      kin_score: 77.4
+      kin_score: 79.8
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2391,34 +2391,12 @@ stack:
       tier: declared
       url: /providers/amazon-cloudwatch/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 67.1
       apps:
       - FireHydrant
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
-      mcp:
-        source: https://github.com/SmartBear/smartbear-mcp
-        status: verified
-      name: Bugsnag
-      slug: bugsnag
-      sources:
-      - https://firehydrant.com/integrations/
-      status: profiled
-      tags:
-      - Application Performance Monitoring
-      - Error Monitoring
-      - Monitoring
-      - Observability
-      tier: declared
-      url: /providers/bugsnag/
-    - agent_band: agent-ready
-      agent_readiness: 61.2
-      apps:
-      - FireHydrant
-      band: exemplar
-      in_catalog: true
-      kin_score: 76.2
+      kin_score: 77.1
       mcp:
         source: https://www.checklyhq.com/docs/guides/communicate-availability.md
         status: documented
@@ -2435,12 +2413,34 @@ stack:
       tier: declared
       url: /providers/checkly/
     - agent_band: agent-ready
-      agent_readiness: 55.5
+      agent_readiness: 52.7
       apps:
       - FireHydrant
       band: exemplar
       in_catalog: true
-      kin_score: 71.6
+      kin_score: 76.8
+      mcp:
+        source: https://github.com/SmartBear/smartbear-mcp
+        status: verified
+      name: Bugsnag
+      slug: bugsnag
+      sources:
+      - https://firehydrant.com/integrations/
+      status: profiled
+      tags:
+      - Application Performance Monitoring
+      - Error Monitoring
+      - Monitoring
+      - Observability
+      tier: declared
+      url: /providers/bugsnag/
+    - agent_band: agent-ready
+      agent_readiness: 59.3
+      apps:
+      - FireHydrant
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.1
       mcp:
         source: https://docs.honeycomb.io/integrations/mcp/
         status: verified
@@ -2457,12 +2457,12 @@ stack:
       tier: declared
       url: /providers/honeycomb/
     - agent_band: agent-ready
-      agent_readiness: 37.2
+      agent_readiness: 38.1
       apps:
       - FireHydrant
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 66.4
+      kin_score: 69.3
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -2484,7 +2484,7 @@ stack:
       - FireHydrant
       band: developing
       in_catalog: true
-      kin_score: 44.6
+      kin_score: 45.2
       mcp:
         status: unchecked
       name: StatusCake
@@ -2505,7 +2505,7 @@ stack:
       - Atlassian Statuspage
       band: emerging
       in_catalog: true
-      kin_score: 17.7
+      kin_score: 17.8
       mcp:
         status: unknown
       name: Pingdom
@@ -2550,7 +2550,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 62.5
       apps:
       - Atlassian Statuspage
       - Dispatch (Netflix)
@@ -2558,7 +2558,7 @@ stack:
       - incident.io
       band: developing
       in_catalog: true
-      kin_score: 52.1
+      kin_score: 53.7
       mcp:
         source: https://github.com/PagerDuty/pagerduty-mcp-server
         status: verified
@@ -2585,7 +2585,7 @@ stack:
       - incident.io
       band: developing
       in_catalog: true
-      kin_score: 48.6
+      kin_score: 49.1
       mcp:
         status: none
       name: Opsgenie
@@ -2602,14 +2602,14 @@ stack:
       - On-Call
       tier: observed
       url: /providers/opsgenie/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-ready
+      agent_readiness: 34.3
       apps:
       - Atlassian Statuspage
       - FireHydrant
-      band: emerging
+      band: developing
       in_catalog: true
-      kin_score: 18.1
+      kin_score: 47.4
       mcp:
         status: none
       name: VictorOps
@@ -2626,12 +2626,12 @@ stack:
       tier: declared
       url: /providers/victorops/
     - agent_band: agent-ready
-      agent_readiness: 54.3
+      agent_readiness: 53.8
       apps:
       - incident.io
       band: exemplar
       in_catalog: true
-      kin_score: 72.7
+      kin_score: 72.3
       mcp:
         source: https://docs.bigpanda.io/en/api---mcp-usage.html
         status: documented
@@ -2653,7 +2653,7 @@ stack:
       - Atlassian Statuspage
       band: emerging
       in_catalog: true
-      kin_score: 22.5
+      kin_score: 22.9
       mcp:
         status: none
       name: xMatters
@@ -2677,7 +2677,7 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Atlassian Statuspage
       - Dispatch (Netflix)
@@ -2688,7 +2688,7 @@ stack:
       - incident.io
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2707,15 +2707,15 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Atlassian Statuspage
       - Dispatch (Netflix)
       - FireHydrant
       - PagerDuty
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -2733,12 +2733,12 @@ stack:
       tier: observed
       url: /providers/microsoft-teams/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 27.3
       apps:
       - Grafana OnCall
       band: thin
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 38.6
       mcp:
         source: https://github.com/mattermost/mmctl-mcp
         status: verified
@@ -2763,14 +2763,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Dispatch (Netflix)
       - FireHydrant
       - incident.io
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -2789,12 +2789,12 @@ stack:
       tier: observed
       url: /providers/zoom/
     - agent_band: agent-ready
-      agent_readiness: 61.8
+      agent_readiness: 46.5
       apps:
       - FireHydrant
       band: strong
       in_catalog: true
-      kin_score: 66.1
+      kin_score: 65.0
       mcp:
         source: https://github.com/WebexSamples/webex-messaging-mcp-server
         status: verified
@@ -2811,12 +2811,12 @@ stack:
       tier: declared
       url: /providers/webex/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - FireHydrant
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 55.6
       mcp:
         status: none
       name: Google Meet
@@ -2840,13 +2840,13 @@ stack:
       via_parent: IT Service Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 61.3
       apps:
       - FireHydrant
       - incident.io
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 33.3
+      kin_score: 54.5
       mcp:
         status: unknown
       name: Cortex
@@ -2863,7 +2863,7 @@ stack:
       tier: declared
       url: /providers/cortex-idp/
     - agent_band: agent-ready
-      agent_readiness: 60.9
+      agent_readiness: 58.4
       apps:
       - incident.io
       band: strong
@@ -2885,12 +2885,12 @@ stack:
       tier: declared
       url: /providers/backstage/
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 46.8
       apps:
       - incident.io
       band: developing
       in_catalog: true
-      kin_score: 49.0
+      kin_score: 50.6
       mcp:
         source: https://github.com/OpsLevel/opslevel-mcp
         status: verified
@@ -2915,13 +2915,13 @@ stack:
       via_parent: Voice & Telephony
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - GoAlert
       - Grafana OnCall
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp: &id001
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -2939,12 +2939,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-aware
-      agent_readiness: 24.5
+      agent_readiness: 24.0
       apps:
       - Grafana OnCall
       band: thin
       in_catalog: true
-      kin_score: 29.3
+      kin_score: 31.9
       mcp:
         status: unchecked
       name: Zvonok
@@ -2965,7 +2965,7 @@ stack:
       - Grafana OnCall
       band: thin
       in_catalog: true
-      kin_score: 27.7
+      kin_score: 27.9
       mcp:
         source: https://github.com/exotel/ExotelMCP
         status: verified
@@ -2990,13 +2990,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.3
+      agent_readiness: 42.4
       apps:
       - FireHydrant
       - incident.io
       band: strong
       in_catalog: true
-      kin_score: 61.9
+      kin_score: 62.8
       mcp:
         status: none
       name: ServiceNow
@@ -3018,7 +3018,7 @@ stack:
       - FireHydrant
       band: thin
       in_catalog: true
-      kin_score: 35.8
+      kin_score: 37.4
       mcp:
         status: none
       name: Freshservice
@@ -3042,13 +3042,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.7
+      agent_readiness: 20.0
       apps:
       - FireHydrant
       - incident.io
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 36.0
+      kin_score: 57.6
       mcp:
         status: none
       name: Atlassian Statuspage
@@ -3073,13 +3073,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - GoAlert
       - Grafana OnCall
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp: *id001
       name: Twilio
       slug: twilio
@@ -3099,12 +3099,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - GoAlert
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -3129,12 +3129,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 36.9
       apps:
       - Dispatch (Netflix)
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 73.3
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3159,12 +3159,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Atlassian Statuspage
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -3189,12 +3189,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Grafana OnCall
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -3220,14 +3220,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - Dispatch (Netflix)
       - FireHydrant
       - incident.io
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp: &id007
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -3246,13 +3246,13 @@ stack:
       tier: observed
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 53.5
+      agent_readiness: 54.2
       apps:
       - FireHydrant
       - incident.io
       band: exemplar
       in_catalog: true
-      kin_score: 71.4
+      kin_score: 68.7
       mcp:
         source: https://github.com/useshortcut/mcp-server-shortcut
         status: verified
@@ -3270,13 +3270,13 @@ stack:
       tier: declared
       url: /providers/shortcut-software/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 50.7
       apps:
       - FireHydrant
       - incident.io
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 39.6
+      kin_score: 59.3
       mcp:
         source: https://linear.app/docs/mcp
         status: verified
@@ -3294,12 +3294,12 @@ stack:
       tier: declared
       url: /providers/linear-app/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Dispatch (Netflix)
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: &id003
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -3316,34 +3316,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 58.8
       apps:
       - incident.io
       band: exemplar
       in_catalog: true
-      kin_score: 72.6
-      mcp:
-        source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
-        status: verified
-      name: ClickUp
-      slug: clickup
-      sources:
-      - https://incident.io/integrations
-      status: profiled
-      tags:
-      - Collaboration
-      - Productivity
-      - Project Management
-      - Work Management
-      tier: declared
-      url: /providers/clickup/
-    - agent_band: agent-ready
-      agent_readiness: 55.3
-      apps:
-      - incident.io
-      band: exemplar
-      in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -3359,6 +3337,28 @@ stack:
       - Project Management
       tier: declared
       url: /providers/asana/
+    - agent_band: agent-ready
+      agent_readiness: 58.1
+      apps:
+      - incident.io
+      band: exemplar
+      in_catalog: true
+      kin_score: 72.5
+      mcp:
+        source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
+        status: verified
+      name: ClickUp
+      slug: clickup
+      sources:
+      - https://incident.io/integrations
+      status: profiled
+      tags:
+      - Collaboration
+      - Productivity
+      - Project Management
+      - Work Management
+      tier: declared
+      url: /providers/clickup/
   - capability:
       attribution: Turbo EA
       id: BC-910
@@ -3368,13 +3368,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - FireHydrant
       - incident.io
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id003
       name: GitHub
       slug: github
@@ -3386,12 +3386,12 @@ stack:
       tier: declared
       url: /providers/github/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - incident.io
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -3408,12 +3408,12 @@ stack:
       tier: declared
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 56.3
+      agent_readiness: 54.7
       apps:
       - FireHydrant
       band: exemplar
       in_catalog: true
-      kin_score: 73.5
+      kin_score: 72.6
       mcp:
         source: https://github.com/CircleCI-Public/mcp-server-circleci
         status: verified
@@ -3430,12 +3430,12 @@ stack:
       tier: declared
       url: /providers/circleci/
     - agent_band: agent-ready
-      agent_readiness: 32.6
+      agent_readiness: 33.5
       apps:
       - FireHydrant
       band: developing
       in_catalog: true
-      kin_score: 48.7
+      kin_score: 49.7
       mcp:
         status: none
       name: Kubernetes
@@ -3451,12 +3451,12 @@ stack:
       tier: declared
       url: /providers/kubernetes/
     - agent_band: agent-ready
-      agent_readiness: 29.7
+      agent_readiness: 30.7
       apps:
       - FireHydrant
       band: developing
       in_catalog: true
-      kin_score: 42.5
+      kin_score: 44.8
       mcp:
         source: https://github.com/hashicorp/terraform-mcp-server
         status: verified
@@ -3481,14 +3481,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Atlassian Statuspage
       - FireHydrant
       - incident.io
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -3506,12 +3506,12 @@ stack:
       tier: declared
       url: /providers/zendesk/
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Atlassian Statuspage
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -3536,34 +3536,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 46.9
       apps:
       - PagerDuty
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
-      mcp: &id005
-        source: https://firebase.google.com/docs/ai-assistance/mcp-server
-        status: verified
-      name: Firebase
-      slug: google-firebase
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.pagerduty.android/latest/
-      status: profiled
-      tags: &id006
-      - Analytics
-      - Authentication
-      - Backend-as-a-Service
-      - Cloud Messaging
-      tier: observed
-      url: /providers/google-firebase/
-    - agent_band: agent-ready
-      agent_readiness: 47.7
-      apps:
-      - PagerDuty
-      band: strong
-      in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -3579,13 +3557,35 @@ stack:
       - Product Analytics
       tier: observed
       url: /providers/mixpanel/
+    - agent_band: agent-ready
+      agent_readiness: 45.0
+      apps:
+      - PagerDuty
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.9
+      mcp: &id005
+        source: https://firebase.google.com/docs/ai-assistance/mcp-server
+        status: verified
+      name: Firebase
+      slug: google-firebase
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.pagerduty.android/latest/
+      status: profiled
+      tags: &id006
+      - Analytics
+      - Authentication
+      - Backend-as-a-Service
+      - Cloud Messaging
+      tier: observed
+      url: /providers/google-firebase/
     - agent_band: agent-aware
       agent_readiness: 27.7
       apps:
       - PagerDuty
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -3609,12 +3609,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - Dispatch (Netflix)
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -3631,12 +3631,12 @@ stack:
       tier: observed
       url: /providers/google-workspace/
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - FireHydrant
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -3661,12 +3661,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 56.7
       apps:
       - Dispatch (Netflix)
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 85.2
       mcp:
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
@@ -3683,12 +3683,12 @@ stack:
       tier: observed
       url: /providers/confluence/
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 45.5
       apps:
       - Dispatch (Netflix)
       band: exemplar
       in_catalog: true
-      kin_score: 67.2
+      kin_score: 73.3
       mcp:
         source: https://docs.cloud.google.com/mcp/supported-products
         status: verified
@@ -3713,13 +3713,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Dispatch (Netflix)
       - Grafana OnCall
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3745,12 +3745,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.9
+      agent_readiness: 52.3
       apps:
       - Cachet
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.3
       mcp:
         source: https://github.com/laravel/mcp
         status: verified
@@ -3767,12 +3767,12 @@ stack:
       tier: observed
       url: /providers/laravel/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - PagerDuty
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id005
       name: Firebase
       slug: google-firebase
@@ -3791,12 +3791,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - GoAlert
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id003
       name: GitHub
       slug: github
@@ -3807,12 +3807,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Grafana OnCall
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3836,13 +3836,13 @@ stack:
       url: /capabilities/photo-image-libraries/
       via_parent: Photo & Image Libraries
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.8
+    - agent_band: agent-ready
+      agent_readiness: 32.2
       apps:
       - FireHydrant
       band: strong
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 63.8
       mcp:
         status: none
       name: Giphy
@@ -3866,12 +3866,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 45.5
       apps:
       - Dispatch (Netflix)
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3896,12 +3896,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Dispatch (Netflix)
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -3926,12 +3926,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - Atlassian Statuspage
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp: *id007
       name: Jira Service Management
       slug: jira
@@ -3949,13 +3949,13 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 20.9
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - Dispatch (Netflix)
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 66.0
       mcp:
         status: none
       name: Duo
@@ -3978,13 +3978,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Cachet
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4009,12 +4009,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - Dispatch (Netflix)
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -4046,7 +4046,7 @@ stack:
       - PagerDuty
       band: strong
       in_catalog: true
-      kin_score: 60.0
+      kin_score: 58.7
       mcp:
         status: none
       name: Cursor
@@ -4070,12 +4070,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - PagerDuty
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -4103,7 +4103,7 @@ summary:
     unchecked: 4
     verified: 47
   mcp_verified: 47
-  mean_kin_score: 58.0
+  mean_kin_score: 61.3
   observed: 34
   queued: 0
   reference_apps: 8

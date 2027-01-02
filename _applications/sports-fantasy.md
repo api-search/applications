@@ -1228,7 +1228,7 @@ stack:
       - Team Tracker (Home Assistant)
       band: minimal
       in_catalog: true
-      kin_score: 4.1
+      kin_score: 4.3
       mcp: &id001
         status: none
       name: ESPN site API scoreboards (site.api.espn.com)
@@ -1245,12 +1245,12 @@ stack:
       tier: observed
       url: /providers/espn/
     - agent_band: agent-aware
-      agent_readiness: 13.7
+      agent_readiness: 14.0
       apps:
       - Team Tracker (Home Assistant)
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 22.2
+      kin_score: 36.7
       mcp:
         status: none
       name: MLB Stats API (statsapi.mlb.com)
@@ -1271,7 +1271,7 @@ stack:
       - ffscrapr
       band: emerging
       in_catalog: true
-      kin_score: 18.3
+      kin_score: 18.6
       mcp:
         status: none
       name: nflverse data via nflreadr
@@ -1292,7 +1292,7 @@ stack:
       - Team Tracker (Home Assistant)
       band: emerging
       in_catalog: true
-      kin_score: 12.3
+      kin_score: 12.7
       mcp:
         status: none
       name: CFL scoreboard JSON (cflscoreboard.cfl.ca)
@@ -1313,7 +1313,7 @@ stack:
       - Team Tracker (Home Assistant)
       band: minimal
       in_catalog: true
-      kin_score: 10.8
+      kin_score: 9.5
       mcp:
         status: none
       name: HockeyTech league feed (lscluster.hockeytech.com)
@@ -1328,13 +1328,13 @@ stack:
       - Streaming
       tier: observed
       url: /providers/hockeytech/
-    - agent_band: agent-aware
-      agent_readiness: 5.6
+    - agent_band: human-only
+      agent_readiness: 3.7
       apps:
       - MMM-MyScoreboard
       band: minimal
       in_catalog: true
-      kin_score: 5.4
+      kin_score: 4.2
       mcp:
         status: unknown
       name: Sportsnet stats ticker (mobile-statsv2.sportsnet.ca)
@@ -1364,7 +1364,7 @@ stack:
       - ffscrapr
       band: minimal
       in_catalog: true
-      kin_score: 4.1
+      kin_score: 4.3
       mcp: *id001
       name: ESPN Fantasy league API (lm-api-reads.fantasy.espn.com)
       slug: espn
@@ -1375,13 +1375,13 @@ stack:
       tags: *id002
       tier: observed
       url: /providers/espn/
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.5
       apps:
       - ffscrapr
       band: thin
       in_catalog: true
-      kin_score: 30.6
+      kin_score: 31.1
       mcp:
         status: unknown
       name: Sleeper API (api.sleeper.app/v1)
@@ -1402,7 +1402,7 @@ stack:
       - ffscrapr
       band: emerging
       in_catalog: true
-      kin_score: 16.7
+      kin_score: 13.7
       mcp:
         status: unknown
       name: MyFantasyLeague API (api.myfantasyleague.com)
@@ -1423,7 +1423,7 @@ stack:
       - ffscrapr
       band: emerging
       in_catalog: true
-      kin_score: 14.4
+      kin_score: 13.1
       mcp:
         status: none
       name: Fleaflicker API
@@ -1444,7 +1444,7 @@ stack:
       - ffscrapr
       band: minimal
       in_catalog: true
-      kin_score: 5.6
+      kin_score: 6.0
       mcp:
         status: none
       name: DynastyProcess player-ID and values data files
@@ -1470,14 +1470,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - ESPN
       - Yahoo Fantasy
       - theScore
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -1494,56 +1494,13 @@ stack:
       - App Monetization
       tier: observed
       url: /providers/google-admob/
-    - agent_band: agent-ready
-      agent_readiness: 34.1
-      apps:
-      - theScore
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.1
-      mcp:
-        status: none
-      name: Outbrain
-      slug: outbrain
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.fivemobile.thescore/latest/
-      status: profiled
-      tags:
-      - Advertising
-      - CTV
-      - Native Advertising
-      - Open Web
-      tier: observed
-      url: /providers/outbrain/
-    - agent_band: agent-ready
-      agent_readiness: 30.7
-      apps:
-      - Yahoo Fantasy
-      band: exemplar
-      in_catalog: true
-      kin_score: 69.5
-      mcp:
-        source: https://github.com/taboola/realize-mcp
-        status: verified
-      name: Taboola
-      slug: taboola
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.yahoo.mobile.client.android.fantasyfootball/latest/
-      status: profiled
-      tags:
-      - Advertising
-      - Discovery
-      - Native Advertising
-      - Performance Marketing
-      tier: observed
-      url: /providers/taboola/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 27.4
       apps:
       - theScore
       band: exemplar
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 76.6
       mcp:
         source: https://github.com/Unity-Technologies/industry-ai-workflows
         status: verified
@@ -1560,12 +1517,55 @@ stack:
       tier: observed
       url: /providers/unity/
     - agent_band: agent-ready
+      agent_readiness: 45.7
+      apps:
+      - Yahoo Fantasy
+      band: exemplar
+      in_catalog: true
+      kin_score: 71.5
+      mcp:
+        source: https://github.com/taboola/realize-mcp
+        status: verified
+      name: Taboola
+      slug: taboola
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.yahoo.mobile.client.android.fantasyfootball/latest/
+      status: profiled
+      tags:
+      - Advertising
+      - Discovery
+      - Native Advertising
+      - Performance Marketing
+      tier: observed
+      url: /providers/taboola/
+    - agent_band: agent-ready
+      agent_readiness: 33.6
+      apps:
+      - theScore
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.0
+      mcp:
+        status: none
+      name: Outbrain
+      slug: outbrain
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.fivemobile.thescore/latest/
+      status: profiled
+      tags:
+      - Advertising
+      - CTV
+      - Native Advertising
+      - Open Web
+      tier: observed
+      url: /providers/outbrain/
+    - agent_band: agent-ready
       agent_readiness: 31.0
       apps:
       - theScore
       band: strong
       in_catalog: true
-      kin_score: 60.3
+      kin_score: 61.3
       mcp:
         status: none
       name: BidMachine
@@ -1586,7 +1586,7 @@ stack:
       - theScore
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -1602,6 +1602,27 @@ stack:
       - E-Commerce
       tier: observed
       url: /providers/amazon/
+    - agent_band: agent-ready
+      agent_readiness: 29.3
+      apps:
+      - theScore
+      band: developing
+      in_catalog: true
+      kin_score: 48.5
+      mcp:
+        status: none
+      name: Facebook Ads
+      slug: facebook
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.fivemobile.thescore/latest/
+      status: profiled
+      tags:
+      - Advertising
+      - Content Publishing
+      - Facebook
+      - Fortune 500
+      tier: observed
+      url: /providers/facebook/
     - agent_band: agent-aware
       agent_readiness: 7.7
       apps:
@@ -1623,34 +1644,13 @@ stack:
       - Enterprise
       tier: observed
       url: /providers/inmobi/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
-      apps:
-      - theScore
-      band: developing
-      in_catalog: true
-      kin_score: 43.7
-      mcp:
-        status: none
-      name: Facebook Ads
-      slug: facebook
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.fivemobile.thescore/latest/
-      status: profiled
-      tags:
-      - Advertising
-      - Content Publishing
-      - Facebook
-      - Fortune 500
-      tier: observed
-      url: /providers/facebook/
     - agent_band: human-only
       agent_readiness: 4.9
       apps:
       - theScore
       band: developing
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 42.8
       mcp:
         status: none
       name: Teads
@@ -1665,34 +1665,13 @@ stack:
       - Video Advertising
       tier: observed
       url: /providers/teads/
-    - agent_band: agent-aware
-      agent_readiness: 20.3
-      apps:
-      - theScore
-      band: thin
-      in_catalog: true
-      kin_score: 38.0
-      mcp:
-        status: none
-      name: Digital Turbine (Fyber)
-      slug: digital-turbine
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.fivemobile.thescore/latest/
-      status: profiled
-      tags:
-      - Advertising
-      - Company
-      - Mobile
-      - Monetization
-      tier: observed
-      url: /providers/digital-turbine/
     - agent_band: agent-ready
-      agent_readiness: 35.5
+      agent_readiness: 36.7
       apps:
       - theScore
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 39.9
       mcp:
         status: none
       name: AppLovin
@@ -1708,12 +1687,33 @@ stack:
       tier: observed
       url: /providers/applovin/
     - agent_band: agent-aware
+      agent_readiness: 20.3
+      apps:
+      - theScore
+      band: thin
+      in_catalog: true
+      kin_score: 36.0
+      mcp:
+        status: none
+      name: Digital Turbine (Fyber)
+      slug: digital-turbine
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.fivemobile.thescore/latest/
+      status: profiled
+      tags:
+      - Advertising
+      - Company
+      - Mobile
+      - Monetization
+      tier: observed
+      url: /providers/digital-turbine/
+    - agent_band: agent-aware
       agent_readiness: 19.4
       apps:
       - theScore
       band: thin
       in_catalog: true
-      kin_score: 29.6
+      kin_score: 29.7
       mcp:
         status: none
       name: AdColony
@@ -1729,12 +1729,12 @@ stack:
       tier: observed
       url: /providers/adcolony/
     - agent_band: agent-ready
-      agent_readiness: 33.5
+      agent_readiness: 31.3
       apps:
       - theScore
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 28.0
       mcp:
         source: https://github.com/PubMatic/pubmatic-mcp-server
         status: verified
@@ -1777,28 +1777,7 @@ stack:
       - theScore
       band: emerging
       in_catalog: true
-      kin_score: 14.1
-      mcp:
-        status: none
-      name: Pangle
-      slug: pangle
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.fivemobile.thescore/latest/
-      status: profiled
-      tags:
-      - Advertising
-      - Mobile
-      - Monetization
-      - TikTok
-      tier: observed
-      url: /providers/pangle/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - theScore
-      band: emerging
-      in_catalog: true
-      kin_score: 13.2
+      kin_score: 13.4
       mcp:
         status: none
       name: Yandex Ads
@@ -1819,7 +1798,7 @@ stack:
       - theScore
       band: minimal
       in_catalog: true
-      kin_score: 10.2
+      kin_score: 10.4
       mcp:
         status: none
       name: ironSource
@@ -1840,7 +1819,28 @@ stack:
       - theScore
       band: minimal
       in_catalog: true
-      kin_score: 2.0
+      kin_score: 4.5
+      mcp:
+        status: none
+      name: Pangle
+      slug: pangle
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.fivemobile.thescore/latest/
+      status: profiled
+      tags:
+      - Advertising
+      - Mobile
+      - Monetization
+      - TikTok
+      tier: observed
+      url: /providers/pangle/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - theScore
+      band: minimal
+      in_catalog: true
+      kin_score: 2.2
       mcp:
         status: none
       name: Chartboost
@@ -1878,15 +1878,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - ESPN
       - Sleeper
       - Yahoo Fantasy
       - theScore
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1905,14 +1905,14 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-aware
-      agent_readiness: 12.0
+      agent_readiness: 26.8
       apps:
       - ESPN
       - Yahoo Fantasy
       - theScore
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 21.6
       mcp:
         status: none
       name: Comscore
@@ -1930,13 +1930,13 @@ stack:
       tier: observed
       url: /providers/comscore/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Sleeper
       - Yahoo Fantasy
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -1954,12 +1954,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - theScore
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -1976,12 +1976,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 52.5
+      agent_readiness: 53.1
       apps:
       - ESPN
       band: strong
       in_catalog: true
-      kin_score: 58.3
+      kin_score: 58.1
       mcp:
         source: https://github.com/Conviva/mcp-marketplace
         status: verified
@@ -2003,7 +2003,7 @@ stack:
       - Yahoo Fantasy
       band: emerging
       in_catalog: true
-      kin_score: 18.6
+      kin_score: 19.0
       mcp:
         status: none
       name: Flurry
@@ -2024,7 +2024,7 @@ stack:
       - ESPN
       band: emerging
       in_catalog: true
-      kin_score: 15.9
+      kin_score: 15.3
       mcp:
         status: unknown
       name: Nielsen
@@ -2035,7 +2035,7 @@ stack:
       tags:
       - Audience Measurement
       - Company
-      - DataInsights
+      - Data Insights
       - Media Analytics
       tier: observed
       url: /providers/nielsen/
@@ -2071,7 +2071,7 @@ stack:
       - theScore
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -2084,14 +2084,14 @@ stack:
       - Company
       tier: observed
       url: /providers/branch-io/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 1.3
       apps:
       - ESPN
       - Sleeper
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: emerging
+      in_catalog: true
+      kin_score: 24.0
       mcp:
         status: unchecked
       name: Kochava
@@ -2099,17 +2099,21 @@ stack:
       sources:
       - https://reports.exodus-privacy.eu.org/en/reports/com.espn.score_center/latest/
       - https://reports.exodus-privacy.eu.org/en/reports/com.sleeperbot/latest/
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Advertising
+      - Analytics
+      - Attribution
+      - Marketing
       tier: observed
-      url: null
+      url: /providers/kochava/
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - theScore
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -2134,13 +2138,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Sleeper
       - theScore
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase (Crashlytics)
       slug: google-firebase
@@ -2152,12 +2156,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Sleeper
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2174,12 +2178,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - ESPN
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -2203,15 +2207,15 @@ stack:
       url: /capabilities/programmatic-sales-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - ESPN
       - Yahoo Fantasy
       - theScore
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 54.8
       mcp:
         source: https://github.com/IABTechLab/agentic-real-time-framework
         status: verified
@@ -2238,12 +2242,12 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - GameDay Bot (fantasy_football_chat_bot)
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2260,12 +2264,12 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - GameDay Bot (fantasy_football_chat_bot)
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord webhook
@@ -2281,12 +2285,12 @@ stack:
       tier: observed
       url: /providers/discord/
     - agent_band: agent-aware
-      agent_readiness: 25.4
+      agent_readiness: 26.2
       apps:
       - GameDay Bot (fantasy_football_chat_bot)
       band: thin
       in_catalog: true
-      kin_score: 32.9
+      kin_score: 39.2
       mcp:
         status: none
       name: GroupMe bots API
@@ -2310,12 +2314,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 70.1
+      agent_readiness: 69.1
       apps:
       - Sleeper
       band: exemplar
       in_catalog: true
-      kin_score: 76.8
+      kin_score: 77.3
       mcp:
         source: https://github.com/OneSignal/onesignal-ai-skills
         status: documented
@@ -2337,7 +2341,7 @@ stack:
       - theScore
       band: thin
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 30.2
       mcp:
         source: https://github.com/urbanairship/agent-tools
         status: verified
@@ -2362,13 +2366,13 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Sleeper
       - Yahoo Fantasy
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -2393,12 +2397,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.0
+      agent_readiness: 52.2
       apps:
       - ESPN
       band: strong
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 65.6
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -2416,19 +2420,19 @@ stack:
       url: /providers/adobe-experience-cloud/
   layer: common
 summary:
-  coverage_pct: 94.0
+  coverage_pct: 96.0
   declared_only: 0
   distinct_providers: 50
-  in_catalog: 47
+  in_catalog: 48
   mcp:
     documented: 1
     none: 26
     unchecked: 3
     verified: 15
   mcp_verified: 15
-  mean_kin_score: 40.0
+  mean_kin_score: 40.9
   observed: 50
-  queued: 3
+  queued: 2
   reference_apps: 8
 title: 'Sports Scores & Fantasy: application blueprint'
 ---

@@ -1878,12 +1878,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 48.5
+      agent_readiness: 48.0
       apps:
       - HoneyBook
       band: exemplar
       in_catalog: true
-      kin_score: 68.7
+      kin_score: 68.4
       mcp:
         status: none
       name: Squarespace
@@ -1899,12 +1899,12 @@ stack:
       tier: declared
       url: /providers/squarespace/
     - agent_band: agent-ready
-      agent_readiness: 47.2
+      agent_readiness: 46.0
       apps:
       - HoneyBook
       band: thin
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 35.8
       mcp:
         source: https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp
         status: verified
@@ -1929,12 +1929,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.9
+      agent_readiness: 56.8
       apps:
       - HoneyBook
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 40.1
+      kin_score: 61.2
       mcp:
         source: https://help.kajabi.com/en/collections/19761100-mcp
         status: documented
@@ -1959,12 +1959,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 70.0
+      agent_readiness: 72.2
       apps:
       - HoneyBook
       band: exemplar
       in_catalog: true
-      kin_score: 87.3
+      kin_score: 84.6
       mcp:
         source: https://www.canva.dev/docs/mcp/
         status: verified
@@ -1994,7 +1994,7 @@ stack:
       - Planning Pod
       band: developing
       in_catalog: true
-      kin_score: 41.6
+      kin_score: 45.1
       mcp:
         status: none
       name: Eventbrite
@@ -2023,7 +2023,7 @@ stack:
       - Joy
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -2048,12 +2048,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - HoneyBook
       band: minimal
       in_catalog: true
-      kin_score: 6.4
+      kin_score: 6.8
       mcp:
         status: unchecked
       name: Prismm
@@ -2082,7 +2082,7 @@ stack:
       - HoneyBook
       band: emerging
       in_catalog: true
-      kin_score: 16.6
+      kin_score: 17.4
       mcp:
         status: unchecked
       name: Vibo
@@ -2106,12 +2106,12 @@ stack:
       via_parent: Photo & Image Libraries
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - HoneyBook
       band: emerging
       in_catalog: true
-      kin_score: 24.4
+      kin_score: 25.4
       mcp:
         status: unchecked
       name: CloudSpot
@@ -2121,7 +2121,7 @@ stack:
       status: profiled
       tags:
       - Company
-      - OnlineGallery
+      - Online Gallery
       - Photography
       - Software-as-a-Service
       tier: declared
@@ -2137,14 +2137,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - HoneyBook
       - Planning Pod
       - Rallly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2163,13 +2163,13 @@ stack:
       tier: observed
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - Aisle Planner
       - Rallly
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 70.1
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2187,13 +2187,13 @@ stack:
       tier: observed
       url: /providers/microsoft-graph/
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - HoneyBook
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -2211,34 +2211,12 @@ stack:
       tier: declared
       url: /providers/google-gmail/
     - agent_band: agent-ready
-      agent_readiness: 42.9
-      apps:
-      - HoneyBook
-      band: exemplar
-      in_catalog: true
-      kin_score: 70.8
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Outlook
-      slug: microsoft-outlook
-      sources:
-      - https://www.honeybook.com/integrations
-      status: profiled
-      tags:
-      - Calendar
-      - Contacts
-      - Email
-      - Enterprise
-      tier: declared
-      url: /providers/microsoft-outlook/
-    - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Aisle Planner
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2255,12 +2233,34 @@ stack:
       tier: declared
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 44.4
+      apps:
+      - HoneyBook
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.2
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Outlook
+      slug: microsoft-outlook
+      sources:
+      - https://www.honeybook.com/integrations
+      status: profiled
+      tags:
+      - Calendar
+      - Contacts
+      - Email
+      - Enterprise
+      tier: declared
+      url: /providers/microsoft-outlook/
+    - agent_band: agent-ready
+      agent_readiness: 39.9
       apps:
       - Aisle Planner
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple account (AP Connect)
@@ -2284,12 +2284,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2306,12 +2306,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2328,12 +2328,12 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 43.3
+      agent_readiness: 40.2
       apps:
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 85.4
+      kin_score: 86.0
       mcp:
         status: none
       name: Zoho CRM
@@ -2349,55 +2349,12 @@ stack:
       tier: declared
       url: /providers/zoho-crm/
     - agent_band: agent-ready
-      agent_readiness: 37.5
+      agent_readiness: 41.1
       apps:
       - HoneyBook
       band: exemplar
       in_catalog: true
-      kin_score: 66.9
-      mcp:
-        source: https://marketplace.gohighlevel.com/docs/other/mcp/index.html
-        status: verified
-      name: LeadConnector
-      slug: highlevel
-      sources:
-      - https://www.honeybook.com/integrations
-      status: profiled
-      tags:
-      - CRM
-      - Company
-      - Marketing
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/highlevel/
-    - agent_band: agent-ready
-      agent_readiness: 44.5
-      apps:
-      - Planning Pod
-      band: strong
-      in_catalog: true
-      kin_score: 65.0
-      mcp:
-        status: none
-      name: Infusionsoft
-      slug: keap
-      sources:
-      - https://planningpod.com/help-center/integrating-with-other-applications-via-zapier
-      status: profiled
-      tags:
-      - CRM
-      - Marketing Automation
-      - Sales
-      - Small Business
-      tier: declared
-      url: /providers/keap/
-    - agent_band: agent-ready
-      agent_readiness: 32.4
-      apps:
-      - HoneyBook
-      band: strong
-      in_catalog: true
-      kin_score: 64.4
+      kin_score: 69.5
       mcp:
         source: https://www.zoho.com/mcp/
         status: verified
@@ -2414,12 +2371,34 @@ stack:
       tier: declared
       url: /providers/zoho/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.9
+      apps:
+      - HoneyBook
+      band: exemplar
+      in_catalog: true
+      kin_score: 67.9
+      mcp:
+        source: https://marketplace.gohighlevel.com/docs/other/mcp/index.html
+        status: verified
+      name: LeadConnector
+      slug: highlevel
+      sources:
+      - https://www.honeybook.com/integrations
+      status: profiled
+      tags:
+      - CRM
+      - Company
+      - Marketing
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/highlevel/
+    - agent_band: agent-ready
+      agent_readiness: 30.8
       apps:
       - Planning Pod
       band: strong
       in_catalog: true
-      kin_score: 55.3
+      kin_score: 61.8
       mcp:
         status: none
       name: Pipedrive
@@ -2434,6 +2413,27 @@ stack:
       - Software-as-a-Service
       tier: declared
       url: /providers/pipedrive/
+    - agent_band: agent-ready
+      agent_readiness: 44.0
+      apps:
+      - Planning Pod
+      band: strong
+      in_catalog: true
+      kin_score: 55.2
+      mcp:
+        status: none
+      name: Infusionsoft
+      slug: keap
+      sources:
+      - https://planningpod.com/help-center/integrating-with-other-applications-via-zapier
+      status: profiled
+      tags:
+      - CRM
+      - Marketing Automation
+      - Sales
+      - Small Business
+      tier: declared
+      url: /providers/keap/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.10.20
@@ -2443,14 +2443,14 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Aisle Planner
       - HoneyBook
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -2473,7 +2473,7 @@ stack:
       - HoneyBook
       band: exemplar
       in_catalog: true
-      kin_score: 81.1
+      kin_score: 80.8
       mcp:
         source: https://developers.activecampaign.com/page/mcp
         status: documented
@@ -2490,12 +2490,12 @@ stack:
       tier: declared
       url: /providers/activecampaign/
     - agent_band: agent-ready
-      agent_readiness: 41.8
+      agent_readiness: 41.3
       apps:
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 71.7
+      kin_score: 71.1
       mcp:
         source: https://github.com/aweber/aweber-mcp
         status: verified
@@ -2512,12 +2512,12 @@ stack:
       tier: declared
       url: /providers/aweber/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 33.3
       apps:
       - Planning Pod
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 64.4
       mcp:
         status: none
       name: Constant Contact
@@ -2533,12 +2533,12 @@ stack:
       tier: declared
       url: /providers/constant-contact/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - HoneyBook
       band: emerging
       in_catalog: true
-      kin_score: 19.8
+      kin_score: 20.6
       mcp:
         status: unchecked
       name: Flodesk
@@ -2562,14 +2562,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Aisle Planner
       - HoneyBook
       - Planning Pod
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2588,13 +2588,13 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-aware
-      agent_readiness: 19.7
+      agent_readiness: 20.7
       apps:
       - HoneyBook
       - Planning Pod
       band: thin
       in_catalog: true
-      kin_score: 31.0
+      kin_score: 31.7
       mcp:
         status: none
       name: FreshBooks
@@ -2611,12 +2611,12 @@ stack:
       tier: declared
       url: /providers/freshbooks/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2638,7 +2638,7 @@ stack:
       - HoneyBook
       band: thin
       in_catalog: true
-      kin_score: 26.9
+      kin_score: 28.6
       mcp:
         status: none
       name: Wave
@@ -2662,13 +2662,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.3
+      agent_readiness: 58.8
       apps:
       - HoneyBook
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -2686,12 +2686,12 @@ stack:
       tier: declared
       url: /providers/asana/
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 30.3
       apps:
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 74.8
+      kin_score: 76.0
       mcp:
         source: https://github.com/atlassian/trello-mcp-server
         status: verified
@@ -2708,12 +2708,12 @@ stack:
       tier: declared
       url: /providers/trello/
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 58.1
       apps:
       - HoneyBook
       band: exemplar
       in_catalog: true
-      kin_score: 72.6
+      kin_score: 72.5
       mcp:
         source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
         status: verified
@@ -2729,13 +2729,13 @@ stack:
       - Work Management
       tier: declared
       url: /providers/clickup/
-    - agent_band: agent-aware
-      agent_readiness: 24.9
+    - agent_band: agent-ready
+      agent_readiness: 42.1
       apps:
       - Planning Pod
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.0
+      kin_score: 60.6
       mcp:
         source: https://github.com/basecamp/mcp
         status: verified
@@ -2752,12 +2752,12 @@ stack:
       tier: declared
       url: /providers/basecamp/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 54.1
       apps:
       - HoneyBook
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -2799,7 +2799,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - HoneyBook
       - Rallly
@@ -2823,12 +2823,12 @@ stack:
       tier: observed
       url: /providers/stripe/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - HoneyBook
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp:
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -2844,13 +2844,13 @@ stack:
       - Square
       tier: declared
       url: /providers/square/
-    - agent_band: agent-native
-      agent_readiness: 40.8
+    - agent_band: agent-ready
+      agent_readiness: 38.0
       apps:
       - Joy
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 65.3
       mcp:
         status: none
       name: Cash App
@@ -2865,13 +2865,13 @@ stack:
       - United States
       tier: declared
       url: /providers/cash-app/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Joy
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -2888,12 +2888,12 @@ stack:
       tier: declared
       url: /providers/paypal/
     - agent_band: human-only
-      agent_readiness: 3.8
+      agent_readiness: 1.0
       apps:
       - Joy
       band: thin
       in_catalog: true
-      kin_score: 29.8
+      kin_score: 30.8
       mcp:
         status: none
       name: Venmo
@@ -2916,13 +2916,35 @@ stack:
       url: /capabilities/product-usage-analytics/
       via_parent: null
     providers:
+    - agent_band: agent-native
+      agent_readiness: 65.5
+      apps:
+      - Rallly
+      band: exemplar
+      in_catalog: true
+      kin_score: 81.8
+      mcp:
+        source: https://github.com/PostHog/mcp
+        status: verified
+      name: PostHog
+      slug: posthog
+      sources:
+      - https://github.com/lukevella/rallly/blob/main/packages/posthog/package.json
+      status: profiled
+      tags:
+      - A/B Testing
+      - Analytics
+      - Feature Flags
+      - Open Source
+      tier: observed
+      url: /providers/posthog/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Joy
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -2939,12 +2961,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Joy
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -2961,12 +2983,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Joy
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2982,35 +3004,13 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-ready
-      agent_readiness: 56.2
-      apps:
-      - Rallly
-      band: strong
-      in_catalog: true
-      kin_score: 57.9
-      mcp:
-        source: https://github.com/PostHog/mcp
-        status: verified
-      name: PostHog
-      slug: posthog
-      sources:
-      - https://github.com/lukevella/rallly/blob/main/packages/posthog/package.json
-      status: profiled
-      tags:
-      - A/B Testing
-      - Analytics
-      - Feature Flags
-      - Open Source
-      tier: observed
-      url: /providers/posthog/
     - agent_band: agent-aware
       agent_readiness: 27.7
       apps:
       - Joy
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -3034,13 +3034,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - HoneyBook
       - Rallly
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -3058,12 +3058,12 @@ stack:
       tier: observed
       url: /providers/zoom/
     - agent_band: agent-ready
-      agent_readiness: 61.8
+      agent_readiness: 46.5
       apps:
       - Rallly
       band: strong
       in_catalog: true
-      kin_score: 66.1
+      kin_score: 65.0
       mcp:
         source: https://github.com/WebexSamples/webex-messaging-mcp-server
         status: verified
@@ -3080,12 +3080,12 @@ stack:
       tier: observed
       url: /providers/webex/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Rallly
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 55.6
       mcp:
         status: none
       name: Google Meet
@@ -3101,12 +3101,12 @@ stack:
       tier: observed
       url: /providers/google-meet/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Rallly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -3130,12 +3130,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 45.5
       apps:
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3152,12 +3152,12 @@ stack:
       tier: declared
       url: /providers/google-drive/
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 45.5
       apps:
       - HoneyBook
       band: exemplar
       in_catalog: true
-      kin_score: 67.2
+      kin_score: 73.3
       mcp:
         source: https://docs.cloud.google.com/mcp/supported-products
         status: verified
@@ -3173,35 +3173,13 @@ stack:
       - Productivity
       tier: declared
       url: /providers/google-docs/
-    - agent_band: agent-aware
-      agent_readiness: 28.0
-      apps:
-      - Planning Pod
-      band: developing
-      in_catalog: true
-      kin_score: 53.0
-      mcp:
-        source: https://dev.evernote.com/
-        status: documented
-      name: Evernote
-      slug: evernote
-      sources:
-      - https://planningpod.com/help-center/integrating-with-other-applications-via-zapier
-      status: profiled
-      tags:
-      - Company
-      - Knowledge Management
-      - Note Taking
-      - Productivity
-      tier: declared
-      url: /providers/evernote/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - HoneyBook
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -3217,6 +3195,28 @@ stack:
       - Storage
       tier: declared
       url: /providers/dropbox/
+    - agent_band: agent-aware
+      agent_readiness: 28.3
+      apps:
+      - Planning Pod
+      band: developing
+      in_catalog: true
+      kin_score: 52.7
+      mcp:
+        source: https://dev.evernote.com/
+        status: documented
+      name: Evernote
+      slug: evernote
+      sources:
+      - https://planningpod.com/help-center/integrating-with-other-applications-via-zapier
+      status: profiled
+      tags:
+      - Company
+      - Knowledge Management
+      - Note Taking
+      - Productivity
+      tier: declared
+      url: /providers/evernote/
   - capability:
       attribution: Turbo EA
       id: BC-4220.20
@@ -3226,13 +3226,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Joy
       - Rallly
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -3250,12 +3250,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Joy
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -3272,12 +3272,12 @@ stack:
       tier: observed
       url: /providers/new-relic/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Joy
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase
       slug: google-firebase
@@ -3296,14 +3296,14 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Aisle Planner
       - HoneyBook
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -3330,12 +3330,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.1
+      agent_readiness: 40.8
       apps:
       - HoneyBook
       band: exemplar
       in_catalog: true
-      kin_score: 73.4
+      kin_score: 71.9
       mcp:
         source: https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
         status: verified
@@ -3351,13 +3351,13 @@ stack:
       - Google
       tier: declared
       url: /providers/google-ads/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - HoneyBook
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id003
         status: none
       name: Facebook Conversions
@@ -3381,12 +3381,12 @@ stack:
       via_parent: Customer Feedback Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - HoneyBook
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.1
+      kin_score: 65.6
       mcp:
         status: none
       name: Google Forms
@@ -3407,7 +3407,7 @@ stack:
       - HoneyBook
       band: thin
       in_catalog: true
-      kin_score: 36.0
+      kin_score: 36.6
       mcp:
         source: https://www.typeform.com/developers/mcp
         status: verified
@@ -3437,7 +3437,7 @@ stack:
       - WeddingShare
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 15.4
       mcp:
         status: none
       name: ntfy
@@ -3458,7 +3458,7 @@ stack:
       - WeddingShare
       band: minimal
       in_catalog: true
-      kin_score: 10.9
+      kin_score: 11.1
       mcp:
         source: https://gotify.net/docs/mcp
         status: verified
@@ -3483,12 +3483,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.4
+      agent_readiness: 50.9
       apps:
       - HoneyBook
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.5
+      kin_score: 63.4
       mcp:
         source: https://developer.calendly.com/calendly-mcp-server
         status: documented
@@ -3504,13 +3504,13 @@ stack:
       - Calendar
       tier: declared
       url: /providers/calendly/
-    - agent_band: agent-aware
-      agent_readiness: 24.0
+    - agent_band: agent-ready
+      agent_readiness: 29.4
       apps:
       - HoneyBook
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 29.6
+      kin_score: 46.8
       mcp:
         status: none
       name: Acuity
@@ -3534,12 +3534,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Rallly
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft sign-in
@@ -3555,12 +3555,12 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Rallly
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -3584,12 +3584,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -3605,13 +3605,13 @@ stack:
       - X
       tier: declared
       url: /providers/x/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Planning Pod
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook Pages
       slug: facebook
@@ -3630,13 +3630,13 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - HoneyBook
       - Planning Pod
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -3661,13 +3661,13 @@ stack:
       url: /capabilities/asset-storage-tiering/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Rallly
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3697,7 +3697,7 @@ stack:
       - Rallly
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -3722,12 +3722,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.7
+      agent_readiness: 48.5
       apps:
       - Rallly
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 38.1
       mcp:
         source: https://github.com/upstash/mcp-server
         status: verified
@@ -3751,13 +3751,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 22.2
+    - agent_band: agent-ready
+      agent_readiness: 44.8
       apps:
       - HoneyBook
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.8
+      kin_score: 63.2
       mcp:
         source: https://developer.todoist.com/api/v1/#tag/MCP
         status: verified
@@ -3782,12 +3782,12 @@ stack:
       via_parent: Voice & Telephony
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 30.1
       apps:
       - HoneyBook
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 55.5
+      kin_score: 53.2
       mcp:
         source: https://www.quo.com/docs/mdx/mcp
         status: verified
@@ -3812,12 +3812,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - HoneyBook
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -3840,12 +3840,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Joy
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -3869,12 +3869,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - Rallly
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -3900,13 +3900,13 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - HoneyBook
       - Rallly
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -3924,12 +3924,12 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - HoneyBook
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -3957,7 +3957,7 @@ summary:
     unchecked: 5
     verified: 47
   mcp_verified: 47
-  mean_kin_score: 59.7
+  mean_kin_score: 62.9
   observed: 23
   queued: 1
   reference_apps: 7

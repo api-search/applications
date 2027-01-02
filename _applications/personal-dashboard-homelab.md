@@ -4247,14 +4247,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 63.2
+      agent_readiness: 62.7
       apps:
       - Homarr
       - Homepage
       - Homer
       band: strong
       in_catalog: true
-      kin_score: 56.7
+      kin_score: 58.2
       mcp:
         status: none
       name: Plex
@@ -4279,7 +4279,7 @@ stack:
       - Homer
       band: thin
       in_catalog: true
-      kin_score: 32.5
+      kin_score: 31.5
       mcp:
         status: none
       name: Sonarr
@@ -4304,7 +4304,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 21.4
+      kin_score: 21.2
       mcp:
         status: none
       name: Emby
@@ -4327,59 +4327,9 @@ stack:
       - Homarr
       - Homepage
       - Homer
-      band: emerging
-      in_catalog: true
-      kin_score: 11.8
-      mcp:
-        status: none
-      name: Lidarr
-      slug: lidarr
-      sources:
-      - https://github.com/bastienwirtz/homer/tree/main/src/components/services
-      - https://github.com/gethomepage/homepage/tree/main/src/widgets
-      - https://github.com/homarr-labs/homarr/tree/dev/packages/integrations/src
-      status: profiled
-      tags:
-      - Automation
-      - Media
-      - Music
-      - Open Source
-      tier: observed
-      url: /providers/lidarr/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Homarr
-      - Homepage
-      - Homer
-      band: emerging
-      in_catalog: true
-      kin_score: 11.0
-      mcp:
-        status: unknown
-      name: Radarr
-      slug: radarr
-      sources:
-      - https://github.com/bastienwirtz/homer/tree/main/src/components/services
-      - https://github.com/gethomepage/homepage/tree/main/src/widgets
-      - https://github.com/homarr-labs/homarr/tree/dev/packages/integrations/src
-      status: profiled
-      tags:
-      - Automation
-      - Media
-      - Movie-Management
-      - Open Source
-      tier: observed
-      url: /providers/radarr/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Homarr
-      - Homepage
-      - Homer
       band: minimal
       in_catalog: true
-      kin_score: 10.5
+      kin_score: 10.4
       mcp:
         status: unknown
       name: Jellystat
@@ -4404,7 +4354,57 @@ stack:
       - Homer
       band: minimal
       in_catalog: true
-      kin_score: 6.5
+      kin_score: 8.4
+      mcp:
+        status: none
+      name: Lidarr
+      slug: lidarr
+      sources:
+      - https://github.com/bastienwirtz/homer/tree/main/src/components/services
+      - https://github.com/gethomepage/homepage/tree/main/src/widgets
+      - https://github.com/homarr-labs/homarr/tree/dev/packages/integrations/src
+      status: profiled
+      tags:
+      - Automation
+      - Media
+      - Music
+      - Open Source
+      tier: observed
+      url: /providers/lidarr/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Homarr
+      - Homepage
+      - Homer
+      band: minimal
+      in_catalog: true
+      kin_score: 5.5
+      mcp:
+        status: unknown
+      name: Radarr
+      slug: radarr
+      sources:
+      - https://github.com/bastienwirtz/homer/tree/main/src/components/services
+      - https://github.com/gethomepage/homepage/tree/main/src/widgets
+      - https://github.com/homarr-labs/homarr/tree/dev/packages/integrations/src
+      status: profiled
+      tags:
+      - Automation
+      - Media
+      - Movie-Management
+      - Open Source
+      tier: observed
+      url: /providers/radarr/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Homarr
+      - Homepage
+      - Homer
+      band: minimal
+      in_catalog: true
+      kin_score: 4.7
       mcp:
         status: unknown
       name: Tdarr
@@ -4449,7 +4449,7 @@ stack:
       - Homepage
       band: developing
       in_catalog: true
-      kin_score: 41.0
+      kin_score: 41.3
       mcp:
         status: none
       name: RomM
@@ -4466,13 +4466,13 @@ stack:
       tier: observed
       url: /providers/romm/
     - agent_band: agent-aware
-      agent_readiness: 25.8
+      agent_readiness: 23.7
       apps:
       - Homarr
       - Homepage
       band: thin
       in_catalog: true
-      kin_score: 33.5
+      kin_score: 33.1
       mcp:
         status: none
       name: Navidrome
@@ -4495,7 +4495,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 20.7
+      kin_score: 21.4
       mcp:
         status: none
       name: Jellyfin
@@ -4506,19 +4506,19 @@ stack:
       status: profiled
       tags:
       - Community
-      - FreeSoftware
+      - Free Software
       - Media
       - Open Source
       tier: observed
       url: /providers/jellyfin/
     - agent_band: agent-aware
-      agent_readiness: 14.4
+      agent_readiness: 12.7
       apps:
       - Homarr
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 19.2
+      kin_score: 20.0
       mcp:
         status: none
       name: Audiobookshelf
@@ -4558,36 +4558,13 @@ stack:
       tier: observed
       url: /providers/stashapp/
     - agent_band: human-only
-      agent_readiness: 3.2
-      apps:
-      - Homepage
-      - Homer
-      band: emerging
-      in_catalog: true
-      kin_score: 13.9
-      mcp:
-        status: none
-      name: Medusa (TV)
-      slug: pymedusa
-      sources:
-      - https://github.com/bastienwirtz/homer/tree/main/src/components/services
-      - https://github.com/gethomepage/homepage/tree/main/src/widgets
-      status: profiled
-      tags:
-      - Automation
-      - Company
-      - Media
-      - TV
-      tier: observed
-      url: /providers/pymedusa/
-    - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Homarr
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 13.0
+      kin_score: 12.8
       mcp:
         status: unknown
       name: Komga
@@ -4610,7 +4587,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 12.4
+      kin_score: 12.8
       mcp:
         status: none
       name: Tautulli
@@ -4649,6 +4626,29 @@ stack:
       - Subtitle
       tier: observed
       url: /providers/bazarr/
+    - agent_band: human-only
+      agent_readiness: 3.2
+      apps:
+      - Homepage
+      - Homer
+      band: minimal
+      in_catalog: true
+      kin_score: 10.8
+      mcp:
+        status: none
+      name: Medusa (TV)
+      slug: pymedusa
+      sources:
+      - https://github.com/bastienwirtz/homer/tree/main/src/components/services
+      - https://github.com/gethomepage/homepage/tree/main/src/widgets
+      status: profiled
+      tags:
+      - Automation
+      - Company
+      - Media
+      - TV
+      tier: observed
+      url: /providers/pymedusa/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -4674,7 +4674,7 @@ stack:
       - Homepage
       band: thin
       in_catalog: true
-      kin_score: 28.5
+      kin_score: 29.6
       mcp:
         status: none
       name: Kavita
@@ -4724,7 +4724,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 22.3
+      kin_score: 25.1
       mcp:
         status: none
       name: Pi-hole
@@ -4751,7 +4751,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 19.9
+      kin_score: 20.0
       mcp:
         status: none
       name: AdGuard Home
@@ -4769,14 +4769,14 @@ stack:
       tier: observed
       url: /providers/adguard/
     - agent_band: agent-aware
-      agent_readiness: 24.0
+      agent_readiness: 26.5
       apps:
       - Homarr
       - Homepage
       - Homer
       band: strong
       in_catalog: true
-      kin_score: 61.1
+      kin_score: 62.9
       mcp:
         status: none
       name: Traefik
@@ -4801,7 +4801,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 14.9
+      kin_score: 14.7
       mcp:
         status: unknown
       name: Gluetun
@@ -4815,7 +4815,7 @@ stack:
       - Docker
       - Open Source
       - VPN
-      - WireGuard
+      - Wire Guard
       tier: observed
       url: /providers/gluetun/
     - agent_band: human-only
@@ -4826,7 +4826,7 @@ stack:
       - Homepage
       band: minimal
       in_catalog: true
-      kin_score: 7.1
+      kin_score: 7.8
       mcp:
         status: none
       name: Technitium DNS Server
@@ -4843,14 +4843,14 @@ stack:
       - Privacy
       tier: observed
       url: /providers/technitium/
-    - agent_band: agent-ready
-      agent_readiness: 33.3
+    - agent_band: agent-native
+      agent_readiness: 45.8
       apps:
       - Homarr
       - Homepage
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.3
+      kin_score: 61.1
       mcp:
         status: none
       name: Ubiquiti UniFi
@@ -4873,7 +4873,7 @@ stack:
       - Homepage
       band: thin
       in_catalog: true
-      kin_score: 26.9
+      kin_score: 29.1
       mcp:
         status: none
       name: Caddy
@@ -4890,13 +4890,13 @@ stack:
       tier: observed
       url: /providers/caddy/
     - agent_band: agent-aware
-      agent_readiness: 24.1
+      agent_readiness: 26.6
       apps:
       - Homarr
       - Homepage
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 24.6
+      kin_score: 26.7
       mcp:
         status: none
       name: OPNsense
@@ -4918,7 +4918,7 @@ stack:
       - Homepage
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -4934,34 +4934,13 @@ stack:
       - CDN
       tier: observed
       url: /providers/cloudflare/
-    - agent_band: agent-aware
-      agent_readiness: 21.0
+    - agent_band: agent-ready
+      agent_readiness: 34.5
       apps:
       - Homepage
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 40.8
-      mcp:
-        status: none
-      name: Tailscale
-      slug: tailscale
-      sources:
-      - https://github.com/gethomepage/homepage/tree/main/src/widgets
-      status: profiled
-      tags:
-      - Mesh Networking
-      - VPN
-      - WireGuard
-      - Zero Trust
-      tier: observed
-      url: /providers/tailscale/
-    - agent_band: agent-aware
-      agent_readiness: 27.9
-      apps:
-      - Homepage
-      band: thin
-      in_catalog: true
-      kin_score: 34.7
+      kin_score: 56.7
       mcp:
         source: https://github.com/netbirdio/netbird-mcp
         status: verified
@@ -4978,12 +4957,33 @@ stack:
       tier: observed
       url: /providers/netbird/
     - agent_band: agent-aware
+      agent_readiness: 25.5
+      apps:
+      - Homepage
+      band: developing
+      in_catalog: true
+      kin_score: 45.2
+      mcp:
+        status: none
+      name: Tailscale
+      slug: tailscale
+      sources:
+      - https://github.com/gethomepage/homepage/tree/main/src/widgets
+      status: profiled
+      tags:
+      - Mesh Networking
+      - VPN
+      - Wire Guard
+      - Zero Trust
+      tier: observed
+      url: /providers/tailscale/
+    - agent_band: agent-aware
       agent_readiness: 21.3
       apps:
       - Homepage
       band: thin
       in_catalog: true
-      kin_score: 33.2
+      kin_score: 34.9
       mcp:
         status: none
       name: pfSense
@@ -5004,7 +5004,7 @@ stack:
       - Dashy
       band: thin
       in_catalog: true
-      kin_score: 31.8
+      kin_score: 32.8
       mcp:
         status: none
       name: Mullvad VPN
@@ -5019,34 +5019,13 @@ stack:
       - VPN
       tier: observed
       url: /providers/mullvad/
-    - agent_band: human-only
-      agent_readiness: 2.5
-      apps:
-      - Homepage
-      band: emerging
-      in_catalog: true
-      kin_score: 25.0
-      mcp:
-        status: none
-      name: OpenWrt
-      slug: openwrt
-      sources:
-      - https://github.com/gethomepage/homepage/tree/main/src/widgets
-      status: profiled
-      tags:
-      - Company
-      - Firmware
-      - Open Source
-      - Router
-      tier: observed
-      url: /providers/openwrt/
     - agent_band: agent-aware
       agent_readiness: 17.6
       apps:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 23.5
+      kin_score: 23.7
       mcp:
         status: none
       name: Nginx Proxy Manager
@@ -5067,7 +5046,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 17.8
+      kin_score: 18.1
       mcp:
         status: none
       name: NextDNS
@@ -5082,6 +5061,27 @@ stack:
       - Security
       tier: observed
       url: /providers/nextdns/
+    - agent_band: human-only
+      agent_readiness: 2.3
+      apps:
+      - Homepage
+      band: minimal
+      in_catalog: true
+      kin_score: 7.5
+      mcp:
+        status: none
+      name: OpenWrt
+      slug: openwrt
+      sources:
+      - https://github.com/gethomepage/homepage/tree/main/src/widgets
+      status: profiled
+      tags:
+      - Company
+      - Firmware
+      - Open Source
+      - Router
+      tier: observed
+      url: /providers/openwrt/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -5129,15 +5129,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 19.0
       apps:
       - Dashy
       - Homarr
       - Homepage
       - Homer
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 26.8
+      kin_score: 46.1
       mcp:
         status: none
       name: Proxmox VE
@@ -5155,14 +5155,14 @@ stack:
       tier: observed
       url: /providers/proxmox/
     - agent_band: agent-ready
-      agent_readiness: 32.4
+      agent_readiness: 38.3
       apps:
       - Glance
       - Homepage
       - Homer
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 51.7
+      kin_score: 55.1
       mcp:
         source: https://github.com/docker/mcp-gateway
         status: verified
@@ -5181,40 +5181,14 @@ stack:
       tier: observed
       url: /providers/docker/
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 27.7
       apps:
       - Homarr
       - Homepage
       - Homer
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 22.1
-      mcp:
-        source: https://github.com/truenas/truenas-mcp
-        status: verified
-      name: TrueNAS
-      slug: truenas
-      sources:
-      - https://github.com/bastienwirtz/homer/tree/main/src/components/services
-      - https://github.com/gethomepage/homepage/tree/main/src/widgets
-      - https://github.com/homarr-labs/homarr/tree/dev/packages/integrations/src
-      status: profiled
-      tags:
-      - Company
-      - Enterprise
-      - Open Source
-      - Storage
-      tier: observed
-      url: /providers/truenas/
-    - agent_band: agent-aware
-      agent_readiness: 6.3
-      apps:
-      - Homarr
-      - Homepage
-      - Homer
-      band: emerging
-      in_catalog: true
-      kin_score: 17.9
+      kin_score: 27.4
       mcp:
         status: none
       name: What's Up Docker
@@ -5234,12 +5208,38 @@ stack:
     - agent_band: agent-aware
       agent_readiness: 18.3
       apps:
+      - Homarr
+      - Homepage
+      - Homer
+      band: emerging
+      in_catalog: true
+      kin_score: 22.4
+      mcp:
+        source: https://github.com/truenas/truenas-mcp
+        status: verified
+      name: TrueNAS
+      slug: truenas
+      sources:
+      - https://github.com/bastienwirtz/homer/tree/main/src/components/services
+      - https://github.com/gethomepage/homepage/tree/main/src/widgets
+      - https://github.com/homarr-labs/homarr/tree/dev/packages/integrations/src
+      status: profiled
+      tags:
+      - Company
+      - Enterprise
+      - Open Source
+      - Storage
+      tier: observed
+      url: /providers/truenas/
+    - agent_band: agent-aware
+      agent_readiness: 19.4
+      apps:
       - Dashy
       - Homarr
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 12.0
+      kin_score: 12.6
       mcp:
         status: none
       name: Synology
@@ -5257,13 +5257,13 @@ stack:
       tier: observed
       url: /providers/synology/
     - agent_band: agent-ready
-      agent_readiness: 38.8
+      agent_readiness: 40.7
       apps:
       - Homepage
       - Homer
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 58.8
       mcp:
         source: https://github.com/portainer/portainer-mcp
         status: verified
@@ -5287,7 +5287,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 21.2
+      kin_score: 21.5
       mcp:
         status: none
       name: Unraid
@@ -5304,13 +5304,13 @@ stack:
       tier: observed
       url: /providers/unraid/
     - agent_band: human-only
-      agent_readiness: 4.2
+      agent_readiness: 4.0
       apps:
       - Homarr
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 16.7
+      kin_score: 15.4
       mcp:
         source: https://github.com/openmediavault/openmediavault-mcp
         status: verified
@@ -5328,12 +5328,12 @@ stack:
       tier: observed
       url: /providers/openmediavault/
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 32.3
       apps:
       - Homarr
       band: developing
       in_catalog: true
-      kin_score: 49.6
+      kin_score: 52.0
       mcp:
         status: none
       name: Coolify
@@ -5349,12 +5349,12 @@ stack:
       tier: observed
       url: /providers/coolify/
     - agent_band: agent-ready
-      agent_readiness: 32.6
+      agent_readiness: 33.5
       apps:
       - Homepage
       band: developing
       in_catalog: true
-      kin_score: 48.7
+      kin_score: 49.7
       mcp:
         status: none
       name: Kubernetes
@@ -5375,7 +5375,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 17.3
+      kin_score: 17.8
       mcp:
         source: https://www.qnap.com/en-us/software/mcp-assistant
         status: documented
@@ -5426,14 +5426,40 @@ stack:
       tier: observed
       url: /providers/glances/
     - agent_band: agent-aware
-      agent_readiness: 25.1
+      agent_readiness: 27.2
+      apps:
+      - Homarr
+      - Homepage
+      - Homer
+      band: developing
+      in_catalog: true
+      kin_score: 46.7
+      mcp:
+        source: https://github.com/prometheus/prometheus-mcp
+        status: verified
+      name: Prometheus
+      slug: prometheus-io
+      sources:
+      - https://github.com/bastienwirtz/homer/tree/main/src/components/services
+      - https://github.com/gethomepage/homepage/tree/main/src/widgets
+      - https://github.com/homarr-labs/homarr/tree/dev/packages/integrations/src/stats/providers
+      status: profiled
+      tags:
+      - Metrics
+      - Monitoring
+      - Observability
+      - Prometheus
+      tier: observed
+      url: /providers/prometheus-io/
+    - agent_band: agent-ready
+      agent_readiness: 31.6
       apps:
       - Dashy
       - Homarr
       - Homepage
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 42.1
       mcp:
         source: https://raw.githubusercontent.com/netdata/netdata/master/src/web/mcp/README.md
         status: verified
@@ -5452,32 +5478,6 @@ stack:
       tier: observed
       url: /providers/netdata/
     - agent_band: agent-aware
-      agent_readiness: 23.7
-      apps:
-      - Homarr
-      - Homepage
-      - Homer
-      band: thin
-      in_catalog: true
-      kin_score: 35.9
-      mcp:
-        source: https://github.com/prometheus/prometheus-mcp
-        status: verified
-      name: Prometheus
-      slug: prometheus-io
-      sources:
-      - https://github.com/bastienwirtz/homer/tree/main/src/components/services
-      - https://github.com/gethomepage/homepage/tree/main/src/widgets
-      - https://github.com/homarr-labs/homarr/tree/dev/packages/integrations/src/stats/providers
-      status: profiled
-      tags:
-      - Metrics
-      - Monitoring
-      - Observability
-      - Prometheus
-      tier: observed
-      url: /providers/prometheus-io/
-    - agent_band: agent-aware
       agent_readiness: 22.4
       apps:
       - Homarr
@@ -5485,7 +5485,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 24.2
+      kin_score: 24.3
       mcp:
         status: unknown
       name: Speedtest Tracker
@@ -5510,7 +5510,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 17.2
+      kin_score: 17.7
       mcp:
         status: unknown
       name: Scrutiny
@@ -5534,7 +5534,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 14.3
       mcp:
         status: unknown
       name: Beszel
@@ -5550,13 +5550,13 @@ stack:
       - Server Monitoring
       tier: observed
       url: /providers/beszel/
-    - agent_band: agent-aware
-      agent_readiness: 27.6
+    - agent_band: agent-ready
+      agent_readiness: 30.8
       apps:
       - Homepage
       band: strong
       in_catalog: true
-      kin_score: 66.0
+      kin_score: 64.7
       mcp:
         source: https://github.com/grafana/mcp-grafana
         status: verified
@@ -5578,7 +5578,7 @@ stack:
       - Homepage
       band: thin
       in_catalog: true
-      kin_score: 34.0
+      kin_score: 33.6
       mcp:
         status: none
       name: Zabbix
@@ -5610,7 +5610,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 22.6
+      kin_score: 22.5
       mcp:
         status: none
       name: SABnzbd
@@ -5628,14 +5628,14 @@ stack:
       tier: observed
       url: /providers/sabnzbd/
     - agent_band: agent-aware
-      agent_readiness: 21.3
+      agent_readiness: 19.5
       apps:
       - Homarr
       - Homepage
       - Homer
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 42.5
+      kin_score: 28.0
       mcp:
         status: none
       name: Prowlarr
@@ -5660,7 +5660,7 @@ stack:
       - Homer
       band: minimal
       in_catalog: true
-      kin_score: 10.5
+      kin_score: 10.7
       mcp:
         status: none
       name: qBittorrent
@@ -5685,7 +5685,7 @@ stack:
       - Homer
       band: minimal
       in_catalog: true
-      kin_score: 4.7
+      kin_score: 5.3
       mcp:
         status: none
       name: Transmission
@@ -5709,7 +5709,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 25.4
+      kin_score: 25.6
       mcp:
         status: none
       name: Deluge
@@ -5732,7 +5732,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 22.9
+      kin_score: 23.1
       mcp:
         status: none
       name: Jackett
@@ -5755,7 +5755,7 @@ stack:
       - Homepage
       band: minimal
       in_catalog: true
-      kin_score: 9.8
+      kin_score: 9.9
       mcp:
         status: none
       name: NZBGet
@@ -5780,7 +5780,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 17.2
+      agent_readiness: 14.8
       apps:
       - Dashy
       - Homarr
@@ -5788,7 +5788,7 @@ stack:
       - Homer
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 44.8
       mcp:
         status: none
       name: Healthchecks.io
@@ -5814,7 +5814,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 20.6
+      kin_score: 21.1
       mcp:
         status: none
       name: Uptime Kuma
@@ -5839,7 +5839,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 18.1
+      kin_score: 18.4
       mcp:
         status: none
       name: changedetection.io
@@ -5864,7 +5864,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 12.0
+      kin_score: 12.1
       mcp:
         status: unknown
       name: Gatus
@@ -5882,12 +5882,12 @@ stack:
       tier: observed
       url: /providers/gatus/
     - agent_band: agent-ready
-      agent_readiness: 59.1
+      agent_readiness: 61.1
       apps:
       - Homepage
       band: strong
       in_catalog: true
-      kin_score: 62.9
+      kin_score: 62.8
       mcp:
         source: https://uptimerobot.com/mcp/
         status: documented
@@ -5919,7 +5919,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 23.6
+      kin_score: 21.6
       mcp:
         status: none
       name: Miniflux
@@ -5937,13 +5937,13 @@ stack:
       tier: observed
       url: /providers/miniflux/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 29.7
       apps:
       - Homarr
       - Homepage
       band: developing
       in_catalog: true
-      kin_score: 48.8
+      kin_score: 51.2
       mcp:
         status: none
       name: Linkwarden
@@ -5960,13 +5960,13 @@ stack:
       tier: observed
       url: /providers/linkwarden/
     - agent_band: agent-aware
-      agent_readiness: 19.7
+      agent_readiness: 22.8
       apps:
       - Homarr
       - Homepage
       band: developing
       in_catalog: true
-      kin_score: 40.9
+      kin_score: 41.8
       mcp:
         source: https://docs.karakeep.app/mcp
         status: verified
@@ -5990,7 +5990,7 @@ stack:
       - Homer
       band: minimal
       in_catalog: true
-      kin_score: 6.5
+      kin_score: 6.6
       mcp:
         status: none
       name: linkding
@@ -6013,7 +6013,7 @@ stack:
       - Homer
       band: minimal
       in_catalog: true
-      kin_score: 5.9
+      kin_score: 6.4
       mcp:
         status: none
       name: FreshRSS
@@ -6035,7 +6035,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 20.1
+      kin_score: 19.8
       mcp:
         status: none
       name: wallabag
@@ -6046,7 +6046,7 @@ stack:
       tags:
       - Open Source
       - Privacy
-      - Read-it-later
+      - Read-it-Later
       - Self-Hosted
       tier: observed
       url: /providers/wallabag/
@@ -6059,7 +6059,7 @@ stack:
       via_parent: Software Construction Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - CasaOS
       - Dashy
@@ -6067,7 +6067,7 @@ stack:
       - Homarr
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -6086,13 +6086,13 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Glance
       - Homepage
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -6110,13 +6110,13 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 39.0
       apps:
       - Homepage
       - Homer
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 70.5
       mcp:
         source: https://gitea.com/gitea/gitea-mcp
         status: verified
@@ -6133,13 +6133,13 @@ stack:
       - Version Control
       tier: observed
       url: /providers/gitea/
-    - agent_band: agent-aware
-      agent_readiness: 26.2
+    - agent_band: agent-ready
+      agent_readiness: 37.4
       apps:
       - Glance
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 28.4
+      kin_score: 46.8
       mcp:
         status: unknown
       name: Codeberg
@@ -6163,15 +6163,15 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 27.1
       apps:
       - Dashy
       - Homarr
       - Homepage
       - Homer
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.7
+      kin_score: 60.5
       mcp:
         status: none
       name: Nextcloud
@@ -6194,7 +6194,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 22.9
+      kin_score: 23.1
       mcp:
         status: none
       name: Syncthing
@@ -6215,7 +6215,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 17.8
+      kin_score: 18.1
       mcp:
         status: none
       name: File Browser
@@ -6246,7 +6246,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 15.4
       mcp:
         status: none
       name: ntfy
@@ -6271,7 +6271,7 @@ stack:
       - Homer
       band: minimal
       in_catalog: true
-      kin_score: 10.9
+      kin_score: 11.1
       mcp:
         source: https://gotify.net/docs/mcp
         status: verified
@@ -6329,7 +6329,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 25.2
       mcp:
         source: https://www.openhab.org/addons/integrations/mcp/
         status: verified
@@ -6351,7 +6351,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 15.8
+      kin_score: 15.7
       mcp:
         status: none
       name: ESPHome
@@ -6372,7 +6372,7 @@ stack:
       - Homepage
       band: minimal
       in_catalog: true
-      kin_score: 5.0
+      kin_score: 5.1
       mcp:
         status: none
       name: Homebridge
@@ -6396,13 +6396,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 22.5
+      agent_readiness: 18.9
       apps:
       - Homepage
       - Homer
       band: thin
       in_catalog: true
-      kin_score: 32.1
+      kin_score: 29.5
       mcp:
         status: none
       name: OctoPrint
@@ -6419,13 +6419,13 @@ stack:
       tier: observed
       url: /providers/octoprint/
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 32.9
       apps:
       - Homarr
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 21.3
       mcp:
         status: unknown
       name: Spoolman
@@ -6447,7 +6447,7 @@ stack:
       - Homepage
       band: minimal
       in_catalog: true
-      kin_score: 10.9
+      kin_score: 11.0
       mcp:
         status: unknown
       name: Moonraker (Klipper)
@@ -6470,14 +6470,14 @@ stack:
       url: /capabilities/social-networks-community/
       via_parent: Social Networks & Community
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 18.6
+    - agent_band: agent-ready
+      agent_readiness: 39.4
       apps:
       - Dashy
       - Glance
       band: thin
       in_catalog: true
-      kin_score: 27.3
+      kin_score: 36.4
       mcp:
         status: none
       name: Hacker News
@@ -6488,17 +6488,18 @@ stack:
       status: profiled
       tags:
       - Developer Community
+      - News Aggregator
       - Technology News
       - Y Combinator
       tier: observed
       url: /providers/hacker-news/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.3
       apps:
       - Glance
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 65.5
       mcp:
         source: https://github.com/reddit/devvit-mcp
         status: verified
@@ -6515,33 +6516,12 @@ stack:
       tier: observed
       url: /providers/reddit/
     - agent_band: agent-aware
-      agent_readiness: 22.0
-      apps:
-      - Homepage
-      band: emerging
-      in_catalog: true
-      kin_score: 25.5
-      mcp:
-        status: none
-      name: Mastodon
-      slug: mastodon
-      sources:
-      - https://github.com/gethomepage/homepage/tree/main/src/widgets
-      status: profiled
-      tags:
-      - Open Source
-      - Real-Time
-      - Social
-      - Social Network
-      tier: observed
-      url: /providers/mastodon/
-    - agent_band: agent-aware
-      agent_readiness: 22.5
+      agent_readiness: 27.9
       apps:
       - Glance
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 24.6
+      kin_score: 27.0
       mcp:
         status: none
       name: Lobsters
@@ -6556,6 +6536,27 @@ stack:
       - Technology
       tier: observed
       url: /providers/lobsters/
+    - agent_band: agent-aware
+      agent_readiness: 22.0
+      apps:
+      - Homepage
+      band: emerging
+      in_catalog: true
+      kin_score: 26.0
+      mcp:
+        status: none
+      name: Mastodon
+      slug: mastodon
+      sources:
+      - https://github.com/gethomepage/homepage/tree/main/src/widgets
+      status: profiled
+      tags:
+      - Open Source
+      - Real-Time
+      - Social
+      - Social Network
+      tier: observed
+      url: /providers/mastodon/
   - capability:
       attribution: API Evangelist extension
       id: AE-130.30.20
@@ -6565,14 +6566,14 @@ stack:
       via_parent: Nutrition & Food Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 30.9
       apps:
       - Homarr
       - Homepage
       - Homer
       band: developing
       in_catalog: true
-      kin_score: 41.7
+      kin_score: 46.2
       mcp:
         status: none
       name: Mealie
@@ -6590,13 +6591,13 @@ stack:
       tier: observed
       url: /providers/mealie/
     - agent_band: agent-aware
-      agent_readiness: 26.2
+      agent_readiness: 25.7
       apps:
       - Homarr
       - Homepage
       band: strong
       in_catalog: true
-      kin_score: 59.5
+      kin_score: 58.2
       mcp:
         status: none
       name: Tandoor Recipes
@@ -6621,12 +6622,12 @@ stack:
       via_parent: Device & IP Location
     providers:
     - agent_band: agent-native
-      agent_readiness: 51.5
+      agent_readiness: 62.5
       apps:
       - Dashy
       band: strong
       in_catalog: true
-      kin_score: 63.6
+      kin_score: 65.1
       mcp:
         source: https://github.com/IPGeolocation/ipgeolocation-io-mcp
         status: verified
@@ -6643,12 +6644,12 @@ stack:
       tier: observed
       url: /providers/ipgeolocation/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 53.9
       apps:
       - Dashy
       band: strong
       in_catalog: true
-      kin_score: 63.6
+      kin_score: 65.0
       mcp:
         source: https://github.com/ipinfo/mcp
         status: verified
@@ -6665,12 +6666,12 @@ stack:
       tier: observed
       url: /providers/ipinfo/
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 28.5
       apps:
       - Dashy
       band: thin
       in_catalog: true
-      kin_score: 29.1
+      kin_score: 33.6
       mcp:
         status: none
       name: ipify
@@ -6691,7 +6692,7 @@ stack:
       - Dashy
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 3.9
       mcp:
         status: none
       name: ip-api
@@ -6720,7 +6721,7 @@ stack:
       - Homer
       band: emerging
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 25.7
       mcp:
         status: none
       name: Immich
@@ -6738,12 +6739,12 @@ stack:
       tier: observed
       url: /providers/immich/
     - agent_band: agent-ready
-      agent_readiness: 37.3
+      agent_readiness: 35.5
       apps:
       - Homepage
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.5
+      kin_score: 56.3
       mcp:
         source: https://docs.photoprism.app/developer-guide/api/mcp/
         status: verified
@@ -6768,12 +6769,12 @@ stack:
       via_parent: Disaster Recovery Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 17.2
+      agent_readiness: 15.5
       apps:
       - Homepage
       band: thin
       in_catalog: true
-      kin_score: 34.0
+      kin_score: 35.1
       mcp:
         status: none
       name: Duplicati
@@ -6794,7 +6795,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 20.1
+      kin_score: 20.8
       mcp:
         status: none
       name: Kopia
@@ -6810,12 +6811,12 @@ stack:
       tier: observed
       url: /providers/kopia/
     - agent_band: agent-aware
-      agent_readiness: 22.5
+      agent_readiness: 20.6
       apps:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 13.2
+      kin_score: 13.1
       mcp:
         status: unknown
       name: Backrest
@@ -6846,7 +6847,7 @@ stack:
       - Homer
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         status: none
       name: Paperless-ngx
@@ -6869,13 +6870,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.3
       apps:
       - Dashy
       - Homer
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 62.1
       mcp:
         source: https://mcp.openweathermap.org/
         status: verified
@@ -6893,12 +6894,12 @@ stack:
       tier: observed
       url: /providers/openweathermap/
     - agent_band: agent-aware
-      agent_readiness: 17.4
+      agent_readiness: 28.2
       apps:
       - Glance
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 42.1
       mcp:
         status: none
       name: Open-Meteo
@@ -6922,12 +6923,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.4
+      agent_readiness: 72.9
       apps:
       - Dashy
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.4
+      kin_score: 64.2
       mcp:
         source: https://docs.coingecko.com/reference/mcp-server
         status: verified
@@ -6949,7 +6950,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 14.8
+      kin_score: 14.9
       mcp:
         source: https://coinmarketcap.com/api/mcp/
         status: verified
@@ -6980,7 +6981,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 24.1
+      kin_score: 24.7
       mcp:
         status: unknown
       name: Frigate NVR
@@ -7005,12 +7006,12 @@ stack:
       via_parent: Ground Transport
     providers:
     - agent_band: agent-aware
-      agent_readiness: 15.3
+      agent_readiness: 17.6
       apps:
       - Dashy
       band: emerging
       in_catalog: true
-      kin_score: 20.2
+      kin_score: 20.6
       mcp:
         status: none
       name: Transport for London
@@ -7029,7 +7030,7 @@ stack:
       - Dashy
       band: minimal
       in_catalog: true
-      kin_score: 9.1
+      kin_score: 9.7
       mcp:
         status: unknown
       name: MVG (Munich transit)
@@ -7053,12 +7054,12 @@ stack:
       via_parent: Market & Financial Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.5
+      agent_readiness: 50.9
       apps:
       - Dashy
       band: developing
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 51.8
       mcp:
         source: https://github.com/alphavantage/alpha_vantage_mcp
         status: verified
@@ -7080,7 +7081,7 @@ stack:
       - Glance
       band: minimal
       in_catalog: true
-      kin_score: 3.3
+      kin_score: 3.0
       mcp:
         status: none
       name: Yahoo Finance
@@ -7107,7 +7108,7 @@ stack:
       - Homepage
       band: developing
       in_catalog: true
-      kin_score: 44.7
+      kin_score: 45.9
       mcp:
         source: https://github.com/crowdsecurity/crowdsec-local-mcp
         status: verified
@@ -7124,12 +7125,12 @@ stack:
       tier: observed
       url: /providers/crowdsec/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 4.3
       apps:
       - Homarr
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 17.5
       mcp:
         status: none
       name: Wazuh
@@ -7153,12 +7154,12 @@ stack:
       via_parent: Video Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Glance
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -7174,12 +7175,12 @@ stack:
       tier: observed
       url: /providers/youtube/
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 40.8
       apps:
       - Glance
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 55.7
       mcp:
         status: none
       name: Twitch
@@ -7208,7 +7209,7 @@ stack:
       - Dashy
       band: emerging
       in_catalog: true
-      kin_score: 25.4
+      kin_score: 25.5
       mcp:
         status: none
       name: BlockCypher
@@ -7236,7 +7237,7 @@ stack:
       - Homepage
       band: minimal
       in_catalog: true
-      kin_score: 8.7
+      kin_score: 9.2
       mcp:
         status: none
       name: Firefly III
@@ -7265,7 +7266,7 @@ stack:
       - Dashy
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 8.6
       mcp:
         status: unknown
       name: Enrico holiday service
@@ -7289,12 +7290,12 @@ stack:
       via_parent: Package Registries & Distribution
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 37.3
       apps:
       - Glance
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 48.7
+      kin_score: 68.8
       mcp:
         source: https://github.com/docker/hub-mcp
         status: verified
@@ -7319,12 +7320,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 22.4
+      agent_readiness: 23.4
       apps:
       - Homepage
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.7
+      kin_score: 48.6
       mcp:
         source: https://github.com/argoproj-labs/mcp-for-argocd
         status: verified
@@ -7349,12 +7350,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.5
+      agent_readiness: 35.9
       apps:
       - Dashy
       band: developing
       in_catalog: true
-      kin_score: 53.5
+      kin_score: 54.0
       mcp:
         status: none
       name: WhoAPI
@@ -7378,12 +7379,12 @@ stack:
       via_parent: Connected Vehicles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.6
+      agent_readiness: 32.7
       apps:
       - Homepage
       band: developing
       in_catalog: true
-      kin_score: 45.0
+      kin_score: 44.7
       mcp:
         source: https://docs.evcc.io/en/integrations/mcp.md
         status: verified
@@ -7407,13 +7408,13 @@ stack:
       url: /capabilities/email/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 31.3
+    - agent_band: agent-aware
+      agent_readiness: 28.0
       apps:
       - Dashy
       band: developing
       in_catalog: true
-      kin_score: 53.1
+      kin_score: 53.4
       mcp:
         status: none
       name: addy.io
@@ -7437,12 +7438,12 @@ stack:
       via_parent: Market & Financial Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.4
+      agent_readiness: 35.1
       apps:
       - Dashy
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 51.7
+      kin_score: 57.0
       mcp:
         status: none
       name: ExchangeRate-API
@@ -7465,13 +7466,13 @@ stack:
       url: /capabilities/flight-search-booking/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.3
+    - agent_band: agent-ready
+      agent_readiness: 30.6
       apps:
       - Dashy
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.1
+      kin_score: 47.1
       mcp:
         status: none
       name: AeroDataBox (via RapidAPI)
@@ -7495,12 +7496,12 @@ stack:
       via_parent: Game Backend Services
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 19.2
       apps:
       - Homepage
       band: thin
       in_catalog: true
-      kin_score: 30.3
+      kin_score: 29.4
       mcp:
         status: none
       name: Pterodactyl
@@ -7524,12 +7525,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.2
+      agent_readiness: 37.5
       apps:
       - Homepage
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 70.9
       mcp:
         status: none
       name: Authentik
@@ -7553,12 +7554,12 @@ stack:
       via_parent: News & Publishing
     providers:
     - agent_band: human-only
-      agent_readiness: 1.7
+      agent_readiness: 3.6
       apps:
       - Dashy
       band: minimal
       in_catalog: true
-      kin_score: 5.5
+      kin_score: 6.5
       mcp:
         source: https://github.com/currents-dev/currents-mcp
         status: verified
@@ -7584,9 +7585,9 @@ stack:
       agent_readiness: 22.1
       apps:
       - Dashy
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 21.6
+      kin_score: 26.7
       mcp:
         status: none
       name: disease.sh
@@ -7610,12 +7611,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 37.5
       apps:
       - Homarr
       band: exemplar
       in_catalog: true
-      kin_score: 72.8
+      kin_score: 75.6
       mcp:
         status: none
       name: Umami
@@ -7644,7 +7645,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 24.4
+      kin_score: 24.6
       mcp:
         status: none
       name: Ghostfolio
@@ -7667,13 +7668,13 @@ stack:
       url: /capabilities/sports-betting-fantasy/
       via_parent: Sports, Betting & Fantasy
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.9
+    - agent_band: agent-ready
+      agent_readiness: 51.6
       apps:
       - Dashy
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 30.1
+      kin_score: 42.4
       mcp:
         status: none
       name: TheSportsDB
@@ -7702,7 +7703,7 @@ stack:
       - Dashy
       band: thin
       in_catalog: true
-      kin_score: 36.8
+      kin_score: 32.8
       mcp:
         status: none
       name: NVD
@@ -7731,7 +7732,7 @@ stack:
       - Homepage
       band: emerging
       in_catalog: true
-      kin_score: 12.4
+      kin_score: 12.2
       mcp:
         status: none
       name: mailcow
@@ -7758,7 +7759,7 @@ summary:
     unchecked: 4
     verified: 29
   mcp_verified: 29
-  mean_kin_score: 30.1
+  mean_kin_score: 31.9
   observed: 139
   queued: 4
   reference_apps: 6

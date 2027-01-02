@@ -63,10 +63,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 84.3
     mcp: &id001
       status: none
     slug: amazon-ses
@@ -92,11 +92,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 17.5
+    agent_band: agent-ready
+    agent_readiness: 33.4
     band: thin
     in_catalog: true
-    kin_score: 27.9
+    kin_score: 26.7
     mcp: &id003
       status: none
     slug: friendly-captcha
@@ -124,9 +124,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 17.5
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 31.1
+    kin_score: 41.3
     mcp: &id005
       status: none
     slug: hcaptcha
@@ -153,10 +153,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_readiness: 21.0
     band: thin
     in_catalog: true
-    kin_score: 31.6
+    kin_score: 33.4
     mcp: &id007
       source: https://github.com/mailgun/mailgun-mcp-server
       status: verified
@@ -184,10 +184,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.9
+    agent_readiness: 51.6
     band: thin
     in_catalog: true
-    kin_score: 28.6
+    kin_score: 31.1
     mcp: &id009
       source: https://github.com/PaddleHQ/paddle-mcp-server
       status: verified
@@ -215,10 +215,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.5
+    kin_score: 70.9
     mcp: &id011
       source: https://github.com/ActiveCampaign/postmark-mcp
       status: verified
@@ -246,10 +246,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
+    agent_readiness: 40.3
     band: exemplar
     in_catalog: true
-    kin_score: 84.0
+    kin_score: 84.3
     mcp: &id013
       status: none
     slug: sendgrid
@@ -274,21 +274,21 @@ noindex: false
 permalink: /applications/email-marketing-newsletter/keila/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 84.3
   mcp: *id001
   name: Amazon SES
   slug: amazon-ses
   status: profiled
   tags: *id002
   url: /providers/amazon-ses/
-- agent_band: agent-aware
-  agent_readiness: 17.5
+- agent_band: agent-ready
+  agent_readiness: 33.4
   band: thin
   in_catalog: true
-  kin_score: 27.9
+  kin_score: 26.7
   mcp: *id003
   name: Friendly Captcha
   slug: friendly-captcha
@@ -297,9 +297,9 @@ providers:
   url: /providers/friendly-captcha/
 - agent_band: agent-aware
   agent_readiness: 17.5
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 31.1
+  kin_score: 41.3
   mcp: *id005
   name: hCaptcha
   slug: hcaptcha
@@ -307,10 +307,10 @@ providers:
   tags: *id006
   url: /providers/hcaptcha/
 - agent_band: agent-aware
-  agent_readiness: 19.2
+  agent_readiness: 21.0
   band: thin
   in_catalog: true
-  kin_score: 31.6
+  kin_score: 33.4
   mcp: *id007
   name: Mailgun
   slug: mailgun
@@ -318,10 +318,10 @@ providers:
   tags: *id008
   url: /providers/mailgun/
 - agent_band: agent-ready
-  agent_readiness: 46.9
+  agent_readiness: 51.6
   band: thin
   in_catalog: true
-  kin_score: 28.6
+  kin_score: 31.1
   mcp: *id009
   name: Paddle
   slug: paddle
@@ -329,10 +329,10 @@ providers:
   tags: *id010
   url: /providers/paddle/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.5
+  kin_score: 70.9
   mcp: *id011
   name: Postmark
   slug: postmark
@@ -340,10 +340,10 @@ providers:
   tags: *id012
   url: /providers/postmark/
 - agent_band: agent-ready
-  agent_readiness: 40.7
+  agent_readiness: 40.3
   band: exemplar
   in_catalog: true
-  kin_score: 84.0
+  kin_score: 84.3
   mcp: *id013
   name: SendGrid
   slug: sendgrid

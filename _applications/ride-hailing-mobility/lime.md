@@ -56,10 +56,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
-    band: strong
+    agent_readiness: 60.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 73.1
     mcp: &id002
       source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
       status: verified
@@ -90,7 +90,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 31.0
     mcp: &id004
       status: none
     slug: branch-io
@@ -114,10 +114,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id006
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -163,7 +163,7 @@ integrations:
     agent_readiness: 35.2
     band: developing
     in_catalog: true
-    kin_score: 45.8
+    kin_score: 46.3
     mcp: &id008
       source: https://docs.luciq.ai/product-guides-and-integrations/product-guides/ai-features.md
       status: documented
@@ -189,10 +189,10 @@ noindex: false
 permalink: /applications/ride-hailing-mobility/lime/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 56.9
-  band: strong
+  agent_readiness: 60.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   mcp: *id002
   name: Amplitude
   slug: amplitude
@@ -203,7 +203,7 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 31.0
   mcp: *id004
   name: Branch
   slug: branch-io
@@ -211,10 +211,10 @@ providers:
   tags: *id005
   url: /providers/branch-io/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id006
   name: Firebase
   slug: google-firebase
@@ -225,7 +225,7 @@ providers:
   agent_readiness: 35.2
   band: developing
   in_catalog: true
-  kin_score: 45.8
+  kin_score: 46.3
   mcp: *id008
   name: Instabug
   slug: instabug

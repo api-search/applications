@@ -1753,13 +1753,13 @@ stack:
       via_parent: Market & Financial Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.5
+      agent_readiness: 54.3
       apps:
       - BTCPay Server
       - Electrum
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 68.8
       mcp:
         source: https://github.com/krakenfx/kraken-cli
         status: verified
@@ -1777,13 +1777,13 @@ stack:
       tier: observed
       url: /providers/kraken/
     - agent_band: agent-native
-      agent_readiness: 50.8
+      agent_readiness: 60.7
       apps:
       - BTCPay Server
       - Sparrow Wallet
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 60.2
       mcp:
         source: https://github.com/coinbase/payments-mcp
         status: verified
@@ -1801,13 +1801,13 @@ stack:
       tier: observed
       url: /providers/coinbase/
     - agent_band: agent-ready
-      agent_readiness: 35.9
+      agent_readiness: 33.2
       apps:
       - BTCPay Server
       - Electrum
       band: thin
       in_catalog: true
-      kin_score: 33.9
+      kin_score: 34.9
       mcp:
         status: none
       name: BitPay
@@ -1823,14 +1823,14 @@ stack:
       - Payments
       tier: observed
       url: /providers/bitpay/
-    - agent_band: agent-aware
-      agent_readiness: 25.7
+    - agent_band: agent-ready
+      agent_readiness: 29.4
       apps:
       - BTCPay Server
       - Electrum
       band: thin
       in_catalog: true
-      kin_score: 30.6
+      kin_score: 34.4
       mcp:
         status: unchecked
       name: Yadio
@@ -1844,13 +1844,13 @@ stack:
       tier: observed
       url: /providers/yadio/
     - agent_band: agent-aware
-      agent_readiness: 14.8
+      agent_readiness: 16.7
       apps:
       - BTCPay Server
       - Electrum
       band: emerging
       in_catalog: true
-      kin_score: 25.4
+      kin_score: 23.4
       mcp:
         source: https://github.com/bitbankinc/bitbank-mcp-server
         status: verified
@@ -1874,7 +1874,7 @@ stack:
       - Electrum
       band: emerging
       in_catalog: true
-      kin_score: 18.1
+      kin_score: 18.9
       mcp:
         status: unknown
       name: bitFlyer
@@ -1891,13 +1891,13 @@ stack:
       tier: observed
       url: /providers/bitflyer/
     - agent_band: agent-aware
-      agent_readiness: 13.7
+      agent_readiness: 14.5
       apps:
       - BTCPay Server
       - Electrum
       band: emerging
       in_catalog: true
-      kin_score: 17.3
+      kin_score: 17.0
       mcp:
         status: none
       name: Bitfinex
@@ -1919,7 +1919,7 @@ stack:
       - Sparrow Wallet
       band: minimal
       in_catalog: true
-      kin_score: 2.9
+      kin_score: 2.8
       mcp: &id003
         status: none
       name: mempool.space
@@ -1934,33 +1934,12 @@ stack:
       tier: observed
       url: /providers/mempool/
     - agent_band: agent-ready
-      agent_readiness: 33.8
-      apps:
-      - BTCPay Server
-      band: strong
-      in_catalog: true
-      kin_score: 59.8
-      mcp:
-        status: none
-      name: Ripio
-      slug: ripio
-      sources:
-      - https://github.com/btcpayserver/btcpayserver/blob/master/BTCPayServer/Hosting/BTCPayServerServices.cs
-      status: profiled
-      tags:
-      - Company
-      - Cryptocurrency
-      - Exchange
-      - Trading
-      tier: observed
-      url: /providers/ripio/
-    - agent_band: agent-ready
-      agent_readiness: 47.4
+      agent_readiness: 72.9
       apps:
       - Sparrow Wallet
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.4
+      kin_score: 64.2
       mcp:
         source: https://docs.coingecko.com/reference/mcp-server
         status: verified
@@ -1976,13 +1955,55 @@ stack:
       - Cryptocurrency
       tier: observed
       url: /providers/coingecko/
+    - agent_band: agent-ready
+      agent_readiness: 35.6
+      apps:
+      - BTCPay Server
+      band: strong
+      in_catalog: true
+      kin_score: 57.1
+      mcp:
+        status: none
+      name: Ripio
+      slug: ripio
+      sources:
+      - https://github.com/btcpayserver/btcpayserver/blob/master/BTCPayServer/Hosting/BTCPayServerServices.cs
+      status: profiled
+      tags:
+      - Company
+      - Cryptocurrency
+      - Exchange
+      - Trading
+      tier: observed
+      url: /providers/ripio/
+    - agent_band: agent-ready
+      agent_readiness: 35.3
+      apps:
+      - Electrum
+      band: strong
+      in_catalog: true
+      kin_score: 54.4
+      mcp:
+        status: none
+      name: Bitstamp
+      slug: bitstamp
+      sources:
+      - https://github.com/spesmilo/electrum/blob/master/electrum/exchange_rate.py
+      status: profiled
+      tags:
+      - Bitcoin
+      - Cryptocurrency
+      - Exchange
+      - Trading
+      tier: observed
+      url: /providers/bitstamp/
     - agent_band: agent-native
-      agent_readiness: 49.8
+      agent_readiness: 52.7
       apps:
       - BTCPay Server
       band: developing
       in_catalog: true
-      kin_score: 49.9
+      kin_score: 52.3
       mcp:
         status: unchecked
       name: Bitnob
@@ -1998,12 +2019,12 @@ stack:
       tier: observed
       url: /providers/bitnob/
     - agent_band: agent-aware
-      agent_readiness: 26.3
+      agent_readiness: 27.1
       apps:
       - BTCPay Server
       band: developing
       in_catalog: true
-      kin_score: 49.7
+      kin_score: 49.8
       mcp:
         source: https://github.com/luno/luno-mcp
         status: verified
@@ -2020,12 +2041,12 @@ stack:
       tier: observed
       url: /providers/luno/
     - agent_band: agent-ready
-      agent_readiness: 31.0
+      agent_readiness: 33.3
       apps:
       - BTCPay Server
       band: developing
       in_catalog: true
-      kin_score: 40.5
+      kin_score: 43.1
       mcp:
         status: none
       name: HitBTC
@@ -2041,12 +2062,12 @@ stack:
       tier: observed
       url: /providers/hitbtc/
     - agent_band: agent-ready
-      agent_readiness: 29.9
+      agent_readiness: 32.4
       apps:
       - BTCPay Server
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.9
+      kin_score: 41.6
       mcp:
         status: none
       name: Binance
@@ -2062,114 +2083,12 @@ stack:
       tier: observed
       url: /providers/binance/
     - agent_band: agent-ready
-      agent_readiness: 29.9
+      agent_readiness: 30.0
       apps:
       - BTCPay Server
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.6
-      mcp:
-        status: unchecked
-      name: Bare Bitcoin
-      slug: bare-bitcoin
-      sources:
-      - https://github.com/btcpayserver/btcpayserver/blob/master/BTCPayServer/Hosting/BTCPayServerServices.cs
-      status: profiled
-      tags:
-      - Company
-      - Cryptocurrency
-      - Finance
-      - Payments
-      tier: observed
-      url: /providers/bare-bitcoin/
-    - agent_band: agent-ready
-      agent_readiness: 30.9
-      apps:
-      - BTCPay Server
-      band: thin
-      in_catalog: true
-      kin_score: 34.2
-      mcp:
-        status: unchecked
-      name: Notbank
-      slug: notbank
-      sources:
-      - https://github.com/btcpayserver/btcpayserver/blob/master/BTCPayServer/Hosting/BTCPayServerServices.cs
-      status: profiled
-      tags:
-      - Company
-      - Cryptocurrency
-      - Fintech
-      - Payments
-      tier: observed
-      url: /providers/notbank/
-    - agent_band: agent-aware
-      agent_readiness: 18.2
-      apps:
-      - BTCPay Server
-      band: thin
-      in_catalog: true
-      kin_score: 34.0
-      mcp:
-        status: unchecked
-      name: Buda
-      slug: buda
-      sources:
-      - https://github.com/btcpayserver/btcpayserver/blob/master/BTCPayServer/Hosting/BTCPayServerServices.cs
-      status: profiled
-      tags:
-      - Stablecoins
-      tier: observed
-      url: /providers/buda/
-    - agent_band: agent-ready
-      agent_readiness: 29.4
-      apps:
-      - Electrum
-      band: thin
-      in_catalog: true
-      kin_score: 33.5
-      mcp:
-        status: none
-      name: Bitstamp
-      slug: bitstamp
-      sources:
-      - https://github.com/spesmilo/electrum/blob/master/electrum/exchange_rate.py
-      status: profiled
-      tags:
-      - Bitcoin
-      - Cryptocurrency
-      - Exchange
-      - Trading
-      tier: observed
-      url: /providers/bitstamp/
-    - agent_band: agent-aware
-      agent_readiness: 27.4
-      apps:
-      - BTCPay Server
-      band: thin
-      in_catalog: true
-      kin_score: 32.4
-      mcp:
-        status: unchecked
-      name: Coinmate
-      slug: coinmate
-      sources:
-      - https://github.com/btcpayserver/btcpayserver/blob/master/BTCPayServer/Hosting/BTCPayServerServices.cs
-      status: profiled
-      tags:
-      - Cryptocurrency Exchange
-      - Premium Trading
-      - Recurring Buy
-      - Trading Platform
-      tier: observed
-      url: /providers/coinmate/
-    - agent_band: agent-aware
-      agent_readiness: 15.8
-      apps:
-      - BTCPay Server
-      band: thin
-      in_catalog: true
-      kin_score: 28.9
+      kin_score: 39.8
       mcp: &id001
         source: https://github.com/okx/agent-trade-kit
         status: verified
@@ -2185,13 +2104,94 @@ stack:
       - Trading
       tier: observed
       url: /providers/okx/
+    - agent_band: agent-ready
+      agent_readiness: 34.2
+      apps:
+      - BTCPay Server
+      band: thin
+      in_catalog: true
+      kin_score: 38.0
+      mcp:
+        status: unchecked
+      name: Bare Bitcoin
+      slug: bare-bitcoin
+      sources:
+      - https://github.com/btcpayserver/btcpayserver/blob/master/BTCPayServer/Hosting/BTCPayServerServices.cs
+      status: profiled
+      tags:
+      - Company
+      - Cryptocurrency
+      - Finance
+      - Payments
+      tier: observed
+      url: /providers/bare-bitcoin/
     - agent_band: agent-aware
-      agent_readiness: 24.3
+      agent_readiness: 15.3
+      apps:
+      - BTCPay Server
+      band: thin
+      in_catalog: true
+      kin_score: 35.6
+      mcp:
+        status: unchecked
+      name: Buda
+      slug: buda
+      sources:
+      - https://github.com/btcpayserver/btcpayserver/blob/master/BTCPayServer/Hosting/BTCPayServerServices.cs
+      status: profiled
+      tags:
+      - Stablecoins
+      tier: observed
+      url: /providers/buda/
+    - agent_band: agent-ready
+      agent_readiness: 31.0
+      apps:
+      - BTCPay Server
+      band: thin
+      in_catalog: true
+      kin_score: 35.2
+      mcp:
+        status: unchecked
+      name: Coinmate
+      slug: coinmate
+      sources:
+      - https://github.com/btcpayserver/btcpayserver/blob/master/BTCPayServer/Hosting/BTCPayServerServices.cs
+      status: profiled
+      tags:
+      - Cryptocurrency Exchange
+      - Premium Trading
+      - Recurring Buy
+      - Trading Platform
+      tier: observed
+      url: /providers/coinmate/
+    - agent_band: agent-aware
+      agent_readiness: 15.0
+      apps:
+      - BTCPay Server
+      band: thin
+      in_catalog: true
+      kin_score: 35.0
+      mcp:
+        status: unchecked
+      name: Notbank
+      slug: notbank
+      sources:
+      - https://github.com/btcpayserver/btcpayserver/blob/master/BTCPayServer/Hosting/BTCPayServerServices.cs
+      status: profiled
+      tags:
+      - Company
+      - Cryptocurrency
+      - Fintech
+      - Payments
+      tier: observed
+      url: /providers/notbank/
+    - agent_band: agent-aware
+      agent_readiness: 27.4
       apps:
       - Electrum
       band: thin
       in_catalog: true
-      kin_score: 27.3
+      kin_score: 29.3
       mcp:
         status: unknown
       name: Bitso
@@ -2212,7 +2212,7 @@ stack:
       - BTCPay Server
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 25.9
       mcp:
         status: unknown
       name: NDAX
@@ -2228,12 +2228,32 @@ stack:
       tier: observed
       url: /providers/ndax/
     - agent_band: agent-aware
+      agent_readiness: 13.0
+      apps:
+      - BTCPay Server
+      band: emerging
+      in_catalog: true
+      kin_score: 18.5
+      mcp:
+        status: none
+      name: Poloniex
+      slug: poloniex
+      sources:
+      - https://github.com/btcpayserver/btcpayserver/blob/master/BTCPayServer/Hosting/BTCPayServerServices.cs
+      status: profiled
+      tags:
+      - Cryptocurrency
+      - Public APIs
+      - Real-Time
+      tier: observed
+      url: /providers/poloniex/
+    - agent_band: agent-aware
       agent_readiness: 13.7
       apps:
       - BTCPay Server
       band: emerging
       in_catalog: true
-      kin_score: 16.9
+      kin_score: 16.8
       mcp:
         status: unknown
       name: CoinDCX
@@ -2253,7 +2273,7 @@ stack:
       - Electrum
       band: emerging
       in_catalog: true
-      kin_score: 15.9
+      kin_score: 14.6
       mcp:
         status: unchecked
       name: Zaif
@@ -2267,33 +2287,13 @@ stack:
       - Staking
       tier: observed
       url: /providers/zaif/
-    - agent_band: agent-aware
-      agent_readiness: 13.7
-      apps:
-      - BTCPay Server
-      band: emerging
-      in_catalog: true
-      kin_score: 15.4
-      mcp:
-        status: none
-      name: Poloniex
-      slug: poloniex
-      sources:
-      - https://github.com/btcpayserver/btcpayserver/blob/master/BTCPayServer/Hosting/BTCPayServerServices.cs
-      status: profiled
-      tags:
-      - Cryptocurrency
-      - Public APIs
-      - Real-Time
-      tier: observed
-      url: /providers/poloniex/
     - agent_band: human-only
       agent_readiness: 2.8
       apps:
       - BTCPay Server
       band: emerging
       in_catalog: true
-      kin_score: 11.9
+      kin_score: 13.0
       mcp:
         status: unchecked
       name: Bylls
@@ -2308,13 +2308,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/bylls/
-    - agent_band: agent-aware
-      agent_readiness: 6.2
+    - agent_band: human-only
+      agent_readiness: 2.3
       apps:
       - Electrum
       band: minimal
       in_catalog: true
-      kin_score: 8.3
+      kin_score: 9.1
       mcp:
         status: unchecked
       name: Cointrader Monitor
@@ -2330,12 +2330,30 @@ stack:
       tier: observed
       url: /providers/cointradermonitor/
     - agent_band: human-only
+      agent_readiness: 0.9
+      apps:
+      - Electrum
+      band: minimal
+      in_catalog: true
+      kin_score: 7.5
+      mcp:
+        status: unchecked
+      name: Bit2C
+      slug: bit2c
+      sources:
+      - https://github.com/spesmilo/electrum/blob/master/electrum/exchange_rate.py
+      status: profiled
+      tags:
+      - OTC
+      tier: observed
+      url: /providers/bit2c/
+    - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - BTCPay Server
       band: minimal
       in_catalog: true
-      kin_score: 7.3
+      kin_score: 7.1
       mcp:
         status: unknown
       name: BtcTurk
@@ -2348,24 +2366,6 @@ stack:
       - Public APIs
       tier: observed
       url: /providers/btcturk/
-    - agent_band: human-only
-      agent_readiness: 3.9
-      apps:
-      - Electrum
-      band: minimal
-      in_catalog: true
-      kin_score: 6.8
-      mcp:
-        status: unchecked
-      name: Bit2C
-      slug: bit2c
-      sources:
-      - https://github.com/spesmilo/electrum/blob/master/electrum/exchange_rate.py
-      status: profiled
-      tags:
-      - OTC
-      tier: observed
-      url: /providers/bit2c/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -2390,29 +2390,10 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
-      - Electrum
-      band: minimal
-      in_catalog: true
-      kin_score: 3.3
-      mcp:
-        status: unknown
-      name: BitcoinAverage
-      slug: bitcoinaverage
-      sources:
-      - https://github.com/spesmilo/electrum/blob/master/electrum/exchange_rate.py
-      status: profiled
-      tags:
-      - Cryptocurrency
-      - Public APIs
-      tier: observed
-      url: /providers/bitcoinaverage/
-    - agent_band: human-only
-      agent_readiness: 3.0
-      apps:
       - BTCPay Server
       band: minimal
       in_catalog: true
-      kin_score: 3.2
+      kin_score: 3.5
       mcp:
         status: unchecked
       name: Bitcoin Kenya
@@ -2430,10 +2411,29 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
+      - Electrum
+      band: minimal
+      in_catalog: true
+      kin_score: 2.8
+      mcp:
+        status: unknown
+      name: BitcoinAverage
+      slug: bitcoinaverage
+      sources:
+      - https://github.com/spesmilo/electrum/blob/master/electrum/exchange_rate.py
+      status: profiled
+      tags:
+      - Cryptocurrency
+      - Public APIs
+      tier: observed
+      url: /providers/bitcoinaverage/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
       - BTCPay Server
       band: minimal
       in_catalog: true
-      kin_score: 1.4
+      kin_score: 1.7
       mcp:
         status: unchecked
       name: Bitmynt
@@ -2457,12 +2457,12 @@ stack:
       via_parent: DeFi Protocols
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.9
+      agent_readiness: 43.5
       apps:
       - Ledger Live
       band: strong
       in_catalog: true
-      kin_score: 59.9
+      kin_score: 61.5
       mcp:
         source: https://docs.li.fi/lifi-intents/mcp-server/overview
         status: verified
@@ -2479,50 +2479,12 @@ stack:
       tier: observed
       url: /providers/lifi/
     - agent_band: agent-ready
-      agent_readiness: 36.4
+      agent_readiness: 38.7
       apps:
       - Unstoppable Wallet
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 35.1
-      mcp:
-        source: https://mcp.thorchain.org/mcp
-        status: verified
-      name: THORChain
-      slug: thorchain
-      sources:
-      - https://github.com/horizontalsystems/unstoppable-wallet-android/blob/develop/app/build.gradle.kts
-      status: profiled
-      tags:
-      - Blockchain
-      - Company
-      - DeFi
-      - Web3
-      tier: observed
-      url: /providers/thorchain/
-    - agent_band: agent-aware
-      agent_readiness: 15.8
-      apps:
-      - Ledger Live
-      band: thin
-      in_catalog: true
-      kin_score: 28.9
-      mcp: *id001
-      name: OKX
-      slug: okx
-      sources:
-      - https://github.com/LedgerHQ/ledger-live/blob/develop/libs/ledger-live-common/src/exchange/providers/swap.ts
-      status: profiled
-      tags: *id002
-      tier: observed
-      url: /providers/okx/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
-      apps:
-      - Unstoppable Wallet
-      band: thin
-      in_catalog: true
-      kin_score: 27.1
+      kin_score: 54.4
       mcp:
         source: https://developers.jup.ag/docs/ai/trading-mcp
         status: documented
@@ -2539,12 +2501,12 @@ stack:
       tier: observed
       url: /providers/jupiter-ag/
     - agent_band: agent-ready
-      agent_readiness: 31.5
+      agent_readiness: 40.1
       apps:
       - Ledger Live
-      band: emerging
+      band: developing
       in_catalog: true
-      kin_score: 25.2
+      kin_score: 42.5
       mcp:
         source: https://www.velora.xyz/docs/for-agents/mcp-server/overview
         status: verified
@@ -2560,13 +2522,51 @@ stack:
       - Token Swaps
       tier: observed
       url: /providers/paraswap/
+    - agent_band: agent-ready
+      agent_readiness: 30.0
+      apps:
+      - Ledger Live
+      band: developing
+      in_catalog: true
+      kin_score: 39.8
+      mcp: *id001
+      name: OKX
+      slug: okx
+      sources:
+      - https://github.com/LedgerHQ/ledger-live/blob/develop/libs/ledger-live-common/src/exchange/providers/swap.ts
+      status: profiled
+      tags: *id002
+      tier: observed
+      url: /providers/okx/
+    - agent_band: agent-ready
+      agent_readiness: 53.3
+      apps:
+      - Unstoppable Wallet
+      band: thin
+      in_catalog: true
+      kin_score: 36.6
+      mcp:
+        source: https://mcp.thorchain.org/mcp
+        status: verified
+      name: THORChain
+      slug: thorchain
+      sources:
+      - https://github.com/horizontalsystems/unstoppable-wallet-android/blob/develop/app/build.gradle.kts
+      status: profiled
+      tags:
+      - Blockchain
+      - Company
+      - DeFi
+      - Web3
+      tier: observed
+      url: /providers/thorchain/
     - agent_band: agent-aware
       agent_readiness: 22.4
       apps:
       - Ledger Live
       band: emerging
       in_catalog: true
-      kin_score: 23.7
+      kin_score: 25.4
       mcp:
         status: none
       name: NEAR Intents
@@ -2582,12 +2582,12 @@ stack:
       tier: observed
       url: /providers/near/
     - agent_band: agent-aware
-      agent_readiness: 18.9
+      agent_readiness: 22.1
       apps:
       - Ledger Live
       band: emerging
       in_catalog: true
-      kin_score: 20.3
+      kin_score: 23.0
       mcp:
         source: https://business.1inch.com/1inch-mcp
         status: verified
@@ -2607,9 +2607,9 @@ stack:
       agent_readiness: 2.8
       apps:
       - Ledger Live
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 8.2
       mcp:
         status: unchecked
       name: THORSwap
@@ -2621,7 +2621,7 @@ stack:
       - DeFi
       - Decentralized Exchange
       - Multi-Chain
-      - SwapKit
+      - Swap Kit
       tier: observed
       url: /providers/thorswap/
     - agent_band: null
@@ -2650,34 +2650,12 @@ stack:
       via_parent: On-Chain Data & Indexing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 34.2
       apps:
       - Unstoppable Wallet
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.5
-      mcp:
-        source: https://docs.etherscan.io/mcp
-        status: verified
-      name: Etherscan
-      slug: etherscan
-      sources:
-      - https://github.com/horizontalsystems/unstoppable-wallet-android/blob/develop/app/build.gradle.kts
-      status: profiled
-      tags:
-      - Blockchain
-      - Cryptocurrency
-      - EVM
-      - Ethereum
-      tier: observed
-      url: /providers/etherscan/
-    - agent_band: agent-aware
-      agent_readiness: 25.9
-      apps:
-      - Unstoppable Wallet
-      band: thin
-      in_catalog: true
-      kin_score: 35.3
+      kin_score: 49.8
       mcp:
         status: unknown
       name: BscScan
@@ -2693,12 +2671,34 @@ stack:
       tier: observed
       url: /providers/bscscan/
     - agent_band: agent-ready
-      agent_readiness: 33.4
+      agent_readiness: 40.5
+      apps:
+      - Unstoppable Wallet
+      band: developing
+      in_catalog: true
+      kin_score: 39.7
+      mcp:
+        source: https://docs.etherscan.io/mcp
+        status: verified
+      name: Etherscan
+      slug: etherscan
+      sources:
+      - https://github.com/horizontalsystems/unstoppable-wallet-android/blob/develop/app/build.gradle.kts
+      status: profiled
+      tags:
+      - Blockchain
+      - Cryptocurrency
+      - EVM
+      - Ethereum
+      tier: observed
+      url: /providers/etherscan/
+    - agent_band: agent-ready
+      agent_readiness: 32.9
       apps:
       - Unstoppable Wallet
       band: thin
       in_catalog: true
-      kin_score: 26.2
+      kin_score: 27.5
       mcp:
         source: https://github.com/blockscout/mcp-server
         status: verified
@@ -2715,12 +2715,12 @@ stack:
       tier: observed
       url: /providers/blockscout/
     - agent_band: agent-aware
-      agent_readiness: 18.4
+      agent_readiness: 17.9
       apps:
       - Sparrow Wallet
       band: emerging
       in_catalog: true
-      kin_score: 21.6
+      kin_score: 22.1
       mcp:
         status: none
       name: Blockstream
@@ -2741,7 +2741,7 @@ stack:
       - Sparrow Wallet
       band: minimal
       in_catalog: true
-      kin_score: 2.9
+      kin_score: 2.8
       mcp: *id003
       name: mempool.space
       slug: mempool
@@ -2760,12 +2760,12 @@ stack:
       via_parent: On-Chain Data & Indexing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.4
+      agent_readiness: 45.0
       apps:
       - Sparrow Wallet
       band: developing
       in_catalog: true
-      kin_score: 54.1
+      kin_score: 51.9
       mcp:
         source: https://github.com/square/square-mcp-server
         status: verified
@@ -2781,13 +2781,13 @@ stack:
       - Fintech
       tier: observed
       url: /providers/block/
-    - agent_band: agent-aware
-      agent_readiness: 23.7
+    - agent_band: agent-ready
+      agent_readiness: 31.3
       apps:
       - Sparrow Wallet
       band: thin
       in_catalog: true
-      kin_score: 27.9
+      kin_score: 31.7
       mcp:
         status: unchecked
       name: bitview.space
@@ -2805,7 +2805,7 @@ stack:
       - Sparrow Wallet
       band: minimal
       in_catalog: true
-      kin_score: 2.9
+      kin_score: 2.8
       mcp: *id003
       name: mempool.space
       slug: mempool
@@ -2821,7 +2821,7 @@ stack:
       - Sparrow Wallet
       band: minimal
       in_catalog: true
-      kin_score: 1.9
+      kin_score: 2.4
       mcp:
         status: unknown
       name: Earn.com (bitcoinfees.earn.com)
@@ -2861,55 +2861,13 @@ stack:
       url: /capabilities/node-rpc-infrastructure/
       via_parent: Node & RPC Infrastructure
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 22.9
-      apps:
-      - Unstoppable Wallet
-      band: thin
-      in_catalog: true
-      kin_score: 38.1
-      mcp:
-        status: unchecked
-      name: FastNEAR
-      slug: fastnear
-      sources:
-      - https://github.com/horizontalsystems/unstoppable-wallet-android/blob/develop/app/build.gradle.kts
-      status: profiled
-      tags:
-      - Blockchain
-      - FastNEAR
-      - Infrastructure
-      - NEAR
-      tier: observed
-      url: /providers/fastnear/
-    - agent_band: agent-aware
-      agent_readiness: 25.7
-      apps:
-      - Unstoppable Wallet
-      band: thin
-      in_catalog: true
-      kin_score: 34.1
-      mcp:
-        status: unchecked
-      name: TronGrid
-      slug: trongrid
-      sources:
-      - https://github.com/horizontalsystems/unstoppable-wallet-android/blob/develop/app/build.gradle.kts
-      status: profiled
-      tags:
-      - Blockchain
-      - Decentralized Applications
-      - Developer Tools
-      - TRON
-      tier: observed
-      url: /providers/trongrid/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 62.5
       apps:
       - Unstoppable Wallet
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 31.9
+      kin_score: 57.6
       mcp:
         source: https://github.com/alchemyplatform/alchemy-mcp-server
         status: verified
@@ -2926,33 +2884,33 @@ stack:
       tier: observed
       url: /providers/alchemy/
     - agent_band: agent-aware
-      agent_readiness: 21.0
+      agent_readiness: 22.4
       apps:
       - Unstoppable Wallet
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 38.3
       mcp:
         status: unchecked
-      name: TonAPI
-      slug: tonapi
+      name: FastNEAR
+      slug: fastnear
       sources:
       - https://github.com/horizontalsystems/unstoppable-wallet-android/blob/develop/app/build.gradle.kts
       status: profiled
       tags:
       - Blockchain
-      - Company
-      - Developer Tools
-      - Software-as-a-Service
+      - FastNEAR
+      - Infrastructure
+      - NEAR
       tier: observed
-      url: /providers/tonapi/
+      url: /providers/fastnear/
     - agent_band: agent-aware
       agent_readiness: 23.5
       apps:
       - MetaMask
       band: thin
       in_catalog: true
-      kin_score: 27.2
+      kin_score: 28.0
       mcp:
         status: none
       name: Infura
@@ -2967,6 +2925,48 @@ stack:
       - Web3
       tier: observed
       url: /providers/infura/
+    - agent_band: agent-aware
+      agent_readiness: 27.3
+      apps:
+      - Unstoppable Wallet
+      band: emerging
+      in_catalog: true
+      kin_score: 25.2
+      mcp:
+        status: unchecked
+      name: TronGrid
+      slug: trongrid
+      sources:
+      - https://github.com/horizontalsystems/unstoppable-wallet-android/blob/develop/app/build.gradle.kts
+      status: profiled
+      tags:
+      - Blockchain
+      - Decentralized Applications
+      - Developer Tools
+      - TRON
+      tier: observed
+      url: /providers/trongrid/
+    - agent_band: agent-aware
+      agent_readiness: 21.0
+      apps:
+      - Unstoppable Wallet
+      band: emerging
+      in_catalog: true
+      kin_score: 24.6
+      mcp:
+        status: unchecked
+      name: TonAPI
+      slug: tonapi
+      sources:
+      - https://github.com/horizontalsystems/unstoppable-wallet-android/blob/develop/app/build.gradle.kts
+      status: profiled
+      tags:
+      - Blockchain
+      - Company
+      - Developer Tools
+      - Software-as-a-Service
+      tier: observed
+      url: /providers/tonapi/
   - capability:
       attribution: API Evangelist extension
       id: AE-240.10.20
@@ -2976,12 +2976,12 @@ stack:
       via_parent: Crypto Wallets
     providers:
     - agent_band: agent-native
-      agent_readiness: 40.3
+      agent_readiness: 45.0
       apps:
       - MetaMask
       band: strong
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 63.7
       mcp:
         status: none
       name: Ledger
@@ -2997,12 +2997,12 @@ stack:
       tier: observed
       url: /providers/ledger/
     - agent_band: agent-aware
-      agent_readiness: 10.3
+      agent_readiness: 22.0
       apps:
       - MetaMask
       band: emerging
       in_catalog: true
-      kin_score: 16.9
+      kin_score: 16.7
       mcp:
         status: unchecked
       name: GridPlus
@@ -3017,13 +3017,13 @@ stack:
       - Hardware Wallet
       tier: observed
       url: /providers/gridplus/
-    - agent_band: agent-aware
-      agent_readiness: 6.2
+    - agent_band: human-only
+      agent_readiness: 2.3
       apps:
       - MetaMask
       band: emerging
       in_catalog: true
-      kin_score: 14.7
+      kin_score: 15.9
       mcp:
         status: unchecked
       name: Trezor
@@ -3063,34 +3063,13 @@ stack:
       url: /capabilities/on-chain-data-indexing/
       via_parent: On-Chain Data & Indexing
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 8.4
-      apps:
-      - Unstoppable Wallet
-      band: developing
-      in_catalog: true
-      kin_score: 42.3
-      mcp:
-        status: none
-      name: Chainalysis
-      slug: chainalysis
-      sources:
-      - https://github.com/horizontalsystems/unstoppable-wallet-android/blob/develop/app/build.gradle.kts
-      status: profiled
-      tags:
-      - AML
-      - Compliance
-      - Sanctions
-      - Transaction Monitoring
-      tier: observed
-      url: /providers/chainalysis/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 30.0
       apps:
       - MetaMask
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.8
+      kin_score: 42.2
       mcp:
         source: https://mcp.blockaid.io/mcp
         status: verified
@@ -3106,13 +3085,34 @@ stack:
       - Web3 Security
       tier: observed
       url: /providers/blockaid/
+    - agent_band: agent-aware
+      agent_readiness: 8.4
+      apps:
+      - Unstoppable Wallet
+      band: developing
+      in_catalog: true
+      kin_score: 41.4
+      mcp:
+        status: none
+      name: Chainalysis
+      slug: chainalysis
+      sources:
+      - https://github.com/horizontalsystems/unstoppable-wallet-android/blob/develop/app/build.gradle.kts
+      status: profiled
+      tags:
+      - AML
+      - Compliance
+      - Sanctions
+      - Transaction Monitoring
+      tier: observed
+      url: /providers/chainalysis/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 29.3
       apps:
       - Unstoppable Wallet
       band: thin
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 37.9
       mcp:
         status: unchecked
       name: HashDit
@@ -3136,12 +3136,12 @@ stack:
       via_parent: DeFi Protocols
     providers:
     - agent_band: agent-aware
-      agent_readiness: 20.1
+      agent_readiness: 15.1
       apps:
       - Ledger Live
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 28.9
+      kin_score: 26.0
       mcp:
         status: unchecked
       name: Changelly
@@ -3182,12 +3182,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Unstoppable Wallet
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -3203,13 +3203,13 @@ stack:
       - X
       tier: observed
       url: /providers/x/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Coinbase
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id007
         status: none
       name: Facebook
@@ -3233,7 +3233,7 @@ stack:
       via_parent: Retail Investing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.6
+      agent_readiness: 32.0
       apps:
       - Ledger Live
       band: strong
@@ -3263,12 +3263,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 26.9
       apps:
       - Unstoppable Wallet
       band: thin
       in_catalog: true
-      kin_score: 30.6
+      kin_score: 32.3
       mcp:
         status: none
       name: Reown (WalletConnect)
@@ -3277,8 +3277,8 @@ stack:
       - https://github.com/horizontalsystems/unstoppable-wallet-android/blob/develop/app/build.gradle.kts
       status: profiled
       tags:
-      - AppKit
-      - WalletConnect
+      - App Kit
+      - Wallet Connect
       - Wallets
       - Web3
       tier: observed
@@ -3292,12 +3292,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.9
+      agent_readiness: 41.3
       apps:
       - Unstoppable Wallet
       band: thin
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 39.0
       mcp:
         source: https://github.com/unstoppabledomains/unstoppable-mcp-server
         status: verified
@@ -3324,14 +3324,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Coinbase
       - Kraken
       - Ledger Live
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id005
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -3356,7 +3356,7 @@ stack:
       - MetaMask
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -3373,12 +3373,12 @@ stack:
       tier: observed
       url: /providers/segment/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Coinbase
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -3395,12 +3395,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.9
       apps:
       - Kraken
       band: thin
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 39.0
       mcp:
         source: https://developer.fullstory.com/mcp/introduction/
         status: documented
@@ -3425,14 +3425,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Coinbase
       - Kraken
       - MetaMask
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -3451,12 +3451,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - Ledger Live
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -3473,12 +3473,12 @@ stack:
       tier: observed
       url: /providers/datadog/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Coinbase
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id005
       name: Firebase
       slug: google-firebase
@@ -3497,13 +3497,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Coinbase
       - Kraken
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -3526,7 +3526,7 @@ stack:
       - MetaMask
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -3546,13 +3546,13 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Coinbase
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id007
       name: Facebook
       slug: facebook
@@ -3563,12 +3563,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Kraken
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -3584,12 +3584,12 @@ stack:
       tier: declared
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Kraken
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Sign in with Apple
@@ -3613,12 +3613,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.4
+      agent_readiness: 57.9
       apps:
       - Ledger Live
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 71.6
       mcp:
         source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
         status: verified
@@ -3643,12 +3643,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Ledger Live
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -3672,12 +3672,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Ledger Live
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id005
       name: Firebase
       slug: google-firebase
@@ -3699,7 +3699,7 @@ summary:
     unchecked: 26
     verified: 23
   mcp_verified: 23
-  mean_kin_score: 35.0
+  mean_kin_score: 37.6
   observed: 78
   queued: 4
   reference_apps: 8

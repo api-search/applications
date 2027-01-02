@@ -133,10 +133,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id014
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -179,10 +179,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id030
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -210,10 +210,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 55.3
+    agent_readiness: 58.8
     band: exemplar
     in_catalog: true
-    kin_score: 72.5
+    kin_score: 79.6
     mcp: &id002
       source: https://developers.asana.com/docs/using-asanas-mcp-server
       status: verified
@@ -241,10 +241,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
+    agent_readiness: 55.4
     band: exemplar
     in_catalog: true
-    kin_score: 71.9
+    kin_score: 94.9
     mcp: &id004
       source: https://github.com/atlassian/atlassian-mcp-server
       status: verified
@@ -275,7 +275,7 @@ integrations:
     agent_readiness: 24.3
     band: thin
     in_catalog: true
-    kin_score: 33.6
+    kin_score: 33.7
     mcp: &id006
       status: none
     slug: clockify
@@ -302,10 +302,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 28.0
+    agent_readiness: 28.3
     band: developing
     in_catalog: true
-    kin_score: 53.0
+    kin_score: 52.7
     mcp: &id008
       source: https://dev.evernote.com/
       status: documented
@@ -333,10 +333,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id010
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -364,10 +364,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id012
       source: https://github.com/google/mcp
       status: verified
@@ -398,7 +398,7 @@ integrations:
     agent_readiness: 21.0
     band: developing
     in_catalog: true
-    kin_score: 45.1
+    kin_score: 47.0
     mcp: &id016
       status: none
     slug: harvest
@@ -428,7 +428,7 @@ integrations:
     agent_readiness: 43.0
     band: thin
     in_catalog: true
-    kin_score: 33.0
+    kin_score: 34.5
     mcp: &id018
       status: none
     slug: hubstaff
@@ -455,10 +455,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 64.4
+    agent_readiness: 68.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.4
+    kin_score: 91.0
     mcp: &id020
       source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
       status: verified
@@ -489,7 +489,7 @@ integrations:
     agent_readiness: 42.4
     band: thin
     in_catalog: true
-    kin_score: 36.8
+    kin_score: 35.5
     mcp: &id022
       status: none
     slug: podio
@@ -516,10 +516,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id024
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -550,7 +550,7 @@ integrations:
     agent_readiness: 18.6
     band: emerging
     in_catalog: true
-    kin_score: 24.3
+    kin_score: 25.6
     mcp: &id026
       status: none
     slug: redmine
@@ -577,10 +577,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.6
+    agent_readiness: 52.1
     band: exemplar
     in_catalog: true
-    kin_score: 88.0
+    kin_score: 88.6
     mcp: &id028
       source: https://github.com/salesforcecli/mcp
       status: verified
@@ -608,10 +608,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id032
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -638,11 +638,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 18.3
+    agent_band: agent-ready
+    agent_readiness: 33.8
     band: thin
     in_catalog: true
-    kin_score: 34.5
+    kin_score: 37.8
     mcp: &id034
       source: https://github.com/Teamwork/mcp
       status: verified
@@ -669,11 +669,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 22.6
-    band: strong
+    agent_band: agent-ready
+    agent_readiness: 39.4
+    band: exemplar
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 68.6
     mcp: &id036
       status: unknown
     slug: timely
@@ -699,11 +699,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 22.2
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 44.8
+    band: strong
     in_catalog: true
-    kin_score: 53.8
+    kin_score: 63.2
     mcp: &id038
       source: https://developer.todoist.com/api/v1/#tag/MCP
       status: verified
@@ -731,10 +731,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.8
+    agent_readiness: 30.3
     band: exemplar
     in_catalog: true
-    kin_score: 74.8
+    kin_score: 76.0
     mcp: &id040
       source: https://github.com/atlassian/trello-mcp-server
       status: verified
@@ -762,10 +762,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.6
+    agent_readiness: 44.1
     band: developing
     in_catalog: true
-    kin_score: 50.0
+    kin_score: 53.2
     mcp: &id042
       source: https://github.com/wrike/datahub-mcp
       status: verified
@@ -793,10 +793,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.0
+    agent_readiness: 67.5
     band: exemplar
     in_catalog: true
-    kin_score: 87.1
+    kin_score: 88.1
     mcp: &id044
       source: https://github.com/XeroAPI/xero-mcp-server
       status: verified
@@ -824,10 +824,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 36.6
     band: exemplar
     in_catalog: true
-    kin_score: 72.4
+    kin_score: 77.2
     mcp: &id046
       status: none
     slug: zendesk
@@ -852,10 +852,10 @@ noindex: false
 permalink: /applications/time-tracking/toggl-track/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 55.3
+  agent_readiness: 58.8
   band: exemplar
   in_catalog: true
-  kin_score: 72.5
+  kin_score: 79.6
   mcp: *id002
   name: Asana
   slug: asana
@@ -863,10 +863,10 @@ providers:
   tags: *id003
   url: /providers/asana/
 - agent_band: agent-ready
-  agent_readiness: 35.3
+  agent_readiness: 55.4
   band: exemplar
   in_catalog: true
-  kin_score: 71.9
+  kin_score: 94.9
   mcp: *id004
   name: Bitbucket
   slug: bitbucket
@@ -877,7 +877,7 @@ providers:
   agent_readiness: 24.3
   band: thin
   in_catalog: true
-  kin_score: 33.6
+  kin_score: 33.7
   mcp: *id006
   name: Clockify import
   slug: clockify
@@ -885,10 +885,10 @@ providers:
   tags: *id007
   url: /providers/clockify/
 - agent_band: agent-aware
-  agent_readiness: 28.0
+  agent_readiness: 28.3
   band: developing
   in_catalog: true
-  kin_score: 53.0
+  kin_score: 52.7
   mcp: *id008
   name: Evernote
   slug: evernote
@@ -896,10 +896,10 @@ providers:
   tags: *id009
   url: /providers/evernote/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id010
   name: GitHub
   slug: github
@@ -907,10 +907,10 @@ providers:
   tags: *id011
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id012
   name: Google Calendar
   slug: google-calendar
@@ -918,10 +918,10 @@ providers:
   tags: *id013
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id014
   name: Google CrashLytics
   slug: google-firebase
@@ -932,7 +932,7 @@ providers:
   agent_readiness: 21.0
   band: developing
   in_catalog: true
-  kin_score: 45.1
+  kin_score: 47.0
   mcp: *id016
   name: Harvest import
   slug: harvest
@@ -943,7 +943,7 @@ providers:
   agent_readiness: 43.0
   band: thin
   in_catalog: true
-  kin_score: 33.0
+  kin_score: 34.5
   mcp: *id018
   name: Hubstaff import
   slug: hubstaff
@@ -951,10 +951,10 @@ providers:
   tags: *id019
   url: /providers/hubstaff/
 - agent_band: agent-ready
-  agent_readiness: 64.4
+  agent_readiness: 68.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.4
+  kin_score: 91.0
   mcp: *id020
   name: Jira
   slug: jira
@@ -965,7 +965,7 @@ providers:
   agent_readiness: 42.4
   band: thin
   in_catalog: true
-  kin_score: 36.8
+  kin_score: 35.5
   mcp: *id022
   name: Podio
   slug: podio
@@ -973,10 +973,10 @@ providers:
   tags: *id023
   url: /providers/podio/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id024
   name: QuickBooks Online
   slug: quickbooks
@@ -987,7 +987,7 @@ providers:
   agent_readiness: 18.6
   band: emerging
   in_catalog: true
-  kin_score: 24.3
+  kin_score: 25.6
   mcp: *id026
   name: Redmine
   slug: redmine
@@ -995,10 +995,10 @@ providers:
   tags: *id027
   url: /providers/redmine/
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 52.1
   band: exemplar
   in_catalog: true
-  kin_score: 88.0
+  kin_score: 88.6
   mcp: *id028
   name: Salesforce
   slug: salesforce
@@ -1006,10 +1006,10 @@ providers:
   tags: *id029
   url: /providers/salesforce/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id030
   name: Sentry
   slug: sentry-system
@@ -1017,43 +1017,43 @@ providers:
   tags: *id031
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id032
   name: Slack
   slug: slack
   status: profiled
   tags: *id033
   url: /providers/slack/
-- agent_band: agent-aware
-  agent_readiness: 18.3
+- agent_band: agent-ready
+  agent_readiness: 33.8
   band: thin
   in_catalog: true
-  kin_score: 34.5
+  kin_score: 37.8
   mcp: *id034
   name: Teamwork
   slug: teamwork
   status: profiled
   tags: *id035
   url: /providers/teamwork/
-- agent_band: agent-aware
-  agent_readiness: 22.6
-  band: strong
+- agent_band: agent-ready
+  agent_readiness: 39.4
+  band: exemplar
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 68.6
   mcp: *id036
   name: Timely import
   slug: timely
   status: profiled
   tags: *id037
   url: /providers/timely/
-- agent_band: agent-aware
-  agent_readiness: 22.2
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 44.8
+  band: strong
   in_catalog: true
-  kin_score: 53.8
+  kin_score: 63.2
   mcp: *id038
   name: Todoist
   slug: todoist
@@ -1061,10 +1061,10 @@ providers:
   tags: *id039
   url: /providers/todoist/
 - agent_band: agent-ready
-  agent_readiness: 30.8
+  agent_readiness: 30.3
   band: exemplar
   in_catalog: true
-  kin_score: 74.8
+  kin_score: 76.0
   mcp: *id040
   name: Trello
   slug: trello
@@ -1072,10 +1072,10 @@ providers:
   tags: *id041
   url: /providers/trello/
 - agent_band: agent-ready
-  agent_readiness: 37.6
+  agent_readiness: 44.1
   band: developing
   in_catalog: true
-  kin_score: 50.0
+  kin_score: 53.2
   mcp: *id042
   name: Wrike
   slug: wrike
@@ -1083,10 +1083,10 @@ providers:
   tags: *id043
   url: /providers/wrike/
 - agent_band: agent-native
-  agent_readiness: 60.0
+  agent_readiness: 67.5
   band: exemplar
   in_catalog: true
-  kin_score: 87.1
+  kin_score: 88.1
   mcp: *id044
   name: Xero
   slug: xero
@@ -1094,10 +1094,10 @@ providers:
   tags: *id045
   url: /providers/xero/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 36.6
   band: exemplar
   in_catalog: true
-  kin_score: 72.4
+  kin_score: 77.2
   mcp: *id046
   name: Zendesk
   slug: zendesk

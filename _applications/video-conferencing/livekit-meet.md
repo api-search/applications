@@ -55,10 +55,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.6
+    agent_readiness: 53.7
     band: exemplar
     in_catalog: true
-    kin_score: 80.0
+    kin_score: 80.5
     mcp: &id001
       source: https://github.com/datadog-labs/mcp-server
       status: verified
@@ -86,10 +86,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.2
+    agent_readiness: 33.6
     band: developing
     in_catalog: true
-    kin_score: 54.0
+    kin_score: 53.9
     mcp: &id003
       status: none
     slug: krisp
@@ -116,10 +116,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.4
+    agent_readiness: 26.2
     band: thin
     in_catalog: true
-    kin_score: 34.3
+    kin_score: 35.8
     mcp: &id005
       status: none
     slug: livekit
@@ -144,10 +144,10 @@ noindex: false
 permalink: /applications/video-conferencing/livekit-meet/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 48.6
+  agent_readiness: 53.7
   band: exemplar
   in_catalog: true
-  kin_score: 80.0
+  kin_score: 80.5
   mcp: *id001
   name: Datadog
   slug: datadog
@@ -155,10 +155,10 @@ providers:
   tags: *id002
   url: /providers/datadog/
 - agent_band: agent-ready
-  agent_readiness: 34.2
+  agent_readiness: 33.6
   band: developing
   in_catalog: true
-  kin_score: 54.0
+  kin_score: 53.9
   mcp: *id003
   name: Krisp
   slug: krisp
@@ -166,10 +166,10 @@ providers:
   tags: *id004
   url: /providers/krisp/
 - agent_band: agent-aware
-  agent_readiness: 24.4
+  agent_readiness: 26.2
   band: thin
   in_catalog: true
-  kin_score: 34.3
+  kin_score: 35.8
   mcp: *id005
   name: LiveKit (Cloud or self-hosted SFU)
   slug: livekit

@@ -893,12 +893,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 44.4
       apps:
       - Cozi
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
+      kin_score: 70.2
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -915,12 +915,12 @@ stack:
       tier: declared
       url: /providers/microsoft-outlook/
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Cozi
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -937,12 +937,12 @@ stack:
       tier: declared
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Cozi
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Calendar
@@ -998,13 +998,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Cozi
       - Life360
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -1021,12 +1021,12 @@ stack:
       tier: observed
       url: /providers/google-admob/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 27.4
       apps:
       - Life360
       band: exemplar
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 76.6
       mcp:
         source: https://github.com/Unity-Technologies/industry-ai-workflows
         status: verified
@@ -1048,7 +1048,7 @@ stack:
       - Life360
       band: strong
       in_catalog: true
-      kin_score: 60.3
+      kin_score: 61.3
       mcp:
         status: none
       name: BidMachine
@@ -1069,7 +1069,7 @@ stack:
       - Life360
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -1085,13 +1085,13 @@ stack:
       - E-Commerce
       tier: observed
       url: /providers/amazon/
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Life360
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 54.8
       mcp:
         source: https://github.com/IABTechLab/agentic-real-time-framework
         status: verified
@@ -1107,6 +1107,27 @@ stack:
       - Standards
       tier: observed
       url: /providers/iab-tech-lab/
+    - agent_band: agent-ready
+      agent_readiness: 29.3
+      apps:
+      - Life360
+      band: developing
+      in_catalog: true
+      kin_score: 48.5
+      mcp: &id001
+        status: none
+      name: Facebook Ads
+      slug: facebook
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.life360.android.safetymapd/latest/
+      status: profiled
+      tags: &id002
+      - Advertising
+      - Content Publishing
+      - Facebook
+      - Fortune 500
+      tier: observed
+      url: /providers/facebook/
     - agent_band: agent-aware
       agent_readiness: 7.7
       apps:
@@ -1128,55 +1149,13 @@ stack:
       - Enterprise
       tier: observed
       url: /providers/inmobi/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 36.7
       apps:
       - Life360
       band: developing
       in_catalog: true
-      kin_score: 43.7
-      mcp: &id001
-        status: none
-      name: Facebook Ads
-      slug: facebook
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.life360.android.safetymapd/latest/
-      status: profiled
-      tags: &id002
-      - Advertising
-      - Content Publishing
-      - Facebook
-      - Fortune 500
-      tier: observed
-      url: /providers/facebook/
-    - agent_band: agent-aware
-      agent_readiness: 20.3
-      apps:
-      - Life360
-      band: thin
-      in_catalog: true
-      kin_score: 38.0
-      mcp:
-        status: none
-      name: Digital Turbine (Fyber)
-      slug: digital-turbine
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.life360.android.safetymapd/latest/
-      status: profiled
-      tags:
-      - Advertising
-      - Company
-      - Mobile
-      - Monetization
-      tier: observed
-      url: /providers/digital-turbine/
-    - agent_band: agent-ready
-      agent_readiness: 35.5
-      apps:
-      - Life360
-      band: thin
-      in_catalog: true
-      kin_score: 37.6
+      kin_score: 39.9
       mcp:
         status: none
       name: AppLovin
@@ -1192,12 +1171,33 @@ stack:
       tier: observed
       url: /providers/applovin/
     - agent_band: agent-aware
+      agent_readiness: 20.3
+      apps:
+      - Life360
+      band: thin
+      in_catalog: true
+      kin_score: 36.0
+      mcp:
+        status: none
+      name: Digital Turbine (Fyber)
+      slug: digital-turbine
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.life360.android.safetymapd/latest/
+      status: profiled
+      tags:
+      - Advertising
+      - Company
+      - Mobile
+      - Monetization
+      tier: observed
+      url: /providers/digital-turbine/
+    - agent_band: agent-aware
       agent_readiness: 19.4
       apps:
       - Life360
       band: thin
       in_catalog: true
-      kin_score: 29.6
+      kin_score: 29.7
       mcp:
         status: none
       name: AdColony
@@ -1213,12 +1213,12 @@ stack:
       tier: observed
       url: /providers/adcolony/
     - agent_band: agent-ready
-      agent_readiness: 33.5
+      agent_readiness: 31.3
       apps:
       - Life360
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 28.0
       mcp:
         source: https://github.com/PubMatic/pubmatic-mcp-server
         status: verified
@@ -1261,28 +1261,7 @@ stack:
       - Life360
       band: emerging
       in_catalog: true
-      kin_score: 14.1
-      mcp:
-        status: none
-      name: Pangle
-      slug: pangle
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.life360.android.safetymapd/latest/
-      status: profiled
-      tags:
-      - Advertising
-      - Mobile
-      - Monetization
-      - TikTok
-      tier: observed
-      url: /providers/pangle/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Life360
-      band: emerging
-      in_catalog: true
-      kin_score: 13.2
+      kin_score: 13.4
       mcp:
         status: none
       name: Yandex Ads
@@ -1303,7 +1282,7 @@ stack:
       - Life360
       band: minimal
       in_catalog: true
-      kin_score: 10.2
+      kin_score: 10.4
       mcp:
         status: none
       name: ironSource
@@ -1324,7 +1303,28 @@ stack:
       - Life360
       band: minimal
       in_catalog: true
-      kin_score: 2.0
+      kin_score: 4.5
+      mcp:
+        status: none
+      name: Pangle
+      slug: pangle
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.life360.android.safetymapd/latest/
+      status: profiled
+      tags:
+      - Advertising
+      - Mobile
+      - Monetization
+      - TikTok
+      tier: observed
+      url: /providers/pangle/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Life360
+      band: minimal
+      in_catalog: true
+      kin_score: 2.2
       mcp:
         status: none
       name: Chartboost
@@ -1362,14 +1362,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Cozi
       - Life360
       - OurFamilyWizard
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1394,7 +1394,7 @@ stack:
       - OurFamilyWizard
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Twilio Segment
@@ -1411,12 +1411,12 @@ stack:
       tier: observed
       url: /providers/segment/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Life360
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -1432,13 +1432,13 @@ stack:
       - Feature Flags
       tier: observed
       url: /providers/amplitude/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Life360
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook Analytics
       slug: facebook
@@ -1457,13 +1457,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Gramps Web
       - Life360
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -1481,13 +1481,13 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Cozi
       - OurFamilyWizard
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -1505,12 +1505,12 @@ stack:
       tier: observed
       url: /providers/new-relic/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 45.7
       apps:
       - Life360
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.1
+      kin_score: 66.4
       mcp:
         source: https://github.com/rollbar/rollbar-mcp-server
         status: verified
@@ -1535,14 +1535,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Cozi
       - Life360
       - OurFamilyWizard
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -1566,7 +1566,7 @@ stack:
       - Life360
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -1586,13 +1586,13 @@ stack:
       url: /capabilities/asset-storage-tiering/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Baby Buddy
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1617,12 +1617,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 12.0
+      agent_readiness: 26.8
       apps:
       - Cozi
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 21.6
       mcp:
         status: none
       name: Comscore
@@ -1646,7 +1646,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Brightwheel
       band: exemplar
@@ -1676,7 +1676,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Brightwheel
       band: exemplar
@@ -1700,12 +1700,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 22.1
+      agent_readiness: 20.9
       apps:
       - Life360
       band: thin
       in_catalog: true
-      kin_score: 38.1
+      kin_score: 37.4
       mcp:
         source: https://mcp.sentiance.com/mcp
         status: verified
@@ -1730,7 +1730,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Brightwheel
       band: exemplar
@@ -1756,12 +1756,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Gramps Web
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -1789,7 +1789,7 @@ summary:
     unchecked: 1
     verified: 17
   mcp_verified: 17
-  mean_kin_score: 48.0
+  mean_kin_score: 49.8
   observed: 29
   queued: 1
   reference_apps: 7

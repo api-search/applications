@@ -49,7 +49,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.3
+    kin_score: 12.7
     mcp: &id001
       status: none
     slug: cfl
@@ -79,7 +79,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.1
+    kin_score: 4.3
     mcp: &id003
       status: none
     slug: espn
@@ -109,7 +109,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 10.8
+    kin_score: 9.5
     mcp: &id005
       status: none
     slug: hockeytech
@@ -136,10 +136,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.7
-    band: emerging
+    agent_readiness: 14.0
+    band: thin
     in_catalog: true
-    kin_score: 22.2
+    kin_score: 36.7
     mcp: &id007
       status: none
     slug: major-league-baseball
@@ -167,7 +167,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.3
+  kin_score: 12.7
   mcp: *id001
   name: CFL scoreboard JSON (cflscoreboard.cfl.ca)
   slug: cfl
@@ -178,7 +178,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.1
+  kin_score: 4.3
   mcp: *id003
   name: ESPN site API scoreboards
   slug: espn
@@ -189,7 +189,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 10.8
+  kin_score: 9.5
   mcp: *id005
   name: HockeyTech league feed (lscluster.hockeytech.com)
   slug: hockeytech
@@ -197,10 +197,10 @@ providers:
   tags: *id006
   url: /providers/hockeytech/
 - agent_band: agent-aware
-  agent_readiness: 13.7
-  band: emerging
+  agent_readiness: 14.0
+  band: thin
   in_catalog: true
-  kin_score: 22.2
+  kin_score: 36.7
   mcp: *id007
   name: MLB Stats API (statsapi.mlb.com)
   slug: major-league-baseball

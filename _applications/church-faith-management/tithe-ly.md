@@ -76,11 +76,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 21.0
+    agent_band: human-only
+    agent_readiness: 2.8
     band: emerging
     in_catalog: true
-    kin_score: 25.8
+    kin_score: 24.9
     mcp: &id001
       status: unchecked
     slug: pushpay
@@ -107,10 +107,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.2
+    agent_readiness: 26.3
     band: developing
     in_catalog: true
-    kin_score: 43.8
+    kin_score: 45.3
     mcp: &id003
       status: unchecked
     slug: elvanto
@@ -140,15 +140,15 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.6
+    kin_score: 19.7
     mcp: &id005
       status: unchecked
     slug: engiven
     status: profiled
     tags: &id006
-    - CryptoDonations
+    - Crypto Donations
     - Enterprise Software
-    - NonprofitTech
+    - Nonprofit Tech
     - Stock Donations
     url: /providers/engiven/
   layer: domain
@@ -170,7 +170,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.6
+    kin_score: 15.5
     mcp: &id007
       status: unchecked
     slug: fellowshipone
@@ -200,7 +200,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.1
+    kin_score: 9.2
     mcp: &id009
       status: unchecked
     slug: ministryplatform
@@ -209,7 +209,7 @@ integrations:
     - Church
     - Company
     - Integration
-    - ManagementSoftware
+    - Management Software
     url: /providers/ministryplatform/
   layer: common
   name: MinistryPlatform
@@ -227,10 +227,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 2.4
     mcp: &id011
       status: unchecked
     slug: ministrysafe
@@ -257,10 +257,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.6
-    band: thin
+    agent_readiness: 41.7
+    band: strong
     in_catalog: true
-    kin_score: 33.9
+    kin_score: 57.8
     mcp: &id013
       source: https://mcp.planningcenteronline.com/mcp
       status: verified
@@ -288,10 +288,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id015
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -319,10 +319,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.0
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 25.6
+    kin_score: 26.0
     mcp: &id017
       status: unchecked
     slug: rock-rms
@@ -349,10 +349,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.6
+    agent_readiness: 52.1
     band: exemplar
     in_catalog: true
-    kin_score: 88.0
+    kin_score: 88.6
     mcp: &id019
       source: https://github.com/salesforcecli/mcp
       status: verified
@@ -380,10 +380,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.5
+    kin_score: 5.8
     mcp: &id021
       status: unchecked
     slug: shelby-systems
@@ -407,11 +407,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/church-faith-management/tithe-ly/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 21.0
+- agent_band: human-only
+  agent_readiness: 2.8
   band: emerging
   in_catalog: true
-  kin_score: 25.8
+  kin_score: 24.9
   mcp: *id001
   name: Church Community Builder (Pushpay)
   slug: pushpay
@@ -419,10 +419,10 @@ providers:
   tags: *id002
   url: /providers/pushpay/
 - agent_band: agent-aware
-  agent_readiness: 25.2
+  agent_readiness: 26.3
   band: developing
   in_catalog: true
-  kin_score: 43.8
+  kin_score: 45.3
   mcp: *id003
   name: Elvanto
   slug: elvanto
@@ -433,7 +433,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.6
+  kin_score: 19.7
   mcp: *id005
   name: Engiven
   slug: engiven
@@ -444,7 +444,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.6
+  kin_score: 15.5
   mcp: *id007
   name: FellowshipOne
   slug: fellowshipone
@@ -455,7 +455,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.1
+  kin_score: 9.2
   mcp: *id009
   name: MinistryPlatform
   slug: ministryplatform
@@ -463,10 +463,10 @@ providers:
   tags: *id010
   url: /providers/ministryplatform/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 2.4
   mcp: *id011
   name: MinistrySafe
   slug: ministrysafe
@@ -474,10 +474,10 @@ providers:
   tags: *id012
   url: /providers/ministrysafe/
 - agent_band: agent-ready
-  agent_readiness: 37.6
-  band: thin
+  agent_readiness: 41.7
+  band: strong
   in_catalog: true
-  kin_score: 33.9
+  kin_score: 57.8
   mcp: *id013
   name: Planning Center
   slug: planning-center
@@ -485,10 +485,10 @@ providers:
   tags: *id014
   url: /providers/planning-center/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id015
   name: QuickBooks Online
   slug: quickbooks
@@ -496,10 +496,10 @@ providers:
   tags: *id016
   url: /providers/quickbooks/
 - agent_band: agent-aware
-  agent_readiness: 18.0
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 25.6
+  kin_score: 26.0
   mcp: *id017
   name: Rock RMS
   slug: rock-rms
@@ -507,10 +507,10 @@ providers:
   tags: *id018
   url: /providers/rock-rms/
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 52.1
   band: exemplar
   in_catalog: true
-  kin_score: 88.0
+  kin_score: 88.6
   mcp: *id019
   name: Salesforce
   slug: salesforce
@@ -518,10 +518,10 @@ providers:
   tags: *id020
   url: /providers/salesforce/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.5
+  kin_score: 5.8
   mcp: *id021
   name: Shelby Systems
   slug: shelby-systems

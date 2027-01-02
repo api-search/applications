@@ -105,10 +105,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 55.7
     band: strong
     in_catalog: true
-    kin_score: 64.7
+    kin_score: 58.3
     mcp: &id001
       status: none
     slug: acculynx
@@ -138,7 +138,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 27.7
+    kin_score: 27.6
     mcp: &id003
       status: unknown
     slug: aspire-software
@@ -165,10 +165,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.6
+    agent_readiness: 36.9
     band: developing
     in_catalog: true
-    kin_score: 52.2
+    kin_score: 47.7
     mcp: &id005
       status: none
     slug: eagleview
@@ -195,10 +195,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.5
+    agent_readiness: 39.9
     band: exemplar
     in_catalog: true
-    kin_score: 66.9
+    kin_score: 67.9
     mcp: &id007
       source: https://marketplace.gohighlevel.com/docs/other/mcp/index.html
       status: verified
@@ -226,10 +226,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
-    band: developing
+    agent_readiness: 46.7
+    band: strong
     in_catalog: true
-    kin_score: 52.1
+    kin_score: 62.6
     mcp: &id009
       source: https://github.com/GetJobber/grok-bot-mcp
       status: verified
@@ -260,7 +260,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.2
+    kin_score: 15.4
     mcp: &id011
       status: unknown
     slug: jobnimbus
@@ -290,7 +290,7 @@ integrations:
     agent_readiness: 10.6
     band: emerging
     in_catalog: true
-    kin_score: 25.0
+    kin_score: 17.0
     mcp: &id013
       status: none
     slug: jobtread
@@ -320,7 +320,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.6
     mcp: &id015
       status: unknown
     slug: leadperfection
@@ -343,11 +343,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 14.8
+    agent_band: human-only
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 25.3
+    kin_score: 25.2
     mcp: &id017
       status: unknown
     slug: leap-to-digital
@@ -374,10 +374,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id019
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -404,11 +404,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: emerging
+    agent_band: agent-ready
+    agent_readiness: 37.3
+    band: developing
     in_catalog: true
-    kin_score: 14.6
+    kin_score: 48.4
     mcp: &id021
       status: unknown
     slug: roofr
@@ -435,10 +435,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 26.3
+    agent_readiness: 26.6
     band: strong
     in_catalog: true
-    kin_score: 54.3
+    kin_score: 62.1
     mcp: &id023
       status: none
     slug: servicetitan
@@ -468,7 +468,7 @@ integrations:
     agent_readiness: 20.7
     band: developing
     in_catalog: true
-    kin_score: 41.4
+    kin_score: 43.0
     mcp: &id025
       source: https://github.com/smartsheet-platform/smar-mcp
       status: verified
@@ -522,10 +522,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id029
       source: https://zapier.com/mcp
       status: verified
@@ -551,10 +551,10 @@ noindex: false
 permalink: /applications/construction-management/companycam/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 55.7
   band: strong
   in_catalog: true
-  kin_score: 64.7
+  kin_score: 58.3
   mcp: *id001
   name: AccuLynx
   slug: acculynx
@@ -565,7 +565,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 27.7
+  kin_score: 27.6
   mcp: *id003
   name: Aspire (Powered by MindCloud)
   slug: aspire-software
@@ -573,10 +573,10 @@ providers:
   tags: *id004
   url: /providers/aspire-software/
 - agent_band: agent-ready
-  agent_readiness: 34.6
+  agent_readiness: 36.9
   band: developing
   in_catalog: true
-  kin_score: 52.2
+  kin_score: 47.7
   mcp: *id005
   name: Eagleview
   slug: eagleview
@@ -584,10 +584,10 @@ providers:
   tags: *id006
   url: /providers/eagleview/
 - agent_band: agent-ready
-  agent_readiness: 37.5
+  agent_readiness: 39.9
   band: exemplar
   in_catalog: true
-  kin_score: 66.9
+  kin_score: 67.9
   mcp: *id007
   name: HighLevel
   slug: highlevel
@@ -595,10 +595,10 @@ providers:
   tags: *id008
   url: /providers/highlevel/
 - agent_band: agent-ready
-  agent_readiness: 44.8
-  band: developing
+  agent_readiness: 46.7
+  band: strong
   in_catalog: true
-  kin_score: 52.1
+  kin_score: 62.6
   mcp: *id009
   name: Jobber
   slug: jobber
@@ -609,7 +609,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.2
+  kin_score: 15.4
   mcp: *id011
   name: JobNimbus
   slug: jobnimbus
@@ -620,7 +620,7 @@ providers:
   agent_readiness: 10.6
   band: emerging
   in_catalog: true
-  kin_score: 25.0
+  kin_score: 17.0
   mcp: *id013
   name: JobTread
   slug: jobtread
@@ -631,18 +631,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.6
   mcp: *id015
   name: LeadPerfection
   slug: leadperfection
   status: profiled
   tags: *id016
   url: /providers/leadperfection/
-- agent_band: agent-aware
-  agent_readiness: 14.8
+- agent_band: human-only
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 25.3
+  kin_score: 25.2
   mcp: *id017
   name: Leap
   slug: leap-to-digital
@@ -650,21 +650,21 @@ providers:
   tags: *id018
   url: /providers/leap-to-digital/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id019
   name: QuickBooks Online
   slug: quickbooks
   status: profiled
   tags: *id020
   url: /providers/quickbooks/
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: emerging
+- agent_band: agent-ready
+  agent_readiness: 37.3
+  band: developing
   in_catalog: true
-  kin_score: 14.6
+  kin_score: 48.4
   mcp: *id021
   name: Roofr
   slug: roofr
@@ -672,10 +672,10 @@ providers:
   tags: *id022
   url: /providers/roofr/
 - agent_band: agent-aware
-  agent_readiness: 26.3
+  agent_readiness: 26.6
   band: strong
   in_catalog: true
-  kin_score: 54.3
+  kin_score: 62.1
   mcp: *id023
   name: ServiceTitan
   slug: servicetitan
@@ -686,7 +686,7 @@ providers:
   agent_readiness: 20.7
   band: developing
   in_catalog: true
-  kin_score: 41.4
+  kin_score: 43.0
   mcp: *id025
   name: Smartsheet
   slug: smartsheet
@@ -705,10 +705,10 @@ providers:
   tags: *id028
   url: null
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id029
   name: Zapier
   slug: zapier

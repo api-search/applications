@@ -735,36 +735,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.2
       apps:
       - Clue
       - Natural Cycles
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
-      mcp: &id001
-        status: none
-      name: Apple
-      slug: apple
-      sources:
-      - https://helloclue.com/landing/wearables
-      - https://www.naturalcycles.com/
-      status: profiled
-      tags: &id002
-      - Apple
-      - Developers
-      - iOS
-      - macOS
-      tier: declared
-      url: /providers/apple/
-    - agent_band: agent-aware
-      agent_readiness: 27.5
-      apps:
-      - Clue
-      - Natural Cycles
-      band: developing
-      in_catalog: true
-      kin_score: 50.4
+      kin_score: 57.7
       mcp:
         status: none
       name: Oura
@@ -781,13 +758,36 @@ stack:
       tier: declared
       url: /providers/oura-ring/
     - agent_band: agent-ready
-      agent_readiness: 34.3
+      agent_readiness: 39.9
       apps:
       - Clue
       - Natural Cycles
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.1
+      kin_score: 57.6
+      mcp: &id001
+        status: none
+      name: Apple
+      slug: apple
+      sources:
+      - https://helloclue.com/landing/wearables
+      - https://www.naturalcycles.com/
+      status: profiled
+      tags: &id002
+      - Apple
+      - Developers
+      - iOS
+      - macOS
+      tier: declared
+      url: /providers/apple/
+    - agent_band: agent-ready
+      agent_readiness: 38.5
+      apps:
+      - Clue
+      - Natural Cycles
+      band: strong
+      in_catalog: true
+      kin_score: 57.2
       mcp:
         status: none
       name: WHOOP
@@ -803,14 +803,14 @@ stack:
       - Wearables
       tier: declared
       url: /providers/whoop/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 16.9
       apps:
       - Clue
       - Natural Cycles
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 28.5
       mcp:
         status: none
       name: Garmin
@@ -827,12 +827,12 @@ stack:
       tier: declared
       url: /providers/garmin/
     - agent_band: agent-ready
-      agent_readiness: 30.7
+      agent_readiness: 29.9
       apps:
       - Clue
       band: strong
       in_catalog: true
-      kin_score: 61.5
+      kin_score: 61.1
       mcp:
         status: none
       name: Fitbit
@@ -848,12 +848,12 @@ stack:
       tier: declared
       url: /providers/fitbit/
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 33.0
       apps:
       - Clue
       band: developing
       in_catalog: true
-      kin_score: 43.9
+      kin_score: 53.5
       mcp:
         status: unknown
       name: Polar
@@ -868,13 +868,13 @@ stack:
       - Wearables
       tier: declared
       url: /providers/polar/
-    - agent_band: agent-aware
-      agent_readiness: 25.4
+    - agent_band: agent-ready
+      agent_readiness: 46.7
       apps:
       - Clue
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.4
+      kin_score: 51.4
       mcp:
         status: none
       name: Withings
@@ -890,12 +890,12 @@ stack:
       tier: declared
       url: /providers/withings/
     - agent_band: agent-ready
-      agent_readiness: 48.5
+      agent_readiness: 53.7
       apps:
       - Clue
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.1
+      kin_score: 48.0
       mcp:
         source: https://vision.ultrahuman.com/developer-docs?type=mcp
         status: verified
@@ -954,13 +954,13 @@ stack:
       via_parent: Wearable & Health Data Sync
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Flo
       - Ovia
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: *id001
       name: Apple
       slug: apple
@@ -972,12 +972,12 @@ stack:
       tier: declared
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Flo
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -994,12 +994,12 @@ stack:
       tier: declared
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 34.0
       apps:
       - Ovia
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 51.4
+      kin_score: 55.0
       mcp:
         status: none
       name: Google Fit
@@ -1025,13 +1025,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Flo
       - Ovia
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -1049,13 +1049,13 @@ stack:
       tier: observed
       url: /providers/appsflyer/
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 18.7
       apps:
       - Clue
       - Natural Cycles
       band: thin
       in_catalog: true
-      kin_score: 30.9
+      kin_score: 31.0
       mcp:
         status: none
       name: Adjust
@@ -1080,14 +1080,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Clue
       - Flo
       - Ovia
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1106,12 +1106,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Ovia
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1136,13 +1136,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Clue
       - Flo
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -1184,14 +1184,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Flo
       - Natural Cycles
       - Ovia
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -1217,13 +1217,13 @@ stack:
       url: /capabilities/customer-feedback-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.5
+    - agent_band: agent-ready
+      agent_readiness: 33.7
       apps:
       - Ovia
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 40.0
+      kin_score: 58.2
       mcp:
         status: none
       name: Apptentive
@@ -1247,12 +1247,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 65.1
+      agent_readiness: 65.2
       apps:
       - Natural Cycles
       band: exemplar
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 66.8
       mcp:
         status: none
       name: MoEngage
@@ -1276,12 +1276,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Ovia
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -1308,7 +1308,7 @@ summary:
     unchecked: 3
     verified: 6
   mcp_verified: 6
-  mean_kin_score: 54.1
+  mean_kin_score: 59.6
   observed: 10
   queued: 3
   reference_apps: 7

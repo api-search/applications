@@ -1192,7 +1192,7 @@ stack:
       - Duck Creek
       band: thin
       in_catalog: true
-      kin_score: 33.3
+      kin_score: 34.4
       mcp:
         status: unknown
       name: CCC Intelligent Solutions
@@ -1213,7 +1213,7 @@ stack:
       - Duck Creek
       band: emerging
       in_catalog: true
-      kin_score: 17.1
+      kin_score: 16.4
       mcp:
         status: unknown
       name: CLARA Analytics
@@ -1234,7 +1234,7 @@ stack:
       - Socotra
       band: minimal
       in_catalog: true
-      kin_score: 9.7
+      kin_score: 10.1
       mcp:
         status: unknown
       name: Reserv
@@ -1249,6 +1249,27 @@ stack:
       - Insurtech
       tier: declared
       url: /providers/reserv/
+    - agent_band: agent-aware
+      agent_readiness: 18.3
+      apps:
+      - Socotra
+      band: minimal
+      in_catalog: true
+      kin_score: 9.1
+      mcp:
+        status: unchecked
+      name: Five Sigma
+      slug: five-sigma
+      sources:
+      - https://www.socotra.com/partners
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Claims Management
+      - Insurance
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/five-sigma/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -1270,27 +1291,6 @@ stack:
       - Insurance
       tier: declared
       url: /providers/snapsheet/
-    - agent_band: agent-aware
-      agent_readiness: 18.3
-      apps:
-      - Socotra
-      band: minimal
-      in_catalog: true
-      kin_score: 8.8
-      mcp:
-        status: unchecked
-      name: Five Sigma
-      slug: five-sigma
-      sources:
-      - https://www.socotra.com/partners
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Claims Management
-      - Insurance
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/five-sigma/
   - capability:
       attribution: Turbo EA
       id: BC-150.10.30
@@ -1300,12 +1300,12 @@ stack:
       via_parent: Contract Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 50.1
       apps:
       - Socotra
       band: exemplar
       in_catalog: true
-      kin_score: 71.5
+      kin_score: 79.7
       mcp:
         source: https://www.docusign.com/products/mcp
         status: documented
@@ -1322,12 +1322,12 @@ stack:
       tier: declared
       url: /providers/docusign/
     - agent_band: agent-ready
-      agent_readiness: 33.2
+      agent_readiness: 35.5
       apps:
       - HawkSoft
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 24.4
+      kin_score: 37.5
       mcp:
         status: none
       name: Formstack
@@ -1342,13 +1342,13 @@ stack:
       - Workflow Automation
       tier: declared
       url: /providers/formstack/
-    - agent_band: agent-aware
-      agent_readiness: 7.4
+    - agent_band: human-only
+      agent_readiness: 4.4
       apps:
       - HawkSoft
       band: emerging
       in_catalog: true
-      kin_score: 23.9
+      kin_score: 24.9
       mcp:
         status: unchecked
       name: RPost
@@ -1389,12 +1389,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 45.8
+      agent_readiness: 54.2
       apps:
       - HawkSoft
       band: developing
       in_catalog: true
-      kin_score: 50.8
+      kin_score: 49.9
       mcp:
         status: none
       name: Zywave
@@ -1412,31 +1412,10 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
-      - HawkSoft
-      band: minimal
-      in_catalog: true
-      kin_score: 9.7
-      mcp:
-        status: none
-      name: Vertafore
-      slug: vertafore
-      sources:
-      - https://www.hawksoft.com/partners/
-      status: profiled
-      tags:
-      - Agency Management
-      - Insurance
-      - Insurtech
-      - Property and Casualty
-      tier: declared
-      url: /providers/vertafore/
-    - agent_band: human-only
-      agent_readiness: 3.0
-      apps:
       - EZLynx
       band: minimal
       in_catalog: true
-      kin_score: 9.6
+      kin_score: 10.0
       mcp:
         status: unchecked
       name: EverQuote
@@ -1451,13 +1430,34 @@ stack:
       - Marketplace
       tier: declared
       url: /providers/everquote/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - HawkSoft
+      band: minimal
+      in_catalog: true
+      kin_score: 10.0
+      mcp:
+        status: none
+      name: Vertafore
+      slug: vertafore
+      sources:
+      - https://www.hawksoft.com/partners/
+      status: profiled
+      tags:
+      - Agency Management
+      - Insurance
+      - Insurtech
+      - Property and Casualty
+      tier: declared
+      url: /providers/vertafore/
     - agent_band: agent-aware
-      agent_readiness: 21.4
+      agent_readiness: 18.3
       apps:
       - EZLynx
       band: minimal
       in_catalog: true
-      kin_score: 9.0
+      kin_score: 9.4
       mcp:
         status: unchecked
       name: QuinStreet
@@ -1505,7 +1505,7 @@ stack:
       - EZLynx
       band: thin
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 32.7
       mcp:
         status: unknown
       name: LexisNexis Risk Solutions
@@ -1546,12 +1546,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 24.1
+      agent_readiness: 21.7
       apps:
       - Socotra
       band: thin
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 33.4
       mcp:
         status: unchecked
       name: Coherent
@@ -1572,7 +1572,7 @@ stack:
       - Duck Creek
       band: minimal
       in_catalog: true
-      kin_score: 9.2
+      kin_score: 9.5
       mcp:
         status: unknown
       name: Akur8
@@ -1593,7 +1593,7 @@ stack:
       - Socotra
       band: minimal
       in_catalog: true
-      kin_score: 7.2
+      kin_score: 5.5
       mcp:
         status: unchecked
       name: Quantee
@@ -1617,12 +1617,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 17.8
+      agent_readiness: 14.8
       apps:
       - Socotra
       band: thin
       in_catalog: true
-      kin_score: 29.3
+      kin_score: 29.4
       mcp:
         status: unchecked
       name: Floatbot
@@ -1638,12 +1638,12 @@ stack:
       tier: declared
       url: /providers/floatbot/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Socotra
       band: minimal
       in_catalog: true
-      kin_score: 8.7
+      kin_score: 7.6
       mcp:
         status: unchecked
       name: Splice Software
@@ -1667,13 +1667,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - EZLynx
       - HawkSoft
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -1704,7 +1704,7 @@ stack:
       - HawkSoft
       band: thin
       in_catalog: true
-      kin_score: 32.7
+      kin_score: 33.6
       mcp:
         status: unchecked
       name: ePayPolicy
@@ -1719,13 +1719,13 @@ stack:
       - Payments
       tier: declared
       url: /providers/epaypolicy/
-    - agent_band: human-only
-      agent_readiness: 1.3
+    - agent_band: agent-aware
+      agent_readiness: 13.1
       apps:
       - EZLynx
-      band: minimal
+      band: emerging
       in_catalog: true
-      kin_score: 10.7
+      kin_score: 20.9
       mcp:
         status: unknown
       name: Applied Pay (Applied Systems)
@@ -1749,12 +1749,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.6
+      agent_readiness: 35.3
       apps:
       - EZLynx
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 44.3
       mcp:
         source: https://www.cotality.com/platforms/mcp-server
         status: verified
@@ -1774,9 +1774,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - Duck Creek
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 16.8
+      kin_score: 9.6
       mcp:
         status: unknown
       name: CAPE Analytics
@@ -1800,12 +1800,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 14.4
+      agent_readiness: 26.8
       apps:
       - Duck Creek
       band: thin
       in_catalog: true
-      kin_score: 34.4
+      kin_score: 34.2
       mcp:
         status: unknown
       name: BitSight
@@ -1821,12 +1821,12 @@ stack:
       tier: declared
       url: /providers/bitsight/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Duck Creek
       band: minimal
       in_catalog: true
-      kin_score: 8.6
+      kin_score: 7.4
       mcp:
         status: unchecked
       name: Carpe Data
@@ -1855,7 +1855,7 @@ stack:
       - Duck Creek
       band: developing
       in_catalog: true
-      kin_score: 41.6
+      kin_score: 42.7
       mcp:
         status: unknown
       name: Arity
@@ -1876,7 +1876,7 @@ stack:
       - Duck Creek
       band: emerging
       in_catalog: true
-      kin_score: 21.6
+      kin_score: 20.9
       mcp:
         status: none
       name: Cambridge Mobile Telematics
@@ -1905,7 +1905,7 @@ stack:
       - Socotra
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 11.5
       mcp:
         status: unchecked
       name: Cloverleaf Analytics
@@ -1929,12 +1929,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 22.3
+      agent_readiness: 27.3
       apps:
       - HawkSoft
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 27.0
+      kin_score: 44.8
       mcp:
         status: unknown
       name: AgencyZoom
@@ -1958,12 +1958,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Socotra
       band: strong
       in_catalog: true
-      kin_score: 64.8
+      kin_score: 63.6
       mcp:
         status: unknown
       name: Unqork
@@ -1992,7 +1992,7 @@ stack:
       - HawkSoft
       band: emerging
       in_catalog: true
-      kin_score: 15.8
+      kin_score: 15.9
       mcp:
         status: unchecked
       name: Agency Revolution
@@ -2016,12 +2016,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 23.2
       apps:
       - openIMIS
       band: developing
       in_catalog: true
-      kin_score: 44.3
+      kin_score: 49.6
       mcp:
         status: unchecked
       name: DHIS2
@@ -2045,12 +2045,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 21.7
+      agent_readiness: 16.9
       apps:
       - openIMIS
       band: emerging
       in_catalog: true
-      kin_score: 26.1
+      kin_score: 26.3
       mcp:
         status: unchecked
       name: OpenHIM
@@ -2073,13 +2073,13 @@ stack:
       url: /capabilities/insurance-distribution-management/
       via_parent: null
     providers:
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 10.6
       apps:
       - HawkSoft
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 15.3
+      kin_score: 30.1
       mcp:
         status: none
       name: EZLynx
@@ -2103,12 +2103,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Duck Creek
       band: minimal
       in_catalog: true
-      kin_score: 7.3
+      kin_score: 7.6
       mcp:
         status: unchecked
       name: AAIS
@@ -2157,12 +2157,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 45.1
+      agent_readiness: 47.0
       apps:
       - Socotra
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.9
+      kin_score: 62.5
       mcp:
         status: none
       name: Worldpay
@@ -2186,12 +2186,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 40.1
+      agent_readiness: 39.6
       apps:
       - HawkSoft
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 56.5
       mcp:
         status: none
       name: Podium
@@ -2215,12 +2215,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.4
+      agent_readiness: 50.9
       apps:
       - EZLynx
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.5
+      kin_score: 63.4
       mcp:
         source: https://developer.calendly.com/calendly-mcp-server
         status: documented
@@ -2250,7 +2250,7 @@ stack:
       - Duck Creek
       band: emerging
       in_catalog: true
-      kin_score: 18.2
+      kin_score: 20.5
       mcp:
         status: none
       name: CARFAX
@@ -2276,12 +2276,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 34.2
       apps:
       - openIMIS
       band: exemplar
       in_catalog: true
-      kin_score: 67.0
+      kin_score: 68.4
       mcp:
         source: https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/
         status: verified
@@ -2298,12 +2298,12 @@ stack:
       tier: observed
       url: /providers/microsoft-sql-server/
     - agent_band: agent-ready
-      agent_readiness: 41.5
+      agent_readiness: 41.2
       apps:
       - openIMIS
       band: developing
       in_catalog: true
-      kin_score: 46.5
+      kin_score: 49.5
       mcp:
         source: https://github.com/redis/mcp-redis
         status: verified
@@ -2328,12 +2328,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.0
+      agent_readiness: 44.9
       apps:
       - EZLynx
       band: exemplar
       in_catalog: true
-      kin_score: 68.8
+      kin_score: 70.0
       mcp:
         source: https://github.com/Vonage/vonage-mcp-server-documentation
         status: verified
@@ -2350,12 +2350,12 @@ stack:
       tier: declared
       url: /providers/vonage/
     - agent_band: agent-ready
-      agent_readiness: 43.6
+      agent_readiness: 47.5
       apps:
       - HawkSoft
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 59.4
+      kin_score: 67.7
       mcp:
         source: https://developers.ringcentral.com/mcp
         status: documented
@@ -2385,7 +2385,7 @@ stack:
       - EZLynx
       band: strong
       in_catalog: true
-      kin_score: 62.6
+      kin_score: 60.1
       mcp:
         status: unknown
       name: IVANS
@@ -2409,12 +2409,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Socotra
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2444,7 +2444,7 @@ stack:
       - openIMIS
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 29.4
       mcp:
         status: none
       name: RabbitMQ
@@ -2473,7 +2473,7 @@ stack:
       - openIMIS
       band: thin
       in_catalog: true
-      kin_score: 37.3
+      kin_score: 38.7
       mcp:
         source: https://github.com/opensearch-project/opensearch-mcp-server-py
         status: verified
@@ -2498,12 +2498,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - EZLynx
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2531,7 +2531,7 @@ summary:
     unchecked: 19
     verified: 8
   mcp_verified: 8
-  mean_kin_score: 32.7
+  mean_kin_score: 34.8
   observed: 6
   queued: 4
   reference_apps: 6

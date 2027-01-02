@@ -78,10 +78,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
-    band: strong
+    agent_readiness: 34.9
+    band: developing
     in_catalog: true
-    kin_score: 56.0
+    kin_score: 53.2
     mcp: &id001
       status: none
     slug: akahu
@@ -108,10 +108,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.7
+    agent_readiness: 22.0
     band: strong
     in_catalog: true
-    kin_score: 55.4
+    kin_score: 60.9
     mcp: &id003
       status: none
     slug: akoya
@@ -138,10 +138,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id005
       source: https://github.com/awslabs/mcp
       status: verified
@@ -169,10 +169,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id007
       status: none
     slug: google-identity-platform
@@ -199,10 +199,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 52.0
+    agent_readiness: 51.5
     band: developing
     in_catalog: true
-    kin_score: 51.1
+    kin_score: 51.7
     mcp: &id009
       status: none
     slug: lean-technologies
@@ -229,10 +229,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 43.3
+    agent_readiness: 49.4
     band: strong
     in_catalog: true
-    kin_score: 57.3
+    kin_score: 60.1
     mcp: &id011
       source: https://github.com/Mastercard/developers-agent-toolkit
       status: verified
@@ -259,11 +259,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.6
+    agent_band: agent-ready
+    agent_readiness: 30.2
     band: exemplar
     in_catalog: true
-    kin_score: 66.7
+    kin_score: 67.3
     mcp: &id013
       status: none
     slug: mx-technologies
@@ -290,10 +290,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 51.1
+    agent_readiness: 53.1
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 82.2
     mcp: &id015
       source: https://plaid.com/docs/resources/mcp/
       status: verified
@@ -324,7 +324,7 @@ integrations:
     agent_readiness: 18.6
     band: thin
     in_catalog: true
-    kin_score: 27.1
+    kin_score: 28.5
     mcp: &id017
       status: none
     slug: reviews-io
@@ -352,9 +352,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 21.9
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 26.1
+    kin_score: 28.0
     mcp: &id019
       status: none
     slug: salt-edge
@@ -381,10 +381,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.1
+    agent_readiness: 50.9
     band: strong
     in_catalog: true
-    kin_score: 59.0
+    kin_score: 61.4
     mcp: &id021
       source: https://docs.snaptrade.com/docs/mcp-server
       status: verified
@@ -415,7 +415,7 @@ integrations:
     agent_readiness: 20.6
     band: thin
     in_catalog: true
-    kin_score: 30.4
+    kin_score: 26.8
     mcp: &id023
       status: none
     slug: yodlee
@@ -440,10 +440,10 @@ noindex: false
 permalink: /applications/investing-trading/kubera/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 33.1
-  band: strong
+  agent_readiness: 34.9
+  band: developing
   in_catalog: true
-  kin_score: 56.0
+  kin_score: 53.2
   mcp: *id001
   name: Akahu
   slug: akahu
@@ -451,10 +451,10 @@ providers:
   tags: *id002
   url: /providers/akahu/
 - agent_band: agent-aware
-  agent_readiness: 20.7
+  agent_readiness: 22.0
   band: strong
   in_catalog: true
-  kin_score: 55.4
+  kin_score: 60.9
   mcp: *id003
   name: Akoya
   slug: akoya
@@ -462,10 +462,10 @@ providers:
   tags: *id004
   url: /providers/akoya/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id005
   name: AWS
   slug: amazon-web-services
@@ -473,10 +473,10 @@ providers:
   tags: *id006
   url: /providers/amazon-web-services/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id007
   name: Google sign-in
   slug: google-identity-platform
@@ -484,10 +484,10 @@ providers:
   tags: *id008
   url: /providers/google-identity-platform/
 - agent_band: agent-native
-  agent_readiness: 52.0
+  agent_readiness: 51.5
   band: developing
   in_catalog: true
-  kin_score: 51.1
+  kin_score: 51.7
   mcp: *id009
   name: Lean Technologies
   slug: lean-technologies
@@ -495,21 +495,21 @@ providers:
   tags: *id010
   url: /providers/lean-technologies/
 - agent_band: agent-native
-  agent_readiness: 43.3
+  agent_readiness: 49.4
   band: strong
   in_catalog: true
-  kin_score: 57.3
+  kin_score: 60.1
   mcp: *id011
   name: Mastercard (Finicity open banking)
   slug: mastercard
   status: profiled
   tags: *id012
   url: /providers/mastercard/
-- agent_band: agent-aware
-  agent_readiness: 26.6
+- agent_band: agent-ready
+  agent_readiness: 30.2
   band: exemplar
   in_catalog: true
-  kin_score: 66.7
+  kin_score: 67.3
   mcp: *id013
   name: MX
   slug: mx-technologies
@@ -517,10 +517,10 @@ providers:
   tags: *id014
   url: /providers/mx-technologies/
 - agent_band: agent-native
-  agent_readiness: 51.1
+  agent_readiness: 53.1
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 82.2
   mcp: *id015
   name: Plaid
   slug: plaid
@@ -531,7 +531,7 @@ providers:
   agent_readiness: 18.6
   band: thin
   in_catalog: true
-  kin_score: 27.1
+  kin_score: 28.5
   mcp: *id017
   name: REVIEWS.io
   slug: reviews-io
@@ -540,9 +540,9 @@ providers:
   url: /providers/reviews-io/
 - agent_band: agent-aware
   agent_readiness: 21.9
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 26.1
+  kin_score: 28.0
   mcp: *id019
   name: Salt Edge
   slug: salt-edge
@@ -550,10 +550,10 @@ providers:
   tags: *id020
   url: /providers/salt-edge/
 - agent_band: agent-ready
-  agent_readiness: 46.1
+  agent_readiness: 50.9
   band: strong
   in_catalog: true
-  kin_score: 59.0
+  kin_score: 61.4
   mcp: *id021
   name: SnapTrade
   slug: snaptrade
@@ -564,7 +564,7 @@ providers:
   agent_readiness: 20.6
   band: thin
   in_catalog: true
-  kin_score: 30.4
+  kin_score: 26.8
   mcp: *id023
   name: Yodlee
   slug: yodlee

@@ -112,11 +112,11 @@ integrations:
     via_parent: Home Services
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
+    agent_band: agent-aware
+    agent_readiness: 7.3
     band: emerging
     in_catalog: true
-    kin_score: 11.1
+    kin_score: 26.1
     mcp: &id001
       status: none
     slug: angi
@@ -146,7 +146,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.2
+    kin_score: 19.6
     mcp: &id003
       status: none
     slug: broadly
@@ -174,9 +174,9 @@ integrations:
   facts:
     agent_band: agent-ready
     agent_readiness: 34.9
-    band: developing
+    band: strong
     in_catalog: true
-    kin_score: 54.1
+    kin_score: 54.5
     mcp: &id005
       status: none
     slug: callrail
@@ -203,7 +203,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.1
+    agent_readiness: 39.6
     band: exemplar
     in_catalog: true
     kin_score: 70.3
@@ -236,7 +236,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 10.1
+    kin_score: 10.5
     mcp: &id009
       status: none
     slug: fundbox
@@ -289,10 +289,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.7
+    agent_readiness: 51.0
     band: developing
     in_catalog: true
-    kin_score: 44.9
+    kin_score: 50.6
     mcp: &id013
       status: none
     slug: gusto
@@ -319,10 +319,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id015
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -350,10 +350,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id017
       status: none
     slug: mailchimp
@@ -380,10 +380,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
-    band: emerging
+    agent_readiness: 2.3
+    band: minimal
     in_catalog: true
-    kin_score: 18.4
+    kin_score: 10.7
     mcp: &id019
       status: none
     slug: nicejob
@@ -410,10 +410,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 40.1
+    agent_readiness: 39.6
     band: strong
     in_catalog: true
-    kin_score: 59.1
+    kin_score: 56.5
     mcp: &id021
       status: none
     slug: podium
@@ -443,7 +443,7 @@ integrations:
     agent_readiness: 24.9
     band: thin
     in_catalog: true
-    kin_score: 29.8
+    kin_score: 30.7
     mcp: &id023
       status: none
     slug: thumbtack
@@ -473,7 +473,7 @@ integrations:
     agent_readiness: 16.9
     band: thin
     in_catalog: true
-    kin_score: 34.9
+    kin_score: 35.0
     mcp: &id025
       status: none
     slug: wisetack
@@ -500,10 +500,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 46.7
-    band: exemplar
+    agent_readiness: 47.7
+    band: strong
     in_catalog: true
-    kin_score: 68.2
+    kin_score: 66.4
     mcp: &id027
       source: https://github.com/Yelp/yelp-mcp
       status: verified
@@ -531,10 +531,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id029
       source: https://zapier.com/mcp
       status: verified
@@ -559,11 +559,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/home-services-marketplace/housecall-pro/
 providers:
-- agent_band: human-only
-  agent_readiness: 0.0
+- agent_band: agent-aware
+  agent_readiness: 7.3
   band: emerging
   in_catalog: true
-  kin_score: 11.1
+  kin_score: 26.1
   mcp: *id001
   name: Angi
   slug: angi
@@ -574,7 +574,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.2
+  kin_score: 19.6
   mcp: *id003
   name: Broadly
   slug: broadly
@@ -583,9 +583,9 @@ providers:
   url: /providers/broadly/
 - agent_band: agent-ready
   agent_readiness: 34.9
-  band: developing
+  band: strong
   in_catalog: true
-  kin_score: 54.1
+  kin_score: 54.5
   mcp: *id005
   name: CallRail
   slug: callrail
@@ -593,7 +593,7 @@ providers:
   tags: *id006
   url: /providers/callrail/
 - agent_band: agent-ready
-  agent_readiness: 40.1
+  agent_readiness: 39.6
   band: exemplar
   in_catalog: true
   kin_score: 70.3
@@ -607,7 +607,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 10.1
+  kin_score: 10.5
   mcp: *id009
   name: Fundbox
   slug: fundbox
@@ -626,10 +626,10 @@ providers:
   tags: *id012
   url: null
 - agent_band: agent-ready
-  agent_readiness: 31.7
+  agent_readiness: 51.0
   band: developing
   in_catalog: true
-  kin_score: 44.9
+  kin_score: 50.6
   mcp: *id013
   name: Gusto
   slug: gusto
@@ -637,10 +637,10 @@ providers:
   tags: *id014
   url: /providers/gusto/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id015
   name: Intuit QuickBooks
   slug: quickbooks
@@ -648,10 +648,10 @@ providers:
   tags: *id016
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id017
   name: Mailchimp
   slug: mailchimp
@@ -659,10 +659,10 @@ providers:
   tags: *id018
   url: /providers/mailchimp/
 - agent_band: human-only
-  agent_readiness: 2.5
-  band: emerging
+  agent_readiness: 2.3
+  band: minimal
   in_catalog: true
-  kin_score: 18.4
+  kin_score: 10.7
   mcp: *id019
   name: NiceJob
   slug: nicejob
@@ -670,10 +670,10 @@ providers:
   tags: *id020
   url: /providers/nicejob/
 - agent_band: agent-native
-  agent_readiness: 40.1
+  agent_readiness: 39.6
   band: strong
   in_catalog: true
-  kin_score: 59.1
+  kin_score: 56.5
   mcp: *id021
   name: Podium
   slug: podium
@@ -684,7 +684,7 @@ providers:
   agent_readiness: 24.9
   band: thin
   in_catalog: true
-  kin_score: 29.8
+  kin_score: 30.7
   mcp: *id023
   name: Thumbtack
   slug: thumbtack
@@ -695,7 +695,7 @@ providers:
   agent_readiness: 16.9
   band: thin
   in_catalog: true
-  kin_score: 34.9
+  kin_score: 35.0
   mcp: *id025
   name: Wisetack
   slug: wisetack
@@ -703,10 +703,10 @@ providers:
   tags: *id026
   url: /providers/wisetack/
 - agent_band: agent-native
-  agent_readiness: 46.7
-  band: exemplar
+  agent_readiness: 47.7
+  band: strong
   in_catalog: true
-  kin_score: 68.2
+  kin_score: 66.4
   mcp: *id027
   name: Yelp
   slug: yelp
@@ -714,10 +714,10 @@ providers:
   tags: *id028
   url: /providers/yelp/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id029
   name: Zapier
   slug: zapier

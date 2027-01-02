@@ -174,11 +174,11 @@ integrations:
     via_parent: Activity & Fitness Tracking
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
+    agent_band: agent-aware
+    agent_readiness: 6.3
     band: emerging
     in_catalog: true
-    kin_score: 11.0
+    kin_score: 19.0
     mcp: &id001
       status: none
     slug: classpass
@@ -204,11 +204,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id003
       status: none
     slug: facebook
@@ -235,10 +235,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id005
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -266,10 +266,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id007
       source: https://github.com/google/mcp
       status: verified
@@ -297,10 +297,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 45.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.2
+    kin_score: 76.0
     mcp: &id009
       source: https://github.com/google/mcp
       status: verified
@@ -328,10 +328,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 0.0
+    agent_readiness: 1.1
     band: emerging
     in_catalog: true
-    kin_score: 12.8
+    kin_score: 13.0
     mcp: &id011
       status: unchecked
     slug: hybridaf
@@ -358,10 +358,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.6
+    agent_readiness: 38.1
     band: exemplar
     in_catalog: true
-    kin_score: 67.8
+    kin_score: 69.0
     mcp: &id013
       status: none
     slug: instagram
@@ -388,10 +388,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.5
+    agent_readiness: 46.0
     band: exemplar
     in_catalog: true
-    kin_score: 77.8
+    kin_score: 78.0
     mcp: &id015
       status: none
     slug: linkedin
@@ -418,10 +418,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id017
       status: none
     slug: mailchimp
@@ -448,10 +448,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_readiness: 42.5
     band: exemplar
     in_catalog: true
-    kin_score: 76.1
+    kin_score: 75.5
     mcp: &id019
       source: https://github.com/microsoft/mcp
       status: verified
@@ -479,10 +479,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.8
+    agent_readiness: 39.3
     band: exemplar
     in_catalog: true
-    kin_score: 69.8
+    kin_score: 69.5
     mcp: &id021
       status: none
     slug: optum
@@ -512,7 +512,7 @@ integrations:
     agent_readiness: 33.8
     band: developing
     in_catalog: true
-    kin_score: 44.5
+    kin_score: 46.2
     mcp: &id023
       status: unchecked
     slug: perkville
@@ -538,11 +538,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.3
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 41.0
+    band: strong
     in_catalog: true
-    kin_score: 43.0
+    kin_score: 64.7
     mcp: &id025
       status: none
     slug: printful
@@ -569,10 +569,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 85.0
     mcp: &id027
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
@@ -600,10 +600,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id029
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -630,11 +630,11 @@ integrations:
     via_parent: Activity & Fitness Tracking
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 6.2
+    agent_band: human-only
+    agent_readiness: 1.3
     band: emerging
     in_catalog: true
-    kin_score: 13.5
+    kin_score: 13.2
     mcp: &id031
       status: unchecked
     slug: sugarwod
@@ -660,11 +660,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_band: agent-ready
+    agent_readiness: 37.0
     band: developing
     in_catalog: true
-    kin_score: 40.5
+    kin_score: 45.5
     mcp: &id033
       status: none
     slug: tiktok
@@ -694,7 +694,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.8
+    kin_score: 14.0
     mcp: &id035
       status: unchecked
     slug: welld-health
@@ -721,10 +721,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.5
+    agent_readiness: 34.0
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 46.6
     mcp: &id037
       status: unknown
     slug: wellhub
@@ -751,10 +751,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 50.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.3
+    kin_score: 73.7
     mcp: &id039
       status: none
     slug: whatsapp
@@ -781,10 +781,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id041
       source: https://zapier.com/mcp
       status: verified
@@ -809,22 +809,22 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/gym-studio-management/zen-planner/
 providers:
-- agent_band: human-only
-  agent_readiness: 0.0
+- agent_band: agent-aware
+  agent_readiness: 6.3
   band: emerging
   in_catalog: true
-  kin_score: 11.0
+  kin_score: 19.0
   mcp: *id001
   name: ClassPass
   slug: classpass
   status: profiled
   tags: *id002
   url: /providers/classpass/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id003
   name: Facebook
   slug: facebook
@@ -832,10 +832,10 @@ providers:
   tags: *id004
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id005
   name: Google Analytics
   slug: google-analytics
@@ -843,10 +843,10 @@ providers:
   tags: *id006
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id007
   name: Google Calendar
   slug: google-calendar
@@ -854,10 +854,10 @@ providers:
   tags: *id008
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 45.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.2
+  kin_score: 76.0
   mcp: *id009
   name: Google Drive
   slug: google-drive
@@ -865,10 +865,10 @@ providers:
   tags: *id010
   url: /providers/google-drive/
 - agent_band: human-only
-  agent_readiness: 0.0
+  agent_readiness: 1.1
   band: emerging
   in_catalog: true
-  kin_score: 12.8
+  kin_score: 13.0
   mcp: *id011
   name: HybridAF
   slug: hybridaf
@@ -876,10 +876,10 @@ providers:
   tags: *id012
   url: /providers/hybridaf/
 - agent_band: agent-ready
-  agent_readiness: 38.6
+  agent_readiness: 38.1
   band: exemplar
   in_catalog: true
-  kin_score: 67.8
+  kin_score: 69.0
   mcp: *id013
   name: Instagram
   slug: instagram
@@ -887,10 +887,10 @@ providers:
   tags: *id014
   url: /providers/instagram/
 - agent_band: agent-ready
-  agent_readiness: 46.5
+  agent_readiness: 46.0
   band: exemplar
   in_catalog: true
-  kin_score: 77.8
+  kin_score: 78.0
   mcp: *id015
   name: LinkedIn
   slug: linkedin
@@ -898,10 +898,10 @@ providers:
   tags: *id016
   url: /providers/linkedin/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id017
   name: Mailchimp
   slug: mailchimp
@@ -909,10 +909,10 @@ providers:
   tags: *id018
   url: /providers/mailchimp/
 - agent_band: agent-ready
-  agent_readiness: 36.3
+  agent_readiness: 42.5
   band: exemplar
   in_catalog: true
-  kin_score: 76.1
+  kin_score: 75.5
   mcp: *id019
   name: Microsoft 365
   slug: microsoft-365
@@ -920,10 +920,10 @@ providers:
   tags: *id020
   url: /providers/microsoft-365/
 - agent_band: agent-ready
-  agent_readiness: 39.8
+  agent_readiness: 39.3
   band: exemplar
   in_catalog: true
-  kin_score: 69.8
+  kin_score: 69.5
   mcp: *id021
   name: Optum
   slug: optum
@@ -934,18 +934,18 @@ providers:
   agent_readiness: 33.8
   band: developing
   in_catalog: true
-  kin_score: 44.5
+  kin_score: 46.2
   mcp: *id023
   name: Perkville
   slug: perkville
   status: profiled
   tags: *id024
   url: /providers/perkville/
-- agent_band: agent-aware
-  agent_readiness: 27.3
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 41.0
+  band: strong
   in_catalog: true
-  kin_score: 43.0
+  kin_score: 64.7
   mcp: *id025
   name: Printful
   slug: printful
@@ -953,10 +953,10 @@ providers:
   tags: *id026
   url: /providers/printful/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   mcp: *id027
   name: Shopify
   slug: shopify
@@ -964,32 +964,32 @@ providers:
   tags: *id028
   url: /providers/shopify/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id029
   name: Slack
   slug: slack
   status: profiled
   tags: *id030
   url: /providers/slack/
-- agent_band: agent-aware
-  agent_readiness: 6.2
+- agent_band: human-only
+  agent_readiness: 1.3
   band: emerging
   in_catalog: true
-  kin_score: 13.5
+  kin_score: 13.2
   mcp: *id031
   name: SugarWOD
   slug: sugarwod
   status: profiled
   tags: *id032
   url: /providers/sugarwod/
-- agent_band: agent-aware
-  agent_readiness: 19.2
+- agent_band: agent-ready
+  agent_readiness: 37.0
   band: developing
   in_catalog: true
-  kin_score: 40.5
+  kin_score: 45.5
   mcp: *id033
   name: TikTok
   slug: tiktok
@@ -1000,7 +1000,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.8
+  kin_score: 14.0
   mcp: *id035
   name: Welld Health
   slug: welld-health
@@ -1008,10 +1008,10 @@ providers:
   tags: *id036
   url: /providers/welld-health/
 - agent_band: agent-ready
-  agent_readiness: 34.5
+  agent_readiness: 34.0
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 46.6
   mcp: *id037
   name: Wellhub
   slug: wellhub
@@ -1019,10 +1019,10 @@ providers:
   tags: *id038
   url: /providers/wellhub/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 50.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.3
+  kin_score: 73.7
   mcp: *id039
   name: WhatsApp
   slug: whatsapp
@@ -1030,10 +1030,10 @@ providers:
   tags: *id040
   url: /providers/whatsapp/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id041
   name: Zapier
   slug: zapier

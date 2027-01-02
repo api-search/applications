@@ -46,11 +46,11 @@ integrations:
     via_parent: Connected Vehicles
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 3.1
+    agent_band: agent-aware
+    agent_readiness: 12.4
     band: thin
     in_catalog: true
-    kin_score: 27.1
+    kin_score: 32.9
     mcp: &id001
       status: none
     slug: chargepoint
@@ -80,7 +80,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.4
+    kin_score: 16.5
     mcp: &id003
       status: unknown
     slug: chargesini
@@ -133,10 +133,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.2
-    band: thin
+    agent_readiness: 27.2
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 46.7
     mcp: &id007
       status: none
     slug: doe
@@ -166,7 +166,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.1
+    kin_score: 7.3
     mcp: &id009
       status: unknown
     slug: esb
@@ -196,7 +196,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.7
+    kin_score: 19.1
     mcp: &id011
       status: unknown
     slug: ev24
@@ -223,10 +223,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.9
+    agent_readiness: 19.4
     band: thin
     in_catalog: true
-    kin_score: 29.8
+    kin_score: 29.1
     mcp: &id013
       status: unknown
     slug: flo-ev
@@ -253,10 +253,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
-    band: emerging
+    agent_readiness: 2.3
+    band: minimal
     in_catalog: true
-    kin_score: 12.8
+    kin_score: 11.1
     mcp: &id015
       status: unknown
     slug: icaen
@@ -286,7 +286,7 @@ integrations:
     agent_readiness: 4.9
     band: emerging
     in_catalog: true
-    kin_score: 13.7
+    kin_score: 11.7
     mcp: &id017
       status: unknown
     slug: nobil
@@ -342,7 +342,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.1
+    kin_score: 5.4
     mcp: &id021
       status: none
     slug: plugshare
@@ -369,7 +369,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.4
+    kin_score: 5.7
     mcp: &id023
       status: unknown
     slug: rwe
@@ -419,11 +419,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/connected-car-ev-charging/open-charge-map/
 providers:
-- agent_band: human-only
-  agent_readiness: 3.1
+- agent_band: agent-aware
+  agent_readiness: 12.4
   band: thin
   in_catalog: true
-  kin_score: 27.1
+  kin_score: 32.9
   mcp: *id001
   name: ChargePoint
   slug: chargepoint
@@ -434,7 +434,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.4
+  kin_score: 16.5
   mcp: *id003
   name: Chargesini
   slug: chargesini
@@ -453,10 +453,10 @@ providers:
   tags: *id006
   url: null
 - agent_band: agent-aware
-  agent_readiness: 18.2
-  band: thin
+  agent_readiness: 27.2
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 46.7
   mcp: *id007
   name: Department of Energy (AFDC)
   slug: doe
@@ -467,7 +467,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.1
+  kin_score: 7.3
   mcp: *id009
   name: ESB ecars
   slug: esb
@@ -478,7 +478,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.7
+  kin_score: 19.1
   mcp: *id011
   name: EV24
   slug: ev24
@@ -486,10 +486,10 @@ providers:
   tags: *id012
   url: /providers/ev24/
 - agent_band: agent-aware
-  agent_readiness: 19.9
+  agent_readiness: 19.4
   band: thin
   in_catalog: true
-  kin_score: 29.8
+  kin_score: 29.1
   mcp: *id013
   name: FLO (AddEnergie)
   slug: flo-ev
@@ -497,10 +497,10 @@ providers:
   tags: *id014
   url: /providers/flo-ev/
 - agent_band: human-only
-  agent_readiness: 2.5
-  band: emerging
+  agent_readiness: 2.3
+  band: minimal
   in_catalog: true
-  kin_score: 12.8
+  kin_score: 11.1
   mcp: *id015
   name: ICAEN (Catalonia)
   slug: icaen
@@ -511,7 +511,7 @@ providers:
   agent_readiness: 4.9
   band: emerging
   in_catalog: true
-  kin_score: 13.7
+  kin_score: 11.7
   mcp: *id017
   name: NOBIL (Enova)
   slug: nobil
@@ -533,7 +533,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.1
+  kin_score: 5.4
   mcp: *id021
   name: PlugShare
   slug: plugshare
@@ -544,7 +544,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.4
+  kin_score: 5.7
   mcp: *id023
   name: RWE Mobility
   slug: rwe

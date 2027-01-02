@@ -37,11 +37,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 20.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 29.6
+    band: strong
     in_catalog: true
-    kin_score: 34.7
+    kin_score: 66.0
     mcp: &id001
       status: none
     slug: duo-security
@@ -68,10 +68,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.0
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 58.0
+    kin_score: 60.1
     mcp: &id003
       status: none
     slug: yubico
@@ -95,11 +95,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/password-manager/passbolt/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 20.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 29.6
+  band: strong
   in_catalog: true
-  kin_score: 34.7
+  kin_score: 66.0
   mcp: *id001
   name: Duo Security
   slug: duo-security
@@ -107,10 +107,10 @@ providers:
   tags: *id002
   url: /providers/duo-security/
 - agent_band: agent-aware
-  agent_readiness: 25.0
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 58.0
+  kin_score: 60.1
   mcp: *id003
   name: Yubico
   slug: yubico

@@ -57,7 +57,7 @@ integrations:
     agent_readiness: 19.2
     band: thin
     in_catalog: true
-    kin_score: 28.3
+    kin_score: 30.2
     mcp: &id001
       source: https://github.com/urbanairship/agent-tools
       status: verified
@@ -85,10 +85,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
-    band: strong
+    agent_readiness: 34.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 70.8
     mcp: &id003
       status: none
     slug: google-admob
@@ -115,10 +115,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id005
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -147,7 +147,7 @@ providers:
   agent_readiness: 19.2
   band: thin
   in_catalog: true
-  kin_score: 28.3
+  kin_score: 30.2
   mcp: *id001
   name: Airship (Urbanairship)
   slug: airship
@@ -155,10 +155,10 @@ providers:
   tags: *id002
   url: /providers/airship/
 - agent_band: agent-ready
-  agent_readiness: 35.3
-  band: strong
+  agent_readiness: 34.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   mcp: *id003
   name: Google AdMob
   slug: google-admob
@@ -166,10 +166,10 @@ providers:
   tags: *id004
   url: /providers/google-admob/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id005
   name: Google Firebase Analytics / Crashlytics
   slug: google-firebase

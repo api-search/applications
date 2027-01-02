@@ -1733,15 +1733,40 @@ stack:
       url: /capabilities/email/
       via_parent: Email
     providers:
-    - agent_band: agent-native
-      agent_readiness: 58.7
+    - agent_band: agent-ready
+      agent_readiness: 41.4
       apps:
       - LoyaltyLion
       - Smile.io
       - Yotpo Loyalty & Referrals
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.7
+      mcp:
+        status: none
+      name: Mailchimp
+      slug: mailchimp
+      sources:
+      - https://loyaltylion.com/integrations
+      - https://smile.io/integrations
+      - https://www.yotpo.com/integrations/
+      status: profiled
+      tags:
+      - Campaigns
+      - Email Marketing
+      - Marketing Automation
+      - Newsletters
+      tier: declared
+      url: /providers/mailchimp/
+    - agent_band: agent-native
+      agent_readiness: 63.6
+      apps:
+      - LoyaltyLion
+      - Smile.io
+      - Yotpo Loyalty & Referrals
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.0
       mcp:
         source: https://developers.klaviyo.com/en/docs/klaviyo_mcp_server
         status: verified
@@ -1760,39 +1785,14 @@ stack:
       tier: declared
       url: /providers/klaviyo/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 61.3
       apps:
       - LoyaltyLion
       - Smile.io
       - Yotpo Loyalty & Referrals
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
-      mcp:
-        status: none
-      name: Mailchimp
-      slug: mailchimp
-      sources:
-      - https://loyaltylion.com/integrations
-      - https://smile.io/integrations
-      - https://www.yotpo.com/integrations/
-      status: profiled
-      tags:
-      - Campaigns
-      - Email Marketing
-      - Marketing Automation
-      - Newsletters
-      tier: declared
-      url: /providers/mailchimp/
-    - agent_band: agent-ready
-      agent_readiness: 57.0
-      apps:
-      - LoyaltyLion
-      - Smile.io
-      - Yotpo Loyalty & Referrals
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.8
+      kin_score: 75.1
       mcp:
         status: none
       name: Omnisend
@@ -1810,13 +1810,13 @@ stack:
       tier: declared
       url: /providers/omnisend/
     - agent_band: agent-ready
-      agent_readiness: 38.2
+      agent_readiness: 37.7
       apps:
       - LoyaltyLion
       - Smile.io
       band: exemplar
       in_catalog: true
-      kin_score: 69.8
+      kin_score: 67.9
       mcp:
         status: none
       name: Dotdigital
@@ -1833,12 +1833,12 @@ stack:
       tier: declared
       url: /providers/dotdigital/
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 54.1
       apps:
       - Yotpo Loyalty & Referrals
       band: exemplar
       in_catalog: true
-      kin_score: 77.6
+      kin_score: 76.8
       mcp:
         status: none
       name: Salesforce Marketing Cloud
@@ -1854,12 +1854,12 @@ stack:
       tier: declared
       url: /providers/salesforce-marketing-cloud/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 34.7
       apps:
       - LoyaltyLion
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 72.0
       mcp:
         status: none
       name: Listrak
@@ -1875,12 +1875,12 @@ stack:
       tier: declared
       url: /providers/listrak/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 32.3
       apps:
       - Yotpo Loyalty & Referrals
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 69.3
+      kin_score: 65.4
       mcp:
         status: none
       name: SAP Emarsys
@@ -1896,12 +1896,12 @@ stack:
       tier: declared
       url: /providers/emarsys/
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 33.1
       apps:
       - LoyaltyLion
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Ometria
@@ -1929,9 +1929,9 @@ stack:
       apps:
       - LoyaltyLion
       - Yotpo Loyalty & Referrals
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 67.4
+      kin_score: 65.5
       mcp:
         status: none
       name: Bazaarvoice
@@ -1948,13 +1948,36 @@ stack:
       tier: declared
       url: /providers/bazaarvoice/
     - agent_band: agent-aware
-      agent_readiness: 20.2
+      agent_readiness: 25.1
       apps:
       - LoyaltyLion
       - Smile.io
       band: developing
       in_catalog: true
-      kin_score: 43.6
+      kin_score: 46.9
+      mcp:
+        status: none
+      name: Judge.me
+      slug: judge-me
+      sources:
+      - https://loyaltylion.com/integrations
+      - https://smile.io/integrations
+      status: profiled
+      tags:
+      - E-Commerce
+      - Ratings
+      - Reviews
+      - Shopify
+      tier: declared
+      url: /providers/judge-me/
+    - agent_band: agent-aware
+      agent_readiness: 19.7
+      apps:
+      - LoyaltyLion
+      - Smile.io
+      band: developing
+      in_catalog: true
+      kin_score: 43.5
       mcp:
         status: none
       name: Okendo
@@ -1971,13 +1994,13 @@ stack:
       tier: declared
       url: /providers/okendo/
     - agent_band: agent-aware
-      agent_readiness: 25.8
+      agent_readiness: 25.3
       apps:
       - LoyaltyLion
       - Smile.io
       band: thin
       in_catalog: true
-      kin_score: 33.4
+      kin_score: 35.1
       mcp:
         status: none
       name: Stamped
@@ -1993,29 +2016,6 @@ stack:
       - Reviews
       tier: declared
       url: /providers/stamped/
-    - agent_band: agent-aware
-      agent_readiness: 19.2
-      apps:
-      - LoyaltyLion
-      - Smile.io
-      band: emerging
-      in_catalog: true
-      kin_score: 26.0
-      mcp:
-        status: none
-      name: Judge.me
-      slug: judge-me
-      sources:
-      - https://loyaltylion.com/integrations
-      - https://smile.io/integrations
-      status: profiled
-      tags:
-      - E-Commerce
-      - Ratings
-      - Reviews
-      - Shopify
-      tier: declared
-      url: /providers/judge-me/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -2023,7 +2023,7 @@ stack:
       - Smile.io
       band: emerging
       in_catalog: true
-      kin_score: 21.0
+      kin_score: 19.5
       mcp:
         status: none
       name: Loox
@@ -2040,12 +2040,12 @@ stack:
       tier: declared
       url: /providers/loox/
     - agent_band: agent-aware
-      agent_readiness: 20.3
+      agent_readiness: 24.5
       apps:
       - Smile.io
       band: thin
       in_catalog: true
-      kin_score: 33.5
+      kin_score: 36.0
       mcp:
         source: https://core-api.yotpo.com/docs/connect-to-yotpo-mcp
         status: verified
@@ -2067,7 +2067,7 @@ stack:
       - Smile.io
       band: thin
       in_catalog: true
-      kin_score: 27.1
+      kin_score: 28.5
       mcp:
         status: none
       name: REVIEWS.io
@@ -2091,14 +2091,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 28.3
       apps:
       - LoyaltyLion
       - Smile.io
       - Yotpo Loyalty & Referrals
       band: developing
       in_catalog: true
-      kin_score: 42.5
+      kin_score: 41.4
       mcp:
         source: https://github.com/gorgias/mcp-cookbook
         status: verified
@@ -2117,13 +2117,13 @@ stack:
       tier: declared
       url: /providers/gorgias/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - LoyaltyLion
       - Yotpo Loyalty & Referrals
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -2146,7 +2146,7 @@ stack:
       - Smile.io
       band: thin
       in_catalog: true
-      kin_score: 36.5
+      kin_score: 28.3
       mcp:
         status: none
       name: Re:amaze
@@ -2163,33 +2163,12 @@ stack:
       tier: declared
       url: /providers/reamaze/
     - agent_band: agent-ready
-      agent_readiness: 34.3
+      agent_readiness: 28.7
       apps:
       - Yotpo Loyalty & Referrals
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.0
-      mcp:
-        status: none
-      name: Gladly
-      slug: gladly
-      sources:
-      - https://www.yotpo.com/integrations/
-      status: profiled
-      tags:
-      - AI Customer Service
-      - Contact Center
-      - Customer Experience
-      - Customer Service
-      tier: declared
-      url: /providers/gladly/
-    - agent_band: agent-ready
-      agent_readiness: 30.3
-      apps:
-      - Yotpo Loyalty & Referrals
-      band: developing
-      in_catalog: true
-      kin_score: 43.6
+      kin_score: 62.6
       mcp:
         status: none
       name: Dixa
@@ -2204,6 +2183,27 @@ stack:
       - Omnichannel
       tier: declared
       url: /providers/dixa/
+    - agent_band: agent-ready
+      agent_readiness: 36.7
+      apps:
+      - Yotpo Loyalty & Referrals
+      band: strong
+      in_catalog: true
+      kin_score: 55.0
+      mcp:
+        status: none
+      name: Gladly
+      slug: gladly
+      sources:
+      - https://www.yotpo.com/integrations/
+      status: profiled
+      tags:
+      - AI Customer Service
+      - Contact Center
+      - Customer Experience
+      - Customer Service
+      tier: declared
+      url: /providers/gladly/
   - capability:
       attribution: API Evangelist extension
       id: AE-140.10.10
@@ -2213,13 +2213,13 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 37.7
       apps:
       - Points and Rewards for WooCommerce (WP Swings)
       - Yotpo Loyalty & Referrals
       band: strong
       in_catalog: true
-      kin_score: 54.6
+      kin_score: 55.9
       mcp:
         source: https://developer.woocommerce.com/docs/features/mcp/
         status: verified
@@ -2237,13 +2237,13 @@ stack:
       tier: observed
       url: /providers/woocommerce/
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - LoyaltyLion
       - Yotpo Loyalty & Referrals
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -2261,12 +2261,12 @@ stack:
       tier: declared
       url: /providers/shopify/
     - agent_band: agent-ready
-      agent_readiness: 56.3
+      agent_readiness: 45.2
       apps:
       - Yotpo Loyalty & Referrals
       band: exemplar
       in_catalog: true
-      kin_score: 84.3
+      kin_score: 83.1
       mcp:
         source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
         status: verified
@@ -2282,13 +2282,13 @@ stack:
       - Retail
       tier: declared
       url: /providers/bigcommerce/
-    - agent_band: agent-aware
-      agent_readiness: 21.7
+    - agent_band: agent-ready
+      agent_readiness: 52.6
       apps:
       - Yotpo Loyalty & Referrals
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 35.0
+      kin_score: 65.1
       mcp:
         source: https://github.com/SalesforceCommerceCloud/b2c-developer-tooling
         status: verified
@@ -2310,7 +2310,7 @@ stack:
       - Yotpo Loyalty & Referrals
       band: emerging
       in_catalog: true
-      kin_score: 18.0
+      kin_score: 18.1
       mcp:
         status: none
       name: Adobe Commerce
@@ -2334,13 +2334,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - LoyaltyLion
       - Smile.io
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2358,12 +2358,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 58.4
+      agent_readiness: 57.9
       apps:
       - Yotpo Loyalty & Referrals
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 71.6
       mcp:
         source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
         status: verified
@@ -2380,12 +2380,12 @@ stack:
       tier: declared
       url: /providers/braze/
     - agent_band: agent-ready
-      agent_readiness: 63.1
+      agent_readiness: 65.5
       apps:
       - LoyaltyLion
       band: exemplar
       in_catalog: true
-      kin_score: 73.9
+      kin_score: 67.0
       mcp:
         source: https://github.com/bloomreach/loomi-alpha-mcp-google-adk
         status: documented
@@ -2402,12 +2402,12 @@ stack:
       tier: declared
       url: /providers/bloomreach/
     - agent_band: agent-ready
-      agent_readiness: 54.3
+      agent_readiness: 53.8
       apps:
       - Yotpo Loyalty & Referrals
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 56.1
+      kin_score: 54.0
       mcp:
         status: none
       name: Insider
@@ -2431,13 +2431,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 37.7
       apps:
       - LoyaltyLion
       - Yotpo Loyalty & Referrals
       band: exemplar
       in_catalog: true
-      kin_score: 75.7
+      kin_score: 74.7
       mcp:
         status: none
       name: Attentive
@@ -2454,12 +2454,12 @@ stack:
       tier: declared
       url: /providers/attentive/
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Points and Rewards for WooCommerce (WP Swings)
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -2476,12 +2476,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Yotpo Loyalty & Referrals
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 65.7
       mcp:
         status: unknown
       name: Postscript
@@ -2509,9 +2509,9 @@ stack:
       apps:
       - LoyaltyLion
       - Smile.io
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.9
+      kin_score: 30.3
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=rechargeapps
         status: verified
@@ -2534,7 +2534,7 @@ stack:
       - Smile.io
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.1
       mcp:
         status: unknown
       name: Stay AI
@@ -2549,13 +2549,13 @@ stack:
       - Subscription
       tier: declared
       url: /providers/stay-ai/
-    - agent_band: agent-aware
-      agent_readiness: 25.3
+    - agent_band: agent-ready
+      agent_readiness: 40.1
       apps:
       - LoyaltyLion
       band: emerging
       in_catalog: true
-      kin_score: 19.4
+      kin_score: 20.9
       mcp:
         source: https://mcp.skio.com/.well-known/oauth-protected-resource
         status: verified
@@ -2580,12 +2580,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 58.8
+      agent_readiness: 57.1
       apps:
       - Yotpo Loyalty & Referrals
       band: exemplar
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 67.1
       mcp:
         status: none
       name: Triple Whale
@@ -2601,12 +2601,12 @@ stack:
       tier: declared
       url: /providers/triple-whale/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Smile.io
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 27.0
+      kin_score: 25.9
       mcp:
         status: none
       name: Glew
@@ -2647,13 +2647,13 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.9
+      agent_readiness: 32.1
       apps:
       - LoyaltyLion
       - Smile.io
       band: strong
       in_catalog: true
-      kin_score: 63.9
+      kin_score: 64.1
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=tapcart
         status: verified
@@ -2679,13 +2679,13 @@ stack:
       via_parent: Post-Purchase
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.1
+      agent_readiness: 34.4
       apps:
       - LoyaltyLion
       - Smile.io
       band: developing
       in_catalog: true
-      kin_score: 48.9
+      kin_score: 51.2
       mcp:
         status: none
       name: Loop Returns
@@ -2735,12 +2735,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 61.6
+      agent_readiness: 62.8
       apps:
       - LoyaltyLion
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.6
       mcp:
         source: https://support.optimizely.com/hc/en-us/articles/45320607594893
         status: documented
@@ -2765,12 +2765,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 37.5
       apps:
       - Yotpo Loyalty & Referrals
       band: strong
       in_catalog: true
-      kin_score: 61.4
+      kin_score: 61.5
       mcp:
         status: none
       name: Refersion
@@ -2794,12 +2794,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Points and Rewards for WooCommerce (WP Swings)
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -2825,14 +2825,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Fetch
       - Honey
       - Ibotta
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2850,13 +2850,35 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
+    - agent_band: agent-native
+      agent_readiness: 65.5
+      apps:
+      - RefRef
+      band: exemplar
+      in_catalog: true
+      kin_score: 81.8
+      mcp:
+        source: https://github.com/PostHog/mcp
+        status: verified
+      name: PostHog
+      slug: posthog
+      sources:
+      - https://github.com/amicalhq/refref/blob/main/apps/webapp/.env.example
+      status: profiled
+      tags:
+      - A/B Testing
+      - Analytics
+      - Feature Flags
+      - Open Source
+      tier: observed
+      url: /providers/posthog/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Honey
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -2873,34 +2895,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 56.2
-      apps:
-      - RefRef
-      band: strong
-      in_catalog: true
-      kin_score: 57.9
-      mcp:
-        source: https://github.com/PostHog/mcp
-        status: verified
-      name: PostHog
-      slug: posthog
-      sources:
-      - https://github.com/amicalhq/refref/blob/main/apps/webapp/.env.example
-      status: profiled
-      tags:
-      - A/B Testing
-      - Analytics
-      - Feature Flags
-      - Open Source
-      tier: observed
-      url: /providers/posthog/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+      agent_readiness: 29.3
       apps:
       - Ibotta
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id001
         status: none
       name: Facebook Analytics
@@ -2916,12 +2916,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-aware
-      agent_readiness: 20.8
+      agent_readiness: 22.7
       apps:
       - Fetch
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 26.3
+      kin_score: 24.4
       mcp:
         source: https://github.com/mozilla/firefox-devtools-mcp
         status: verified
@@ -2946,12 +2946,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Ibotta
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -2967,12 +2967,12 @@ stack:
       tier: observed
       url: /providers/google-admob/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 3.2
       apps:
       - Fetch
       band: emerging
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 12.1
       mcp:
         status: none
       name: adjoe
@@ -3013,14 +3013,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Fetch
       - Honey
       - Ibotta
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -3046,14 +3046,14 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Fetch
       - Ibotta
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook Login
       slug: facebook
@@ -3065,12 +3065,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - RefRef
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -3094,13 +3094,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Fetch
       - Honey
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Google CrashLytics
       slug: google-firebase
@@ -3119,14 +3119,14 @@ stack:
       url: /capabilities/programmatic-sales-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Fetch
       - Ibotta
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 54.8
       mcp:
         source: https://github.com/IABTechLab/agentic-real-time-framework
         status: verified
@@ -3152,13 +3152,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 28.2
+      agent_readiness: 27.7
       apps:
       - Fetch
       - Ibotta
       band: strong
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 56.4
       mcp:
         status: unknown
       name: Button
@@ -3188,7 +3188,7 @@ stack:
       - Ibotta
       band: emerging
       in_catalog: true
-      kin_score: 25.6
+      kin_score: 25.7
       mcp:
         source: https://ssl.scandit.com/mcp
         status: verified
@@ -3212,13 +3212,13 @@ stack:
       url: /capabilities/device-ip-location/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.8
+    - agent_band: agent-ready
+      agent_readiness: 48.8
       apps:
       - Ibotta
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 56.5
       mcp:
         source: https://mcp.radar.com/mcp
         status: verified
@@ -3268,12 +3268,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Honey
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -3296,13 +3296,13 @@ stack:
       url: /capabilities/email/
       via_parent: Email
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 49.8
+    - agent_band: agent-native
+      agent_readiness: 69.7
       apps:
       - RefRef
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 69.7
       mcp:
         source: https://resend.com/docs/mcp-server
         status: verified
@@ -3327,12 +3327,12 @@ stack:
       via_parent: Content Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.9
+      agent_readiness: 54.6
       apps:
       - LoyaltyLion
       band: thin
       in_catalog: true
-      kin_score: 33.3
+      kin_score: 36.4
       mcp:
         status: none
       name: Weglot
@@ -3359,7 +3359,7 @@ summary:
     unchecked: 4
     verified: 22
   mcp_verified: 22
-  mean_kin_score: 54.8
+  mean_kin_score: 57.3
   observed: 20
   queued: 4
   reference_apps: 8

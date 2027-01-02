@@ -36,16 +36,17 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: minimal
+    agent_band: agent-aware
+    agent_readiness: 12.7
+    band: thin
     in_catalog: true
-    kin_score: 5.0
+    kin_score: 28.0
     mcp: &id001
       status: none
     slug: exchangerate-host
     status: profiled
     tags: &id002
+    - Currency Conversion
     - Exchange Rates
     - Foreign Exchange
     - Public APIs
@@ -63,11 +64,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/expense-management/ihatemoney/
 providers:
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: minimal
+- agent_band: agent-aware
+  agent_readiness: 12.7
+  band: thin
   in_catalog: true
-  kin_score: 5.0
+  kin_score: 28.0
   mcp: *id001
   name: exchangerate.host
   slug: exchangerate-host

@@ -64,10 +64,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 0.7
+    agent_readiness: 3.8
     band: minimal
     in_catalog: true
-    kin_score: 7.3
+    kin_score: 8.9
     mcp: &id001
       status: unknown
     slug: ankiweb
@@ -94,7 +94,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.9
+    kin_score: 7.2
     mcp: &id003
       status: unknown
     slug: forvo
@@ -118,10 +118,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.9
+    agent_readiness: 36.4
     band: exemplar
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 72.8
     mcp: &id005
       status: none
     slug: google-translate
@@ -148,17 +148,17 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.7
+    agent_readiness: 32.9
     band: developing
     in_catalog: true
-    kin_score: 48.9
+    kin_score: 54.0
     mcp: &id007
       status: none
     slug: wiktionary
     status: profiled
     tags: &id008
     - Dictionaries
-    - MediaWiki
+    - Media Wiki
     - Open Source
     - Wikimedia
     url: /providers/wiktionary/
@@ -176,10 +176,10 @@ noindex: false
 permalink: /applications/language-learning/vocabsieve/
 providers:
 - agent_band: human-only
-  agent_readiness: 0.7
+  agent_readiness: 3.8
   band: minimal
   in_catalog: true
-  kin_score: 7.3
+  kin_score: 8.9
   mcp: *id001
   name: AnkiWeb (Ankitects)
   slug: ankiweb
@@ -190,7 +190,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.9
+  kin_score: 7.2
   mcp: *id003
   name: Forvo
   slug: forvo
@@ -198,10 +198,10 @@ providers:
   tags: *id004
   url: /providers/forvo/
 - agent_band: agent-ready
-  agent_readiness: 33.9
+  agent_readiness: 36.4
   band: exemplar
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 72.8
   mcp: *id005
   name: Google Translate
   slug: google-translate
@@ -209,10 +209,10 @@ providers:
   tags: *id006
   url: /providers/google-translate/
 - agent_band: agent-ready
-  agent_readiness: 29.7
+  agent_readiness: 32.9
   band: developing
   in_catalog: true
-  kin_score: 48.9
+  kin_score: 54.0
   mcp: *id007
   name: Wiktionary
   slug: wiktionary

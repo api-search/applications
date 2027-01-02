@@ -39,10 +39,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id001
       status: none
     slug: apple
@@ -69,10 +69,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.7
+    agent_readiness: 43.5
     band: developing
     in_catalog: true
-    kin_score: 51.3
+    kin_score: 54.1
     mcp: &id003
       status: none
     slug: google-play
@@ -97,10 +97,10 @@ noindex: false
 permalink: /applications/pastebin-file-drop/localsend/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id001
   name: Apple App Store in-app purchase
   slug: apple
@@ -108,10 +108,10 @@ providers:
   tags: *id002
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 38.7
+  agent_readiness: 43.5
   band: developing
   in_catalog: true
-  kin_score: 51.3
+  kin_score: 54.1
   mcp: *id003
   name: Google Play Billing
   slug: google-play

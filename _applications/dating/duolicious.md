@@ -97,10 +97,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id001
       status: none
     slug: apple
@@ -127,10 +127,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.6
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 52.7
     mcp: &id003
       status: none
     slug: discord
@@ -157,10 +157,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 3.7
     band: emerging
     in_catalog: true
-    kin_score: 15.3
+    kin_score: 16.0
     mcp: &id005
       status: none
     slug: firehol
@@ -187,10 +187,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id007
       status: none
     slug: google-identity-platform
@@ -217,10 +217,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id009
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -247,11 +247,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id011
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -278,11 +278,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 45.0
+    band: strong
     in_catalog: true
-    kin_score: 27.4
+    kin_score: 57.8
     mcp: &id013
       source: https://www.revenuecat.com/docs/tools/mcp
       status: verified
@@ -313,7 +313,7 @@ integrations:
     agent_readiness: 14.3
     band: developing
     in_catalog: true
-    kin_score: 39.9
+    kin_score: 39.4
     mcp: &id015
       status: none
     slug: ripe-ncc
@@ -340,10 +340,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.7
-    band: developing
+    agent_readiness: 42.1
+    band: strong
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 62.0
     mcp: &id017
       status: none
     slug: spotify
@@ -368,10 +368,10 @@ noindex: false
 permalink: /applications/dating/duolicious/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id001
   name: Apple
   slug: apple
@@ -379,10 +379,10 @@ providers:
   tags: *id002
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.6
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 52.7
   mcp: *id003
   name: Discord
   slug: discord
@@ -390,10 +390,10 @@ providers:
   tags: *id004
   url: /providers/discord/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 3.7
   band: emerging
   in_catalog: true
-  kin_score: 15.3
+  kin_score: 16.0
   mcp: *id005
   name: FireHOL IP lists
   slug: firehol
@@ -401,10 +401,10 @@ providers:
   tags: *id006
   url: /providers/firehol/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id007
   name: Google sign-in
   slug: google-identity-platform
@@ -412,32 +412,32 @@ providers:
   tags: *id008
   url: /providers/google-identity-platform/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id009
   name: OpenAI
   slug: openai
   status: profiled
   tags: *id010
   url: /providers/openai/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id011
   name: PayPal
   slug: paypal
   status: profiled
   tags: *id012
   url: /providers/paypal/
-- agent_band: agent-aware
-  agent_readiness: 23.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 45.0
+  band: strong
   in_catalog: true
-  kin_score: 27.4
+  kin_score: 57.8
   mcp: *id013
   name: RevenueCat
   slug: revenuecat
@@ -448,7 +448,7 @@ providers:
   agent_readiness: 14.3
   band: developing
   in_catalog: true
-  kin_score: 39.9
+  kin_score: 39.4
   mcp: *id015
   name: RIPE NCC (RIPEstat)
   slug: ripe-ncc
@@ -456,10 +456,10 @@ providers:
   tags: *id016
   url: /providers/ripe-ncc/
 - agent_band: agent-ready
-  agent_readiness: 32.7
-  band: developing
+  agent_readiness: 42.1
+  band: strong
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 62.0
   mcp: *id017
   name: Spotify
   slug: spotify

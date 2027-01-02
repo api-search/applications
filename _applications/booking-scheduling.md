@@ -3222,7 +3222,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Acuity Scheduling
       - Cal.com
@@ -3230,7 +3230,7 @@ stack:
       - Rallly
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -3249,14 +3249,14 @@ stack:
       tier: observed
       url: /providers/zoom/
     - agent_band: agent-ready
-      agent_readiness: 61.8
+      agent_readiness: 46.5
       apps:
       - Cal.com
       - Calendly
       - Rallly
       band: strong
       in_catalog: true
-      kin_score: 66.1
+      kin_score: 65.0
       mcp:
         source: https://github.com/WebexSamples/webex-messaging-mcp-server
         status: verified
@@ -3275,14 +3275,14 @@ stack:
       tier: observed
       url: /providers/webex/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Acuity Scheduling
       - Cal.com
       - Calendly
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 55.6
       mcp:
         status: none
       name: Google Meet
@@ -3300,13 +3300,13 @@ stack:
       tier: observed
       url: /providers/google-meet/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Cal.com
       - Calendly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -3322,36 +3322,36 @@ stack:
       - Microsoft Teams
       tier: observed
       url: /providers/microsoft-teams/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-ready
+      agent_readiness: 28.8
       apps:
       - Acuity Scheduling
       - Calendly
-      band: minimal
+      band: thin
       in_catalog: true
-      kin_score: 4.0
+      kin_score: 38.8
       mcp:
         status: none
       name: GoTo Meeting
-      slug: goto
+      slug: goto-gojek
       sources:
       - https://acuityscheduling.com/integrations
       - https://calendly.com/integration/gotomeeting
       status: profiled
       tags:
-      - Company
-      - Consumer
-      - Indonesia
+      - Food Delivery
+      - Last Mile Delivery
+      - Ride Hailing
       - Super App
       tier: declared
-      url: /providers/goto/
-    - agent_band: agent-native
-      agent_readiness: 40.2
+      url: /providers/goto-gojek/
+    - agent_band: agent-ready
+      agent_readiness: 40.5
       apps:
       - Cal.com
       band: exemplar
       in_catalog: true
-      kin_score: 73.0
+      kin_score: 73.5
       mcp:
         status: none
       name: 8x8 Meet
@@ -3366,34 +3366,13 @@ stack:
       - United States
       tier: observed
       url: /providers/8x8/
-    - agent_band: agent-aware
-      agent_readiness: 20.3
-      apps:
-      - Cal.com
-      band: developing
-      in_catalog: true
-      kin_score: 52.0
-      mcp:
-        status: none
-      name: Whereby
-      slug: whereby
-      sources:
-      - https://github.com/calcom/cal.com/tree/main/packages/app-store
-      status: profiled
-      tags:
-      - Communications
-      - Real-Time
-      - Video
-      - WebRTC
-      tier: observed
-      url: /providers/whereby/
     - agent_band: agent-ready
-      agent_readiness: 29.7
+      agent_readiness: 36.7
       apps:
       - Cal.com
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.5
+      kin_score: 66.1
       mcp:
         status: none
       name: Daily (Cal Video)
@@ -3409,12 +3388,33 @@ stack:
       tier: observed
       url: /providers/daily-co/
     - agent_band: agent-aware
-      agent_readiness: 24.4
+      agent_readiness: 20.3
       apps:
       - Cal.com
       band: developing
       in_catalog: true
-      kin_score: 47.4
+      kin_score: 53.4
+      mcp:
+        status: none
+      name: Whereby
+      slug: whereby
+      sources:
+      - https://github.com/calcom/cal.com/tree/main/packages/app-store
+      status: profiled
+      tags:
+      - Communications
+      - Real-Time
+      - Video
+      - WebRTC
+      tier: observed
+      url: /providers/whereby/
+    - agent_band: agent-ready
+      agent_readiness: 37.8
+      apps:
+      - Cal.com
+      band: developing
+      in_catalog: true
+      kin_score: 49.4
       mcp:
         source: https://github.com/riversidefm/riverside-mcp-public
         status: verified
@@ -3431,12 +3431,12 @@ stack:
       tier: observed
       url: /providers/riverside/
     - agent_band: agent-aware
-      agent_readiness: 23.9
+      agent_readiness: 23.4
       apps:
       - Calendly
       band: developing
       in_catalog: true
-      kin_score: 43.6
+      kin_score: 44.7
       mcp:
         status: none
       name: ON24
@@ -3457,7 +3457,7 @@ stack:
       - Calendly
       band: emerging
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 18.5
       mcp:
         status: none
       name: Loom
@@ -3481,14 +3481,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Acuity Scheduling
       - Cal.com
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -3507,13 +3507,13 @@ stack:
       tier: observed
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Cal.com
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -3531,13 +3531,13 @@ stack:
       tier: observed
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 43.3
+      agent_readiness: 40.2
       apps:
       - Acuity Scheduling
       - Cal.com
       band: exemplar
       in_catalog: true
-      kin_score: 85.4
+      kin_score: 86.0
       mcp:
         status: none
       name: Zoho CRM
@@ -3554,13 +3554,13 @@ stack:
       tier: observed
       url: /providers/zoho-crm/
     - agent_band: agent-ready
-      agent_readiness: 58.1
+      agent_readiness: 58.7
       apps:
       - Cal.com
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 77.2
+      kin_score: 76.7
       mcp:
         source: https://developer.close.com/mcp
         status: verified
@@ -3578,33 +3578,12 @@ stack:
       tier: observed
       url: /providers/close/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 48.8
       apps:
       - Cal.com
       band: strong
       in_catalog: true
-      kin_score: 55.3
-      mcp:
-        status: none
-      name: Pipedrive
-      slug: pipedrive
-      sources:
-      - https://github.com/calcom/cal.com/tree/main/packages/app-store
-      status: profiled
-      tags:
-      - CRM
-      - Pipeline Management
-      - Sales
-      - Software-as-a-Service
-      tier: observed
-      url: /providers/pipedrive/
-    - agent_band: agent-ready
-      agent_readiness: 44.8
-      apps:
-      - Cal.com
-      band: emerging
-      in_catalog: true
-      kin_score: 20.0
+      kin_score: 64.2
       mcp:
         source: https://docs.attio.com/mcp/overview
         status: verified
@@ -3621,12 +3600,33 @@ stack:
       tier: observed
       url: /providers/attio/
     - agent_band: agent-ready
-      agent_readiness: 51.2
+      agent_readiness: 30.8
+      apps:
+      - Cal.com
+      band: strong
+      in_catalog: true
+      kin_score: 61.8
+      mcp:
+        status: none
+      name: Pipedrive
+      slug: pipedrive
+      sources:
+      - https://github.com/calcom/cal.com/tree/main/packages/app-store
+      status: profiled
+      tags:
+      - CRM
+      - Pipeline Management
+      - Sales
+      - Software-as-a-Service
+      tier: observed
+      url: /providers/pipedrive/
+    - agent_band: agent-ready
+      agent_readiness: 53.0
       apps:
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 68.2
       mcp:
         status: none
       name: Nutshell
@@ -3642,12 +3642,12 @@ stack:
       tier: declared
       url: /providers/nutshell/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 37.9
       apps:
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 68.1
       mcp:
         source: https://github.com/microsoft/Dataverse-MCP
         status: verified
@@ -3664,12 +3664,12 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365/
     - agent_band: agent-ready
-      agent_readiness: 44.5
+      agent_readiness: 44.0
       apps:
       - Acuity Scheduling
       band: strong
       in_catalog: true
-      kin_score: 65.0
+      kin_score: 55.2
       mcp:
         status: none
       name: Infusionsoft (Keap)
@@ -3690,7 +3690,7 @@ stack:
       - Acuity Scheduling
       band: developing
       in_catalog: true
-      kin_score: 49.9
+      kin_score: 47.0
       mcp:
         status: unknown
       name: Daylite
@@ -3711,7 +3711,7 @@ stack:
       - Calendly
       band: thin
       in_catalog: true
-      kin_score: 34.1
+      kin_score: 35.7
       mcp:
         status: none
       name: Streak
@@ -3735,16 +3735,16 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Acuity Scheduling
       - Cal.com
       - Calendly
       - Easy!Appointments
       - Rallly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3763,14 +3763,14 @@ stack:
       tier: observed
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 44.4
       apps:
       - Acuity Scheduling
       - Cal.com
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
+      kin_score: 70.2
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3789,13 +3789,13 @@ stack:
       tier: observed
       url: /providers/microsoft-outlook/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Acuity Scheduling
       - Cal.com
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Calendar
@@ -3812,33 +3812,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 36.0
+      agent_readiness: 41.1
       apps:
       - Cal.com
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.9
-      mcp:
-        status: none
-      name: Exchange Calendar
-      slug: microsoft-exchange
-      sources:
-      - https://github.com/calcom/cal.com/tree/main/packages/app-store
-      status: profiled
-      tags:
-      - Calendar
-      - Collaboration
-      - Contacts
-      - Email
-      tier: observed
-      url: /providers/microsoft-exchange/
-    - agent_band: agent-ready
-      agent_readiness: 32.4
-      apps:
-      - Cal.com
-      band: strong
-      in_catalog: true
-      kin_score: 64.4
+      kin_score: 69.5
       mcp: &id001
         source: https://www.zoho.com/mcp/
         status: verified
@@ -3855,12 +3834,33 @@ stack:
       tier: observed
       url: /providers/zoho/
     - agent_band: agent-ready
-      agent_readiness: 38.2
+      agent_readiness: 41.0
+      apps:
+      - Cal.com
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.7
+      mcp:
+        status: none
+      name: Exchange Calendar
+      slug: microsoft-exchange
+      sources:
+      - https://github.com/calcom/cal.com/tree/main/packages/app-store
+      status: profiled
+      tags:
+      - Calendar
+      - Collaboration
+      - Contacts
+      - Email
+      tier: observed
+      url: /providers/microsoft-exchange/
+    - agent_band: agent-ready
+      agent_readiness: 36.2
       apps:
       - Acuity Scheduling
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 60.5
       mcp:
         source: https://docs.cloud.google.com/mcp/supported-products
         status: verified
@@ -3891,7 +3891,7 @@ stack:
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 81.1
+      kin_score: 80.8
       mcp:
         source: https://developers.activecampaign.com/page/mcp
         status: documented
@@ -3909,13 +3909,13 @@ stack:
       tier: declared
       url: /providers/activecampaign/
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 64.0
       apps:
       - Acuity Scheduling
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 80.4
+      kin_score: 80.1
       mcp:
         status: none
       name: Kit
@@ -3932,13 +3932,13 @@ stack:
       tier: declared
       url: /providers/convertkit/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Acuity Scheduling
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -3955,13 +3955,13 @@ stack:
       tier: declared
       url: /providers/mailchimp/
     - agent_band: agent-ready
-      agent_readiness: 41.8
+      agent_readiness: 41.3
       apps:
       - Acuity Scheduling
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 71.7
+      kin_score: 71.1
       mcp:
         source: https://github.com/aweber/aweber-mcp
         status: verified
@@ -3979,12 +3979,12 @@ stack:
       tier: declared
       url: /providers/aweber/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 33.3
       apps:
       - Acuity Scheduling
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 64.4
       mcp:
         status: none
       name: Constant Contact
@@ -4000,12 +4000,12 @@ stack:
       tier: declared
       url: /providers/constant-contact/
     - agent_band: agent-ready
-      agent_readiness: 47.6
+      agent_readiness: 47.1
       apps:
       - Acuity Scheduling
       band: strong
       in_catalog: true
-      kin_score: 63.9
+      kin_score: 64.1
       mcp:
         status: none
       name: Drip
@@ -4028,8 +4028,8 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Acuity Scheduling
       - Booksy Biz
@@ -4037,7 +4037,7 @@ stack:
       - Calendly
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id005
         status: none
       name: Meta Pixel
@@ -4054,13 +4054,13 @@ stack:
       - Fortune 500
       tier: observed
       url: /providers/facebook/
-    - agent_band: agent-aware
-      agent_readiness: 28.4
+    - agent_band: agent-ready
+      agent_readiness: 30.7
       apps:
       - Cal.com
       band: strong
       in_catalog: true
-      kin_score: 59.3
+      kin_score: 62.5
       mcp:
         source: https://dub.co/docs/mcp-server.md
         status: verified
@@ -4077,12 +4077,12 @@ stack:
       tier: observed
       url: /providers/dub/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn Ads
@@ -4097,13 +4097,13 @@ stack:
       - Marketing
       tier: declared
       url: /providers/linkedin/
-    - agent_band: agent-aware
-      agent_readiness: 19.2
+    - agent_band: agent-ready
+      agent_readiness: 37.0
       apps:
       - Calendly
       band: developing
       in_catalog: true
-      kin_score: 40.5
+      kin_score: 45.5
       mcp:
         status: none
       name: TikTok
@@ -4124,7 +4124,7 @@ stack:
       - Acuity Scheduling
       band: thin
       in_catalog: true
-      kin_score: 36.5
+      kin_score: 37.1
       mcp:
         status: none
       name: ReferralCandy
@@ -4153,7 +4153,7 @@ stack:
       - Cal.com
       band: thin
       in_catalog: true
-      kin_score: 31.4
+      kin_score: 32.9
       mcp:
         status: none
       name: Formbricks
@@ -4169,12 +4169,12 @@ stack:
       tier: observed
       url: /providers/formbricks/
     - agent_band: agent-ready
-      agent_readiness: 47.6
+      agent_readiness: 49.0
       apps:
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 70.2
+      kin_score: 70.7
       mcp:
         source: https://github.com/jotform/mcp-server
         status: verified
@@ -4190,6 +4190,27 @@ stack:
       - Surveys
       tier: declared
       url: /providers/jotform/
+    - agent_band: agent-ready
+      agent_readiness: 35.3
+      apps:
+      - Calendly
+      band: strong
+      in_catalog: true
+      kin_score: 65.6
+      mcp:
+        status: none
+      name: Google Forms
+      slug: google-forms
+      sources:
+      - https://calendly.com/integration/google-forms
+      status: profiled
+      tags:
+      - Data Collection
+      - Forms
+      - Google
+      - Google Workspace
+      tier: declared
+      url: /providers/google-forms/
     - agent_band: agent-aware
       agent_readiness: 21.9
       apps:
@@ -4212,33 +4233,12 @@ stack:
       tier: declared
       url: /providers/wufoo/
     - agent_band: agent-ready
-      agent_readiness: 35.8
-      apps:
-      - Calendly
-      band: developing
-      in_catalog: true
-      kin_score: 53.1
-      mcp:
-        status: none
-      name: Google Forms
-      slug: google-forms
-      sources:
-      - https://calendly.com/integration/google-forms
-      status: profiled
-      tags:
-      - Data Collection
-      - Forms
-      - Google
-      - Google Workspace
-      tier: declared
-      url: /providers/google-forms/
-    - agent_band: agent-ready
       agent_readiness: 42.6
       apps:
       - Calendly
       band: thin
       in_catalog: true
-      kin_score: 36.0
+      kin_score: 36.6
       mcp:
         source: https://www.typeform.com/developers/mcp
         status: verified
@@ -4263,12 +4263,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Cal.com
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -4284,12 +4284,12 @@ stack:
       tier: observed
       url: /providers/whatsapp/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Cal.com
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -4305,12 +4305,12 @@ stack:
       tier: observed
       url: /providers/telegram/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Cal.com
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -4326,12 +4326,12 @@ stack:
       tier: observed
       url: /providers/discord/
     - agent_band: agent-aware
-      agent_readiness: 20.3
+      agent_readiness: 24.7
       apps:
       - Cal.com
       band: developing
       in_catalog: true
-      kin_score: 43.2
+      kin_score: 45.3
       mcp:
         status: none
       name: Signal
@@ -4355,12 +4355,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 31.6
       apps:
       - Cal.com
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.9
       mcp:
         source: https://github.com/WordPress/mcp-adapter
         status: verified
@@ -4376,13 +4376,13 @@ stack:
       - WordPress
       tier: observed
       url: /providers/wordpress/
-    - agent_band: human-only
-      agent_readiness: 2.4
+    - agent_band: agent-aware
+      agent_readiness: 5.5
       apps:
       - Cal.com
       band: emerging
       in_catalog: true
-      kin_score: 18.8
+      kin_score: 20.5
       mcp:
         source: https://www.framer.com/developers/mcp
         status: verified
@@ -4399,12 +4399,12 @@ stack:
       tier: observed
       url: /providers/framer/
     - agent_band: agent-native
-      agent_readiness: 48.5
+      agent_readiness: 48.0
       apps:
       - Acuity Scheduling
       band: exemplar
       in_catalog: true
-      kin_score: 68.7
+      kin_score: 68.4
       mcp:
         status: none
       name: Squarespace
@@ -4428,12 +4428,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 60.3
+      agent_readiness: 58.3
       apps:
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 77.9
+      kin_score: 71.6
       mcp:
         status: none
       name: Greenhouse
@@ -4449,12 +4449,12 @@ stack:
       tier: declared
       url: /providers/greenhouse/
     - agent_band: agent-ready
-      agent_readiness: 32.4
+      agent_readiness: 41.1
       apps:
       - Calendly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 69.5
       mcp: *id001
       name: Zoho Recruit
       slug: zoho
@@ -4470,7 +4470,7 @@ stack:
       - Calendly
       band: thin
       in_catalog: true
-      kin_score: 27.4
+      kin_score: 26.9
       mcp:
         status: none
       name: JazzHR
@@ -4494,12 +4494,12 @@ stack:
       via_parent: Gift Cards, Gifting & Cashback
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.2
+      agent_readiness: 54.7
       apps:
       - Calendly
       band: strong
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 62.4
       mcp:
         source: https://app.reachdesk.com/mcp
         status: verified
@@ -4516,12 +4516,12 @@ stack:
       tier: declared
       url: /providers/reachdesk/
     - agent_band: agent-ready
-      agent_readiness: 40.6
+      agent_readiness: 36.3
       apps:
       - Calendly
       band: strong
       in_catalog: true
-      kin_score: 59.0
+      kin_score: 54.5
       mcp:
         status: none
       name: Sendoso
@@ -4545,12 +4545,12 @@ stack:
       via_parent: Company & Contact Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 63.0
+      agent_readiness: 64.1
       apps:
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 86.8
+      kin_score: 85.3
       mcp:
         source: https://github.com/Zoominfo/zoominfo-mcp-plugin
         status: verified
@@ -4572,7 +4572,7 @@ stack:
       - Calendly
       band: strong
       in_catalog: true
-      kin_score: 59.3
+      kin_score: 59.4
       mcp:
         status: none
       name: Clearbit
@@ -4596,12 +4596,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Acuity Scheduling
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -4618,12 +4618,12 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-aware
-      agent_readiness: 19.7
+      agent_readiness: 20.7
       apps:
       - Acuity Scheduling
       band: thin
       in_catalog: true
-      kin_score: 31.0
+      kin_score: 31.7
       mcp:
         status: none
       name: FreshBooks
@@ -4647,12 +4647,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 29.0
       apps:
       - Calendly
       band: strong
       in_catalog: true
-      kin_score: 60.7
+      kin_score: 61.7
       mcp:
         status: none
       name: Pardot
@@ -4668,12 +4668,12 @@ stack:
       tier: declared
       url: /providers/pardot/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 29.9
       apps:
       - Calendly
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 57.8
       mcp:
         status: none
       name: Marketo
@@ -4697,12 +4697,12 @@ stack:
       via_parent: Speech & Voice
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.8
+      agent_readiness: 61.6
       apps:
       - Cal.com
       band: strong
       in_catalog: true
-      kin_score: 60.5
+      kin_score: 59.1
       mcp:
         source: https://demodesk.ai/
         status: documented
@@ -4719,12 +4719,12 @@ stack:
       tier: observed
       url: /providers/demodesk/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 53.9
       apps:
       - Calendly
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 63.3
       mcp:
         status: none
       name: Gong
@@ -4753,7 +4753,7 @@ stack:
       - Cal.com
       band: thin
       in_catalog: true
-      kin_score: 31.2
+      kin_score: 31.9
       mcp:
         status: none
       name: Dialpad
@@ -4772,9 +4772,9 @@ stack:
       agent_readiness: 34.9
       apps:
       - Calendly
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.1
+      kin_score: 54.5
       mcp:
         status: none
       name: CallRail
@@ -4798,12 +4798,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 46.7
+      agent_readiness: 47.7
       apps:
       - Calendly
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 66.4
       mcp:
         source: https://github.com/Yelp/yelp-mcp
         status: verified
@@ -4820,12 +4820,12 @@ stack:
       tier: declared
       url: /providers/yelp/
     - agent_band: agent-native
-      agent_readiness: 40.1
+      agent_readiness: 39.6
       apps:
       - Calendly
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 56.5
       mcp:
         status: none
       name: Podium
@@ -4849,12 +4849,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Acuity Scheduling
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -4870,13 +4870,13 @@ stack:
       - Google
       tier: declared
       url: /providers/google/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 6.3
       apps:
       - Acuity Scheduling
       band: emerging
       in_catalog: true
-      kin_score: 11.0
+      kin_score: 19.0
       mcp:
         status: none
       name: ClassPass
@@ -4900,12 +4900,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.9
+      agent_readiness: 56.8
       apps:
       - Calendly
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 40.1
+      kin_score: 61.2
       mcp:
         source: https://help.kajabi.com/en/collections/19761100-mcp
         status: documented
@@ -4932,7 +4932,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Acuity Scheduling
       - Cal.com
@@ -4940,7 +4940,7 @@ stack:
       - LibreBooking
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -4959,14 +4959,14 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Acuity Scheduling
       - Booksy Biz
       - Calendly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -4984,14 +4984,14 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-ready
-      agent_readiness: 56.2
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - Cal.com
       - Rallly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -5015,7 +5015,7 @@ stack:
       - Calendly
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -5032,12 +5032,12 @@ stack:
       tier: observed
       url: /providers/segment/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 37.5
       apps:
       - Cal.com
       band: exemplar
       in_catalog: true
-      kin_score: 72.8
+      kin_score: 75.6
       mcp:
         status: none
       name: Umami
@@ -5053,12 +5053,12 @@ stack:
       tier: observed
       url: /providers/umami/
     - agent_band: agent-ready
-      agent_readiness: 41.3
+      agent_readiness: 50.9
       apps:
       - Cal.com
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 73.3
       mcp:
         source: https://github.com/matomo-org/plugin-McpServer
         status: verified
@@ -5074,34 +5074,13 @@ stack:
       - Web Analytics
       tier: observed
       url: /providers/matomo/
-    - agent_band: agent-aware
-      agent_readiness: 22.6
-      apps:
-      - Cal.com
-      band: strong
-      in_catalog: true
-      kin_score: 65.3
-      mcp:
-        status: none
-      name: Plausible
-      slug: plausible
-      sources:
-      - https://github.com/calcom/cal.com/tree/main/packages/app-store
-      status: profiled
-      tags:
-      - Analytics
-      - Cookie-Free
-      - Event Tracking
-      - GDPR
-      tier: observed
-      url: /providers/plausible/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Acuity Scheduling
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -5118,12 +5097,33 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
+      agent_readiness: 36.6
+      apps:
+      - Cal.com
+      band: strong
+      in_catalog: true
+      kin_score: 66.2
+      mcp:
+        status: none
+      name: Plausible
+      slug: plausible
+      sources:
+      - https://github.com/calcom/cal.com/tree/main/packages/app-store
+      status: profiled
+      tags:
+      - Analytics
+      - Cookie-Free
+      - Event Tracking
+      - GDPR
+      tier: observed
+      url: /providers/plausible/
+    - agent_band: agent-ready
       agent_readiness: 30.3
       apps:
       - Cal.com
       band: developing
       in_catalog: true
-      kin_score: 47.7
+      kin_score: 49.0
       mcp:
         status: none
       name: Fathom Analytics
@@ -5139,12 +5139,12 @@ stack:
       tier: observed
       url: /providers/fathom/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 34.3
       apps:
       - Calendly
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 58.1
       mcp:
         source: https://support.pendo.io/hc/en-us/articles/41102236924955
         status: verified
@@ -5169,14 +5169,14 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Acuity Scheduling
       - Cal.com
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -5195,13 +5195,13 @@ stack:
       tier: observed
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 31.1
+      agent_readiness: 39.3
       apps:
       - Cal.com
       - Calendly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.5
+      kin_score: 71.6
       mcp:
         source: https://pipedream.com/docs/connect/mcp
         status: verified
@@ -5219,13 +5219,13 @@ stack:
       tier: observed
       url: /providers/pipedream/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - Cal.com
       - Calendly
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -5243,12 +5243,12 @@ stack:
       tier: observed
       url: /providers/make/
     - agent_band: agent-ready
-      agent_readiness: 35.7
+      agent_readiness: 38.6
       apps:
       - Cal.com
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 69.3
       mcp:
         source: https://docs.n8n.io/advanced-ai/accessing-n8n-mcp-server/
         status: verified
@@ -5268,9 +5268,9 @@ stack:
       agent_readiness: 13.3
       apps:
       - Cal.com
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.2
+      kin_score: 26.5
       mcp:
         status: none
       name: Raycast
@@ -5286,12 +5286,28 @@ stack:
       tier: observed
       url: /providers/raycast/
     - agent_band: agent-ready
-      agent_readiness: 53.8
+      agent_readiness: 41.1
+      apps:
+      - Acuity Scheduling
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.5
+      mcp: *id001
+      name: Zoho Flow
+      slug: zoho
+      sources:
+      - https://acuityscheduling.com/integrations
+      status: profiled
+      tags: *id002
+      tier: declared
+      url: /providers/zoho/
+    - agent_band: agent-ready
+      agent_readiness: 55.7
       apps:
       - Calendly
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 69.4
       mcp:
         source: https://docs.workato.com/mcp.html
         status: verified
@@ -5308,28 +5324,12 @@ stack:
       tier: declared
       url: /providers/workato/
     - agent_band: agent-ready
-      agent_readiness: 32.4
+      agent_readiness: 32.8
       apps:
       - Acuity Scheduling
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.4
-      mcp: *id001
-      name: Zoho Flow
-      slug: zoho
-      sources:
-      - https://acuityscheduling.com/integrations
-      status: profiled
-      tags: *id002
-      tier: declared
-      url: /providers/zoho/
-    - agent_band: agent-ready
-      agent_readiness: 30.1
-      apps:
-      - Acuity Scheduling
-      band: strong
-      in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -5344,12 +5344,12 @@ stack:
       tier: declared
       url: /providers/google-sheets/
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 33.6
       apps:
       - Calendly
       band: strong
       in_catalog: true
-      kin_score: 62.1
+      kin_score: 62.7
       mcp:
         status: none
       name: Power Automate
@@ -5373,7 +5373,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Acuity Scheduling
       - Cal.com
@@ -5400,8 +5400,8 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Acuity Scheduling
       - Cal.com
@@ -5409,7 +5409,7 @@ stack:
       - LibreBooking
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -5428,12 +5428,12 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-ready
-      agent_readiness: 40.8
+      agent_readiness: 43.3
       apps:
       - Cal.com
       band: strong
       in_catalog: true
-      kin_score: 64.8
+      kin_score: 66.3
       mcp:
         status: none
       name: HitPay
@@ -5443,18 +5443,18 @@ stack:
       status: profiled
       tags:
       - Fintech
-      - PayNow
+      - Pay Now
       - Payments
       - Southeast Asia
       tier: observed
       url: /providers/hitpay/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - Acuity Scheduling
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp:
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -5479,13 +5479,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Cal.com
       - Rallly
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -5503,13 +5503,13 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Booksy Biz
       - Calendly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Google Crashlytics
       slug: google-firebase
@@ -5521,34 +5521,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 52.0
-      apps:
-      - Acuity Scheduling
-      band: exemplar
-      in_catalog: true
-      kin_score: 76.3
-      mcp:
-        source: https://github.com/SmartBear/smartbear-mcp
-        status: verified
-      name: Bugsnag
-      slug: bugsnag
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.acuityscheduling.app.android/latest/
-      status: profiled
-      tags:
-      - Application Performance Monitoring
-      - Error Monitoring
-      - Monitoring
-      - Observability
-      tier: observed
-      url: /providers/bugsnag/
-    - agent_band: agent-ready
-      agent_readiness: 61.2
+      agent_readiness: 67.1
       apps:
       - Cal.com
       band: exemplar
       in_catalog: true
-      kin_score: 76.2
+      kin_score: 77.1
       mcp:
         source: https://www.checklyhq.com/docs/guides/communicate-availability.md
         status: documented
@@ -5565,12 +5543,34 @@ stack:
       tier: observed
       url: /providers/checkly/
     - agent_band: agent-ready
+      agent_readiness: 52.7
+      apps:
+      - Acuity Scheduling
+      band: exemplar
+      in_catalog: true
+      kin_score: 76.8
+      mcp:
+        source: https://github.com/SmartBear/smartbear-mcp
+        status: verified
+      name: Bugsnag
+      slug: bugsnag
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.acuityscheduling.app.android/latest/
+      status: profiled
+      tags:
+      - Application Performance Monitoring
+      - Error Monitoring
+      - Monitoring
+      - Observability
+      tier: observed
+      url: /providers/bugsnag/
+    - agent_band: agent-ready
       agent_readiness: 35.2
       apps:
       - Acuity Scheduling
       band: developing
       in_catalog: true
-      kin_score: 45.8
+      kin_score: 46.3
       mcp:
         source: https://docs.luciq.ai/product-guides-and-integrations/product-guides/ai-features.md
         status: documented
@@ -5595,14 +5595,14 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Cal.com
       - LibreBooking
       - Rallly
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -5620,13 +5620,13 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - LibreBooking
       - Rallly
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft sign-in
@@ -5642,13 +5642,13 @@ stack:
       - Identity and Access Management
       tier: observed
       url: /providers/microsoft-entra/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - LibreBooking
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id005
       name: Facebook Login
       slug: facebook
@@ -5667,13 +5667,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Cal.com
       - Calendly
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -5691,12 +5691,12 @@ stack:
       tier: observed
       url: /providers/intercom/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Cal.com
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -5711,13 +5711,13 @@ stack:
       - Sell
       tier: observed
       url: /providers/zendesk/
-    - agent_band: agent-aware
-      agent_readiness: 24.8
+    - agent_band: agent-ready
+      agent_readiness: 32.1
       apps:
       - Cal.com
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 51.5
+      kin_score: 63.4
       mcp:
         status: none
       name: Help Scout
@@ -5733,12 +5733,12 @@ stack:
       tier: observed
       url: /providers/helpscout/
     - agent_band: agent-aware
-      agent_readiness: 23.4
+      agent_readiness: 20.6
       apps:
       - Cal.com
       band: thin
       in_catalog: true
-      kin_score: 36.2
+      kin_score: 36.6
       mcp:
         status: none
       name: Freshchat
@@ -5762,13 +5762,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Calendly
       - LibreBooking
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -5785,13 +5785,13 @@ stack:
       - Messaging
       tier: observed
       url: /providers/slack/
-    - agent_band: agent-aware
-      agent_readiness: 24.9
+    - agent_band: agent-ready
+      agent_readiness: 42.1
       apps:
       - Cal.com
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.0
+      kin_score: 60.6
       mcp:
         source: https://github.com/basecamp/mcp
         status: verified
@@ -5808,12 +5808,12 @@ stack:
       tier: observed
       url: /providers/basecamp/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 50.7
       apps:
       - Cal.com
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 39.6
+      kin_score: 59.3
       mcp:
         source: https://linear.app/docs/mcp
         status: verified
@@ -5844,7 +5844,7 @@ stack:
       - Rallly
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 27.9
       mcp:
         source: https://github.com/cloudflare/mcp
         status: verified
@@ -5862,12 +5862,12 @@ stack:
       tier: observed
       url: /providers/cloudflare-turnstile/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - LibreBooking
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -5891,12 +5891,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Booksy Biz
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -5918,7 +5918,7 @@ stack:
       - Booksy Biz
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -5936,7 +5936,7 @@ stack:
       - Acuity Scheduling
       band: emerging
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 13.9
       mcp:
         status: unknown
       name: Tune
@@ -5960,33 +5960,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
-      apps:
-      - Cal.com
-      band: exemplar
-      in_catalog: true
-      kin_score: 84.0
-      mcp:
-        status: none
-      name: SendGrid
-      slug: sendgrid
-      sources:
-      - https://raw.githubusercontent.com/calcom/cal.com/main/packages/lib/package.json
-      status: profiled
-      tags:
-      - Email
-      - Email API
-      - Marketing Email
-      - SMTP
-      tier: observed
-      url: /providers/sendgrid/
-    - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - Rallly
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -6002,12 +5981,33 @@ stack:
       tier: observed
       url: /providers/amazon-ses/
     - agent_band: agent-ready
-      agent_readiness: 49.8
+      agent_readiness: 40.3
       apps:
       - Cal.com
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 84.3
+      mcp:
+        status: none
+      name: SendGrid
+      slug: sendgrid
+      sources:
+      - https://raw.githubusercontent.com/calcom/cal.com/main/packages/lib/package.json
+      status: profiled
+      tags:
+      - Email
+      - Email API
+      - Marketing Email
+      - SMTP
+      tier: observed
+      url: /providers/sendgrid/
+    - agent_band: agent-native
+      agent_readiness: 69.7
+      apps:
+      - Cal.com
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.7
       mcp:
         source: https://resend.com/docs/mcp-server
         status: verified
@@ -6032,13 +6032,13 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.7
+      agent_readiness: 48.5
       apps:
       - Cal.com
       - Rallly
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 38.1
       mcp:
         source: https://github.com/upstash/mcp-server
         status: verified
@@ -6064,12 +6064,12 @@ stack:
       via_parent: Stablecoin Payments
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.6
+      agent_readiness: 30.9
       apps:
       - Cal.com
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 40.1
       mcp:
         status: none
       name: BTCPay Server
@@ -6098,7 +6098,7 @@ stack:
       - Cal.com
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -6123,12 +6123,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.0
+      agent_readiness: 57.1
       apps:
       - Cal.com
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 70.9
       mcp: &id007
         source: https://vercel.com/docs/mcp/vercel-mcp
         status: verified
@@ -6153,12 +6153,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Rallly
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -6182,13 +6182,13 @@ stack:
       url: /capabilities/it-operations-management/
       via_parent: IT Operations Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.8
+    - agent_band: agent-ready
+      agent_readiness: 53.7
       apps:
       - Cal.com
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.7
+      kin_score: 69.8
       mcp:
         source: https://github.com/triggerdotdev/trigger.dev
         status: verified
@@ -6213,12 +6213,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Acuity Scheduling
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -6242,12 +6242,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Cal.com
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -6271,13 +6271,13 @@ stack:
       url: /capabilities/saas-platform-operations-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.7
+    - agent_band: agent-ready
+      agent_readiness: 53.3
       apps:
       - Cal.com
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 44.9
+      kin_score: 69.2
       mcp:
         status: none
       name: Unkey
@@ -6301,12 +6301,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.0
+      agent_readiness: 57.1
       apps:
       - Rallly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 70.9
       mcp: *id007
       name: Vercel
       slug: vercel
@@ -6325,12 +6325,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Cal.com
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -6355,14 +6355,14 @@ stack:
       url: /capabilities/vertical-agents/
       via_parent: Vertical Agents
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.1
+    - agent_band: agent-ready
+      agent_readiness: 43.3
       apps:
       - Cal.com
       - Calendly
       band: thin
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 39.3
       mcp:
         status: none
       name: Chatbase
@@ -6378,13 +6378,13 @@ stack:
       - Customer Service
       tier: observed
       url: /providers/chatbase/
-    - agent_band: agent-ready
-      agent_readiness: 60.4
+    - agent_band: agent-native
+      agent_readiness: 71.5
       apps:
       - Cal.com
       band: exemplar
       in_catalog: true
-      kin_score: 83.2
+      kin_score: 90.6
       mcp:
         source: https://github.com/elevenlabs/elevenlabs-mcp
         status: verified
@@ -6401,12 +6401,12 @@ stack:
       tier: observed
       url: /providers/elevenlabs/
     - agent_band: agent-ready
-      agent_readiness: 58.2
+      agent_readiness: 58.8
       apps:
       - Cal.com
       band: strong
       in_catalog: true
-      kin_score: 59.3
+      kin_score: 60.0
       mcp:
         source: https://docs.synthflow.ai/mcp-server
         status: verified
@@ -6423,7 +6423,7 @@ stack:
       tier: observed
       url: /providers/synthflow/
     - agent_band: agent-aware
-      agent_readiness: 28.0
+      agent_readiness: 25.9
       apps:
       - Cal.com
       band: strong
@@ -6443,35 +6443,13 @@ stack:
       - Workflow Automation
       tier: observed
       url: /providers/lindy/
-    - agent_band: agent-ready
-      agent_readiness: 52.5
+    - agent_band: agent-native
+      agent_readiness: 52.3
       apps:
       - Cal.com
       band: strong
       in_catalog: true
-      kin_score: 55.1
-      mcp:
-        source: https://github.com/bolna-ai/mcp
-        status: verified
-      name: Bolna
-      slug: bolna
-      sources:
-      - https://github.com/calcom/cal.com/tree/main/packages/app-store
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Company
-      - Conversational AI
-      - Voice AI
-      tier: observed
-      url: /providers/bolna/
-    - agent_band: agent-ready
-      agent_readiness: 38.1
-      apps:
-      - Cal.com
-      band: thin
-      in_catalog: true
-      kin_score: 35.7
+      kin_score: 57.5
       mcp:
         source: https://docs.retellai.com/
         status: documented
@@ -6487,6 +6465,28 @@ stack:
       - Voice
       tier: observed
       url: /providers/retell-ai/
+    - agent_band: agent-ready
+      agent_readiness: 54.8
+      apps:
+      - Cal.com
+      band: strong
+      in_catalog: true
+      kin_score: 55.2
+      mcp:
+        source: https://github.com/bolna-ai/mcp
+        status: verified
+      name: Bolna
+      slug: bolna
+      sources:
+      - https://github.com/calcom/cal.com/tree/main/packages/app-store
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Company
+      - Conversational AI
+      - Voice AI
+      tier: observed
+      url: /providers/bolna/
   - capability:
       attribution: API Evangelist extension
       id: AE-110.30.40
@@ -6496,12 +6496,12 @@ stack:
       via_parent: Speech & Voice
     providers:
     - agent_band: agent-ready
-      agent_readiness: 54.0
+      agent_readiness: 67.5
       apps:
       - Cal.com
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 33.0
+      kin_score: 58.4
       mcp:
         source: https://docs.granola.ai/help-center/sharing/integrations/mcp
         status: documented
@@ -6529,7 +6529,7 @@ summary:
     unchecked: 0
     verified: 55
   mcp_verified: 55
-  mean_kin_score: 57.9
+  mean_kin_score: 61.4
   observed: 84
   queued: 0
   reference_apps: 7

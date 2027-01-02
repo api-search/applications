@@ -42,7 +42,7 @@ integrations:
     agent_readiness: 1.7
     band: minimal
     in_catalog: true
-    kin_score: 10.6
+    kin_score: 11.0
     mcp: &id001
       status: none
     slug: moodle
@@ -70,7 +70,7 @@ providers:
   agent_readiness: 1.7
   band: minimal
   in_catalog: true
-  kin_score: 10.6
+  kin_score: 11.0
   mcp: *id001
   name: Moodle
   slug: moodle

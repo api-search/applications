@@ -1802,13 +1802,13 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.3
+      agent_readiness: 45.2
       apps:
       - Loyverse POS
       - Square Point of Sale
       band: exemplar
       in_catalog: true
-      kin_score: 84.3
+      kin_score: 83.1
       mcp:
         source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
         status: verified
@@ -1826,13 +1826,13 @@ stack:
       tier: declared
       url: /providers/bigcommerce/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 37.7
       apps:
       - Loyverse POS
       - Square Point of Sale
       band: strong
       in_catalog: true
-      kin_score: 54.6
+      kin_score: 55.9
       mcp:
         source: https://developer.woocommerce.com/docs/features/mcp/
         status: verified
@@ -1850,13 +1850,13 @@ stack:
       tier: declared
       url: /providers/woocommerce/
     - agent_band: agent-ready
-      agent_readiness: 47.2
+      agent_readiness: 46.0
       apps:
       - Loyverse POS
       - Square Point of Sale
       band: thin
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 35.8
       mcp:
         source: https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp
         status: verified
@@ -1874,13 +1874,13 @@ stack:
       tier: declared
       url: /providers/wix/
     - agent_band: agent-ready
-      agent_readiness: 28.9
+      agent_readiness: 31.9
       apps:
       - Loyverse POS
       - Square Point of Sale
       band: thin
       in_catalog: true
-      kin_score: 30.3
+      kin_score: 32.1
       mcp:
         status: none
       name: Magento
@@ -1897,12 +1897,12 @@ stack:
       tier: declared
       url: /providers/magento/
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - Loyverse POS
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -1919,12 +1919,12 @@ stack:
       tier: declared
       url: /providers/shopify/
     - agent_band: agent-native
-      agent_readiness: 48.5
+      agent_readiness: 48.0
       apps:
       - Loyverse POS
       band: exemplar
       in_catalog: true
-      kin_score: 68.7
+      kin_score: 68.4
       mcp:
         status: none
       name: Squarespace
@@ -1940,12 +1940,12 @@ stack:
       tier: declared
       url: /providers/squarespace/
     - agent_band: agent-aware
-      agent_readiness: 19.7
+      agent_readiness: 27.5
       apps:
       - Square Point of Sale
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 42.2
+      kin_score: 56.5
       mcp:
         status: none
       name: Ecwid
@@ -1960,13 +1960,13 @@ stack:
       - Storefront
       tier: declared
       url: /providers/ecwid/
-    - agent_band: agent-ready
-      agent_readiness: 36.4
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Square Point of Sale
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 30.7
       mcp:
         source: https://developer.godaddy.com/mcp
         status: verified
@@ -1983,12 +1983,12 @@ stack:
       tier: declared
       url: /providers/godaddy/
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 19.4
       apps:
       - Loyverse POS
       band: emerging
       in_catalog: true
-      kin_score: 18.8
+      kin_score: 19.1
       mcp:
         status: unknown
       name: SKUPLUGS
@@ -1998,7 +1998,7 @@ stack:
       status: profiled
       tags:
       - E-Commerce
-      - InventorySync
+      - Inventory Sync
       - No-Code
       - POS Integration
       tier: declared
@@ -2012,7 +2012,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Odoo Point of Sale
       band: exemplar
@@ -2034,12 +2034,12 @@ stack:
       tier: observed
       url: /providers/stripe/
     - agent_band: agent-native
-      agent_readiness: 42.8
+      agent_readiness: 45.4
       apps:
       - Odoo Point of Sale
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 73.2
       mcp:
         source: https://github.com/Adyen/adyen-mcp
         status: verified
@@ -2056,12 +2056,12 @@ stack:
       tier: observed
       url: /providers/adyen/
     - agent_band: agent-native
-      agent_readiness: 71.7
+      agent_readiness: 71.8
       apps:
       - Odoo Point of Sale
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 68.7
       mcp:
         source: https://docs.mollie.com/docs/mcp-server
         status: verified
@@ -2077,13 +2077,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/mollie/
-    - agent_band: agent-aware
-      agent_readiness: 27.7
+    - agent_band: agent-ready
+      agent_readiness: 45.2
       apps:
       - Odoo Point of Sale
       band: developing
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 52.1
       mcp:
         source: https://github.com/razorpay/razorpay-mcp-server
         status: verified
@@ -2100,55 +2100,12 @@ stack:
       tier: observed
       url: /providers/razorpay/
     - agent_band: agent-ready
-      agent_readiness: 28.6
+      agent_readiness: 50.8
       apps:
       - Odoo Point of Sale
       band: developing
       in_catalog: true
-      kin_score: 48.0
-      mcp:
-        status: none
-      name: M-Pesa (Safaricom)
-      slug: mpesa
-      sources:
-      - https://github.com/odoo/odoo/tree/master/addons
-      status: profiled
-      tags:
-      - Fintech
-      - Kenya
-      - Mobile Money
-      - Payments
-      tier: observed
-      url: /providers/mpesa/
-    - agent_band: agent-ready
-      agent_readiness: 53.2
-      apps:
-      - Odoo Point of Sale
-      band: developing
-      in_catalog: true
-      kin_score: 44.0
-      mcp:
-        source: https://github.com/sumup/sumup-mcp
-        status: verified
-      name: SumUp
-      slug: sumup
-      sources:
-      - https://github.com/odoo/odoo/tree/master/addons
-      status: profiled
-      tags:
-      - Card Reader
-      - Checkout
-      - Payments
-      - Point-of-Sale
-      tier: observed
-      url: /providers/sumup/
-    - agent_band: agent-aware
-      agent_readiness: 24.9
-      apps:
-      - Odoo Point of Sale
-      band: developing
-      in_catalog: true
-      kin_score: 40.4
+      kin_score: 51.5
       mcp:
         source: https://www.mercadopago.com.br/developers/en/docs/mcp-server/overview
         status: verified
@@ -2164,13 +2121,56 @@ stack:
       - Subscription
       tier: observed
       url: /providers/mercado-pago/
+    - agent_band: agent-ready
+      agent_readiness: 61.7
+      apps:
+      - Odoo Point of Sale
+      band: developing
+      in_catalog: true
+      kin_score: 48.3
+      mcp:
+        source: https://github.com/sumup/sumup-mcp
+        status: verified
+      name: SumUp
+      slug: sumup
+      sources:
+      - https://github.com/odoo/odoo/tree/master/addons
+      status: profiled
+      tags:
+      - Card Reader
+      - Checkout
+      - Payments
+      - Point-of-Sale
+      tier: observed
+      url: /providers/sumup/
+    - agent_band: agent-ready
+      agent_readiness: 30.5
+      apps:
+      - Odoo Point of Sale
+      band: developing
+      in_catalog: true
+      kin_score: 48.2
+      mcp:
+        status: none
+      name: M-Pesa (Safaricom)
+      slug: mpesa
+      sources:
+      - https://github.com/odoo/odoo/tree/master/addons
+      status: profiled
+      tags:
+      - Fintech
+      - Kenya
+      - Mobile Money
+      - Payments
+      tier: observed
+      url: /providers/mpesa/
     - agent_band: agent-aware
       agent_readiness: 5.6
       apps:
       - Odoo Point of Sale
       band: emerging
       in_catalog: true
-      kin_score: 22.6
+      kin_score: 22.0
       mcp:
         status: none
       name: DPO Pay
@@ -2186,12 +2186,32 @@ stack:
       tier: observed
       url: /providers/dpo-pay/
     - agent_band: human-only
+      agent_readiness: 3.4
+      apps:
+      - Odoo Point of Sale
+      band: minimal
+      in_catalog: true
+      kin_score: 10.1
+      mcp:
+        status: none
+      name: QFPay
+      slug: qfpay
+      sources:
+      - https://github.com/odoo/odoo/tree/master/addons
+      status: profiled
+      tags:
+      - Company
+      - Fintech
+      - Payments
+      tier: observed
+      url: /providers/qfpay/
+    - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Odoo Point of Sale
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 11.8
+      kin_score: 8.4
       mcp:
         status: none
       name: Viva.com (Viva Wallet)
@@ -2206,26 +2226,6 @@ stack:
       - Payments
       tier: observed
       url: /providers/viva-com/
-    - agent_band: human-only
-      agent_readiness: 3.4
-      apps:
-      - Odoo Point of Sale
-      band: minimal
-      in_catalog: true
-      kin_score: 9.9
-      mcp:
-        status: none
-      name: QFPay
-      slug: qfpay
-      sources:
-      - https://github.com/odoo/odoo/tree/master/addons
-      status: profiled
-      tags:
-      - Company
-      - Fintech
-      - Payments
-      tier: observed
-      url: /providers/qfpay/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -2244,12 +2244,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 31.5
+      agent_readiness: 36.5
       apps:
       - Lightspeed Restaurant
       band: strong
       in_catalog: true
-      kin_score: 64.2
+      kin_score: 66.1
       mcp:
         status: none
       name: Westpac Presto Smart
@@ -2273,12 +2273,12 @@ stack:
       via_parent: Quick & Local Commerce
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 36.8
       apps:
       - Lightspeed Restaurant
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.7
       mcp:
         status: none
       name: DoorDash
@@ -2294,12 +2294,12 @@ stack:
       tier: declared
       url: /providers/doordash/
     - agent_band: agent-ready
-      agent_readiness: 31.1
+      agent_readiness: 41.6
       apps:
       - Lightspeed Restaurant
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 57.0
       mcp:
         status: none
       name: Uber Eats
@@ -2314,34 +2314,13 @@ stack:
       - Uber Eats
       tier: declared
       url: /providers/uber-eats/
-    - agent_band: agent-aware
-      agent_readiness: 24.3
-      apps:
-      - Lightspeed Restaurant
-      band: thin
-      in_catalog: true
-      kin_score: 33.0
-      mcp:
-        status: none
-      name: Deliveroo
-      slug: deliveroo
-      sources:
-      - https://www.lightspeedhq.com/au/blog/must-have-pos-integrations-for-hospitality/
-      status: profiled
-      tags:
-      - Food Delivery
-      - Grocery
-      - Logistics
-      - Marketplace
-      tier: declared
-      url: /providers/deliveroo/
     - agent_band: agent-ready
-      agent_readiness: 37.1
+      agent_readiness: 40.5
       apps:
       - Loyverse POS
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 32.6
+      kin_score: 49.5
       mcp:
         source: https://help.otter.ai/api/v2/help_center/en-us/articles/35287607569687.json
         status: verified
@@ -2357,13 +2336,13 @@ stack:
       - Restaurant
       tier: declared
       url: /providers/otter/
-    - agent_band: agent-aware
-      agent_readiness: 20.9
+    - agent_band: agent-ready
+      agent_readiness: 35.7
       apps:
       - Loyverse POS
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 49.1
       mcp:
         status: none
       name: Grab (GrabFood)
@@ -2378,6 +2357,27 @@ stack:
       - Ride Hailing
       tier: declared
       url: /providers/grab/
+    - agent_band: agent-aware
+      agent_readiness: 24.3
+      apps:
+      - Lightspeed Restaurant
+      band: thin
+      in_catalog: true
+      kin_score: 33.3
+      mcp:
+        status: none
+      name: Deliveroo
+      slug: deliveroo
+      sources:
+      - https://www.lightspeedhq.com/au/blog/must-have-pos-integrations-for-hospitality/
+      status: profiled
+      tags:
+      - Food Delivery
+      - Grocery
+      - Logistics
+      - Marketplace
+      tier: declared
+      url: /providers/deliveroo/
   - capability:
       attribution: Turbo EA
       id: BC-530
@@ -2387,12 +2387,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 22.0
       apps:
       - Square Point of Sale
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.2
+      kin_score: 36.3
       mcp:
         status: none
       name: MarketMan
@@ -2413,7 +2413,7 @@ stack:
       - Square Point of Sale
       band: emerging
       in_catalog: true
-      kin_score: 23.5
+      kin_score: 23.7
       mcp:
         status: none
       name: SKU IQ
@@ -2434,7 +2434,7 @@ stack:
       - Square Point of Sale
       band: emerging
       in_catalog: true
-      kin_score: 15.2
+      kin_score: 15.3
       mcp:
         status: none
       name: Shopventory
@@ -2455,7 +2455,7 @@ stack:
       - Square Point of Sale
       band: emerging
       in_catalog: true
-      kin_score: 14.6
+      kin_score: 14.7
       mcp:
         status: none
       name: BevSpot
@@ -2484,7 +2484,7 @@ stack:
       - Odoo Point of Sale
       band: emerging
       in_catalog: true
-      kin_score: 12.7
+      kin_score: 13.3
       mcp:
         status: unknown
       name: Glory (cash recyclers)
@@ -2493,7 +2493,7 @@ stack:
       - https://github.com/odoo/odoo/tree/master/addons
       status: profiled
       tags:
-      - CashAutomation
+      - Cash Automation
       - Company
       - Financial Services
       - Retail Tech
@@ -2505,7 +2505,7 @@ stack:
       - Odoo Point of Sale
       band: minimal
       in_catalog: true
-      kin_score: 8.7
+      kin_score: 5.7
       mcp:
         status: unknown
       name: CashDro
@@ -2526,7 +2526,7 @@ stack:
       - Odoo Point of Sale
       band: minimal
       in_catalog: true
-      kin_score: 3.4
+      kin_score: 3.7
       mcp:
         status: unknown
       name: Cashmatic
@@ -2550,12 +2550,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 0.7
+      agent_readiness: 2.6
       apps:
       - Square Point of Sale
       band: emerging
       in_catalog: true
-      kin_score: 23.7
+      kin_score: 25.2
       mcp:
         status: unknown
       name: SimpleTix
@@ -2597,7 +2597,7 @@ stack:
       - Square Point of Sale
       band: minimal
       in_catalog: true
-      kin_score: 2.9
+      kin_score: 3.1
       mcp:
         status: unknown
       name: Bushfire
@@ -2620,35 +2620,13 @@ stack:
       url: /capabilities/marketplaces/
       via_parent: null
     providers:
-    - agent_band: agent-native
-      agent_readiness: 53.6
+    - agent_band: agent-ready
+      agent_readiness: 39.7
       apps:
       - Loyverse POS
       band: strong
       in_catalog: true
-      kin_score: 58.4
-      mcp:
-        source: https://github.com/amzn/selling-partner-agentic-toolkit
-        status: verified
-      name: Amazon
-      slug: amazon
-      sources:
-      - https://loyverse.com/marketplace
-      status: profiled
-      tags:
-      - Advertising
-      - Alexa
-      - Amazon
-      - E-Commerce
-      tier: declared
-      url: /providers/amazon/
-    - agent_band: agent-ready
-      agent_readiness: 31.3
-      apps:
-      - Loyverse POS
-      band: developing
-      in_catalog: true
-      kin_score: 48.7
+      kin_score: 61.3
       mcp:
         source: https://github.com/eBay/npm-public-api-mcp
         status: verified
@@ -2664,13 +2642,35 @@ stack:
       - Product
       tier: declared
       url: /providers/ebay/
+    - agent_band: agent-native
+      agent_readiness: 53.6
+      apps:
+      - Loyverse POS
+      band: strong
+      in_catalog: true
+      kin_score: 60.2
+      mcp:
+        source: https://github.com/amzn/selling-partner-agentic-toolkit
+        status: verified
+      name: Amazon
+      slug: amazon
+      sources:
+      - https://loyverse.com/marketplace
+      status: profiled
+      tags:
+      - Advertising
+      - Alexa
+      - Amazon
+      - E-Commerce
+      tier: declared
+      url: /providers/amazon/
     - agent_band: human-only
       agent_readiness: 0.6
       apps:
       - Loyverse POS
       band: emerging
       in_catalog: true
-      kin_score: 13.3
+      kin_score: 16.4
       mcp:
         status: none
       name: Lazada
@@ -2694,12 +2694,12 @@ stack:
       via_parent: Consumer Payment Options
     providers:
     - agent_band: agent-native
-      agent_readiness: 49.8
+      agent_readiness: 54.7
       apps:
       - Odoo Point of Sale
       band: strong
       in_catalog: true
-      kin_score: 62.1
+      kin_score: 63.0
       mcp:
         status: none
       name: Bancontact Payconiq
@@ -2714,13 +2714,13 @@ stack:
       - E-Commerce
       tier: observed
       url: /providers/bancontact/
-    - agent_band: agent-aware
-      agent_readiness: 23.6
+    - agent_band: agent-ready
+      agent_readiness: 36.0
       apps:
       - Lightspeed Restaurant
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 45.1
+      kin_score: 55.3
       mcp:
         status: none
       name: WeChat Pay
@@ -2735,13 +2735,13 @@ stack:
       - Social
       tier: declared
       url: /providers/wechat/
-    - agent_band: agent-aware
-      agent_readiness: 17.6
+    - agent_band: agent-ready
+      agent_readiness: 29.9
       apps:
       - Lightspeed Restaurant
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 24.7
       mcp:
         source: https://github.com/alipay/global-alipayplus-mcp
         status: verified
@@ -2771,7 +2771,7 @@ stack:
       - Lightspeed Restaurant
       band: emerging
       in_catalog: true
-      kin_score: 22.3
+      kin_score: 21.1
       mcp:
         status: unknown
       name: me&u
@@ -2792,7 +2792,7 @@ stack:
       - Lightspeed Restaurant
       band: minimal
       in_catalog: true
-      kin_score: 6.8
+      kin_score: 7.1
       mcp:
         status: none
       name: Mr Yum
@@ -2803,7 +2803,7 @@ stack:
       tags:
       - Hospitality
       - Ordering
-      - RestaurantTech
+      - Restaurant Tech
       - Software-as-a-Service
       tier: declared
       url: /providers/mr-yum/
@@ -2816,12 +2816,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.1
+      agent_readiness: 24.9
       apps:
       - Square Point of Sale
       band: developing
       in_catalog: true
-      kin_score: 44.2
+      kin_score: 47.9
       mcp:
         source: https://github.com/easyship/easyship-mcp-plugin
         status: verified
@@ -2838,12 +2838,12 @@ stack:
       tier: declared
       url: /providers/easyship/
     - agent_band: agent-ready
-      agent_readiness: 40.0
+      agent_readiness: 51.6
       apps:
       - Square Point of Sale
       band: thin
       in_catalog: true
-      kin_score: 35.7
+      kin_score: 36.3
       mcp:
         source: https://developer.shipbob.com/mcp-server/overview
         status: verified
@@ -2873,7 +2873,7 @@ stack:
       - Odoo Point of Sale
       band: minimal
       in_catalog: true
-      kin_score: 1.3
+      kin_score: 1.8
       mcp:
         status: unknown
       name: iMin
@@ -2891,7 +2891,7 @@ stack:
       - Lightspeed Restaurant
       band: emerging
       in_catalog: true
-      kin_score: 11.3
+      kin_score: 11.5
       mcp:
         status: unknown
       name: Epson (receipt/kitchen printers)
@@ -2915,12 +2915,12 @@ stack:
       via_parent: Logistics Operations Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 36.3
       apps:
       - Loyverse POS
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 71.7
       mcp:
         status: none
       name: FedEx
@@ -2936,12 +2936,12 @@ stack:
       tier: declared
       url: /providers/fedex/
     - agent_band: agent-ready
-      agent_readiness: 29.2
+      agent_readiness: 31.9
       apps:
       - Loyverse POS
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 27.9
+      kin_score: 40.6
       mcp:
         source: https://github.com/UPS-API/ups-mcp
         status: verified
@@ -2951,8 +2951,8 @@ stack:
       - https://loyverse.com/marketplace
       status: profiled
       tags:
-      - Fortune 500
       - Logistics
+      - Package Delivery
       - Shipping
       - Supply Chain
       tier: declared
@@ -2966,12 +2966,12 @@ stack:
       via_parent: Consumer Payment Options
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.5
+      agent_readiness: 41.3
       apps:
       - Loyverse POS
       band: strong
       in_catalog: true
-      kin_score: 61.3
+      kin_score: 64.7
       mcp:
         source: https://developers.google.com/pay-wallet/ai-tools/mcp-server/mcp-server
         status: verified
@@ -3001,7 +3001,7 @@ stack:
       - Square Point of Sale
       band: developing
       in_catalog: true
-      kin_score: 41.7
+      kin_score: 41.9
       mcp:
         status: unknown
       name: Fresh KDS
@@ -3024,13 +3024,13 @@ stack:
       url: /capabilities/loyalty-retention-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 9.1
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - Lightspeed Restaurant
       band: developing
       in_catalog: true
-      kin_score: 47.5
+      kin_score: 50.9
       mcp:
         status: unknown
       name: Marsello
@@ -3059,7 +3059,7 @@ stack:
       - Square Point of Sale
       band: thin
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 34.9
       mcp:
         status: none
       name: TablesReady
@@ -3085,14 +3085,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Lightspeed Restaurant
       - Loyverse POS
       - Square Point of Sale
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -3111,14 +3111,14 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Lightspeed Restaurant
       - Loyverse POS
       - Square Point of Sale
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -3137,13 +3137,13 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-aware
-      agent_readiness: 15.1
+      agent_readiness: 28.4
       apps:
       - Lightspeed Restaurant
       - Square Point of Sale
       band: emerging
       in_catalog: true
-      kin_score: 22.5
+      kin_score: 22.6
       mcp:
         status: none
       name: MYOB
@@ -3159,13 +3159,13 @@ stack:
       - Invoices
       tier: declared
       url: /providers/myob/
-    - agent_band: agent-aware
-      agent_readiness: 18.6
+    - agent_band: agent-ready
+      agent_readiness: 43.3
       apps:
       - Loyverse POS
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.5
+      kin_score: 61.2
       mcp:
         source: https://www.zoho.com/mcp/
         status: documented
@@ -3182,12 +3182,12 @@ stack:
       tier: declared
       url: /providers/zoho-books/
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 33.4
       apps:
       - Lightspeed Restaurant
       band: developing
       in_catalog: true
-      kin_score: 41.7
+      kin_score: 50.3
       mcp:
         status: none
       name: Sage
@@ -3208,7 +3208,7 @@ stack:
       - Loyverse POS
       band: emerging
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 25.4
       mcp:
         status: unknown
       name: Amaka
@@ -3249,12 +3249,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Loyverse POS
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -3271,12 +3271,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 53.8
+      agent_readiness: 55.7
       apps:
       - Loyverse POS
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 69.4
       mcp:
         source: https://docs.workato.com/mcp.html
         status: verified
@@ -3293,34 +3293,12 @@ stack:
       tier: declared
       url: /providers/workato/
     - agent_band: agent-ready
-      agent_readiness: 43.0
-      apps:
-      - Loyverse POS
-      band: developing
-      in_catalog: true
-      kin_score: 43.4
-      mcp:
-        source: https://github.com/integromat/make-mcp-server
-        status: verified
-      name: Make
-      slug: make
-      sources:
-      - https://loyverse.com/marketplace
-      status: profiled
-      tags:
-      - Automation
-      - Integration
-      - No-Code
-      - iPaaS
-      tier: declared
-      url: /providers/make/
-    - agent_band: agent-ready
-      agent_readiness: 42.4
+      agent_readiness: 44.0
       apps:
       - Square Point of Sale
-      band: emerging
+      band: developing
       in_catalog: true
-      kin_score: 24.1
+      kin_score: 51.7
       mcp:
         source: https://github.com/IFTTT/ifttt-plugins
         status: verified
@@ -3336,6 +3314,28 @@ stack:
       - iPaaS
       tier: declared
       url: /providers/ifttt/
+    - agent_band: agent-ready
+      agent_readiness: 44.5
+      apps:
+      - Loyverse POS
+      band: developing
+      in_catalog: true
+      kin_score: 45.1
+      mcp:
+        source: https://github.com/integromat/make-mcp-server
+        status: verified
+      name: Make
+      slug: make
+      sources:
+      - https://loyverse.com/marketplace
+      status: profiled
+      tags:
+      - Automation
+      - Integration
+      - No-Code
+      - iPaaS
+      tier: declared
+      url: /providers/make/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -3362,13 +3362,13 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Loyverse POS
       - Open Source Point of Sale
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -3385,12 +3385,12 @@ stack:
       tier: observed
       url: /providers/mailchimp/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 33.3
       apps:
       - Loyverse POS
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 64.4
       mcp:
         status: none
       name: Constant Contact
@@ -3414,12 +3414,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Loyverse POS
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -3436,12 +3436,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Square Point of Sale
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -3458,12 +3458,12 @@ stack:
       tier: observed
       url: /providers/bugsnag/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Loyverse POS
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -3488,28 +3488,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 46.9
       apps:
       - Loyverse POS
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
-      mcp: *id001
-      name: Google Firebase Analytics
-      slug: google-firebase
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.loyverse.sale/latest/
-      status: profiled
-      tags: *id002
-      tier: observed
-      url: /providers/google-firebase/
-    - agent_band: agent-ready
-      agent_readiness: 47.7
-      apps:
-      - Loyverse POS
-      band: strong
-      in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -3526,12 +3510,28 @@ stack:
       tier: observed
       url: /providers/mixpanel/
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 45.0
+      apps:
+      - Loyverse POS
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.9
+      mcp: *id001
+      name: Google Firebase Analytics
+      slug: google-firebase
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.loyverse.sale/latest/
+      status: profiled
+      tags: *id002
+      tier: observed
+      url: /providers/google-firebase/
+    - agent_band: agent-ready
+      agent_readiness: 31.9
       apps:
       - Loyverse POS
       band: thin
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 39.0
       mcp:
         source: https://developer.fullstory.com/mcp/introduction/
         status: documented
@@ -3555,13 +3555,13 @@ stack:
       url: /capabilities/analytics-bi-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.2
+    - agent_band: agent-ready
+      agent_readiness: 42.8
       apps:
       - Loyverse POS
       band: developing
       in_catalog: true
-      kin_score: 50.2
+      kin_score: 50.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=dataddo
         status: verified
@@ -3583,7 +3583,7 @@ stack:
       - Square Point of Sale
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.0
       mcp:
         status: none
       name: Domo
@@ -3606,13 +3606,13 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Loyverse POS
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook Analytics
@@ -3627,13 +3627,13 @@ stack:
       - Fortune 500
       tier: observed
       url: /providers/facebook/
-    - agent_band: agent-aware
-      agent_readiness: 21.8
+    - agent_band: agent-ready
+      agent_readiness: 50.0
       apps:
       - Square Point of Sale
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 70.2
       mcp:
         status: none
       name: Poptin
@@ -3656,14 +3656,14 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - NexoPOS
       - Square Point of Sale
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -3688,12 +3688,12 @@ stack:
       via_parent: Store Workforce Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 35.2
       apps:
       - Lightspeed Restaurant
       band: exemplar
       in_catalog: true
-      kin_score: 67.1
+      kin_score: 69.9
       mcp:
         status: none
       name: Deputy
@@ -3714,7 +3714,7 @@ stack:
       - Lightspeed Restaurant
       band: emerging
       in_catalog: true
-      kin_score: 16.9
+      kin_score: 14.7
       mcp:
         status: none
       name: Tanda
@@ -3738,12 +3738,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Open Source Point of Sale
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -3767,7 +3767,7 @@ stack:
       via_parent: Digital Marketing Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.8
+      agent_readiness: 44.9
       apps:
       - Square Point of Sale
       band: developing
@@ -3796,12 +3796,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Square Point of Sale
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -3831,7 +3831,7 @@ stack:
       - Open Source Point of Sale
       band: thin
       in_catalog: true
-      kin_score: 31.3
+      kin_score: 31.2
       mcp:
         status: none
       name: Text Marketer
@@ -3855,12 +3855,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - NexoPOS
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -3885,12 +3885,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Loyverse POS
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -3917,7 +3917,7 @@ summary:
     unchecked: 3
     verified: 32
   mcp_verified: 32
-  mean_kin_score: 42.6
+  mean_kin_score: 45.8
   observed: 27
   queued: 3
   reference_apps: 6

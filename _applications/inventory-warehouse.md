@@ -1440,14 +1440,14 @@ stack:
       url: /capabilities/electronic-component-sourcing-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.5
+    - agent_band: agent-ready
+      agent_readiness: 31.7
       apps:
       - InvenTree
       - Part-DB
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.9
+      kin_score: 54.9
       mcp:
         status: none
       name: Digi-Key
@@ -1464,13 +1464,13 @@ stack:
       tier: observed
       url: /providers/digi-key/
     - agent_band: agent-aware
-      agent_readiness: 21.7
+      agent_readiness: 16.9
       apps:
       - InvenTree
       - Part-DB
       band: emerging
       in_catalog: true
-      kin_score: 17.0
+      kin_score: 17.1
       mcp:
         status: unknown
       name: TME (Transfer Multisort Elektronik)
@@ -1490,7 +1490,7 @@ stack:
       - Part-DB
       band: minimal
       in_catalog: true
-      kin_score: 3.8
+      kin_score: 4.1
       mcp:
         status: unknown
       name: LCSC Electronics
@@ -1513,7 +1513,7 @@ stack:
       - Part-DB
       band: minimal
       in_catalog: true
-      kin_score: 1.8
+      kin_score: 2.1
       mcp:
         status: none
       name: Mouser Electronics
@@ -1532,7 +1532,7 @@ stack:
       - Part-DB
       band: emerging
       in_catalog: true
-      kin_score: 19.3
+      kin_score: 23.2
       mcp:
         status: none
       name: Bambu Lab
@@ -1553,7 +1553,7 @@ stack:
       - Part-DB
       band: emerging
       in_catalog: true
-      kin_score: 14.6
+      kin_score: 15.0
       mcp:
         status: none
       name: SparkFun Electronics
@@ -1574,7 +1574,7 @@ stack:
       - Part-DB
       band: emerging
       in_catalog: true
-      kin_score: 13.8
+      kin_score: 12.8
       mcp:
         status: unknown
       name: Pollin Electronic
@@ -1595,7 +1595,7 @@ stack:
       - Part-DB
       band: minimal
       in_catalog: true
-      kin_score: 7.9
+      kin_score: 8.2
       mcp:
         status: none
       name: Pololu
@@ -1616,7 +1616,7 @@ stack:
       - Part-DB
       band: minimal
       in_catalog: true
-      kin_score: 7.2
+      kin_score: 6.6
       mcp:
         status: none
       name: Octopart
@@ -1635,7 +1635,7 @@ stack:
       - Part-DB
       band: minimal
       in_catalog: true
-      kin_score: 4.5
+      kin_score: 4.8
       mcp:
         status: unknown
       name: Conrad Electronic
@@ -1651,12 +1651,12 @@ stack:
       tier: observed
       url: /providers/conrad/
     - agent_band: agent-aware
-      agent_readiness: 14.1
+      agent_readiness: 18.3
       apps:
       - Part-DB
       band: minimal
       in_catalog: true
-      kin_score: 3.7
+      kin_score: 4.0
       mcp:
         status: none
       name: TrustedParts
@@ -1677,7 +1677,7 @@ stack:
       - Part-DB
       band: minimal
       in_catalog: true
-      kin_score: 3.5
+      kin_score: 3.9
       mcp:
         status: none
       name: element14 / Farnell
@@ -1698,7 +1698,7 @@ stack:
       - Part-DB
       band: minimal
       in_catalog: true
-      kin_score: 2.2
+      kin_score: 2.7
       mcp:
         status: unknown
       name: Reichelt Elektronik
@@ -1719,7 +1719,7 @@ stack:
       - Part-DB
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         status: unknown
       name: Buerklin
@@ -1737,7 +1737,7 @@ stack:
       - Part-DB
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.6
       mcp:
         status: unknown
       name: OEMsecrets
@@ -1792,37 +1792,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.3
+      agent_readiness: 50.4
       apps:
       - Cin7
       - inFlow Inventory
       band: exemplar
       in_catalog: true
-      kin_score: 84.3
-      mcp:
-        source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
-        status: verified
-      name: BigCommerce
-      slug: bigcommerce
-      sources:
-      - https://www.cin7.com/integrations/
-      - https://www.inflowinventory.com/integrations
-      status: profiled
-      tags:
-      - Catalog
-      - E-Commerce
-      - Order
-      - Retail
-      tier: declared
-      url: /providers/bigcommerce/
-    - agent_band: agent-ready
-      agent_readiness: 51.8
-      apps:
-      - Cin7
-      - inFlow Inventory
-      band: exemplar
-      in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -1840,13 +1816,37 @@ stack:
       tier: declared
       url: /providers/shopify/
     - agent_band: agent-ready
-      agent_readiness: 56.2
+      agent_readiness: 45.2
       apps:
       - Cin7
       - inFlow Inventory
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.7
+      kin_score: 83.1
+      mcp:
+        source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
+        status: verified
+      name: BigCommerce
+      slug: bigcommerce
+      sources:
+      - https://www.cin7.com/integrations/
+      - https://www.inflowinventory.com/integrations
+      status: profiled
+      tags:
+      - Catalog
+      - E-Commerce
+      - Order
+      - Retail
+      tier: declared
+      url: /providers/bigcommerce/
+    - agent_band: agent-ready
+      agent_readiness: 59.0
+      apps:
+      - Cin7
+      - inFlow Inventory
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.4
       mcp:
         status: none
       name: Walmart
@@ -1862,6 +1862,30 @@ stack:
       - Walmart
       tier: declared
       url: /providers/walmart/
+    - agent_band: agent-ready
+      agent_readiness: 39.7
+      apps:
+      - Cin7
+      - inFlow Inventory
+      band: strong
+      in_catalog: true
+      kin_score: 61.3
+      mcp:
+        source: https://github.com/eBay/npm-public-api-mcp
+        status: verified
+      name: eBay
+      slug: ebay
+      sources:
+      - https://www.cin7.com/integrations/
+      - https://www.inflowinventory.com/integrations
+      status: profiled
+      tags:
+      - Auctions
+      - Commerce
+      - Marketplace
+      - Product
+      tier: declared
+      url: /providers/ebay/
     - agent_band: agent-native
       agent_readiness: 53.6
       apps:
@@ -1869,7 +1893,7 @@ stack:
       - inFlow Inventory
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -1887,13 +1911,13 @@ stack:
       tier: declared
       url: /providers/amazon/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 37.7
       apps:
       - Cin7
       - inFlow Inventory
       band: strong
       in_catalog: true
-      kin_score: 54.6
+      kin_score: 55.9
       mcp:
         source: https://developer.woocommerce.com/docs/features/mcp/
         status: verified
@@ -1911,36 +1935,12 @@ stack:
       tier: declared
       url: /providers/woocommerce/
     - agent_band: agent-ready
-      agent_readiness: 31.3
-      apps:
-      - Cin7
-      - inFlow Inventory
-      band: developing
-      in_catalog: true
-      kin_score: 48.7
-      mcp:
-        source: https://github.com/eBay/npm-public-api-mcp
-        status: verified
-      name: eBay
-      slug: ebay
-      sources:
-      - https://www.cin7.com/integrations/
-      - https://www.inflowinventory.com/integrations
-      status: profiled
-      tags:
-      - Auctions
-      - Commerce
-      - Marketplace
-      - Product
-      tier: declared
-      url: /providers/ebay/
-    - agent_band: agent-ready
-      agent_readiness: 42.1
+      agent_readiness: 44.8
       apps:
       - inFlow Inventory
       band: exemplar
       in_catalog: true
-      kin_score: 84.5
+      kin_score: 84.7
       mcp:
         status: none
       name: Lightspeed Commerce
@@ -1956,12 +1956,12 @@ stack:
       tier: declared
       url: /providers/lightspeed/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - inFlow Inventory
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp:
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -1978,12 +1978,12 @@ stack:
       tier: declared
       url: /providers/square/
     - agent_band: agent-native
-      agent_readiness: 48.5
+      agent_readiness: 48.0
       apps:
       - inFlow Inventory
       band: exemplar
       in_catalog: true
-      kin_score: 68.7
+      kin_score: 68.4
       mcp:
         status: none
       name: Squarespace
@@ -1999,33 +1999,12 @@ stack:
       tier: declared
       url: /providers/squarespace/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 37.7
       apps:
       - inFlow Inventory
       band: strong
       in_catalog: true
-      kin_score: 54.8
-      mcp:
-        status: none
-      name: Google Shopping
-      slug: google-shopping
-      sources:
-      - https://www.inflowinventory.com/integrations
-      status: profiled
-      tags:
-      - E-Commerce
-      - Google Shopping
-      - Merchant Center
-      - Product Listings
-      tier: declared
-      url: /providers/google-shopping/
-    - agent_band: agent-ready
-      agent_readiness: 28.7
-      apps:
-      - inFlow Inventory
-      band: developing
-      in_catalog: true
-      kin_score: 53.2
+      kin_score: 61.0
       mcp:
         source: https://developers.etsy.com/documentation/mcp_server/devmcpserver
         status: verified
@@ -2042,12 +2021,33 @@ stack:
       tier: declared
       url: /providers/etsy/
     - agent_band: agent-ready
-      agent_readiness: 28.9
+      agent_readiness: 34.9
+      apps:
+      - inFlow Inventory
+      band: strong
+      in_catalog: true
+      kin_score: 59.6
+      mcp:
+        status: none
+      name: Google Shopping
+      slug: google-shopping
+      sources:
+      - https://www.inflowinventory.com/integrations
+      status: profiled
+      tags:
+      - E-Commerce
+      - Google Shopping
+      - Merchant Center
+      - Product Listings
+      tier: declared
+      url: /providers/google-shopping/
+    - agent_band: agent-ready
+      agent_readiness: 31.9
       apps:
       - inFlow Inventory
       band: thin
       in_catalog: true
-      kin_score: 30.3
+      kin_score: 32.1
       mcp:
         status: none
       name: Magento
@@ -2062,34 +2062,13 @@ stack:
       - Magento
       tier: declared
       url: /providers/magento/
-    - agent_band: agent-aware
-      agent_readiness: 20.8
-      apps:
-      - Cin7
-      band: emerging
-      in_catalog: true
-      kin_score: 21.7
-      mcp:
-        status: none
-      name: Brightpearl
-      slug: brightpearl
-      sources:
-      - https://www.cin7.com/integrations/
-      status: profiled
-      tags:
-      - Company
-      - E-Commerce
-      - Retail
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/brightpearl/
-    - agent_band: human-only
-      agent_readiness: 0.6
+    - agent_band: agent-ready
+      agent_readiness: 30.8
       apps:
       - inFlow Inventory
-      band: minimal
+      band: thin
       in_catalog: true
-      kin_score: 10.0
+      kin_score: 30.1
       mcp:
         status: none
       name: Faire
@@ -2104,6 +2083,27 @@ stack:
       - Wholesale
       tier: declared
       url: /providers/faire/
+    - agent_band: agent-aware
+      agent_readiness: 20.8
+      apps:
+      - Cin7
+      band: emerging
+      in_catalog: true
+      kin_score: 20.3
+      mcp:
+        status: none
+      name: Brightpearl
+      slug: brightpearl
+      sources:
+      - https://www.cin7.com/integrations/
+      status: profiled
+      tags:
+      - Company
+      - E-Commerce
+      - Retail
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/brightpearl/
   - capability:
       attribution: Turbo EA
       id: BC-200.10
@@ -2113,14 +2113,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Cin7
       - Sortly
       - inFlow Inventory
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2139,13 +2139,13 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Cin7
       - inFlow Inventory
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2168,7 +2168,7 @@ stack:
       - Cin7
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 11.8
       mcp:
         status: none
       name: Oracle NetSuite
@@ -2198,7 +2198,7 @@ stack:
       - inFlow Inventory
       band: thin
       in_catalog: true
-      kin_score: 32.0
+      kin_score: 33.3
       mcp:
         status: none
       name: EasyPost
@@ -2215,12 +2215,12 @@ stack:
       tier: declared
       url: /providers/easypost/
     - agent_band: agent-ready
-      agent_readiness: 45.9
+      agent_readiness: 60.5
       apps:
       - Cin7
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.1
+      kin_score: 63.0
       mcp:
         status: none
       name: ShipStation
@@ -2241,7 +2241,7 @@ stack:
       - Cin7
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 24.9
       mcp:
         status: unknown
       name: Starshipit
@@ -2265,12 +2265,12 @@ stack:
       via_parent: Logistics Operations Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 36.3
       apps:
       - inFlow Inventory
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 71.7
       mcp:
         status: none
       name: FedEx
@@ -2286,33 +2286,12 @@ stack:
       tier: declared
       url: /providers/fedex/
     - agent_band: agent-native
-      agent_readiness: 39.5
+      agent_readiness: 44.0
       apps:
       - inFlow Inventory
       band: developing
       in_catalog: true
-      kin_score: 52.3
-      mcp:
-        status: none
-      name: DHL
-      slug: dhl
-      sources:
-      - https://www.inflowinventory.com/integrations
-      status: profiled
-      tags:
-      - E-Commerce
-      - Freight
-      - Logistics
-      - Shipping
-      tier: declared
-      url: /providers/dhl/
-    - agent_band: agent-native
-      agent_readiness: 51.8
-      apps:
-      - inFlow Inventory
-      band: developing
-      in_catalog: true
-      kin_score: 52.0
+      kin_score: 50.9
       mcp:
         status: none
       name: USPS
@@ -2328,12 +2307,33 @@ stack:
       tier: declared
       url: /providers/usps/
     - agent_band: agent-ready
-      agent_readiness: 29.2
+      agent_readiness: 40.3
       apps:
       - inFlow Inventory
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 27.9
+      kin_score: 46.2
+      mcp:
+        status: none
+      name: DHL
+      slug: dhl
+      sources:
+      - https://www.inflowinventory.com/integrations
+      status: profiled
+      tags:
+      - E-Commerce
+      - Freight
+      - Logistics
+      - Shipping
+      tier: declared
+      url: /providers/dhl/
+    - agent_band: agent-ready
+      agent_readiness: 31.9
+      apps:
+      - inFlow Inventory
+      band: developing
+      in_catalog: true
+      kin_score: 40.6
       mcp:
         source: https://github.com/UPS-API/ups-mcp
         status: verified
@@ -2343,8 +2343,8 @@ stack:
       - https://www.inflowinventory.com/integrations
       status: profiled
       tags:
-      - Fortune 500
       - Logistics
+      - Package Delivery
       - Shipping
       - Supply Chain
       tier: declared
@@ -2358,12 +2358,12 @@ stack:
       via_parent: Market & Financial Data
     providers:
     - agent_band: agent-native
-      agent_readiness: 46.7
+      agent_readiness: 50.9
       apps:
       - InvenTree
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.2
+      kin_score: 41.1
       mcp:
         source: https://github.com/lineofflight/frankfurter-mcp
         status: verified
@@ -2388,12 +2388,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.7
+      agent_readiness: 46.0
       apps:
       - Cin7
       band: exemplar
       in_catalog: true
-      kin_score: 69.3
+      kin_score: 73.4
       mcp:
         source: https://github.com/avadev/mcp
         status: verified
@@ -2406,6 +2406,7 @@ stack:
       - Accounting
       - Avalara
       - Tax
+      - Tax Compliance
       tier: declared
       url: /providers/avalara/
   layer: domain
@@ -2419,13 +2420,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Snipe-IT
       - Sortly
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2443,13 +2444,13 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Snipe-IT
       - Sortly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -2466,12 +2467,12 @@ stack:
       tier: observed
       url: /providers/microsoft-teams/
     - agent_band: agent-ready
-      agent_readiness: 41.0
+      agent_readiness: 45.4
       apps:
       - Snipe-IT
       band: exemplar
       in_catalog: true
-      kin_score: 67.1
+      kin_score: 71.1
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2496,13 +2497,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - InvenTree
       - Shelf
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2520,12 +2521,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 45.7
       apps:
       - Snipe-IT
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.1
+      kin_score: 66.4
       mcp:
         source: https://github.com/rollbar/rollbar-mcp-server
         status: verified
@@ -2550,12 +2551,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - InvenTree
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -2571,12 +2572,12 @@ stack:
       tier: observed
       url: /providers/amazon-ses/
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - Snipe-IT
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 70.1
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2598,7 +2599,7 @@ stack:
       - InvenTree
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 27.7
       mcp:
         status: none
       name: Postal (postalserver.io)
@@ -2621,13 +2622,13 @@ stack:
       url: /capabilities/identity-access-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 48.2
+    - agent_band: agent-native
+      agent_readiness: 61.8
       apps:
       - Shelf
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 49.4
+      kin_score: 77.3
       mcp:
         source: https://github.com/supabase/mcp
         status: verified
@@ -2644,12 +2645,12 @@ stack:
       tier: observed
       url: /providers/supabase/
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - inFlow Inventory
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -2674,7 +2675,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Shelf
       band: exemplar
@@ -2695,13 +2696,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - inFlow Inventory
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -2726,12 +2727,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - inFlow Inventory
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2748,12 +2749,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - Cin7
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -2778,12 +2779,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - inFlow Inventory
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2811,9 +2812,9 @@ stack:
       agent_readiness: 29.4
       apps:
       - Shelf
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 26.1
+      kin_score: 27.2
       mcp:
         status: none
       name: Crisp
@@ -2836,13 +2837,13 @@ stack:
       url: /capabilities/product-usage-analytics/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 56.2
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - Shelf
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -2868,13 +2869,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 41.3
       apps:
       - Part-DB
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 50.8
       mcp:
         status: none
       name: Ollama
@@ -2890,12 +2891,12 @@ stack:
       tier: observed
       url: /providers/ollama/
     - agent_band: agent-aware
-      agent_readiness: 22.5
+      agent_readiness: 24.7
       apps:
       - Part-DB
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.8
       mcp:
         status: none
       name: LM Studio
@@ -2918,13 +2919,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.4
+    - agent_band: agent-native
+      agent_readiness: 68.5
       apps:
       - Part-DB
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 54.8
+      kin_score: 76.6
       mcp:
         source: https://openrouter.ai/docs/guides/overview/mcp-server
         status: verified
@@ -2952,7 +2953,7 @@ summary:
     unchecked: 2
     verified: 26
   mcp_verified: 26
-  mean_kin_score: 44.6
+  mean_kin_score: 48.3
   observed: 33
   queued: 2
   reference_apps: 8

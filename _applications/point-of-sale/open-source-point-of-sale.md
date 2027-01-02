@@ -57,10 +57,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id003
       status: none
     slug: mailchimp
@@ -90,7 +90,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 31.3
+    kin_score: 31.2
     mcp: &id005
       status: none
     slug: textmarketer
@@ -117,10 +117,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: strong
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.7
     mcp: &id001
       status: none
     slug: google-recaptcha
@@ -145,10 +145,10 @@ noindex: false
 permalink: /applications/point-of-sale/open-source-point-of-sale/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: strong
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.7
   mcp: *id001
   name: Google reCAPTCHA
   slug: google-recaptcha
@@ -156,10 +156,10 @@ providers:
   tags: *id002
   url: /providers/google-recaptcha/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id003
   name: Mailchimp
   slug: mailchimp
@@ -170,7 +170,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 31.3
+  kin_score: 31.2
   mcp: *id005
   name: Text Marketer
   slug: textmarketer

@@ -81,10 +81,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.2
+    agent_readiness: 46.7
     band: developing
     in_catalog: true
-    kin_score: 40.9
+    kin_score: 40.5
     mcp: &id003
       status: unknown
     slug: lytx
@@ -114,7 +114,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.1
+    kin_score: 10.7
     mcp: &id005
       status: unchecked
     slug: orbcomm
@@ -141,10 +141,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.4
+    agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 14.7
+    kin_score: 15.4
     mcp: &id007
       status: unchecked
     slug: xirgo
@@ -171,10 +171,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 5.2
     mcp: &id009
       status: unchecked
     slug: xtract360
@@ -210,10 +210,10 @@ providers:
   tags: *id002
   url: null
 - agent_band: agent-ready
-  agent_readiness: 47.2
+  agent_readiness: 46.7
   band: developing
   in_catalog: true
-  kin_score: 40.9
+  kin_score: 40.5
   mcp: *id003
   name: Lytx (Surfsight)
   slug: lytx
@@ -224,7 +224,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.1
+  kin_score: 10.7
   mcp: *id005
   name: ORBCOMM (VIACHAIN)
   slug: orbcomm
@@ -232,10 +232,10 @@ providers:
   tags: *id006
   url: /providers/orbcomm/
 - agent_band: agent-aware
-  agent_readiness: 21.4
+  agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 14.7
+  kin_score: 15.4
   mcp: *id007
   name: Xirgo
   slug: xirgo
@@ -243,10 +243,10 @@ providers:
   tags: *id008
   url: /providers/xirgo/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 5.2
   mcp: *id009
   name: Xtract360
   slug: xtract360

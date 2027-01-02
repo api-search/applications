@@ -88,10 +88,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: thin
+    agent_readiness: 30.0
+    band: developing
     in_catalog: true
-    kin_score: 37.8
+    kin_score: 42.2
     mcp: &id001
       source: https://mcp.blockaid.io/mcp
       status: verified
@@ -122,7 +122,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 31.0
     mcp: &id003
       status: none
     slug: branch-io
@@ -146,10 +146,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 10.3
+    agent_readiness: 22.0
     band: emerging
     in_catalog: true
-    kin_score: 16.9
+    kin_score: 16.7
     mcp: &id005
       status: unchecked
     slug: gridplus
@@ -179,7 +179,7 @@ integrations:
     agent_readiness: 23.5
     band: thin
     in_catalog: true
-    kin_score: 27.2
+    kin_score: 28.0
     mcp: &id007
       status: none
     slug: infura
@@ -232,10 +232,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 40.3
+    agent_readiness: 45.0
     band: strong
     in_catalog: true
-    kin_score: 63.1
+    kin_score: 63.7
     mcp: &id011
       status: none
     slug: ledger
@@ -265,7 +265,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id013
       status: none
     slug: segment
@@ -292,10 +292,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id015
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -322,11 +322,11 @@ integrations:
     via_parent: Crypto Wallets
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 6.2
+    agent_band: human-only
+    agent_readiness: 2.3
     band: emerging
     in_catalog: true
-    kin_score: 14.7
+    kin_score: 15.9
     mcp: &id017
       status: unchecked
     slug: trezor
@@ -351,10 +351,10 @@ noindex: false
 permalink: /applications/crypto-wallet-exchange/metamask/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: thin
+  agent_readiness: 30.0
+  band: developing
   in_catalog: true
-  kin_score: 37.8
+  kin_score: 42.2
   mcp: *id001
   name: Blockaid
   slug: blockaid
@@ -365,7 +365,7 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 31.0
   mcp: *id003
   name: Branch
   slug: branch-io
@@ -373,10 +373,10 @@ providers:
   tags: *id004
   url: /providers/branch-io/
 - agent_band: agent-aware
-  agent_readiness: 10.3
+  agent_readiness: 22.0
   band: emerging
   in_catalog: true
-  kin_score: 16.9
+  kin_score: 16.7
   mcp: *id005
   name: GridPlus
   slug: gridplus
@@ -387,7 +387,7 @@ providers:
   agent_readiness: 23.5
   band: thin
   in_catalog: true
-  kin_score: 27.2
+  kin_score: 28.0
   mcp: *id007
   name: Infura
   slug: infura
@@ -406,10 +406,10 @@ providers:
   tags: *id010
   url: null
 - agent_band: agent-native
-  agent_readiness: 40.3
+  agent_readiness: 45.0
   band: strong
   in_catalog: true
-  kin_score: 63.1
+  kin_score: 63.7
   mcp: *id011
   name: Ledger
   slug: ledger
@@ -420,7 +420,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id013
   name: Segment
   slug: segment
@@ -428,21 +428,21 @@ providers:
   tags: *id014
   url: /providers/segment/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id015
   name: Sentry
   slug: sentry-system
   status: profiled
   tags: *id016
   url: /providers/sentry-system/
-- agent_band: agent-aware
-  agent_readiness: 6.2
+- agent_band: human-only
+  agent_readiness: 2.3
   band: emerging
   in_catalog: true
-  kin_score: 14.7
+  kin_score: 15.9
   mcp: *id017
   name: Trezor
   slug: trezor

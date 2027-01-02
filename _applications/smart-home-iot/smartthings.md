@@ -53,10 +53,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.2
+    agent_readiness: 33.7
     band: developing
     in_catalog: true
-    kin_score: 41.9
+    kin_score: 42.9
     mcp: &id001
       source: https://github.com/aqara/aqara-mcp-server
       status: verified
@@ -87,14 +87,14 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.6
+    kin_score: 14.0
     mcp: &id003
       status: none
     slug: eve-systems
     status: profiled
     tags: &id004
     - Company
-    - HomeKit
+    - Home Kit
     - IoT
     - Smart Home
     url: /providers/eve-systems/
@@ -114,10 +114,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 36.1
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 69.2
     mcp: &id005
       status: none
     slug: google-nest
@@ -173,7 +173,7 @@ integrations:
     agent_readiness: 33.4
     band: developing
     in_catalog: true
-    kin_score: 45.1
+    kin_score: 44.9
     mcp: &id009
       status: none
     slug: ring
@@ -203,7 +203,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 18.3
+    kin_score: 18.7
     mcp: &id011
       status: unknown
     slug: signify
@@ -233,7 +233,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.4
+    kin_score: 5.8
     mcp: &id013
       status: unknown
     slug: somfy
@@ -259,11 +259,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.4
+    agent_band: agent-aware
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 13.5
+    kin_score: 13.9
     mcp: &id015
       status: unknown
     slug: yale-home
@@ -272,7 +272,7 @@ integrations:
     - Company
     - Home Security
     - IoT
-    - smart-locks
+    - Smart Locks
     url: /providers/yale-home/
   layer: domain
   name: Yale Home (smart locks)
@@ -288,10 +288,10 @@ noindex: false
 permalink: /applications/smart-home-iot/smartthings/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 35.2
+  agent_readiness: 33.7
   band: developing
   in_catalog: true
-  kin_score: 41.9
+  kin_score: 42.9
   mcp: *id001
   name: Aqara
   slug: aqara
@@ -302,7 +302,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.6
+  kin_score: 14.0
   mcp: *id003
   name: Eve Systems
   slug: eve-systems
@@ -310,10 +310,10 @@ providers:
   tags: *id004
   url: /providers/eve-systems/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 36.1
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 69.2
   mcp: *id005
   name: Google Nest (Smart Device Management)
   slug: google-nest
@@ -335,7 +335,7 @@ providers:
   agent_readiness: 33.4
   band: developing
   in_catalog: true
-  kin_score: 45.1
+  kin_score: 44.9
   mcp: *id009
   name: Ring
   slug: ring
@@ -346,7 +346,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 18.3
+  kin_score: 18.7
   mcp: *id011
   name: Signify (Philips Hue, WiZ)
   slug: signify
@@ -357,18 +357,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.4
+  kin_score: 5.8
   mcp: *id013
   name: Somfy (TaHoma / Overkiz)
   slug: somfy
   status: profiled
   tags: *id014
   url: /providers/somfy/
-- agent_band: human-only
-  agent_readiness: 4.4
+- agent_band: agent-aware
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 13.5
+  kin_score: 13.9
   mcp: *id015
   name: Yale Home (smart locks)
   slug: yale-home

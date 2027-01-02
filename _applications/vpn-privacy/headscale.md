@@ -35,10 +35,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.0
+    agent_readiness: 25.5
     band: developing
     in_catalog: true
-    kin_score: 40.8
+    kin_score: 45.2
     mcp: &id001
       status: none
     slug: tailscale
@@ -46,7 +46,7 @@ integrations:
     tags: &id002
     - Mesh Networking
     - VPN
-    - WireGuard
+    - Wire Guard
     - Zero Trust
     url: /providers/tailscale/
   layer: domain
@@ -63,10 +63,10 @@ noindex: false
 permalink: /applications/vpn-privacy/headscale/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 21.0
+  agent_readiness: 25.5
   band: developing
   in_catalog: true
-  kin_score: 40.8
+  kin_score: 45.2
   mcp: *id001
   name: Tailscale DERP relay map
   slug: tailscale

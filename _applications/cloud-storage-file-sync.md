@@ -2771,15 +2771,15 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Nextcloud
       - Seafile
       - rclone
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2798,14 +2798,14 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Filestash
       - Nextcloud
       - rclone
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2831,7 +2831,7 @@ stack:
       - rclone
       band: thin
       in_catalog: true
-      kin_score: 34.5
+      kin_score: 36.0
       mcp:
         status: none
       name: OpenStack Swift
@@ -2848,38 +2848,14 @@ stack:
       - OpenStack
       tier: observed
       url: /providers/openstack/
-    - agent_band: agent-aware
-      agent_readiness: 25.6
-      apps:
-      - Seafile
-      - rclone
-      band: strong
-      in_catalog: true
-      kin_score: 56.7
-      mcp:
-        source: https://github.com/minio/mcp-server-aistor
-        status: verified
-      name: MinIO
-      slug: minio
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend/s3/provider
-      - https://manual.seafile.com/latest/setup/setup_with_s3/
-      status: profiled
-      tags:
-      - Cloud-Native
-      - Object Storage
-      - S3 Compatible
-      - Storage
-      tier: observed
-      url: /providers/minio/
-    - agent_band: agent-aware
-      agent_readiness: 27.4
+    - agent_band: agent-ready
+      agent_readiness: 31.8
       apps:
       - Filestash
       - rclone
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.6
+      kin_score: 58.8
       mcp:
         source: https://github.com/backblaze-labs/b2-mcp
         status: verified
@@ -2897,13 +2873,37 @@ stack:
       tier: observed
       url: /providers/backblaze/
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 28.5
+      apps:
+      - Seafile
+      - rclone
+      band: strong
+      in_catalog: true
+      kin_score: 58.3
+      mcp:
+        source: https://github.com/minio/mcp-server-aistor
+        status: verified
+      name: MinIO
+      slug: minio
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend/s3/provider
+      - https://manual.seafile.com/latest/setup/setup_with_s3/
+      status: profiled
+      tags:
+      - Cloud-Native
+      - Object Storage
+      - S3 Compatible
+      - Storage
+      tier: observed
+      url: /providers/minio/
+    - agent_band: agent-aware
+      agent_readiness: 26.7
       apps:
       - Seafile
       - rclone
       band: developing
       in_catalog: true
-      kin_score: 41.6
+      kin_score: 51.0
       mcp:
         status: none
       name: Hetzner
@@ -2926,7 +2926,7 @@ stack:
       - rclone
       band: thin
       in_catalog: true
-      kin_score: 28.4
+      kin_score: 30.0
       mcp:
         status: none
       name: Ceph
@@ -2949,7 +2949,7 @@ stack:
       - rclone
       band: emerging
       in_catalog: true
-      kin_score: 23.4
+      kin_score: 24.0
       mcp:
         status: none
       name: Wasabi
@@ -2965,35 +2965,13 @@ stack:
       - S3 Compatible
       tier: observed
       url: /providers/wasabi/
-    - agent_band: agent-native
-      agent_readiness: 53.7
-      apps:
-      - rclone
-      band: exemplar
-      in_catalog: true
-      kin_score: 75.6
-      mcp:
-        source: https://github.com/oracle/mcp
-        status: verified
-      name: Oracle Object Storage
-      slug: oracle-cloud
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend
-      status: profiled
-      tags:
-      - Cloud Computing
-      - Enterprise Cloud
-      - Infrastructure-as-a-Service
-      - Oracle
-      tier: observed
-      url: /providers/oracle-cloud/
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - rclone
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -3009,13 +2987,35 @@ stack:
       - Cloud Storage
       tier: observed
       url: /providers/gcp-cloud-storage/
-    - agent_band: agent-aware
-      agent_readiness: 24.2
+    - agent_band: agent-ready
+      agent_readiness: 55.6
       apps:
       - rclone
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 66.0
+      kin_score: 76.6
+      mcp:
+        source: https://github.com/oracle/mcp
+        status: verified
+      name: Oracle Object Storage
+      slug: oracle-cloud
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend
+      status: profiled
+      tags:
+      - Cloud Computing
+      - Enterprise Cloud
+      - Infrastructure-as-a-Service
+      - Oracle
+      tier: observed
+      url: /providers/oracle-cloud/
+    - agent_band: agent-aware
+      agent_readiness: 26.8
+      apps:
+      - rclone
+      band: exemplar
+      in_catalog: true
+      kin_score: 75.4
       mcp:
         source: https://github.com/fastly/mcp
         status: verified
@@ -3031,35 +3031,35 @@ stack:
       - WebAssembly
       tier: observed
       url: /providers/fastly/
-    - agent_band: agent-ready
-      agent_readiness: 35.6
+    - agent_band: agent-native
+      agent_readiness: 64.7
       apps:
       - rclone
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 70.7
       mcp:
-        source: https://github.com/IBM/mcp
+        source: https://docs.digitalocean.com/reference/mcp/
         status: verified
-      name: IBM COS
-      slug: ibm
+      name: DigitalOcean Spaces
+      slug: digital-ocean
       sources:
       - https://github.com/rclone/rclone/tree/master/backend/s3/provider
       status: profiled
       tags:
-      - API Management
-      - Artificial Intelligence
-      - Database
-      - IBM
+      - Cloud
+      - Compute
+      - Infrastructure
+      - Servers
       tier: observed
-      url: /providers/ibm/
+      url: /providers/digital-ocean/
     - agent_band: agent-ready
-      agent_readiness: 41.7
+      agent_readiness: 44.0
       apps:
       - rclone
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 68.5
       mcp:
         source: https://github.com/linode/mcp-cluster-api
         status: verified
@@ -3076,12 +3076,12 @@ stack:
       tier: observed
       url: /providers/linode/
     - agent_band: agent-ready
-      agent_readiness: 35.5
+      agent_readiness: 42.9
       apps:
       - Filestash
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 58.9
+      kin_score: 67.7
       mcp:
         source: https://github.com/jfrog/mcp-jfrog
         status: verified
@@ -3094,16 +3094,38 @@ stack:
       - Artifacts
       - CI/CD
       - DevOps
-      - docker-registry
+      - Docker Registry
       tier: observed
       url: /providers/artifactory/
+    - agent_band: agent-ready
+      agent_readiness: 36.5
+      apps:
+      - rclone
+      band: exemplar
+      in_catalog: true
+      kin_score: 67.2
+      mcp:
+        source: https://github.com/IBM/mcp
+        status: verified
+      name: IBM COS
+      slug: ibm
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend/s3/provider
+      status: profiled
+      tags:
+      - API Management
+      - Artificial Intelligence
+      - Database
+      - IBM
+      tier: observed
+      url: /providers/ibm/
     - agent_band: agent-aware
-      agent_readiness: 18.0
+      agent_readiness: 21.0
       apps:
       - rclone
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 60.8
       mcp:
         status: none
       name: Impossible Cloud
@@ -3119,33 +3141,12 @@ stack:
       tier: observed
       url: /providers/impossible-cloud/
     - agent_band: agent-ready
-      agent_readiness: 40.0
+      agent_readiness: 32.8
       apps:
       - rclone
       band: developing
       in_catalog: true
       kin_score: 53.8
-      mcp:
-        status: none
-      name: Akamai NetStorage
-      slug: akamai
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend
-      status: profiled
-      tags:
-      - CDN
-      - Cloud
-      - Edge Computing
-      - Networks
-      tier: observed
-      url: /providers/akamai/
-    - agent_band: agent-aware
-      agent_readiness: 26.6
-      apps:
-      - rclone
-      band: developing
-      in_catalog: true
-      kin_score: 51.6
       mcp:
         source: https://github.com/scaleway/scaleway-cli
         status: verified
@@ -3162,33 +3163,12 @@ stack:
       tier: observed
       url: /providers/scaleway/
     - agent_band: agent-ready
-      agent_readiness: 42.2
+      agent_readiness: 36.6
       apps:
       - rclone
       band: developing
       in_catalog: true
-      kin_score: 49.4
-      mcp:
-        status: none
-      name: IDrive e2
-      slug: idrive
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend/s3/provider
-      status: profiled
-      tags:
-      - Cloud Storage
-      - Company
-      - Object Storage
-      - S3 Compatible
-      tier: observed
-      url: /providers/idrive/
-    - agent_band: agent-aware
-      agent_readiness: 28.3
-      apps:
-      - rclone
-      band: developing
-      in_catalog: true
-      kin_score: 47.7
+      kin_score: 51.1
       mcp:
         source: https://github.com/PureStorage-OpenConnect/flashblade-mcp-server
         status: verified
@@ -3205,34 +3185,54 @@ stack:
       tier: observed
       url: /providers/pure-storage/
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 37.4
       apps:
       - rclone
       band: developing
       in_catalog: true
-      kin_score: 47.4
+      kin_score: 48.1
       mcp:
-        source: https://docs.digitalocean.com/reference/mcp/
-        status: verified
-      name: DigitalOcean Spaces
-      slug: digital-ocean
+        status: none
+      name: IDrive e2
+      slug: idrive
       sources:
       - https://github.com/rclone/rclone/tree/master/backend/s3/provider
       status: profiled
       tags:
-      - Cloud
-      - Compute
-      - Infrastructure
-      - Servers
+      - Cloud Storage
+      - Company
+      - Object Storage
+      - S3 Compatible
       tier: observed
-      url: /providers/digital-ocean/
-    - agent_band: agent-aware
-      agent_readiness: 27.5
+      url: /providers/idrive/
+    - agent_band: agent-ready
+      agent_readiness: 39.3
       apps:
       - rclone
       band: developing
       in_catalog: true
-      kin_score: 43.2
+      kin_score: 46.6
+      mcp:
+        status: none
+      name: Akamai NetStorage
+      slug: akamai
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend
+      status: profiled
+      tags:
+      - CDN
+      - Cloud
+      - Edge Computing
+      - Networks
+      tier: observed
+      url: /providers/akamai/
+    - agent_band: agent-ready
+      agent_readiness: 28.7
+      apps:
+      - rclone
+      band: developing
+      in_catalog: true
+      kin_score: 44.2
       mcp:
         source: https://mcp.eu.ovhcloud.com/mcp
         status: verified
@@ -3248,34 +3248,13 @@ stack:
       - Servers
       tier: observed
       url: /providers/ovh-cloud/
-    - agent_band: agent-ready
-      agent_readiness: 28.8
-      apps:
-      - rclone
-      band: developing
-      in_catalog: true
-      kin_score: 39.9
-      mcp:
-        status: unknown
-      name: China Mobile EOS
-      slug: china-mobile
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend/s3/provider
-      status: profiled
-      tags:
-      - China
-      - Mobile Network Operator
-      - Network APIs
-      - Telecommunications
-      tier: observed
-      url: /providers/china-mobile/
     - agent_band: human-only
-      agent_readiness: 3.2
+      agent_readiness: 4.3
       apps:
       - rclone
       band: thin
       in_catalog: true
-      kin_score: 39.0
+      kin_score: 39.1
       mcp:
         status: none
       name: Cubbit
@@ -3290,35 +3269,13 @@ stack:
       - Storage
       tier: observed
       url: /providers/cubbit/
-    - agent_band: agent-ready
-      agent_readiness: 45.0
-      apps:
-      - rclone
-      band: thin
-      in_catalog: true
-      kin_score: 38.7
-      mcp:
-        source: https://github.com/zadarastorage/zadara-mcp
-        status: verified
-      name: Zadara
-      slug: zadara
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend/s3/provider
-      status: profiled
-      tags:
-      - Block Storage
-      - Company
-      - Object Storage
-      - Storage
-      tier: observed
-      url: /providers/zadara/
     - agent_band: agent-aware
-      agent_readiness: 28.5
+      agent_readiness: 28.3
       apps:
       - rclone
       band: thin
       in_catalog: true
-      kin_score: 38.1
+      kin_score: 38.5
       mcp:
         source: https://github.com/ucloud/udb-mysql-mcp-server
         status: verified
@@ -3335,12 +3292,12 @@ stack:
       tier: observed
       url: /providers/ucloud/
     - agent_band: agent-aware
-      agent_readiness: 9.5
+      agent_readiness: 10.0
       apps:
       - rclone
       band: thin
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 38.0
       mcp:
         source: https://github.com/qiniu/qiniu-mcp-server
         status: verified
@@ -3357,12 +3314,12 @@ stack:
       tier: observed
       url: /providers/qiniu/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 31.1
       apps:
       - rclone
       band: thin
       in_catalog: true
-      kin_score: 35.8
+      kin_score: 37.7
       mcp:
         source: https://raw.githubusercontent.com/cloudflare/mcp/main/README.md
         status: verified
@@ -3379,12 +3336,55 @@ stack:
       tier: observed
       url: /providers/cloudflare-r2/
     - agent_band: agent-ready
-      agent_readiness: 32.1
+      agent_readiness: 45.0
       apps:
       - rclone
       band: thin
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 37.7
+      mcp:
+        source: https://github.com/zadarastorage/zadara-mcp
+        status: verified
+      name: Zadara
+      slug: zadara
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend/s3/provider
+      status: profiled
+      tags:
+      - Block Storage
+      - Company
+      - Object Storage
+      - Storage
+      tier: observed
+      url: /providers/zadara/
+    - agent_band: agent-aware
+      agent_readiness: 28.3
+      apps:
+      - rclone
+      band: thin
+      in_catalog: true
+      kin_score: 36.8
+      mcp:
+        status: unknown
+      name: China Mobile EOS
+      slug: china-mobile
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend/s3/provider
+      status: profiled
+      tags:
+      - China
+      - Mobile Network Operator
+      - Network APIs
+      - Telecommunications
+      tier: observed
+      url: /providers/china-mobile/
+    - agent_band: agent-ready
+      agent_readiness: 30.8
+      apps:
+      - rclone
+      band: thin
+      in_catalog: true
+      kin_score: 36.8
       mcp:
         status: none
       name: 3DS OUTSCALE
@@ -3400,34 +3400,12 @@ stack:
       tier: observed
       url: /providers/outscale/
     - agent_band: agent-aware
-      agent_readiness: 13.4
-      apps:
-      - rclone
-      band: thin
-      in_catalog: true
-      kin_score: 31.2
-      mcp:
-        source: https://github.com/ionos-cloud/ionoscloud-mcp
-        status: verified
-      name: IONOS Cloud
-      slug: ionos
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend/s3/provider
-      status: profiled
-      tags:
-      - Cloud
-      - Company
-      - Domains
-      - Hosting
-      tier: observed
-      url: /providers/ionos/
-    - agent_band: agent-aware
       agent_readiness: 12.7
       apps:
       - rclone
       band: thin
       in_catalog: true
-      kin_score: 30.5
+      kin_score: 30.4
       mcp:
         source: https://github.com/TencentCloud/cos-mcp
         status: verified
@@ -3443,13 +3421,35 @@ stack:
       - Infrastructure
       tier: observed
       url: /providers/tencentcloud/
+    - agent_band: agent-aware
+      agent_readiness: 13.4
+      apps:
+      - rclone
+      band: thin
+      in_catalog: true
+      kin_score: 29.8
+      mcp:
+        source: https://github.com/ionos-cloud/ionoscloud-mcp
+        status: verified
+      name: IONOS Cloud
+      slug: ionos
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend/s3/provider
+      status: profiled
+      tags:
+      - Cloud
+      - Company
+      - Domains
+      - Hosting
+      tier: observed
+      url: /providers/ionos/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - rclone
       band: thin
       in_catalog: true
-      kin_score: 29.3
+      kin_score: 29.4
       mcp:
         status: none
       name: DreamHost DreamObjects
@@ -3465,12 +3465,12 @@ stack:
       tier: observed
       url: /providers/dreamhost/
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 16.4
       apps:
       - rclone
       band: thin
       in_catalog: true
-      kin_score: 27.0
+      kin_score: 28.0
       mcp:
         status: none
       name: Selectel
@@ -3491,7 +3491,7 @@ stack:
       - rclone
       band: emerging
       in_catalog: true
-      kin_score: 19.4
+      kin_score: 19.6
       mcp:
         status: unknown
       name: Seagate Lyve Cloud
@@ -3512,7 +3512,7 @@ stack:
       - rclone
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 18.1
       mcp:
         source: https://github.com/aliyun/alibaba-cloud-ops-mcp-server
         status: verified
@@ -3534,7 +3534,7 @@ stack:
       - rclone
       band: emerging
       in_catalog: true
-      kin_score: 15.7
+      kin_score: 15.9
       mcp:
         source: https://github.com/huaweicloud/huaweicloud-mcp
         status: verified
@@ -3556,7 +3556,7 @@ stack:
       - rclone
       band: emerging
       in_catalog: true
-      kin_score: 13.0
+      kin_score: 13.3
       mcp: &id001
         source: https://github.com/meganz/mega-mcp
         status: verified
@@ -3575,7 +3575,7 @@ stack:
       - rclone
       band: emerging
       in_catalog: true
-      kin_score: 12.7
+      kin_score: 12.9
       mcp:
         status: none
       name: Magalu Cloud
@@ -3591,12 +3591,12 @@ stack:
       tier: observed
       url: /providers/magalu-cloud/
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 19.4
       apps:
       - rclone
       band: emerging
       in_catalog: true
-      kin_score: 12.0
+      kin_score: 12.6
       mcp:
         status: none
       name: Synology C2
@@ -3611,13 +3611,34 @@ stack:
       - Storage
       tier: observed
       url: /providers/synology/
+    - agent_band: agent-aware
+      agent_readiness: 18.3
+      apps:
+      - rclone
+      band: emerging
+      in_catalog: true
+      kin_score: 11.8
+      mcp:
+        status: none
+      name: Spectra Logic
+      slug: spectra-logic
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend/s3/provider
+      status: profiled
+      tags:
+      - Backup
+      - Company
+      - Data Storage
+      - Enterprise
+      tier: observed
+      url: /providers/spectra-logic/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - rclone
       band: emerging
       in_catalog: true
-      kin_score: 11.5
+      kin_score: 11.6
       mcp:
         status: unknown
       name: QingStor
@@ -3633,33 +3654,33 @@ stack:
       tier: observed
       url: /providers/qingstor/
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 6.3
       apps:
       - rclone
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 11.6
       mcp:
-        status: none
-      name: Spectra Logic
-      slug: spectra-logic
+        status: unchecked
+      name: Scality
+      slug: scality
       sources:
       - https://github.com/rclone/rclone/tree/master/backend/s3/provider
       status: profiled
       tags:
-      - Backup
       - Company
-      - Data Storage
-      - Enterprise
+      - Data Infrastructure
+      - Object Storage
+      - Storage
       tier: observed
-      url: /providers/spectra-logic/
-    - agent_band: agent-aware
-      agent_readiness: 14.8
+      url: /providers/scality/
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - rclone
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 11.2
+      kin_score: 9.9
       mcp:
         status: none
       name: Hitachi Content Platform
@@ -3680,7 +3701,7 @@ stack:
       - rclone
       band: minimal
       in_catalog: true
-      kin_score: 3.1
+      kin_score: 3.4
       mcp:
         status: unknown
       name: ArvanCloud
@@ -3695,30 +3716,13 @@ stack:
       - Video Streaming
       tier: observed
       url: /providers/arvancloud/
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - rclone
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: Scality
-      slug: scality
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend/s3/provider
-      status: queued for profiling
-      tags: []
-      tier: observed
-      url: null
     - agent_band: agent-aware
-      agent_readiness: 26.0
+      agent_readiness: 27.0
       apps:
       - Seafile
       band: developing
       in_catalog: true
-      kin_score: 47.1
+      kin_score: 49.0
       mcp:
         status: none
       name: Exoscale
@@ -3742,14 +3746,14 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 45.5
       apps:
       - Filestash
       - Nextcloud
       - rclone
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3768,14 +3772,14 @@ stack:
       tier: observed
       url: /providers/google-drive/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Filestash
       - Nextcloud
       - rclone
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -3794,13 +3798,13 @@ stack:
       tier: observed
       url: /providers/dropbox/
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 28.4
       apps:
       - Nextcloud
       - rclone
       band: developing
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 54.1
       mcp:
         status: none
       name: OneDrive
@@ -3817,34 +3821,12 @@ stack:
       tier: observed
       url: /providers/microsoft-onedrive/
     - agent_band: agent-ready
-      agent_readiness: 32.4
+      agent_readiness: 55.6
       apps:
       - rclone
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.4
-      mcp:
-        source: https://www.zoho.com/mcp/
-        status: verified
-      name: Zoho WorkDrive
-      slug: zoho
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend
-      status: profiled
-      tags:
-      - Analytics
-      - CRM
-      - Collaboration
-      - Customer Service
-      tier: observed
-      url: /providers/zoho/
-    - agent_band: agent-ready
-      agent_readiness: 56.6
-      apps:
-      - rclone
-      band: strong
-      in_catalog: true
-      kin_score: 63.0
+      kin_score: 78.7
       mcp:
         source: https://developer.box.com/guides/box-mcp/
         status: verified
@@ -3861,33 +3843,34 @@ stack:
       tier: observed
       url: /providers/box/
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 41.1
       apps:
       - rclone
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 54.3
+      kin_score: 69.5
       mcp:
-        status: none
-      name: Filen
-      slug: filen
+        source: https://www.zoho.com/mcp/
+        status: verified
+      name: Zoho WorkDrive
+      slug: zoho
       sources:
       - https://github.com/rclone/rclone/tree/master/backend
       status: profiled
       tags:
-      - Cloud Storage
-      - Company
-      - Encryption
-      - Zero Knowledge
+      - Analytics
+      - CRM
+      - Collaboration
+      - Customer Service
       tier: observed
-      url: /providers/filen/
+      url: /providers/zoho/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - rclone
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: iCloud Drive
@@ -3902,13 +3885,34 @@ stack:
       - macOS
       tier: observed
       url: /providers/apple/
+    - agent_band: agent-ready
+      agent_readiness: 31.3
+      apps:
+      - rclone
+      band: strong
+      in_catalog: true
+      kin_score: 55.3
+      mcp:
+        status: none
+      name: Filen
+      slug: filen
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend
+      status: profiled
+      tags:
+      - Cloud Storage
+      - Company
+      - Encryption
+      - Zero Knowledge
+      tier: observed
+      url: /providers/filen/
     - agent_band: agent-aware
-      agent_readiness: 19.4
+      agent_readiness: 22.3
       apps:
       - rclone
       band: developing
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 47.8
       mcp:
         status: none
       name: Jottacloud
@@ -3923,13 +3927,13 @@ stack:
       - Norwegian
       tier: observed
       url: /providers/jottacloud/
-    - agent_band: agent-aware
-      agent_readiness: 5.6
+    - agent_band: human-only
+      agent_readiness: 3.7
       apps:
       - rclone
       band: developing
       in_catalog: true
-      kin_score: 41.1
+      kin_score: 39.5
       mcp:
         status: unknown
       name: OpenDrive
@@ -3944,13 +3948,13 @@ stack:
       - File Sync
       tier: observed
       url: /providers/opendrive/
-    - agent_band: human-only
-      agent_readiness: 3.3
+    - agent_band: agent-aware
+      agent_readiness: 5.8
       apps:
       - rclone
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 39.8
+      kin_score: 39.2
       mcp:
         status: none
       name: Proton Drive
@@ -3965,35 +3969,13 @@ stack:
       - Privacy
       tier: observed
       url: /providers/proton-me/
-    - agent_band: human-only
-      agent_readiness: 4.9
-      apps:
-      - rclone
-      band: thin
-      in_catalog: true
-      kin_score: 33.2
-      mcp:
-        source: https://mcp.pcloud.com/.well-known/oauth-protected-resource/mcp
-        status: verified
-      name: pCloud
-      slug: pcloud
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend
-      status: profiled
-      tags:
-      - Backup
-      - Cloud Storage
-      - File Sync
-      - Security
-      tier: observed
-      url: /providers/pcloud/
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 26.6
       apps:
       - rclone
       band: thin
       in_catalog: true
-      kin_score: 31.7
+      kin_score: 32.6
       mcp:
         status: none
       name: ShareFile
@@ -4014,7 +3996,7 @@ stack:
       - rclone
       band: thin
       in_catalog: true
-      kin_score: 30.2
+      kin_score: 28.5
       mcp:
         source: https://github.com/putdotio/putio-mcp-server
         status: verified
@@ -4034,9 +4016,9 @@ stack:
       agent_readiness: 15.1
       apps:
       - rclone
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 26.5
       mcp:
         status: unknown
       name: SugarSync
@@ -4051,34 +4033,13 @@ stack:
       - File Sync
       tier: observed
       url: /providers/sugarsync/
-    - agent_band: human-only
-      agent_readiness: 2.5
-      apps:
-      - rclone
-      band: emerging
-      in_catalog: true
-      kin_score: 23.0
-      mcp:
-        status: none
-      name: Koofr
-      slug: koofr
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend
-      status: profiled
-      tags:
-      - Cloud Storage
-      - File Sync
-      - GDPR
-      - Privacy
-      tier: observed
-      url: /providers/koofr/
     - agent_band: agent-aware
       agent_readiness: 15.9
       apps:
       - Filestash
       band: emerging
       in_catalog: true
-      kin_score: 22.9
+      kin_score: 23.1
       mcp:
         status: none
       name: Syncthing
@@ -4094,12 +4055,33 @@ stack:
       tier: observed
       url: /providers/syncthing/
     - agent_band: human-only
+      agent_readiness: 2.3
+      apps:
+      - rclone
+      band: emerging
+      in_catalog: true
+      kin_score: 22.1
+      mcp:
+        status: none
+      name: Koofr
+      slug: koofr
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend
+      status: profiled
+      tags:
+      - Cloud Storage
+      - File Sync
+      - GDPR
+      - Privacy
+      tier: observed
+      url: /providers/koofr/
+    - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - rclone
       band: emerging
       in_catalog: true
-      kin_score: 20.9
+      kin_score: 21.2
       mcp:
         status: none
       name: Quatrix (Maytech)
@@ -4111,16 +4093,38 @@ stack:
       - Company
       - Enterprise
       - File Transfer
-      - SecureData
+      - Secure Data
       tier: observed
       url: /providers/quatrix/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 4.7
       apps:
       - rclone
       band: emerging
       in_catalog: true
-      kin_score: 19.4
+      kin_score: 20.1
+      mcp:
+        source: https://mcp.pcloud.com/.well-known/oauth-protected-resource/mcp
+        status: verified
+      name: pCloud
+      slug: pcloud
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend
+      status: profiled
+      tags:
+      - Backup
+      - Cloud Storage
+      - File Sync
+      - Security
+      tier: observed
+      url: /providers/pcloud/
+    - agent_band: human-only
+      agent_readiness: 1.3
+      apps:
+      - rclone
+      band: emerging
+      in_catalog: true
+      kin_score: 18.5
       mcp:
         status: none
       name: Internxt
@@ -4135,13 +4139,29 @@ stack:
       - Privacy
       tier: observed
       url: /providers/internxt/
-    - agent_band: agent-aware
-      agent_readiness: 6.3
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - rclone
       band: emerging
       in_catalog: true
-      kin_score: 13.4
+      kin_score: 13.3
+      mcp: *id001
+      name: MEGA
+      slug: mega-nz
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend
+      status: profiled
+      tags: *id002
+      tier: observed
+      url: /providers/mega-nz/
+    - agent_band: human-only
+      agent_readiness: 3.4
+      apps:
+      - rclone
+      band: emerging
+      in_catalog: true
+      kin_score: 12.4
       mcp:
         status: unknown
       name: STRATO HiDrive
@@ -4160,25 +4180,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - rclone
-      band: emerging
-      in_catalog: true
-      kin_score: 13.0
-      mcp: *id001
-      name: MEGA
-      slug: mega-nz
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend
-      status: profiled
-      tags: *id002
-      tier: observed
-      url: /providers/mega-nz/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - rclone
       band: minimal
       in_catalog: true
-      kin_score: 6.5
+      kin_score: 6.7
       mcp:
         status: unknown
       name: Mail.ru Cloud
@@ -4199,7 +4203,26 @@ stack:
       - rclone
       band: minimal
       in_catalog: true
-      kin_score: 4.0
+      kin_score: 4.5
+      mcp:
+        status: none
+      name: GoFile
+      slug: gofile
+      sources:
+      - https://github.com/rclone/rclone/tree/master/backend
+      status: profiled
+      tags:
+      - File Sharing
+      - Public APIs
+      tier: observed
+      url: /providers/gofile/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - rclone
+      band: minimal
+      in_catalog: true
+      kin_score: 4.5
       mcp:
         status: none
       name: Internet Archive
@@ -4214,25 +4237,6 @@ stack:
       - Open Access
       tier: observed
       url: /providers/internet-archive/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - rclone
-      band: minimal
-      in_catalog: true
-      kin_score: 3.8
-      mcp:
-        status: none
-      name: GoFile
-      slug: gofile
-      sources:
-      - https://github.com/rclone/rclone/tree/master/backend
-      status: profiled
-      tags:
-      - File Sharing
-      - Public APIs
-      tier: observed
-      url: /providers/gofile/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -4282,7 +4286,7 @@ stack:
       - rclone
       band: minimal
       in_catalog: true
-      kin_score: 5.7
+      kin_score: 5.4
       mcp:
         status: none
       name: Storj
@@ -4299,12 +4303,12 @@ stack:
       tier: observed
       url: /providers/storj/
     - agent_band: human-only
-      agent_readiness: 2.8
+      agent_readiness: 4.0
       apps:
       - rclone
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 26.1
+      kin_score: 26.6
       mcp:
         status: none
       name: Sia
@@ -4328,12 +4332,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.5
+      agent_readiness: 51.8
       apps:
       - rclone
       band: exemplar
       in_catalog: true
-      kin_score: 82.0
+      kin_score: 85.6
       mcp:
         source: https://cloudinary.com/documentation/cloudinary_llm_mcp
         status: verified
@@ -4350,12 +4354,12 @@ stack:
       tier: observed
       url: /providers/cloudinary/
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 53.8
       apps:
       - rclone
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 35.7
+      kin_score: 57.5
       mcp:
         source: https://registry.npmjs.org/@imagekit/api-mcp
         status: verified
@@ -4385,7 +4389,7 @@ stack:
       - Nextcloud
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         status: none
       name: Paperless-ngx
@@ -4406,12 +4410,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 36.1
       apps:
       - rclone
       band: strong
       in_catalog: true
-      kin_score: 55.2
+      kin_score: 58.6
       mcp:
         status: none
       name: Google Photos
@@ -4456,13 +4460,13 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 42.5
       apps:
       - Box
       - Dropbox
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 75.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -4480,13 +4484,13 @@ stack:
       tier: declared
       url: /providers/microsoft-365/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - Box
       - Dropbox
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -4504,12 +4508,12 @@ stack:
       tier: declared
       url: /providers/google-workspace/
     - agent_band: agent-ready
-      agent_readiness: 31.6
+      agent_readiness: 34.5
       apps:
       - ownCloud Infinite Scale
       band: exemplar
       in_catalog: true
-      kin_score: 70.1
+      kin_score: 74.2
       mcp:
         source: https://github.com/microsoft/mcp
         status: documented
@@ -4525,13 +4529,13 @@ stack:
       - Office
       tier: declared
       url: /providers/microsoft-office/
-    - agent_band: agent-aware
-      agent_readiness: 20.0
+    - agent_band: agent-ready
+      agent_readiness: 30.4
       apps:
       - Nextcloud
       band: developing
       in_catalog: true
-      kin_score: 46.9
+      kin_score: 46.1
       mcp:
         status: none
       name: Overleaf
@@ -4550,9 +4554,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - ownCloud Infinite Scale
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 26.4
+      kin_score: 24.6
       mcp:
         status: none
       name: Collabora Online
@@ -4576,13 +4580,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Box
       - Dropbox
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -4600,13 +4604,13 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Box
       - Dropbox
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -4624,12 +4628,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 34.3
       apps:
       - Box
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 58.1
       mcp:
         source: https://support.pendo.io/hc/en-us/articles/41102236924955
         status: verified
@@ -4654,12 +4658,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Nextcloud
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -4676,12 +4680,12 @@ stack:
       tier: declared
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.3
       apps:
       - Nextcloud
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 65.5
       mcp:
         source: https://github.com/reddit/devvit-mcp
         status: verified
@@ -4698,12 +4702,12 @@ stack:
       tier: declared
       url: /providers/reddit/
     - agent_band: agent-aware
-      agent_readiness: 20.3
+      agent_readiness: 23.3
       apps:
       - Nextcloud
       band: thin
       in_catalog: true
-      kin_score: 36.9
+      kin_score: 33.6
       mcp:
         source: https://github.com/discourse/discourse-mcp
         status: verified
@@ -4724,7 +4728,7 @@ stack:
       - Nextcloud
       band: emerging
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 26.0
       mcp:
         status: none
       name: Mastodon
@@ -4748,12 +4752,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.5
+      agent_readiness: 42.1
       apps:
       - Box
       band: exemplar
       in_catalog: true
-      kin_score: 68.8
+      kin_score: 69.7
       mcp:
         source: https://github.com/PaloAltoNetworks/prisma-airs-mcp
         status: verified
@@ -4770,12 +4774,12 @@ stack:
       tier: declared
       url: /providers/palo-alto-networks/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 53.6
       apps:
       - Box
       band: strong
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 66.1
       mcp:
         status: none
       name: Splunk
@@ -4790,13 +4794,13 @@ stack:
       - Machine Data
       tier: declared
       url: /providers/splunk/
-    - agent_band: agent-ready
-      agent_readiness: 38.8
+    - agent_band: agent-aware
+      agent_readiness: 18.8
       apps:
       - Box
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.8
+      kin_score: 57.6
       mcp:
         source: https://github.com/Broadcom/rally-mcp-workflows
         status: verified
@@ -4821,13 +4825,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.9
+      agent_readiness: 72.5
       apps:
       - Box
       - Dropbox
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 84.5
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -4845,12 +4849,12 @@ stack:
       tier: declared
       url: /providers/adobe/
     - agent_band: agent-native
-      agent_readiness: 70.0
+      agent_readiness: 72.2
       apps:
       - Dropbox
       band: exemplar
       in_catalog: true
-      kin_score: 87.3
+      kin_score: 84.6
       mcp:
         source: https://www.canva.dev/docs/mcp/
         status: verified
@@ -4875,13 +4879,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Box
       - Dropbox
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -4899,12 +4903,12 @@ stack:
       tier: declared
       url: /providers/slack/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 27.3
       apps:
       - Nextcloud
       band: thin
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 38.6
       mcp:
         source: https://github.com/mattermost/mmctl-mcp
         status: verified
@@ -4929,13 +4933,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Dropbox
       - Syncthing
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -4953,12 +4957,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Seafile
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase (Crashlytics)
       slug: google-firebase
@@ -4977,12 +4981,12 @@ stack:
       via_parent: Contract Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 50.1
       apps:
       - Nextcloud
       band: exemplar
       in_catalog: true
-      kin_score: 71.5
+      kin_score: 79.7
       mcp:
         source: https://www.docusign.com/products/mcp
         status: documented
@@ -5004,7 +5008,7 @@ stack:
       - Nextcloud
       band: thin
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 30.7
       mcp:
         status: none
       name: Documenso
@@ -5028,12 +5032,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Dropbox
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -5050,12 +5054,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Box
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -5080,12 +5084,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - Nextcloud
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -5102,12 +5106,12 @@ stack:
       tier: declared
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 44.0
       apps:
       - Nextcloud
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 40.8
+      kin_score: 62.2
       mcp:
         source: https://www.openproject.org/docs/system-admin-guide/integrations/mcp-server/
         status: verified
@@ -5132,12 +5136,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Nextcloud
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -5154,12 +5158,12 @@ stack:
       tier: declared
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Nextcloud
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -5184,12 +5188,12 @@ stack:
       via_parent: Video Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Nextcloud
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -5205,12 +5209,12 @@ stack:
       tier: declared
       url: /providers/youtube/
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 34.3
       apps:
       - Nextcloud
       band: thin
       in_catalog: true
-      kin_score: 30.1
+      kin_score: 31.9
       mcp:
         status: none
       name: PeerTube
@@ -5233,13 +5237,13 @@ stack:
       url: /capabilities/maps-tiles/
       via_parent: Maps & Tiles
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.3
       apps:
       - Nextcloud
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 53.8
       mcp:
         status: none
       name: OpenStreetMap
@@ -5263,12 +5267,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.6
+      agent_readiness: 18.4
       apps:
       - Nextcloud
       band: developing
       in_catalog: true
-      kin_score: 39.8
+      kin_score: 40.0
       mcp:
         status: none
       name: Zammad
@@ -5292,12 +5296,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.0
+      agent_readiness: 46.4
       apps:
       - Dropbox
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 79.1
       mcp:
         source: https://github.com/autodesk-platform-services/aps-mcp-server-nodejs
         status: verified
@@ -5321,13 +5325,13 @@ stack:
       url: /capabilities/feature-flag-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.9
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - Box
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 44.4
       mcp:
         status: none
       name: Split
@@ -5356,7 +5360,7 @@ stack:
       - Box
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 11.8
       mcp:
         status: none
       name: Oracle NetSuite
@@ -5380,12 +5384,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 36.8
       apps:
       - Box
       band: strong
       in_catalog: true
-      kin_score: 54.7
+      kin_score: 62.0
       mcp:
         status: none
       name: Workday
@@ -5408,13 +5412,13 @@ stack:
       url: /capabilities/device-ip-location/
       via_parent: Device & IP Location
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.7
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - Syncthing
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 33.9
       mcp:
         status: none
       name: MaxMind
@@ -5438,12 +5442,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Box
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -5468,12 +5472,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 65.0
       apps:
       - Nextcloud
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 78.8
       mcp:
         source: https://developers.notion.com/docs/mcp
         status: verified
@@ -5503,7 +5507,7 @@ stack:
       - Nextcloud
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 67.1
       mcp:
         source: https://developers.miro.com/docs/miro-mcp
         status: verified
@@ -5528,12 +5532,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.1
+      agent_readiness: 44.5
       apps:
       - Nextcloud
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.4
+      kin_score: 76.1
       mcp:
         source: https://github.com/DeepL/deepl-mcp-server
         status: verified
@@ -5558,12 +5562,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 18.7
       apps:
       - Dropbox
       band: thin
       in_catalog: true
-      kin_score: 30.9
+      kin_score: 31.0
       mcp:
         status: none
       name: Adjust
@@ -5586,13 +5590,13 @@ stack:
       url: /capabilities/photo-image-libraries/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.8
+    - agent_band: agent-ready
+      agent_readiness: 32.2
       apps:
       - Nextcloud
       band: strong
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 63.8
       mcp:
         status: none
       name: GIPHY
@@ -5615,13 +5619,13 @@ stack:
       url: /capabilities/scheduling-appointment-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.6
+    - agent_band: agent-ready
+      agent_readiness: 40.6
       apps:
       - Dropbox
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 41.8
+      kin_score: 62.5
       mcp:
         status: none
       name: Reclaim.ai
@@ -5645,12 +5649,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 24.3
+      agent_readiness: 27.6
       apps:
       - Nextcloud
       band: thin
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 34.3
       mcp:
         status: none
       name: Grist
@@ -5674,12 +5678,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Dropbox
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -5704,12 +5708,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Dropbox
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -5733,13 +5737,13 @@ stack:
       url: /capabilities/process-automation-governance/
       via_parent: Process Automation Governance
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.3
+    - agent_band: agent-ready
+      agent_readiness: 29.1
       apps:
       - Nextcloud
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 58.0
+      kin_score: 66.9
       mcp:
         source: https://www.windmill.dev/docs/core_concepts/mcp
         status: documented
@@ -5766,14 +5770,14 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Box
       - Dropbox
       - Nextcloud
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -5792,13 +5796,13 @@ stack:
       tier: declared
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - Box
       - Dropbox
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -5816,13 +5820,13 @@ stack:
       tier: declared
       url: /providers/anthropic/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 43.2
       apps:
       - Box
       - Dropbox
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 74.3
       mcp:
         status: none
       name: Google Gemini
@@ -5839,12 +5843,12 @@ stack:
       tier: declared
       url: /providers/google-gemini/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 53.7
       apps:
       - Nextcloud
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 58.3
+      kin_score: 71.9
       mcp:
         source: https://github.com/replicate/replicate-mcp-code-mode
         status: verified
@@ -5861,33 +5865,12 @@ stack:
       tier: declared
       url: /providers/replicate/
     - agent_band: agent-ready
-      agent_readiness: 29.7
-      apps:
-      - Nextcloud
-      band: developing
-      in_catalog: true
-      kin_score: 47.8
-      mcp:
-        status: none
-      name: Aleph Alpha
-      slug: aleph-alpha
-      sources:
-      - https://api.github.com/search/repositories?q=org:nextcloud+integration_+in:name&per_page=100
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Company
-      - LLM
-      - Machine Learning
-      tier: declared
-      url: /providers/aleph-alpha/
-    - agent_band: agent-ready
-      agent_readiness: 39.4
+      agent_readiness: 48.9
       apps:
       - Dropbox
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 67.9
       mcp:
         status: none
       name: xAI (SpaceXAI)
@@ -5902,21 +5885,42 @@ stack:
       - LLM
       tier: declared
       url: /providers/xai/
+    - agent_band: agent-ready
+      agent_readiness: 33.9
+      apps:
+      - Nextcloud
+      band: developing
+      in_catalog: true
+      kin_score: 49.4
+      mcp:
+        status: none
+      name: Aleph Alpha
+      slug: aleph-alpha
+      sources:
+      - https://api.github.com/search/repositories?q=org:nextcloud+integration_+in:name&per_page=100
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Company
+      - LLM
+      - Machine Learning
+      tier: declared
+      url: /providers/aleph-alpha/
   layer: agent
 summary:
-  coverage_pct: 96.9
+  coverage_pct: 97.7
   declared_only: 49
   distinct_providers: 129
-  in_catalog: 125
+  in_catalog: 126
   mcp:
     documented: 3
     none: 52
     unchecked: 4
     verified: 62
   mcp_verified: 62
-  mean_kin_score: 46.7
+  mean_kin_score: 49.6
   observed: 80
-  queued: 4
+  queued: 3
   reference_apps: 8
 title: 'Cloud Storage & File Sync: application blueprint'
 ---

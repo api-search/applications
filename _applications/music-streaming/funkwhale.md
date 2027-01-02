@@ -68,11 +68,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.9
+    agent_band: agent-ready
+    agent_readiness: 31.8
     band: strong
     in_catalog: true
-    kin_score: 54.4
+    kin_score: 57.3
     mcp: &id001
       status: none
     slug: lastfm
@@ -102,7 +102,7 @@ integrations:
     agent_readiness: 1.7
     band: emerging
     in_catalog: true
-    kin_score: 25.4
+    kin_score: 22.2
     mcp: &id003
       status: none
     slug: libre-fm
@@ -130,9 +130,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 6.1
     mcp: &id005
       status: none
     slug: listenbrainz
@@ -162,7 +162,7 @@ integrations:
     agent_readiness: 4.4
     band: emerging
     in_catalog: true
-    kin_score: 20.1
+    kin_score: 20.3
     mcp: &id007
       status: unknown
     slug: maloja
@@ -188,11 +188,11 @@ integrations:
     via_parent: Audio & Music
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.2
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 33.4
+    band: developing
     in_catalog: true
-    kin_score: 38.2
+    kin_score: 45.4
     mcp: &id009
       status: none
     slug: musicbrainz
@@ -219,10 +219,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id011
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -250,10 +250,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.3
-    band: thin
+    agent_readiness: 58.5
+    band: developing
     in_catalog: true
-    kin_score: 39.2
+    kin_score: 50.0
     mcp: &id013
       source: https://typesense.org/docs/guide/typesense-cloud/mcp-server.html
       status: verified
@@ -278,11 +278,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/music-streaming/funkwhale/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 25.9
+- agent_band: agent-ready
+  agent_readiness: 31.8
   band: strong
   in_catalog: true
-  kin_score: 54.4
+  kin_score: 57.3
   mcp: *id001
   name: Last.fm
   slug: lastfm
@@ -293,7 +293,7 @@ providers:
   agent_readiness: 1.7
   band: emerging
   in_catalog: true
-  kin_score: 25.4
+  kin_score: 22.2
   mcp: *id003
   name: Libre.fm
   slug: libre-fm
@@ -302,9 +302,9 @@ providers:
   url: /providers/libre-fm/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 6.1
   mcp: *id005
   name: ListenBrainz
   slug: listenbrainz
@@ -315,18 +315,18 @@ providers:
   agent_readiness: 4.4
   band: emerging
   in_catalog: true
-  kin_score: 20.1
+  kin_score: 20.3
   mcp: *id007
   name: Maloja
   slug: maloja
   status: profiled
   tags: *id008
   url: /providers/maloja/
-- agent_band: agent-aware
-  agent_readiness: 27.2
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 33.4
+  band: developing
   in_catalog: true
-  kin_score: 38.2
+  kin_score: 45.4
   mcp: *id009
   name: MusicBrainz
   slug: musicbrainz
@@ -334,10 +334,10 @@ providers:
   tags: *id010
   url: /providers/musicbrainz/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id011
   name: Sentry
   slug: sentry-system
@@ -345,10 +345,10 @@ providers:
   tags: *id012
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 47.3
-  band: thin
+  agent_readiness: 58.5
+  band: developing
   in_catalog: true
-  kin_score: 39.2
+  kin_score: 50.0
   mcp: *id013
   name: Typesense
   slug: typesense

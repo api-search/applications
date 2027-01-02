@@ -68,10 +68,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id001
       status: none
     slug: apple
@@ -99,9 +99,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: minimal
+    band: emerging
     in_catalog: true
-    kin_score: 10.2
+    kin_score: 21.9
     mcp: &id003
       status: unknown
     slug: audible
@@ -140,7 +140,7 @@ integrations:
     - Audiobooks
     - Community
     - Company
-    - CoverArt
+    - Cover Art
     url: /providers/audiobookcovers/
   layer: domain
   name: AudiobookCovers
@@ -161,7 +161,7 @@ integrations:
     agent_readiness: 12.7
     band: emerging
     in_catalog: true
-    kin_score: 15.8
+    kin_score: 17.2
     mcp: &id007
       status: none
     slug: audnexus
@@ -191,7 +191,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.8
+    kin_score: 7.1
     mcp: &id009
       status: none
     slug: fantlab
@@ -218,10 +218,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.6
     band: strong
     in_catalog: true
-    kin_score: 54.5
+    kin_score: 56.7
     mcp: &id011
       status: none
     slug: google-books
@@ -247,11 +247,11 @@ integrations:
     via_parent: Audio & Music
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.2
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 33.4
+    band: developing
     in_catalog: true
-    kin_score: 38.2
+    kin_score: 45.4
     mcp: &id013
       status: none
     slug: musicbrainz
@@ -277,11 +277,11 @@ integrations:
     via_parent: News & Publishing
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 19.3
-    band: emerging
+    agent_band: agent-ready
+    agent_readiness: 29.9
+    band: thin
     in_catalog: true
-    kin_score: 22.4
+    kin_score: 39.0
     mcp: &id015
       status: unknown
     slug: open-library
@@ -306,10 +306,10 @@ noindex: false
 permalink: /applications/podcasts-audiobooks/audiobookshelf/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id001
   name: Apple (iTunes Search API)
   slug: apple
@@ -318,9 +318,9 @@ providers:
   url: /providers/apple/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: minimal
+  band: emerging
   in_catalog: true
-  kin_score: 10.2
+  kin_score: 21.9
   mcp: *id003
   name: Audible
   slug: audible
@@ -342,7 +342,7 @@ providers:
   agent_readiness: 12.7
   band: emerging
   in_catalog: true
-  kin_score: 15.8
+  kin_score: 17.2
   mcp: *id007
   name: Audnexus
   slug: audnexus
@@ -353,7 +353,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.8
+  kin_score: 7.1
   mcp: *id009
   name: FantLab
   slug: fantlab
@@ -361,32 +361,32 @@ providers:
   tags: *id010
   url: /providers/fantlab/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.6
   band: strong
   in_catalog: true
-  kin_score: 54.5
+  kin_score: 56.7
   mcp: *id011
   name: Google Books
   slug: google-books
   status: profiled
   tags: *id012
   url: /providers/google-books/
-- agent_band: agent-aware
-  agent_readiness: 27.2
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 33.4
+  band: developing
   in_catalog: true
-  kin_score: 38.2
+  kin_score: 45.4
   mcp: *id013
   name: MusicBrainz
   slug: musicbrainz
   status: profiled
   tags: *id014
   url: /providers/musicbrainz/
-- agent_band: agent-aware
-  agent_readiness: 19.3
-  band: emerging
+- agent_band: agent-ready
+  agent_readiness: 29.9
+  band: thin
   in_catalog: true
-  kin_score: 22.4
+  kin_score: 39.0
   mcp: *id015
   name: Open Library
   slug: open-library

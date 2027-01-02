@@ -69,10 +69,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id001
       status: none
     slug: apple
@@ -99,10 +99,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.2
+    agent_readiness: 38.0
     band: exemplar
     in_catalog: true
-    kin_score: 70.0
+    kin_score: 70.4
     mcp: &id003
       source: https://www.instructure.com/resources/infographic/context-king-mcp-explained
       status: documented
@@ -133,7 +133,7 @@ integrations:
     agent_readiness: 13.3
     band: emerging
     in_catalog: true
-    kin_score: 25.8
+    kin_score: 26.3
     mcp: &id005
       status: unknown
     slug: classlink
@@ -163,7 +163,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.5
+    kin_score: 14.0
     mcp: &id007
       status: unknown
     slug: classwallet
@@ -190,10 +190,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.4
+    agent_readiness: 34.4
     band: developing
     in_catalog: true
-    kin_score: 41.2
+    kin_score: 42.6
     mcp: &id009
       status: none
     slug: clever
@@ -223,7 +223,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 15.7
+    kin_score: 16.8
     mcp: &id011
       status: unchecked
     slug: facts-management
@@ -250,10 +250,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.8
+    agent_readiness: 38.2
     band: exemplar
     in_catalog: true
-    kin_score: 72.6
+    kin_score: 73.9
     mcp: &id013
       source: https://developers.google.com/workspace/classroom/guides/mcp/configure-mcp-server
       status: verified
@@ -281,10 +281,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_readiness: 42.5
     band: exemplar
     in_catalog: true
-    kin_score: 76.1
+    kin_score: 75.5
     mcp: &id015
       source: https://github.com/microsoft/mcp
       status: verified
@@ -315,7 +315,7 @@ integrations:
     agent_readiness: 35.7
     band: developing
     in_catalog: true
-    kin_score: 45.8
+    kin_score: 43.6
     mcp: &id017
       status: unchecked
     slug: paysimple
@@ -342,10 +342,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.6
+    agent_readiness: 38.8
     band: developing
     in_catalog: true
-    kin_score: 47.5
+    kin_score: 50.1
     mcp: &id019
       status: none
     slug: renaissance
@@ -375,7 +375,7 @@ integrations:
     agent_readiness: 28.2
     band: emerging
     in_catalog: true
-    kin_score: 23.8
+    kin_score: 25.2
     mcp: &id021
       status: unknown
     slug: schoology
@@ -399,10 +399,10 @@ noindex: false
 permalink: /applications/school-admin-sis/gradelink/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id001
   name: Apple School Manager
   slug: apple
@@ -410,10 +410,10 @@ providers:
   tags: *id002
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 34.2
+  agent_readiness: 38.0
   band: exemplar
   in_catalog: true
-  kin_score: 70.0
+  kin_score: 70.4
   mcp: *id003
   name: Canvas LMS
   slug: canvas
@@ -424,7 +424,7 @@ providers:
   agent_readiness: 13.3
   band: emerging
   in_catalog: true
-  kin_score: 25.8
+  kin_score: 26.3
   mcp: *id005
   name: ClassLink
   slug: classlink
@@ -435,7 +435,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.5
+  kin_score: 14.0
   mcp: *id007
   name: ClassWallet
   slug: classwallet
@@ -443,10 +443,10 @@ providers:
   tags: *id008
   url: /providers/classwallet/
 - agent_band: agent-ready
-  agent_readiness: 31.4
+  agent_readiness: 34.4
   band: developing
   in_catalog: true
-  kin_score: 41.2
+  kin_score: 42.6
   mcp: *id009
   name: Clever
   slug: clever
@@ -457,7 +457,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 15.7
+  kin_score: 16.8
   mcp: *id011
   name: FACTS Tuition Management
   slug: facts-management
@@ -465,10 +465,10 @@ providers:
   tags: *id012
   url: /providers/facts-management/
 - agent_band: agent-ready
-  agent_readiness: 37.8
+  agent_readiness: 38.2
   band: exemplar
   in_catalog: true
-  kin_score: 72.6
+  kin_score: 73.9
   mcp: *id013
   name: Google Classroom
   slug: google-classroom
@@ -476,10 +476,10 @@ providers:
   tags: *id014
   url: /providers/google-classroom/
 - agent_band: agent-ready
-  agent_readiness: 36.3
+  agent_readiness: 42.5
   band: exemplar
   in_catalog: true
-  kin_score: 76.1
+  kin_score: 75.5
   mcp: *id015
   name: Microsoft 365 (School Data Sync)
   slug: microsoft-365
@@ -490,7 +490,7 @@ providers:
   agent_readiness: 35.7
   band: developing
   in_catalog: true
-  kin_score: 45.8
+  kin_score: 43.6
   mcp: *id017
   name: PaySimple
   slug: paysimple
@@ -498,10 +498,10 @@ providers:
   tags: *id018
   url: /providers/paysimple/
 - agent_band: agent-ready
-  agent_readiness: 33.6
+  agent_readiness: 38.8
   band: developing
   in_catalog: true
-  kin_score: 47.5
+  kin_score: 50.1
   mcp: *id019
   name: Renaissance (RDI)
   slug: renaissance
@@ -512,7 +512,7 @@ providers:
   agent_readiness: 28.2
   band: emerging
   in_catalog: true
-  kin_score: 23.8
+  kin_score: 25.2
   mcp: *id021
   name: Schoology
   slug: schoology

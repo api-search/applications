@@ -40,10 +40,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.5
+    agent_readiness: 30.5
     band: exemplar
     in_catalog: true
-    kin_score: 75.2
+    kin_score: 77.8
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -71,10 +71,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.8
+    agent_readiness: 38.3
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 72.1
     mcp: &id003
       source: https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/tools/azure-container-registry
       status: verified
@@ -102,10 +102,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.7
-    band: strong
+    agent_readiness: 39.4
+    band: exemplar
     in_catalog: true
-    kin_score: 65.4
+    kin_score: 71.8
     mcp: &id007
       status: none
     slug: google-artifact-registry
@@ -135,7 +135,7 @@ integrations:
     agent_readiness: 32.7
     band: strong
     in_catalog: true
-    kin_score: 61.8
+    kin_score: 61.6
     mcp: &id005
       source: https://github.com/github/github-mcp-server
       status: documented
@@ -161,10 +161,10 @@ noindex: false
 permalink: /applications/security-scanning/trivy/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 29.5
+  agent_readiness: 30.5
   band: exemplar
   in_catalog: true
-  kin_score: 75.2
+  kin_score: 77.8
   mcp: *id001
   name: Amazon ECR
   slug: amazon-ecr
@@ -172,10 +172,10 @@ providers:
   tags: *id002
   url: /providers/amazon-ecr/
 - agent_band: agent-ready
-  agent_readiness: 28.8
+  agent_readiness: 38.3
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 72.1
   mcp: *id003
   name: Azure Container Registry
   slug: azure-container-registry
@@ -186,7 +186,7 @@ providers:
   agent_readiness: 32.7
   band: strong
   in_catalog: true
-  kin_score: 61.8
+  kin_score: 61.6
   mcp: *id005
   name: GitHub Container Registry
   slug: github-container-registry
@@ -194,10 +194,10 @@ providers:
   tags: *id006
   url: /providers/github-container-registry/
 - agent_band: agent-ready
-  agent_readiness: 37.7
-  band: strong
+  agent_readiness: 39.4
+  band: exemplar
   in_catalog: true
-  kin_score: 65.4
+  kin_score: 71.8
   mcp: *id007
   name: Google Artifact Registry / GCR
   slug: google-artifact-registry

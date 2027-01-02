@@ -145,10 +145,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.3
+    agent_readiness: 18.7
     band: thin
     in_catalog: true
-    kin_score: 30.9
+    kin_score: 31.0
     mcp: &id001
       status: none
     slug: adjust
@@ -175,10 +175,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 48.3
-    band: strong
+    agent_readiness: 40.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.3
+    kin_score: 67.0
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -206,10 +206,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
-    band: strong
+    agent_readiness: 60.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 73.1
     mcp: &id005
       source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
       status: verified
@@ -237,10 +237,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id007
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -268,10 +268,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id009
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -302,7 +302,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 31.0
     mcp: &id011
       status: none
     slug: branch-io
@@ -329,7 +329,7 @@ integrations:
     agent_readiness: 26.0
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 61.0
     mcp: &id013
       status: none
     slug: getcensus
@@ -356,10 +356,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.9
+    agent_readiness: 38.4
     band: strong
     in_catalog: true
-    kin_score: 62.2
+    kin_score: 63.3
     mcp: &id015
       status: none
     slug: criteo
@@ -385,11 +385,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id017
       status: none
     slug: facebook
@@ -416,10 +416,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.1
+    agent_readiness: 40.8
     band: exemplar
     in_catalog: true
-    kin_score: 73.4
+    kin_score: 71.9
     mcp: &id019
       source: https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
       status: verified
@@ -447,10 +447,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id021
       status: none
     slug: google-gemini
@@ -477,10 +477,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.8
+    agent_readiness: 62.2
     band: exemplar
     in_catalog: true
-    kin_score: 66.9
+    kin_score: 69.3
     mcp: &id023
       source: https://hightouch.com/docs/ai-integrations/mcp
       status: documented
@@ -507,17 +507,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 1.3
+    band: emerging
+    in_catalog: true
+    kin_score: 24.0
     mcp: &id025
       status: unchecked
     slug: kochava
-    status: queued for profiling
-    tags: &id026 []
-    url: null
+    status: profiled
+    tags: &id026
+    - Advertising
+    - Analytics
+    - Attribution
+    - Marketing
+    url: /providers/kochava/
   layer: domain
   name: Kochava
   provider: kochava
@@ -534,10 +538,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.5
+    agent_readiness: 46.0
     band: exemplar
     in_catalog: true
-    kin_score: 77.8
+    kin_score: 78.0
     mcp: &id027
       status: none
     slug: linkedin
@@ -564,16 +568,17 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 44.3
-    band: developing
+    agent_readiness: 49.0
+    band: exemplar
     in_catalog: true
-    kin_score: 52.8
+    kin_score: 68.6
     mcp: &id029
       status: none
     slug: lob
     status: profiled
     tags: &id030
     - Address Verification
+    - Automation
     - Direct Mail
     - Print
     url: /providers/lob/
@@ -593,10 +598,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.7
-    band: strong
+    agent_readiness: 46.9
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 67.1
     mcp: &id031
       source: https://docs.mixpanel.com/docs/features/mcp
       status: verified
@@ -624,10 +629,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
-    band: strong
+    agent_readiness: 44.6
+    band: developing
     in_catalog: true
-    kin_score: 59.5
+    kin_score: 51.7
     mcp: &id033
       status: none
     slug: mparticle
@@ -654,10 +659,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id035
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -685,10 +690,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.6
+    agent_readiness: 62.8
     band: exemplar
     in_catalog: true
-    kin_score: 78.1
+    kin_score: 78.6
     mcp: &id037
       source: https://support.optimizely.com/hc/en-us/articles/45320607594893
       status: documented
@@ -716,10 +721,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.6
-    band: developing
+    agent_readiness: 42.3
+    band: strong
     in_catalog: true
-    kin_score: 47.7
+    kin_score: 59.5
     mcp: &id039
       source: https://developers.pinterest.com/about-pinterest-mcp/
       status: verified
@@ -747,10 +752,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
+    agent_readiness: 57.7
     band: exemplar
     in_catalog: true
-    kin_score: 79.1
+    kin_score: 77.7
     mcp: &id041
       source: https://github.com/rudderlabs/rudderstack-mcp
       status: verified
@@ -781,7 +786,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id043
       status: none
     slug: segment
@@ -808,10 +813,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.9
+    agent_readiness: 49.7
     band: strong
     in_catalog: true
-    kin_score: 65.9
+    kin_score: 65.7
     mcp: &id045
       status: none
     slug: singular
@@ -838,10 +843,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.1
+    agent_readiness: 49.0
     band: strong
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 66.0
     mcp: &id047
       status: none
     slug: snapchat
@@ -868,10 +873,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 44.9
+    agent_readiness: 49.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.3
+    kin_score: 81.9
     mcp: &id049
       source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
       status: verified
@@ -899,7 +904,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -930,17 +935,17 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: exemplar
+    agent_readiness: 34.3
+    band: strong
     in_catalog: true
-    kin_score: 66.5
+    kin_score: 66.3
     mcp: &id053
       source: https://docs.tealium.com/server-side/config-mcp/about-config-mcp/
       status: documented
     slug: tealium
     status: profiled
     tags: &id054
-    - AudienceStream
+    - Audience Stream
     - CDP
     - Customer Data Platform
     - Tag Management
@@ -961,10 +966,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.3
+    agent_readiness: 43.6
     band: strong
     in_catalog: true
-    kin_score: 57.5
+    kin_score: 58.0
     mcp: &id055
       status: none
     slug: trade-desk
@@ -990,11 +995,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_band: agent-ready
+    agent_readiness: 37.0
     band: developing
     in_catalog: true
-    kin_score: 40.5
+    kin_score: 45.5
     mcp: &id057
       status: none
     slug: tiktok
@@ -1021,10 +1026,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id059
       source: https://zapier.com/mcp
       status: verified
@@ -1052,10 +1057,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 36.6
     band: exemplar
     in_catalog: true
-    kin_score: 72.4
+    kin_score: 77.2
     mcp: &id061
       status: none
     slug: zendesk
@@ -1080,10 +1085,10 @@ noindex: false
 permalink: /applications/marketing-automation/braze/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 23.3
+  agent_readiness: 18.7
   band: thin
   in_catalog: true
-  kin_score: 30.9
+  kin_score: 31.0
   mcp: *id001
   name: Adjust
   slug: adjust
@@ -1091,10 +1096,10 @@ providers:
   tags: *id002
   url: /providers/adjust/
 - agent_band: agent-native
-  agent_readiness: 48.3
-  band: strong
+  agent_readiness: 40.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.3
+  kin_score: 67.0
   mcp: *id003
   name: Amazon Bedrock
   slug: amazon-bedrock
@@ -1102,10 +1107,10 @@ providers:
   tags: *id004
   url: /providers/amazon-bedrock/
 - agent_band: agent-ready
-  agent_readiness: 56.9
-  band: strong
+  agent_readiness: 60.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   mcp: *id005
   name: Amplitude
   slug: amplitude
@@ -1113,10 +1118,10 @@ providers:
   tags: *id006
   url: /providers/amplitude/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id007
   name: Anthropic
   slug: anthropic
@@ -1124,10 +1129,10 @@ providers:
   tags: *id008
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id009
   name: AppsFlyer
   slug: appsflyer
@@ -1138,7 +1143,7 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 31.0
   mcp: *id011
   name: Branch (branch.io)
   slug: branch-io
@@ -1149,7 +1154,7 @@ providers:
   agent_readiness: 26.0
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 61.0
   mcp: *id013
   name: Census (Fivetran Activations)
   slug: getcensus
@@ -1157,21 +1162,21 @@ providers:
   tags: *id014
   url: /providers/getcensus/
 - agent_band: agent-ready
-  agent_readiness: 38.9
+  agent_readiness: 38.4
   band: strong
   in_catalog: true
-  kin_score: 62.2
+  kin_score: 63.3
   mcp: *id015
   name: Criteo
   slug: criteo
   status: profiled
   tags: *id016
   url: /providers/criteo/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id017
   name: Facebook
   slug: facebook
@@ -1179,10 +1184,10 @@ providers:
   tags: *id018
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 42.1
+  agent_readiness: 40.8
   band: exemplar
   in_catalog: true
-  kin_score: 73.4
+  kin_score: 71.9
   mcp: *id019
   name: Google
   slug: google-ads
@@ -1190,10 +1195,10 @@ providers:
   tags: *id020
   url: /providers/google-ads/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id021
   name: Google Gemini
   slug: google-gemini
@@ -1201,32 +1206,32 @@ providers:
   tags: *id022
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 62.8
+  agent_readiness: 62.2
   band: exemplar
   in_catalog: true
-  kin_score: 66.9
+  kin_score: 69.3
   mcp: *id023
   name: Hightouch
   slug: hightouch
   status: profiled
   tags: *id024
   url: /providers/hightouch/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 1.3
+  band: emerging
+  in_catalog: true
+  kin_score: 24.0
   mcp: *id025
   name: Kochava
   slug: kochava
-  status: queued for profiling
+  status: profiled
   tags: *id026
-  url: null
+  url: /providers/kochava/
 - agent_band: agent-ready
-  agent_readiness: 46.5
+  agent_readiness: 46.0
   band: exemplar
   in_catalog: true
-  kin_score: 77.8
+  kin_score: 78.0
   mcp: *id027
   name: LinkedIn
   slug: linkedin
@@ -1234,10 +1239,10 @@ providers:
   tags: *id028
   url: /providers/linkedin/
 - agent_band: agent-native
-  agent_readiness: 44.3
-  band: developing
+  agent_readiness: 49.0
+  band: exemplar
   in_catalog: true
-  kin_score: 52.8
+  kin_score: 68.6
   mcp: *id029
   name: Lob
   slug: lob
@@ -1245,10 +1250,10 @@ providers:
   tags: *id030
   url: /providers/lob/
 - agent_band: agent-ready
-  agent_readiness: 47.7
-  band: strong
+  agent_readiness: 46.9
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 67.1
   mcp: *id031
   name: Mixpanel
   slug: mixpanel
@@ -1256,10 +1261,10 @@ providers:
   tags: *id032
   url: /providers/mixpanel/
 - agent_band: agent-ready
-  agent_readiness: 44.8
-  band: strong
+  agent_readiness: 44.6
+  band: developing
   in_catalog: true
-  kin_score: 59.5
+  kin_score: 51.7
   mcp: *id033
   name: mParticle
   slug: mparticle
@@ -1267,10 +1272,10 @@ providers:
   tags: *id034
   url: /providers/mparticle/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id035
   name: OpenAI
   slug: openai
@@ -1278,10 +1283,10 @@ providers:
   tags: *id036
   url: /providers/openai/
 - agent_band: agent-ready
-  agent_readiness: 61.6
+  agent_readiness: 62.8
   band: exemplar
   in_catalog: true
-  kin_score: 78.1
+  kin_score: 78.6
   mcp: *id037
   name: Optimizely
   slug: optimizely
@@ -1289,10 +1294,10 @@ providers:
   tags: *id038
   url: /providers/optimizely/
 - agent_band: agent-ready
-  agent_readiness: 37.6
-  band: developing
+  agent_readiness: 42.3
+  band: strong
   in_catalog: true
-  kin_score: 47.7
+  kin_score: 59.5
   mcp: *id039
   name: Pinterest
   slug: pinterest
@@ -1300,10 +1305,10 @@ providers:
   tags: *id040
   url: /providers/pinterest/
 - agent_band: agent-ready
-  agent_readiness: 56.9
+  agent_readiness: 57.7
   band: exemplar
   in_catalog: true
-  kin_score: 79.1
+  kin_score: 77.7
   mcp: *id041
   name: RudderStack
   slug: rudderstack
@@ -1314,7 +1319,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id043
   name: Segment
   slug: segment
@@ -1322,10 +1327,10 @@ providers:
   tags: *id044
   url: /providers/segment/
 - agent_band: agent-ready
-  agent_readiness: 48.9
+  agent_readiness: 49.7
   band: strong
   in_catalog: true
-  kin_score: 65.9
+  kin_score: 65.7
   mcp: *id045
   name: Singular
   slug: singular
@@ -1333,10 +1338,10 @@ providers:
   tags: *id046
   url: /providers/singular/
 - agent_band: agent-ready
-  agent_readiness: 47.1
+  agent_readiness: 49.0
   band: strong
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 66.0
   mcp: *id047
   name: Snapchat
   slug: snapchat
@@ -1344,10 +1349,10 @@ providers:
   tags: *id048
   url: /providers/snapchat/
 - agent_band: agent-native
-  agent_readiness: 44.9
+  agent_readiness: 49.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.3
+  kin_score: 81.9
   mcp: *id049
   name: Snowflake
   slug: snowflake
@@ -1355,7 +1360,7 @@ providers:
   tags: *id050
   url: /providers/snowflake/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -1366,10 +1371,10 @@ providers:
   tags: *id052
   url: /providers/stripe/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: exemplar
+  agent_readiness: 34.3
+  band: strong
   in_catalog: true
-  kin_score: 66.5
+  kin_score: 66.3
   mcp: *id053
   name: Tealium
   slug: tealium
@@ -1377,21 +1382,21 @@ providers:
   tags: *id054
   url: /providers/tealium/
 - agent_band: agent-ready
-  agent_readiness: 43.3
+  agent_readiness: 43.6
   band: strong
   in_catalog: true
-  kin_score: 57.5
+  kin_score: 58.0
   mcp: *id055
   name: The Trade Desk
   slug: trade-desk
   status: profiled
   tags: *id056
   url: /providers/trade-desk/
-- agent_band: agent-aware
-  agent_readiness: 19.2
+- agent_band: agent-ready
+  agent_readiness: 37.0
   band: developing
   in_catalog: true
-  kin_score: 40.5
+  kin_score: 45.5
   mcp: *id057
   name: TikTok
   slug: tiktok
@@ -1399,10 +1404,10 @@ providers:
   tags: *id058
   url: /providers/tiktok/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id059
   name: Zapier
   slug: zapier
@@ -1410,10 +1415,10 @@ providers:
   tags: *id060
   url: /providers/zapier/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 36.6
   band: exemplar
   in_catalog: true
-  kin_score: 72.4
+  kin_score: 77.2
   mcp: *id061
   name: Zendesk
   slug: zendesk

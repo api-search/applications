@@ -63,10 +63,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.0
+    agent_readiness: 52.2
     band: strong
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 65.6
     mcp: &id001
       source: https://github.com/adobe/cq-quickstart-mcp-server
       status: verified
@@ -93,11 +93,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.5
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 33.7
+    band: strong
     in_catalog: true
-    kin_score: 40.0
+    kin_score: 58.2
     mcp: &id003
       status: none
     slug: apptentive
@@ -124,10 +124,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.8
+    agent_readiness: 47.3
     band: exemplar
     in_catalog: true
-    kin_score: 85.6
+    kin_score: 85.8
     mcp: &id005
       source: https://github.com/dynatrace-oss/dynatrace-mcp
       status: verified
@@ -179,21 +179,21 @@ noindex: false
 permalink: /applications/travel-booking/tripit/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.0
+  agent_readiness: 52.2
   band: strong
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 65.6
   mcp: *id001
   name: Adobe Experience Cloud
   slug: adobe-experience-cloud
   status: profiled
   tags: *id002
   url: /providers/adobe-experience-cloud/
-- agent_band: agent-aware
-  agent_readiness: 25.5
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 33.7
+  band: strong
   in_catalog: true
-  kin_score: 40.0
+  kin_score: 58.2
   mcp: *id003
   name: Apptentive (Alchemer Mobile)
   slug: apptentive
@@ -201,10 +201,10 @@ providers:
   tags: *id004
   url: /providers/apptentive/
 - agent_band: agent-ready
-  agent_readiness: 43.8
+  agent_readiness: 47.3
   band: exemplar
   in_catalog: true
-  kin_score: 85.6
+  kin_score: 85.8
   mcp: *id005
   name: Dynatrace
   slug: dynatrace

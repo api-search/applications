@@ -34,11 +34,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 20.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 29.6
+    band: strong
     in_catalog: true
-    kin_score: 34.7
+    kin_score: 66.0
     mcp: &id001
       status: none
     slug: duo-security
@@ -62,11 +62,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/identity-access/authelia/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 20.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 29.6
+  band: strong
   in_catalog: true
-  kin_score: 34.7
+  kin_score: 66.0
   mcp: *id001
   name: Duo Security
   slug: duo-security

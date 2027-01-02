@@ -59,10 +59,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 12.0
+    agent_readiness: 26.8
     band: emerging
     in_catalog: true
-    kin_score: 17.9
+    kin_score: 21.6
     mcp: &id002
       status: none
     slug: comscore
@@ -89,10 +89,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id004
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -120,10 +120,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id006
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -166,10 +166,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id008
       status: none
     slug: google-tag-manager
@@ -199,7 +199,7 @@ integrations:
     agent_readiness: 35.2
     band: developing
     in_catalog: true
-    kin_score: 45.8
+    kin_score: 46.3
     mcp: &id010
       source: https://docs.luciq.ai/product-guides-and-integrations/product-guides/ai-features.md
       status: documented
@@ -225,10 +225,10 @@ noindex: false
 permalink: /applications/real-estate-home-search/rightmove/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 12.0
+  agent_readiness: 26.8
   band: emerging
   in_catalog: true
-  kin_score: 17.9
+  kin_score: 21.6
   mcp: *id002
   name: Comscore
   slug: comscore
@@ -236,10 +236,10 @@ providers:
   tags: *id003
   url: /providers/comscore/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id004
   name: Firebase (Crashlytics)
   slug: google-firebase
@@ -247,10 +247,10 @@ providers:
   tags: *id005
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id006
   name: Google Analytics
   slug: google-analytics
@@ -258,10 +258,10 @@ providers:
   tags: *id007
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id008
   name: Google Tag Manager
   slug: google-tag-manager
@@ -272,7 +272,7 @@ providers:
   agent_readiness: 35.2
   band: developing
   in_catalog: true
-  kin_score: 45.8
+  kin_score: 46.3
   mcp: *id010
   name: Instabug (Luciq)
   slug: instabug

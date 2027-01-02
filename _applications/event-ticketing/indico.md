@@ -97,10 +97,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id001
       status: none
     slug: apple
@@ -127,10 +127,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.5
+    agent_readiness: 41.3
     band: strong
     in_catalog: true
-    kin_score: 61.3
+    kin_score: 64.7
     mcp: &id003
       source: https://developers.google.com/pay-wallet/ai-tools/mcp-server/mcp-server
       status: verified
@@ -159,9 +159,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 17.5
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 31.1
+    kin_score: 41.3
     mcp: &id005
       status: none
     slug: hcaptcha
@@ -188,10 +188,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.3
+    agent_readiness: 50.9
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 73.3
     mcp: &id007
       source: https://github.com/matomo-org/plugin-McpServer
       status: verified
@@ -219,10 +219,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.0
+    agent_readiness: 32.9
     band: developing
     in_catalog: true
-    kin_score: 44.9
+    kin_score: 45.2
     mcp: &id009
       source: https://github.com/owncloud/ocis-mcp-server
       status: verified
@@ -249,11 +249,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id011
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -281,10 +281,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: strong
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.7
     mcp: &id013
       status: none
     slug: google-recaptcha
@@ -311,10 +311,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id015
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -342,20 +342,20 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.5
+    agent_readiness: 41.6
     band: developing
     in_catalog: true
-    kin_score: 54.0
+    kin_score: 52.9
     mcp: &id017
       status: none
-    slug: wordline
+    slug: worldline
     status: profiled
     tags: &id018
     - Acquiring
-    - Issuing
-    - Payment Processing
+    - Financial Services
+    - Partners
     - Payments
-    url: /providers/wordline/
+    url: /providers/worldline/
   layer: common
   name: SIXPay Saferpay
   provider: wordline
@@ -372,7 +372,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -403,10 +403,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.8
+    agent_readiness: 57.6
     band: strong
     in_catalog: true
-    kin_score: 57.1
+    kin_score: 63.4
     mcp: &id021
       source: https://developers.zoom.us/docs/mcp/
       status: verified
@@ -432,10 +432,10 @@ noindex: false
 permalink: /applications/event-ticketing/indico/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id001
   name: Apple Wallet
   slug: apple
@@ -443,10 +443,10 @@ providers:
   tags: *id002
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 40.5
+  agent_readiness: 41.3
   band: strong
   in_catalog: true
-  kin_score: 61.3
+  kin_score: 64.7
   mcp: *id003
   name: Google Wallet
   slug: google-wallet
@@ -455,9 +455,9 @@ providers:
   url: /providers/google-wallet/
 - agent_band: agent-aware
   agent_readiness: 17.5
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 31.1
+  kin_score: 41.3
   mcp: *id005
   name: hCaptcha
   slug: hcaptcha
@@ -465,10 +465,10 @@ providers:
   tags: *id006
   url: /providers/hcaptcha/
 - agent_band: agent-ready
-  agent_readiness: 41.3
+  agent_readiness: 50.9
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 73.3
   mcp: *id007
   name: Matomo (Piwik)
   slug: matomo
@@ -476,21 +476,21 @@ providers:
   tags: *id008
   url: /providers/matomo/
 - agent_band: agent-ready
-  agent_readiness: 31.0
+  agent_readiness: 32.9
   band: developing
   in_catalog: true
-  kin_score: 44.9
+  kin_score: 45.2
   mcp: *id009
   name: ownCloud
   slug: owncloud
   status: profiled
   tags: *id010
   url: /providers/owncloud/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id011
   name: PayPal
   slug: paypal
@@ -498,10 +498,10 @@ providers:
   tags: *id012
   url: /providers/paypal/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: strong
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.7
   mcp: *id013
   name: reCAPTCHA
   slug: google-recaptcha
@@ -509,10 +509,10 @@ providers:
   tags: *id014
   url: /providers/google-recaptcha/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id015
   name: Sentry
   slug: sentry-system
@@ -520,18 +520,18 @@ providers:
   tags: *id016
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 41.5
+  agent_readiness: 41.6
   band: developing
   in_catalog: true
-  kin_score: 54.0
+  kin_score: 52.9
   mcp: *id017
   name: SIXPay Saferpay
-  slug: wordline
+  slug: worldline
   status: profiled
   tags: *id018
-  url: /providers/wordline/
+  url: /providers/worldline/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -542,10 +542,10 @@ providers:
   tags: *id020
   url: /providers/stripe/
 - agent_band: agent-ready
-  agent_readiness: 56.8
+  agent_readiness: 57.6
   band: strong
   in_catalog: true
-  kin_score: 57.1
+  kin_score: 63.4
   mcp: *id021
   name: Zoom
   slug: zoom

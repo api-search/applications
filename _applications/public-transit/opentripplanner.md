@@ -71,10 +71,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
+    agent_readiness: 38.0
     band: exemplar
     in_catalog: true
-    kin_score: 77.2
+    kin_score: 76.2
     mcp: &id001
       source: https://raw.githubusercontent.com/microsoft/mcp/main/servers/Azure.Mcp.Server/README.md
       status: verified
@@ -102,10 +102,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.4
+    agent_readiness: 38.1
     band: thin
     in_catalog: true
-    kin_score: 35.6
+    kin_score: 36.3
     mcp: &id003
       status: unchecked
     slug: bikeep
@@ -135,7 +135,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.6
+    kin_score: 3.4
     mcp: &id005
       status: unchecked
     slug: bikely
@@ -162,10 +162,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
-    band: strong
+    agent_readiness: 42.5
+    band: exemplar
     in_catalog: true
-    kin_score: 64.1
+    kin_score: 73.7
     mcp: &id007
       source: https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp
       status: verified
@@ -193,10 +193,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id009
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -224,10 +224,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.3
+    agent_readiness: 21.5
     band: strong
     in_catalog: true
-    kin_score: 58.3
+    kin_score: 59.1
     mcp: &id011
       status: none
     slug: hivemq
@@ -280,7 +280,7 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
     kin_score: 4.5
@@ -309,11 +309,11 @@ integrations:
     via_parent: Ground Transport
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 21.3
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 48.1
+    band: strong
     in_catalog: true
-    kin_score: 49.0
+    kin_score: 61.3
     mcp: &id017
       status: none
     slug: uber
@@ -338,10 +338,10 @@ noindex: false
 permalink: /applications/public-transit/opentripplanner/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 35.0
+  agent_readiness: 38.0
   band: exemplar
   in_catalog: true
-  kin_score: 77.2
+  kin_score: 76.2
   mcp: *id001
   name: Azure Service Bus
   slug: azure-service-bus
@@ -349,10 +349,10 @@ providers:
   tags: *id002
   url: /providers/azure-service-bus/
 - agent_band: agent-ready
-  agent_readiness: 42.4
+  agent_readiness: 38.1
   band: thin
   in_catalog: true
-  kin_score: 35.6
+  kin_score: 36.3
   mcp: *id003
   name: Bikeep
   slug: bikeep
@@ -363,7 +363,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.6
+  kin_score: 3.4
   mcp: *id005
   name: Bikely
   slug: bikely
@@ -371,10 +371,10 @@ providers:
   tags: *id006
   url: /providers/bikely/
 - agent_band: agent-ready
-  agent_readiness: 38.0
-  band: strong
+  agent_readiness: 42.5
+  band: exemplar
   in_catalog: true
-  kin_score: 64.1
+  kin_score: 73.7
   mcp: *id007
   name: Google Cloud Pub/Sub
   slug: google-cloud-pubsub
@@ -382,10 +382,10 @@ providers:
   tags: *id008
   url: /providers/google-cloud-pubsub/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id009
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -393,10 +393,10 @@ providers:
   tags: *id010
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-aware
-  agent_readiness: 21.3
+  agent_readiness: 21.5
   band: strong
   in_catalog: true
-  kin_score: 58.3
+  kin_score: 59.1
   mcp: *id011
   name: HiveMQ MQTT client
   slug: hivemq
@@ -415,7 +415,7 @@ providers:
   tags: *id014
   url: null
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
   kin_score: 4.5
@@ -425,11 +425,11 @@ providers:
   status: profiled
   tags: *id016
   url: /providers/parkapi/
-- agent_band: agent-aware
-  agent_readiness: 21.3
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 48.1
+  band: strong
   in_catalog: true
-  kin_score: 49.0
+  kin_score: 61.3
   mcp: *id017
   name: Uber
   slug: uber

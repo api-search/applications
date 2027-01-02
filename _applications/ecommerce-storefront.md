@@ -1295,12 +1295,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 36.3
       apps:
       - Shopify
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 71.7
       mcp:
         status: none
       name: FedEx
@@ -1316,33 +1316,12 @@ stack:
       tier: declared
       url: /providers/fedex/
     - agent_band: agent-native
-      agent_readiness: 39.5
+      agent_readiness: 44.0
       apps:
       - Shopify
       band: developing
       in_catalog: true
-      kin_score: 52.3
-      mcp:
-        status: none
-      name: DHL
-      slug: dhl
-      sources:
-      - https://www.shopify.com/shipping
-      status: profiled
-      tags:
-      - E-Commerce
-      - Freight
-      - Logistics
-      - Shipping
-      tier: declared
-      url: /providers/dhl/
-    - agent_band: agent-native
-      agent_readiness: 51.8
-      apps:
-      - Shopify
-      band: developing
-      in_catalog: true
-      kin_score: 52.0
+      kin_score: 50.9
       mcp:
         status: none
       name: USPS
@@ -1358,12 +1337,33 @@ stack:
       tier: declared
       url: /providers/usps/
     - agent_band: agent-ready
-      agent_readiness: 29.2
+      agent_readiness: 40.3
       apps:
       - Shopify
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 27.9
+      kin_score: 46.2
+      mcp:
+        status: none
+      name: DHL
+      slug: dhl
+      sources:
+      - https://www.shopify.com/shipping
+      status: profiled
+      tags:
+      - E-Commerce
+      - Freight
+      - Logistics
+      - Shipping
+      tier: declared
+      url: /providers/dhl/
+    - agent_band: agent-ready
+      agent_readiness: 31.9
+      apps:
+      - Shopify
+      band: developing
+      in_catalog: true
+      kin_score: 40.6
       mcp:
         source: https://github.com/UPS-API/ups-mcp
         status: verified
@@ -1373,8 +1373,8 @@ stack:
       - https://www.shopify.com/shipping
       status: profiled
       tags:
-      - Fortune 500
       - Logistics
+      - Package Delivery
       - Shipping
       - Supply Chain
       tier: declared
@@ -1385,7 +1385,7 @@ stack:
       - Shopify
       band: emerging
       in_catalog: true
-      kin_score: 17.1
+      kin_score: 17.4
       mcp:
         status: none
       name: Canada Post
@@ -1409,13 +1409,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 61.9
+      agent_readiness: 66.8
       apps:
       - Medusa
       - Saleor
       band: exemplar
       in_catalog: true
-      kin_score: 81.1
+      kin_score: 83.3
       mcp:
         status: none
       name: Algolia
@@ -1431,13 +1431,13 @@ stack:
       - Search
       tier: observed
       url: /providers/algolia/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 28.7
       apps:
       - Medusa
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.5
+      kin_score: 55.6
       mcp:
         source: https://github.com/meilisearch/meilisearch-mcp
         status: verified
@@ -1462,13 +1462,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.7
+      agent_readiness: 46.0
       apps:
       - Medusa
       - Saleor
       band: exemplar
       in_catalog: true
-      kin_score: 69.3
+      kin_score: 73.4
       mcp:
         source: https://github.com/avadev/mcp
         status: verified
@@ -1482,6 +1482,7 @@ stack:
       - Accounting
       - Avalara
       - Tax
+      - Tax Compliance
       tier: observed
       url: /providers/avalara/
   - capability:
@@ -1493,12 +1494,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.9
+      agent_readiness: 45.8
       apps:
       - Medusa
       band: strong
       in_catalog: true
-      kin_score: 56.6
+      kin_score: 56.7
       mcp:
         source: https://www.sanity.io/docs/compute-and-ai/mcp-server
         status: verified
@@ -1515,12 +1516,12 @@ stack:
       tier: declared
       url: /providers/sanity/
     - agent_band: agent-ready
-      agent_readiness: 55.2
+      agent_readiness: 55.8
       apps:
       - Medusa
       band: developing
       in_catalog: true
-      kin_score: 43.9
+      kin_score: 44.8
       mcp:
         source: https://github.com/contentful/contentful-mcp-server
         status: verified
@@ -1550,7 +1551,7 @@ stack:
       - Saleor
       band: minimal
       in_catalog: true
-      kin_score: 9.7
+      kin_score: 9.6
       mcp:
         status: unknown
       name: NP Atobarai (Net Protections)
@@ -1571,7 +1572,7 @@ stack:
       - WooCommerce
       band: minimal
       in_catalog: true
-      kin_score: 9.2
+      kin_score: 9.4
       mcp:
         status: none
       name: Afterpay
@@ -1595,12 +1596,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.9
+      agent_readiness: 60.5
       apps:
       - Medusa
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.1
+      kin_score: 63.0
       mcp:
         status: none
       name: ShipStation
@@ -1626,7 +1627,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Bagisto
       - Medusa
@@ -1654,8 +1655,8 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Bagisto
       - Medusa
@@ -1664,7 +1665,7 @@ stack:
       - WooCommerce
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -1683,13 +1684,13 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-native
-      agent_readiness: 71.7
+      agent_readiness: 71.8
       apps:
       - Sylius
       - Vendure
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 68.7
       mcp:
         source: https://docs.mollie.com/docs/mcp-server
         status: verified
@@ -1707,12 +1708,34 @@ stack:
       tier: observed
       url: /providers/mollie/
     - agent_band: agent-aware
-      agent_readiness: 27.7
+      agent_readiness: 24.2
       apps:
       - Bagisto
       band: developing
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 54.1
+      mcp:
+        source: https://github.com/PhonePe/phonepe-pg-docs-mcp
+        status: verified
+      name: PhonePe
+      slug: phonepe
+      sources:
+      - https://github.com/bagisto/bagisto/tree/master/packages/Webkul/PhonePe
+      status: profiled
+      tags:
+      - Payment Gateway
+      - Payments
+      - QR
+      - UPI
+      tier: observed
+      url: /providers/phonepe/
+    - agent_band: agent-ready
+      agent_readiness: 45.2
+      apps:
+      - Bagisto
+      band: developing
+      in_catalog: true
+      kin_score: 52.1
       mcp:
         source: https://github.com/razorpay/razorpay-mcp-server
         status: verified
@@ -1729,12 +1752,12 @@ stack:
       tier: observed
       url: /providers/razorpay/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 56.0
       apps:
       - Vendure
       band: developing
       in_catalog: true
-      kin_score: 44.7
+      kin_score: 45.6
       mcp:
         status: none
       name: Braintree
@@ -1755,7 +1778,7 @@ stack:
       - Bagisto
       band: thin
       in_catalog: true
-      kin_score: 38.9
+      kin_score: 36.3
       mcp:
         source: https://github.com/payu-intrepos/payu-developer-mcp
         status: verified
@@ -1771,35 +1794,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/payu/
-    - agent_band: agent-aware
-      agent_readiness: 20.9
-      apps:
-      - Bagisto
-      band: thin
-      in_catalog: true
-      kin_score: 27.2
-      mcp:
-        source: https://github.com/PhonePe/phonepe-pg-docs-mcp
-        status: verified
-      name: PhonePe
-      slug: phonepe
-      sources:
-      - https://github.com/bagisto/bagisto/tree/master/packages/Webkul/PhonePe
-      status: profiled
-      tags:
-      - Payment Gateway
-      - Payments
-      - QR
-      - UPI
-      tier: observed
-      url: /providers/phonepe/
     - agent_band: agent-native
-      agent_readiness: 42.8
+      agent_readiness: 45.4
       apps:
       - Sylius
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 73.2
       mcp:
         source: https://github.com/Adyen/adyen-mcp
         status: verified
@@ -1823,8 +1824,8 @@ stack:
       url: /capabilities/media-asset-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Bagisto
       - Medusa
@@ -1832,7 +1833,7 @@ stack:
       - Vendure
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1851,12 +1852,12 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Saleor
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -1873,12 +1874,12 @@ stack:
       tier: observed
       url: /providers/gcp-cloud-storage/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Saleor
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1909,7 +1910,7 @@ stack:
       - Saleor
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -1926,12 +1927,12 @@ stack:
       tier: observed
       url: /providers/segment/
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 40.3
       apps:
       - Medusa
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
+      kin_score: 84.3
       mcp:
         status: none
       name: SendGrid
@@ -1946,13 +1947,13 @@ stack:
       - SMTP
       tier: observed
       url: /providers/sendgrid/
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Bagisto
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -1967,13 +1968,13 @@ stack:
       - WebSocket
       tier: observed
       url: /providers/pusher/
-    - agent_band: agent-ready
-      agent_readiness: 49.8
+    - agent_band: agent-native
+      agent_readiness: 69.7
       apps:
       - Medusa
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 69.7
       mcp:
         source: https://resend.com/docs/mcp-server
         status: verified
@@ -1998,12 +1999,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 58.7
+      agent_readiness: 63.6
       apps:
       - Saleor
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.0
       mcp:
         source: https://developers.klaviyo.com/en/docs/klaviyo_mcp_server
         status: verified
@@ -2020,12 +2021,12 @@ stack:
       tier: observed
       url: /providers/klaviyo/
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Etsy (Android)
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -2042,12 +2043,12 @@ stack:
       tier: observed
       url: /providers/appsflyer/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Etsy (Android)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -2068,7 +2069,7 @@ stack:
       - Etsy (Android)
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch (branch.io)
@@ -2081,12 +2082,12 @@ stack:
       tier: observed
       url: /providers/branch-io/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Medusa
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -2110,14 +2111,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Etsy (Android)
       - Medusa
       - Saleor
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2136,12 +2137,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Shop (Shopify consumer app, Android)
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -2158,12 +2159,12 @@ stack:
       tier: observed
       url: /providers/bugsnag/
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 42.5
       apps:
       - Saleor
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.1
+      kin_score: 73.7
       mcp:
         source: https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp
         status: verified
@@ -2188,13 +2189,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Etsy (Android)
       - Shop (Shopify consumer app, Android)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2211,13 +2212,13 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-ready
-      agent_readiness: 56.2
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - Medusa
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -2234,12 +2235,12 @@ stack:
       tier: observed
       url: /providers/posthog/
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.9
       apps:
       - Etsy (Android)
       band: thin
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 39.0
       mcp:
         source: https://developer.fullstory.com/mcp/introduction/
         status: documented
@@ -2264,12 +2265,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 40.0
       apps:
       - Shopify
       band: strong
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 66.2
       mcp:
         status: none
       name: Google Pay
@@ -2285,12 +2286,12 @@ stack:
       tier: declared
       url: /providers/google-pay/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 31.6
       apps:
       - Shopify
       band: developing
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 44.9
       mcp:
         status: none
       name: Apple Pay
@@ -2331,12 +2332,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.6
+      agent_readiness: 22.0
       apps:
       - Etsy (Android)
       band: developing
       in_catalog: true
-      kin_score: 45.7
+      kin_score: 46.2
       mcp:
         status: none
       name: Qualtrics
@@ -2360,12 +2361,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.8
+      agent_readiness: 30.8
       apps:
       - Bagisto
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 44.3
       mcp:
         status: unknown
       name: PayGlocal
@@ -2388,13 +2389,13 @@ stack:
       url: /capabilities/identity-access-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Etsy (Android)
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook (Meta) SDK
@@ -2421,7 +2422,7 @@ summary:
     unchecked: 1
     verified: 23
   mcp_verified: 23
-  mean_kin_score: 55.0
+  mean_kin_score: 58.4
   observed: 29
   queued: 1
   reference_apps: 9

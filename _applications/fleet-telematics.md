@@ -1701,12 +1701,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-native
-      agent_readiness: 54.4
+      agent_readiness: 64.2
       apps:
       - Traccar
       band: exemplar
       in_catalog: true
-      kin_score: 79.0
+      kin_score: 78.8
       mcp:
         status: none
       name: HERE
@@ -1722,12 +1722,12 @@ stack:
       tier: observed
       url: /providers/here/
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Traccar
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp: &id001
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -1744,12 +1744,34 @@ stack:
       tier: observed
       url: /providers/google-maps/
     - agent_band: agent-ready
-      agent_readiness: 40.8
+      agent_readiness: 54.7
       apps:
       - Traccar
       band: strong
       in_catalog: true
-      kin_score: 62.6
+      kin_score: 64.0
+      mcp:
+        source: https://github.com/tomtom-international/tomtom-mcp
+        status: verified
+      name: TomTom
+      slug: tomtom
+      sources:
+      - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
+      status: profiled
+      tags:
+      - Maps
+      - Navigation
+      - Traffic
+      - Transportation
+      tier: observed
+      url: /providers/tomtom/
+    - agent_band: agent-ready
+      agent_readiness: 40.3
+      apps:
+      - Traccar
+      band: strong
+      in_catalog: true
+      kin_score: 63.5
       mcp:
         status: none
       name: Geoapify
@@ -1765,33 +1787,12 @@ stack:
       tier: observed
       url: /providers/geoapify/
     - agent_band: agent-ready
-      agent_readiness: 35.1
+      agent_readiness: 47.5
       apps:
       - Traccar
       band: strong
       in_catalog: true
-      kin_score: 57.6
-      mcp:
-        status: none
-      name: positionstack
-      slug: positionstack
-      sources:
-      - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
-      status: profiled
-      tags:
-      - Geocoding
-      - Location
-      - Maps
-      - Reverse Geocoding
-      tier: observed
-      url: /providers/positionstack/
-    - agent_band: agent-ready
-      agent_readiness: 45.2
-      apps:
-      - Traccar
-      band: developing
-      in_catalog: true
-      kin_score: 50.7
+      kin_score: 61.9
       mcp:
         source: https://github.com/mapbox/mcp-server
         status: verified
@@ -1808,76 +1809,33 @@ stack:
       tier: observed
       url: /providers/mapbox/
     - agent_band: agent-ready
-      agent_readiness: 40.9
+      agent_readiness: 36.5
       apps:
       - Traccar
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.8
-      mcp:
-        source: https://github.com/tomtom-international/tomtom-mcp
-        status: verified
-      name: TomTom
-      slug: tomtom
-      sources:
-      - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
-      status: profiled
-      tags:
-      - Maps
-      - Navigation
-      - Traffic
-      - Transportation
-      tier: observed
-      url: /providers/tomtom/
-    - agent_band: agent-aware
-      agent_readiness: 26.1
-      apps:
-      - Traccar
-      band: developing
-      in_catalog: true
-      kin_score: 45.3
-      mcp:
-        status: unknown
-      name: Geocode.Farm
-      slug: geocode-farm
-      sources:
-      - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
-      status: profiled
-      tags:
-      - Data
-      - Geocoding
-      - Location
-      - Services
-      tier: observed
-      url: /providers/geocode-farm/
-    - agent_band: agent-aware
-      agent_readiness: 25.7
-      apps:
-      - Traccar
-      band: developing
-      in_catalog: true
-      kin_score: 43.7
+      kin_score: 59.0
       mcp:
         status: none
-      name: Nominatim
-      slug: nominatim
+      name: positionstack
+      slug: positionstack
       sources:
       - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
       status: profiled
       tags:
       - Geocoding
-      - Location Services
+      - Location
       - Maps
-      - OpenStreetMap
+      - Reverse Geocoding
       tier: observed
-      url: /providers/nominatim/
+      url: /providers/positionstack/
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 35.5
       apps:
       - Traccar
       band: developing
       in_catalog: true
-      kin_score: 41.0
+      kin_score: 44.6
       mcp:
         status: none
       name: MapTiler
@@ -1893,12 +1851,54 @@ stack:
       tier: observed
       url: /providers/maptiler/
     - agent_band: agent-aware
-      agent_readiness: 21.0
+      agent_readiness: 28.4
       apps:
       - Traccar
       band: developing
       in_catalog: true
-      kin_score: 40.6
+      kin_score: 44.6
+      mcp:
+        status: none
+      name: Nominatim
+      slug: nominatim
+      sources:
+      - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
+      status: profiled
+      tags:
+      - Geocoding
+      - Location Services
+      - Maps
+      - OpenStreetMap
+      tier: observed
+      url: /providers/nominatim/
+    - agent_band: agent-aware
+      agent_readiness: 20.9
+      apps:
+      - Traccar
+      band: developing
+      in_catalog: true
+      kin_score: 44.4
+      mcp:
+        status: unknown
+      name: Geocode.Farm
+      slug: geocode-farm
+      sources:
+      - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
+      status: profiled
+      tags:
+      - Data
+      - Geocoding
+      - Location
+      - Services
+      tier: observed
+      url: /providers/geocode-farm/
+    - agent_band: agent-aware
+      agent_readiness: 19.7
+      apps:
+      - Traccar
+      band: developing
+      in_catalog: true
+      kin_score: 42.0
       mcp:
         status: unchecked
       name: MyGeocode
@@ -1914,12 +1914,12 @@ stack:
       tier: observed
       url: /providers/mygeocode/
     - agent_band: agent-aware
-      agent_readiness: 14.7
+      agent_readiness: 15.8
       apps:
       - Traccar
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 34.3
       mcp:
         status: none
       name: MapQuest
@@ -1940,7 +1940,7 @@ stack:
       - Traccar
       band: thin
       in_catalog: true
-      kin_score: 32.5
+      kin_score: 31.3
       mcp:
         status: none
       name: Gisgraphy
@@ -1961,7 +1961,7 @@ stack:
       - Traccar
       band: thin
       in_catalog: true
-      kin_score: 28.9
+      kin_score: 29.0
       mcp:
         status: none
       name: Bing Maps
@@ -1976,34 +1976,13 @@ stack:
       - Routing
       tier: observed
       url: /providers/bing-maps/
-    - agent_band: human-only
-      agent_readiness: 3.0
-      apps:
-      - Traccar
-      band: emerging
-      in_catalog: true
-      kin_score: 19.0
-      mcp:
-        status: unchecked
-      name: AutoNavi (Amap)
-      slug: autonavi
-      sources:
-      - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
-      status: profiled
-      tags:
-      - China
-      - Company
-      - Location Services
-      - Mapping
-      tier: observed
-      url: /providers/autonavi/
     - agent_band: agent-aware
-      agent_readiness: 5.8
+      agent_readiness: 8.3
       apps:
       - Traccar
       band: emerging
       in_catalog: true
-      kin_score: 17.4
+      kin_score: 18.7
       mcp:
         source: https://github.com/baidu-maps/mcp
         status: verified
@@ -2025,7 +2004,49 @@ stack:
       - Traccar
       band: emerging
       in_catalog: true
-      kin_score: 12.8
+      kin_score: 15.0
+      mcp:
+        status: unknown
+      name: Geocode.xyz
+      slug: geocode-xyz
+      sources:
+      - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
+      status: profiled
+      tags:
+      - Geocoding
+      - Location Data
+      - Mapping
+      - Public APIs
+      tier: observed
+      url: /providers/geocode-xyz/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Traccar
+      band: emerging
+      in_catalog: true
+      kin_score: 14.8
+      mcp:
+        status: unchecked
+      name: AutoNavi (Amap)
+      slug: autonavi
+      sources:
+      - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
+      status: profiled
+      tags:
+      - China
+      - Company
+      - Location Services
+      - Mapping
+      tier: observed
+      url: /providers/autonavi/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Traccar
+      band: emerging
+      in_catalog: true
+      kin_score: 12.6
       mcp:
         status: none
       name: Base Adresse Nationale (adresse.data.gouv.fr)
@@ -2044,7 +2065,7 @@ stack:
       - Traccar
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 9.0
       mcp:
         source: https://github.com/OpenCageData/opencage-geocoding-mcp
         status: verified
@@ -2060,12 +2081,34 @@ stack:
       tier: observed
       url: /providers/opencage/
     - agent_band: human-only
+      agent_readiness: 1.9
+      apps:
+      - Traccar
+      band: minimal
+      in_catalog: true
+      kin_score: 7.3
+      mcp:
+        source: https://github.com/Tencent/cos-mcp
+        status: verified
+      name: Tencent Maps
+      slug: tencent-com
+      sources:
+      - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
+      status: profiled
+      tags:
+      - Cloud
+      - Company
+      - Gaming
+      - Technology
+      tier: observed
+      url: /providers/tencent-com/
+    - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Traccar
       band: minimal
       in_catalog: true
-      kin_score: 7.7
+      kin_score: 7.0
       mcp:
         status: none
       name: MapmyIndia (Mappls)
@@ -2086,46 +2129,7 @@ stack:
       - Traccar
       band: minimal
       in_catalog: true
-      kin_score: 4.8
-      mcp:
-        status: unknown
-      name: Geocode.xyz
-      slug: geocode-xyz
-      sources:
-      - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
-      status: profiled
-      tags:
-      - Geocoding
-      - Public APIs
-      tier: observed
-      url: /providers/geocode-xyz/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Traccar
-      band: minimal
-      in_catalog: true
-      kin_score: 4.8
-      mcp:
-        status: none
-      name: LocationIQ
-      slug: locationiq
-      sources:
-      - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
-      status: profiled
-      tags:
-      - Geocoding
-      - Geospatial
-      - Public APIs
-      tier: observed
-      url: /providers/locationiq/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Traccar
-      band: minimal
-      in_catalog: true
-      kin_score: 4.6
+      kin_score: 5.1
       mcp:
         status: none
       name: Factual
@@ -2146,19 +2150,20 @@ stack:
       - Traccar
       band: minimal
       in_catalog: true
-      kin_score: 4.4
+      kin_score: 4.3
       mcp:
-        source: https://github.com/Tencent/cos-mcp
-        status: verified
-      name: Tencent Maps
-      slug: tencent-com
+        status: none
+      name: LocationIQ
+      slug: locationiq
       sources:
       - https://github.com/traccar/traccar/tree/master/src/main/java/org/traccar/geocoder
       status: profiled
       tags:
-      - Company
+      - Geocoding
+      - Geospatial
+      - Public APIs
       tier: observed
-      url: /providers/tencent-com/
+      url: /providers/locationiq/
   - capability:
       attribution: API Evangelist extension
       id: AE-940
@@ -2174,7 +2179,7 @@ stack:
       - Motive
       band: emerging
       in_catalog: true
-      kin_score: 15.2
+      kin_score: 15.8
       mcp:
         status: none
       name: AtoB
@@ -2197,7 +2202,7 @@ stack:
       - Samsara
       band: minimal
       in_catalog: true
-      kin_score: 9.7
+      kin_score: 10.2
       mcp:
         status: none
       name: WEX Fleet Card
@@ -2216,7 +2221,7 @@ stack:
       - Samsara
       band: minimal
       in_catalog: true
-      kin_score: 6.9
+      kin_score: 7.5
       mcp:
         status: unknown
       name: FLEETCOR Fuel Card
@@ -2233,12 +2238,12 @@ stack:
       tier: declared
       url: /providers/corpay/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Fleetbase
       band: emerging
       in_catalog: true
-      kin_score: 19.9
+      kin_score: 20.6
       mcp:
         status: unchecked
       name: PetroApp
@@ -2254,12 +2259,12 @@ stack:
       tier: observed
       url: /providers/petroapp/
     - agent_band: agent-aware
-      agent_readiness: 17.1
+      agent_readiness: 18.1
       apps:
       - Fleetbase
       band: emerging
       in_catalog: true
-      kin_score: 18.8
+      kin_score: 19.4
       mcp:
         status: unchecked
       name: SASCO
@@ -2275,12 +2280,12 @@ stack:
       tier: observed
       url: /providers/sasco/
     - agent_band: agent-ready
-      agent_readiness: 37.2
+      agent_readiness: 32.4
       apps:
       - Fleetio
       band: thin
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 31.4
       mcp:
         status: unchecked
       name: FuelCloud
@@ -2296,12 +2301,12 @@ stack:
       tier: declared
       url: /providers/fuelcloud/
     - agent_band: agent-aware
-      agent_readiness: 21.7
+      agent_readiness: 16.9
       apps:
       - Fleetio
       band: emerging
       in_catalog: true
-      kin_score: 25.0
+      kin_score: 24.7
       mcp:
         status: unchecked
       name: Fill-Rite FMS
@@ -2343,7 +2348,7 @@ stack:
       - Fleetio
       band: minimal
       in_catalog: true
-      kin_score: 6.0
+      kin_score: 5.0
       mcp:
         status: unchecked
       name: Intevacon
@@ -2359,12 +2364,12 @@ stack:
       tier: declared
       url: /providers/intevacon/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Fleetio
       band: minimal
       in_catalog: true
-      kin_score: 4.0
+      kin_score: 4.4
       mcp:
         status: unchecked
       name: Comdata
@@ -2397,7 +2402,7 @@ stack:
       - Automotive
       - Company
       - Environment
-      - FuelSaving
+      - Fuel Saving
       tier: declared
       url: /providers/fuelmaster/
     - agent_band: null
@@ -2442,56 +2447,13 @@ stack:
       url: /capabilities/fleet-telematics-and-monitoring/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.0
-      apps:
-      - Fleetbase
-      band: developing
-      in_catalog: true
-      kin_score: 43.5
-      mcp:
-        status: unchecked
-      name: flespi (Gurtam)
-      slug: flespi
-      sources:
-      - https://github.com/fleetbase/fleetops/tree/main/server/src/Support/Telematics/Providers
-      status: profiled
-      tags:
-      - Data Ingestion
-      - IoT
-      - Real-Time Analytics
-      - Telematics
-      tier: observed
-      url: /providers/flespi/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 45.0
       apps:
       - Fleetbase
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 36.9
-      mcp:
-        source: https://mcp.geotab.com/mygeotab
-        status: verified
-      name: Geotab
-      slug: geotab
-      sources:
-      - https://github.com/fleetbase/fleetops/tree/main/server/src/Support/Telematics/Providers
-      status: profiled
-      tags:
-      - ELD Compliance
-      - Fleet Management
-      - Telematics
-      - Vehicle Tracking
-      tier: observed
-      url: /providers/geotab/
-    - agent_band: agent-aware
-      agent_readiness: 19.9
-      apps:
-      - Fleetbase
-      band: thin
-      in_catalog: true
-      kin_score: 32.0
+      kin_score: 56.7
       mcp:
         source: https://mcp.samsara.com/mcp
         status: documented
@@ -2507,6 +2469,49 @@ stack:
       - Fleet Management
       tier: observed
       url: /providers/samsara/
+    - agent_band: agent-aware
+      agent_readiness: 26.4
+      apps:
+      - Fleetbase
+      band: developing
+      in_catalog: true
+      kin_score: 47.5
+      mcp:
+        status: unchecked
+      name: flespi (Gurtam)
+      slug: flespi
+      sources:
+      - https://github.com/fleetbase/fleetops/tree/main/server/src/Support/Telematics/Providers
+      status: profiled
+      tags:
+      - Data Ingestion
+      - IoT
+      - Real-Time Analytics
+      - Telematics
+      tier: observed
+      url: /providers/flespi/
+    - agent_band: agent-ready
+      agent_readiness: 46.9
+      apps:
+      - Fleetbase
+      band: thin
+      in_catalog: true
+      kin_score: 38.5
+      mcp:
+        source: https://mcp.geotab.com/mygeotab
+        status: verified
+      name: Geotab
+      slug: geotab
+      sources:
+      - https://github.com/fleetbase/fleetops/tree/main/server/src/Support/Telematics/Providers
+      status: profiled
+      tags:
+      - ELD Compliance
+      - Fleet Management
+      - Telematics
+      - Vehicle Tracking
+      tier: observed
+      url: /providers/geotab/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -2529,12 +2534,12 @@ stack:
       tier: observed
       url: /providers/wialon/
     - agent_band: agent-aware
-      agent_readiness: 21.4
+      agent_readiness: 18.3
       apps:
       - Fleetbase
       band: minimal
       in_catalog: true
-      kin_score: 8.3
+      kin_score: 9.2
       mcp:
         status: unchecked
       name: Safee
@@ -2555,7 +2560,7 @@ stack:
       - Fleetbase
       band: minimal
       in_catalog: true
-      kin_score: 4.5
+      kin_score: 4.8
       mcp:
         status: unchecked
       name: AFAQY
@@ -2571,12 +2576,12 @@ stack:
       tier: observed
       url: /providers/afaqy/
     - agent_band: agent-ready
-      agent_readiness: 47.2
+      agent_readiness: 46.7
       apps:
       - Geotab
       band: developing
       in_catalog: true
-      kin_score: 40.9
+      kin_score: 40.5
       mcp:
         status: unknown
       name: Lytx (Surfsight)
@@ -2592,12 +2597,12 @@ stack:
       tier: declared
       url: /providers/lytx/
     - agent_band: agent-aware
-      agent_readiness: 21.4
+      agent_readiness: 18.3
       apps:
       - Geotab
       band: emerging
       in_catalog: true
-      kin_score: 14.7
+      kin_score: 15.4
       mcp:
         status: unchecked
       name: Xirgo
@@ -2613,12 +2618,12 @@ stack:
       tier: declared
       url: /providers/xirgo/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Samsara
       band: minimal
       in_catalog: true
-      kin_score: 2.8
+      kin_score: 3.3
       mcp:
         status: unchecked
       name: Carrier Transicold (Lynx Fleet)
@@ -2642,12 +2647,33 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.9
+      agent_readiness: 26.9
+      apps:
+      - Samsara
+      band: thin
+      in_catalog: true
+      kin_score: 28.5
+      mcp:
+        status: none
+      name: Ford Pro
+      slug: ford
+      sources:
+      - https://www.samsara.com/marketplace
+      status: profiled
+      tags:
+      - Automobiles
+      - Cars
+      - Connected Vehicles
+      - Vehicles
+      tier: declared
+      url: /providers/ford/
+    - agent_band: agent-aware
+      agent_readiness: 24.8
       apps:
       - Motive
       band: emerging
       in_catalog: true
-      kin_score: 22.8
+      kin_score: 24.9
       mcp:
         status: none
       name: Stellantis
@@ -2689,7 +2715,7 @@ stack:
       - Samsara
       band: emerging
       in_catalog: true
-      kin_score: 11.2
+      kin_score: 11.8
       mcp:
         status: none
       name: Rivian
@@ -2705,34 +2731,12 @@ stack:
       tier: declared
       url: /providers/rivian-automotive/
     - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Samsara
-      band: minimal
-      in_catalog: true
-      kin_score: 10.8
-      mcp:
-        source: https://www.ford.com/ford-vehicle-mcp/mcp
-        status: documented
-      name: Ford Pro
-      slug: fordpass
-      sources:
-      - https://www.samsara.com/marketplace
-      status: profiled
-      tags:
-      - Automotive
-      - Connected Vehicles
-      - Fleet Management
-      - Telematics
-      tier: declared
-      url: /providers/fordpass/
-    - agent_band: human-only
       agent_readiness: 0.6
       apps:
       - Motive
       band: minimal
       in_catalog: true
-      kin_score: 9.9
+      kin_score: 10.3
       mcp:
         status: none
       name: John Deere JDLink
@@ -2748,12 +2752,12 @@ stack:
       tier: declared
       url: /providers/john-deere/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Motive
       band: minimal
       in_catalog: true
-      kin_score: 8.7
+      kin_score: 9.1
       mcp:
         status: unchecked
       name: Komatsu Komtrax
@@ -2769,12 +2773,12 @@ stack:
       tier: declared
       url: /providers/komatsu/
     - agent_band: agent-aware
-      agent_readiness: 10.6
+      agent_readiness: 11.8
       apps:
       - Samsara
       band: minimal
       in_catalog: true
-      kin_score: 7.1
+      kin_score: 5.7
       mcp:
         status: unchecked
       name: Liebherr
@@ -2795,7 +2799,7 @@ stack:
       - Samsara
       band: minimal
       in_catalog: true
-      kin_score: 1.7
+      kin_score: 2.0
       mcp:
         status: unknown
       name: Navistar
@@ -2819,12 +2823,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.2
+      agent_readiness: 36.3
       apps:
       - Motive
       band: developing
       in_catalog: true
-      kin_score: 43.2
+      kin_score: 40.3
       mcp:
         status: unchecked
       name: HCSS
@@ -2840,12 +2844,12 @@ stack:
       tier: declared
       url: /providers/hcss/
     - agent_band: agent-aware
-      agent_readiness: 21.4
+      agent_readiness: 18.3
       apps:
       - Samsara
       band: minimal
       in_catalog: true
-      kin_score: 8.3
+      kin_score: 8.7
       mcp:
         status: unchecked
       name: McLeod LoadMaster
@@ -2861,12 +2865,12 @@ stack:
       tier: declared
       url: /providers/mcleod-software/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Motive
       band: minimal
       in_catalog: true
-      kin_score: 7.7
+      kin_score: 7.8
       mcp:
         status: unchecked
       name: AscendTMS
@@ -2887,7 +2891,7 @@ stack:
       - Motive
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         source: https://docs.alvys.com/en/api/guides/mcp
         status: verified
@@ -2908,13 +2912,13 @@ stack:
       url: /capabilities/fleet-maintenance-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.7
+    - agent_band: agent-ready
+      agent_readiness: 35.5
       apps:
       - Motive
       band: developing
       in_catalog: true
-      kin_score: 48.3
+      kin_score: 53.8
       mcp:
         status: none
       name: AMCS Fleet Maintenance
@@ -2930,7 +2934,7 @@ stack:
       tier: declared
       url: /providers/amcs-group/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Motive
       band: emerging
@@ -2956,7 +2960,7 @@ stack:
       - Samsara
       band: minimal
       in_catalog: true
-      kin_score: 2.6
+      kin_score: 3.2
       mcp:
         status: unknown
       name: Penske eDVIR (built by ATI)
@@ -2980,12 +2984,12 @@ stack:
       via_parent: Device & IP Location
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Traccar
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp: *id001
       name: Google Maps
       slug: google-maps
@@ -3001,7 +3005,7 @@ stack:
       - Traccar
       band: developing
       in_catalog: true
-      kin_score: 46.0
+      kin_score: 47.3
       mcp:
         status: none
       name: Unwired Labs (incl. OpenCelliD)
@@ -3030,7 +3034,7 @@ stack:
       - Geotab
       band: minimal
       in_catalog: true
-      kin_score: 10.1
+      kin_score: 10.7
       mcp:
         status: unchecked
       name: ORBCOMM (VIACHAIN)
@@ -3071,12 +3075,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.1
+      agent_readiness: 26.5
       apps:
       - Fleetbase
       band: developing
       in_catalog: true
-      kin_score: 44.0
+      kin_score: 51.1
       mcp:
         status: none
       name: Lalamove
@@ -3092,12 +3096,12 @@ stack:
       tier: observed
       url: /providers/lalamove/
     - agent_band: agent-aware
-      agent_readiness: 27.8
+      agent_readiness: 16.9
       apps:
       - Motive
       band: thin
       in_catalog: true
-      kin_score: 27.1
+      kin_score: 28.5
       mcp:
         status: unchecked
       name: Amazon Relay
@@ -3121,12 +3125,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 13.6
+      agent_readiness: 10.6
       apps:
       - Samsara
       band: emerging
       in_catalog: true
-      kin_score: 14.5
+      kin_score: 15.0
       mcp:
         status: unchecked
       name: Acuity Insurance
@@ -3147,7 +3151,7 @@ stack:
       - Samsara
       band: minimal
       in_catalog: true
-      kin_score: 4.2
+      kin_score: 4.5
       mcp:
         status: unchecked
       name: Fenchurch General Insurance
@@ -3171,12 +3175,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Fleetbase
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp: *id001
       name: Google Maps Places
       slug: google-maps
@@ -3195,12 +3199,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Geotab
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 5.2
       mcp:
         status: unchecked
       name: Xtract360
@@ -3229,7 +3233,7 @@ stack:
       - Traccar
       band: emerging
       in_catalog: true
-      kin_score: 15.1
+      kin_score: 15.3
       mcp:
         status: unknown
       name: Overpass API
@@ -3258,7 +3262,7 @@ stack:
       - Motive
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 42.5
       mcp:
         status: unchecked
       name: Arrivy
@@ -3284,13 +3288,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Fleetbase
       - Traccar
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -3308,12 +3312,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Fleetbase
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Push Notification service
@@ -3334,7 +3338,7 @@ stack:
       - Traccar
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 27.9
       mcp:
         status: none
       name: Pushover
@@ -3357,13 +3361,13 @@ stack:
       url: /capabilities/it-application-management/
       via_parent: IT Application Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.8
+    - agent_band: agent-ready
+      agent_readiness: 28.9
       apps:
       - Traccar
       band: developing
       in_catalog: true
-      kin_score: 51.4
+      kin_score: 52.3
       mcp:
         status: none
       name: Apache Kafka
@@ -3384,7 +3388,7 @@ stack:
       - Traccar
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 29.4
       mcp:
         status: none
       name: RabbitMQ (AMQP)
@@ -3405,7 +3409,7 @@ stack:
       - Traccar
       band: emerging
       in_catalog: true
-      kin_score: 15.4
+      kin_score: 12.6
       mcp:
         status: none
       name: MQTT
@@ -3429,12 +3433,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Fleetbase
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -3451,12 +3455,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Traccar
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase Analytics / Crashlytics
       slug: google-firebase
@@ -3475,12 +3479,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Fleetbase
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -3497,12 +3501,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-ready
-      agent_readiness: 41.7
+      agent_readiness: 33.0
       apps:
       - Traccar
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 66.4
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3527,12 +3531,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Traccar
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -3548,12 +3552,12 @@ stack:
       tier: observed
       url: /providers/whatsapp/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Traccar
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -3577,12 +3581,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Fleetbase
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -3607,12 +3611,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.8
+      agent_readiness: 43.4
       apps:
       - Motive
       band: developing
       in_catalog: true
-      kin_score: 45.6
+      kin_score: 48.6
       mcp:
         status: none
       name: ADP
@@ -3636,12 +3640,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.5
+      agent_readiness: 48.9
       apps:
       - Motive
       band: exemplar
       in_catalog: true
-      kin_score: 71.8
+      kin_score: 85.0
       mcp:
         source: https://auth0.com/docs/get-started/auth0-mcp-server
         status: verified
@@ -3666,12 +3670,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 52.9
       apps:
       - Motive
       band: exemplar
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 75.9
       mcp:
         source: https://github.com/Airtable/airtable-mcp-cli
         status: verified
@@ -3696,12 +3700,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - Fleetbase
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 70.1
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3726,12 +3730,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.5
+      agent_readiness: 41.2
       apps:
       - Traccar
       band: developing
       in_catalog: true
-      kin_score: 46.5
+      kin_score: 49.5
       mcp:
         source: https://github.com/redis/mcp-redis
         status: verified
@@ -3754,12 +3758,12 @@ summary:
   distinct_providers: 86
   in_catalog: 83
   mcp:
-    documented: 2
-    none: 29
+    documented: 1
+    none: 30
     unchecked: 29
     verified: 17
   mcp_verified: 17
-  mean_kin_score: 30.0
+  mean_kin_score: 31.8
   observed: 47
   queued: 3
   reference_apps: 6

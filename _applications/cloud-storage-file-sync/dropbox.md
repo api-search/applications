@@ -143,10 +143,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.3
+    agent_readiness: 18.7
     band: thin
     in_catalog: true
-    kin_score: 30.9
+    kin_score: 31.0
     mcp: &id001
       status: none
     slug: adjust
@@ -173,10 +173,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
-    band: strong
+    agent_readiness: 60.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 73.1
     mcp: &id005
       source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
       status: verified
@@ -204,10 +204,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id015
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -235,10 +235,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id029
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -266,10 +266,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.9
+    agent_readiness: 72.5
     band: exemplar
     in_catalog: true
-    kin_score: 76.1
+    kin_score: 84.5
     mcp: &id003
       source: https://github.com/adobe/cq-quickstart-mcp-server
       status: verified
@@ -297,10 +297,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id007
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -328,10 +328,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.0
+    agent_readiness: 46.4
     band: exemplar
     in_catalog: true
-    kin_score: 72.3
+    kin_score: 79.1
     mcp: &id009
       source: https://github.com/autodesk-platform-services/aps-mcp-server-nodejs
       status: verified
@@ -359,10 +359,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id011
       source: https://github.com/awslabs/mcp
       status: verified
@@ -390,10 +390,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 70.0
+    agent_readiness: 72.2
     band: exemplar
     in_catalog: true
-    kin_score: 87.3
+    kin_score: 84.6
     mcp: &id013
       source: https://www.canva.dev/docs/mcp/
       status: verified
@@ -421,10 +421,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id017
       status: none
     slug: google-gemini
@@ -451,10 +451,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 46.6
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 74.7
     mcp: &id019
       source: https://github.com/gemini-cli-extensions/workspace
       status: verified
@@ -482,10 +482,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 57.2
     band: exemplar
     in_catalog: true
-    kin_score: 91.9
+    kin_score: 94.3
     mcp: &id021
       source: https://developers.hubspot.com/mcp
       status: verified
@@ -513,10 +513,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_readiness: 42.5
     band: exemplar
     in_catalog: true
-    kin_score: 76.1
+    kin_score: 75.5
     mcp: &id023
       source: https://github.com/microsoft/mcp
       status: verified
@@ -544,10 +544,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id025
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -574,11 +574,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.6
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 40.6
+    band: strong
     in_catalog: true
-    kin_score: 41.8
+    kin_score: 62.5
     mcp: &id027
       status: none
     slug: reclaim-ai
@@ -605,10 +605,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id031
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -636,10 +636,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.4
-    band: thin
+    agent_readiness: 48.9
+    band: exemplar
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 67.9
     mcp: &id033
       status: none
     slug: xai
@@ -666,10 +666,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.8
+    agent_readiness: 57.6
     band: strong
     in_catalog: true
-    kin_score: 57.1
+    kin_score: 63.4
     mcp: &id035
       source: https://developers.zoom.us/docs/mcp/
       status: verified
@@ -695,10 +695,10 @@ noindex: false
 permalink: /applications/cloud-storage-file-sync/dropbox/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 23.3
+  agent_readiness: 18.7
   band: thin
   in_catalog: true
-  kin_score: 30.9
+  kin_score: 31.0
   mcp: *id001
   name: Adjust
   slug: adjust
@@ -706,10 +706,10 @@ providers:
   tags: *id002
   url: /providers/adjust/
 - agent_band: agent-ready
-  agent_readiness: 62.9
+  agent_readiness: 72.5
   band: exemplar
   in_catalog: true
-  kin_score: 76.1
+  kin_score: 84.5
   mcp: *id003
   name: Adobe
   slug: adobe
@@ -717,10 +717,10 @@ providers:
   tags: *id004
   url: /providers/adobe/
 - agent_band: agent-ready
-  agent_readiness: 56.9
-  band: strong
+  agent_readiness: 60.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   mcp: *id005
   name: Amplitude
   slug: amplitude
@@ -728,10 +728,10 @@ providers:
   tags: *id006
   url: /providers/amplitude/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id007
   name: Anthropic (Claude)
   slug: anthropic
@@ -739,10 +739,10 @@ providers:
   tags: *id008
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 46.0
+  agent_readiness: 46.4
   band: exemplar
   in_catalog: true
-  kin_score: 72.3
+  kin_score: 79.1
   mcp: *id009
   name: Autodesk
   slug: autodesk
@@ -750,10 +750,10 @@ providers:
   tags: *id010
   url: /providers/autodesk/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id011
   name: AWS
   slug: amazon-web-services
@@ -761,10 +761,10 @@ providers:
   tags: *id012
   url: /providers/amazon-web-services/
 - agent_band: agent-native
-  agent_readiness: 70.0
+  agent_readiness: 72.2
   band: exemplar
   in_catalog: true
-  kin_score: 87.3
+  kin_score: 84.6
   mcp: *id013
   name: Canva
   slug: canva
@@ -772,10 +772,10 @@ providers:
   tags: *id014
   url: /providers/canva/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id015
   name: Google Firebase Analytics
   slug: google-firebase
@@ -783,10 +783,10 @@ providers:
   tags: *id016
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id017
   name: Google Gemini
   slug: google-gemini
@@ -794,10 +794,10 @@ providers:
   tags: *id018
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 46.6
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 74.7
   mcp: *id019
   name: Google Workspace
   slug: google-workspace
@@ -805,10 +805,10 @@ providers:
   tags: *id020
   url: /providers/google-workspace/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 57.2
   band: exemplar
   in_catalog: true
-  kin_score: 91.9
+  kin_score: 94.3
   mcp: *id021
   name: HubSpot
   slug: hubspot
@@ -816,10 +816,10 @@ providers:
   tags: *id022
   url: /providers/hubspot/
 - agent_band: agent-ready
-  agent_readiness: 36.3
+  agent_readiness: 42.5
   band: exemplar
   in_catalog: true
-  kin_score: 76.1
+  kin_score: 75.5
   mcp: *id023
   name: Microsoft 365 (Copilot)
   slug: microsoft-365
@@ -827,21 +827,21 @@ providers:
   tags: *id024
   url: /providers/microsoft-365/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id025
   name: OpenAI (ChatGPT)
   slug: openai
   status: profiled
   tags: *id026
   url: /providers/openai/
-- agent_band: agent-aware
-  agent_readiness: 24.6
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 40.6
+  band: strong
   in_catalog: true
-  kin_score: 41.8
+  kin_score: 62.5
   mcp: *id027
   name: Reclaim.ai
   slug: reclaim-ai
@@ -849,10 +849,10 @@ providers:
   tags: *id028
   url: /providers/reclaim-ai/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id029
   name: Sentry
   slug: sentry-system
@@ -860,10 +860,10 @@ providers:
   tags: *id030
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id031
   name: Slack
   slug: slack
@@ -871,10 +871,10 @@ providers:
   tags: *id032
   url: /providers/slack/
 - agent_band: agent-ready
-  agent_readiness: 39.4
-  band: thin
+  agent_readiness: 48.9
+  band: exemplar
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 67.9
   mcp: *id033
   name: xAI (SpaceXAI)
   slug: xai
@@ -882,10 +882,10 @@ providers:
   tags: *id034
   url: /providers/xai/
 - agent_band: agent-ready
-  agent_readiness: 56.8
+  agent_readiness: 57.6
   band: strong
   in_catalog: true
-  kin_score: 57.1
+  kin_score: 63.4
   mcp: *id035
   name: Zoom
   slug: zoom

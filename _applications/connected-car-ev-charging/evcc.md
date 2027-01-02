@@ -190,7 +190,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.8
+    kin_score: 10.9
     mcp: &id003
       status: unknown
     slug: aiways
@@ -217,10 +217,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.4
+    agent_readiness: 46.6
     band: strong
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 57.4
     mcp: &id005
       status: none
     slug: amber-electric
@@ -250,7 +250,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.5
+    kin_score: 6.8
     mcp: &id007
       status: unknown
     slug: audi-connect
@@ -276,11 +276,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.4
+    agent_band: agent-ready
+    agent_readiness: 33.5
     band: thin
     in_catalog: true
-    kin_score: 26.8
+    kin_score: 37.7
     mcp: &id009
       status: none
     slug: awattar
@@ -310,7 +310,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 20.5
+    kin_score: 20.7
     mcp: &id011
       status: unknown
     slug: bmw
@@ -337,10 +337,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.3
+    agent_readiness: 19.4
     band: emerging
     in_catalog: true
-    kin_score: 11.2
+    kin_score: 11.9
     mcp: &id013
       status: none
     slug: connectedcars-io
@@ -370,7 +370,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.4
+    kin_score: 3.9
     mcp: &id015
       status: none
     slug: deutscher-wetterdienst
@@ -396,11 +396,11 @@ integrations:
     via_parent: Connected Vehicles
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 29.2
+    agent_band: agent-aware
+    agent_readiness: 28.5
     band: developing
     in_catalog: true
-    kin_score: 48.6
+    kin_score: 46.5
     mcp: &id017
       status: none
     slug: easee
@@ -430,7 +430,7 @@ integrations:
     agent_readiness: 2.8
     band: minimal
     in_catalog: true
-    kin_score: 7.0
+    kin_score: 7.3
     mcp: &id019
       status: unknown
     slug: edf
@@ -460,7 +460,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.8
+    kin_score: 12.1
     mcp: &id021
       status: unknown
     slug: ekz
@@ -486,11 +486,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.5
+    agent_band: agent-ready
+    agent_readiness: 31.3
     band: thin
     in_catalog: true
-    kin_score: 29.8
+    kin_score: 31.1
     mcp: &id023
       status: none
     slug: electricitymaps
@@ -520,7 +520,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.4
+    kin_score: 8.9
     mcp: &id025
       status: none
     slug: elering
@@ -550,7 +550,7 @@ integrations:
     agent_readiness: 11.6
     band: minimal
     in_catalog: true
-    kin_score: 7.7
+    kin_score: 8.2
     mcp: &id027
       status: unknown
     slug: energinet
@@ -576,11 +576,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.7
+    agent_band: agent-ready
+    agent_readiness: 30.1
     band: emerging
     in_catalog: true
-    kin_score: 22.7
+    kin_score: 25.4
     mcp: &id029
       status: unknown
     slug: energy-charts-api
@@ -607,10 +607,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.0
-    band: thin
+    agent_readiness: 37.6
+    band: developing
     in_catalog: true
-    kin_score: 33.4
+    kin_score: 44.1
     mcp: &id031
       status: none
     slug: entso-e
@@ -664,9 +664,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 2.8
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 12.5
+    kin_score: 10.7
     mcp: &id035
       status: none
     slug: fingrid
@@ -696,7 +696,7 @@ integrations:
     agent_readiness: 26.9
     band: thin
     in_catalog: true
-    kin_score: 28.7
+    kin_score: 28.5
     mcp: &id037
       status: none
     slug: ford
@@ -723,10 +723,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.0
+    agent_readiness: 32.4
     band: thin
     in_catalog: true
-    kin_score: 35.4
+    kin_score: 34.6
     mcp: &id039
       status: unknown
     slug: forecast-solar
@@ -754,9 +754,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 14.2
+    kin_score: 9.2
     mcp: &id041
       status: unknown
     slug: frank-energie
@@ -783,7 +783,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 20.9
+    kin_score: 18.8
     mcp: &id043
       status: unknown
     slug: go-e
@@ -813,7 +813,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.1
+    kin_score: 3.4
     mcp: &id045
       status: unknown
     slug: groupe-e
@@ -900,7 +900,7 @@ integrations:
     agent_readiness: 28.7
     band: developing
     in_catalog: true
-    kin_score: 49.5
+    kin_score: 49.0
     mcp: &id051
       status: none
     slug: hyundai
@@ -927,10 +927,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.4
+    agent_readiness: 37.9
     band: strong
     in_catalog: true
-    kin_score: 63.3
+    kin_score: 64.8
     mcp: &id053
       source: https://github.com/influxdata/influxdb3_mcp_server
       status: verified
@@ -961,7 +961,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 8.2
+    kin_score: 8.6
     mcp: &id055
       source: https://github.com/ioBroker/ioBroker.mcp
       status: verified
@@ -992,7 +992,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.6
+    kin_score: 14.0
     mcp: &id057
       status: unknown
     slug: jlr
@@ -1022,7 +1022,7 @@ integrations:
     agent_readiness: 16.9
     band: thin
     in_catalog: true
-    kin_score: 32.9
+    kin_score: 28.4
     mcp: &id059
       status: none
     slug: kia
@@ -1052,7 +1052,7 @@ integrations:
     agent_readiness: 14.8
     band: emerging
     in_catalog: true
-    kin_score: 14.6
+    kin_score: 14.9
     mcp: &id061
       status: none
     slug: livewire
@@ -1082,7 +1082,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.1
+    kin_score: 4.6
     mcp: &id063
       status: unknown
     slug: mazda
@@ -1109,7 +1109,7 @@ integrations:
     agent_readiness: 0.6
     band: thin
     in_catalog: true
-    kin_score: 29.3
+    kin_score: 29.4
     mcp: &id065
       status: none
     slug: mercedes-benz
@@ -1138,7 +1138,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.2
+    kin_score: 2.6
     mcp: &id067
       status: unknown
     slug: saic-motor
@@ -1165,10 +1165,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.0
+    agent_readiness: 25.4
     band: developing
     in_catalog: true
-    kin_score: 43.5
+    kin_score: 46.8
     mcp: &id069
       status: none
     slug: neso
@@ -1195,10 +1195,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
-    band: minimal
+    agent_readiness: 4.9
+    band: emerging
     in_catalog: true
-    kin_score: 7.9
+    kin_score: 17.7
     mcp: &id071
       status: unknown
     slug: nissan
@@ -1227,7 +1227,7 @@ integrations:
     agent_readiness: 4.4
     band: emerging
     in_catalog: true
-    kin_score: 11.7
+    kin_score: 12.1
     mcp: &id073
       status: unknown
     slug: niu
@@ -1253,11 +1253,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 33.9
-    band: thin
+    agent_band: agent-native
+    agent_readiness: 41.8
+    band: developing
     in_catalog: true
-    kin_score: 37.8
+    kin_score: 53.0
     mcp: &id075
       status: none
     slug: nordpool
@@ -1287,7 +1287,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.5
+    kin_score: 15.4
     mcp: &id077
       status: none
     slug: ntfy
@@ -1314,10 +1314,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-aware
-    agent_readiness: 23.5
+    agent_readiness: 26.4
     band: developing
     in_catalog: true
-    kin_score: 44.1
+    kin_score: 49.7
     mcp: &id079
       status: none
     slug: octopus-energy
@@ -1362,7 +1362,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.0
+    kin_score: 8.3
     mcp: &id081
       status: unknown
     slug: omie-es
@@ -1389,10 +1389,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.6
+    agent_readiness: 14.9
     band: emerging
     in_catalog: true
-    kin_score: 21.9
+    kin_score: 21.0
     mcp: &id083
       status: none
     slug: ovms
@@ -1419,10 +1419,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.4
-    band: thin
+    agent_readiness: 28.2
+    band: developing
     in_catalog: true
-    kin_score: 28.3
+    kin_score: 42.1
     mcp: &id085
       status: none
     slug: open-meteo
@@ -1449,10 +1449,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.8
+    agent_readiness: 35.0
     band: developing
     in_catalog: true
-    kin_score: 45.8
+    kin_score: 46.4
     mcp: &id087
       status: none
     slug: ostrom
@@ -1482,7 +1482,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.8
+    kin_score: 7.2
     mcp: &id089
       status: none
     slug: polestar-cars
@@ -1509,10 +1509,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.8
+    agent_readiness: 19.8
     band: thin
     in_catalog: true
-    kin_score: 33.1
+    kin_score: 33.2
     mcp: &id091
       status: none
     slug: porsche
@@ -1540,9 +1540,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 2.5
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 12.7
+    kin_score: 10.7
     mcp: &id093
       status: unknown
     slug: pstryk
@@ -1572,7 +1572,7 @@ integrations:
     agent_readiness: 21.6
     band: thin
     in_catalog: true
-    kin_score: 28.1
+    kin_score: 27.9
     mcp: &id095
       status: none
     slug: pushover
@@ -1599,10 +1599,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.2
+    agent_readiness: 19.4
     band: emerging
     in_catalog: true
-    kin_score: 21.9
+    kin_score: 17.5
     mcp: &id097
       status: none
     slug: esios-red-electrica
@@ -1632,7 +1632,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 21.1
+    kin_score: 17.0
     mcp: &id099
       status: none
     slug: renault-group
@@ -1662,7 +1662,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.9
+    kin_score: 3.1
     mcp: &id101
       status: unknown
     slug: smart-com
@@ -1689,7 +1689,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.9
+    kin_score: 12.1
     mcp: &id103
       status: none
     slug: smartenergy-at
@@ -1715,11 +1715,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 29.6
+    agent_band: agent-aware
+    agent_readiness: 21.5
     band: developing
     in_catalog: true
-    kin_score: 53.7
+    kin_score: 50.6
     mcp: &id105
       status: none
     slug: solcast
@@ -1749,7 +1749,7 @@ integrations:
     agent_readiness: 19.4
     band: thin
     in_catalog: true
-    kin_score: 27.4
+    kin_score: 27.6
     mcp: &id107
       status: none
     slug: stekker
@@ -1776,10 +1776,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.9
+    agent_readiness: 24.8
     band: emerging
     in_catalog: true
-    kin_score: 22.8
+    kin_score: 24.9
     mcp: &id109
       status: none
     slug: stellantis
@@ -1809,7 +1809,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 7.1
+    kin_score: 7.6
     mcp: &id111
       status: none
     slug: subaru-of-america
@@ -1836,10 +1836,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id113
       status: none
     slug: telegram
@@ -1866,10 +1866,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.3
-    band: thin
+    agent_readiness: 26.3
+    band: developing
     in_catalog: true
-    kin_score: 34.8
+    kin_score: 40.2
     mcp: &id115
       status: none
     slug: tesla
@@ -1899,7 +1899,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 15.0
+    kin_score: 13.5
     mcp: &id117
       source: https://teslafi.com
       status: documented
@@ -1927,10 +1927,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.2
+    agent_readiness: 16.4
     band: emerging
     in_catalog: true
-    kin_score: 22.4
+    kin_score: 22.8
     mcp: &id119
       source: https://teslalogger.de/docs/extras/mcp-server
       status: verified
@@ -1961,7 +1961,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.1
+    kin_score: 4.2
     mcp: &id121
       status: none
     slug: teslamate
@@ -1988,10 +1988,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.6
+    agent_readiness: 27.4
     band: developing
     in_catalog: true
-    kin_score: 47.3
+    kin_score: 49.4
     mcp: &id123
       status: none
     slug: tessie
@@ -2021,13 +2021,13 @@ integrations:
     agent_readiness: 25.6
     band: developing
     in_catalog: true
-    kin_score: 49.5
+    kin_score: 50.1
     mcp: &id125
       status: none
     slug: tibber
     status: profiled
     tags: &id126
-    - ElectricityPricing
+    - Electricity Pricing
     - Energy
     - Smart Home
     - Smart Meter
@@ -2063,10 +2063,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.6
+    agent_readiness: 26.8
     band: thin
     in_catalog: true
-    kin_score: 31.0
+    kin_score: 39.2
     mcp: &id127
       status: none
     slug: toyota
@@ -2094,9 +2094,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 18.6
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 25.6
+    kin_score: 26.7
     mcp: &id129
       status: none
     slug: tronity
@@ -2126,7 +2126,7 @@ integrations:
     agent_readiness: 27.5
     band: thin
     in_catalog: true
-    kin_score: 33.9
+    kin_score: 35.6
     mcp: &id131
       status: none
     slug: victron-energy
@@ -2152,11 +2152,11 @@ integrations:
     via_parent: Connected Vehicles
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.7
+    agent_band: agent-ready
+    agent_readiness: 29.6
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 47.0
     mcp: &id133
       status: none
     slug: volkswagen
@@ -2183,10 +2183,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.8
+    agent_readiness: 20.5
     band: thin
     in_catalog: true
-    kin_score: 27.7
+    kin_score: 26.9
     mcp: &id135
       status: none
     slug: volvo-cars
@@ -2213,10 +2213,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.2
+    agent_readiness: 35.9
     band: developing
     in_catalog: true
-    kin_score: 46.9
+    kin_score: 40.4
     mcp: &id137
       status: unknown
     slug: zaptec
@@ -2246,7 +2246,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 11.7
     mcp: &id139
       status: none
     slug: zero-motorcycles
@@ -2274,7 +2274,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.8
+  kin_score: 10.9
   mcp: *id003
   name: Aiways
   slug: aiways
@@ -2282,10 +2282,10 @@ providers:
   tags: *id004
   url: /providers/aiways/
 - agent_band: agent-ready
-  agent_readiness: 46.4
+  agent_readiness: 46.6
   band: strong
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 57.4
   mcp: *id005
   name: Amber Electric
   slug: amber-electric
@@ -2296,18 +2296,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.5
+  kin_score: 6.8
   mcp: *id007
   name: Audi Connect
   slug: audi-connect
   status: profiled
   tags: *id008
   url: /providers/audi-connect/
-- agent_band: agent-aware
-  agent_readiness: 28.4
+- agent_band: agent-ready
+  agent_readiness: 33.5
   band: thin
   in_catalog: true
-  kin_score: 26.8
+  kin_score: 37.7
   mcp: *id009
   name: aWATTar
   slug: awattar
@@ -2318,7 +2318,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 20.5
+  kin_score: 20.7
   mcp: *id011
   name: BMW
   slug: bmw
@@ -2326,10 +2326,10 @@ providers:
   tags: *id012
   url: /providers/bmw/
 - agent_band: agent-aware
-  agent_readiness: 18.3
+  agent_readiness: 19.4
   band: emerging
   in_catalog: true
-  kin_score: 11.2
+  kin_score: 11.9
   mcp: *id013
   name: Connected Cars
   slug: connectedcars-io
@@ -2340,18 +2340,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.4
+  kin_score: 3.9
   mcp: *id015
   name: Deutscher Wetterdienst
   slug: deutscher-wetterdienst
   status: profiled
   tags: *id016
   url: /providers/deutscher-wetterdienst/
-- agent_band: agent-ready
-  agent_readiness: 29.2
+- agent_band: agent-aware
+  agent_readiness: 28.5
   band: developing
   in_catalog: true
-  kin_score: 48.6
+  kin_score: 46.5
   mcp: *id017
   name: Easee
   slug: easee
@@ -2362,7 +2362,7 @@ providers:
   agent_readiness: 2.8
   band: minimal
   in_catalog: true
-  kin_score: 7.0
+  kin_score: 7.3
   mcp: *id019
   name: EDF (Tempo tariff)
   slug: edf
@@ -2373,18 +2373,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.8
+  kin_score: 12.1
   mcp: *id021
   name: EKZ
   slug: ekz
   status: profiled
   tags: *id022
   url: /providers/ekz/
-- agent_band: agent-aware
-  agent_readiness: 28.5
+- agent_band: agent-ready
+  agent_readiness: 31.3
   band: thin
   in_catalog: true
-  kin_score: 29.8
+  kin_score: 31.1
   mcp: *id023
   name: Electricity Maps
   slug: electricitymaps
@@ -2395,7 +2395,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.4
+  kin_score: 8.9
   mcp: *id025
   name: Elering
   slug: elering
@@ -2406,18 +2406,18 @@ providers:
   agent_readiness: 11.6
   band: minimal
   in_catalog: true
-  kin_score: 7.7
+  kin_score: 8.2
   mcp: *id027
   name: Energinet
   slug: energinet
   status: profiled
   tags: *id028
   url: /providers/energinet/
-- agent_band: agent-aware
-  agent_readiness: 24.7
+- agent_band: agent-ready
+  agent_readiness: 30.1
   band: emerging
   in_catalog: true
-  kin_score: 22.7
+  kin_score: 25.4
   mcp: *id029
   name: Energy-Charts (Fraunhofer ISE)
   slug: energy-charts-api
@@ -2425,10 +2425,10 @@ providers:
   tags: *id030
   url: /providers/energy-charts-api/
 - agent_band: agent-ready
-  agent_readiness: 34.0
-  band: thin
+  agent_readiness: 37.6
+  band: developing
   in_catalog: true
-  kin_score: 33.4
+  kin_score: 44.1
   mcp: *id031
   name: ENTSO-E
   slug: entso-e
@@ -2448,9 +2448,9 @@ providers:
   url: null
 - agent_band: human-only
   agent_readiness: 2.8
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 12.5
+  kin_score: 10.7
   mcp: *id035
   name: Fingrid
   slug: fingrid
@@ -2461,7 +2461,7 @@ providers:
   agent_readiness: 26.9
   band: thin
   in_catalog: true
-  kin_score: 28.7
+  kin_score: 28.5
   mcp: *id037
   name: Ford
   slug: ford
@@ -2469,10 +2469,10 @@ providers:
   tags: *id038
   url: /providers/ford/
 - agent_band: agent-ready
-  agent_readiness: 29.0
+  agent_readiness: 32.4
   band: thin
   in_catalog: true
-  kin_score: 35.4
+  kin_score: 34.6
   mcp: *id039
   name: Forecast.Solar
   slug: forecast-solar
@@ -2481,9 +2481,9 @@ providers:
   url: /providers/forecast-solar/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 14.2
+  kin_score: 9.2
   mcp: *id041
   name: Frank Energie
   slug: frank-energie
@@ -2494,7 +2494,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 20.9
+  kin_score: 18.8
   mcp: *id043
   name: go-e
   slug: go-e
@@ -2505,7 +2505,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.1
+  kin_score: 3.4
   mcp: *id045
   name: Groupe E
   slug: groupe-e
@@ -2538,7 +2538,7 @@ providers:
   agent_readiness: 28.7
   band: developing
   in_catalog: true
-  kin_score: 49.5
+  kin_score: 49.0
   mcp: *id051
   name: Hyundai
   slug: hyundai
@@ -2546,10 +2546,10 @@ providers:
   tags: *id052
   url: /providers/hyundai/
 - agent_band: agent-ready
-  agent_readiness: 34.4
+  agent_readiness: 37.9
   band: strong
   in_catalog: true
-  kin_score: 63.3
+  kin_score: 64.8
   mcp: *id053
   name: InfluxDB
   slug: influxdata
@@ -2560,7 +2560,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 8.2
+  kin_score: 8.6
   mcp: *id055
   name: ioBroker (self-hosted)
   slug: iobroker
@@ -2571,7 +2571,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.6
+  kin_score: 14.0
   mcp: *id057
   name: JLR (Jaguar Land Rover)
   slug: jlr
@@ -2582,7 +2582,7 @@ providers:
   agent_readiness: 16.9
   band: thin
   in_catalog: true
-  kin_score: 32.9
+  kin_score: 28.4
   mcp: *id059
   name: Kia
   slug: kia
@@ -2593,7 +2593,7 @@ providers:
   agent_readiness: 14.8
   band: emerging
   in_catalog: true
-  kin_score: 14.6
+  kin_score: 14.9
   mcp: *id061
   name: LiveWire
   slug: livewire
@@ -2604,7 +2604,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.1
+  kin_score: 4.6
   mcp: *id063
   name: Mazda
   slug: mazda
@@ -2615,7 +2615,7 @@ providers:
   agent_readiness: 0.6
   band: thin
   in_catalog: true
-  kin_score: 29.3
+  kin_score: 29.4
   mcp: *id065
   name: Mercedes-Benz
   slug: mercedes-benz
@@ -2626,7 +2626,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.2
+  kin_score: 2.6
   mcp: *id067
   name: MG (SAIC Motor)
   slug: saic-motor
@@ -2634,10 +2634,10 @@ providers:
   tags: *id068
   url: /providers/saic-motor/
 - agent_band: agent-aware
-  agent_readiness: 24.0
+  agent_readiness: 25.4
   band: developing
   in_catalog: true
-  kin_score: 43.5
+  kin_score: 46.8
   mcp: *id069
   name: National Energy System Operator (NESO)
   slug: neso
@@ -2645,10 +2645,10 @@ providers:
   tags: *id070
   url: /providers/neso/
 - agent_band: human-only
-  agent_readiness: 2.5
-  band: minimal
+  agent_readiness: 4.9
+  band: emerging
   in_catalog: true
-  kin_score: 7.9
+  kin_score: 17.7
   mcp: *id071
   name: Nissan
   slug: nissan
@@ -2659,18 +2659,18 @@ providers:
   agent_readiness: 4.4
   band: emerging
   in_catalog: true
-  kin_score: 11.7
+  kin_score: 12.1
   mcp: *id073
   name: NIU
   slug: niu
   status: profiled
   tags: *id074
   url: /providers/niu/
-- agent_band: agent-ready
-  agent_readiness: 33.9
-  band: thin
+- agent_band: agent-native
+  agent_readiness: 41.8
+  band: developing
   in_catalog: true
-  kin_score: 37.8
+  kin_score: 53.0
   mcp: *id075
   name: Nord Pool
   slug: nordpool
@@ -2681,7 +2681,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.5
+  kin_score: 15.4
   mcp: *id077
   name: ntfy
   slug: ntfy
@@ -2689,10 +2689,10 @@ providers:
   tags: *id078
   url: /providers/ntfy/
 - agent_band: agent-aware
-  agent_readiness: 23.5
+  agent_readiness: 26.4
   band: developing
   in_catalog: true
-  kin_score: 44.1
+  kin_score: 49.7
   mcp: *id079
   name: Octopus Energy
   slug: octopus-energy
@@ -2703,7 +2703,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.0
+  kin_score: 8.3
   mcp: *id081
   name: OMIE (Iberian power market)
   slug: omie-es
@@ -2711,10 +2711,10 @@ providers:
   tags: *id082
   url: /providers/omie-es/
 - agent_band: agent-aware
-  agent_readiness: 17.6
+  agent_readiness: 14.9
   band: emerging
   in_catalog: true
-  kin_score: 21.9
+  kin_score: 21.0
   mcp: *id083
   name: Open Vehicle Monitoring System (self-hosted)
   slug: ovms
@@ -2722,10 +2722,10 @@ providers:
   tags: *id084
   url: /providers/ovms/
 - agent_band: agent-aware
-  agent_readiness: 17.4
-  band: thin
+  agent_readiness: 28.2
+  band: developing
   in_catalog: true
-  kin_score: 28.3
+  kin_score: 42.1
   mcp: *id085
   name: Open-Meteo
   slug: open-meteo
@@ -2733,10 +2733,10 @@ providers:
   tags: *id086
   url: /providers/open-meteo/
 - agent_band: agent-ready
-  agent_readiness: 30.8
+  agent_readiness: 35.0
   band: developing
   in_catalog: true
-  kin_score: 45.8
+  kin_score: 46.4
   mcp: *id087
   name: Ostrom
   slug: ostrom
@@ -2747,7 +2747,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.8
+  kin_score: 7.2
   mcp: *id089
   name: Polestar
   slug: polestar-cars
@@ -2755,10 +2755,10 @@ providers:
   tags: *id090
   url: /providers/polestar-cars/
 - agent_band: agent-aware
-  agent_readiness: 20.8
+  agent_readiness: 19.8
   band: thin
   in_catalog: true
-  kin_score: 33.1
+  kin_score: 33.2
   mcp: *id091
   name: Porsche
   slug: porsche
@@ -2767,9 +2767,9 @@ providers:
   url: /providers/porsche/
 - agent_band: human-only
   agent_readiness: 2.5
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 12.7
+  kin_score: 10.7
   mcp: *id093
   name: Pstryk
   slug: pstryk
@@ -2780,7 +2780,7 @@ providers:
   agent_readiness: 21.6
   band: thin
   in_catalog: true
-  kin_score: 28.1
+  kin_score: 27.9
   mcp: *id095
   name: Pushover
   slug: pushover
@@ -2788,10 +2788,10 @@ providers:
   tags: *id096
   url: /providers/pushover/
 - agent_band: agent-aware
-  agent_readiness: 22.2
+  agent_readiness: 19.4
   band: emerging
   in_catalog: true
-  kin_score: 21.9
+  kin_score: 17.5
   mcp: *id097
   name: Red Electrica (e-sios)
   slug: esios-red-electrica
@@ -2802,7 +2802,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 21.1
+  kin_score: 17.0
   mcp: *id099
   name: Renault Group
   slug: renault-group
@@ -2813,7 +2813,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.9
+  kin_score: 3.1
   mcp: *id101
   name: smart Europe
   slug: smart-com
@@ -2824,18 +2824,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.9
+  kin_score: 12.1
   mcp: *id103
   name: smartENERGY
   slug: smartenergy-at
   status: profiled
   tags: *id104
   url: /providers/smartenergy-at/
-- agent_band: agent-ready
-  agent_readiness: 29.6
+- agent_band: agent-aware
+  agent_readiness: 21.5
   band: developing
   in_catalog: true
-  kin_score: 53.7
+  kin_score: 50.6
   mcp: *id105
   name: Solcast
   slug: solcast
@@ -2846,7 +2846,7 @@ providers:
   agent_readiness: 19.4
   band: thin
   in_catalog: true
-  kin_score: 27.4
+  kin_score: 27.6
   mcp: *id107
   name: Stekker
   slug: stekker
@@ -2854,10 +2854,10 @@ providers:
   tags: *id108
   url: /providers/stekker/
 - agent_band: agent-aware
-  agent_readiness: 19.9
+  agent_readiness: 24.8
   band: emerging
   in_catalog: true
-  kin_score: 22.8
+  kin_score: 24.9
   mcp: *id109
   name: Stellantis
   slug: stellantis
@@ -2868,7 +2868,7 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 7.1
+  kin_score: 7.6
   mcp: *id111
   name: Subaru
   slug: subaru-of-america
@@ -2876,10 +2876,10 @@ providers:
   tags: *id112
   url: /providers/subaru-of-america/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id113
   name: Telegram
   slug: telegram
@@ -2887,10 +2887,10 @@ providers:
   tags: *id114
   url: /providers/telegram/
 - agent_band: agent-aware
-  agent_readiness: 22.3
-  band: thin
+  agent_readiness: 26.3
+  band: developing
   in_catalog: true
-  kin_score: 34.8
+  kin_score: 40.2
   mcp: *id115
   name: Tesla
   slug: tesla
@@ -2901,7 +2901,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 15.0
+  kin_score: 13.5
   mcp: *id117
   name: TeslaFi
   slug: teslafi
@@ -2909,10 +2909,10 @@ providers:
   tags: *id118
   url: /providers/teslafi/
 - agent_band: agent-aware
-  agent_readiness: 23.2
+  agent_readiness: 16.4
   band: emerging
   in_catalog: true
-  kin_score: 22.4
+  kin_score: 22.8
   mcp: *id119
   name: TeslaLogger (self-hosted)
   slug: teslalogger
@@ -2923,7 +2923,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.1
+  kin_score: 4.2
   mcp: *id121
   name: TeslaMate (self-hosted)
   slug: teslamate
@@ -2931,10 +2931,10 @@ providers:
   tags: *id122
   url: /providers/teslamate/
 - agent_band: agent-aware
-  agent_readiness: 25.6
+  agent_readiness: 27.4
   band: developing
   in_catalog: true
-  kin_score: 47.3
+  kin_score: 49.4
   mcp: *id123
   name: Tessie
   slug: tessie
@@ -2945,7 +2945,7 @@ providers:
   agent_readiness: 25.6
   band: developing
   in_catalog: true
-  kin_score: 49.5
+  kin_score: 50.1
   mcp: *id125
   name: Tibber
   slug: tibber
@@ -2953,10 +2953,10 @@ providers:
   tags: *id126
   url: /providers/tibber/
 - agent_band: agent-aware
-  agent_readiness: 25.6
+  agent_readiness: 26.8
   band: thin
   in_catalog: true
-  kin_score: 31.0
+  kin_score: 39.2
   mcp: *id127
   name: Toyota
   slug: toyota
@@ -2965,9 +2965,9 @@ providers:
   url: /providers/toyota/
 - agent_band: agent-aware
   agent_readiness: 18.6
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 25.6
+  kin_score: 26.7
   mcp: *id129
   name: TRONITY
   slug: tronity
@@ -2978,18 +2978,18 @@ providers:
   agent_readiness: 27.5
   band: thin
   in_catalog: true
-  kin_score: 33.9
+  kin_score: 35.6
   mcp: *id131
   name: Victron Energy (VRM)
   slug: victron-energy
   status: profiled
   tags: *id132
   url: /providers/victron-energy/
-- agent_band: agent-aware
-  agent_readiness: 24.7
+- agent_band: agent-ready
+  agent_readiness: 29.6
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 47.0
   mcp: *id133
   name: Volkswagen Group
   slug: volkswagen
@@ -2997,10 +2997,10 @@ providers:
   tags: *id134
   url: /providers/volkswagen/
 - agent_band: agent-aware
-  agent_readiness: 18.8
+  agent_readiness: 20.5
   band: thin
   in_catalog: true
-  kin_score: 27.7
+  kin_score: 26.9
   mcp: *id135
   name: Volvo Cars
   slug: volvo-cars
@@ -3008,10 +3008,10 @@ providers:
   tags: *id136
   url: /providers/volvo-cars/
 - agent_band: agent-ready
-  agent_readiness: 35.2
+  agent_readiness: 35.9
   band: developing
   in_catalog: true
-  kin_score: 46.9
+  kin_score: 40.4
   mcp: *id137
   name: Zaptec
   slug: zaptec
@@ -3022,7 +3022,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 11.7
   mcp: *id139
   name: Zero Motorcycles
   slug: zero-motorcycles

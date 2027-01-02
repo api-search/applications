@@ -60,10 +60,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
-    band: developing
+    agent_readiness: 67.7
+    band: exemplar
     in_catalog: true
-    kin_score: 45.9
+    kin_score: 71.1
     mcp: &id001
       source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
       status: verified
@@ -94,7 +94,7 @@ integrations:
     agent_readiness: 16.9
     band: emerging
     in_catalog: true
-    kin_score: 20.1
+    kin_score: 19.8
     mcp: &id003
       status: none
     slug: wallabag
@@ -102,7 +102,7 @@ integrations:
     tags: &id004
     - Open Source
     - Privacy
-    - Read-it-later
+    - Read-it-Later
     - Self-Hosted
     url: /providers/wallabag/
   layer: domain
@@ -121,10 +121,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.3
+    agent_readiness: 30.4
     band: developing
     in_catalog: true
-    kin_score: 41.8
+    kin_score: 44.4
     mcp: &id005
       status: none
     slug: wikipedia
@@ -149,10 +149,10 @@ noindex: false
 permalink: /applications/ebooks-reading/koreader/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 44.8
-  band: developing
+  agent_readiness: 67.7
+  band: exemplar
   in_catalog: true
-  kin_score: 45.9
+  kin_score: 71.1
   mcp: *id001
   name: Dropbox
   slug: dropbox
@@ -163,7 +163,7 @@ providers:
   agent_readiness: 16.9
   band: emerging
   in_catalog: true
-  kin_score: 20.1
+  kin_score: 19.8
   mcp: *id003
   name: wallabag
   slug: wallabag
@@ -171,10 +171,10 @@ providers:
   tags: *id004
   url: /providers/wallabag/
 - agent_band: agent-ready
-  agent_readiness: 29.3
+  agent_readiness: 30.4
   band: developing
   in_catalog: true
-  kin_score: 41.8
+  kin_score: 44.4
   mcp: *id005
   name: Wikipedia
   slug: wikipedia

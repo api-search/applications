@@ -84,10 +84,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id002
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -145,10 +145,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id004
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -176,10 +176,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 3.2
     band: emerging
     in_catalog: true
-    kin_score: 17.3
+    kin_score: 17.8
     mcp: &id006
       status: unchecked
     slug: maplibre
@@ -206,10 +206,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.2
+    agent_readiness: 39.8
     band: thin
     in_catalog: true
-    kin_score: 32.0
+    kin_score: 34.4
     mcp: &id008
       status: unchecked
     slug: mobilitydata
@@ -239,7 +239,7 @@ integrations:
     agent_readiness: 33.3
     band: emerging
     in_catalog: true
-    kin_score: 22.9
+    kin_score: 24.0
     mcp: &id010
       status: none
     slug: pelias
@@ -265,11 +265,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 22.6
+    agent_band: agent-ready
+    agent_readiness: 36.6
     band: strong
     in_catalog: true
-    kin_score: 65.3
+    kin_score: 66.2
     mcp: &id012
       status: none
     slug: plausible
@@ -294,10 +294,10 @@ noindex: false
 permalink: /applications/public-transit/onebusaway-android/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id002
   name: Firebase
   slug: google-firebase
@@ -305,10 +305,10 @@ providers:
   tags: *id003
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id004
   name: Google Maps Platform
   slug: google-maps
@@ -316,10 +316,10 @@ providers:
   tags: *id005
   url: /providers/google-maps/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 3.2
   band: emerging
   in_catalog: true
-  kin_score: 17.3
+  kin_score: 17.8
   mcp: *id006
   name: MapLibre
   slug: maplibre
@@ -327,10 +327,10 @@ providers:
   tags: *id007
   url: /providers/maplibre/
 - agent_band: agent-ready
-  agent_readiness: 36.2
+  agent_readiness: 39.8
   band: thin
   in_catalog: true
-  kin_score: 32.0
+  kin_score: 34.4
   mcp: *id008
   name: MobilityData
   slug: mobilitydata
@@ -341,18 +341,18 @@ providers:
   agent_readiness: 33.3
   band: emerging
   in_catalog: true
-  kin_score: 22.9
+  kin_score: 24.0
   mcp: *id010
   name: Pelias
   slug: pelias
   status: profiled
   tags: *id011
   url: /providers/pelias/
-- agent_band: agent-aware
-  agent_readiness: 22.6
+- agent_band: agent-ready
+  agent_readiness: 36.6
   band: strong
   in_catalog: true
-  kin_score: 65.3
+  kin_score: 66.2
   mcp: *id012
   name: Plausible
   slug: plausible

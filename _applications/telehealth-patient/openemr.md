@@ -115,10 +115,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.4
-    band: thin
+    agent_readiness: 28.4
+    band: developing
     in_catalog: true
-    kin_score: 35.5
+    kin_score: 45.8
     mcp: &id001
       source: https://github.com/AuthorizeNet/authorize-net-mcp
       status: verified
@@ -147,9 +147,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 14.5
-    band: developing
+    band: thin
     in_catalog: true
-    kin_score: 41.4
+    kin_score: 36.9
     mcp: &id003
       status: none
     slug: claimrev
@@ -175,11 +175,11 @@ integrations:
     via_parent: SMS & Messaging Apps
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 28.9
+    agent_band: agent-aware
+    agent_readiness: 26.5
     band: thin
     in_catalog: true
-    kin_score: 38.8
+    kin_score: 38.9
     mcp: &id005
       status: none
     slug: clickatell
@@ -258,7 +258,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.6
+    agent_readiness: 38.0
     band: developing
     in_catalog: true
     kin_score: 48.2
@@ -288,10 +288,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id013
       source: https://github.com/google/mcp
       status: verified
@@ -319,10 +319,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.6
-    band: strong
+    agent_readiness: 47.5
+    band: exemplar
     in_catalog: true
-    kin_score: 59.4
+    kin_score: 67.7
     mcp: &id015
       source: https://developers.ringcentral.com/mcp
       status: documented
@@ -350,10 +350,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 74.2
+    kin_score: 74.8
     mcp: &id017
       status: none
     slug: signalwire
@@ -380,7 +380,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -411,10 +411,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id021
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -445,7 +445,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.5
+    kin_score: 15.7
     mcp: &id023
       status: none
     slug: weno
@@ -472,10 +472,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.0
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 58.0
+    kin_score: 60.1
     mcp: &id025
       status: none
     slug: yubico
@@ -500,10 +500,10 @@ noindex: false
 permalink: /applications/telehealth-patient/openemr/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 25.4
-  band: thin
+  agent_readiness: 28.4
+  band: developing
   in_catalog: true
-  kin_score: 35.5
+  kin_score: 45.8
   mcp: *id001
   name: Authorize.net
   slug: authorizenet
@@ -512,20 +512,20 @@ providers:
   url: /providers/authorizenet/
 - agent_band: agent-aware
   agent_readiness: 14.5
-  band: developing
+  band: thin
   in_catalog: true
-  kin_score: 41.4
+  kin_score: 36.9
   mcp: *id003
   name: Claim.Revolution
   slug: claimrev
   status: profiled
   tags: *id004
   url: /providers/claimrev/
-- agent_band: agent-ready
-  agent_readiness: 28.9
+- agent_band: agent-aware
+  agent_readiness: 26.5
   band: thin
   in_catalog: true
-  kin_score: 38.8
+  kin_score: 38.9
   mcp: *id005
   name: Clickatell
   slug: clickatell
@@ -555,7 +555,7 @@ providers:
   tags: *id010
   url: null
 - agent_band: agent-ready
-  agent_readiness: 38.6
+  agent_readiness: 38.0
   band: developing
   in_catalog: true
   kin_score: 48.2
@@ -566,10 +566,10 @@ providers:
   tags: *id012
   url: /providers/etherfax/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id013
   name: Google (google/apiclient)
   slug: google
@@ -577,10 +577,10 @@ providers:
   tags: *id014
   url: /providers/google/
 - agent_band: agent-ready
-  agent_readiness: 43.6
-  band: strong
+  agent_readiness: 47.5
+  band: exemplar
   in_catalog: true
-  kin_score: 59.4
+  kin_score: 67.7
   mcp: *id015
   name: RingCentral
   slug: ringcentral
@@ -588,10 +588,10 @@ providers:
   tags: *id016
   url: /providers/ringcentral/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 74.2
+  kin_score: 74.8
   mcp: *id017
   name: SignalWire
   slug: signalwire
@@ -599,7 +599,7 @@ providers:
   tags: *id018
   url: /providers/signalwire/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -610,10 +610,10 @@ providers:
   tags: *id020
   url: /providers/stripe/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id021
   name: Twilio
   slug: twilio
@@ -624,7 +624,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.5
+  kin_score: 15.7
   mcp: *id023
   name: Weno Exchange
   slug: weno
@@ -632,10 +632,10 @@ providers:
   tags: *id024
   url: /providers/weno/
 - agent_band: agent-aware
-  agent_readiness: 25.0
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 58.0
+  kin_score: 60.1
   mcp: *id025
   name: Yubico
   slug: yubico

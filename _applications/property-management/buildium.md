@@ -84,7 +84,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.5
+    kin_score: 11.8
     mcp: &id001
       status: none
     slug: apartment-list
@@ -114,7 +114,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.7
+    kin_score: 16.9
     mcp: &id003
       status: unknown
     slug: apartments-com
@@ -140,11 +140,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.7
-    band: emerging
+    agent_band: agent-ready
+    agent_readiness: 34.4
+    band: thin
     in_catalog: true
-    kin_score: 23.6
+    kin_score: 31.4
     mcp: &id005
       status: none
     slug: dwellsy
@@ -171,7 +171,7 @@ integrations:
     agent_readiness: 27.2
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 47.1
     mcp: &id007
       status: none
     slug: csg
@@ -198,10 +198,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.2
+    agent_readiness: 19.7
     band: developing
     in_catalog: true
-    kin_score: 46.7
+    kin_score: 46.6
     mcp: &id009
       status: unknown
     slug: happyco
@@ -280,10 +280,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.1
+    agent_readiness: 3.0
     band: emerging
     in_catalog: true
-    kin_score: 13.4
+    kin_score: 12.4
     mcp: &id015
       status: unknown
     slug: nelco
@@ -313,7 +313,7 @@ integrations:
     agent_readiness: 13.7
     band: thin
     in_catalog: true
-    kin_score: 32.4
+    kin_score: 32.6
     mcp: &id017
       status: unknown
     slug: paynearme
@@ -339,17 +339,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: minimal
+    in_catalog: true
+    kin_score: 2.6
     mcp: &id019
       status: unchecked
     slug: revspring
-    status: queued for profiling
-    tags: &id020 []
-    url: null
+    status: profiled
+    tags: &id020
+    - Company
+    - Fintech
+    - Healthcare
+    - Payments
+    url: /providers/revspring/
   layer: domain
   name: RevSpring
   provider: revspring
@@ -369,7 +373,7 @@ integrations:
     agent_readiness: 13.0
     band: thin
     in_catalog: true
-    kin_score: 33.5
+    kin_score: 30.1
     mcp: &id021
       status: unknown
     slug: tenant-turner
@@ -396,10 +400,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
+    agent_readiness: 30.0
     band: thin
     in_catalog: true
-    kin_score: 28.0
+    kin_score: 28.9
     mcp: &id023
       status: unknown
     slug: transunion
@@ -429,7 +433,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 14.7
+    kin_score: 14.0
     mcp: &id025
       status: none
     slug: trulia
@@ -459,7 +463,7 @@ integrations:
     agent_readiness: 21.8
     band: developing
     in_catalog: true
-    kin_score: 40.5
+    kin_score: 40.4
     mcp: &id027
       status: none
     slug: zillow-group
@@ -489,7 +493,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 14.7
+    kin_score: 15.2
     mcp: &id029
       status: unknown
     slug: zumper
@@ -517,7 +521,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.5
+  kin_score: 11.8
   mcp: *id001
   name: Apartment List
   slug: apartment-list
@@ -528,18 +532,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.7
+  kin_score: 16.9
   mcp: *id003
   name: Apartments.com
   slug: apartments-com
   status: profiled
   tags: *id004
   url: /providers/apartments-com/
-- agent_band: agent-aware
-  agent_readiness: 25.7
-  band: emerging
+- agent_band: agent-ready
+  agent_readiness: 34.4
+  band: thin
   in_catalog: true
-  kin_score: 23.6
+  kin_score: 31.4
   mcp: *id005
   name: Dwellsy
   slug: dwellsy
@@ -550,7 +554,7 @@ providers:
   agent_readiness: 27.2
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 47.1
   mcp: *id007
   name: Forte (CSG Forte)
   slug: csg
@@ -558,10 +562,10 @@ providers:
   tags: *id008
   url: /providers/csg/
 - agent_band: agent-aware
-  agent_readiness: 20.2
+  agent_readiness: 19.7
   band: developing
   in_catalog: true
-  kin_score: 46.7
+  kin_score: 46.6
   mcp: *id009
   name: HappyCo
   slug: happyco
@@ -591,10 +595,10 @@ providers:
   tags: *id014
   url: null
 - agent_band: human-only
-  agent_readiness: 3.1
+  agent_readiness: 3.0
   band: emerging
   in_catalog: true
-  kin_score: 13.4
+  kin_score: 12.4
   mcp: *id015
   name: Nelco
   slug: nelco
@@ -605,29 +609,29 @@ providers:
   agent_readiness: 13.7
   band: thin
   in_catalog: true
-  kin_score: 32.4
+  kin_score: 32.6
   mcp: *id017
   name: PayNearMe
   slug: paynearme
   status: profiled
   tags: *id018
   url: /providers/paynearme/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: minimal
+  in_catalog: true
+  kin_score: 2.6
   mcp: *id019
   name: RevSpring
   slug: revspring
-  status: queued for profiling
+  status: profiled
   tags: *id020
-  url: null
+  url: /providers/revspring/
 - agent_band: agent-aware
   agent_readiness: 13.0
   band: thin
   in_catalog: true
-  kin_score: 33.5
+  kin_score: 30.1
   mcp: *id021
   name: Tenant Turner
   slug: tenant-turner
@@ -635,10 +639,10 @@ providers:
   tags: *id022
   url: /providers/tenant-turner/
 - agent_band: agent-ready
-  agent_readiness: 30.5
+  agent_readiness: 30.0
   band: thin
   in_catalog: true
-  kin_score: 28.0
+  kin_score: 28.9
   mcp: *id023
   name: TransUnion
   slug: transunion
@@ -649,7 +653,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 14.7
+  kin_score: 14.0
   mcp: *id025
   name: Trulia
   slug: trulia
@@ -660,7 +664,7 @@ providers:
   agent_readiness: 21.8
   band: developing
   in_catalog: true
-  kin_score: 40.5
+  kin_score: 40.4
   mcp: *id027
   name: Zillow
   slug: zillow-group
@@ -671,7 +675,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 14.7
+  kin_score: 15.2
   mcp: *id029
   name: Zumper
   slug: zumper

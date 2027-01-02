@@ -82,10 +82,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.1
+    agent_readiness: 28.6
     band: developing
     in_catalog: true
-    kin_score: 51.1
+    kin_score: 51.2
     mcp: &id001
       status: none
     slug: adroll
@@ -112,10 +112,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id003
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -143,10 +143,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id005
       status: none
     slug: google-tag-manager
@@ -173,10 +173,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 44.5
     band: developing
     in_catalog: true
-    kin_score: 43.4
+    kin_score: 45.1
     mcp: &id007
       source: https://github.com/integromat/make-mcp-server
       status: verified
@@ -203,11 +203,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id009
       status: none
     slug: facebook
@@ -234,10 +234,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id011
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -268,7 +268,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id013
       status: none
     slug: segment
@@ -295,10 +295,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id015
       source: https://zapier.com/mcp
       status: verified
@@ -324,10 +324,10 @@ noindex: false
 permalink: /applications/url-shortener-links/short-io/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 29.1
+  agent_readiness: 28.6
   band: developing
   in_catalog: true
-  kin_score: 51.1
+  kin_score: 51.2
   mcp: *id001
   name: AdRoll
   slug: adroll
@@ -335,10 +335,10 @@ providers:
   tags: *id002
   url: /providers/adroll/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id003
   name: Google Analytics
   slug: google-analytics
@@ -346,10 +346,10 @@ providers:
   tags: *id004
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id005
   name: Google Tag Manager
   slug: google-tag-manager
@@ -357,21 +357,21 @@ providers:
   tags: *id006
   url: /providers/google-tag-manager/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 44.5
   band: developing
   in_catalog: true
-  kin_score: 43.4
+  kin_score: 45.1
   mcp: *id007
   name: Make
   slug: make
   status: profiled
   tags: *id008
   url: /providers/make/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id009
   name: Meta Pixel
   slug: facebook
@@ -379,10 +379,10 @@ providers:
   tags: *id010
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id011
   name: Slack
   slug: slack
@@ -393,7 +393,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id013
   name: Twilio Segment
   slug: segment
@@ -401,10 +401,10 @@ providers:
   tags: *id014
   url: /providers/segment/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id015
   name: Zapier
   slug: zapier

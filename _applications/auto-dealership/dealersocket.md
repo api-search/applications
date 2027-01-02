@@ -34,11 +34,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.3
+    agent_band: agent-aware
+    agent_readiness: 5.3
     band: minimal
     in_catalog: true
-    kin_score: 8.9
+    kin_score: 10.2
     mcp: &id001
       status: unchecked
     slug: vision-dealer-solutions
@@ -62,11 +62,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/auto-dealership/dealersocket/
 providers:
-- agent_band: human-only
-  agent_readiness: 4.3
+- agent_band: agent-aware
+  agent_readiness: 5.3
   band: minimal
   in_catalog: true
-  kin_score: 8.9
+  kin_score: 10.2
   mcp: *id001
   name: Vision Dealer Solutions (vSignature)
   slug: vision-dealer-solutions

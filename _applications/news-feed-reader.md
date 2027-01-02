@@ -2401,31 +2401,6 @@ stack:
       via_parent: News & Publishing
     providers:
     - agent_band: agent-aware
-      agent_readiness: 8.5
-      apps:
-      - Miniflux
-      - Readwise Reader
-      - Wallabag
-      band: thin
-      in_catalog: true
-      kin_score: 30.7
-      mcp:
-        status: none
-      name: Instapaper
-      slug: instapaper
-      sources:
-      - https://github.com/miniflux/v2/tree/main/internal/integration
-      - https://github.com/wallabag/wallabag/tree/master/src/Import
-      - https://readwise.io/read
-      status: profiled
-      tags:
-      - Company
-      - Productivity
-      - Read-it-later
-      - Web Service
-      tier: observed
-      url: /providers/instapaper/
-    - agent_band: agent-aware
       agent_readiness: 5.3
       apps:
       - FreshRSS
@@ -2433,7 +2408,7 @@ stack:
       - Wallabag
       band: thin
       in_catalog: true
-      kin_score: 30.5
+      kin_score: 28.7
       mcp:
         status: unknown
       name: Pinboard
@@ -2456,9 +2431,9 @@ stack:
       - FreshRSS
       - Miniflux
       - Wallabag
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 26.8
+      kin_score: 25.5
       mcp:
         status: none
       name: Shaarli
@@ -2475,6 +2450,31 @@ stack:
       - Self-Hosted
       tier: observed
       url: /providers/shaarli/
+    - agent_band: agent-aware
+      agent_readiness: 19.5
+      apps:
+      - Miniflux
+      - Readwise Reader
+      - Wallabag
+      band: emerging
+      in_catalog: true
+      kin_score: 24.8
+      mcp:
+        status: none
+      name: Instapaper
+      slug: instapaper
+      sources:
+      - https://github.com/miniflux/v2/tree/main/internal/integration
+      - https://github.com/wallabag/wallabag/tree/master/src/Import
+      - https://readwise.io/read
+      status: profiled
+      tags:
+      - Company
+      - Productivity
+      - Read-it-Later
+      - Web Service
+      tier: observed
+      url: /providers/instapaper/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -2483,7 +2483,7 @@ stack:
       - Wallabag
       band: minimal
       in_catalog: true
-      kin_score: 3.3
+      kin_score: 2.9
       mcp:
         status: none
       name: Pocket
@@ -2521,13 +2521,13 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 32.1
+      agent_readiness: 31.6
       apps:
       - FreshRSS
       - Miniflux
       band: thin
       in_catalog: true
-      kin_score: 32.8
+      kin_score: 32.3
       mcp:
         status: none
       name: LinkAce
@@ -2544,13 +2544,13 @@ stack:
       tier: observed
       url: /providers/linkace/
     - agent_band: agent-aware
-      agent_readiness: 21.1
+      agent_readiness: 24.3
       apps:
       - FreshRSS
       - Miniflux
       band: thin
       in_catalog: true
-      kin_score: 29.1
+      kin_score: 30.5
       mcp:
         source: https://help.raindrop.io/integrations/mcp
         status: verified
@@ -2574,7 +2574,7 @@ stack:
       - Miniflux
       band: emerging
       in_catalog: true
-      kin_score: 20.1
+      kin_score: 19.8
       mcp:
         status: none
       name: Wallabag
@@ -2586,7 +2586,7 @@ stack:
       tags:
       - Open Source
       - Privacy
-      - Read-it-later
+      - Read-it-Later
       - Self-Hosted
       tier: observed
       url: /providers/wallabag/
@@ -2597,7 +2597,7 @@ stack:
       - Miniflux
       band: minimal
       in_catalog: true
-      kin_score: 6.5
+      kin_score: 6.6
       mcp:
         status: none
       name: linkding
@@ -2614,34 +2614,33 @@ stack:
       tier: observed
       url: /providers/linkding/
     - agent_band: agent-aware
-      agent_readiness: 22.7
+      agent_readiness: 27.1
       apps:
-      - Miniflux
-      band: developing
+      - FreshRSS
+      band: strong
       in_catalog: true
-      kin_score: 48.9
+      kin_score: 60.5
       mcp:
-        source: https://readwise.io/mcp
-        status: verified
-      name: Readwise
-      slug: readwise
+        status: none
+      name: Nextcloud Bookmarks
+      slug: nextcloud
       sources:
-      - https://github.com/miniflux/v2/tree/main/internal/integration
+      - https://github.com/FreshRSS/FreshRSS/blob/edge/app/shares.php
       status: profiled
       tags:
-      - Knowledge Management
-      - Productivity
-      - Reading
-      - Software-as-a-Service
+      - Collaboration
+      - File Sharing
+      - File Sync
+      - Self-Hosted
       tier: observed
-      url: /providers/readwise/
+      url: /providers/nextcloud/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 29.7
       apps:
       - Miniflux
       band: developing
       in_catalog: true
-      kin_score: 48.8
+      kin_score: 51.2
       mcp:
         status: none
       name: Linkwarden
@@ -2657,12 +2656,34 @@ stack:
       tier: observed
       url: /providers/linkwarden/
     - agent_band: agent-aware
-      agent_readiness: 19.7
+      agent_readiness: 21.8
       apps:
       - Miniflux
       band: developing
       in_catalog: true
-      kin_score: 40.9
+      kin_score: 48.2
+      mcp:
+        source: https://readwise.io/mcp
+        status: verified
+      name: Readwise
+      slug: readwise
+      sources:
+      - https://github.com/miniflux/v2/tree/main/internal/integration
+      status: profiled
+      tags:
+      - Knowledge Management
+      - Productivity
+      - Reading
+      - Software-as-a-Service
+      tier: observed
+      url: /providers/readwise/
+    - agent_band: agent-aware
+      agent_readiness: 22.8
+      apps:
+      - Miniflux
+      band: developing
+      in_catalog: true
+      kin_score: 41.8
       mcp:
         source: https://docs.karakeep.app/mcp
         status: verified
@@ -2678,55 +2699,13 @@ stack:
       - Company
       tier: observed
       url: /providers/karakeep/
-    - agent_band: agent-aware
-      agent_readiness: 18.6
-      apps:
-      - FreshRSS
-      band: thin
-      in_catalog: true
-      kin_score: 32.7
-      mcp:
-        status: none
-      name: Nextcloud Bookmarks
-      slug: nextcloud
-      sources:
-      - https://github.com/FreshRSS/FreshRSS/blob/edge/app/shares.php
-      status: profiled
-      tags:
-      - Collaboration
-      - File Sharing
-      - File Sync
-      - Self-Hosted
-      tier: observed
-      url: /providers/nextcloud/
-    - agent_band: agent-aware
-      agent_readiness: 27.7
-      apps:
-      - Miniflux
-      band: emerging
-      in_catalog: true
-      kin_score: 18.7
-      mcp:
-        status: unknown
-      name: Betula
-      slug: betula
-      sources:
-      - https://github.com/miniflux/v2/tree/main/internal/integration
-      status: profiled
-      tags:
-      - Bookmark manager
-      - Federated
-      - Open Source
-      - Self-Hosted
-      tier: observed
-      url: /providers/betula/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Miniflux
       band: emerging
       in_catalog: true
-      kin_score: 18.5
+      kin_score: 18.7
       mcp:
         status: none
       name: Shiori
@@ -2741,13 +2720,34 @@ stack:
       - Self-Hosted
       tier: observed
       url: /providers/shiori/
-    - agent_band: human-only
-      agent_readiness: 2.5
+    - agent_band: agent-aware
+      agent_readiness: 26.1
       apps:
       - Miniflux
       band: emerging
       in_catalog: true
-      kin_score: 16.4
+      kin_score: 18.2
+      mcp:
+        status: unknown
+      name: Betula
+      slug: betula
+      sources:
+      - https://github.com/miniflux/v2/tree/main/internal/integration
+      status: profiled
+      tags:
+      - Bookmark Manager
+      - Federated
+      - Open Source
+      - Self-Hosted
+      tier: observed
+      url: /providers/betula/
+    - agent_band: human-only
+      agent_readiness: 3.7
+      apps:
+      - Miniflux
+      band: emerging
+      in_catalog: true
+      kin_score: 16.5
       mcp:
         status: none
       name: RSS-Bridge
@@ -2768,7 +2768,7 @@ stack:
       - Miniflux
       band: emerging
       in_catalog: true
-      kin_score: 13.1
+      kin_score: 13.2
       mcp:
         status: unknown
       name: Cubox
@@ -2784,12 +2784,12 @@ stack:
       tier: observed
       url: /providers/cubox/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Miniflux
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 11.1
+      kin_score: 10.3
       mcp:
         status: none
       name: Readeck
@@ -2810,7 +2810,7 @@ stack:
       - Miniflux
       band: minimal
       in_catalog: true
-      kin_score: 9.2
+      kin_score: 8.4
       mcp:
         status: unknown
       name: LinkTaco
@@ -2821,7 +2821,7 @@ stack:
       tags:
       - Bookmarking
       - Company
-      - LinkShortening
+      - Link Shortening
       - Open Source
       tier: observed
       url: /providers/linktaco/
@@ -2831,7 +2831,7 @@ stack:
       - Miniflux
       band: minimal
       in_catalog: true
-      kin_score: 6.3
+      kin_score: 6.2
       mcp:
         status: unknown
       name: Espial
@@ -2855,14 +2855,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - FreshRSS
       - NewsBlur
       - Readwise Reader
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -2881,13 +2881,13 @@ stack:
       tier: observed
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 46.2
       apps:
       - Feedly
       - FreshRSS
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.9
+      kin_score: 67.4
       mcp:
         status: none
       name: Buffer
@@ -2904,12 +2904,12 @@ stack:
       tier: observed
       url: /providers/buffer/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - FreshRSS
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp: &id001
         status: none
       name: LinkedIn
@@ -2925,12 +2925,12 @@ stack:
       tier: observed
       url: /providers/linkedin/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.3
       apps:
       - FreshRSS
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 65.5
       mcp: &id003
         source: https://github.com/reddit/devvit-mcp
         status: verified
@@ -2947,12 +2947,12 @@ stack:
       tier: observed
       url: /providers/reddit/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 42.3
       apps:
       - FreshRSS
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.7
+      kin_score: 59.5
       mcp: &id005
         source: https://developers.pinterest.com/about-pinterest-mcp/
         status: verified
@@ -2968,13 +2968,13 @@ stack:
       - Video
       tier: observed
       url: /providers/pinterest/
-    - agent_band: agent-aware
-      agent_readiness: 25.7
+    - agent_band: agent-ready
+      agent_readiness: 38.8
       apps:
       - FreshRSS
       band: developing
       in_catalog: true
-      kin_score: 46.3
+      kin_score: 51.8
       mcp:
         status: none
       name: Bluesky
@@ -2989,34 +2989,13 @@ stack:
       - Open Source
       tier: observed
       url: /providers/bluesky/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - FreshRSS
       band: developing
       in_catalog: true
-      kin_score: 44.2
-      mcp:
-        status: none
-      name: diaspora*
-      slug: diaspora
-      sources:
-      - https://github.com/FreshRSS/FreshRSS/blob/edge/app/shares.php
-      status: profiled
-      tags:
-      - Company
-      - Decentralized
-      - Social
-      - Social Network
-      tier: observed
-      url: /providers/diaspora/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
-      apps:
-      - FreshRSS
-      band: developing
-      in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id007
         status: none
       name: Facebook
@@ -3032,12 +3011,33 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 32.4
       apps:
       - FreshRSS
       band: developing
       in_catalog: true
-      kin_score: 40.3
+      kin_score: 47.3
+      mcp:
+        status: none
+      name: diaspora*
+      slug: diaspora
+      sources:
+      - https://github.com/FreshRSS/FreshRSS/blob/edge/app/shares.php
+      status: profiled
+      tags:
+      - Company
+      - Decentralized
+      - Social
+      - Social Network
+      tier: observed
+      url: /providers/diaspora/
+    - agent_band: agent-ready
+      agent_readiness: 32.4
+      apps:
+      - FreshRSS
+      band: developing
+      in_catalog: true
+      kin_score: 39.5
       mcp:
         status: none
       name: XING
@@ -3053,12 +3053,12 @@ stack:
       tier: observed
       url: /providers/xing/
     - agent_band: agent-aware
-      agent_readiness: 20.4
+      agent_readiness: 24.4
       apps:
       - FreshRSS
       band: thin
       in_catalog: true
-      kin_score: 33.9
+      kin_score: 38.9
       mcp:
         status: none
       name: Lemmy
@@ -3079,7 +3079,7 @@ stack:
       - FreshRSS
       band: emerging
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 26.0
       mcp:
         status: none
       name: Mastodon
@@ -3103,13 +3103,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 65.0
       apps:
       - Miniflux
       - Readwise Reader
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 78.8
       mcp:
         source: https://developers.notion.com/docs/mcp
         status: verified
@@ -3127,13 +3127,13 @@ stack:
       tier: observed
       url: /providers/notion/
     - agent_band: agent-aware
-      agent_readiness: 28.0
+      agent_readiness: 28.3
       apps:
       - Feedly
       - Readwise Reader
       band: developing
       in_catalog: true
-      kin_score: 53.0
+      kin_score: 52.7
       mcp:
         source: https://dev.evernote.com/
         status: documented
@@ -3151,12 +3151,12 @@ stack:
       tier: declared
       url: /providers/evernote/
     - agent_band: agent-ready
-      agent_readiness: 30.7
+      agent_readiness: 32.5
       apps:
       - Feedly
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 59.0
       mcp:
         status: none
       name: OneNote
@@ -3172,12 +3172,12 @@ stack:
       tier: declared
       url: /providers/microsoft-onenote/
     - agent_band: agent-ready
-      agent_readiness: 29.6
+      agent_readiness: 30.1
       apps:
       - Readwise Reader
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 50.3
       mcp:
         status: none
       name: Obsidian
@@ -3193,12 +3193,12 @@ stack:
       tier: declared
       url: /providers/obsidian/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 3.2
       apps:
       - Readwise Reader
       band: emerging
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 21.0
       mcp:
         status: none
       name: Logseq
@@ -3244,7 +3244,7 @@ stack:
       - Readwise Reader
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -3269,12 +3269,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Readwise Reader
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -3303,7 +3303,7 @@ stack:
       - Miniflux
       band: minimal
       in_catalog: true
-      kin_score: 4.0
+      kin_score: 4.5
       mcp:
         status: none
       name: Internet Archive (Wayback save)
@@ -3329,13 +3329,13 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Linkwarden
       - NewsBlur
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google
@@ -3352,13 +3352,13 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Linkwarden
       - NewsBlur
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: &id013
         status: none
       name: Apple
@@ -3375,12 +3375,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Linkwarden
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -3397,12 +3397,12 @@ stack:
       tier: observed
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Linkwarden
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -3419,12 +3419,12 @@ stack:
       tier: observed
       url: /providers/salesforce/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Linkwarden
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -3441,93 +3441,12 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 43.6
       apps:
       - Linkwarden
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
-      mcp:
-        source: https://github.com/github/github-mcp-server
-        status: verified
-      name: GitHub
-      slug: github
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags:
-      - Code
-      - Developer Tools
-      - Pipelines
-      - Platform
-      tier: observed
-      url: /providers/github/
-    - agent_band: agent-ready
-      agent_readiness: 41.8
-      apps:
-      - Linkwarden
-      band: exemplar
-      in_catalog: true
-      kin_score: 79.8
-      mcp:
-        source: https://github.com/atlassian/atlassian-mcp-server
-        status: verified
-      name: Atlassian
-      slug: atlassian
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags:
-      - Code
-      - Collaboration
-      - Platform
-      - Productivity
-      tier: observed
-      url: /providers/atlassian/
-    - agent_band: agent-ready
-      agent_readiness: 46.5
-      apps:
-      - Linkwarden
-      band: exemplar
-      in_catalog: true
-      kin_score: 77.8
-      mcp: *id001
-      name: LinkedIn
-      slug: linkedin
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags: *id002
-      tier: observed
-      url: /providers/linkedin/
-    - agent_band: agent-ready
-      agent_readiness: 41.9
-      apps:
-      - Linkwarden
-      band: exemplar
-      in_catalog: true
-      kin_score: 77.7
-      mcp:
-        status: none
-      name: Mailchimp
-      slug: mailchimp
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags:
-      - Campaigns
-      - Email Marketing
-      - Marketing Automation
-      - Newsletters
-      tier: observed
-      url: /providers/mailchimp/
-    - agent_band: agent-ready
-      agent_readiness: 38.3
-      apps:
-      - Linkwarden
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp: &id009
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -3544,12 +3463,115 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 58.9
+      agent_readiness: 47.8
       apps:
       - Linkwarden
       band: exemplar
       in_catalog: true
-      kin_score: 72.2
+      kin_score: 80.9
+      mcp:
+        source: https://github.com/atlassian/atlassian-mcp-server
+        status: verified
+      name: Atlassian
+      slug: atlassian
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags:
+      - Code
+      - Collaboration
+      - Platform
+      - Productivity
+      tier: observed
+      url: /providers/atlassian/
+    - agent_band: agent-ready
+      agent_readiness: 62.0
+      apps:
+      - Linkwarden
+      band: exemplar
+      in_catalog: true
+      kin_score: 80.1
+      mcp:
+        source: https://github.com/github/github-mcp-server
+        status: verified
+      name: GitHub
+      slug: github
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags:
+      - Code
+      - Developer Tools
+      - Pipelines
+      - Platform
+      tier: observed
+      url: /providers/github/
+    - agent_band: agent-ready
+      agent_readiness: 55.6
+      apps:
+      - Linkwarden
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.7
+      mcp:
+        source: https://developer.box.com/guides/box-mcp/
+        status: verified
+      name: Box
+      slug: box
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags:
+      - Cloud Storage
+      - Collaboration
+      - Content Management
+      - Documents
+      tier: observed
+      url: /providers/box/
+    - agent_band: agent-ready
+      agent_readiness: 41.4
+      apps:
+      - Linkwarden
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.7
+      mcp:
+        status: none
+      name: Mailchimp
+      slug: mailchimp
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags:
+      - Campaigns
+      - Email Marketing
+      - Marketing Automation
+      - Newsletters
+      tier: observed
+      url: /providers/mailchimp/
+    - agent_band: agent-ready
+      agent_readiness: 46.0
+      apps:
+      - Linkwarden
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.0
+      mcp: *id001
+      name: LinkedIn
+      slug: linkedin
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags: *id002
+      tier: observed
+      url: /providers/linkedin/
+    - agent_band: agent-ready
+      agent_readiness: 56.8
+      apps:
+      - Linkwarden
+      band: exemplar
+      in_catalog: true
+      kin_score: 73.4
       mcp:
         source: https://github.com/netlify/netlify-mcp
         status: verified
@@ -3566,12 +3588,12 @@ stack:
       tier: observed
       url: /providers/netlify/
     - agent_band: agent-native
-      agent_readiness: 47.0
+      agent_readiness: 46.8
       apps:
       - Linkwarden
       band: exemplar
       in_catalog: true
-      kin_score: 71.3
+      kin_score: 71.5
       mcp:
         source: https://github.com/line/line-bot-mcp-server
         status: verified
@@ -3588,28 +3610,34 @@ stack:
       tier: observed
       url: /providers/line/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 67.7
       apps:
       - Linkwarden
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.4
-      mcp: *id003
-      name: Reddit
-      slug: reddit
+      kin_score: 71.1
+      mcp:
+        source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
+        status: verified
+      name: Dropbox
+      slug: dropbox
       sources:
       - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
       status: profiled
-      tags: *id004
+      tags:
+      - Cloud Storage
+      - Collaboration
+      - Documents
+      - Storage
       tier: observed
-      url: /providers/reddit/
+      url: /providers/dropbox/
     - agent_band: agent-ready
-      agent_readiness: 32.4
+      agent_readiness: 41.1
       apps:
       - Linkwarden
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 69.5
       mcp:
         source: https://www.zoho.com/mcp/
         status: verified
@@ -3626,56 +3654,28 @@ stack:
       tier: observed
       url: /providers/zoho/
     - agent_band: agent-ready
-      agent_readiness: 56.6
+      agent_readiness: 46.3
       apps:
       - Linkwarden
       band: strong
       in_catalog: true
-      kin_score: 63.0
-      mcp:
-        source: https://developer.box.com/guides/box-mcp/
-        status: verified
-      name: Box
-      slug: box
+      kin_score: 65.5
+      mcp: *id003
+      name: Reddit
+      slug: reddit
       sources:
       - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
       status: profiled
-      tags:
-      - Cloud Storage
-      - Collaboration
-      - Content Management
-      - Documents
+      tags: *id004
       tier: observed
-      url: /providers/box/
-    - agent_band: agent-native
-      agent_readiness: 50.8
-      apps:
-      - Linkwarden
-      band: strong
-      in_catalog: true
-      kin_score: 57.2
-      mcp:
-        source: https://github.com/coinbase/payments-mcp
-        status: verified
-      name: Coinbase
-      slug: coinbase
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags:
-      - Blockchain
-      - Cryptocurrency
-      - Custody
-      - Exchange
-      tier: observed
-      url: /providers/coinbase/
+      url: /providers/reddit/
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Linkwarden
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -3692,33 +3692,12 @@ stack:
       tier: observed
       url: /providers/zoom/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 44.8
       apps:
       - Linkwarden
       band: strong
       in_catalog: true
-      kin_score: 55.3
-      mcp:
-        status: none
-      name: Pipedrive
-      slug: pipedrive
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags:
-      - CRM
-      - Pipeline Management
-      - Sales
-      - Software-as-a-Service
-      tier: observed
-      url: /providers/pipedrive/
-    - agent_band: agent-aware
-      agent_readiness: 22.2
-      apps:
-      - Linkwarden
-      band: developing
-      in_catalog: true
-      kin_score: 53.8
+      kin_score: 63.2
       mcp:
         source: https://developer.todoist.com/api/v1/#tag/MCP
         status: verified
@@ -3735,33 +3714,12 @@ stack:
       tier: observed
       url: /providers/todoist/
     - agent_band: agent-ready
-      agent_readiness: 51.3
+      agent_readiness: 42.1
       apps:
       - Linkwarden
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.0
-      mcp:
-        status: none
-      name: Strava
-      slug: strava
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags:
-      - Cycling
-      - Fitness
-      - Fitness Tracking
-      - Running
-      tier: observed
-      url: /providers/strava/
-    - agent_band: agent-ready
-      agent_readiness: 32.7
-      apps:
-      - Linkwarden
-      band: developing
-      in_catalog: true
-      kin_score: 50.6
+      kin_score: 62.0
       mcp:
         status: none
       name: Spotify
@@ -3777,33 +3735,92 @@ stack:
       tier: observed
       url: /providers/spotify/
     - agent_band: agent-ready
-      agent_readiness: 32.0
+      agent_readiness: 30.8
       apps:
       - Linkwarden
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.8
+      kin_score: 61.8
       mcp:
         status: none
-      name: Wikimedia
-      slug: wikimedia
+      name: Pipedrive
+      slug: pipedrive
       sources:
       - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
       status: profiled
       tags:
-      - Encyclopedia
-      - Open Knowledge
-      - Wikimedia
-      - Wikipedia
+      - CRM
+      - Pipeline Management
+      - Sales
+      - Software-as-a-Service
       tier: observed
-      url: /providers/wikimedia/
+      url: /providers/pipedrive/
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 54.7
       apps:
       - Linkwarden
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 61.8
+      mcp:
+        status: none
+      name: Strava
+      slug: strava
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags:
+      - Cycling
+      - Fitness
+      - Fitness Tracking
+      - Running
+      tier: observed
+      url: /providers/strava/
+    - agent_band: agent-native
+      agent_readiness: 60.7
+      apps:
+      - Linkwarden
+      band: strong
+      in_catalog: true
+      kin_score: 60.2
+      mcp:
+        source: https://github.com/coinbase/payments-mcp
+        status: verified
+      name: Coinbase
+      slug: coinbase
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags:
+      - Blockchain
+      - Cryptocurrency
+      - Custody
+      - Exchange
+      tier: observed
+      url: /providers/coinbase/
+    - agent_band: agent-ready
+      agent_readiness: 42.3
+      apps:
+      - Linkwarden
+      band: strong
+      in_catalog: true
+      kin_score: 59.5
+      mcp: *id005
+      name: Pinterest
+      slug: pinterest
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags: *id006
+      tier: observed
+      url: /providers/pinterest/
+    - agent_band: agent-ready
+      agent_readiness: 40.8
+      apps:
+      - Linkwarden
+      band: strong
+      in_catalog: true
+      kin_score: 55.7
       mcp:
         status: none
       name: Twitch
@@ -3819,12 +3836,12 @@ stack:
       tier: observed
       url: /providers/twitch/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Linkwarden
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp: &id011
         status: none
       name: Discord
@@ -3840,28 +3857,49 @@ stack:
       tier: observed
       url: /providers/discord/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 28.7
       apps:
       - Linkwarden
       band: developing
       in_catalog: true
-      kin_score: 47.7
-      mcp: *id005
-      name: Pinterest
-      slug: pinterest
+      kin_score: 50.5
+      mcp:
+        status: none
+      name: Wikimedia
+      slug: wikimedia
       sources:
       - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
       status: profiled
-      tags: *id006
+      tags:
+      - Encyclopedia
+      - Open Knowledge
+      - Wikimedia
+      - Wikipedia
       tier: observed
-      url: /providers/pinterest/
+      url: /providers/wikimedia/
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 29.3
       apps:
       - Linkwarden
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 48.5
+      mcp: *id007
+      name: Facebook
+      slug: facebook
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags: *id008
+      tier: observed
+      url: /providers/facebook/
+    - agent_band: agent-ready
+      agent_readiness: 31.6
+      apps:
+      - Linkwarden
+      band: developing
+      in_catalog: true
+      kin_score: 46.9
       mcp:
         source: https://github.com/WordPress/mcp-adapter
         status: verified
@@ -3877,35 +3915,13 @@ stack:
       - WordPress
       tier: observed
       url: /providers/wordpress/
-    - agent_band: agent-ready
-      agent_readiness: 44.8
-      apps:
-      - Linkwarden
-      band: developing
-      in_catalog: true
-      kin_score: 45.9
-      mcp:
-        source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
-        status: verified
-      name: Dropbox
-      slug: dropbox
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags:
-      - Cloud Storage
-      - Collaboration
-      - Documents
-      - Storage
-      tier: observed
-      url: /providers/dropbox/
     - agent_band: agent-aware
       agent_readiness: 22.8
       apps:
       - Linkwarden
       band: developing
       in_catalog: true
-      kin_score: 45.1
+      kin_score: 46.0
       mcp:
         source: https://github.com/foursquare/foursquare-places-mcp
         status: verified
@@ -3922,28 +3938,12 @@ stack:
       tier: observed
       url: /providers/foursquare/
     - agent_band: agent-aware
-      agent_readiness: 28.1
+      agent_readiness: 27.4
       apps:
       - Linkwarden
       band: developing
       in_catalog: true
-      kin_score: 43.7
-      mcp: *id007
-      name: Facebook
-      slug: facebook
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags: *id008
-      tier: observed
-      url: /providers/facebook/
-    - agent_band: agent-aware
-      agent_readiness: 26.4
-      apps:
-      - Linkwarden
-      band: thin
-      in_catalog: true
-      kin_score: 33.1
+      kin_score: 42.4
       mcp:
         status: none
       name: Patreon
@@ -3958,13 +3958,34 @@ stack:
       - Subscription
       tier: observed
       url: /providers/patreon/
-    - agent_band: agent-ready
-      agent_readiness: 38.2
+    - agent_band: agent-aware
+      agent_readiness: 23.9
       apps:
       - Linkwarden
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 33.5
+      mcp:
+        status: none
+      name: Kakao
+      slug: kakao
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags:
+      - Maps
+      - Messaging
+      - Navigation
+      - Payments
+      tier: observed
+      url: /providers/kakao/
+    - agent_band: agent-ready
+      agent_readiness: 39.1
+      apps:
+      - Linkwarden
+      band: thin
+      in_catalog: true
+      kin_score: 32.6
       mcp:
         status: none
       name: Battle.net
@@ -3980,12 +4001,12 @@ stack:
       tier: observed
       url: /providers/battle-net/
     - agent_band: agent-aware
-      agent_readiness: 19.7
+      agent_readiness: 20.7
       apps:
       - Linkwarden
       band: thin
       in_catalog: true
-      kin_score: 31.0
+      kin_score: 31.7
       mcp:
         status: none
       name: FreshBooks
@@ -4000,34 +4021,13 @@ stack:
       - Time Tracking
       tier: observed
       url: /providers/freshbooks/
-    - agent_band: agent-aware
-      agent_readiness: 19.2
+    - agent_band: agent-ready
+      agent_readiness: 30.4
       apps:
       - Linkwarden
       band: thin
       in_catalog: true
-      kin_score: 26.2
-      mcp:
-        status: none
-      name: Kakao
-      slug: kakao
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags:
-      - Maps
-      - Messaging
-      - Navigation
-      - Payments
-      tier: observed
-      url: /providers/kakao/
-    - agent_band: human-only
-      agent_readiness: 0.6
-      apps:
-      - Linkwarden
-      band: minimal
-      in_catalog: true
-      kin_score: 10.6
+      kin_score: 31.2
       mcp:
         status: none
       name: Naver
@@ -4069,7 +4069,7 @@ stack:
       - Linkwarden
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 4.3
       mcp:
         status: none
       name: VK
@@ -4108,14 +4108,14 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Karakeep
       - Linkwarden
       - NewsBlur
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -4134,13 +4134,13 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - Linkwarden
       - NewsBlur
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -4157,14 +4157,14 @@ stack:
       - LLM
       tier: observed
       url: /providers/anthropic/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 41.3
       apps:
       - Karakeep
       - Linkwarden
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 50.8
       mcp:
         status: none
       name: Ollama
@@ -4181,34 +4181,33 @@ stack:
       tier: observed
       url: /providers/ollama/
     - agent_band: agent-ready
-      agent_readiness: 29.9
+      agent_readiness: 43.2
       apps:
-      - Linkwarden
+      - NewsBlur
       band: exemplar
       in_catalog: true
-      kin_score: 68.3
+      kin_score: 74.3
       mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Azure OpenAI
-      slug: microsoft-azure-openai
+        status: none
+      name: Google Gemini
+      slug: google-gemini
       sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      - https://github.com/samuelclay/NewsBlur/blob/master/config/requirements.txt
       status: profiled
       tags:
+      - AI Agents
       - Artificial Intelligence
+      - Code Generation
       - Embeddings
-      - GPT
-      - Generative AI
       tier: observed
-      url: /providers/microsoft-azure-openai/
+      url: /providers/google-gemini/
     - agent_band: agent-native
-      agent_readiness: 66.6
+      agent_readiness: 62.4
       apps:
       - Linkwarden
       band: strong
       in_catalog: true
-      kin_score: 65.7
+      kin_score: 64.4
       mcp:
         source: https://github.com/perplexityai/modelcontextprotocol
         status: verified
@@ -4225,26 +4224,27 @@ stack:
       tier: observed
       url: /providers/perplexity/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 30.7
       apps:
-      - NewsBlur
+      - Linkwarden
       band: strong
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 63.5
       mcp:
-        status: none
-      name: Google Gemini
-      slug: google-gemini
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Azure OpenAI
+      slug: microsoft-azure-openai
       sources:
-      - https://github.com/samuelclay/NewsBlur/blob/master/config/requirements.txt
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
       status: profiled
       tags:
-      - AI Agents
       - Artificial Intelligence
-      - Code Generation
       - Embeddings
+      - GPT
+      - Generative AI
       tier: observed
-      url: /providers/google-gemini/
+      url: /providers/microsoft-azure-openai/
   - capability:
       attribution: Turbo EA
       id: BC-4230.50
@@ -4254,12 +4254,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Linkwarden
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -4276,12 +4276,12 @@ stack:
       tier: observed
       url: /providers/okta/
     - agent_band: agent-ready
-      agent_readiness: 37.3
+      agent_readiness: 29.4
       apps:
       - Linkwarden
       band: exemplar
       in_catalog: true
-      kin_score: 74.5
+      kin_score: 75.1
       mcp:
         status: none
       name: Amazon Cognito
@@ -4297,33 +4297,12 @@ stack:
       tier: observed
       url: /providers/amazon-cognito/
     - agent_band: agent-ready
-      agent_readiness: 37.2
+      agent_readiness: 39.7
       apps:
       - Linkwarden
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
-      mcp:
-        status: none
-      name: Authentik
-      slug: authentik
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags:
-      - Authentication
-      - Authorization
-      - Identity Provider
-      - LDAP
-      tier: observed
-      url: /providers/authentik/
-    - agent_band: agent-ready
-      agent_readiness: 28.7
-      apps:
-      - Linkwarden
-      band: exemplar
-      in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Azure AD / B2C
@@ -4339,12 +4318,75 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 31.5
+      agent_readiness: 37.5
+      apps:
+      - Linkwarden
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.9
+      mcp:
+        status: none
+      name: Authentik
+      slug: authentik
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags:
+      - Authentication
+      - Authorization
+      - Identity Provider
+      - LDAP
+      tier: observed
+      url: /providers/authentik/
+    - agent_band: agent-native
+      agent_readiness: 57.2
+      apps:
+      - Linkwarden
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.9
+      mcp:
+        status: none
+      name: Zitadel
+      slug: zitadel
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags:
+      - Authentication
+      - Authorization
+      - Identity and Access Management
+      - Open Source
+      tier: observed
+      url: /providers/zitadel/
+    - agent_band: agent-ready
+      agent_readiness: 33.9
       apps:
       - Linkwarden
       band: strong
       in_catalog: true
-      kin_score: 56.2
+      kin_score: 58.9
+      mcp:
+        status: none
+      name: Authelia
+      slug: authelia
+      sources:
+      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
+      status: profiled
+      tags:
+      - Authentication
+      - Authorization
+      - LDAP
+      - MFA
+      tier: observed
+      url: /providers/authelia/
+    - agent_band: agent-ready
+      agent_readiness: 37.6
+      apps:
+      - Linkwarden
+      band: strong
+      in_catalog: true
+      kin_score: 58.0
       mcp:
         source: https://github.com/FusionAuth/fusionauth-mcp-api
         status: verified
@@ -4360,55 +4402,13 @@ stack:
       - Identity
       tier: observed
       url: /providers/fusionauth/
-    - agent_band: agent-ready
-      agent_readiness: 31.2
-      apps:
-      - Linkwarden
-      band: strong
-      in_catalog: true
-      kin_score: 55.6
-      mcp:
-        status: none
-      name: Authelia
-      slug: authelia
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags:
-      - Authentication
-      - Authorization
-      - LDAP
-      - MFA
-      tier: observed
-      url: /providers/authelia/
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 18.0
       apps:
       - Linkwarden
       band: developing
       in_catalog: true
-      kin_score: 54.1
-      mcp:
-        status: none
-      name: Zitadel
-      slug: zitadel
-      sources:
-      - https://github.com/linkwarden/linkwarden/blob/main/.env.sample
-      status: profiled
-      tags:
-      - Authentication
-      - Authorization
-      - Identity and Access Management
-      - Open Source
-      tier: observed
-      url: /providers/zitadel/
-    - agent_band: agent-aware
-      agent_readiness: 17.3
-      apps:
-      - Linkwarden
-      band: thin
-      in_catalog: true
-      kin_score: 35.3
+      kin_score: 48.4
       mcp:
         status: none
       name: Keycloak
@@ -4429,7 +4429,7 @@ stack:
       - Linkwarden
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 31.1
       mcp:
         source: https://github.com/onelogin/onelogin-mcp
         status: verified
@@ -4446,12 +4446,12 @@ stack:
       tier: observed
       url: /providers/onelogin/
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 19.4
       apps:
       - Linkwarden
       band: emerging
       in_catalog: true
-      kin_score: 12.0
+      kin_score: 12.6
       mcp:
         status: none
       name: Synology
@@ -4475,13 +4475,13 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Feedly
       - Miniflux
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp: *id009
       name: Slack
       slug: slack
@@ -4493,13 +4493,13 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - FreshRSS
       - Miniflux
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -4516,12 +4516,12 @@ stack:
       tier: observed
       url: /providers/telegram/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Miniflux
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp: *id011
       name: Discord
       slug: discord
@@ -4532,12 +4532,12 @@ stack:
       tier: observed
       url: /providers/discord/
     - agent_band: agent-aware
-      agent_readiness: 19.7
+      agent_readiness: 22.1
       apps:
       - Miniflux
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 30.5
+      kin_score: 49.3
       mcp:
         status: none
       name: Matrix
@@ -4553,12 +4553,12 @@ stack:
       tier: observed
       url: /providers/matrix/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Feedly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -4582,12 +4582,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - NewsBlur
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: *id013
       name: Apple (APNs)
       slug: apple
@@ -4603,7 +4603,7 @@ stack:
       - Miniflux
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 27.9
       mcp:
         status: none
       name: Pushover
@@ -4624,7 +4624,7 @@ stack:
       - Miniflux
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 15.4
       mcp:
         status: none
       name: ntfy
@@ -4645,7 +4645,7 @@ stack:
       - Miniflux
       band: minimal
       in_catalog: true
-      kin_score: 10.9
+      kin_score: 11.1
       mcp:
         source: https://gotify.net/docs/mcp
         status: verified
@@ -4687,14 +4687,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Karakeep
       - NewsBlur
       - Wallabag
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -4721,7 +4721,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - NewsBlur
       band: exemplar
@@ -4742,13 +4742,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - NewsBlur
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -4772,13 +4772,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - NewsBlur
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4794,13 +4794,13 @@ stack:
       - Cloud Storage
       tier: observed
       url: /providers/amazon-s3/
-    - agent_band: agent-ready
-      agent_readiness: 44.1
+    - agent_band: agent-native
+      agent_readiness: 64.7
       apps:
       - Linkwarden
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 47.4
+      kin_score: 70.7
       mcp:
         source: https://docs.digitalocean.com/reference/mcp/
         status: verified
@@ -4825,12 +4825,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Feedly
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -4847,12 +4847,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 42.4
+      agent_readiness: 44.0
       apps:
       - Feedly
-      band: emerging
+      band: developing
       in_catalog: true
-      kin_score: 24.1
+      kin_score: 51.7
       mcp:
         source: https://github.com/IFTTT/ifttt-plugins
         status: verified
@@ -4876,13 +4876,13 @@ stack:
       url: /capabilities/in-app-purchases-app-store-billing/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.8
+    - agent_band: agent-ready
+      agent_readiness: 45.0
       apps:
       - Karakeep
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 27.4
+      kin_score: 57.8
       mcp:
         source: https://www.revenuecat.com/docs/tools/mcp
         status: verified
@@ -4906,13 +4906,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.4
+    - agent_band: agent-native
+      agent_readiness: 68.5
       apps:
       - Linkwarden
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 54.8
+      kin_score: 76.6
       mcp:
         source: https://openrouter.ai/docs/guides/overview/mcp-server
         status: verified
@@ -4937,12 +4937,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.3
+      agent_readiness: 50.9
       apps:
       - Wallabag
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 73.3
       mcp:
         source: https://github.com/matomo-org/plugin-McpServer
         status: verified
@@ -4966,13 +4966,13 @@ stack:
       url: /capabilities/knowledge-curation-taxonomy-management/
       via_parent: Knowledge Curation & Taxonomy Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 28.7
       apps:
       - Linkwarden
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.5
+      kin_score: 55.6
       mcp:
         source: https://github.com/meilisearch/meilisearch-mcp
         status: verified
@@ -4997,12 +4997,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - Wallabag
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -5027,12 +5027,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - FreshRSS
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -5059,7 +5059,7 @@ summary:
     unchecked: 4
     verified: 44
   mcp_verified: 44
-  mean_kin_score: 47.8
+  mean_kin_score: 52.1
   observed: 99
   queued: 4
   reference_apps: 8

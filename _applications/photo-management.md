@@ -953,12 +953,34 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.2
+      agent_readiness: 54.7
       apps:
       - LibrePhotos
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.7
+      kin_score: 64.0
+      mcp:
+        source: https://github.com/tomtom-international/tomtom-mcp
+        status: verified
+      name: tomtom
+      slug: tomtom
+      sources:
+      - https://github.com/LibrePhotos/librephotos/blob/HEAD/apps/backend/api/geocode/config.py
+      status: profiled
+      tags:
+      - Maps
+      - Navigation
+      - Traffic
+      - Transportation
+      tier: observed
+      url: /providers/tomtom/
+    - agent_band: agent-ready
+      agent_readiness: 47.5
+      apps:
+      - LibrePhotos
+      band: strong
+      in_catalog: true
+      kin_score: 61.9
       mcp:
         source: https://github.com/mapbox/mcp-server
         status: verified
@@ -975,55 +997,12 @@ stack:
       tier: observed
       url: /providers/mapbox/
     - agent_band: agent-ready
-      agent_readiness: 40.9
+      agent_readiness: 35.5
       apps:
       - LibrePhotos
       band: developing
       in_catalog: true
-      kin_score: 48.8
-      mcp:
-        source: https://github.com/tomtom-international/tomtom-mcp
-        status: verified
-      name: tomtom
-      slug: tomtom
-      sources:
-      - https://github.com/LibrePhotos/librephotos/blob/HEAD/apps/backend/api/geocode/config.py
-      status: profiled
-      tags:
-      - Maps
-      - Navigation
-      - Traffic
-      - Transportation
-      tier: observed
-      url: /providers/tomtom/
-    - agent_band: agent-aware
-      agent_readiness: 25.7
-      apps:
-      - LibrePhotos
-      band: developing
-      in_catalog: true
-      kin_score: 43.7
-      mcp: &id001
-        status: none
-      name: nominatim
-      slug: nominatim
-      sources:
-      - https://github.com/LibrePhotos/librephotos/blob/HEAD/apps/backend/api/geocode/config.py
-      status: profiled
-      tags: &id002
-      - Geocoding
-      - Location Services
-      - Maps
-      - OpenStreetMap
-      tier: observed
-      url: /providers/nominatim/
-    - agent_band: agent-ready
-      agent_readiness: 32.5
-      apps:
-      - LibrePhotos
-      band: developing
-      in_catalog: true
-      kin_score: 41.0
+      kin_score: 44.6
       mcp: &id003
         status: none
       name: maptiler
@@ -1038,13 +1017,34 @@ stack:
       - Vector Tiles
       tier: observed
       url: /providers/maptiler/
+    - agent_band: agent-aware
+      agent_readiness: 28.4
+      apps:
+      - LibrePhotos
+      band: developing
+      in_catalog: true
+      kin_score: 44.6
+      mcp: &id001
+        status: none
+      name: nominatim
+      slug: nominatim
+      sources:
+      - https://github.com/LibrePhotos/librephotos/blob/HEAD/apps/backend/api/geocode/config.py
+      status: profiled
+      tags: &id002
+      - Geocoding
+      - Location Services
+      - Maps
+      - OpenStreetMap
+      tier: observed
+      url: /providers/nominatim/
     - agent_band: human-only
       agent_readiness: 1.7
       apps:
       - LibrePhotos
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 9.0
       mcp:
         source: https://github.com/OpenCageData/opencage-geocoding-mcp
         status: verified
@@ -1068,13 +1068,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 27.1
       apps:
       - LibrePhotos
       - Nextcloud Memories
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.7
+      kin_score: 60.5
       mcp: &id005
         status: none
       name: nextcloud
@@ -1099,12 +1099,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 28.4
       apps:
       - Lychee
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 44.6
       mcp: *id001
       name: nominatim
       slug: nominatim
@@ -1123,12 +1123,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 35.5
       apps:
       - PhotoPrism
       band: developing
       in_catalog: true
-      kin_score: 41.0
+      kin_score: 44.6
       mcp: *id003
       name: maptiler
       slug: maptiler
@@ -1152,7 +1152,7 @@ stack:
       - Immich
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 3.7
       mcp:
         status: none
       name: geonames
@@ -1175,14 +1175,14 @@ stack:
       url: /capabilities/tenant-identity-federation/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Flickr
       - Lychee
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: facebook
@@ -1199,12 +1199,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Lychee
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -1221,33 +1221,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 37.2
+      agent_readiness: 39.7
       apps:
       - Lychee
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
-      mcp:
-        status: none
-      name: authentik
-      slug: authentik
-      sources:
-      - https://github.com/LycheeOrg/Lychee/blob/master/composer.json
-      status: profiled
-      tags:
-      - Authentication
-      - Authorization
-      - Identity Provider
-      - LDAP
-      tier: observed
-      url: /providers/authentik/
-    - agent_band: agent-ready
-      agent_readiness: 28.7
-      apps:
-      - Lychee
-      band: exemplar
-      in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: microsoft-entra
@@ -1263,12 +1242,33 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 37.5
+      apps:
+      - Lychee
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.9
+      mcp:
+        status: none
+      name: authentik
+      slug: authentik
+      sources:
+      - https://github.com/LycheeOrg/Lychee/blob/master/composer.json
+      status: profiled
+      tags:
+      - Authentication
+      - Authorization
+      - Identity Provider
+      - LDAP
+      tier: observed
+      url: /providers/authentik/
+    - agent_band: agent-ready
+      agent_readiness: 34.1
       apps:
       - Lychee
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: google-identity-platform
@@ -1283,13 +1283,29 @@ stack:
       - Multi-Tenancy
       tier: observed
       url: /providers/google-identity-platform/
+    - agent_band: agent-aware
+      agent_readiness: 27.1
+      apps:
+      - Lychee
+      band: strong
+      in_catalog: true
+      kin_score: 60.5
+      mcp: *id005
+      name: nextcloud
+      slug: nextcloud
+      sources:
+      - https://github.com/LycheeOrg/Lychee/blob/master/composer.json
+      status: profiled
+      tags: *id006
+      tier: observed
+      url: /providers/nextcloud/
     - agent_band: agent-native
       agent_readiness: 53.6
       apps:
       - Lychee
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -1306,12 +1322,12 @@ stack:
       tier: observed
       url: /providers/amazon/
     - agent_band: agent-ready
-      agent_readiness: 31.2
+      agent_readiness: 33.9
       apps:
       - Lychee
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 58.9
       mcp:
         status: none
       name: authelia
@@ -1327,12 +1343,12 @@ stack:
       tier: observed
       url: /providers/authelia/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Lychee
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: &id009
         status: none
       name: apple
@@ -1348,12 +1364,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-aware
-      agent_readiness: 17.3
+      agent_readiness: 18.0
       apps:
       - Lychee
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.3
+      kin_score: 48.4
       mcp:
         status: none
       name: keycloak
@@ -1369,28 +1385,12 @@ stack:
       tier: observed
       url: /providers/keycloak/
     - agent_band: agent-aware
-      agent_readiness: 18.6
-      apps:
-      - Lychee
-      band: thin
-      in_catalog: true
-      kin_score: 32.7
-      mcp: *id005
-      name: nextcloud
-      slug: nextcloud
-      sources:
-      - https://github.com/LycheeOrg/Lychee/blob/master/composer.json
-      status: profiled
-      tags: *id006
-      tier: observed
-      url: /providers/nextcloud/
-    - agent_band: agent-aware
       agent_readiness: 22.0
       apps:
       - Lychee
       band: emerging
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 26.0
       mcp:
         status: none
       name: mastodon
@@ -1411,7 +1411,7 @@ stack:
       - Lychee
       band: emerging
       in_catalog: true
-      kin_score: 25.1
+      kin_score: 23.7
       mcp:
         status: none
       name: pocket-id
@@ -1432,7 +1432,7 @@ stack:
       - Lychee
       band: minimal
       in_catalog: true
-      kin_score: 9.5
+      kin_score: 9.3
       mcp:
         status: none
       name: kanidm
@@ -1456,12 +1456,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 65.1
+      agent_readiness: 65.2
       apps:
       - Amazon Photos
       band: exemplar
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 66.8
       mcp:
         status: none
       name: moengage
@@ -1477,12 +1477,12 @@ stack:
       tier: observed
       url: /providers/moengage/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Ente Photos
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id007
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1499,12 +1499,12 @@ stack:
       tier: declared
       url: /providers/google-firebase/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - Lychee
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -1529,7 +1529,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Lychee
       band: exemplar
@@ -1551,12 +1551,12 @@ stack:
       tier: observed
       url: /providers/stripe/
     - agent_band: agent-native
-      agent_readiness: 71.7
+      agent_readiness: 71.8
       apps:
       - Lychee
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 68.7
       mcp:
         source: https://docs.mollie.com/docs/mcp-server
         status: verified
@@ -1572,13 +1572,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/mollie/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Lychee
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -1603,13 +1603,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Flickr
       - Google Photos
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id007
       name: firebase
       slug: google-firebase
@@ -1626,7 +1626,7 @@ stack:
       - Flickr
       band: emerging
       in_catalog: true
-      kin_score: 18.6
+      kin_score: 19.0
       mcp:
         status: none
       name: flurry
@@ -1649,13 +1649,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Lychee
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1671,13 +1671,13 @@ stack:
       - Cloud Storage
       tier: observed
       url: /providers/amazon-s3/
-    - agent_band: agent-aware
-      agent_readiness: 27.4
+    - agent_band: agent-ready
+      agent_readiness: 31.8
       apps:
       - Ente Photos
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.6
+      kin_score: 58.8
       mcp:
         source: https://github.com/backblaze-labs/b2-mcp
         status: verified
@@ -1699,7 +1699,7 @@ stack:
       - Ente Photos
       band: emerging
       in_catalog: true
-      kin_score: 23.4
+      kin_score: 24.0
       mcp:
         status: none
       name: wasabi
@@ -1723,12 +1723,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Ente Photos
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: *id009
       name: apple
       slug: apple
@@ -1739,12 +1739,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - Ente Photos
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp:
         status: none
       name: google-play
@@ -1768,12 +1768,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Flickr
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: google-admob
@@ -1797,12 +1797,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Ente Photos
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: discord
@@ -1831,7 +1831,7 @@ stack:
       - Amazon Photos
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: branch-io
@@ -1852,7 +1852,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Ente Photos
       band: exemplar
@@ -1879,7 +1879,7 @@ summary:
     unchecked: 0
     verified: 12
   mcp_verified: 12
-  mean_kin_score: 47.2
+  mean_kin_score: 50.9
   observed: 28
   queued: 0
   reference_apps: 11

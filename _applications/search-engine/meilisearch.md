@@ -50,10 +50,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.9
+    agent_readiness: 52.4
     band: exemplar
     in_catalog: true
-    kin_score: 69.1
+    kin_score: 86.3
     mcp: &id001
       source: https://github.com/huggingface/hf-mcp-server
       status: verified
@@ -80,11 +80,11 @@ integrations:
     via_parent: Retrieval & Embeddings
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 41.3
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 50.8
     mcp: &id003
       status: none
     slug: ollama
@@ -111,10 +111,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id005
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -145,7 +145,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id007
       status: none
     slug: segment
@@ -170,21 +170,21 @@ noindex: false
 permalink: /applications/search-engine/meilisearch/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.9
+  agent_readiness: 52.4
   band: exemplar
   in_catalog: true
-  kin_score: 69.1
+  kin_score: 86.3
   mcp: *id001
   name: Hugging Face
   slug: hugging-face
   status: profiled
   tags: *id002
   url: /providers/hugging-face/
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 41.3
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 50.8
   mcp: *id003
   name: Ollama
   slug: ollama
@@ -192,10 +192,10 @@ providers:
   tags: *id004
   url: /providers/ollama/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id005
   name: OpenAI
   slug: openai
@@ -206,7 +206,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id007
   name: Twilio Segment
   slug: segment

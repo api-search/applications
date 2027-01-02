@@ -128,7 +128,7 @@ integrations:
     agent_readiness: 69.4
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 89.9
     mcp: &id002
       source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
       status: verified
@@ -155,11 +155,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 44.1
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 64.7
+    band: exemplar
     in_catalog: true
-    kin_score: 47.4
+    kin_score: 70.7
     mcp: &id004
       source: https://docs.digitalocean.com/reference/mcp/
       status: verified
@@ -187,10 +187,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.6
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 52.7
     mcp: &id006
       status: none
     slug: discord
@@ -218,9 +218,9 @@ integrations:
   facts:
     agent_band: agent-ready
     agent_readiness: 36.5
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 38.4
+    kin_score: 41.5
     mcp: &id008
       source: https://github.com/DopplerHQ/mcp-server
       status: verified
@@ -229,7 +229,7 @@ integrations:
     tags: &id009
     - Configuration Management
     - DevOps
-    - SecretOps
+    - Secret Ops
     - Secrets Management
     url: /providers/doppler/
   layer: domain
@@ -248,10 +248,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id010
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -279,10 +279,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.5
+    agent_readiness: 67.0
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 83.7
     mcp: &id012
       source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
       status: verified
@@ -310,10 +310,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 26.7
     band: developing
     in_catalog: true
-    kin_score: 41.6
+    kin_score: 51.0
     mcp: &id014
       status: none
     slug: hetzner
@@ -340,10 +340,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.8
-    band: strong
+    agent_readiness: 64.2
+    band: exemplar
     in_catalog: true
-    kin_score: 65.9
+    kin_score: 67.9
     mcp: &id016
       source: https://github.com/hostinger/api-mcp-server
       status: verified
@@ -370,11 +370,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.8
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 29.6
+    band: exemplar
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 66.6
     mcp: &id018
       source: https://github.com/Infisical/infisical-mcp-server
       status: verified
@@ -405,7 +405,7 @@ integrations:
     agent_readiness: 21.6
     band: thin
     in_catalog: true
-    kin_score: 28.1
+    kin_score: 27.9
     mcp: &id020
       status: none
     slug: pushover
@@ -431,11 +431,11 @@ integrations:
     via_parent: Email
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 49.8
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 69.7
+    band: exemplar
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 69.7
     mcp: &id022
       source: https://resend.com/docs/mcp-server
       status: verified
@@ -463,10 +463,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id024
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -494,10 +494,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 51.9
+    agent_readiness: 72.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.4
+    kin_score: 82.0
     mcp: &id026
       source: https://github.com/clerk/mcp-tools
       status: verified
@@ -540,10 +540,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id028
       status: none
     slug: google-identity-platform
@@ -570,10 +570,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.4
+    agent_readiness: 17.7
     band: emerging
     in_catalog: true
-    kin_score: 16.0
+    kin_score: 17.6
     mcp: &id030
       source: https://github.com/Infomaniak/mcp-server-kdrive
       status: verified
@@ -601,10 +601,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id032
       status: none
     slug: microsoft-entra
@@ -630,11 +630,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.9
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 57.2
+    band: exemplar
     in_catalog: true
-    kin_score: 54.1
+    kin_score: 69.9
     mcp: &id034
       status: none
     slug: zitadel
@@ -661,7 +661,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -692,10 +692,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id038
       status: none
     slug: telegram
@@ -722,10 +722,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.5
+    agent_readiness: 53.2
     band: developing
     in_catalog: true
-    kin_score: 43.3
+    kin_score: 42.9
     mcp: &id040
       source: https://github.com/vultr/vultr-mcp
       status: verified
@@ -754,18 +754,18 @@ providers:
   agent_readiness: 69.4
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 89.9
   mcp: *id002
   name: CloudflareTunnelService / CloudflareTokenValidator
   slug: cloudflare
   status: profiled
   tags: *id003
   url: /providers/cloudflare/
-- agent_band: agent-ready
-  agent_readiness: 44.1
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 64.7
+  band: exemplar
   in_catalog: true
-  kin_score: 47.4
+  kin_score: 70.7
   mcp: *id004
   name: DigitalOceanService
   slug: digital-ocean
@@ -773,10 +773,10 @@ providers:
   tags: *id005
   url: /providers/digital-ocean/
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.6
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 52.7
   mcp: *id006
   name: DiscordChannel
   slug: discord
@@ -785,9 +785,9 @@ providers:
   url: /providers/discord/
 - agent_band: agent-ready
   agent_readiness: 36.5
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 38.4
+  kin_score: 41.5
   mcp: *id008
   name: DopplerService
   slug: doppler
@@ -795,10 +795,10 @@ providers:
   tags: *id009
   url: /providers/doppler/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id010
   name: GithubApp / GithubRunner
   slug: github
@@ -806,10 +806,10 @@ providers:
   tags: *id011
   url: /providers/github/
 - agent_band: agent-native
-  agent_readiness: 54.5
+  agent_readiness: 67.0
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 83.7
   mcp: *id012
   name: GitlabApp
   slug: gitlab
@@ -817,10 +817,10 @@ providers:
   tags: *id013
   url: /providers/gitlab/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 26.7
   band: developing
   in_catalog: true
-  kin_score: 41.6
+  kin_score: 51.0
   mcp: *id014
   name: HetznerService
   slug: hetzner
@@ -828,21 +828,21 @@ providers:
   tags: *id015
   url: /providers/hetzner/
 - agent_band: agent-ready
-  agent_readiness: 45.8
-  band: strong
+  agent_readiness: 64.2
+  band: exemplar
   in_catalog: true
-  kin_score: 65.9
+  kin_score: 67.9
   mcp: *id016
   name: HostingerService
   slug: hostinger
   status: profiled
   tags: *id017
   url: /providers/hostinger/
-- agent_band: agent-aware
-  agent_readiness: 24.8
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 29.6
+  band: exemplar
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 66.6
   mcp: *id018
   name: InfisicalService
   slug: infisical
@@ -853,18 +853,18 @@ providers:
   agent_readiness: 21.6
   band: thin
   in_catalog: true
-  kin_score: 28.1
+  kin_score: 27.9
   mcp: *id020
   name: PushoverChannel
   slug: pushover
   status: profiled
   tags: *id021
   url: /providers/pushover/
-- agent_band: agent-ready
-  agent_readiness: 49.8
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 69.7
+  band: exemplar
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 69.7
   mcp: *id022
   name: resend/resend-laravel
   slug: resend
@@ -872,10 +872,10 @@ providers:
   tags: *id023
   url: /providers/resend/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id024
   name: SlackChannel
   slug: slack
@@ -883,10 +883,10 @@ providers:
   tags: *id025
   url: /providers/slack/
 - agent_band: agent-native
-  agent_readiness: 51.9
+  agent_readiness: 72.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.4
+  kin_score: 82.0
   mcp: *id026
   name: socialiteproviders/clerk
   slug: clerk-com
@@ -894,10 +894,10 @@ providers:
   tags: *id027
   url: /providers/clerk-com/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id028
   name: socialiteproviders/google
   slug: google-identity-platform
@@ -905,10 +905,10 @@ providers:
   tags: *id029
   url: /providers/google-identity-platform/
 - agent_band: agent-aware
-  agent_readiness: 13.4
+  agent_readiness: 17.7
   band: emerging
   in_catalog: true
-  kin_score: 16.0
+  kin_score: 17.6
   mcp: *id030
   name: socialiteproviders/infomaniak
   slug: infomaniak
@@ -916,21 +916,21 @@ providers:
   tags: *id031
   url: /providers/infomaniak/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id032
   name: socialiteproviders/microsoft-azure
   slug: microsoft-entra
   status: profiled
   tags: *id033
   url: /providers/microsoft-entra/
-- agent_band: agent-aware
-  agent_readiness: 25.9
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 57.2
+  band: exemplar
   in_catalog: true
-  kin_score: 54.1
+  kin_score: 69.9
   mcp: *id034
   name: socialiteproviders/zitadel
   slug: zitadel
@@ -938,7 +938,7 @@ providers:
   tags: *id035
   url: /providers/zitadel/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -949,10 +949,10 @@ providers:
   tags: *id037
   url: /providers/stripe/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id038
   name: TelegramChannel
   slug: telegram
@@ -960,10 +960,10 @@ providers:
   tags: *id039
   url: /providers/telegram/
 - agent_band: agent-ready
-  agent_readiness: 53.5
+  agent_readiness: 53.2
   band: developing
   in_catalog: true
-  kin_score: 43.3
+  kin_score: 42.9
   mcp: *id040
   name: VultrService
   slug: vultr

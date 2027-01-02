@@ -139,10 +139,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 52.7
     band: exemplar
     in_catalog: true
-    kin_score: 76.3
+    kin_score: 76.8
     mcp: &id004
       source: https://github.com/SmartBear/smartbear-mcp
       status: verified
@@ -170,10 +170,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id012
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -216,10 +216,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
-    band: strong
+    agent_readiness: 34.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 70.8
     mcp: &id014
       status: none
     slug: google-admob
@@ -246,10 +246,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 34.3
     band: strong
     in_catalog: true
-    kin_score: 57.0
+    kin_score: 58.1
     mcp: &id020
       source: https://support.pendo.io/hc/en-us/articles/41102236924955
       status: verified
@@ -276,11 +276,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.3
+    band: developing
     in_catalog: true
-    kin_score: 38.0
+    kin_score: 52.1
     mcp: &id028
       status: none
     slug: pusher
@@ -307,10 +307,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id032
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -341,7 +341,7 @@ integrations:
     agent_readiness: 2.5
     band: thin
     in_catalog: true
-    kin_score: 35.1
+    kin_score: 35.2
     mcp: &id002
       status: none
     slug: boxcast
@@ -368,10 +368,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 0.0
-    band: thin
+    agent_readiness: 1.1
+    band: emerging
     in_catalog: true
-    kin_score: 27.2
+    kin_score: 20.4
     mcp: &id006
       status: unchecked
     slug: ccli
@@ -398,10 +398,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.8
-    band: thin
+    agent_readiness: 57.8
+    band: strong
     in_catalog: true
-    kin_score: 32.4
+    kin_score: 57.5
     mcp: &id008
       status: none
     slug: checkr
@@ -431,7 +431,7 @@ integrations:
     agent_readiness: 12.7
     band: thin
     in_catalog: true
-    kin_score: 37.5
+    kin_score: 39.1
     mcp: &id010
       status: unchecked
     slug: clearstream-io
@@ -458,10 +458,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id016
       status: none
     slug: mailchimp
@@ -488,10 +488,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 2.4
     mcp: &id018
       status: unchecked
     slug: ministrysafe
@@ -518,10 +518,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.2
+    agent_readiness: 39.7
     band: thin
     in_catalog: true
-    kin_score: 39.0
+    kin_score: 35.4
     mcp: &id022
       status: unchecked
     slug: praisecharts
@@ -548,10 +548,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.4
+    kin_score: 16.7
     mcp: &id024
       status: unchecked
     slug: renewed-vision
@@ -578,10 +578,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.0
+    kin_score: 8.3
     mcp: &id026
       status: unchecked
     slug: protect-my-ministry
@@ -611,7 +611,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 28.5
+    kin_score: 29.1
     mcp: &id030
       status: unchecked
     slug: rehearsalmix
@@ -638,10 +638,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.8
+    agent_readiness: 37.3
     band: developing
     in_catalog: true
-    kin_score: 43.1
+    kin_score: 42.2
     mcp: &id034
       status: unchecked
     slug: text-in-church
@@ -671,7 +671,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 24.7
+    kin_score: 25.0
     mcp: &id036
       status: none
     slug: verified-first
@@ -698,10 +698,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id038
       source: https://zapier.com/mcp
       status: verified
@@ -730,7 +730,7 @@ providers:
   agent_readiness: 2.5
   band: thin
   in_catalog: true
-  kin_score: 35.1
+  kin_score: 35.2
   mcp: *id002
   name: BoxCast
   slug: boxcast
@@ -738,10 +738,10 @@ providers:
   tags: *id003
   url: /providers/boxcast/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 52.7
   band: exemplar
   in_catalog: true
-  kin_score: 76.3
+  kin_score: 76.8
   mcp: *id004
   name: Bugsnag
   slug: bugsnag
@@ -749,10 +749,10 @@ providers:
   tags: *id005
   url: /providers/bugsnag/
 - agent_band: human-only
-  agent_readiness: 0.0
-  band: thin
+  agent_readiness: 1.1
+  band: emerging
   in_catalog: true
-  kin_score: 27.2
+  kin_score: 20.4
   mcp: *id006
   name: CCLI SongSelect
   slug: ccli
@@ -760,10 +760,10 @@ providers:
   tags: *id007
   url: /providers/ccli/
 - agent_band: agent-ready
-  agent_readiness: 52.8
-  band: thin
+  agent_readiness: 57.8
+  band: strong
   in_catalog: true
-  kin_score: 32.4
+  kin_score: 57.5
   mcp: *id008
   name: Checkr
   slug: checkr
@@ -774,7 +774,7 @@ providers:
   agent_readiness: 12.7
   band: thin
   in_catalog: true
-  kin_score: 37.5
+  kin_score: 39.1
   mcp: *id010
   name: Clearstream (church texting)
   slug: clearstream-io
@@ -782,10 +782,10 @@ providers:
   tags: *id011
   url: /providers/clearstream-io/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id012
   name: Firebase
   slug: google-firebase
@@ -793,10 +793,10 @@ providers:
   tags: *id013
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 35.3
-  band: strong
+  agent_readiness: 34.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   mcp: *id014
   name: Google AdMob
   slug: google-admob
@@ -804,10 +804,10 @@ providers:
   tags: *id015
   url: /providers/google-admob/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id016
   name: Mailchimp
   slug: mailchimp
@@ -815,10 +815,10 @@ providers:
   tags: *id017
   url: /providers/mailchimp/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 2.4
   mcp: *id018
   name: MinistrySafe
   slug: ministrysafe
@@ -826,10 +826,10 @@ providers:
   tags: *id019
   url: /providers/ministrysafe/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 34.3
   band: strong
   in_catalog: true
-  kin_score: 57.0
+  kin_score: 58.1
   mcp: *id020
   name: Pendo
   slug: pendoio
@@ -837,10 +837,10 @@ providers:
   tags: *id021
   url: /providers/pendoio/
 - agent_band: agent-ready
-  agent_readiness: 37.2
+  agent_readiness: 39.7
   band: thin
   in_catalog: true
-  kin_score: 39.0
+  kin_score: 35.4
   mcp: *id022
   name: PraiseCharts
   slug: praisecharts
@@ -848,10 +848,10 @@ providers:
   tags: *id023
   url: /providers/praisecharts/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.4
+  kin_score: 16.7
   mcp: *id024
   name: ProPresenter (Renewed Vision)
   slug: renewed-vision
@@ -859,21 +859,21 @@ providers:
   tags: *id025
   url: /providers/renewed-vision/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.0
+  kin_score: 8.3
   mcp: *id026
   name: Protect My Ministry
   slug: protect-my-ministry
   status: profiled
   tags: *id027
   url: /providers/protect-my-ministry/
-- agent_band: agent-aware
-  agent_readiness: 25.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.3
+  band: developing
   in_catalog: true
-  kin_score: 38.0
+  kin_score: 52.1
   mcp: *id028
   name: Pusher
   slug: pusher
@@ -884,7 +884,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 28.5
+  kin_score: 29.1
   mcp: *id030
   name: RehearsalMix
   slug: rehearsalmix
@@ -892,10 +892,10 @@ providers:
   tags: *id031
   url: /providers/rehearsalmix/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id032
   name: Sentry
   slug: sentry-system
@@ -903,10 +903,10 @@ providers:
   tags: *id033
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 37.8
+  agent_readiness: 37.3
   band: developing
   in_catalog: true
-  kin_score: 43.1
+  kin_score: 42.2
   mcp: *id034
   name: Text In Church
   slug: text-in-church
@@ -917,7 +917,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 24.7
+  kin_score: 25.0
   mcp: *id036
   name: Verified First
   slug: verified-first
@@ -925,10 +925,10 @@ providers:
   tags: *id037
   url: /providers/verified-first/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id038
   name: Zapier
   slug: zapier

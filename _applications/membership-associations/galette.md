@@ -48,10 +48,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 49.8
+    agent_readiness: 50.8
     band: developing
     in_catalog: true
-    kin_score: 43.8
+    kin_score: 42.3
     mcp: &id001
       status: unchecked
     slug: helloasso
@@ -76,10 +76,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 44.6
     mcp: &id003
       status: none
     slug: nominatim
@@ -105,11 +105,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id005
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -137,7 +137,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -166,10 +166,10 @@ noindex: false
 permalink: /applications/membership-associations/galette/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 49.8
+  agent_readiness: 50.8
   band: developing
   in_catalog: true
-  kin_score: 43.8
+  kin_score: 42.3
   mcp: *id001
   name: Helloasso
   slug: helloasso
@@ -177,21 +177,21 @@ providers:
   tags: *id002
   url: /providers/helloasso/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 44.6
   mcp: *id003
   name: Nominatim
   slug: nominatim
   status: profiled
   tags: *id004
   url: /providers/nominatim/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id005
   name: Paypal
   slug: paypal
@@ -199,7 +199,7 @@ providers:
   tags: *id006
   url: /providers/paypal/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

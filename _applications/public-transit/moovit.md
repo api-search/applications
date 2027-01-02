@@ -135,11 +135,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.5
+    agent_band: agent-ready
+    agent_readiness: 29.2
     band: thin
     in_catalog: true
-    kin_score: 34.0
+    kin_score: 37.0
     mcp: &id005
       status: none
     slug: appodeal
@@ -166,10 +166,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id007
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -200,7 +200,7 @@ integrations:
     agent_readiness: 31.0
     band: strong
     in_catalog: true
-    kin_score: 60.3
+    kin_score: 61.3
     mcp: &id009
       status: none
     slug: bidmachine-io
@@ -227,10 +227,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 28.2
+    agent_readiness: 27.7
     band: strong
     in_catalog: true
-    kin_score: 56.0
+    kin_score: 56.4
     mcp: &id011
       status: unknown
     slug: usebutton
@@ -257,10 +257,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.3
+    agent_readiness: 34.5
     band: developing
     in_catalog: true
-    kin_score: 45.8
+    kin_score: 46.0
     mcp: &id013
       status: unchecked
     slug: carto
@@ -290,7 +290,7 @@ integrations:
     agent_readiness: 20.3
     band: thin
     in_catalog: true
-    kin_score: 38.0
+    kin_score: 36.0
     mcp: &id015
       status: none
     slug: digital-turbine
@@ -316,11 +316,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id017
       status: none
     slug: facebook
@@ -392,10 +392,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id002
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id019
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -438,10 +438,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
-    band: strong
+    agent_readiness: 34.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 70.8
     mcp: &id021
       status: none
     slug: google-admob
@@ -467,11 +467,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.9
+    agent_band: agent-native
+    agent_readiness: 39.3
     band: strong
     in_catalog: true
-    kin_score: 55.6
+    kin_score: 54.8
     mcp: &id023
       source: https://github.com/IABTechLab/agentic-real-time-framework
       status: verified
@@ -499,10 +499,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -529,10 +529,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_readiness: 35.8
     band: developing
     in_catalog: true
-    kin_score: 52.3
+    kin_score: 52.7
     mcp: &id025
       status: none
     slug: lyft
@@ -558,11 +558,11 @@ integrations:
     via_parent: Ground Transport
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 21.3
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 48.1
+    band: strong
     in_catalog: true
-    kin_score: 49.0
+    kin_score: 61.3
     mcp: &id027
       status: none
     slug: uber
@@ -587,21 +587,21 @@ noindex: false
 permalink: /applications/public-transit/moovit/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple Wallet
   slug: apple
   status: profiled
   tags: *id004
   url: /providers/apple/
-- agent_band: agent-aware
-  agent_readiness: 28.5
+- agent_band: agent-ready
+  agent_readiness: 29.2
   band: thin
   in_catalog: true
-  kin_score: 34.0
+  kin_score: 37.0
   mcp: *id005
   name: Appodeal
   slug: appodeal
@@ -609,10 +609,10 @@ providers:
   tags: *id006
   url: /providers/appodeal/
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id007
   name: AppsFlyer
   slug: appsflyer
@@ -623,7 +623,7 @@ providers:
   agent_readiness: 31.0
   band: strong
   in_catalog: true
-  kin_score: 60.3
+  kin_score: 61.3
   mcp: *id009
   name: BidMachine
   slug: bidmachine-io
@@ -631,10 +631,10 @@ providers:
   tags: *id010
   url: /providers/bidmachine-io/
 - agent_band: agent-aware
-  agent_readiness: 28.2
+  agent_readiness: 27.7
   band: strong
   in_catalog: true
-  kin_score: 56.0
+  kin_score: 56.4
   mcp: *id011
   name: Button
   slug: usebutton
@@ -642,10 +642,10 @@ providers:
   tags: *id012
   url: /providers/usebutton/
 - agent_band: agent-ready
-  agent_readiness: 33.3
+  agent_readiness: 34.5
   band: developing
   in_catalog: true
-  kin_score: 45.8
+  kin_score: 46.0
   mcp: *id013
   name: Carto
   slug: carto
@@ -656,18 +656,18 @@ providers:
   agent_readiness: 20.3
   band: thin
   in_catalog: true
-  kin_score: 38.0
+  kin_score: 36.0
   mcp: *id015
   name: Digital Turbine (Fyber)
   slug: digital-turbine
   status: profiled
   tags: *id016
   url: /providers/digital-turbine/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id017
   name: Facebook
   slug: facebook
@@ -675,10 +675,10 @@ providers:
   tags: *id018
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id019
   name: Firebase
   slug: google-firebase
@@ -686,21 +686,21 @@ providers:
   tags: *id020
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 35.3
-  band: strong
+  agent_readiness: 34.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   mcp: *id021
   name: Google AdMob
   slug: google-admob
   status: profiled
   tags: *id022
   url: /providers/google-admob/
-- agent_band: agent-ready
-  agent_readiness: 36.9
+- agent_band: agent-native
+  agent_readiness: 39.3
   band: strong
   in_catalog: true
-  kin_score: 55.6
+  kin_score: 54.8
   mcp: *id023
   name: IAB Open Measurement
   slug: iab-tech-lab
@@ -708,21 +708,21 @@ providers:
   tags: *id024
   url: /providers/iab-tech-lab/
 - agent_band: agent-ready
-  agent_readiness: 36.3
+  agent_readiness: 35.8
   band: developing
   in_catalog: true
-  kin_score: 52.3
+  kin_score: 52.7
   mcp: *id025
   name: Lyft
   slug: lyft
   status: profiled
   tags: *id026
   url: /providers/lyft/
-- agent_band: agent-aware
-  agent_readiness: 21.3
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 48.1
+  band: strong
   in_catalog: true
-  kin_score: 49.0
+  kin_score: 61.3
   mcp: *id027
   name: Uber
   slug: uber

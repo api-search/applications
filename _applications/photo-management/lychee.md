@@ -90,7 +90,7 @@ integrations:
     agent_readiness: 53.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 60.2
     mcp: &id001
       source: https://github.com/amzn/selling-partner-agentic-toolkit
       status: verified
@@ -117,11 +117,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -149,10 +149,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id005
       status: none
     slug: apple
@@ -179,10 +179,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.2
+    agent_readiness: 33.9
     band: strong
     in_catalog: true
-    kin_score: 55.6
+    kin_score: 58.9
     mcp: &id007
       status: none
     slug: authelia
@@ -209,10 +209,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.2
+    agent_readiness: 37.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.1
+    kin_score: 70.9
     mcp: &id009
       status: none
     slug: authentik
@@ -238,11 +238,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id011
       status: none
     slug: facebook
@@ -269,10 +269,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id013
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -300,10 +300,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id015
       status: none
     slug: google-identity-platform
@@ -333,7 +333,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.5
+    kin_score: 9.3
     mcp: &id017
       status: none
     slug: kanidm
@@ -360,10 +360,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.3
-    band: thin
+    agent_readiness: 18.0
+    band: developing
     in_catalog: true
-    kin_score: 35.3
+    kin_score: 48.4
     mcp: &id019
       status: none
     slug: keycloak
@@ -393,7 +393,7 @@ integrations:
     agent_readiness: 22.0
     band: emerging
     in_catalog: true
-    kin_score: 25.5
+    kin_score: 26.0
     mcp: &id023
       status: none
     slug: mastodon
@@ -420,10 +420,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id025
       status: none
     slug: microsoft-entra
@@ -450,10 +450,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 71.7
+    agent_readiness: 71.8
     band: exemplar
     in_catalog: true
-    kin_score: 68.1
+    kin_score: 68.7
     mcp: &id027
       source: https://docs.mollie.com/docs/mcp-server
       status: verified
@@ -481,10 +481,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.6
-    band: thin
+    agent_readiness: 27.1
+    band: strong
     in_catalog: true
-    kin_score: 32.7
+    kin_score: 60.5
     mcp: &id029
       status: none
     slug: nextcloud
@@ -511,10 +511,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 44.6
     mcp: &id031
       status: none
     slug: nominatim
@@ -540,11 +540,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id033
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -575,7 +575,7 @@ integrations:
     agent_readiness: 16.9
     band: emerging
     in_catalog: true
-    kin_score: 25.1
+    kin_score: 23.7
     mcp: &id035
       status: none
     slug: pocket-id
@@ -602,7 +602,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -633,10 +633,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_readiness: 21.0
     band: thin
     in_catalog: true
-    kin_score: 31.6
+    kin_score: 33.4
     mcp: &id021
       source: https://github.com/mailgun/mailgun-mcp-server
       status: verified
@@ -665,18 +665,18 @@ providers:
   agent_readiness: 53.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 60.2
   mcp: *id001
   name: amazon
   slug: amazon
   status: profiled
   tags: *id002
   url: /providers/amazon/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id003
   name: amazon-s3
   slug: amazon-s3
@@ -684,10 +684,10 @@ providers:
   tags: *id004
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id005
   name: apple
   slug: apple
@@ -695,10 +695,10 @@ providers:
   tags: *id006
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 31.2
+  agent_readiness: 33.9
   band: strong
   in_catalog: true
-  kin_score: 55.6
+  kin_score: 58.9
   mcp: *id007
   name: authelia
   slug: authelia
@@ -706,21 +706,21 @@ providers:
   tags: *id008
   url: /providers/authelia/
 - agent_band: agent-ready
-  agent_readiness: 37.2
+  agent_readiness: 37.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.1
+  kin_score: 70.9
   mcp: *id009
   name: authentik
   slug: authentik
   status: profiled
   tags: *id010
   url: /providers/authentik/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id011
   name: facebook
   slug: facebook
@@ -728,10 +728,10 @@ providers:
   tags: *id012
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id013
   name: github
   slug: github
@@ -739,10 +739,10 @@ providers:
   tags: *id014
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id015
   name: google-identity-platform
   slug: google-identity-platform
@@ -753,7 +753,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.5
+  kin_score: 9.3
   mcp: *id017
   name: kanidm
   slug: kanidm
@@ -761,10 +761,10 @@ providers:
   tags: *id018
   url: /providers/kanidm/
 - agent_band: agent-aware
-  agent_readiness: 17.3
-  band: thin
+  agent_readiness: 18.0
+  band: developing
   in_catalog: true
-  kin_score: 35.3
+  kin_score: 48.4
   mcp: *id019
   name: keycloak
   slug: keycloak
@@ -772,10 +772,10 @@ providers:
   tags: *id020
   url: /providers/keycloak/
 - agent_band: agent-aware
-  agent_readiness: 19.2
+  agent_readiness: 21.0
   band: thin
   in_catalog: true
-  kin_score: 31.6
+  kin_score: 33.4
   mcp: *id021
   name: mailgun
   slug: mailgun
@@ -786,7 +786,7 @@ providers:
   agent_readiness: 22.0
   band: emerging
   in_catalog: true
-  kin_score: 25.5
+  kin_score: 26.0
   mcp: *id023
   name: mastodon
   slug: mastodon
@@ -794,10 +794,10 @@ providers:
   tags: *id024
   url: /providers/mastodon/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id025
   name: microsoft-entra
   slug: microsoft-entra
@@ -805,10 +805,10 @@ providers:
   tags: *id026
   url: /providers/microsoft-entra/
 - agent_band: agent-native
-  agent_readiness: 71.7
+  agent_readiness: 71.8
   band: exemplar
   in_catalog: true
-  kin_score: 68.1
+  kin_score: 68.7
   mcp: *id027
   name: mollie
   slug: mollie
@@ -816,10 +816,10 @@ providers:
   tags: *id028
   url: /providers/mollie/
 - agent_band: agent-aware
-  agent_readiness: 18.6
-  band: thin
+  agent_readiness: 27.1
+  band: strong
   in_catalog: true
-  kin_score: 32.7
+  kin_score: 60.5
   mcp: *id029
   name: nextcloud
   slug: nextcloud
@@ -827,21 +827,21 @@ providers:
   tags: *id030
   url: /providers/nextcloud/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 44.6
   mcp: *id031
   name: nominatim
   slug: nominatim
   status: profiled
   tags: *id032
   url: /providers/nominatim/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id033
   name: paypal
   slug: paypal
@@ -852,7 +852,7 @@ providers:
   agent_readiness: 16.9
   band: emerging
   in_catalog: true
-  kin_score: 25.1
+  kin_score: 23.7
   mcp: *id035
   name: pocket-id
   slug: pocket-id
@@ -860,7 +860,7 @@ providers:
   tags: *id036
   url: /providers/pocket-id/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

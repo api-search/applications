@@ -60,7 +60,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.3
     mcp: &id001
       status: unknown
     slug: afas
@@ -90,7 +90,7 @@ integrations:
     agent_readiness: 26.3
     band: developing
     in_catalog: true
-    kin_score: 40.7
+    kin_score: 41.1
     mcp: &id003
       source: https://documentation.bamboohr.com/docs/mcp-server
       status: verified
@@ -118,10 +118,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.5
+    agent_readiness: 46.0
     band: exemplar
     in_catalog: true
-    kin_score: 77.8
+    kin_score: 78.0
     mcp: &id005
       status: none
     slug: linkedin
@@ -148,10 +148,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 44.5
     band: developing
     in_catalog: true
-    kin_score: 43.4
+    kin_score: 45.1
     mcp: &id007
       source: https://github.com/integromat/make-mcp-server
       status: verified
@@ -179,10 +179,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.8
+    agent_readiness: 26.2
     band: thin
     in_catalog: true
-    kin_score: 26.2
+    kin_score: 37.9
     mcp: &id009
       status: none
     slug: sap-successfactors
@@ -209,10 +209,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 36.8
     band: strong
     in_catalog: true
-    kin_score: 54.7
+    kin_score: 62.0
     mcp: &id011
       status: none
     slug: workday
@@ -239,10 +239,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id013
       source: https://zapier.com/mcp
       status: verified
@@ -271,7 +271,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.3
   mcp: *id001
   name: AFAS
   slug: afas
@@ -282,7 +282,7 @@ providers:
   agent_readiness: 26.3
   band: developing
   in_catalog: true
-  kin_score: 40.7
+  kin_score: 41.1
   mcp: *id003
   name: BambooHR
   slug: bamboohr
@@ -290,10 +290,10 @@ providers:
   tags: *id004
   url: /providers/bamboohr/
 - agent_band: agent-ready
-  agent_readiness: 46.5
+  agent_readiness: 46.0
   band: exemplar
   in_catalog: true
-  kin_score: 77.8
+  kin_score: 78.0
   mcp: *id005
   name: LinkedIn
   slug: linkedin
@@ -301,10 +301,10 @@ providers:
   tags: *id006
   url: /providers/linkedin/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 44.5
   band: developing
   in_catalog: true
-  kin_score: 43.4
+  kin_score: 45.1
   mcp: *id007
   name: Make
   slug: make
@@ -312,10 +312,10 @@ providers:
   tags: *id008
   url: /providers/make/
 - agent_band: agent-aware
-  agent_readiness: 23.8
+  agent_readiness: 26.2
   band: thin
   in_catalog: true
-  kin_score: 26.2
+  kin_score: 37.9
   mcp: *id009
   name: SAP SuccessFactors
   slug: sap-successfactors
@@ -323,10 +323,10 @@ providers:
   tags: *id010
   url: /providers/sap-successfactors/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 36.8
   band: strong
   in_catalog: true
-  kin_score: 54.7
+  kin_score: 62.0
   mcp: *id011
   name: Workday
   slug: workday
@@ -334,10 +334,10 @@ providers:
   tags: *id012
   url: /providers/workday/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id013
   name: Zapier
   slug: zapier

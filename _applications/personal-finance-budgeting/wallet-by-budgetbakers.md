@@ -65,11 +65,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id001
       status: none
     slug: facebook
@@ -96,10 +96,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id003
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -127,10 +127,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.7
-    band: strong
+    agent_readiness: 46.9
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 67.1
     mcp: &id005
       source: https://docs.mixpanel.com/docs/features/mcp
       status: verified
@@ -158,10 +158,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-native
-    agent_readiness: 65.1
+    agent_readiness: 65.2
     band: exemplar
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 66.8
     mcp: &id007
       status: none
     slug: moengage
@@ -189,9 +189,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 21.9
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 26.1
+    kin_score: 28.0
     mcp: &id009
       status: none
     slug: salt-edge
@@ -215,11 +215,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/personal-finance-budgeting/wallet-by-budgetbakers/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id001
   name: Facebook
   slug: facebook
@@ -227,10 +227,10 @@ providers:
   tags: *id002
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id003
   name: Firebase
   slug: google-firebase
@@ -238,10 +238,10 @@ providers:
   tags: *id004
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 47.7
-  band: strong
+  agent_readiness: 46.9
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 67.1
   mcp: *id005
   name: Mixpanel
   slug: mixpanel
@@ -249,10 +249,10 @@ providers:
   tags: *id006
   url: /providers/mixpanel/
 - agent_band: agent-native
-  agent_readiness: 65.1
+  agent_readiness: 65.2
   band: exemplar
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 66.8
   mcp: *id007
   name: MoEngage
   slug: moengage
@@ -261,9 +261,9 @@ providers:
   url: /providers/moengage/
 - agent_band: agent-aware
   agent_readiness: 21.9
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 26.1
+  kin_score: 28.0
   mcp: *id009
   name: Salt Edge
   slug: salt-edge

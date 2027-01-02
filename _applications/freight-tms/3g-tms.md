@@ -65,7 +65,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.6
+    kin_score: 9.7
     mcp: &id001
       status: unchecked
     slug: cavallo
@@ -95,7 +95,7 @@ integrations:
     agent_readiness: 26.8
     band: developing
     in_catalog: true
-    kin_score: 42.2
+    kin_score: 45.0
     mcp: &id003
       status: unknown
     slug: descartes
@@ -122,10 +122,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.4
+    agent_readiness: 19.4
     band: emerging
     in_catalog: true
-    kin_score: 15.7
+    kin_score: 16.7
     mcp: &id005
       status: unchecked
     slug: intellishift
@@ -152,10 +152,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.0
+    kin_score: 6.2
     mcp: &id007
       status: unchecked
     slug: pitt-ohio
@@ -180,7 +180,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.6
+  kin_score: 9.7
   mcp: *id001
   name: Cavallo
   slug: cavallo
@@ -191,7 +191,7 @@ providers:
   agent_readiness: 26.8
   band: developing
   in_catalog: true
-  kin_score: 42.2
+  kin_score: 45.0
   mcp: *id003
   name: Descartes Systems Group
   slug: descartes
@@ -199,10 +199,10 @@ providers:
   tags: *id004
   url: /providers/descartes/
 - agent_band: agent-aware
-  agent_readiness: 21.4
+  agent_readiness: 19.4
   band: emerging
   in_catalog: true
-  kin_score: 15.7
+  kin_score: 16.7
   mcp: *id005
   name: IntelliShift
   slug: intellishift
@@ -210,10 +210,10 @@ providers:
   tags: *id006
   url: /providers/intellishift/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.0
+  kin_score: 6.2
   mcp: *id007
   name: PITT OHIO
   slug: pitt-ohio

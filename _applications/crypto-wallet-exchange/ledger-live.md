@@ -113,10 +113,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.9
+    agent_readiness: 22.1
     band: emerging
     in_catalog: true
-    kin_score: 20.3
+    kin_score: 23.0
     mcp: &id002
       source: https://business.1inch.com/1inch-mcp
       status: verified
@@ -144,10 +144,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.4
+    agent_readiness: 57.9
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 71.6
     mcp: &id004
       source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
       status: verified
@@ -175,10 +175,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.1
-    band: thin
+    agent_readiness: 15.1
+    band: emerging
     in_catalog: true
-    kin_score: 28.9
+    kin_score: 26.0
     mcp: &id006
       status: unchecked
     slug: changelly
@@ -205,10 +205,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.6
+    agent_readiness: 53.7
     band: exemplar
     in_catalog: true
-    kin_score: 80.0
+    kin_score: 80.5
     mcp: &id008
       source: https://github.com/datadog-labs/mcp-server
       status: verified
@@ -262,10 +262,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id012
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -308,10 +308,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
-    band: strong
+    agent_readiness: 34.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 70.8
     mcp: &id014
       status: none
     slug: google-admob
@@ -338,10 +338,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.9
+    agent_readiness: 43.5
     band: strong
     in_catalog: true
-    kin_score: 59.9
+    kin_score: 61.5
     mcp: &id016
       source: https://docs.li.fi/lifi-intents/mcp-server/overview
       status: verified
@@ -369,7 +369,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.6
+    agent_readiness: 32.0
     band: strong
     in_catalog: true
     kin_score: 55.8
@@ -403,7 +403,7 @@ integrations:
     agent_readiness: 22.4
     band: emerging
     in_catalog: true
-    kin_score: 23.7
+    kin_score: 25.4
     mcp: &id020
       status: none
     slug: near
@@ -429,11 +429,11 @@ integrations:
     via_parent: DeFi Protocols
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 15.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.0
+    band: developing
     in_catalog: true
-    kin_score: 28.9
+    kin_score: 39.8
     mcp: &id022
       source: https://github.com/okx/agent-trade-kit
       status: verified
@@ -461,10 +461,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.5
-    band: emerging
+    agent_readiness: 40.1
+    band: developing
     in_catalog: true
-    kin_score: 25.2
+    kin_score: 42.5
     mcp: &id024
       source: https://www.velora.xyz/docs/for-agents/mcp-server/overview
       status: verified
@@ -495,7 +495,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id026
       status: none
     slug: segment
@@ -549,9 +549,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 2.8
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 8.2
     mcp: &id030
       status: unchecked
     slug: thorswap
@@ -560,7 +560,7 @@ integrations:
     - DeFi
     - Decentralized Exchange
     - Multi-Chain
-    - SwapKit
+    - Swap Kit
     url: /providers/thorswap/
   layer: domain
   name: THORSwap
@@ -576,10 +576,10 @@ noindex: false
 permalink: /applications/crypto-wallet-exchange/ledger-live/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 18.9
+  agent_readiness: 22.1
   band: emerging
   in_catalog: true
-  kin_score: 20.3
+  kin_score: 23.0
   mcp: *id002
   name: 1inch
   slug: 1inch
@@ -587,10 +587,10 @@ providers:
   tags: *id003
   url: /providers/1inch/
 - agent_band: agent-ready
-  agent_readiness: 58.4
+  agent_readiness: 57.9
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 71.6
   mcp: *id004
   name: Braze
   slug: braze
@@ -598,10 +598,10 @@ providers:
   tags: *id005
   url: /providers/braze/
 - agent_band: agent-aware
-  agent_readiness: 20.1
-  band: thin
+  agent_readiness: 15.1
+  band: emerging
   in_catalog: true
-  kin_score: 28.9
+  kin_score: 26.0
   mcp: *id006
   name: Changelly
   slug: changelly
@@ -609,10 +609,10 @@ providers:
   tags: *id007
   url: /providers/changelly/
 - agent_band: agent-ready
-  agent_readiness: 48.6
+  agent_readiness: 53.7
   band: exemplar
   in_catalog: true
-  kin_score: 80.0
+  kin_score: 80.5
   mcp: *id008
   name: Datadog
   slug: datadog
@@ -631,10 +631,10 @@ providers:
   tags: *id011
   url: null
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id012
   name: Firebase
   slug: google-firebase
@@ -642,10 +642,10 @@ providers:
   tags: *id013
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 35.3
-  band: strong
+  agent_readiness: 34.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   mcp: *id014
   name: Google AdMob
   slug: google-admob
@@ -653,10 +653,10 @@ providers:
   tags: *id015
   url: /providers/google-admob/
 - agent_band: agent-ready
-  agent_readiness: 40.9
+  agent_readiness: 43.5
   band: strong
   in_catalog: true
-  kin_score: 59.9
+  kin_score: 61.5
   mcp: *id016
   name: LI.FI
   slug: lifi
@@ -664,7 +664,7 @@ providers:
   tags: *id017
   url: /providers/lifi/
 - agent_band: agent-ready
-  agent_readiness: 29.6
+  agent_readiness: 32.0
   band: strong
   in_catalog: true
   kin_score: 55.8
@@ -678,18 +678,18 @@ providers:
   agent_readiness: 22.4
   band: emerging
   in_catalog: true
-  kin_score: 23.7
+  kin_score: 25.4
   mcp: *id020
   name: NEAR Intents
   slug: near
   status: profiled
   tags: *id021
   url: /providers/near/
-- agent_band: agent-aware
-  agent_readiness: 15.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.0
+  band: developing
   in_catalog: true
-  kin_score: 28.9
+  kin_score: 39.8
   mcp: *id022
   name: OKX
   slug: okx
@@ -697,10 +697,10 @@ providers:
   tags: *id023
   url: /providers/okx/
 - agent_band: agent-ready
-  agent_readiness: 31.5
-  band: emerging
+  agent_readiness: 40.1
+  band: developing
   in_catalog: true
-  kin_score: 25.2
+  kin_score: 42.5
   mcp: *id024
   name: ParaSwap / Velora
   slug: paraswap
@@ -711,7 +711,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id026
   name: Segment
   slug: segment
@@ -731,9 +731,9 @@ providers:
   url: null
 - agent_band: human-only
   agent_readiness: 2.8
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 8.2
   mcp: *id030
   name: THORSwap
   slug: thorswap

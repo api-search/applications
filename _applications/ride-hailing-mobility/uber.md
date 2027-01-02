@@ -65,10 +65,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id002
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -110,11 +110,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.9
+    agent_band: agent-native
+    agent_readiness: 39.3
     band: strong
     in_catalog: true
-    kin_score: 55.6
+    kin_score: 54.8
     mcp: &id004
       source: https://github.com/IABTechLab/agentic-real-time-framework
       status: verified
@@ -141,11 +141,11 @@ integrations:
     via_parent: Ground Transport
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 16.7
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 29.7
+    band: developing
     in_catalog: true
-    kin_score: 33.3
+    kin_score: 42.2
     mcp: &id006
       status: none
     slug: lime
@@ -170,32 +170,32 @@ noindex: false
 permalink: /applications/ride-hailing-mobility/uber/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id002
   name: Firebase
   slug: google-firebase
   status: profiled
   tags: *id003
   url: /providers/google-firebase/
-- agent_band: agent-ready
-  agent_readiness: 36.9
+- agent_band: agent-native
+  agent_readiness: 39.3
   band: strong
   in_catalog: true
-  kin_score: 55.6
+  kin_score: 54.8
   mcp: *id004
   name: IAB Tech Lab
   slug: iab-tech-lab
   status: profiled
   tags: *id005
   url: /providers/iab-tech-lab/
-- agent_band: agent-aware
-  agent_readiness: 16.7
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 29.7
+  band: developing
   in_catalog: true
-  kin_score: 33.3
+  kin_score: 42.2
   mcp: *id006
   name: Lime
   slug: lime

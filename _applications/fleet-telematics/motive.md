@@ -114,10 +114,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.8
+    agent_readiness: 43.4
     band: developing
     in_catalog: true
-    kin_score: 45.6
+    kin_score: 48.6
     mcp: &id001
       status: none
     slug: adp
@@ -144,10 +144,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.3
+    agent_readiness: 52.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.2
+    kin_score: 75.9
     mcp: &id003
       source: https://github.com/Airtable/airtable-mcp-cli
       status: verified
@@ -178,7 +178,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.7
     mcp: &id005
       source: https://docs.alvys.com/en/api/guides/mcp
       status: verified
@@ -203,10 +203,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 27.8
+    agent_readiness: 16.9
     band: thin
     in_catalog: true
-    kin_score: 27.1
+    kin_score: 28.5
     mcp: &id007
       status: unchecked
     slug: amazon-relay
@@ -232,11 +232,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_band: agent-ready
+    agent_readiness: 35.5
     band: developing
     in_catalog: true
-    kin_score: 48.3
+    kin_score: 53.8
     mcp: &id009
       status: none
     slug: amcs-group
@@ -266,7 +266,7 @@ integrations:
     agent_readiness: 30.7
     band: developing
     in_catalog: true
-    kin_score: 46.6
+    kin_score: 42.5
     mcp: &id011
       status: unchecked
     slug: arrivy
@@ -293,10 +293,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.7
+    kin_score: 7.8
     mcp: &id013
       status: unchecked
     slug: ascendtms
@@ -326,7 +326,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.2
+    kin_score: 15.8
     mcp: &id015
       status: none
     slug: atob
@@ -353,10 +353,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.5
+    agent_readiness: 48.9
     band: exemplar
     in_catalog: true
-    kin_score: 71.8
+    kin_score: 85.0
     mcp: &id017
       source: https://auth0.com/docs/get-started/auth0-mcp-server
       status: verified
@@ -384,7 +384,7 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
     kin_score: 19.4
@@ -414,10 +414,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.2
+    agent_readiness: 36.3
     band: developing
     in_catalog: true
-    kin_score: 43.2
+    kin_score: 40.3
     mcp: &id021
       status: unchecked
     slug: hcss
@@ -447,7 +447,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 9.9
+    kin_score: 10.3
     mcp: &id023
       status: none
     slug: john-deere
@@ -474,10 +474,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.7
+    kin_score: 9.1
     mcp: &id025
       status: unchecked
     slug: komatsu
@@ -504,10 +504,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.9
+    agent_readiness: 24.8
     band: emerging
     in_catalog: true
-    kin_score: 22.8
+    kin_score: 24.9
     mcp: &id027
       status: none
     slug: stellantis
@@ -532,10 +532,10 @@ noindex: false
 permalink: /applications/fleet-telematics/motive/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.8
+  agent_readiness: 43.4
   band: developing
   in_catalog: true
-  kin_score: 45.6
+  kin_score: 48.6
   mcp: *id001
   name: ADP
   slug: adp
@@ -543,10 +543,10 @@ providers:
   tags: *id002
   url: /providers/adp/
 - agent_band: agent-ready
-  agent_readiness: 52.3
+  agent_readiness: 52.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.2
+  kin_score: 75.9
   mcp: *id003
   name: Airtable
   slug: airtable
@@ -557,7 +557,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.7
   mcp: *id005
   name: Alvys
   slug: alvys
@@ -565,21 +565,21 @@ providers:
   tags: *id006
   url: /providers/alvys/
 - agent_band: agent-aware
-  agent_readiness: 27.8
+  agent_readiness: 16.9
   band: thin
   in_catalog: true
-  kin_score: 27.1
+  kin_score: 28.5
   mcp: *id007
   name: Amazon Relay
   slug: amazon-relay
   status: profiled
   tags: *id008
   url: /providers/amazon-relay/
-- agent_band: agent-aware
-  agent_readiness: 25.7
+- agent_band: agent-ready
+  agent_readiness: 35.5
   band: developing
   in_catalog: true
-  kin_score: 48.3
+  kin_score: 53.8
   mcp: *id009
   name: AMCS Fleet Maintenance
   slug: amcs-group
@@ -590,7 +590,7 @@ providers:
   agent_readiness: 30.7
   band: developing
   in_catalog: true
-  kin_score: 46.6
+  kin_score: 42.5
   mcp: *id011
   name: Arrivy
   slug: arrivy
@@ -598,10 +598,10 @@ providers:
   tags: *id012
   url: /providers/arrivy/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.7
+  kin_score: 7.8
   mcp: *id013
   name: AscendTMS
   slug: ascendtms
@@ -612,7 +612,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.2
+  kin_score: 15.8
   mcp: *id015
   name: AtoB
   slug: atob
@@ -620,10 +620,10 @@ providers:
   tags: *id016
   url: /providers/atob/
 - agent_band: agent-ready
-  agent_readiness: 39.5
+  agent_readiness: 48.9
   band: exemplar
   in_catalog: true
-  kin_score: 71.8
+  kin_score: 85.0
   mcp: *id017
   name: Auth0 Single Sign-On
   slug: auth0
@@ -631,7 +631,7 @@ providers:
   tags: *id018
   url: /providers/auth0/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
   kin_score: 19.4
@@ -642,10 +642,10 @@ providers:
   tags: *id020
   url: /providers/autosist/
 - agent_band: agent-ready
-  agent_readiness: 39.2
+  agent_readiness: 36.3
   band: developing
   in_catalog: true
-  kin_score: 43.2
+  kin_score: 40.3
   mcp: *id021
   name: HCSS
   slug: hcss
@@ -656,7 +656,7 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 9.9
+  kin_score: 10.3
   mcp: *id023
   name: John Deere JDLink
   slug: john-deere
@@ -664,10 +664,10 @@ providers:
   tags: *id024
   url: /providers/john-deere/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.7
+  kin_score: 9.1
   mcp: *id025
   name: Komatsu Komtrax
   slug: komatsu
@@ -675,10 +675,10 @@ providers:
   tags: *id026
   url: /providers/komatsu/
 - agent_band: agent-aware
-  agent_readiness: 19.9
+  agent_readiness: 24.8
   band: emerging
   in_catalog: true
-  kin_score: 22.8
+  kin_score: 24.9
   mcp: *id027
   name: Stellantis
   slug: stellantis

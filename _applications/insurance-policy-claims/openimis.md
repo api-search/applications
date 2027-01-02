@@ -76,10 +76,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.3
+    agent_readiness: 23.2
     band: developing
     in_catalog: true
-    kin_score: 44.3
+    kin_score: 49.6
     mcp: &id001
       status: unchecked
     slug: dhis2
@@ -106,10 +106,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.9
+    agent_readiness: 34.2
     band: exemplar
     in_catalog: true
-    kin_score: 67.0
+    kin_score: 68.4
     mcp: &id003
       source: https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/
       status: verified
@@ -137,10 +137,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.7
+    agent_readiness: 16.9
     band: emerging
     in_catalog: true
-    kin_score: 26.1
+    kin_score: 26.3
     mcp: &id005
       status: unchecked
     slug: openhim
@@ -170,7 +170,7 @@ integrations:
     agent_readiness: 26.3
     band: thin
     in_catalog: true
-    kin_score: 37.3
+    kin_score: 38.7
     mcp: &id007
       source: https://github.com/opensearch-project/opensearch-mcp-server-py
       status: verified
@@ -201,7 +201,7 @@ integrations:
     agent_readiness: 19.6
     band: thin
     in_catalog: true
-    kin_score: 28.8
+    kin_score: 29.4
     mcp: &id009
       status: none
     slug: rabbitmq
@@ -228,10 +228,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.5
+    agent_readiness: 41.2
     band: developing
     in_catalog: true
-    kin_score: 46.5
+    kin_score: 49.5
     mcp: &id011
       source: https://github.com/redis/mcp-redis
       status: verified
@@ -257,10 +257,10 @@ noindex: false
 permalink: /applications/insurance-policy-claims/openimis/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 18.3
+  agent_readiness: 23.2
   band: developing
   in_catalog: true
-  kin_score: 44.3
+  kin_score: 49.6
   mcp: *id001
   name: DHIS2
   slug: dhis2
@@ -268,10 +268,10 @@ providers:
   tags: *id002
   url: /providers/dhis2/
 - agent_band: agent-ready
-  agent_readiness: 31.9
+  agent_readiness: 34.2
   band: exemplar
   in_catalog: true
-  kin_score: 67.0
+  kin_score: 68.4
   mcp: *id003
   name: Microsoft SQL Server
   slug: microsoft-sql-server
@@ -279,10 +279,10 @@ providers:
   tags: *id004
   url: /providers/microsoft-sql-server/
 - agent_band: agent-aware
-  agent_readiness: 21.7
+  agent_readiness: 16.9
   band: emerging
   in_catalog: true
-  kin_score: 26.1
+  kin_score: 26.3
   mcp: *id005
   name: OpenHIM
   slug: openhim
@@ -293,7 +293,7 @@ providers:
   agent_readiness: 26.3
   band: thin
   in_catalog: true
-  kin_score: 37.3
+  kin_score: 38.7
   mcp: *id007
   name: OpenSearch
   slug: opensearch
@@ -304,7 +304,7 @@ providers:
   agent_readiness: 19.6
   band: thin
   in_catalog: true
-  kin_score: 28.8
+  kin_score: 29.4
   mcp: *id009
   name: RabbitMQ
   slug: rabbitmq
@@ -312,10 +312,10 @@ providers:
   tags: *id010
   url: /providers/rabbitmq/
 - agent_band: agent-ready
-  agent_readiness: 41.5
+  agent_readiness: 41.2
   band: developing
   in_catalog: true
-  kin_score: 46.5
+  kin_score: 49.5
   mcp: *id011
   name: Redis
   slug: redis

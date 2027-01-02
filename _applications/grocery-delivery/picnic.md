@@ -57,10 +57,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.3
+    agent_readiness: 18.7
     band: thin
     in_catalog: true
-    kin_score: 30.9
+    kin_score: 31.0
     mcp: &id001
       status: none
     slug: adjust
@@ -87,10 +87,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id003
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -118,10 +118,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id005
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -149,10 +149,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.1
+    agent_readiness: 24.4
     band: developing
     in_catalog: true
-    kin_score: 42.3
+    kin_score: 46.7
     mcp: &id007
       source: https://github.com/snowplow/snowplow-cli
       status: verified
@@ -178,10 +178,10 @@ noindex: false
 permalink: /applications/grocery-delivery/picnic/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 23.3
+  agent_readiness: 18.7
   band: thin
   in_catalog: true
-  kin_score: 30.9
+  kin_score: 31.0
   mcp: *id001
   name: Adjust
   slug: adjust
@@ -189,10 +189,10 @@ providers:
   tags: *id002
   url: /providers/adjust/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id003
   name: Firebase
   slug: google-firebase
@@ -200,10 +200,10 @@ providers:
   tags: *id004
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id005
   name: Sentry
   slug: sentry-system
@@ -211,10 +211,10 @@ providers:
   tags: *id006
   url: /providers/sentry-system/
 - agent_band: agent-aware
-  agent_readiness: 20.1
+  agent_readiness: 24.4
   band: developing
   in_catalog: true
-  kin_score: 42.3
+  kin_score: 46.7
   mcp: *id007
   name: Snowplow
   slug: snowplow

@@ -91,11 +91,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -123,10 +123,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 45.6
+    agent_readiness: 47.9
     band: exemplar
     in_catalog: true
-    kin_score: 74.9
+    kin_score: 76.4
     mcp: &id003
       source: https://github.com/awslabs/mcp/tree/main/src/lambda-tool-mcp-server
       status: verified
@@ -153,11 +153,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 60.4
+    agent_band: agent-native
+    agent_readiness: 71.5
     band: exemplar
     in_catalog: true
-    kin_score: 83.2
+    kin_score: 90.6
     mcp: &id005
       source: https://github.com/elevenlabs/elevenlabs-mcp
       status: verified
@@ -185,10 +185,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.9
+    agent_readiness: 42.3
     band: exemplar
     in_catalog: true
-    kin_score: 67.0
+    kin_score: 73.2
     mcp: &id007
       source: https://github.com/GoogleCloudPlatform/cloud-run-mcp
       status: verified
@@ -216,10 +216,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id009
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -247,10 +247,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.7
-    band: developing
+    agent_readiness: 30.8
+    band: strong
     in_catalog: true
-    kin_score: 54.2
+    kin_score: 58.8
     mcp: &id011
       status: none
     slug: google-fonts
@@ -277,10 +277,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.5
+    agent_readiness: 35.5
     band: developing
     in_catalog: true
-    kin_score: 41.0
+    kin_score: 44.6
     mcp: &id013
       status: none
     slug: maptiler
@@ -307,10 +307,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id015
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -338,10 +338,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 0.7
+    agent_readiness: 3.8
     band: emerging
     in_catalog: true
-    kin_score: 23.6
+    kin_score: 25.2
     mcp: &id017
       status: none
     slug: rive
@@ -368,10 +368,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.0
-    band: strong
+    agent_readiness: 57.1
+    band: exemplar
     in_catalog: true
-    kin_score: 63.1
+    kin_score: 70.9
     mcp: &id019
       source: https://vercel.com/docs/mcp/vercel-mcp
       status: verified
@@ -396,11 +396,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/video-editing-creation/remotion/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -408,21 +408,21 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-native
-  agent_readiness: 45.6
+  agent_readiness: 47.9
   band: exemplar
   in_catalog: true
-  kin_score: 74.9
+  kin_score: 76.4
   mcp: *id003
   name: AWS Lambda
   slug: aws-lambda
   status: profiled
   tags: *id004
   url: /providers/aws-lambda/
-- agent_band: agent-ready
-  agent_readiness: 60.4
+- agent_band: agent-native
+  agent_readiness: 71.5
   band: exemplar
   in_catalog: true
-  kin_score: 83.2
+  kin_score: 90.6
   mcp: *id005
   name: ElevenLabs
   slug: elevenlabs
@@ -430,10 +430,10 @@ providers:
   tags: *id006
   url: /providers/elevenlabs/
 - agent_band: agent-ready
-  agent_readiness: 38.9
+  agent_readiness: 42.3
   band: exemplar
   in_catalog: true
-  kin_score: 67.0
+  kin_score: 73.2
   mcp: *id007
   name: Google Cloud Run
   slug: google-cloud-run
@@ -441,10 +441,10 @@ providers:
   tags: *id008
   url: /providers/google-cloud-run/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id009
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -452,10 +452,10 @@ providers:
   tags: *id010
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 29.7
-  band: developing
+  agent_readiness: 30.8
+  band: strong
   in_catalog: true
-  kin_score: 54.2
+  kin_score: 58.8
   mcp: *id011
   name: Google Fonts
   slug: google-fonts
@@ -463,10 +463,10 @@ providers:
   tags: *id012
   url: /providers/google-fonts/
 - agent_band: agent-ready
-  agent_readiness: 32.5
+  agent_readiness: 35.5
   band: developing
   in_catalog: true
-  kin_score: 41.0
+  kin_score: 44.6
   mcp: *id013
   name: MapTiler
   slug: maptiler
@@ -474,10 +474,10 @@ providers:
   tags: *id014
   url: /providers/maptiler/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id015
   name: OpenAI
   slug: openai
@@ -485,10 +485,10 @@ providers:
   tags: *id016
   url: /providers/openai/
 - agent_band: human-only
-  agent_readiness: 0.7
+  agent_readiness: 3.8
   band: emerging
   in_catalog: true
-  kin_score: 23.6
+  kin_score: 25.2
   mcp: *id017
   name: Rive
   slug: rive
@@ -496,10 +496,10 @@ providers:
   tags: *id018
   url: /providers/rive/
 - agent_band: agent-ready
-  agent_readiness: 50.0
-  band: strong
+  agent_readiness: 57.1
+  band: exemplar
   in_catalog: true
-  kin_score: 63.1
+  kin_score: 70.9
   mcp: *id019
   name: Vercel
   slug: vercel

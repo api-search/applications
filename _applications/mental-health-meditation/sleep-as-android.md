@@ -111,11 +111,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id005
       status: none
     slug: facebook
@@ -142,10 +142,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
-    band: strong
+    agent_readiness: 34.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 70.8
     mcp: &id009
       status: none
     slug: google-admob
@@ -172,10 +172,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id015
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -202,11 +202,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.4
+    agent_band: agent-aware
+    agent_readiness: 6.8
     band: thin
     in_catalog: true
-    kin_score: 27.2
+    kin_score: 27.6
     mcp: &id001
       status: unknown
     slug: zepp-health
@@ -236,7 +236,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.7
+    kin_score: 5.8
     mcp: &id003
       status: none
     slug: automate
@@ -262,11 +262,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: emerging
+    agent_band: agent-aware
+    agent_readiness: 16.9
+    band: thin
     in_catalog: true
-    kin_score: 20.0
+    kin_score: 28.5
     mcp: &id007
       status: none
     slug: garmin
@@ -293,10 +293,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.5
+    agent_readiness: 30.7
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 48.4
     mcp: &id011
       status: unknown
     slug: google-assistant
@@ -323,10 +323,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id013
       source: https://github.com/google/mcp
       status: verified
@@ -354,10 +354,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
-    band: developing
+    agent_readiness: 34.0
+    band: strong
     in_catalog: true
-    kin_score: 51.4
+    kin_score: 55.0
     mcp: &id017
       status: none
     slug: google-fitness
@@ -384,10 +384,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id019
       source: https://github.com/google/mcp
       status: verified
@@ -418,7 +418,7 @@ integrations:
     agent_readiness: 0.7
     band: emerging
     in_catalog: true
-    kin_score: 16.1
+    kin_score: 16.4
     mcp: &id021
       status: none
     slug: health-connect
@@ -476,10 +476,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.4
-    band: emerging
+    agent_readiness: 44.0
+    band: developing
     in_catalog: true
-    kin_score: 24.1
+    kin_score: 51.7
     mcp: &id025
       source: https://github.com/IFTTT/ifttt-plugins
       status: verified
@@ -510,7 +510,7 @@ integrations:
     agent_readiness: 16.5
     band: emerging
     in_catalog: true
-    kin_score: 15.4
+    kin_score: 12.6
     mcp: &id027
       status: none
     slug: mqtt
@@ -537,10 +537,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 6.9
+    agent_readiness: 21.8
     band: thin
     in_catalog: true
-    kin_score: 29.7
+    kin_score: 28.7
     mcp: &id029
       status: none
     slug: repebble
@@ -567,10 +567,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.6
-    band: thin
+    agent_readiness: 41.4
+    band: developing
     in_catalog: true
-    kin_score: 33.2
+    kin_score: 39.7
     mcp: &id031
       status: none
     slug: samsung
@@ -597,10 +597,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.7
-    band: developing
+    agent_readiness: 42.1
+    band: strong
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 62.0
     mcp: &id033
       status: none
     slug: spotify
@@ -653,10 +653,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.9
+    agent_readiness: 27.2
     band: thin
     in_catalog: true
-    kin_score: 35.6
+    kin_score: 35.2
     mcp: &id037
       status: none
     slug: xiaomi
@@ -680,11 +680,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/mental-health-meditation/sleep-as-android/
 providers:
-- agent_band: human-only
-  agent_readiness: 4.4
+- agent_band: agent-aware
+  agent_readiness: 6.8
   band: thin
   in_catalog: true
-  kin_score: 27.2
+  kin_score: 27.6
   mcp: *id001
   name: Amazfit (Zepp Health)
   slug: zepp-health
@@ -695,29 +695,29 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.7
+  kin_score: 5.8
   mcp: *id003
   name: Automate (LlamaLab)
   slug: automate
   status: profiled
   tags: *id004
   url: /providers/automate/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id005
   name: Facebook Ads
   slug: facebook
   status: profiled
   tags: *id006
   url: /providers/facebook/
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: emerging
+- agent_band: agent-aware
+  agent_readiness: 16.9
+  band: thin
   in_catalog: true
-  kin_score: 20.0
+  kin_score: 28.5
   mcp: *id007
   name: Garmin
   slug: garmin
@@ -725,10 +725,10 @@ providers:
   tags: *id008
   url: /providers/garmin/
 - agent_band: agent-ready
-  agent_readiness: 35.3
-  band: strong
+  agent_readiness: 34.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   mcp: *id009
   name: Google AdMob
   slug: google-admob
@@ -736,10 +736,10 @@ providers:
   tags: *id010
   url: /providers/google-admob/
 - agent_band: agent-ready
-  agent_readiness: 29.5
+  agent_readiness: 30.7
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 48.4
   mcp: *id011
   name: Google Assistant (App Actions)
   slug: google-assistant
@@ -747,10 +747,10 @@ providers:
   tags: *id012
   url: /providers/google-assistant/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id013
   name: Google Calendar
   slug: google-calendar
@@ -758,10 +758,10 @@ providers:
   tags: *id014
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id015
   name: Google Firebase Analytics
   slug: google-firebase
@@ -769,10 +769,10 @@ providers:
   tags: *id016
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 33.1
-  band: developing
+  agent_readiness: 34.0
+  band: strong
   in_catalog: true
-  kin_score: 51.4
+  kin_score: 55.0
   mcp: *id017
   name: Google Fit
   slug: google-fitness
@@ -780,10 +780,10 @@ providers:
   tags: *id018
   url: /providers/google-fitness/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id019
   name: Google Home / Wear OS
   slug: google
@@ -794,7 +794,7 @@ providers:
   agent_readiness: 0.7
   band: emerging
   in_catalog: true
-  kin_score: 16.1
+  kin_score: 16.4
   mcp: *id021
   name: Health Connect
   slug: health-connect
@@ -813,10 +813,10 @@ providers:
   tags: *id024
   url: /providers/home-assistant/
 - agent_band: agent-ready
-  agent_readiness: 42.4
-  band: emerging
+  agent_readiness: 44.0
+  band: developing
   in_catalog: true
-  kin_score: 24.1
+  kin_score: 51.7
   mcp: *id025
   name: IFTTT
   slug: ifttt
@@ -827,7 +827,7 @@ providers:
   agent_readiness: 16.5
   band: emerging
   in_catalog: true
-  kin_score: 15.4
+  kin_score: 12.6
   mcp: *id027
   name: MQTT
   slug: mqtt
@@ -835,10 +835,10 @@ providers:
   tags: *id028
   url: /providers/mqtt/
 - agent_band: agent-aware
-  agent_readiness: 6.9
+  agent_readiness: 21.8
   band: thin
   in_catalog: true
-  kin_score: 29.7
+  kin_score: 28.7
   mcp: *id029
   name: Pebble smartwatch
   slug: repebble
@@ -846,10 +846,10 @@ providers:
   tags: *id030
   url: /providers/repebble/
 - agent_band: agent-ready
-  agent_readiness: 36.6
-  band: thin
+  agent_readiness: 41.4
+  band: developing
   in_catalog: true
-  kin_score: 33.2
+  kin_score: 39.7
   mcp: *id031
   name: Samsung Health
   slug: samsung
@@ -857,10 +857,10 @@ providers:
   tags: *id032
   url: /providers/samsung/
 - agent_band: agent-ready
-  agent_readiness: 32.7
-  band: developing
+  agent_readiness: 42.1
+  band: strong
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 62.0
   mcp: *id033
   name: Spotify
   slug: spotify
@@ -879,10 +879,10 @@ providers:
   tags: *id036
   url: null
 - agent_band: agent-aware
-  agent_readiness: 24.9
+  agent_readiness: 27.2
   band: thin
   in_catalog: true
-  kin_score: 35.6
+  kin_score: 35.2
   mcp: *id037
   name: Xiaomi Mi Band
   slug: xiaomi

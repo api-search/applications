@@ -39,10 +39,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.2
-    band: developing
+    agent_readiness: 47.5
+    band: strong
     in_catalog: true
-    kin_score: 50.7
+    kin_score: 61.9
     mcp: &id001
       source: https://github.com/mapbox/mcp-server
       status: verified
@@ -68,10 +68,10 @@ noindex: false
 permalink: /applications/farm-agriculture/farmos/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 45.2
-  band: developing
+  agent_readiness: 47.5
+  band: strong
   in_catalog: true
-  kin_score: 50.7
+  kin_score: 61.9
   mcp: *id001
   name: Mapbox
   slug: mapbox

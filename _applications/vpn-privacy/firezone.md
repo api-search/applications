@@ -45,10 +45,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id001
       status: none
     slug: google-identity-platform
@@ -75,10 +75,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id003
       status: none
     slug: microsoft-entra
@@ -105,10 +105,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.1
+    agent_readiness: 46.9
     band: exemplar
     in_catalog: true
-    kin_score: 81.8
+    kin_score: 79.3
     mcp: &id005
       source: https://developer.okta.com/docs/concepts/mcp-server/
       status: verified
@@ -134,10 +134,10 @@ noindex: false
 permalink: /applications/vpn-privacy/firezone/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id001
   name: Google
   slug: google-identity-platform
@@ -145,10 +145,10 @@ providers:
   tags: *id002
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id003
   name: Microsoft Entra ID
   slug: microsoft-entra
@@ -156,10 +156,10 @@ providers:
   tags: *id004
   url: /providers/microsoft-entra/
 - agent_band: agent-ready
-  agent_readiness: 47.1
+  agent_readiness: 46.9
   band: exemplar
   in_catalog: true
-  kin_score: 81.8
+  kin_score: 79.3
   mcp: *id005
   name: Okta
   slug: okta

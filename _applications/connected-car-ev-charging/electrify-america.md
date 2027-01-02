@@ -46,7 +46,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.5
+    kin_score: 6.8
     mcp: &id001
       status: unknown
     slug: audi-connect
@@ -76,7 +76,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 20.5
+    kin_score: 20.7
     mcp: &id003
       status: unknown
     slug: bmw
@@ -106,7 +106,7 @@ integrations:
     agent_readiness: 26.9
     band: thin
     in_catalog: true
-    kin_score: 28.7
+    kin_score: 28.5
     mcp: &id005
       status: none
     slug: ford
@@ -136,7 +136,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.2
+    kin_score: 11.6
     mcp: &id007
       status: unknown
     slug: lucid-motors
@@ -166,7 +166,7 @@ integrations:
     agent_readiness: 0.6
     band: thin
     in_catalog: true
-    kin_score: 29.3
+    kin_score: 29.4
     mcp: &id009
       status: none
     slug: mercedes-benz
@@ -192,10 +192,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
-    band: minimal
+    agent_readiness: 4.9
+    band: emerging
     in_catalog: true
-    kin_score: 7.9
+    kin_score: 17.7
     mcp: &id011
       status: unknown
     slug: nissan
@@ -221,10 +221,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.8
+    agent_readiness: 19.8
     band: thin
     in_catalog: true
-    kin_score: 33.1
+    kin_score: 33.2
     mcp: &id013
       status: none
     slug: porsche
@@ -254,7 +254,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.2
+    kin_score: 11.8
     mcp: &id015
       status: none
     slug: rivian-automotive
@@ -280,11 +280,11 @@ integrations:
     via_parent: Connected Vehicles
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.7
+    agent_band: agent-ready
+    agent_readiness: 29.6
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 47.0
     mcp: &id017
       status: none
     slug: volkswagen
@@ -312,7 +312,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.5
+  kin_score: 6.8
   mcp: *id001
   name: Audi
   slug: audi-connect
@@ -323,7 +323,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 20.5
+  kin_score: 20.7
   mcp: *id003
   name: BMW
   slug: bmw
@@ -334,7 +334,7 @@ providers:
   agent_readiness: 26.9
   band: thin
   in_catalog: true
-  kin_score: 28.7
+  kin_score: 28.5
   mcp: *id005
   name: Ford
   slug: ford
@@ -345,7 +345,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.2
+  kin_score: 11.6
   mcp: *id007
   name: Lucid Motors
   slug: lucid-motors
@@ -356,7 +356,7 @@ providers:
   agent_readiness: 0.6
   band: thin
   in_catalog: true
-  kin_score: 29.3
+  kin_score: 29.4
   mcp: *id009
   name: Mercedes-Benz
   slug: mercedes-benz
@@ -364,10 +364,10 @@ providers:
   tags: *id010
   url: /providers/mercedes-benz/
 - agent_band: human-only
-  agent_readiness: 2.5
-  band: minimal
+  agent_readiness: 4.9
+  band: emerging
   in_catalog: true
-  kin_score: 7.9
+  kin_score: 17.7
   mcp: *id011
   name: Nissan
   slug: nissan
@@ -375,10 +375,10 @@ providers:
   tags: *id012
   url: /providers/nissan/
 - agent_band: agent-aware
-  agent_readiness: 20.8
+  agent_readiness: 19.8
   band: thin
   in_catalog: true
-  kin_score: 33.1
+  kin_score: 33.2
   mcp: *id013
   name: Porsche
   slug: porsche
@@ -389,18 +389,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.2
+  kin_score: 11.8
   mcp: *id015
   name: Rivian
   slug: rivian-automotive
   status: profiled
   tags: *id016
   url: /providers/rivian-automotive/
-- agent_band: agent-aware
-  agent_readiness: 24.7
+- agent_band: agent-ready
+  agent_readiness: 29.6
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 47.0
   mcp: *id017
   name: Volkswagen
   slug: volkswagen

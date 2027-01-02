@@ -80,10 +80,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id001
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -111,10 +111,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id003
       source: https://github.com/google/mcp
       status: verified
@@ -145,7 +145,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.7
+    kin_score: 22.9
     mcp: &id005
       status: none
     slug: kayak
@@ -171,11 +171,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.3
+    agent_band: agent-ready
+    agent_readiness: 32.3
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 53.8
     mcp: &id007
       status: none
     slug: openstreetmap
@@ -202,10 +202,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.3
+    agent_readiness: 30.4
     band: developing
     in_catalog: true
-    kin_score: 41.8
+    kin_score: 44.4
     mcp: &id009
       status: none
     slug: wikipedia
@@ -230,10 +230,10 @@ noindex: false
 permalink: /applications/maps-navigation/organic-maps/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id001
   name: Firebase Crashlytics
   slug: google-firebase
@@ -241,10 +241,10 @@ providers:
   tags: *id002
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id003
   name: Google Play services location
   slug: google
@@ -255,18 +255,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.7
+  kin_score: 22.9
   mcp: *id005
   name: Kayak
   slug: kayak
   status: profiled
   tags: *id006
   url: /providers/kayak/
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.3
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 53.8
   mcp: *id007
   name: OpenStreetMap
   slug: openstreetmap
@@ -274,10 +274,10 @@ providers:
   tags: *id008
   url: /providers/openstreetmap/
 - agent_band: agent-ready
-  agent_readiness: 29.3
+  agent_readiness: 30.4
   band: developing
   in_catalog: true
-  kin_score: 41.8
+  kin_score: 44.4
   mcp: *id009
   name: Wikipedia
   slug: wikipedia

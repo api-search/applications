@@ -84,7 +84,7 @@ integrations:
     agent_readiness: 53.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 60.2
     mcp: &id001
       source: https://github.com/amzn/selling-partner-agentic-toolkit
       status: verified
@@ -112,10 +112,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.7
+    agent_readiness: 46.0
     band: exemplar
     in_catalog: true
-    kin_score: 69.3
+    kin_score: 73.4
     mcp: &id003
       source: https://github.com/avadev/mcp
       status: verified
@@ -125,6 +125,7 @@ integrations:
     - Accounting
     - Avalara
     - Tax
+    - Tax Compliance
     url: /providers/avalara/
   layer: domain
   name: Avalara
@@ -142,10 +143,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.3
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 84.3
+    kin_score: 83.1
     mcp: &id005
       source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
       status: verified
@@ -176,7 +177,7 @@ integrations:
     agent_readiness: 20.8
     band: emerging
     in_catalog: true
-    kin_score: 21.7
+    kin_score: 20.3
     mcp: &id007
       status: none
     slug: brightpearl
@@ -206,7 +207,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 32.0
+    kin_score: 33.3
     mcp: &id009
       status: none
     slug: easypost
@@ -233,10 +234,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.3
-    band: developing
+    agent_readiness: 39.7
+    band: strong
     in_catalog: true
-    kin_score: 48.7
+    kin_score: 61.3
     mcp: &id011
       source: https://github.com/eBay/npm-public-api-mcp
       status: verified
@@ -264,10 +265,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 44.5
     band: developing
     in_catalog: true
-    kin_score: 43.4
+    kin_score: 45.1
     mcp: &id013
       source: https://github.com/integromat/make-mcp-server
       status: verified
@@ -298,7 +299,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 11.8
     mcp: &id015
       status: none
     slug: netsuite
@@ -325,10 +326,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id017
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -356,10 +357,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.9
-    band: developing
+    agent_readiness: 60.5
+    band: strong
     in_catalog: true
-    kin_score: 54.1
+    kin_score: 63.0
     mcp: &id019
       status: none
     slug: shipstation
@@ -386,10 +387,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 85.0
     mcp: &id021
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
@@ -420,7 +421,7 @@ integrations:
     agent_readiness: 18.7
     band: emerging
     in_catalog: true
-    kin_score: 24.8
+    kin_score: 24.9
     mcp: &id023
       status: unknown
     slug: starshipit
@@ -447,10 +448,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_readiness: 59.0
+    band: exemplar
     in_catalog: true
-    kin_score: 63.7
+    kin_score: 69.4
     mcp: &id025
       status: none
     slug: walmart
@@ -477,10 +478,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 37.7
     band: strong
     in_catalog: true
-    kin_score: 54.6
+    kin_score: 55.9
     mcp: &id027
       source: https://developer.woocommerce.com/docs/features/mcp/
       status: verified
@@ -508,10 +509,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.0
+    agent_readiness: 67.5
     band: exemplar
     in_catalog: true
-    kin_score: 87.1
+    kin_score: 88.1
     mcp: &id029
       source: https://github.com/XeroAPI/xero-mcp-server
       status: verified
@@ -540,7 +541,7 @@ providers:
   agent_readiness: 53.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 60.2
   mcp: *id001
   name: Amazon
   slug: amazon
@@ -548,10 +549,10 @@ providers:
   tags: *id002
   url: /providers/amazon/
 - agent_band: agent-ready
-  agent_readiness: 44.7
+  agent_readiness: 46.0
   band: exemplar
   in_catalog: true
-  kin_score: 69.3
+  kin_score: 73.4
   mcp: *id003
   name: Avalara
   slug: avalara
@@ -559,10 +560,10 @@ providers:
   tags: *id004
   url: /providers/avalara/
 - agent_band: agent-ready
-  agent_readiness: 56.3
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 84.3
+  kin_score: 83.1
   mcp: *id005
   name: BigCommerce
   slug: bigcommerce
@@ -573,7 +574,7 @@ providers:
   agent_readiness: 20.8
   band: emerging
   in_catalog: true
-  kin_score: 21.7
+  kin_score: 20.3
   mcp: *id007
   name: Brightpearl
   slug: brightpearl
@@ -584,7 +585,7 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 32.0
+  kin_score: 33.3
   mcp: *id009
   name: EasyPost
   slug: easypost
@@ -592,10 +593,10 @@ providers:
   tags: *id010
   url: /providers/easypost/
 - agent_band: agent-ready
-  agent_readiness: 31.3
-  band: developing
+  agent_readiness: 39.7
+  band: strong
   in_catalog: true
-  kin_score: 48.7
+  kin_score: 61.3
   mcp: *id011
   name: eBay
   slug: ebay
@@ -603,10 +604,10 @@ providers:
   tags: *id012
   url: /providers/ebay/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 44.5
   band: developing
   in_catalog: true
-  kin_score: 43.4
+  kin_score: 45.1
   mcp: *id013
   name: Make
   slug: make
@@ -617,7 +618,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 11.8
   mcp: *id015
   name: Oracle NetSuite
   slug: netsuite
@@ -625,10 +626,10 @@ providers:
   tags: *id016
   url: /providers/netsuite/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id017
   name: QuickBooks
   slug: quickbooks
@@ -636,10 +637,10 @@ providers:
   tags: *id018
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 45.9
-  band: developing
+  agent_readiness: 60.5
+  band: strong
   in_catalog: true
-  kin_score: 54.1
+  kin_score: 63.0
   mcp: *id019
   name: ShipStation
   slug: shipstation
@@ -647,10 +648,10 @@ providers:
   tags: *id020
   url: /providers/shipstation/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   mcp: *id021
   name: Shopify
   slug: shopify
@@ -661,7 +662,7 @@ providers:
   agent_readiness: 18.7
   band: emerging
   in_catalog: true
-  kin_score: 24.8
+  kin_score: 24.9
   mcp: *id023
   name: Starshipit
   slug: starshipit
@@ -669,10 +670,10 @@ providers:
   tags: *id024
   url: /providers/starshipit/
 - agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+  agent_readiness: 59.0
+  band: exemplar
   in_catalog: true
-  kin_score: 63.7
+  kin_score: 69.4
   mcp: *id025
   name: Walmart
   slug: walmart
@@ -680,10 +681,10 @@ providers:
   tags: *id026
   url: /providers/walmart/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 37.7
   band: strong
   in_catalog: true
-  kin_score: 54.6
+  kin_score: 55.9
   mcp: *id027
   name: WooCommerce
   slug: woocommerce
@@ -691,10 +692,10 @@ providers:
   tags: *id028
   url: /providers/woocommerce/
 - agent_band: agent-native
-  agent_readiness: 60.0
+  agent_readiness: 67.5
   band: exemplar
   in_catalog: true
-  kin_score: 87.1
+  kin_score: 88.1
   mcp: *id029
   name: Xero
   slug: xero

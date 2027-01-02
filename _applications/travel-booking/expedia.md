@@ -82,10 +82,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.0
+    agent_readiness: 52.2
     band: strong
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 65.6
     mcp: &id002
       source: https://github.com/adobe/cq-quickstart-mcp-server
       status: verified
@@ -113,10 +113,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id004
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -143,11 +143,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id006
       status: none
     slug: facebook
@@ -174,10 +174,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id008
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -220,10 +220,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.6
+    agent_readiness: 22.0
     band: developing
     in_catalog: true
-    kin_score: 45.7
+    kin_score: 46.2
     mcp: &id010
       status: none
     slug: qualtrics
@@ -250,10 +250,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.3
+    agent_readiness: 54.1
     band: exemplar
     in_catalog: true
-    kin_score: 77.6
+    kin_score: 76.8
     mcp: &id012
       status: none
     slug: salesforce-marketing-cloud
@@ -278,10 +278,10 @@ noindex: false
 permalink: /applications/travel-booking/expedia/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.0
+  agent_readiness: 52.2
   band: strong
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 65.6
   mcp: *id002
   name: Adobe Experience Cloud
   slug: adobe-experience-cloud
@@ -289,21 +289,21 @@ providers:
   tags: *id003
   url: /providers/adobe-experience-cloud/
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id004
   name: AppsFlyer
   slug: appsflyer
   status: profiled
   tags: *id005
   url: /providers/appsflyer/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id006
   name: Facebook Login / Share
   slug: facebook
@@ -311,10 +311,10 @@ providers:
   tags: *id007
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id008
   name: Google CrashLytics
   slug: google-firebase
@@ -322,10 +322,10 @@ providers:
   tags: *id009
   url: /providers/google-firebase/
 - agent_band: agent-aware
-  agent_readiness: 19.6
+  agent_readiness: 22.0
   band: developing
   in_catalog: true
-  kin_score: 45.7
+  kin_score: 46.2
   mcp: *id010
   name: Qualtrics
   slug: qualtrics
@@ -333,10 +333,10 @@ providers:
   tags: *id011
   url: /providers/qualtrics/
 - agent_band: agent-ready
-  agent_readiness: 52.3
+  agent_readiness: 54.1
   band: exemplar
   in_catalog: true
-  kin_score: 77.6
+  kin_score: 76.8
   mcp: *id012
   name: Salesforce Marketing Cloud
   slug: salesforce-marketing-cloud

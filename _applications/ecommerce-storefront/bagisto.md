@@ -67,11 +67,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -99,10 +99,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.8
+    agent_readiness: 30.8
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 44.3
     mcp: &id003
       status: unknown
     slug: payglocal
@@ -128,11 +128,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id005
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -163,7 +163,7 @@ integrations:
     agent_readiness: 30.2
     band: thin
     in_catalog: true
-    kin_score: 38.9
+    kin_score: 36.3
     mcp: &id007
       source: https://github.com/payu-intrepos/payu-developer-mcp
       status: verified
@@ -191,10 +191,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.9
-    band: thin
+    agent_readiness: 24.2
+    band: developing
     in_catalog: true
-    kin_score: 27.2
+    kin_score: 54.1
     mcp: &id009
       source: https://github.com/PhonePe/phonepe-pg-docs-mcp
       status: verified
@@ -221,11 +221,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.3
+    band: developing
     in_catalog: true
-    kin_score: 38.0
+    kin_score: 52.1
     mcp: &id011
       status: none
     slug: pusher
@@ -251,11 +251,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.7
+    agent_band: agent-ready
+    agent_readiness: 45.2
     band: developing
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 52.1
     mcp: &id013
       source: https://github.com/razorpay/razorpay-mcp-server
       status: verified
@@ -283,7 +283,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -311,11 +311,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/ecommerce-storefront/bagisto/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -323,21 +323,21 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 31.8
+  agent_readiness: 30.8
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 44.3
   mcp: *id003
   name: PayGlocal
   slug: payglocal
   status: profiled
   tags: *id004
   url: /providers/payglocal/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id005
   name: PayPal
   slug: paypal
@@ -348,7 +348,7 @@ providers:
   agent_readiness: 30.2
   band: thin
   in_catalog: true
-  kin_score: 38.9
+  kin_score: 36.3
   mcp: *id007
   name: PayU
   slug: payu
@@ -356,32 +356,32 @@ providers:
   tags: *id008
   url: /providers/payu/
 - agent_band: agent-aware
-  agent_readiness: 20.9
-  band: thin
+  agent_readiness: 24.2
+  band: developing
   in_catalog: true
-  kin_score: 27.2
+  kin_score: 54.1
   mcp: *id009
   name: PhonePe
   slug: phonepe
   status: profiled
   tags: *id010
   url: /providers/phonepe/
-- agent_band: agent-aware
-  agent_readiness: 25.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.3
+  band: developing
   in_catalog: true
-  kin_score: 38.0
+  kin_score: 52.1
   mcp: *id011
   name: Pusher
   slug: pusher
   status: profiled
   tags: *id012
   url: /providers/pusher/
-- agent_band: agent-aware
-  agent_readiness: 27.7
+- agent_band: agent-ready
+  agent_readiness: 45.2
   band: developing
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 52.1
   mcp: *id013
   name: Razorpay
   slug: razorpay
@@ -389,7 +389,7 @@ providers:
   tags: *id014
   url: /providers/razorpay/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

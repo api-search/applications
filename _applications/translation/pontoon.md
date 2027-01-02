@@ -102,7 +102,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.0
+    kin_score: 5.1
     mcp: &id001
       status: unknown
     slug: caighdean
@@ -129,10 +129,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id003
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -160,10 +160,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.5
+    agent_readiness: 67.0
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 83.7
     mcp: &id005
       source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
       status: verified
@@ -191,10 +191,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id007
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -222,10 +222,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.2
-    band: strong
+    agent_readiness: 43.6
+    band: exemplar
     in_catalog: true
-    kin_score: 63.2
+    kin_score: 74.2
     mcp: &id009
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -253,10 +253,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.9
+    agent_readiness: 36.4
     band: exemplar
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 72.8
     mcp: &id011
       status: none
     slug: google-translate
@@ -283,10 +283,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id013
       status: none
     slug: google-identity-platform
@@ -339,10 +339,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.2
+    agent_readiness: 31.6
     band: strong
     in_catalog: true
-    kin_score: 62.4
+    kin_score: 66.4
     mcp: &id017
       source: https://github.com/microsoft/azure-speech-mcp-server
       status: verified
@@ -373,7 +373,7 @@ integrations:
     agent_readiness: 6.3
     band: emerging
     in_catalog: true
-    kin_score: 22.9
+    kin_score: 22.1
     mcp: &id019
       status: none
     slug: mozilla-accounts
@@ -400,10 +400,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
+    agent_readiness: 59.7
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 74.9
     mcp: &id021
       source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
       status: verified
@@ -431,10 +431,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id023
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -462,10 +462,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
+    agent_readiness: 40.3
     band: exemplar
     in_catalog: true
-    kin_score: 84.0
+    kin_score: 84.3
     mcp: &id025
       status: none
     slug: sendgrid
@@ -493,7 +493,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.0
+  kin_score: 5.1
   mcp: *id001
   name: Caighdean (cadhan.com)
   slug: caighdean
@@ -501,10 +501,10 @@ providers:
   tags: *id002
   url: /providers/caighdean/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id003
   name: GitHub
   slug: github
@@ -512,10 +512,10 @@ providers:
   tags: *id004
   url: /providers/github/
 - agent_band: agent-native
-  agent_readiness: 54.5
+  agent_readiness: 67.0
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 83.7
   mcp: *id005
   name: GitLab
   slug: gitlab
@@ -523,10 +523,10 @@ providers:
   tags: *id006
   url: /providers/gitlab/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id007
   name: Google Analytics
   slug: google-analytics
@@ -534,10 +534,10 @@ providers:
   tags: *id008
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 42.2
-  band: strong
+  agent_readiness: 43.6
+  band: exemplar
   in_catalog: true
-  kin_score: 63.2
+  kin_score: 74.2
   mcp: *id009
   name: Google Cloud AutoML Translation
   slug: google-vertex-ai
@@ -545,10 +545,10 @@ providers:
   tags: *id010
   url: /providers/google-vertex-ai/
 - agent_band: agent-ready
-  agent_readiness: 33.9
+  agent_readiness: 36.4
   band: exemplar
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 72.8
   mcp: *id011
   name: Google Cloud Translation
   slug: google-translate
@@ -556,10 +556,10 @@ providers:
   tags: *id012
   url: /providers/google-translate/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id013
   name: Google sign-in
   slug: google-identity-platform
@@ -578,10 +578,10 @@ providers:
   tags: *id016
   url: null
 - agent_band: agent-ready
-  agent_readiness: 32.2
+  agent_readiness: 31.6
   band: strong
   in_catalog: true
-  kin_score: 62.4
+  kin_score: 66.4
   mcp: *id017
   name: Microsoft Translator
   slug: microsoft-cognitive-services
@@ -592,7 +592,7 @@ providers:
   agent_readiness: 6.3
   band: emerging
   in_catalog: true
-  kin_score: 22.9
+  kin_score: 22.1
   mcp: *id019
   name: Mozilla accounts
   slug: mozilla-accounts
@@ -600,10 +600,10 @@ providers:
   tags: *id020
   url: /providers/mozilla-accounts/
 - agent_band: agent-ready
-  agent_readiness: 44.8
+  agent_readiness: 59.7
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 74.9
   mcp: *id021
   name: New Relic
   slug: new-relic
@@ -611,10 +611,10 @@ providers:
   tags: *id022
   url: /providers/new-relic/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id023
   name: OpenAI
   slug: openai
@@ -622,10 +622,10 @@ providers:
   tags: *id024
   url: /providers/openai/
 - agent_band: agent-ready
-  agent_readiness: 40.7
+  agent_readiness: 40.3
   band: exemplar
   in_catalog: true
-  kin_score: 84.0
+  kin_score: 84.3
   mcp: *id025
   name: SendGrid
   slug: sendgrid

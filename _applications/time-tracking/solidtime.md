@@ -46,7 +46,7 @@ integrations:
     agent_readiness: 24.3
     band: thin
     in_catalog: true
-    kin_score: 33.6
+    kin_score: 33.7
     mcp: &id001
       status: none
     slug: clockify
@@ -76,7 +76,7 @@ integrations:
     agent_readiness: 21.0
     band: developing
     in_catalog: true
-    kin_score: 45.1
+    kin_score: 47.0
     mcp: &id003
       status: none
     slug: harvest
@@ -102,11 +102,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 18.6
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 35.2
+    band: strong
     in_catalog: true
-    kin_score: 32.8
+    kin_score: 56.4
     mcp: &id005
       source: https://registry.modelcontextprotocol.io/v0/servers?search=toggl
       status: verified
@@ -135,7 +135,7 @@ providers:
   agent_readiness: 24.3
   band: thin
   in_catalog: true
-  kin_score: 33.6
+  kin_score: 33.7
   mcp: *id001
   name: Clockify importer
   slug: clockify
@@ -146,18 +146,18 @@ providers:
   agent_readiness: 21.0
   band: developing
   in_catalog: true
-  kin_score: 45.1
+  kin_score: 47.0
   mcp: *id003
   name: Harvest importer
   slug: harvest
   status: profiled
   tags: *id004
   url: /providers/harvest/
-- agent_band: agent-aware
-  agent_readiness: 18.6
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 35.2
+  band: strong
   in_catalog: true
-  kin_score: 32.8
+  kin_score: 56.4
   mcp: *id005
   name: Toggl Track importer
   slug: toggl

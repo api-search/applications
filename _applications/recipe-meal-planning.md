@@ -533,12 +533,12 @@ stack:
       via_parent: Nutrition & Food Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 30.0
       apps:
       - Grocy
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 66.2
+      kin_score: 67.2
       mcp:
         status: none
       name: open-food-facts
@@ -554,12 +554,12 @@ stack:
       tier: observed
       url: /providers/open-food-facts/
     - agent_band: agent-aware
-      agent_readiness: 20.6
+      agent_readiness: 23.9
       apps:
       - Tandoor Recipes
       band: thin
       in_catalog: true
-      kin_score: 30.8
+      kin_score: 39.1
       mcp:
         status: none
       name: usda
@@ -615,13 +615,13 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - KitchenOwl
       - Tandoor Recipes
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: google-identity-platform
@@ -638,12 +638,12 @@ stack:
       tier: declared
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - KitchenOwl
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: apple
@@ -659,12 +659,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Tandoor Recipes
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -681,12 +681,12 @@ stack:
       tier: declared
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 37.2
+      agent_readiness: 37.5
       apps:
       - Tandoor Recipes
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 70.9
       mcp:
         status: none
       name: authentik
@@ -702,12 +702,12 @@ stack:
       tier: declared
       url: /providers/authentik/
     - agent_band: agent-aware
-      agent_readiness: 17.3
+      agent_readiness: 18.0
       apps:
       - Tandoor Recipes
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.3
+      kin_score: 48.4
       mcp:
         status: none
       name: keycloak
@@ -731,12 +731,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Tandoor Recipes
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -753,12 +753,12 @@ stack:
       tier: observed
       url: /providers/dropbox/
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 27.1
       apps:
       - Tandoor Recipes
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.7
+      kin_score: 60.5
       mcp:
         status: none
       name: nextcloud
@@ -782,12 +782,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Mealime
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -834,7 +834,7 @@ stack:
       - Paprika Recipe Manager
       band: emerging
       in_catalog: true
-      kin_score: 18.6
+      kin_score: 19.0
       mcp:
         status: none
       name: Flurry
@@ -874,7 +874,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Tandoor Recipes
       band: exemplar
@@ -904,12 +904,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Tandoor Recipes
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: telegram
@@ -935,13 +935,13 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Mealie
       - Tandoor Recipes
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -959,12 +959,12 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 43.2
       apps:
       - Tandoor Recipes
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 74.3
       mcp:
         status: none
       name: google-gemini
@@ -987,13 +987,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.4
+    - agent_band: agent-native
+      agent_readiness: 68.5
       apps:
       - Tandoor Recipes
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 54.8
+      kin_score: 76.6
       mcp:
         source: https://openrouter.ai/docs/guides/overview/mcp-server
         status: verified
@@ -1021,7 +1021,7 @@ summary:
     unchecked: 1
     verified: 7
   mcp_verified: 7
-  mean_kin_score: 56.0
+  mean_kin_score: 63.0
   observed: 10
   queued: 1
   reference_apps: 6

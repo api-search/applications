@@ -55,10 +55,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id009
       source: https://github.com/google/mcp
       status: verified
@@ -86,10 +86,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.2
+    agent_readiness: 36.2
     band: strong
     in_catalog: true
-    kin_score: 57.2
+    kin_score: 60.5
     mcp: &id011
       source: https://docs.cloud.google.com/mcp/supported-products
       status: verified
@@ -180,7 +180,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 27.9
+    kin_score: 28.1
     mcp: &id005
       status: none
     slug: fruux
@@ -210,7 +210,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 20.7
+    kin_score: 21.3
     mcp: &id007
       status: none
     slug: gmx-net
@@ -237,10 +237,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id013
       status: none
     slug: apple
@@ -267,10 +267,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.4
+    agent_readiness: 17.7
     band: emerging
     in_catalog: true
-    kin_score: 16.0
+    kin_score: 17.6
     mcp: &id015
       source: https://github.com/Infomaniak/mcp-server-kdrive
       status: verified
@@ -298,10 +298,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 27.2
+    agent_readiness: 24.8
     band: emerging
     in_catalog: true
-    kin_score: 24.8
+    kin_score: 25.7
     mcp: &id017
       status: unknown
     slug: mailbox-org
@@ -328,10 +328,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.6
-    band: thin
+    agent_readiness: 27.1
+    band: strong
     in_catalog: true
-    kin_score: 32.7
+    kin_score: 60.5
     mcp: &id019
       status: none
     slug: nextcloud
@@ -361,7 +361,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.4
+    kin_score: 16.9
     mcp: &id021
       status: none
     slug: posteo
@@ -391,7 +391,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 6.7
+    kin_score: 6.8
     mcp: &id023
       status: unknown
     slug: radicale
@@ -421,7 +421,7 @@ integrations:
     agent_readiness: 15.8
     band: developing
     in_catalog: true
-    kin_score: 42.6
+    kin_score: 42.5
     mcp: &id025
       status: none
     slug: yahoo
@@ -448,10 +448,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.4
-    band: strong
+    agent_readiness: 41.1
+    band: exemplar
     in_catalog: true
-    kin_score: 64.4
+    kin_score: 69.5
     mcp: &id027
       source: https://www.zoho.com/mcp/
       status: verified
@@ -502,7 +502,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 27.9
+  kin_score: 28.1
   mcp: *id005
   name: fruux
   slug: fruux
@@ -513,7 +513,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 20.7
+  kin_score: 21.3
   mcp: *id007
   name: GMX (mail)
   slug: gmx-net
@@ -521,10 +521,10 @@ providers:
   tags: *id008
   url: /providers/gmx-net/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id009
   name: Google Calendar
   slug: google-calendar
@@ -532,10 +532,10 @@ providers:
   tags: *id010
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 38.2
+  agent_readiness: 36.2
   band: strong
   in_catalog: true
-  kin_score: 57.2
+  kin_score: 60.5
   mcp: *id011
   name: Google Contacts
   slug: google-people
@@ -543,10 +543,10 @@ providers:
   tags: *id012
   url: /providers/google-people/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id013
   name: iCloud
   slug: apple
@@ -554,10 +554,10 @@ providers:
   tags: *id014
   url: /providers/apple/
 - agent_band: agent-aware
-  agent_readiness: 13.4
+  agent_readiness: 17.7
   band: emerging
   in_catalog: true
-  kin_score: 16.0
+  kin_score: 17.6
   mcp: *id015
   name: Infomaniak
   slug: infomaniak
@@ -565,10 +565,10 @@ providers:
   tags: *id016
   url: /providers/infomaniak/
 - agent_band: agent-aware
-  agent_readiness: 27.2
+  agent_readiness: 24.8
   band: emerging
   in_catalog: true
-  kin_score: 24.8
+  kin_score: 25.7
   mcp: *id017
   name: mailbox.org
   slug: mailbox-org
@@ -576,10 +576,10 @@ providers:
   tags: *id018
   url: /providers/mailbox-org/
 - agent_band: agent-aware
-  agent_readiness: 18.6
-  band: thin
+  agent_readiness: 27.1
+  band: strong
   in_catalog: true
-  kin_score: 32.7
+  kin_score: 60.5
   mcp: *id019
   name: Nextcloud
   slug: nextcloud
@@ -590,7 +590,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.4
+  kin_score: 16.9
   mcp: *id021
   name: Posteo
   slug: posteo
@@ -601,7 +601,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 6.7
+  kin_score: 6.8
   mcp: *id023
   name: Radicale
   slug: radicale
@@ -612,7 +612,7 @@ providers:
   agent_readiness: 15.8
   band: developing
   in_catalog: true
-  kin_score: 42.6
+  kin_score: 42.5
   mcp: *id025
   name: Yahoo
   slug: yahoo
@@ -620,10 +620,10 @@ providers:
   tags: *id026
   url: /providers/yahoo/
 - agent_band: agent-ready
-  agent_readiness: 32.4
-  band: strong
+  agent_readiness: 41.1
+  band: exemplar
   in_catalog: true
-  kin_score: 64.4
+  kin_score: 69.5
   mcp: *id027
   name: Zoho
   slug: zoho

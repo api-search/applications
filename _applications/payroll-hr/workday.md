@@ -45,10 +45,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id001
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -76,10 +76,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.6
+    agent_readiness: 22.0
     band: developing
     in_catalog: true
-    kin_score: 45.7
+    kin_score: 46.2
     mcp: &id003
       status: none
     slug: qualtrics
@@ -104,10 +104,10 @@ noindex: false
 permalink: /applications/payroll-hr/workday/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id001
   name: Firebase (Crashlytics / Analytics)
   slug: google-firebase
@@ -115,10 +115,10 @@ providers:
   tags: *id002
   url: /providers/google-firebase/
 - agent_band: agent-aware
-  agent_readiness: 19.6
+  agent_readiness: 22.0
   band: developing
   in_catalog: true
-  kin_score: 45.7
+  kin_score: 46.2
   mcp: *id003
   name: Qualtrics
   slug: qualtrics

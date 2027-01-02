@@ -2714,37 +2714,14 @@ stack:
       url: /capabilities/donor-relationship-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 31.6
-      apps:
-      - Givebutter
-      - GoFundMe Pro (Classy)
-      band: strong
-      in_catalog: true
-      kin_score: 55.3
-      mcp:
-        status: none
-      name: Raiser's Edge NXT (Blackbaud)
-      slug: blackbaud
-      sources:
-      - https://givebutter.com/integrations
-      - https://pro.gofundme.com/c/integrations/
-      status: profiled
-      tags:
-      - CRM
-      - Donor Management
-      - Fundraising
-      - Non-Profit
-      tier: declared
-      url: /providers/blackbaud/
     - agent_band: agent-aware
-      agent_readiness: 22.7
+      agent_readiness: 28.2
       apps:
       - Givebutter
       - GoFundMe Pro (Classy)
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 30.0
+      kin_score: 53.5
       mcp:
         status: none
       name: Bloomerang
@@ -2760,6 +2737,29 @@ stack:
       - Non-Profit
       tier: declared
       url: /providers/bloomerang/
+    - agent_band: agent-ready
+      agent_readiness: 36.3
+      apps:
+      - Givebutter
+      - GoFundMe Pro (Classy)
+      band: developing
+      in_catalog: true
+      kin_score: 52.1
+      mcp:
+        status: none
+      name: Raiser's Edge NXT (Blackbaud)
+      slug: blackbaud
+      sources:
+      - https://givebutter.com/integrations
+      - https://pro.gofundme.com/c/integrations/
+      status: profiled
+      tags:
+      - CRM
+      - Donor Management
+      - Fundraising
+      - Non-Profit
+      tier: declared
+      url: /providers/blackbaud/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -2767,7 +2767,7 @@ stack:
       - GoFundMe Pro (Classy)
       band: thin
       in_catalog: true
-      kin_score: 28.6
+      kin_score: 28.7
       mcp:
         status: unknown
       name: Little Green Light
@@ -2784,12 +2784,33 @@ stack:
       tier: declared
       url: /providers/little-green-light/
     - agent_band: agent-aware
+      agent_readiness: 27.2
+      apps:
+      - GoFundMe Pro (Classy)
+      band: developing
+      in_catalog: true
+      kin_score: 48.5
+      mcp:
+        status: unchecked
+      name: Salsa Engage
+      slug: salsa-labs
+      sources:
+      - https://pro.gofundme.com/c/integrations/
+      status: profiled
+      tags:
+      - Advocacy
+      - Company
+      - Fundraising
+      - Non-Profit
+      tier: declared
+      url: /providers/salsa-labs/
+    - agent_band: agent-aware
       agent_readiness: 25.5
       apps:
       - GoFundMe Pro (Classy)
       band: thin
       in_catalog: true
-      kin_score: 30.5
+      kin_score: 31.7
       mcp:
         status: none
       name: Neon One
@@ -2810,7 +2831,7 @@ stack:
       - GoFundMe Pro (Classy)
       band: emerging
       in_catalog: true
-      kin_score: 24.4
+      kin_score: 24.8
       mcp:
         status: unknown
       name: DonorPerfect
@@ -2825,13 +2846,34 @@ stack:
       - Non-Profit
       tier: declared
       url: /providers/donorperfect/
+    - agent_band: agent-aware
+      agent_readiness: 17.8
+      apps:
+      - GoFundMe Pro (Classy)
+      band: emerging
+      in_catalog: true
+      kin_score: 23.6
+      mcp:
+        status: unknown
+      name: Virtuous
+      slug: virtuous
+      sources:
+      - https://pro.gofundme.com/c/integrations/
+      status: profiled
+      tags:
+      - CRM
+      - Company
+      - Fundraising
+      - Non-Profit
+      tier: declared
+      url: /providers/virtuous/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - GoFundMe Pro (Classy)
       band: emerging
       in_catalog: true
-      kin_score: 22.9
+      kin_score: 23.0
       mcp:
         status: unknown
       name: Tessitura
@@ -2847,33 +2889,12 @@ stack:
       tier: declared
       url: /providers/tessitura/
     - agent_band: agent-aware
-      agent_readiness: 14.7
+      agent_readiness: 15.0
       apps:
       - GoFundMe Pro (Classy)
       band: emerging
       in_catalog: true
-      kin_score: 22.2
-      mcp:
-        status: unknown
-      name: Virtuous
-      slug: virtuous
-      sources:
-      - https://pro.gofundme.com/c/integrations/
-      status: profiled
-      tags:
-      - CRM
-      - Company
-      - Fundraising
-      - Non-Profit
-      tier: declared
-      url: /providers/virtuous/
-    - agent_band: agent-aware
-      agent_readiness: 14.5
-      apps:
-      - GoFundMe Pro (Classy)
-      band: emerging
-      in_catalog: true
-      kin_score: 21.8
+      kin_score: 22.9
       mcp:
         source: https://docs.civicrm.org/
         status: verified
@@ -2895,7 +2916,7 @@ stack:
       - GoFundMe Pro (Classy)
       band: emerging
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 20.4
       mcp:
         source: https://www.donordock.com/mcp
         status: verified
@@ -2911,13 +2932,13 @@ stack:
       - Software-as-a-Service
       tier: declared
       url: /providers/donordock/
-    - agent_band: agent-aware
-      agent_readiness: 14.8
+    - agent_band: human-only
+      agent_readiness: 2.5
       apps:
       - GoFundMe Pro (Classy)
       band: emerging
       in_catalog: true
-      kin_score: 18.2
+      kin_score: 14.2
       mcp:
         status: none
       name: Daxko
@@ -2938,7 +2959,7 @@ stack:
       - GoFundMe Pro (Classy)
       band: emerging
       in_catalog: true
-      kin_score: 14.1
+      kin_score: 14.2
       mcp:
         status: none
       name: Humanitru
@@ -3004,23 +3025,6 @@ stack:
       tags: []
       tier: declared
       url: null
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - GoFundMe Pro (Classy)
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: Salsa Engage
-      slug: salsa-labs
-      sources:
-      - https://pro.gofundme.com/c/integrations/
-      status: queued for profiling
-      tags: []
-      tier: declared
-      url: null
   - capability:
       attribution: Turbo EA
       id: BC-1340.20
@@ -3030,7 +3034,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - GiveWP
       - Givebutter
@@ -3057,15 +3061,15 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - GiveWP
       - Liberapay
       - Open Collective
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp: &id001
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -3084,12 +3088,12 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - GiveWP
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp:
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -3113,34 +3117,13 @@ stack:
       url: /capabilities/consumer-payment-options/
       via_parent: null
     providers:
-    - agent_band: agent-native
-      agent_readiness: 40.8
-      apps:
-      - Givebutter
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.0
-      mcp:
-        status: none
-      name: Cash App
-      slug: cash-app
-      sources:
-      - https://givebutter.com/integrations
-      status: profiled
-      tags:
-      - Financial Services
-      - Fintech
-      - Payments
-      - United States
-      tier: declared
-      url: /providers/cash-app/
     - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 40.0
       apps:
       - Givebutter
       band: strong
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 66.2
       mcp:
         status: none
       name: Google Pay
@@ -3155,13 +3138,50 @@ stack:
       - Digital Wallet
       tier: declared
       url: /providers/google-pay/
+    - agent_band: agent-ready
+      agent_readiness: 38.0
+      apps:
+      - Givebutter
+      band: strong
+      in_catalog: true
+      kin_score: 65.3
+      mcp:
+        status: none
+      name: Cash App
+      slug: cash-app
+      sources:
+      - https://givebutter.com/integrations
+      status: profiled
+      tags:
+      - Financial Services
+      - Fintech
+      - Payments
+      - United States
+      tier: declared
+      url: /providers/cash-app/
+    - agent_band: agent-native
+      agent_readiness: 61.1
+      apps:
+      - Givebutter
+      band: strong
+      in_catalog: true
+      kin_score: 65.1
+      mcp: *id001
+      name: PayPal
+      slug: paypal
+      sources:
+      - https://givebutter.com/integrations
+      status: profiled
+      tags: *id002
+      tier: declared
+      url: /providers/paypal/
     - agent_band: agent-native
       agent_readiness: 61.6
       apps:
       - Givebutter
       band: strong
       in_catalog: true
-      kin_score: 59.5
+      kin_score: 55.8
       mcp:
         status: none
       name: Chariot (DAFpay)
@@ -3177,28 +3197,12 @@ stack:
       tier: declared
       url: /providers/chariot/
     - agent_band: agent-ready
-      agent_readiness: 36.3
-      apps:
-      - Givebutter
-      band: strong
-      in_catalog: true
-      kin_score: 54.9
-      mcp: *id001
-      name: PayPal
-      slug: paypal
-      sources:
-      - https://givebutter.com/integrations
-      status: profiled
-      tags: *id002
-      tier: declared
-      url: /providers/paypal/
-    - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 31.6
       apps:
       - Givebutter
       band: developing
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 44.9
       mcp:
         status: none
       name: Apple Pay
@@ -3214,12 +3218,12 @@ stack:
       tier: declared
       url: /providers/apple-pay/
     - agent_band: human-only
-      agent_readiness: 3.8
+      agent_readiness: 1.0
       apps:
       - Givebutter
       band: thin
       in_catalog: true
-      kin_score: 29.8
+      kin_score: 30.8
       mcp:
         status: none
       name: Venmo
@@ -3240,7 +3244,7 @@ stack:
       - GoFundMe Pro (Classy)
       band: emerging
       in_catalog: true
-      kin_score: 11.0
+      kin_score: 11.3
       mcp:
         status: unknown
       name: GivingIQ (formerly DonateStock)
@@ -3267,9 +3271,9 @@ stack:
       agent_readiness: 14.5
       apps:
       - GoFundMe Pro (Classy)
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 42.3
+      kin_score: 36.8
       mcp:
         status: unknown
       name: EverGiving
@@ -3290,7 +3294,7 @@ stack:
       - GoFundMe Pro (Classy)
       band: emerging
       in_catalog: true
-      kin_score: 25.0
+      kin_score: 25.1
       mcp:
         status: none
       name: GoodUnited
@@ -3311,7 +3315,7 @@ stack:
       - GoFundMe Pro (Classy)
       band: emerging
       in_catalog: true
-      kin_score: 15.8
+      kin_score: 14.4
       mcp:
         status: unknown
       name: Nuclavis
@@ -3327,12 +3331,12 @@ stack:
       tier: declared
       url: /providers/nuclavis/
     - agent_band: human-only
-      agent_readiness: 3.2
+      agent_readiness: 1.3
       apps:
       - GoFundMe Pro (Classy)
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.0
       mcp:
         status: none
       name: DonorDrive
@@ -3353,7 +3357,7 @@ stack:
       - GoFundMe Pro (Classy)
       band: minimal
       in_catalog: true
-      kin_score: 6.2
+      kin_score: 6.3
       mcp:
         status: none
       name: Grassroots Unwired
@@ -3377,13 +3381,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 51.1
+      agent_readiness: 53.1
       apps:
       - HCB (Hack Club Bank)
       - Open Collective
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 82.2
       mcp:
         source: https://plaid.com/docs/resources/mcp/
         status: verified
@@ -3406,7 +3410,7 @@ stack:
       - Open Collective
       band: minimal
       in_catalog: true
-      kin_score: 4.2
+      kin_score: 4.1
       mcp:
         source: https://github.com/gocardless/gc-mcp
         status: verified
@@ -3429,7 +3433,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - HCB (Hack Club Bank)
       band: exemplar
@@ -3474,9 +3478,9 @@ stack:
       apps:
       - Givebutter
       - GoFundMe Pro (Classy)
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.6
+      kin_score: 30.4
       mcp:
         status: unknown
       name: Double the Donation
@@ -3501,12 +3505,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Givebutter
       band: emerging
       in_catalog: true
-      kin_score: 25.1
+      kin_score: 23.9
       mcp:
         status: none
       name: VolunteerHub
@@ -3527,7 +3531,7 @@ stack:
       - Givebutter
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         status: unknown
       name: POINT (volunteering app)
@@ -3553,7 +3557,7 @@ stack:
       - GoFundMe Pro (Classy)
       band: emerging
       in_catalog: true
-      kin_score: 14.5
+      kin_score: 14.6
       mcp:
         status: unknown
       name: Charity Miles
@@ -3577,12 +3581,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 54.0
       apps:
       - Patreon
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 56.3
       mcp:
         source: https://mercury.com/mcp
         status: verified
@@ -3612,7 +3616,7 @@ stack:
       - Givebutter
       band: emerging
       in_catalog: true
-      kin_score: 20.8
+      kin_score: 21.0
       mcp:
         status: unknown
       name: Storyraise
@@ -3636,12 +3640,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 45.7
+      agent_readiness: 48.7
       apps:
       - Open Collective
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 40.1
+      kin_score: 66.0
       mcp:
         status: none
       name: Wise (TransferWise)
@@ -3670,7 +3674,7 @@ stack:
       - Givebutter
       band: thin
       in_catalog: true
-      kin_score: 29.1
+      kin_score: 29.3
       mcp:
         status: none
       name: Amilia
@@ -3699,7 +3703,7 @@ stack:
       - Patreon
       band: thin
       in_catalog: true
-      kin_score: 28.7
+      kin_score: 30.3
       mcp:
         status: none
       name: itch.io
@@ -3722,13 +3726,13 @@ stack:
       url: /capabilities/payment-initiation-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.5
+    - agent_band: agent-native
+      agent_readiness: 39.6
       apps:
       - HCB (Hack Club Bank)
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.7
+      kin_score: 50.1
       mcp:
         status: none
       name: Column
@@ -3757,7 +3761,7 @@ stack:
       - Givebutter
       band: emerging
       in_catalog: true
-      kin_score: 16.1
+      kin_score: 16.4
       mcp:
         status: none
       name: DonorSearch
@@ -3784,9 +3788,9 @@ stack:
       agent_readiness: 1.1
       apps:
       - GoFundMe Pro (Classy)
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 27.8
+      kin_score: 23.4
       mcp:
         status: unknown
       name: Bonfire
@@ -3810,12 +3814,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.2
+      agent_readiness: 51.5
       apps:
       - Patreon
       band: developing
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 51.9
       mcp:
         source: https://sellfy.com/mcp/
         status: verified
@@ -3843,9 +3847,9 @@ stack:
       agent_readiness: 16.9
       apps:
       - HCB (Hack Club Bank)
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 43.6
+      kin_score: 31.3
       mcp:
         status: none
       name: TaxBandits
@@ -3874,7 +3878,7 @@ stack:
       - Givebutter
       band: emerging
       in_catalog: true
-      kin_score: 14.8
+      kin_score: 14.5
       mcp:
         status: unknown
       name: ThankView
@@ -3900,13 +3904,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Givebutter
       - GoFundMe Pro (Classy)
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -3923,13 +3927,13 @@ stack:
       tier: declared
       url: /providers/mailchimp/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 33.3
       apps:
       - Givebutter
       - GoFundMe Pro (Classy)
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 64.4
       mcp:
         status: none
       name: Constant Contact
@@ -3946,12 +3950,12 @@ stack:
       tier: declared
       url: /providers/constant-contact/
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 64.0
       apps:
       - Patreon
       band: exemplar
       in_catalog: true
-      kin_score: 80.4
+      kin_score: 80.1
       mcp:
         status: none
       name: ConvertKit (Kit)
@@ -3967,12 +3971,12 @@ stack:
       tier: declared
       url: /providers/convertkit/
     - agent_band: agent-native
-      agent_readiness: 58.7
+      agent_readiness: 63.6
       apps:
       - GoFundMe Pro (Classy)
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.0
       mcp:
         source: https://developers.klaviyo.com/en/docs/klaviyo_mcp_server
         status: verified
@@ -3988,13 +3992,13 @@ stack:
       - SMS
       tier: declared
       url: /providers/klaviyo/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - GoFundMe Pro (Classy)
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id005
         status: none
       name: Facebook / Meta Pixel / Meta CAPI
@@ -4010,12 +4014,12 @@ stack:
       tier: declared
       url: /providers/facebook/
     - agent_band: agent-aware
-      agent_readiness: 26.0
+      agent_readiness: 23.7
       apps:
       - GoFundMe Pro (Classy)
       band: thin
       in_catalog: true
-      kin_score: 36.7
+      kin_score: 35.0
       mcp:
         status: none
       name: Feathr
@@ -4056,13 +4060,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - HCB (Hack Club Bank)
       - Patreon
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -4078,14 +4082,14 @@ stack:
       - Gaming
       tier: observed
       url: /providers/discord/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Givebutter
       - Patreon
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id005
       name: Facebook / Meta fundraising
       slug: facebook
@@ -4097,13 +4101,13 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 38.1
       apps:
       - Givebutter
       - GoFundMe Pro (Classy)
       band: exemplar
       in_catalog: true
-      kin_score: 67.8
+      kin_score: 69.0
       mcp:
         status: none
       name: Instagram
@@ -4120,12 +4124,12 @@ stack:
       tier: declared
       url: /providers/instagram/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -4141,12 +4145,12 @@ stack:
       tier: declared
       url: /providers/linkedin/
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -4163,12 +4167,12 @@ stack:
       tier: declared
       url: /providers/x/
     - agent_band: agent-aware
-      agent_readiness: 20.3
+      agent_readiness: 23.3
       apps:
       - Patreon
       band: thin
       in_catalog: true
-      kin_score: 36.9
+      kin_score: 33.6
       mcp:
         source: https://github.com/discourse/discourse-mcp
         status: verified
@@ -4192,13 +4196,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.2
+      agent_readiness: 46.0
       apps:
       - Givebutter
       - Patreon
       band: thin
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 35.8
       mcp:
         source: https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp
         status: verified
@@ -4216,12 +4220,12 @@ stack:
       tier: declared
       url: /providers/wix/
     - agent_band: agent-native
-      agent_readiness: 48.5
+      agent_readiness: 48.0
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 68.7
+      kin_score: 68.4
       mcp:
         status: none
       name: Squarespace
@@ -4237,12 +4241,12 @@ stack:
       tier: declared
       url: /providers/squarespace/
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 31.6
       apps:
       - Givebutter
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.9
       mcp:
         source: https://github.com/WordPress/mcp-adapter
         status: verified
@@ -4258,13 +4262,13 @@ stack:
       - WordPress
       tier: declared
       url: /providers/wordpress/
-    - agent_band: agent-ready
-      agent_readiness: 36.4
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Givebutter
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 30.7
       mcp:
         source: https://developer.godaddy.com/mcp
         status: verified
@@ -4286,7 +4290,7 @@ stack:
       - Givebutter
       band: emerging
       in_catalog: true
-      kin_score: 20.3
+      kin_score: 22.1
       mcp:
         status: none
       name: Weebly
@@ -4310,14 +4314,14 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Givebutter
       - GoFundMe Pro (Classy)
       - Patreon
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -4336,12 +4340,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: human-only
-      agent_readiness: 3.2
+      agent_readiness: 1.3
       apps:
       - GoFundMe Pro (Classy)
       band: emerging
       in_catalog: true
-      kin_score: 17.6
+      kin_score: 17.8
       mcp:
         status: unknown
       name: SyncSmart
@@ -4399,13 +4403,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Givebutter
       - GoFundMe Pro (Classy)
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -4423,13 +4427,13 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Givebutter
       - GoFundMe Pro (Classy)
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -4447,12 +4451,12 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 37.9
       apps:
       - GoFundMe Pro (Classy)
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 68.1
       mcp:
         source: https://github.com/microsoft/Dataverse-MCP
         status: verified
@@ -4477,13 +4481,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Givebutter
       - GoFundMe Pro (Classy)
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -4507,7 +4511,7 @@ stack:
       - GoFundMe Pro (Classy)
       band: thin
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 27.6
       mcp:
         status: none
       name: Sage Intacct
@@ -4524,12 +4528,12 @@ stack:
       tier: declared
       url: /providers/sage-intacct/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -4554,14 +4558,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Liberapay
       - Open Collective
       - Patreon
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -4580,12 +4584,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Patreon
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id007
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -4602,12 +4606,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 36.0
+      agent_readiness: 38.3
       apps:
       - HCB (Hack Club Bank)
       band: developing
       in_catalog: true
-      kin_score: 51.6
+      kin_score: 54.2
       mcp:
         source: https://github.com/appsignal/appsignal-mcp
         status: verified
@@ -4638,7 +4642,7 @@ stack:
       - Patreon
       band: thin
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 38.1
       mcp:
         source: https://developer.vimeo.com/api/mcp-server
         status: documented
@@ -4656,12 +4660,12 @@ stack:
       tier: declared
       url: /providers/vimeo/
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Givebutter
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -4677,12 +4681,12 @@ stack:
       tier: declared
       url: /providers/youtube/
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 40.8
       apps:
       - Givebutter
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 55.7
       mcp:
         status: none
       name: Twitch
@@ -4698,12 +4702,12 @@ stack:
       tier: declared
       url: /providers/twitch/
     - agent_band: agent-aware
-      agent_readiness: 21.5
+      agent_readiness: 19.6
       apps:
       - Patreon
       band: emerging
       in_catalog: true
-      kin_score: 13.2
+      kin_score: 13.3
       mcp:
         status: unknown
       name: TubeBuddy
@@ -4714,7 +4718,7 @@ stack:
       tags:
       - Company
       - SEO
-      - VideoTools
+      - Video Tools
       - YouTube
       tier: declared
       url: /providers/tubebuddy/
@@ -4727,13 +4731,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Givebutter
       - GoFundMe Pro (Classy)
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -4751,12 +4755,12 @@ stack:
       tier: declared
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Patreon
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -4773,12 +4777,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Patreon
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id007
       name: Firebase
       slug: google-firebase
@@ -4797,12 +4801,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - HCB (Hack Club Bank)
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -4819,12 +4823,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -4845,7 +4849,7 @@ stack:
       - GoFundMe Pro (Classy)
       band: developing
       in_catalog: true
-      kin_score: 48.4
+      kin_score: 46.6
       mcp:
         status: none
       name: Tatango
@@ -4886,12 +4890,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 44.9
+      agent_readiness: 49.0
       apps:
       - GoFundMe Pro (Classy)
       band: exemplar
       in_catalog: true
-      kin_score: 82.3
+      kin_score: 81.9
       mcp:
         source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
         status: verified
@@ -4907,13 +4911,13 @@ stack:
       - Snowflake
       tier: declared
       url: /providers/snowflake/
-    - agent_band: agent-native
-      agent_readiness: 44.5
+    - agent_band: agent-ready
+      agent_readiness: 36.2
       apps:
       - GoFundMe Pro (Classy)
       band: exemplar
       in_catalog: true
-      kin_score: 75.1
+      kin_score: 78.1
       mcp:
         source: https://github.com/awslabs/mcp/tree/main/src/redshift-mcp-server
         status: verified
@@ -4935,7 +4939,7 @@ stack:
       - GoFundMe Pro (Classy)
       band: minimal
       in_catalog: true
-      kin_score: 10.6
+      kin_score: 3.3
       mcp:
         status: unknown
       name: Bytespree
@@ -4962,9 +4966,9 @@ stack:
       agent_readiness: 17.5
       apps:
       - Open Collective
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 31.1
+      kin_score: 41.3
       mcp:
         status: none
       name: hCaptcha
@@ -4985,7 +4989,7 @@ stack:
       - HCB (Hack Club Bank)
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 27.9
       mcp:
         source: https://github.com/cloudflare/mcp
         status: verified
@@ -5010,12 +5014,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 70.0
+      agent_readiness: 72.2
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 87.3
+      kin_score: 84.6
       mcp:
         source: https://www.canva.dev/docs/mcp/
         status: verified
@@ -5032,12 +5036,12 @@ stack:
       tier: declared
       url: /providers/canva/
     - agent_band: agent-aware
-      agent_readiness: 27.4
+      agent_readiness: 26.9
       apps:
       - Patreon
       band: strong
       in_catalog: true
-      kin_score: 56.4
+      kin_score: 57.4
       mcp:
         status: none
       name: 99designs
@@ -5061,12 +5065,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 52.9
       apps:
       - HCB (Hack Club Bank)
       band: exemplar
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 75.9
       mcp:
         source: https://github.com/Airtable/airtable-mcp-cli
         status: verified
@@ -5083,12 +5087,12 @@ stack:
       tier: observed
       url: /providers/airtable/
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Givebutter
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -5110,14 +5114,14 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - HCB (Hack Club Bank)
       - Open Collective
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -5143,34 +5147,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.3
       apps:
       - GoFundMe Pro (Classy)
       band: exemplar
       in_catalog: true
-      kin_score: 66.5
-      mcp:
-        source: https://docs.tealium.com/server-side/config-mcp/about-config-mcp/
-        status: documented
-      name: Tealium
-      slug: tealium
-      sources:
-      - https://pro.gofundme.com/c/integrations/
-      status: profiled
-      tags:
-      - AudienceStream
-      - CDP
-      - Customer Data Platform
-      - Tag Management
-      tier: declared
-      url: /providers/tealium/
-    - agent_band: agent-ready
-      agent_readiness: 35.8
-      apps:
-      - GoFundMe Pro (Classy)
-      band: strong
-      in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -5185,6 +5167,28 @@ stack:
       - Tag Management
       tier: declared
       url: /providers/google-tag-manager/
+    - agent_band: agent-ready
+      agent_readiness: 34.3
+      apps:
+      - GoFundMe Pro (Classy)
+      band: strong
+      in_catalog: true
+      kin_score: 66.3
+      mcp:
+        source: https://docs.tealium.com/server-side/config-mcp/about-config-mcp/
+        status: documented
+      name: Tealium
+      slug: tealium
+      sources:
+      - https://pro.gofundme.com/c/integrations/
+      status: profiled
+      tags:
+      - Audience Stream
+      - CDP
+      - Customer Data Platform
+      - Tag Management
+      tier: declared
+      url: /providers/tealium/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.60
@@ -5194,12 +5198,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Givebutter
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -5221,7 +5225,7 @@ stack:
       - Patreon
       band: thin
       in_catalog: true
-      kin_score: 29.8
+      kin_score: 30.1
       mcp:
         status: unknown
       name: Crowdcast
@@ -5245,12 +5249,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Liberapay
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -5280,7 +5284,7 @@ stack:
       - Open Collective
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -5305,12 +5309,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 14.6
+      agent_readiness: 20.4
       apps:
       - Patreon
       band: developing
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 52.8
       mcp:
         source: https://github.com/Keeper-Security/keeper-mcp-golang-docker
         status: verified
@@ -5335,12 +5339,12 @@ stack:
       via_parent: Security Architecture Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 36.9
       apps:
       - HCB (Hack Club Bank)
       band: exemplar
       in_catalog: true
-      kin_score: 76.8
+      kin_score: 79.4
       mcp:
         status: none
       name: AWS KMS
@@ -5364,12 +5368,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Open Collective
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -5394,12 +5398,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -5424,12 +5428,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - HCB (Hack Club Bank)
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -5454,12 +5458,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -5484,12 +5488,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 54.1
       apps:
       - Givebutter
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -5513,13 +5517,13 @@ stack:
       url: /capabilities/mailbox-calendar-sync/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.8
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - Givebutter
       band: strong
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 66.3
       mcp:
         status: none
       name: AddEvent
@@ -5543,12 +5547,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -5573,12 +5577,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Patreon
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -5602,13 +5606,13 @@ stack:
       url: /capabilities/photo-image-libraries/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.8
+    - agent_band: agent-ready
+      agent_readiness: 32.2
       apps:
       - Givebutter
       band: strong
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 63.8
       mcp:
         status: none
       name: Giphy
@@ -5631,13 +5635,13 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Patreon
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id005
       name: Facebook
       slug: facebook
@@ -5661,7 +5665,7 @@ stack:
       - Patreon
       band: thin
       in_catalog: true
-      kin_score: 34.5
+      kin_score: 35.8
       mcp:
         status: none
       name: Sonix
@@ -5686,35 +5690,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Givebutter
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Claude (Anthropic)
-      slug: anthropic
-      sources:
-      - https://givebutter.com/integrations
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: declared
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -5730,21 +5712,43 @@ stack:
       - OpenAI
       tier: declared
       url: /providers/openai/
+    - agent_band: agent-ready
+      agent_readiness: 52.5
+      apps:
+      - Givebutter
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Claude (Anthropic)
+      slug: anthropic
+      sources:
+      - https://givebutter.com/integrations
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: declared
+      url: /providers/anthropic/
   layer: agent
 summary:
-  coverage_pct: 92.3
+  coverage_pct: 93.2
   declared_only: 94
   distinct_providers: 117
-  in_catalog: 108
+  in_catalog: 109
   mcp:
     documented: 2
     none: 43
     unchecked: 9
     verified: 46
   mcp_verified: 46
-  mean_kin_score: 49.8
+  mean_kin_score: 51.3
   observed: 23
-  queued: 9
+  queued: 8
   reference_apps: 7
 title: 'Donations & Crowdfunding: application blueprint'
 ---

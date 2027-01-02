@@ -62,10 +62,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id001
       status: none
     slug: apple
@@ -91,11 +91,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id003
       source: https://github.com/PostHog/mcp
       status: verified
@@ -123,10 +123,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id005
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -154,10 +154,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.4
+    agent_readiness: 30.2
     band: strong
     in_catalog: true
-    kin_score: 62.6
+    kin_score: 63.3
     mcp: &id007
       source: https://superwall.com/docs/agents/mcp
       status: verified
@@ -183,21 +183,21 @@ noindex: false
 permalink: /applications/mental-health-meditation/pixy-mood-tracker/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id001
   name: Apple HealthKit
   slug: apple
   status: profiled
   tags: *id002
   url: /providers/apple/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id003
   name: PostHog
   slug: posthog
@@ -205,10 +205,10 @@ providers:
   tags: *id004
   url: /providers/posthog/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id005
   name: Sentry
   slug: sentry-system
@@ -216,10 +216,10 @@ providers:
   tags: *id006
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 34.4
+  agent_readiness: 30.2
   band: strong
   in_catalog: true
-  kin_score: 62.6
+  kin_score: 63.3
   mcp: *id007
   name: Superwall
   slug: superwall

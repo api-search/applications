@@ -2366,15 +2366,15 @@ stack:
       via_parent: Connected Vehicles
     providers:
     - agent_band: agent-aware
-      agent_readiness: 22.3
+      agent_readiness: 26.3
       apps:
       - TeslaLogger
       - TeslaMate
       - evcc
       - openWB
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.8
+      kin_score: 40.2
       mcp: &id007
         status: none
       name: Tesla
@@ -2391,15 +2391,15 @@ stack:
       - Vehicles
       tier: observed
       url: /providers/tesla/
-    - agent_band: agent-aware
-      agent_readiness: 24.7
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - Electrify America
       - evcc
       - openWB
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 47.0
       mcp:
         status: none
       name: Volkswagen Group
@@ -2417,14 +2417,14 @@ stack:
       tier: observed
       url: /providers/volkswagen/
     - agent_band: agent-aware
-      agent_readiness: 20.8
+      agent_readiness: 19.8
       apps:
       - Electrify America
       - evcc
       - openWB
       band: thin
       in_catalog: true
-      kin_score: 33.1
+      kin_score: 33.2
       mcp:
         status: none
       name: Porsche
@@ -2449,7 +2449,7 @@ stack:
       - openWB
       band: emerging
       in_catalog: true
-      kin_score: 20.5
+      kin_score: 20.7
       mcp:
         status: unknown
       name: BMW
@@ -2467,14 +2467,14 @@ stack:
       tier: observed
       url: /providers/bmw/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 4.9
       apps:
       - Electrify America
       - evcc
       - openWB
-      band: minimal
+      band: emerging
       in_catalog: true
-      kin_score: 7.9
+      kin_score: 17.7
       mcp:
         status: unknown
       name: Nissan
@@ -2490,29 +2490,6 @@ stack:
       - Vehicles
       tier: observed
       url: /providers/nissan/
-    - agent_band: agent-aware
-      agent_readiness: 16.9
-      apps:
-      - evcc
-      - openWB
-      band: thin
-      in_catalog: true
-      kin_score: 32.9
-      mcp:
-        status: none
-      name: Kia
-      slug: kia
-      sources:
-      - https://github.com/evcc-io/evcc/tree/master/templates/definition/vehicle
-      - https://github.com/openWB/core/tree/master/packages/modules/vehicles
-      status: profiled
-      tags:
-      - Automotive
-      - Connected Vehicles
-      - OAuth
-      - Vehicle Data
-      tier: observed
-      url: /providers/kia/
     - agent_band: human-only
       agent_readiness: 0.6
       apps:
@@ -2520,7 +2497,7 @@ stack:
       - evcc
       band: thin
       in_catalog: true
-      kin_score: 29.3
+      kin_score: 29.4
       mcp:
         status: none
       name: Mercedes-Benz
@@ -2542,7 +2519,7 @@ stack:
       - evcc
       band: thin
       in_catalog: true
-      kin_score: 28.7
+      kin_score: 28.5
       mcp:
         status: none
       name: Ford
@@ -2559,13 +2536,36 @@ stack:
       tier: observed
       url: /providers/ford/
     - agent_band: agent-aware
+      agent_readiness: 16.9
+      apps:
+      - evcc
+      - openWB
+      band: thin
+      in_catalog: true
+      kin_score: 28.4
+      mcp:
+        status: none
+      name: Kia
+      slug: kia
+      sources:
+      - https://github.com/evcc-io/evcc/tree/master/templates/definition/vehicle
+      - https://github.com/openWB/core/tree/master/packages/modules/vehicles
+      status: profiled
+      tags:
+      - Automotive
+      - Connected Vehicles
+      - OAuth
+      - Vehicle Data
+      tier: observed
+      url: /providers/kia/
+    - agent_band: agent-aware
       agent_readiness: 18.6
       apps:
       - evcc
       - openWB
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.6
+      kin_score: 26.7
       mcp:
         status: none
       name: TRONITY
@@ -2582,13 +2582,13 @@ stack:
       tier: observed
       url: /providers/tronity/
     - agent_band: agent-aware
-      agent_readiness: 19.9
+      agent_readiness: 24.8
       apps:
       - evcc
       - openWB
       band: emerging
       in_catalog: true
-      kin_score: 22.8
+      kin_score: 24.9
       mcp:
         status: none
       name: Stellantis
@@ -2605,13 +2605,13 @@ stack:
       tier: observed
       url: /providers/stellantis/
     - agent_band: agent-aware
-      agent_readiness: 17.6
+      agent_readiness: 14.9
       apps:
       - evcc
       - openWB
       band: emerging
       in_catalog: true
-      kin_score: 21.9
+      kin_score: 21.0
       mcp:
         status: none
       name: Open Vehicle Monitoring System (self-hosted)
@@ -2634,7 +2634,7 @@ stack:
       - openWB
       band: emerging
       in_catalog: true
-      kin_score: 21.1
+      kin_score: 17.0
       mcp:
         status: none
       name: Renault Group
@@ -2657,7 +2657,7 @@ stack:
       - evcc
       band: emerging
       in_catalog: true
-      kin_score: 15.0
+      kin_score: 13.5
       mcp:
         source: https://teslafi.com
         status: documented
@@ -2681,7 +2681,7 @@ stack:
       - openWB
       band: minimal
       in_catalog: true
-      kin_score: 6.8
+      kin_score: 7.2
       mcp:
         status: none
       name: Polestar
@@ -2704,7 +2704,7 @@ stack:
       - evcc
       band: minimal
       in_catalog: true
-      kin_score: 6.5
+      kin_score: 6.8
       mcp:
         status: unknown
       name: Audi Connect
@@ -2723,31 +2723,11 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
-      - evcc
-      - openWB
-      band: minimal
-      in_catalog: true
-      kin_score: 4.9
-      mcp:
-        status: unknown
-      name: smart Europe
-      slug: smart-com
-      sources:
-      - https://github.com/evcc-io/evcc/tree/master/templates/definition/vehicle
-      - https://github.com/openWB/core/tree/master/packages/modules/vehicles
-      status: profiled
-      tags:
-      - Company
-      tier: observed
-      url: /providers/smart-com/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
       - TeslaLogger
       - evcc
       band: minimal
       in_catalog: true
-      kin_score: 4.1
+      kin_score: 4.2
       mcp:
         status: none
       name: TeslaMate (self-hosted)
@@ -2770,7 +2750,27 @@ stack:
       - openWB
       band: minimal
       in_catalog: true
-      kin_score: 2.2
+      kin_score: 3.1
+      mcp:
+        status: unknown
+      name: smart Europe
+      slug: smart-com
+      sources:
+      - https://github.com/evcc-io/evcc/tree/master/templates/definition/vehicle
+      - https://github.com/openWB/core/tree/master/packages/modules/vehicles
+      status: profiled
+      tags:
+      - Company
+      tier: observed
+      url: /providers/smart-com/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - evcc
+      - openWB
+      band: minimal
+      in_catalog: true
+      kin_score: 2.6
       mcp:
         status: unknown
       name: MG (SAIC Motor)
@@ -2805,34 +2805,13 @@ stack:
       tags: []
       tier: observed
       url: null
-    - agent_band: agent-ready
-      agent_readiness: 28.7
-      apps:
-      - evcc
-      band: developing
-      in_catalog: true
-      kin_score: 49.5
-      mcp:
-        status: none
-      name: Hyundai
-      slug: hyundai
-      sources:
-      - https://github.com/evcc-io/evcc/tree/master/templates/definition/vehicle
-      status: profiled
-      tags:
-      - Automobiles
-      - Cars
-      - Connected Vehicles
-      - Mobility
-      tier: observed
-      url: /providers/hyundai/
     - agent_band: agent-aware
       agent_readiness: 25.6
       apps:
       - evcc
       band: developing
       in_catalog: true
-      kin_score: 49.5
+      kin_score: 50.1
       mcp: &id001
         status: none
       name: Tibber
@@ -2841,19 +2820,40 @@ stack:
       - https://github.com/evcc-io/evcc/tree/master/templates/definition/vehicle
       status: profiled
       tags: &id002
-      - ElectricityPricing
+      - Electricity Pricing
       - Energy
       - Smart Home
       - Smart Meter
       tier: observed
       url: /providers/tibber/
     - agent_band: agent-aware
-      agent_readiness: 25.6
+      agent_readiness: 26.4
       apps:
       - evcc
       band: developing
       in_catalog: true
-      kin_score: 47.3
+      kin_score: 49.7
+      mcp: &id003
+        status: none
+      name: Octopus Energy
+      slug: octopus-energy
+      sources:
+      - https://github.com/evcc-io/evcc/tree/master/templates/definition/vehicle
+      status: profiled
+      tags: &id004
+      - Electricity
+      - Energy
+      - Gas
+      - Renewable Energy
+      tier: observed
+      url: /providers/octopus-energy/
+    - agent_band: agent-aware
+      agent_readiness: 27.4
+      apps:
+      - evcc
+      band: developing
+      in_catalog: true
+      kin_score: 49.4
       mcp:
         status: none
       name: Tessie
@@ -2869,12 +2869,33 @@ stack:
       tier: observed
       url: /providers/tessie/
     - agent_band: agent-ready
-      agent_readiness: 32.6
+      agent_readiness: 28.7
+      apps:
+      - evcc
+      band: developing
+      in_catalog: true
+      kin_score: 49.0
+      mcp:
+        status: none
+      name: Hyundai
+      slug: hyundai
+      sources:
+      - https://github.com/evcc-io/evcc/tree/master/templates/definition/vehicle
+      status: profiled
+      tags:
+      - Automobiles
+      - Cars
+      - Connected Vehicles
+      - Mobility
+      tier: observed
+      url: /providers/hyundai/
+    - agent_band: agent-ready
+      agent_readiness: 32.7
       apps:
       - openWB
       band: developing
       in_catalog: true
-      kin_score: 45.0
+      kin_score: 44.7
       mcp: &id005
         source: https://docs.evcc.io/en/integrations/mcp.md
         status: verified
@@ -2891,33 +2912,12 @@ stack:
       tier: observed
       url: /providers/evcc/
     - agent_band: agent-aware
-      agent_readiness: 23.5
-      apps:
-      - evcc
-      band: developing
-      in_catalog: true
-      kin_score: 44.1
-      mcp: &id003
-        status: none
-      name: Octopus Energy
-      slug: octopus-energy
-      sources:
-      - https://github.com/evcc-io/evcc/tree/master/templates/definition/vehicle
-      status: profiled
-      tags: &id004
-      - Electricity
-      - Energy
-      - Gas
-      - Renewable Energy
-      tier: observed
-      url: /providers/octopus-energy/
-    - agent_band: agent-aware
-      agent_readiness: 25.6
+      agent_readiness: 26.8
       apps:
       - evcc
       band: thin
       in_catalog: true
-      kin_score: 31.0
+      kin_score: 39.2
       mcp:
         status: none
       name: Toyota
@@ -2933,12 +2933,12 @@ stack:
       tier: observed
       url: /providers/toyota/
     - agent_band: agent-aware
-      agent_readiness: 18.8
+      agent_readiness: 20.5
       apps:
       - evcc
       band: thin
       in_catalog: true
-      kin_score: 27.7
+      kin_score: 26.9
       mcp:
         status: none
       name: Volvo Cars
@@ -2954,12 +2954,12 @@ stack:
       tier: observed
       url: /providers/volvo-cars/
     - agent_band: agent-aware
-      agent_readiness: 23.2
+      agent_readiness: 16.4
       apps:
       - evcc
       band: emerging
       in_catalog: true
-      kin_score: 22.4
+      kin_score: 22.8
       mcp:
         source: https://teslalogger.de/docs/extras/mcp-server
         status: verified
@@ -2981,7 +2981,7 @@ stack:
       - evcc
       band: emerging
       in_catalog: true
-      kin_score: 14.6
+      kin_score: 14.9
       mcp:
         status: none
       name: LiveWire
@@ -3002,7 +3002,7 @@ stack:
       - evcc
       band: emerging
       in_catalog: true
-      kin_score: 13.6
+      kin_score: 14.0
       mcp:
         status: unknown
       name: JLR (Jaguar Land Rover)
@@ -3023,7 +3023,7 @@ stack:
       - evcc
       band: emerging
       in_catalog: true
-      kin_score: 11.7
+      kin_score: 12.1
       mcp:
         status: unknown
       name: NIU
@@ -3038,34 +3038,13 @@ stack:
       - Scooters
       tier: observed
       url: /providers/niu/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - evcc
-      band: emerging
-      in_catalog: true
-      kin_score: 11.4
-      mcp:
-        status: none
-      name: Zero Motorcycles
-      slug: zero-motorcycles
-      sources:
-      - https://github.com/evcc-io/evcc/tree/master/templates/definition/vehicle
-      status: profiled
-      tags:
-      - Automotive
-      - Company
-      - Electric Vehicles
-      - Motorcycles
-      tier: observed
-      url: /providers/zero-motorcycles/
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 19.4
       apps:
       - evcc
       band: emerging
       in_catalog: true
-      kin_score: 11.2
+      kin_score: 11.9
       mcp:
         status: none
       name: Connected Cars
@@ -3084,9 +3063,30 @@ stack:
       agent_readiness: 0.0
       apps:
       - evcc
+      band: emerging
+      in_catalog: true
+      kin_score: 11.7
+      mcp:
+        status: none
+      name: Zero Motorcycles
+      slug: zero-motorcycles
+      sources:
+      - https://github.com/evcc-io/evcc/tree/master/templates/definition/vehicle
+      status: profiled
+      tags:
+      - Automotive
+      - Company
+      - Electric Vehicles
+      - Motorcycles
+      tier: observed
+      url: /providers/zero-motorcycles/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - evcc
       band: minimal
       in_catalog: true
-      kin_score: 10.8
+      kin_score: 10.9
       mcp:
         status: unknown
       name: Aiways
@@ -3107,7 +3107,7 @@ stack:
       - TeslaLogger
       band: minimal
       in_catalog: true
-      kin_score: 9.9
+      kin_score: 10.0
       mcp:
         status: unknown
       name: Scan My Tesla
@@ -3128,7 +3128,7 @@ stack:
       - evcc
       band: minimal
       in_catalog: true
-      kin_score: 7.1
+      kin_score: 7.6
       mcp:
         status: none
       name: Subaru
@@ -3149,7 +3149,7 @@ stack:
       - openWB
       band: minimal
       in_catalog: true
-      kin_score: 5.0
+      kin_score: 5.3
       mcp:
         status: none
       name: BYD
@@ -3170,7 +3170,7 @@ stack:
       - evcc
       band: minimal
       in_catalog: true
-      kin_score: 4.1
+      kin_score: 4.6
       mcp:
         status: unknown
       name: Mazda
@@ -3188,28 +3188,7 @@ stack:
       - Electrify America
       band: emerging
       in_catalog: true
-      kin_score: 11.2
-      mcp:
-        status: unknown
-      name: Lucid Motors
-      slug: lucid-motors
-      sources:
-      - https://www.electrifyamerica.com/plug-and-charge/
-      status: profiled
-      tags:
-      - Automotive
-      - Connected Vehicles
-      - Electric Vehicles
-      - Luxury Vehicles
-      tier: declared
-      url: /providers/lucid-motors/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Electrify America
-      band: emerging
-      in_catalog: true
-      kin_score: 11.2
+      kin_score: 11.8
       mcp:
         status: none
       name: Rivian
@@ -3224,6 +3203,27 @@ stack:
       - Manufacturing
       tier: declared
       url: /providers/rivian-automotive/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Electrify America
+      band: emerging
+      in_catalog: true
+      kin_score: 11.6
+      mcp:
+        status: unknown
+      name: Lucid Motors
+      slug: lucid-motors
+      sources:
+      - https://www.electrifyamerica.com/plug-and-charge/
+      status: profiled
+      tags:
+      - Automotive
+      - Connected Vehicles
+      - Electric Vehicles
+      - Luxury Vehicles
+      tier: declared
+      url: /providers/lucid-motors/
   - capability:
       attribution: Turbo EA
       id: BC-3480.30
@@ -3239,7 +3239,7 @@ stack:
       - openWB
       band: developing
       in_catalog: true
-      kin_score: 49.5
+      kin_score: 50.1
       mcp: *id001
       name: Tibber
       slug: tibber
@@ -3250,14 +3250,32 @@ stack:
       tags: *id002
       tier: observed
       url: /providers/tibber/
-    - agent_band: agent-ready
-      agent_readiness: 30.8
+    - agent_band: agent-aware
+      agent_readiness: 26.4
       apps:
       - evcc
       - openWB
       band: developing
       in_catalog: true
-      kin_score: 45.8
+      kin_score: 49.7
+      mcp: *id003
+      name: Octopus Energy
+      slug: octopus-energy
+      sources:
+      - https://github.com/evcc-io/evcc/tree/master/templates/definition/tariff
+      - https://github.com/openWB/core/tree/master/packages/modules/electricity_pricing/flexible_tariffs
+      status: profiled
+      tags: *id004
+      tier: observed
+      url: /providers/octopus-energy/
+    - agent_band: agent-ready
+      agent_readiness: 35.0
+      apps:
+      - evcc
+      - openWB
+      band: developing
+      in_catalog: true
+      kin_score: 46.4
       mcp:
         status: none
       name: Ostrom
@@ -3273,32 +3291,14 @@ stack:
       - Renewable Energy
       tier: observed
       url: /providers/ostrom/
-    - agent_band: agent-aware
-      agent_readiness: 23.5
-      apps:
-      - evcc
-      - openWB
-      band: developing
-      in_catalog: true
-      kin_score: 44.1
-      mcp: *id003
-      name: Octopus Energy
-      slug: octopus-energy
-      sources:
-      - https://github.com/evcc-io/evcc/tree/master/templates/definition/tariff
-      - https://github.com/openWB/core/tree/master/packages/modules/electricity_pricing/flexible_tariffs
-      status: profiled
-      tags: *id004
-      tier: observed
-      url: /providers/octopus-energy/
-    - agent_band: agent-aware
-      agent_readiness: 28.4
+    - agent_band: agent-ready
+      agent_readiness: 33.5
       apps:
       - evcc
       - openWB
       band: thin
       in_catalog: true
-      kin_score: 26.8
+      kin_score: 37.7
       mcp:
         status: none
       name: aWATTar
@@ -3314,14 +3314,14 @@ stack:
       - Spot Price
       tier: observed
       url: /providers/awattar/
-    - agent_band: agent-aware
-      agent_readiness: 24.7
+    - agent_band: agent-ready
+      agent_readiness: 30.1
       apps:
       - evcc
       - openWB
       band: emerging
       in_catalog: true
-      kin_score: 22.7
+      kin_score: 25.4
       mcp:
         status: unknown
       name: Energy-Charts (Fraunhofer ISE)
@@ -3344,30 +3344,7 @@ stack:
       - openWB
       band: emerging
       in_catalog: true
-      kin_score: 11.9
-      mcp:
-        status: none
-      name: smartENERGY
-      slug: smartenergy-at
-      sources:
-      - https://github.com/evcc-io/evcc/tree/master/templates/definition/tariff
-      - https://github.com/openWB/core/tree/master/packages/modules/electricity_pricing/flexible_tariffs
-      status: profiled
-      tags:
-      - Austria
-      - Energy
-      - Renewables
-      - Smart Grid
-      tier: observed
-      url: /providers/smartenergy-at/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - evcc
-      - openWB
-      band: emerging
-      in_catalog: true
-      kin_score: 11.8
+      kin_score: 12.1
       mcp:
         status: unknown
       name: EKZ
@@ -3388,9 +3365,32 @@ stack:
       apps:
       - evcc
       - openWB
+      band: emerging
+      in_catalog: true
+      kin_score: 12.1
+      mcp:
+        status: none
+      name: smartENERGY
+      slug: smartenergy-at
+      sources:
+      - https://github.com/evcc-io/evcc/tree/master/templates/definition/tariff
+      - https://github.com/openWB/core/tree/master/packages/modules/electricity_pricing/flexible_tariffs
+      status: profiled
+      tags:
+      - Austria
+      - Energy
+      - Renewables
+      - Smart Grid
+      tier: observed
+      url: /providers/smartenergy-at/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - evcc
+      - openWB
       band: minimal
       in_catalog: true
-      kin_score: 3.1
+      kin_score: 3.4
       mcp:
         status: unknown
       name: Groupe E
@@ -3407,12 +3407,12 @@ stack:
       tier: observed
       url: /providers/groupe-e/
     - agent_band: agent-ready
-      agent_readiness: 46.4
+      agent_readiness: 46.6
       apps:
       - evcc
       band: strong
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 57.4
       mcp:
         status: none
       name: Amber Electric
@@ -3427,13 +3427,13 @@ stack:
       - Utilities
       tier: observed
       url: /providers/amber-electric/
-    - agent_band: agent-ready
-      agent_readiness: 33.9
+    - agent_band: agent-native
+      agent_readiness: 41.8
       apps:
       - evcc
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.8
+      kin_score: 53.0
       mcp:
         status: none
       name: Nord Pool
@@ -3449,12 +3449,12 @@ stack:
       tier: observed
       url: /providers/nordpool/
     - agent_band: agent-ready
-      agent_readiness: 34.0
+      agent_readiness: 37.6
       apps:
       - evcc
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.4
+      kin_score: 44.1
       mcp:
         status: none
       name: ENTSO-E
@@ -3475,7 +3475,7 @@ stack:
       - evcc
       band: thin
       in_catalog: true
-      kin_score: 27.4
+      kin_score: 27.6
       mcp:
         status: none
       name: Stekker
@@ -3491,12 +3491,12 @@ stack:
       tier: observed
       url: /providers/stekker/
     - agent_band: agent-aware
-      agent_readiness: 22.2
+      agent_readiness: 19.4
       apps:
       - evcc
       band: emerging
       in_catalog: true
-      kin_score: 21.9
+      kin_score: 17.5
       mcp:
         status: none
       name: Red Electrica (e-sios)
@@ -3512,30 +3512,33 @@ stack:
       tier: observed
       url: /providers/esios-red-electrica/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 0.7
       apps:
-      - evcc
-      band: emerging
+      - openWB
+      band: minimal
       in_catalog: true
-      kin_score: 14.2
+      kin_score: 10.9
       mcp:
         status: unknown
-      name: Frank Energie
-      slug: frank-energie
+      name: rabot.energy
+      slug: rabotenergy
       sources:
-      - https://github.com/evcc-io/evcc/tree/master/templates/definition/tariff
+      - https://github.com/openWB/core/tree/master/packages/modules/electricity_pricing/flexible_tariffs
       status: profiled
       tags:
       - Company
+      - Consumer
+      - Electricity
+      - Energy
       tier: observed
-      url: /providers/frank-energie/
+      url: /providers/rabotenergy/
     - agent_band: human-only
       agent_readiness: 2.5
       apps:
       - evcc
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 12.7
+      kin_score: 10.7
       mcp:
         status: unknown
       name: Pstryk
@@ -3554,9 +3557,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - openWB
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 12.3
+      kin_score: 10.4
       mcp:
         status: unknown
       name: Naturstrom
@@ -3572,54 +3575,30 @@ stack:
       tier: observed
       url: /providers/naturstrom/
     - agent_band: human-only
-      agent_readiness: 0.7
-      apps:
-      - openWB
-      band: minimal
-      in_catalog: true
-      kin_score: 10.6
-      mcp:
-        status: unknown
-      name: rabot.energy
-      slug: rabotenergy
-      sources:
-      - https://github.com/openWB/core/tree/master/packages/modules/electricity_pricing/flexible_tariffs
-      status: profiled
-      tags:
-      - Company
-      - Consumer
-      - Electricity
-      - Energy
-      tier: observed
-      url: /providers/rabotenergy/
-    - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - evcc
       band: minimal
       in_catalog: true
-      kin_score: 9.0
+      kin_score: 9.2
       mcp:
         status: unknown
-      name: OMIE (Iberian power market)
-      slug: omie-es
+      name: Frank Energie
+      slug: frank-energie
       sources:
       - https://github.com/evcc-io/evcc/tree/master/templates/definition/tariff
       status: profiled
       tags:
       - Company
-      - Electricity
-      - Energy
-      - Markets
       tier: observed
-      url: /providers/omie-es/
+      url: /providers/frank-energie/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - evcc
       band: minimal
       in_catalog: true
-      kin_score: 8.4
+      kin_score: 8.9
       mcp:
         status: none
       name: Elering
@@ -3634,13 +3613,34 @@ stack:
       - Transmission
       tier: observed
       url: /providers/elering/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - evcc
+      band: minimal
+      in_catalog: true
+      kin_score: 8.3
+      mcp:
+        status: unknown
+      name: OMIE (Iberian power market)
+      slug: omie-es
+      sources:
+      - https://github.com/evcc-io/evcc/tree/master/templates/definition/tariff
+      status: profiled
+      tags:
+      - Company
+      - Electricity
+      - Energy
+      - Markets
+      tier: observed
+      url: /providers/omie-es/
     - agent_band: agent-aware
       agent_readiness: 11.6
       apps:
       - evcc
       band: minimal
       in_catalog: true
-      kin_score: 7.7
+      kin_score: 8.2
       mcp:
         status: unknown
       name: Energinet
@@ -3661,7 +3661,7 @@ stack:
       - evcc
       band: minimal
       in_catalog: true
-      kin_score: 7.0
+      kin_score: 7.3
       mcp:
         status: unknown
       name: EDF (Tempo tariff)
@@ -3682,7 +3682,7 @@ stack:
       - openWB
       band: minimal
       in_catalog: true
-      kin_score: 5.7
+      kin_score: 5.9
       mcp:
         status: unknown
       name: WestfalenWIND
@@ -3723,13 +3723,13 @@ stack:
       via_parent: Connected Vehicles
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.9
+      agent_readiness: 19.4
       apps:
       - ChargePoint
       - Open Charge Map
       band: thin
       in_catalog: true
-      kin_score: 29.8
+      kin_score: 29.1
       mcp:
         status: unknown
       name: FLO (AddEnergie)
@@ -3752,7 +3752,7 @@ stack:
       - evcc
       band: emerging
       in_catalog: true
-      kin_score: 20.9
+      kin_score: 18.8
       mcp:
         status: unknown
       name: go-e
@@ -3768,13 +3768,34 @@ stack:
       - Sustainability
       tier: observed
       url: /providers/go-e/
-    - agent_band: agent-ready
-      agent_readiness: 29.2
+    - agent_band: agent-aware
+      agent_readiness: 27.2
+      apps:
+      - Open Charge Map
+      band: developing
+      in_catalog: true
+      kin_score: 46.7
+      mcp:
+        status: none
+      name: Department of Energy (AFDC)
+      slug: doe
+      sources:
+      - https://github.com/openchargemap/ocm-system/blob/master/Import/OCM.Import.Common/Providers/AFDC/ImportProvider_AFDC.cs
+      status: profiled
+      tags:
+      - Electricity
+      - Energy
+      - Government
+      - Renewable Energy
+      tier: observed
+      url: /providers/doe/
+    - agent_band: agent-aware
+      agent_readiness: 28.5
       apps:
       - evcc
       band: developing
       in_catalog: true
-      kin_score: 48.6
+      kin_score: 46.5
       mcp:
         status: none
       name: Easee
@@ -3790,12 +3811,12 @@ stack:
       tier: observed
       url: /providers/easee/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 35.9
       apps:
       - evcc
       band: developing
       in_catalog: true
-      kin_score: 46.9
+      kin_score: 40.4
       mcp:
         status: unknown
       name: Zaptec
@@ -3811,33 +3832,12 @@ stack:
       tier: observed
       url: /providers/zaptec/
     - agent_band: agent-aware
-      agent_readiness: 18.2
+      agent_readiness: 12.4
       apps:
       - Open Charge Map
       band: thin
       in_catalog: true
-      kin_score: 37.7
-      mcp:
-        status: none
-      name: Department of Energy (AFDC)
-      slug: doe
-      sources:
-      - https://github.com/openchargemap/ocm-system/blob/master/Import/OCM.Import.Common/Providers/AFDC/ImportProvider_AFDC.cs
-      status: profiled
-      tags:
-      - Electricity
-      - Energy
-      - Government
-      - Renewable Energy
-      tier: observed
-      url: /providers/doe/
-    - agent_band: human-only
-      agent_readiness: 3.1
-      apps:
-      - Open Charge Map
-      band: thin
-      in_catalog: true
-      kin_score: 27.1
+      kin_score: 32.9
       mcp:
         status: none
       name: ChargePoint
@@ -3858,7 +3858,7 @@ stack:
       - Open Charge Map
       band: emerging
       in_catalog: true
-      kin_score: 22.7
+      kin_score: 19.1
       mcp:
         status: unknown
       name: EV24
@@ -3879,7 +3879,7 @@ stack:
       - Open Charge Map
       band: emerging
       in_catalog: true
-      kin_score: 16.4
+      kin_score: 16.5
       mcp:
         status: unknown
       name: Chargesini
@@ -3900,7 +3900,7 @@ stack:
       - Open Charge Map
       band: emerging
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 11.7
       mcp:
         status: unknown
       name: NOBIL (Enova)
@@ -3916,12 +3916,12 @@ stack:
       tier: observed
       url: /providers/nobil/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Open Charge Map
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 12.8
+      kin_score: 11.1
       mcp:
         status: unknown
       name: ICAEN (Catalonia)
@@ -3942,7 +3942,7 @@ stack:
       - Open Charge Map
       band: minimal
       in_catalog: true
-      kin_score: 7.1
+      kin_score: 7.3
       mcp:
         status: unknown
       name: ESB ecars
@@ -3963,7 +3963,7 @@ stack:
       - Open Charge Map
       band: minimal
       in_catalog: true
-      kin_score: 5.4
+      kin_score: 5.7
       mcp:
         status: unknown
       name: RWE Mobility
@@ -3984,7 +3984,7 @@ stack:
       - Open Charge Map
       band: minimal
       in_catalog: true
-      kin_score: 5.1
+      kin_score: 5.4
       mcp:
         status: none
       name: PlugShare
@@ -4002,7 +4002,7 @@ stack:
       - TeslaLogger
       band: minimal
       in_catalog: true
-      kin_score: 2.2
+      kin_score: 2.5
       mcp:
         status: unknown
       name: supercharge.bingo
@@ -4069,12 +4069,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 32.6
+      agent_readiness: 32.7
       apps:
       - TeslaLogger
       band: developing
       in_catalog: true
-      kin_score: 45.0
+      kin_score: 44.7
       mcp: *id005
       name: evcc (self-hosted)
       slug: evcc
@@ -4085,12 +4085,12 @@ stack:
       tier: declared
       url: /providers/evcc/
     - agent_band: agent-aware
-      agent_readiness: 22.3
+      agent_readiness: 26.3
       apps:
       - TeslaLogger
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.8
+      kin_score: 40.2
       mcp: *id007
       name: Tesla
       slug: tesla
@@ -4101,12 +4101,12 @@ stack:
       tier: declared
       url: /providers/tesla/
     - agent_band: agent-aware
-      agent_readiness: 7.4
+      agent_readiness: 20.5
       apps:
       - TeslaLogger
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.7
+      kin_score: 29.5
       mcp:
         status: unknown
       name: KEBA
@@ -4125,9 +4125,9 @@ stack:
       agent_readiness: 18.3
       apps:
       - ChargePoint
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 12.0
+      kin_score: 10.6
       mcp:
         status: none
       name: EVBox
@@ -4143,12 +4143,12 @@ stack:
       tier: declared
       url: /providers/evbox/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - TeslaLogger
       band: minimal
       in_catalog: true
-      kin_score: 6.8
+      kin_score: 4.8
       mcp:
         status: unknown
       name: openWB (self-hosted)
@@ -4172,12 +4172,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 24.0
+      agent_readiness: 25.4
       apps:
       - evcc
       band: developing
       in_catalog: true
-      kin_score: 43.5
+      kin_score: 46.8
       mcp:
         status: none
       name: National Energy System Operator (NESO)
@@ -4192,13 +4192,13 @@ stack:
       - United Kingdom
       tier: observed
       url: /providers/neso/
-    - agent_band: agent-aware
-      agent_readiness: 28.5
+    - agent_band: agent-ready
+      agent_readiness: 31.3
       apps:
       - evcc
       band: thin
       in_catalog: true
-      kin_score: 29.8
+      kin_score: 31.1
       mcp:
         status: none
       name: Electricity Maps
@@ -4217,9 +4217,9 @@ stack:
       agent_readiness: 2.8
       apps:
       - evcc
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 12.5
+      kin_score: 10.7
       mcp:
         status: none
       name: Fingrid
@@ -4290,7 +4290,7 @@ stack:
       - openWB
       band: minimal
       in_catalog: true
-      kin_score: 8.2
+      kin_score: 8.6
       mcp:
         source: https://github.com/ioBroker/ioBroker.mcp
         status: verified
@@ -4315,13 +4315,13 @@ stack:
       url: /capabilities/der-forecasting/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 29.6
+    - agent_band: agent-aware
+      agent_readiness: 21.5
       apps:
       - evcc
       band: developing
       in_catalog: true
-      kin_score: 53.7
+      kin_score: 50.6
       mcp:
         status: none
       name: Solcast
@@ -4336,34 +4336,13 @@ stack:
       - Solar
       tier: observed
       url: /providers/solcast/
-    - agent_band: agent-ready
-      agent_readiness: 29.0
-      apps:
-      - evcc
-      band: thin
-      in_catalog: true
-      kin_score: 35.4
-      mcp:
-        status: unknown
-      name: Forecast.Solar
-      slug: forecast-solar
-      sources:
-      - https://github.com/evcc-io/evcc/tree/master/templates/definition/tariff
-      status: profiled
-      tags:
-      - Company
-      - Forecast
-      - Renewable Energy
-      - Solar
-      tier: observed
-      url: /providers/forecast-solar/
     - agent_band: agent-aware
       agent_readiness: 27.5
       apps:
       - evcc
       band: thin
       in_catalog: true
-      kin_score: 33.9
+      kin_score: 35.6
       mcp:
         status: none
       name: Victron Energy (VRM)
@@ -4378,6 +4357,27 @@ stack:
       - Renewables
       tier: observed
       url: /providers/victron-energy/
+    - agent_band: agent-ready
+      agent_readiness: 32.4
+      apps:
+      - evcc
+      band: thin
+      in_catalog: true
+      kin_score: 34.6
+      mcp:
+        status: unknown
+      name: Forecast.Solar
+      slug: forecast-solar
+      sources:
+      - https://github.com/evcc-io/evcc/tree/master/templates/definition/tariff
+      status: profiled
+      tags:
+      - Company
+      - Forecast
+      - Renewable Energy
+      - Solar
+      tier: observed
+      url: /providers/forecast-solar/
   - capability:
       attribution: API Evangelist extension
       id: AE-200.30
@@ -4386,13 +4386,13 @@ stack:
       url: /capabilities/home-energy/
       via_parent: null
     providers:
-    - agent_band: human-only
-      agent_readiness: 4.4
+    - agent_band: agent-aware
+      agent_readiness: 19.2
       apps:
       - TeslaLogger
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.0
       mcp:
         source: https://shelly-api-docs.shelly.cloud/mcp
         status: verified
@@ -4416,13 +4416,13 @@ stack:
       url: /capabilities/routing-navigation/
       via_parent: null
     providers:
-    - agent_band: human-only
-      agent_readiness: 2.5
+    - agent_band: agent-aware
+      agent_readiness: 20.7
       apps:
       - TeslaLogger
       band: emerging
       in_catalog: true
-      kin_score: 12.5
+      kin_score: 12.7
       mcp:
         source: https://abetterrouteplanner.com/mcp
         status: verified
@@ -4448,35 +4448,35 @@ stack:
       url: /capabilities/observability-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.6
-      apps:
-      - TeslaMate
-      band: strong
-      in_catalog: true
-      kin_score: 66.0
-      mcp:
-        source: https://github.com/grafana/mcp-grafana
-        status: verified
-      name: Grafana
-      slug: grafana-com
-      sources:
-      - https://github.com/teslamate-org/teslamate/tree/main/grafana
-      status: profiled
-      tags:
-      - Dashboards
-      - Logs
-      - Monitoring
-      - Observability
-      tier: observed
-      url: /providers/grafana-com/
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 45.0
+      apps:
+      - ChargePoint
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.9
+      mcp: &id009
+        source: https://firebase.google.com/docs/ai-assistance/mcp-server
+        status: verified
+      name: Firebase (Crashlytics)
+      slug: google-firebase
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.coulombtech/latest/
+      status: profiled
+      tags: &id010
+      - Analytics
+      - Authentication
+      - Backend-as-a-Service
+      - Cloud Messaging
+      tier: observed
+      url: /providers/google-firebase/
+    - agent_band: agent-ready
+      agent_readiness: 37.9
       apps:
       - evcc
       band: strong
       in_catalog: true
-      kin_score: 63.3
+      kin_score: 64.8
       mcp:
         source: https://github.com/influxdata/influxdb3_mcp_server
         status: verified
@@ -4493,27 +4493,27 @@ stack:
       tier: observed
       url: /providers/influxdata/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 30.8
       apps:
-      - ChargePoint
+      - TeslaMate
       band: strong
       in_catalog: true
-      kin_score: 62.0
-      mcp: &id009
-        source: https://firebase.google.com/docs/ai-assistance/mcp-server
+      kin_score: 64.7
+      mcp:
+        source: https://github.com/grafana/mcp-grafana
         status: verified
-      name: Firebase (Crashlytics)
-      slug: google-firebase
+      name: Grafana
+      slug: grafana-com
       sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.coulombtech/latest/
+      - https://github.com/teslamate-org/teslamate/tree/main/grafana
       status: profiled
-      tags: &id010
-      - Analytics
-      - Authentication
-      - Backend-as-a-Service
-      - Cloud Messaging
+      tags:
+      - Dashboards
+      - Logs
+      - Monitoring
+      - Observability
       tier: observed
-      url: /providers/google-firebase/
+      url: /providers/grafana-com/
   - capability:
       attribution: API Evangelist extension
       id: AE-120.10.20
@@ -4523,13 +4523,13 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 28.4
       apps:
       - TeslaLogger
       - TeslaMate
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 44.6
       mcp:
         status: none
       name: Nominatim
@@ -4546,12 +4546,12 @@ stack:
       tier: observed
       url: /providers/nominatim/
     - agent_band: agent-aware
-      agent_readiness: 14.7
+      agent_readiness: 15.8
       apps:
       - TeslaLogger
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 34.3
       mcp:
         status: none
       name: MapQuest
@@ -4575,28 +4575,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 46.9
       apps:
       - ChargePoint
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
-      mcp: *id009
-      name: Google Firebase Analytics
-      slug: google-firebase
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.coulombtech/latest/
-      status: profiled
-      tags: *id010
-      tier: observed
-      url: /providers/google-firebase/
-    - agent_band: agent-ready
-      agent_readiness: 47.7
-      apps:
-      - ChargePoint
-      band: strong
-      in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -4612,6 +4596,22 @@ stack:
       - Product Analytics
       tier: observed
       url: /providers/mixpanel/
+    - agent_band: agent-ready
+      agent_readiness: 45.0
+      apps:
+      - ChargePoint
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.9
+      mcp: *id009
+      name: Google Firebase Analytics
+      slug: google-firebase
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.coulombtech/latest/
+      status: profiled
+      tags: *id010
+      tier: observed
+      url: /providers/google-firebase/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.30
@@ -4626,7 +4626,7 @@ stack:
       - evcc
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 27.9
       mcp:
         status: none
       name: Pushover
@@ -4647,7 +4647,7 @@ stack:
       - evcc
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 15.4
       mcp:
         status: none
       name: ntfy
@@ -4671,12 +4671,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 17.4
+      agent_readiness: 28.2
       apps:
       - evcc
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 42.1
       mcp:
         status: none
       name: Open-Meteo
@@ -4697,7 +4697,7 @@ stack:
       - evcc
       band: minimal
       in_catalog: true
-      kin_score: 3.4
+      kin_score: 3.9
       mcp:
         status: none
       name: Deutscher Wetterdienst
@@ -4720,13 +4720,13 @@ stack:
       url: /capabilities/elevation-terrain-data/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 5.6
+    - agent_band: human-only
+      agent_readiness: 3.7
       apps:
       - TeslaLogger
       band: thin
       in_catalog: true
-      kin_score: 30.3
+      kin_score: 28.6
       mcp:
         status: unknown
       name: Open-Elevation
@@ -4755,7 +4755,7 @@ stack:
       - ChargePoint
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -4776,12 +4776,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - evcc
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -4808,7 +4808,7 @@ summary:
     unchecked: 6
     verified: 10
   mcp_verified: 10
-  mean_kin_score: 23.9
+  mean_kin_score: 24.6
   observed: 96
   queued: 6
   reference_apps: 7

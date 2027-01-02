@@ -39,10 +39,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.5
+    agent_readiness: 35.5
     band: developing
     in_catalog: true
-    kin_score: 41.0
+    kin_score: 44.6
     mcp: &id001
       status: none
     slug: maptiler
@@ -67,10 +67,10 @@ noindex: false
 permalink: /applications/photo-management/photoprism/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 32.5
+  agent_readiness: 35.5
   band: developing
   in_catalog: true
-  kin_score: 41.0
+  kin_score: 44.6
   mcp: *id001
   name: maptiler
   slug: maptiler

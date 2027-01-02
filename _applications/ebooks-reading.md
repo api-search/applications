@@ -849,7 +849,7 @@ stack:
       - Calibre-Web
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -866,12 +866,12 @@ stack:
       tier: observed
       url: /providers/amazon/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.6
       apps:
       - Calibre-Web
       band: strong
       in_catalog: true
-      kin_score: 54.5
+      kin_score: 56.7
       mcp:
         status: none
       name: Google Books
@@ -892,7 +892,7 @@ stack:
       - Calibre-Web
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 25.0
       mcp:
         status: none
       name: Goodreads
@@ -913,7 +913,7 @@ stack:
       - Calibre-Web
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 4.2
       mcp:
         status: unknown
       name: Comic Vine
@@ -932,7 +932,7 @@ stack:
       - Calibre-Web
       band: minimal
       in_catalog: true
-      kin_score: 3.7
+      kin_score: 3.8
       mcp:
         status: none
       name: Douban
@@ -953,7 +953,7 @@ stack:
       - Calibre-Web
       band: minimal
       in_catalog: true
-      kin_score: 3.3
+      kin_score: 3.6
       mcp:
         status: unknown
       name: LubimyCzytac
@@ -977,55 +977,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.0
+      agent_readiness: 44.5
       apps:
       - Readest
       band: exemplar
       in_catalog: true
-      kin_score: 76.0
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Azure Translator
-      slug: microsoft-azure
-      sources:
-      - https://github.com/readest/readest/tree/main/apps/readest-app/src/services/translators/providers/azure.ts
-      status: profiled
-      tags:
-      - Cloud
-      - Cloud Computing
-      - Enterprise
-      - Microsoft Azure
-      tier: observed
-      url: /providers/microsoft-azure/
-    - agent_band: agent-ready
-      agent_readiness: 33.9
-      apps:
-      - Readest
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.0
-      mcp:
-        status: none
-      name: Google Translate
-      slug: google-translate
-      sources:
-      - https://github.com/readest/readest/tree/main/apps/readest-app/src/services/translators/providers/google.ts
-      status: profiled
-      tags:
-      - Google Cloud
-      - Internationalization
-      - Language Detection
-      - Localization
-      tier: observed
-      url: /providers/google-translate/
-    - agent_band: agent-ready
-      agent_readiness: 36.1
-      apps:
-      - Readest
-      band: strong
-      in_catalog: true
-      kin_score: 61.4
+      kin_score: 76.1
       mcp:
         source: https://github.com/DeepL/deepl-mcp-server
         status: verified
@@ -1042,12 +999,55 @@ stack:
       tier: observed
       url: /providers/deepl/
     - agent_band: agent-ready
+      agent_readiness: 54.2
+      apps:
+      - Readest
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.5
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Azure Translator
+      slug: microsoft-azure
+      sources:
+      - https://github.com/readest/readest/tree/main/apps/readest-app/src/services/translators/providers/azure.ts
+      status: profiled
+      tags:
+      - Cloud
+      - Cloud Computing
+      - Enterprise
+      - Microsoft Azure
+      tier: observed
+      url: /providers/microsoft-azure/
+    - agent_band: agent-ready
+      agent_readiness: 36.4
+      apps:
+      - Readest
+      band: exemplar
+      in_catalog: true
+      kin_score: 72.8
+      mcp:
+        status: none
+      name: Google Translate
+      slug: google-translate
+      sources:
+      - https://github.com/readest/readest/tree/main/apps/readest-app/src/services/translators/providers/google.ts
+      status: profiled
+      tags:
+      - Google Cloud
+      - Internationalization
+      - Language Detection
+      - Localization
+      tier: observed
+      url: /providers/google-translate/
+    - agent_band: agent-ready
       agent_readiness: 29.9
       apps:
       - Readest
       band: thin
       in_catalog: true
-      kin_score: 36.5
+      kin_score: 37.7
       mcp:
         status: none
       name: Yandex Translate
@@ -1071,12 +1071,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 27.8
+      agent_readiness: 28.2
       apps:
       - Kavita
       band: developing
       in_catalog: true
-      kin_score: 48.3
+      kin_score: 50.6
       mcp:
         status: none
       name: AniList
@@ -1092,12 +1092,12 @@ stack:
       tier: observed
       url: /providers/anilist/
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 29.5
       apps:
       - Kavita
       band: thin
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 36.0
       mcp:
         status: none
       name: Hardcover
@@ -1118,7 +1118,7 @@ stack:
       - Kavita
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 4.6
       mcp:
         status: none
       name: MyAnimeList
@@ -1145,7 +1145,7 @@ stack:
       - KOReader
       band: emerging
       in_catalog: true
-      kin_score: 20.1
+      kin_score: 19.8
       mcp:
         status: none
       name: wallabag
@@ -1156,7 +1156,7 @@ stack:
       tags:
       - Open Source
       - Privacy
-      - Read-it-later
+      - Read-it-Later
       - Self-Hosted
       tier: observed
       url: /providers/wallabag/
@@ -1169,12 +1169,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.3
+      agent_readiness: 30.4
       apps:
       - KOReader
       band: developing
       in_catalog: true
-      kin_score: 41.8
+      kin_score: 44.4
       mcp:
         status: none
       name: Wikipedia
@@ -1225,13 +1225,13 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 45.5
       apps:
       - Calibre-Web
       - Readest
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1249,54 +1249,12 @@ stack:
       tier: observed
       url: /providers/google-drive/
     - agent_band: agent-ready
-      agent_readiness: 36.5
-      apps:
-      - Readest
-      band: developing
-      in_catalog: true
-      kin_score: 52.9
-      mcp:
-        status: none
-      name: Apple (iCloud)
-      slug: apple
-      sources:
-      - https://github.com/readest/readest/tree/main/apps/readest-app/src/services/sync/providers/icloud
-      status: profiled
-      tags:
-      - Apple
-      - Developers
-      - iOS
-      - macOS
-      tier: observed
-      url: /providers/apple/
-    - agent_band: agent-aware
-      agent_readiness: 25.9
-      apps:
-      - Readest
-      band: developing
-      in_catalog: true
-      kin_score: 50.9
-      mcp:
-        status: none
-      name: OneDrive
-      slug: microsoft-onedrive
-      sources:
-      - https://github.com/readest/readest/tree/main/apps/readest-app/src/services/sync/providers/onedrive
-      status: profiled
-      tags:
-      - Cloud Storage
-      - File
-      - File Storage
-      - Microsoft
-      tier: observed
-      url: /providers/microsoft-onedrive/
-    - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - KOReader
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -1312,6 +1270,48 @@ stack:
       - Storage
       tier: observed
       url: /providers/dropbox/
+    - agent_band: agent-ready
+      agent_readiness: 39.9
+      apps:
+      - Readest
+      band: strong
+      in_catalog: true
+      kin_score: 57.6
+      mcp:
+        status: none
+      name: Apple (iCloud)
+      slug: apple
+      sources:
+      - https://github.com/readest/readest/tree/main/apps/readest-app/src/services/sync/providers/icloud
+      status: profiled
+      tags:
+      - Apple
+      - Developers
+      - iOS
+      - macOS
+      tier: observed
+      url: /providers/apple/
+    - agent_band: agent-aware
+      agent_readiness: 28.4
+      apps:
+      - Readest
+      band: developing
+      in_catalog: true
+      kin_score: 54.1
+      mcp:
+        status: none
+      name: OneDrive
+      slug: microsoft-onedrive
+      sources:
+      - https://github.com/readest/readest/tree/main/apps/readest-app/src/services/sync/providers/onedrive
+      status: profiled
+      tags:
+      - Cloud Storage
+      - File
+      - File Storage
+      - Microsoft
+      tier: observed
+      url: /providers/microsoft-onedrive/
   - capability:
       attribution: Turbo EA
       id: BC-4220.20
@@ -1321,13 +1321,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Goodreads
       - Kindle
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -1345,12 +1345,12 @@ stack:
       tier: observed
       url: /providers/bugsnag/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Readest
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -1367,12 +1367,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Kindle
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1396,29 +1396,13 @@ stack:
       url: /capabilities/product-usage-analytics/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 39.9
-      apps:
-      - Goodreads
-      band: strong
-      in_catalog: true
-      kin_score: 62.0
-      mcp: *id001
-      name: Firebase
-      slug: google-firebase
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.goodreads/latest/
-      status: profiled
-      tags: *id002
-      tier: observed
-      url: /providers/google-firebase/
-    - agent_band: agent-ready
-      agent_readiness: 56.2
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - Readest
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -1434,6 +1418,22 @@ stack:
       - Open Source
       tier: observed
       url: /providers/posthog/
+    - agent_band: agent-ready
+      agent_readiness: 45.0
+      apps:
+      - Goodreads
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.9
+      mcp: *id001
+      name: Firebase
+      slug: google-firebase
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.goodreads/latest/
+      status: profiled
+      tags: *id002
+      tier: observed
+      url: /providers/google-firebase/
   - capability:
       attribution: API Evangelist extension
       id: AE-160.10.30
@@ -1443,12 +1443,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Calibre-Web
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -1465,12 +1465,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Calibre-Web
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -1499,7 +1499,7 @@ stack:
       - Readest
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -1524,12 +1524,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Goodreads
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -1553,12 +1553,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - Readest
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp:
         status: none
       name: Google Play
@@ -1581,13 +1581,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 48.2
+    - agent_band: agent-native
+      agent_readiness: 61.8
       apps:
       - Readest
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 49.4
+      kin_score: 77.3
       mcp:
         source: https://github.com/supabase/mcp
         status: verified
@@ -1612,7 +1612,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Readest
       band: exemplar
@@ -1643,13 +1643,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 41.3
       apps:
       - Readest
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 50.8
       mcp:
         status: none
       name: Ollama
@@ -1676,7 +1676,7 @@ summary:
     unchecked: 2
     verified: 13
   mcp_verified: 13
-  mean_kin_score: 50.2
+  mean_kin_score: 55.0
   observed: 33
   queued: 2
   reference_apps: 7

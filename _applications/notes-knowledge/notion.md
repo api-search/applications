@@ -57,10 +57,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id001
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -88,10 +88,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id003
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -119,10 +119,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id005
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -150,10 +150,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id007
       source: https://github.com/google/mcp
       status: verified
@@ -181,10 +181,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 45.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.2
+    kin_score: 76.0
     mcp: &id009
       source: https://github.com/google/mcp
       status: verified
@@ -212,10 +212,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 64.4
+    agent_readiness: 68.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.4
+    kin_score: 91.0
     mcp: &id011
       source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
       status: verified
@@ -243,10 +243,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.2
-    band: developing
+    agent_readiness: 50.7
+    band: strong
     in_catalog: true
-    kin_score: 39.6
+    kin_score: 59.3
     mcp: &id013
       source: https://linear.app/docs/mcp
       status: verified
@@ -274,10 +274,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.9
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 50.9
+    kin_score: 54.1
     mcp: &id015
       status: none
     slug: microsoft-onedrive
@@ -304,10 +304,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.8
+    kin_score: 70.2
     mcp: &id017
       source: https://github.com/microsoft/mcp
       status: verified
@@ -335,10 +335,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.3
+    agent_readiness: 36.5
     band: strong
     in_catalog: true
-    kin_score: 60.9
+    kin_score: 63.7
     mcp: &id019
       source: https://github.com/microsoft/mcp
       status: verified
@@ -366,10 +366,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: strong
+    agent_readiness: 42.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.4
     mcp: &id021
       status: none
     slug: microsoft-teams
@@ -396,10 +396,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id023
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -425,10 +425,10 @@ noindex: false
 permalink: /applications/notes-knowledge/notion/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id001
   name: Firebase Crashlytics
   slug: google-firebase
@@ -436,10 +436,10 @@ providers:
   tags: *id002
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id003
   name: GitHub
   slug: github
@@ -447,10 +447,10 @@ providers:
   tags: *id004
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id005
   name: Gmail
   slug: google-gmail
@@ -458,10 +458,10 @@ providers:
   tags: *id006
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id007
   name: Google Calendar
   slug: google-calendar
@@ -469,10 +469,10 @@ providers:
   tags: *id008
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 45.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.2
+  kin_score: 76.0
   mcp: *id009
   name: Google Drive
   slug: google-drive
@@ -480,10 +480,10 @@ providers:
   tags: *id010
   url: /providers/google-drive/
 - agent_band: agent-ready
-  agent_readiness: 64.4
+  agent_readiness: 68.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.4
+  kin_score: 91.0
   mcp: *id011
   name: Jira
   slug: jira
@@ -491,10 +491,10 @@ providers:
   tags: *id012
   url: /providers/jira/
 - agent_band: agent-ready
-  agent_readiness: 35.2
-  band: developing
+  agent_readiness: 50.7
+  band: strong
   in_catalog: true
-  kin_score: 39.6
+  kin_score: 59.3
   mcp: *id013
   name: Linear
   slug: linear-app
@@ -502,10 +502,10 @@ providers:
   tags: *id014
   url: /providers/linear-app/
 - agent_band: agent-aware
-  agent_readiness: 25.9
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 50.9
+  kin_score: 54.1
   mcp: *id015
   name: Microsoft OneDrive
   slug: microsoft-onedrive
@@ -513,10 +513,10 @@ providers:
   tags: *id016
   url: /providers/microsoft-onedrive/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.8
+  kin_score: 70.2
   mcp: *id017
   name: Microsoft Outlook
   slug: microsoft-outlook
@@ -524,10 +524,10 @@ providers:
   tags: *id018
   url: /providers/microsoft-outlook/
 - agent_band: agent-ready
-  agent_readiness: 32.3
+  agent_readiness: 36.5
   band: strong
   in_catalog: true
-  kin_score: 60.9
+  kin_score: 63.7
   mcp: *id019
   name: Microsoft SharePoint
   slug: sharepoint
@@ -535,10 +535,10 @@ providers:
   tags: *id020
   url: /providers/sharepoint/
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: strong
+  agent_readiness: 42.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   mcp: *id021
   name: Microsoft Teams
   slug: microsoft-teams
@@ -546,10 +546,10 @@ providers:
   tags: *id022
   url: /providers/microsoft-teams/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id023
   name: Slack
   slug: slack

@@ -72,9 +72,9 @@ integrations:
   facts:
     agent_band: agent-ready
     agent_readiness: 29.4
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 26.1
+    kin_score: 27.2
     mcp: &id001
       status: none
     slug: crisp
@@ -100,11 +100,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id003
       source: https://github.com/PostHog/mcp
       status: verified
@@ -132,10 +132,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id005
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -163,7 +163,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -193,11 +193,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 48.2
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 61.8
+    band: exemplar
     in_catalog: true
-    kin_score: 49.4
+    kin_score: 77.3
     mcp: &id009
       source: https://github.com/supabase/mcp
       status: verified
@@ -224,20 +224,20 @@ permalink: /applications/inventory-warehouse/shelf/
 providers:
 - agent_band: agent-ready
   agent_readiness: 29.4
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 26.1
+  kin_score: 27.2
   mcp: *id001
   name: Crisp
   slug: crisp
   status: profiled
   tags: *id002
   url: /providers/crisp/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id003
   name: PostHog
   slug: posthog
@@ -245,10 +245,10 @@ providers:
   tags: *id004
   url: /providers/posthog/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id005
   name: Sentry
   slug: sentry-system
@@ -256,7 +256,7 @@ providers:
   tags: *id006
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -266,11 +266,11 @@ providers:
   status: profiled
   tags: *id008
   url: /providers/stripe/
-- agent_band: agent-ready
-  agent_readiness: 48.2
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 61.8
+  band: exemplar
   in_catalog: true
-  kin_score: 49.4
+  kin_score: 77.3
   mcp: *id009
   name: Supabase
   slug: supabase

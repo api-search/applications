@@ -121,7 +121,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 15.8
+    kin_score: 15.9
     mcp: &id001
       status: unchecked
     slug: agency-revolution
@@ -148,10 +148,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.3
-    band: thin
+    agent_readiness: 27.3
+    band: developing
     in_catalog: true
-    kin_score: 27.0
+    kin_score: 44.8
     mcp: &id003
       status: unknown
     slug: agencyzoom
@@ -207,7 +207,7 @@ integrations:
     agent_readiness: 16.9
     band: thin
     in_catalog: true
-    kin_score: 32.7
+    kin_score: 33.6
     mcp: &id007
       status: unchecked
     slug: epaypolicy
@@ -233,11 +233,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: emerging
+    agent_band: agent-aware
+    agent_readiness: 10.6
+    band: thin
     in_catalog: true
-    kin_score: 15.3
+    kin_score: 30.1
     mcp: &id009
       status: none
     slug: ezlynx
@@ -264,10 +264,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.2
-    band: emerging
+    agent_readiness: 35.5
+    band: thin
     in_catalog: true
-    kin_score: 24.4
+    kin_score: 37.5
     mcp: &id011
       status: none
     slug: formstack
@@ -294,10 +294,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 40.1
+    agent_readiness: 39.6
     band: strong
     in_catalog: true
-    kin_score: 59.1
+    kin_score: 56.5
     mcp: &id013
       status: none
     slug: podium
@@ -324,10 +324,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id015
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -355,10 +355,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.6
-    band: strong
+    agent_readiness: 47.5
+    band: exemplar
     in_catalog: true
-    kin_score: 59.4
+    kin_score: 67.7
     mcp: &id017
       source: https://developers.ringcentral.com/mcp
       status: documented
@@ -385,11 +385,11 @@ integrations:
     via_parent: Contract Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 7.4
+    agent_band: human-only
+    agent_readiness: 4.4
     band: emerging
     in_catalog: true
-    kin_score: 23.9
+    kin_score: 24.9
     mcp: &id019
       status: unchecked
     slug: rpost
@@ -419,7 +419,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.7
+    kin_score: 10.0
     mcp: &id021
       status: none
     slug: vertafore
@@ -446,10 +446,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 45.8
+    agent_readiness: 54.2
     band: developing
     in_catalog: true
-    kin_score: 50.8
+    kin_score: 49.9
     mcp: &id023
       status: none
     slug: zywave
@@ -477,7 +477,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 15.8
+  kin_score: 15.9
   mcp: *id001
   name: Agency Revolution
   slug: agency-revolution
@@ -485,10 +485,10 @@ providers:
   tags: *id002
   url: /providers/agency-revolution/
 - agent_band: agent-aware
-  agent_readiness: 22.3
-  band: thin
+  agent_readiness: 27.3
+  band: developing
   in_catalog: true
-  kin_score: 27.0
+  kin_score: 44.8
   mcp: *id003
   name: AgencyZoom
   slug: agencyzoom
@@ -510,18 +510,18 @@ providers:
   agent_readiness: 16.9
   band: thin
   in_catalog: true
-  kin_score: 32.7
+  kin_score: 33.6
   mcp: *id007
   name: ePayPolicy
   slug: epaypolicy
   status: profiled
   tags: *id008
   url: /providers/epaypolicy/
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: emerging
+- agent_band: agent-aware
+  agent_readiness: 10.6
+  band: thin
   in_catalog: true
-  kin_score: 15.3
+  kin_score: 30.1
   mcp: *id009
   name: EZLynx
   slug: ezlynx
@@ -529,10 +529,10 @@ providers:
   tags: *id010
   url: /providers/ezlynx/
 - agent_band: agent-ready
-  agent_readiness: 33.2
-  band: emerging
+  agent_readiness: 35.5
+  band: thin
   in_catalog: true
-  kin_score: 24.4
+  kin_score: 37.5
   mcp: *id011
   name: Formstack
   slug: formstack
@@ -540,10 +540,10 @@ providers:
   tags: *id012
   url: /providers/formstack/
 - agent_band: agent-native
-  agent_readiness: 40.1
+  agent_readiness: 39.6
   band: strong
   in_catalog: true
-  kin_score: 59.1
+  kin_score: 56.5
   mcp: *id013
   name: Podium
   slug: podium
@@ -551,10 +551,10 @@ providers:
   tags: *id014
   url: /providers/podium/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id015
   name: QuickBooks Online
   slug: quickbooks
@@ -562,21 +562,21 @@ providers:
   tags: *id016
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 43.6
-  band: strong
+  agent_readiness: 47.5
+  band: exemplar
   in_catalog: true
-  kin_score: 59.4
+  kin_score: 67.7
   mcp: *id017
   name: RingCentral
   slug: ringcentral
   status: profiled
   tags: *id018
   url: /providers/ringcentral/
-- agent_band: agent-aware
-  agent_readiness: 7.4
+- agent_band: human-only
+  agent_readiness: 4.4
   band: emerging
   in_catalog: true
-  kin_score: 23.9
+  kin_score: 24.9
   mcp: *id019
   name: RPost
   slug: rpost
@@ -587,7 +587,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.7
+  kin_score: 10.0
   mcp: *id021
   name: Vertafore
   slug: vertafore
@@ -595,10 +595,10 @@ providers:
   tags: *id022
   url: /providers/vertafore/
 - agent_band: agent-native
-  agent_readiness: 45.8
+  agent_readiness: 54.2
   band: developing
   in_catalog: true
-  kin_score: 50.8
+  kin_score: 49.9
   mcp: *id023
   name: Zywave
   slug: zywave

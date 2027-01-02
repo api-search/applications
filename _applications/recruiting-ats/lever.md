@@ -57,10 +57,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.8
+    agent_readiness: 43.4
     band: developing
     in_catalog: true
-    kin_score: 45.6
+    kin_score: 48.6
     mcp: &id001
       status: none
     slug: adp
@@ -90,7 +90,7 @@ integrations:
     agent_readiness: 26.3
     band: developing
     in_catalog: true
-    kin_score: 40.7
+    kin_score: 41.1
     mcp: &id003
       source: https://documentation.bamboohr.com/docs/mcp-server
       status: verified
@@ -117,11 +117,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 19.3
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 47.1
+    band: developing
     in_catalog: true
-    kin_score: 29.3
+    kin_score: 51.5
     mcp: &id005
       source: https://apidocs.hibob.com/docs/hibob-mcp-server
       status: verified
@@ -149,10 +149,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.0
-    band: developing
+    agent_readiness: 33.8
+    band: strong
     in_catalog: true
-    kin_score: 44.6
+    kin_score: 55.7
     mcp: &id007
       status: none
     slug: indeed
@@ -179,10 +179,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.9
-    band: developing
+    agent_readiness: 50.0
+    band: strong
     in_catalog: true
-    kin_score: 45.7
+    kin_score: 60.5
     mcp: &id009
       status: none
     slug: justworks
@@ -209,10 +209,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.5
+    agent_readiness: 46.0
     band: exemplar
     in_catalog: true
-    kin_score: 77.8
+    kin_score: 78.0
     mcp: &id011
       status: none
     slug: linkedin
@@ -242,7 +242,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 24.7
+    kin_score: 25.0
     mcp: &id013
       status: none
     slug: verified-first
@@ -267,10 +267,10 @@ noindex: false
 permalink: /applications/recruiting-ats/lever/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.8
+  agent_readiness: 43.4
   band: developing
   in_catalog: true
-  kin_score: 45.6
+  kin_score: 48.6
   mcp: *id001
   name: ADP
   slug: adp
@@ -281,18 +281,18 @@ providers:
   agent_readiness: 26.3
   band: developing
   in_catalog: true
-  kin_score: 40.7
+  kin_score: 41.1
   mcp: *id003
   name: BambooHR
   slug: bamboohr
   status: profiled
   tags: *id004
   url: /providers/bamboohr/
-- agent_band: agent-aware
-  agent_readiness: 19.3
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 47.1
+  band: developing
   in_catalog: true
-  kin_score: 29.3
+  kin_score: 51.5
   mcp: *id005
   name: HiBob
   slug: bob
@@ -300,10 +300,10 @@ providers:
   tags: *id006
   url: /providers/bob/
 - agent_band: agent-ready
-  agent_readiness: 29.0
-  band: developing
+  agent_readiness: 33.8
+  band: strong
   in_catalog: true
-  kin_score: 44.6
+  kin_score: 55.7
   mcp: *id007
   name: Indeed
   slug: indeed
@@ -311,10 +311,10 @@ providers:
   tags: *id008
   url: /providers/indeed/
 - agent_band: agent-ready
-  agent_readiness: 44.9
-  band: developing
+  agent_readiness: 50.0
+  band: strong
   in_catalog: true
-  kin_score: 45.7
+  kin_score: 60.5
   mcp: *id009
   name: Justworks
   slug: justworks
@@ -322,10 +322,10 @@ providers:
   tags: *id010
   url: /providers/justworks/
 - agent_band: agent-ready
-  agent_readiness: 46.5
+  agent_readiness: 46.0
   band: exemplar
   in_catalog: true
-  kin_score: 77.8
+  kin_score: 78.0
   mcp: *id011
   name: LinkedIn
   slug: linkedin
@@ -336,7 +336,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 24.7
+  kin_score: 25.0
   mcp: *id013
   name: Verified First
   slug: verified-first

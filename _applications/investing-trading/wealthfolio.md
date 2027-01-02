@@ -96,10 +96,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.5
+    agent_readiness: 50.9
     band: developing
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 51.8
     mcp: &id001
       source: https://github.com/alphavantage/alpha_vantage_mcp
       status: verified
@@ -127,10 +127,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id003
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -157,11 +157,11 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.2
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 30.7
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 56.5
     mcp: &id005
       status: none
     slug: deutsche-boerse
@@ -188,10 +188,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 31.1
     band: thin
     in_catalog: true
-    kin_score: 35.8
+    kin_score: 37.7
     mcp: &id007
       source: https://raw.githubusercontent.com/cloudflare/mcp/main/README.md
       status: verified
@@ -218,11 +218,11 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.1
+    agent_band: agent-ready
+    agent_readiness: 30.3
     band: developing
     in_catalog: true
-    kin_score: 42.5
+    kin_score: 47.4
     mcp: &id009
       source: https://finnhub.io/docs/api
       status: documented
@@ -250,10 +250,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id011
       status: none
     slug: google-gemini
@@ -279,11 +279,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 21.2
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.6
+    band: exemplar
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 66.8
     mcp: &id013
       source: https://github.com/groq/groq-mcp-server
       status: verified
@@ -311,10 +311,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.2
+    agent_readiness: 31.6
     band: strong
     in_catalog: true
-    kin_score: 59.3
+    kin_score: 63.3
     mcp: &id015
       status: none
     slug: marketdata-app
@@ -344,7 +344,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.4
+    kin_score: 22.1
     mcp: &id017
       status: none
     slug: metalpriceapi
@@ -370,11 +370,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 41.3
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 50.8
     mcp: &id019
       status: none
     slug: ollama
@@ -401,10 +401,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id021
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -435,7 +435,7 @@ integrations:
     agent_readiness: 25.9
     band: thin
     in_catalog: true
-    kin_score: 32.2
+    kin_score: 34.7
     mcp: &id023
       status: none
     slug: openfigi
@@ -459,11 +459,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 46.4
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 68.5
+    band: exemplar
     in_catalog: true
-    kin_score: 54.8
+    kin_score: 76.6
     mcp: &id025
       source: https://openrouter.ai/docs/guides/overview/mcp-server
       status: verified
@@ -491,10 +491,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.1
+    agent_readiness: 50.9
     band: strong
     in_catalog: true
-    kin_score: 59.0
+    kin_score: 61.4
     mcp: &id027
       source: https://docs.snaptrade.com/docs/mcp-server
       status: verified
@@ -525,7 +525,7 @@ integrations:
     agent_readiness: 19.6
     band: thin
     in_catalog: true
-    kin_score: 29.1
+    kin_score: 30.7
     mcp: &id029
       status: none
     slug: department-of-the-treasury
@@ -555,7 +555,7 @@ integrations:
     agent_readiness: 15.8
     band: developing
     in_catalog: true
-    kin_score: 42.6
+    kin_score: 42.5
     mcp: &id031
       status: none
     slug: yahoo
@@ -580,10 +580,10 @@ noindex: false
 permalink: /applications/investing-trading/wealthfolio/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 50.5
+  agent_readiness: 50.9
   band: developing
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 51.8
   mcp: *id001
   name: Alpha Vantage
   slug: alpha-vantage
@@ -591,21 +591,21 @@ providers:
   tags: *id002
   url: /providers/alpha-vantage/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id003
   name: Anthropic
   slug: anthropic
   status: profiled
   tags: *id004
   url: /providers/anthropic/
-- agent_band: agent-aware
-  agent_readiness: 27.2
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 30.7
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 56.5
   mcp: *id005
   name: Boerse Frankfurt (Deutsche Boerse)
   slug: deutsche-boerse
@@ -613,21 +613,21 @@ providers:
   tags: *id006
   url: /providers/deutsche-boerse/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 31.1
   band: thin
   in_catalog: true
-  kin_score: 35.8
+  kin_score: 37.7
   mcp: *id007
   name: Cloudflare R2
   slug: cloudflare-r2
   status: profiled
   tags: *id008
   url: /providers/cloudflare-r2/
-- agent_band: agent-aware
-  agent_readiness: 23.1
+- agent_band: agent-ready
+  agent_readiness: 30.3
   band: developing
   in_catalog: true
-  kin_score: 42.5
+  kin_score: 47.4
   mcp: *id009
   name: Finnhub
   slug: finnhub
@@ -635,21 +635,21 @@ providers:
   tags: *id010
   url: /providers/finnhub/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id011
   name: Google AI (Gemini)
   slug: google-gemini
   status: profiled
   tags: *id012
   url: /providers/google-gemini/
-- agent_band: agent-aware
-  agent_readiness: 21.2
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.6
+  band: exemplar
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 66.8
   mcp: *id013
   name: Groq
   slug: groq
@@ -657,10 +657,10 @@ providers:
   tags: *id014
   url: /providers/groq/
 - agent_band: agent-ready
-  agent_readiness: 32.2
+  agent_readiness: 31.6
   band: strong
   in_catalog: true
-  kin_score: 59.3
+  kin_score: 63.3
   mcp: *id015
   name: Market Data (marketdata.app)
   slug: marketdata-app
@@ -671,18 +671,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.4
+  kin_score: 22.1
   mcp: *id017
   name: Metal Price API
   slug: metalpriceapi
   status: profiled
   tags: *id018
   url: /providers/metalpriceapi/
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 41.3
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 50.8
   mcp: *id019
   name: Ollama
   slug: ollama
@@ -690,10 +690,10 @@ providers:
   tags: *id020
   url: /providers/ollama/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id021
   name: OpenAI
   slug: openai
@@ -704,18 +704,18 @@ providers:
   agent_readiness: 25.9
   band: thin
   in_catalog: true
-  kin_score: 32.2
+  kin_score: 34.7
   mcp: *id023
   name: OpenFIGI
   slug: openfigi
   status: profiled
   tags: *id024
   url: /providers/openfigi/
-- agent_band: agent-ready
-  agent_readiness: 46.4
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 68.5
+  band: exemplar
   in_catalog: true
-  kin_score: 54.8
+  kin_score: 76.6
   mcp: *id025
   name: OpenRouter
   slug: openrouter
@@ -723,10 +723,10 @@ providers:
   tags: *id026
   url: /providers/openrouter/
 - agent_band: agent-ready
-  agent_readiness: 46.1
+  agent_readiness: 50.9
   band: strong
   in_catalog: true
-  kin_score: 59.0
+  kin_score: 61.4
   mcp: *id027
   name: SnapTrade
   slug: snaptrade
@@ -737,7 +737,7 @@ providers:
   agent_readiness: 19.6
   band: thin
   in_catalog: true
-  kin_score: 29.1
+  kin_score: 30.7
   mcp: *id029
   name: US Treasury (treasury.gov / TreasuryDirect)
   slug: department-of-the-treasury
@@ -748,7 +748,7 @@ providers:
   agent_readiness: 15.8
   band: developing
   in_catalog: true
-  kin_score: 42.6
+  kin_score: 42.5
   mcp: *id031
   name: Yahoo Finance
   slug: yahoo

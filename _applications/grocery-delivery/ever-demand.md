@@ -112,10 +112,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 43.4
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.4
+    kin_score: 79.8
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -142,11 +142,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -173,11 +173,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id005
       status: none
     slug: facebook
@@ -204,10 +204,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id007
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -235,10 +235,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id009
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -266,10 +266,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id011
       status: none
     slug: google-identity-platform
@@ -296,10 +296,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.5
+    agent_readiness: 36.2
     band: developing
     in_catalog: true
-    kin_score: 51.0
+    kin_score: 49.9
     mcp: &id013
       source: https://developers.intercom.com/docs/guides/mcp
       status: verified
@@ -327,10 +327,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.0
+    agent_readiness: 33.0
     band: developing
     in_catalog: true
-    kin_score: 43.3
+    kin_score: 42.3
     mcp: &id015
       status: none
     slug: ipstack
@@ -357,10 +357,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.7
-    band: strong
+    agent_readiness: 46.9
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 67.1
     mcp: &id017
       source: https://docs.mixpanel.com/docs/features/mcp
       status: verified
@@ -388,10 +388,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id019
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -419,7 +419,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -450,10 +450,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.4
+    agent_readiness: 37.2
     band: developing
     in_catalog: true
-    kin_score: 42.7
+    kin_score: 44.1
     mcp: &id023
       source: https://github.com/Unleash/unleash-mcp
       status: verified
@@ -479,32 +479,32 @@ noindex: false
 permalink: /applications/grocery-delivery/ever-demand/
 providers:
 - agent_band: agent-native
-  agent_readiness: 43.4
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.4
+  kin_score: 79.8
   mcp: *id001
   name: Amazon CloudWatch
   slug: amazon-cloudwatch
   status: profiled
   tags: *id002
   url: /providers/amazon-cloudwatch/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id003
   name: Amazon S3
   slug: amazon-s3
   status: profiled
   tags: *id004
   url: /providers/amazon-s3/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id005
   name: Facebook
   slug: facebook
@@ -512,10 +512,10 @@ providers:
   tags: *id006
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id007
   name: Google Analytics
   slug: google-analytics
@@ -523,10 +523,10 @@ providers:
   tags: *id008
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id009
   name: Google Maps
   slug: google-maps
@@ -534,10 +534,10 @@ providers:
   tags: *id010
   url: /providers/google-maps/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id011
   name: Google sign-in
   slug: google-identity-platform
@@ -545,10 +545,10 @@ providers:
   tags: *id012
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 32.5
+  agent_readiness: 36.2
   band: developing
   in_catalog: true
-  kin_score: 51.0
+  kin_score: 49.9
   mcp: *id013
   name: Intercom
   slug: intercom
@@ -556,10 +556,10 @@ providers:
   tags: *id014
   url: /providers/intercom/
 - agent_band: agent-ready
-  agent_readiness: 32.0
+  agent_readiness: 33.0
   band: developing
   in_catalog: true
-  kin_score: 43.3
+  kin_score: 42.3
   mcp: *id015
   name: ipstack
   slug: ipstack
@@ -567,10 +567,10 @@ providers:
   tags: *id016
   url: /providers/ipstack/
 - agent_band: agent-ready
-  agent_readiness: 47.7
-  band: strong
+  agent_readiness: 46.9
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 67.1
   mcp: *id017
   name: Mixpanel
   slug: mixpanel
@@ -578,10 +578,10 @@ providers:
   tags: *id018
   url: /providers/mixpanel/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id019
   name: Sentry
   slug: sentry-system
@@ -589,7 +589,7 @@ providers:
   tags: *id020
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -600,10 +600,10 @@ providers:
   tags: *id022
   url: /providers/stripe/
 - agent_band: agent-ready
-  agent_readiness: 33.4
+  agent_readiness: 37.2
   band: developing
   in_catalog: true
-  kin_score: 42.7
+  kin_score: 44.1
   mcp: *id023
   name: Unleash
   slug: unleash

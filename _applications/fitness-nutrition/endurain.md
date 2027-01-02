@@ -55,10 +55,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -85,11 +85,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: emerging
+    agent_band: agent-aware
+    agent_readiness: 16.9
+    band: thin
     in_catalog: true
-    kin_score: 20.0
+    kin_score: 28.5
     mcp: &id003
       status: none
     slug: garmin
@@ -116,10 +116,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.3
-    band: developing
+    agent_readiness: 54.7
+    band: strong
     in_catalog: true
-    kin_score: 52.0
+    kin_score: 61.8
     mcp: &id005
       status: none
     slug: strava
@@ -144,21 +144,21 @@ noindex: false
 permalink: /applications/fitness-nutrition/endurain/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id001
   name: amazon-web-services
   slug: amazon-web-services
   status: profiled
   tags: *id002
   url: /providers/amazon-web-services/
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: emerging
+- agent_band: agent-aware
+  agent_readiness: 16.9
+  band: thin
   in_catalog: true
-  kin_score: 20.0
+  kin_score: 28.5
   mcp: *id003
   name: garmin
   slug: garmin
@@ -166,10 +166,10 @@ providers:
   tags: *id004
   url: /providers/garmin/
 - agent_band: agent-ready
-  agent_readiness: 51.3
-  band: developing
+  agent_readiness: 54.7
+  band: strong
   in_catalog: true
-  kin_score: 52.0
+  kin_score: 61.8
   mcp: *id005
   name: strava
   slug: strava

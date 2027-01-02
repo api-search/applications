@@ -125,10 +125,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: minimal
     in_catalog: true
-    kin_score: 8.9
+    kin_score: 7.7
     mcp: &id001
       status: unknown
     slug: agvance
@@ -155,7 +155,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.1
+    kin_score: 4.0
     mcp: &id003
       status: none
     slug: agvantage
@@ -185,7 +185,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.4
+    kin_score: 9.8
     mcp: &id005
       status: unknown
     slug: agvend
@@ -241,7 +241,7 @@ integrations:
     agent_readiness: 23.3
     band: thin
     in_catalog: true
-    kin_score: 35.7
+    kin_score: 37.2
     mcp: &id009
       status: unknown
     slug: cnh
@@ -268,10 +268,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 7.8
+    agent_readiness: 22.6
     band: emerging
     in_catalog: true
-    kin_score: 12.7
+    kin_score: 13.1
     mcp: &id011
       status: unknown
     slug: davis-instruments
@@ -301,7 +301,7 @@ integrations:
     agent_readiness: 18.7
     band: thin
     in_catalog: true
-    kin_score: 32.7
+    kin_score: 32.1
     mcp: &id013
       status: none
     slug: farmready
@@ -328,10 +328,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.8
-    band: developing
+    agent_readiness: 19.7
+    band: thin
     in_catalog: true
-    kin_score: 40.7
+    kin_score: 39.3
     mcp: &id015
       status: unknown
     slug: figured
@@ -361,7 +361,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 9.9
+    kin_score: 10.3
     mcp: &id017
       status: none
     slug: john-deere
@@ -391,7 +391,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 9.1
+    kin_score: 8.1
     mcp: &id019
       status: unknown
     slug: kingman-ag
@@ -418,10 +418,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.2
-    band: developing
+    agent_readiness: 47.5
+    band: strong
     in_catalog: true
-    kin_score: 50.7
+    kin_score: 61.9
     mcp: &id021
       source: https://github.com/mapbox/mcp-server
       status: verified
@@ -448,11 +448,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.3
+    agent_band: agent-ready
+    agent_readiness: 32.2
     band: exemplar
     in_catalog: true
-    kin_score: 76.0
+    kin_score: 77.1
     mcp: &id023
       source: https://github.com/microsoft/powerbi-modeling-mcp
       status: verified
@@ -479,11 +479,11 @@ integrations:
     via_parent: Maps & Tiles
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.3
+    agent_band: agent-ready
+    agent_readiness: 32.3
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 53.8
     mcp: &id025
       status: none
     slug: openstreetmap
@@ -513,7 +513,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 12.0
+    kin_score: 12.4
     mcp: &id027
       status: unknown
     slug: pinion
@@ -569,7 +569,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.2
+    kin_score: 17.1
     mcp: &id031
       status: unknown
     slug: satamap
@@ -599,7 +599,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 7.1
+    kin_score: 7.2
     mcp: &id033
       status: unknown
     slug: semios
@@ -624,10 +624,10 @@ noindex: false
 permalink: /applications/farm-agriculture/agworld/
 providers:
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: minimal
   in_catalog: true
-  kin_score: 8.9
+  kin_score: 7.7
   mcp: *id001
   name: Agvance (SSI)
   slug: agvance
@@ -638,7 +638,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.1
+  kin_score: 4.0
   mcp: *id003
   name: AgVantage
   slug: agvantage
@@ -649,7 +649,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.4
+  kin_score: 9.8
   mcp: *id005
   name: AgVend
   slug: agvend
@@ -671,7 +671,7 @@ providers:
   agent_readiness: 23.3
   band: thin
   in_catalog: true
-  kin_score: 35.7
+  kin_score: 37.2
   mcp: *id009
   name: CNH FieldOps
   slug: cnh
@@ -679,10 +679,10 @@ providers:
   tags: *id010
   url: /providers/cnh/
 - agent_band: agent-aware
-  agent_readiness: 7.8
+  agent_readiness: 22.6
   band: emerging
   in_catalog: true
-  kin_score: 12.7
+  kin_score: 13.1
   mcp: *id011
   name: Davis Instruments
   slug: davis-instruments
@@ -693,7 +693,7 @@ providers:
   agent_readiness: 18.7
   band: thin
   in_catalog: true
-  kin_score: 32.7
+  kin_score: 32.1
   mcp: *id013
   name: FarmReady (Bolt, Cart, Shed)
   slug: farmready
@@ -701,10 +701,10 @@ providers:
   tags: *id014
   url: /providers/farmready/
 - agent_band: agent-aware
-  agent_readiness: 20.8
-  band: developing
+  agent_readiness: 19.7
+  band: thin
   in_catalog: true
-  kin_score: 40.7
+  kin_score: 39.3
   mcp: *id015
   name: Figured
   slug: figured
@@ -715,7 +715,7 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 9.9
+  kin_score: 10.3
   mcp: *id017
   name: John Deere Operations Center
   slug: john-deere
@@ -726,7 +726,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 9.1
+  kin_score: 8.1
   mcp: *id019
   name: Kingman Ag
   slug: kingman-ag
@@ -734,32 +734,32 @@ providers:
   tags: *id020
   url: /providers/kingman-ag/
 - agent_band: agent-ready
-  agent_readiness: 45.2
-  band: developing
+  agent_readiness: 47.5
+  band: strong
   in_catalog: true
-  kin_score: 50.7
+  kin_score: 61.9
   mcp: *id021
   name: Mapbox
   slug: mapbox
   status: profiled
   tags: *id022
   url: /providers/mapbox/
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.2
   band: exemplar
   in_catalog: true
-  kin_score: 76.0
+  kin_score: 77.1
   mcp: *id023
   name: Microsoft Power BI
   slug: power-bi
   status: profiled
   tags: *id024
   url: /providers/power-bi/
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.3
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 53.8
   mcp: *id025
   name: OpenStreetMap
   slug: openstreetmap
@@ -770,7 +770,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 12.0
+  kin_score: 12.4
   mcp: *id027
   name: Pinion
   slug: pinion
@@ -792,7 +792,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.2
+  kin_score: 17.1
   mcp: *id031
   name: Satamap
   slug: satamap
@@ -803,7 +803,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 7.1
+  kin_score: 7.2
   mcp: *id033
   name: Semios
   slug: semios

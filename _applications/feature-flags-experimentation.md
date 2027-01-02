@@ -3075,15 +3075,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - ConfigCat
       - Flagsmith
       - LaunchDarkly
       - Statsig
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -3102,15 +3102,15 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 47.7
+      agent_readiness: 46.9
       apps:
       - ConfigCat
       - Flagsmith
       - GrowthBook
       - Statsig
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -3129,14 +3129,14 @@ stack:
       tier: observed
       url: /providers/mixpanel/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - ConfigCat
       - GrowthBook
       - Statsig
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -3160,9 +3160,9 @@ stack:
       - Flagsmith
       - LaunchDarkly
       - Statsig
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 40.6
+      kin_score: 38.4
       mcp:
         status: unknown
       name: Heap
@@ -3174,7 +3174,7 @@ stack:
       status: profiled
       tags:
       - Analytics
-      - Autocapture
+      - Auto Capture
       - Digital Analytics
       - Product Analytics
       tier: observed
@@ -3185,7 +3185,7 @@ stack:
       - Flipt
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp: &id003
         status: none
       name: Twilio Segment
@@ -3201,12 +3201,12 @@ stack:
       tier: observed
       url: /providers/segment/
     - agent_band: agent-ready
-      agent_readiness: 59.4
+      agent_readiness: 58.9
       apps:
       - LaunchDarkly
       band: strong
       in_catalog: true
-      kin_score: 58.3
+      kin_score: 58.5
       mcp:
         status: unknown
       name: Sprig
@@ -3222,12 +3222,12 @@ stack:
       tier: declared
       url: /providers/sprig/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 34.3
       apps:
       - LaunchDarkly
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 58.1
       mcp:
         source: https://support.pendo.io/hc/en-us/articles/41102236924955
         status: verified
@@ -3244,12 +3244,12 @@ stack:
       tier: declared
       url: /providers/pendoio/
     - agent_band: agent-aware
-      agent_readiness: 20.1
+      agent_readiness: 24.4
       apps:
       - LaunchDarkly
       band: developing
       in_catalog: true
-      kin_score: 42.3
+      kin_score: 46.7
       mcp:
         source: https://github.com/snowplow/snowplow-cli
         status: verified
@@ -3266,12 +3266,12 @@ stack:
       tier: declared
       url: /providers/snowplow/
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.9
       apps:
       - LaunchDarkly
       band: thin
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 39.0
       mcp:
         source: https://developer.fullstory.com/mcp/introduction/
         status: documented
@@ -3296,14 +3296,14 @@ stack:
       via_parent: Experimentation Programme Management
     providers:
     - agent_band: agent-native
-      agent_readiness: 44.9
+      agent_readiness: 49.0
       apps:
       - GrowthBook
       - LaunchDarkly
       - Statsig
       band: exemplar
       in_catalog: true
-      kin_score: 82.3
+      kin_score: 81.9
       mcp:
         source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
         status: verified
@@ -3321,15 +3321,15 @@ stack:
       - Snowflake
       tier: observed
       url: /providers/snowflake/
-    - agent_band: agent-native
-      agent_readiness: 44.5
+    - agent_band: agent-ready
+      agent_readiness: 36.2
       apps:
       - GrowthBook
       - LaunchDarkly
       - Statsig
       band: exemplar
       in_catalog: true
-      kin_score: 75.1
+      kin_score: 78.1
       mcp:
         source: https://github.com/awslabs/mcp/tree/main/src/redshift-mcp-server
         status: verified
@@ -3355,7 +3355,7 @@ stack:
       - Statsig
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 60.8
       mcp:
         source: https://cloud.google.com/bigquery/docs/use-bigquery-mcp
         status: verified
@@ -3374,13 +3374,13 @@ stack:
       tier: observed
       url: /providers/google-bigquery/
     - agent_band: agent-ready
-      agent_readiness: 58.5
+      agent_readiness: 59.8
       apps:
       - GrowthBook
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 77.1
+      kin_score: 75.6
       mcp:
         source: https://github.com/ClickHouse/mcp-clickhouse
         status: verified
@@ -3398,13 +3398,13 @@ stack:
       tier: observed
       url: /providers/clickhouse/
     - agent_band: agent-native
-      agent_readiness: 65.5
+      agent_readiness: 61.1
       apps:
       - GrowthBook
       - LaunchDarkly
       band: strong
       in_catalog: true
-      kin_score: 58.7
+      kin_score: 60.6
       mcp:
         source: https://docs.databricks.com/aws/en/generative-ai/mcp/
         status: verified
@@ -3422,12 +3422,12 @@ stack:
       tier: observed
       url: /providers/databricks/
     - agent_band: agent-ready
-      agent_readiness: 62.9
+      agent_readiness: 72.5
       apps:
       - GrowthBook
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 84.5
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -3443,13 +3443,13 @@ stack:
       - Fortune 1000
       tier: observed
       url: /providers/adobe/
-    - agent_band: agent-native
-      agent_readiness: 44.8
+    - agent_band: agent-ready
+      agent_readiness: 35.8
       apps:
       - GrowthBook
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 66.9
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3471,7 +3471,7 @@ stack:
       - GrowthBook
       band: emerging
       in_catalog: true
-      kin_score: 22.9
+      kin_score: 23.6
       mcp:
         status: none
       name: Vertica
@@ -3495,7 +3495,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - ConfigCat
       - Flagsmith
@@ -3504,7 +3504,7 @@ stack:
       - Statsig
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: &id001
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -3523,14 +3523,14 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Flagsmith
       - LaunchDarkly
       - Statsig
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -3549,13 +3549,13 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 55.4
       apps:
       - ConfigCat
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 71.9
+      kin_score: 94.9
       mcp:
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
@@ -3573,12 +3573,12 @@ stack:
       tier: declared
       url: /providers/bitbucket/
     - agent_band: agent-ready
-      agent_readiness: 37.7
+      agent_readiness: 44.2
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 81.9
+      kin_score: 82.4
       mcp:
         source: https://github.com/microsoft/azure-devops-mcp
         status: verified
@@ -3595,12 +3595,12 @@ stack:
       tier: declared
       url: /providers/microsoft-azure-devops/
     - agent_band: agent-aware
-      agent_readiness: 24.0
+      agent_readiness: 23.4
       apps:
       - LaunchDarkly
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 56.2
+      kin_score: 52.3
       mcp:
         status: unknown
       name: Gitar
@@ -3630,7 +3630,7 @@ stack:
       - Statsig
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp: &id005
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -3648,13 +3648,13 @@ stack:
       tier: declared
       url: /providers/cloudflare/
     - agent_band: agent-aware
-      agent_readiness: 24.2
+      agent_readiness: 26.8
       apps:
       - LaunchDarkly
       - Statsig
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 66.0
+      kin_score: 75.4
       mcp:
         source: https://github.com/fastly/mcp
         status: verified
@@ -3672,13 +3672,13 @@ stack:
       tier: declared
       url: /providers/fastly/
     - agent_band: agent-ready
-      agent_readiness: 50.0
+      agent_readiness: 57.1
       apps:
       - LaunchDarkly
       - Statsig
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 70.9
       mcp:
         source: https://vercel.com/docs/mcp/vercel-mcp
         status: verified
@@ -3696,13 +3696,13 @@ stack:
       tier: declared
       url: /providers/vercel/
     - agent_band: agent-ready
-      agent_readiness: 40.0
+      agent_readiness: 39.3
       apps:
       - LaunchDarkly
       - Statsig
       band: developing
       in_catalog: true
-      kin_score: 53.8
+      kin_score: 46.6
       mcp:
         status: none
       name: Akamai
@@ -3719,12 +3719,12 @@ stack:
       tier: declared
       url: /providers/akamai/
     - agent_band: agent-ready
-      agent_readiness: 58.9
+      agent_readiness: 56.8
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 72.2
+      kin_score: 73.4
       mcp:
         source: https://github.com/netlify/netlify-mcp
         status: verified
@@ -3749,14 +3749,14 @@ stack:
       via_parent: Environment Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.7
+      agent_readiness: 30.7
       apps:
       - ConfigCat
       - LaunchDarkly
       - Statsig
       band: developing
       in_catalog: true
-      kin_score: 42.5
+      kin_score: 44.8
       mcp:
         source: https://github.com/hashicorp/terraform-mcp-server
         status: verified
@@ -3775,12 +3775,12 @@ stack:
       tier: declared
       url: /providers/terraform/
     - agent_band: agent-ready
-      agent_readiness: 31.6
+      agent_readiness: 36.4
       apps:
       - LaunchDarkly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 68.2
       mcp:
         status: none
       name: Okteto
@@ -3796,12 +3796,12 @@ stack:
       tier: declared
       url: /providers/okteto/
     - agent_band: agent-aware
-      agent_readiness: 23.8
+      agent_readiness: 25.1
       apps:
       - LaunchDarkly
       band: strong
       in_catalog: true
-      kin_score: 61.8
+      kin_score: 63.2
       mcp:
         status: unknown
       name: Release (releaseapp.io)
@@ -3816,13 +3816,34 @@ stack:
       - Platform Engineering
       tier: declared
       url: /providers/release/
-    - agent_band: agent-aware
-      agent_readiness: 26.9
+    - agent_band: agent-ready
+      agent_readiness: 29.2
       apps:
       - LaunchDarkly
       band: developing
       in_catalog: true
-      kin_score: 48.9
+      kin_score: 53.0
+      mcp:
+        status: none
+      name: Crossplane
+      slug: crossplane
+      sources:
+      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
+      status: profiled
+      tags:
+      - Apache 2.0
+      - CNCF
+      - COMPOSITION
+      - Cloud-Native
+      tier: declared
+      url: /providers/crossplane/
+    - agent_band: agent-ready
+      agent_readiness: 28.7
+      apps:
+      - LaunchDarkly
+      band: developing
+      in_catalog: true
+      kin_score: 49.7
       mcp:
         source: https://github.com/ansible/aap-mcp-server
         status: verified
@@ -3839,33 +3860,12 @@ stack:
       tier: declared
       url: /providers/ansible/
     - agent_band: agent-aware
-      agent_readiness: 27.3
-      apps:
-      - LaunchDarkly
-      band: developing
-      in_catalog: true
-      kin_score: 47.0
-      mcp:
-        status: none
-      name: Crossplane
-      slug: crossplane
-      sources:
-      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
-      status: profiled
-      tags:
-      - Apache 2.0
-      - CNCF
-      - COMPOSITION
-      - Cloud-Native
-      tier: declared
-      url: /providers/crossplane/
-    - agent_band: agent-aware
       agent_readiness: 27.7
       apps:
       - Statsig
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 46.8
       mcp:
         source: https://registry.npmjs.org/@pulumi/mcp-server
         status: verified
@@ -3881,13 +3881,13 @@ stack:
       - Infrastructure as Code
       tier: declared
       url: /providers/pulumi/
-    - agent_band: human-only
-      agent_readiness: 4.1
+    - agent_band: agent-aware
+      agent_readiness: 9.5
       apps:
       - Statsig
       band: thin
       in_catalog: true
-      kin_score: 36.6
+      kin_score: 38.2
       mcp:
         source: https://www.serverless.com/framework/docs/guides/mcp
         status: verified
@@ -3912,13 +3912,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.3
+      agent_readiness: 54.7
       apps:
       - ConfigCat
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 73.5
+      kin_score: 72.6
       mcp:
         source: https://github.com/CircleCI-Public/mcp-server-circleci
         status: verified
@@ -3936,13 +3936,13 @@ stack:
       tier: declared
       url: /providers/circleci/
     - agent_band: agent-aware
-      agent_readiness: 12.0
+      agent_readiness: 27.8
       apps:
       - ConfigCat
       - LaunchDarkly
       band: minimal
       in_catalog: true
-      kin_score: 5.1
+      kin_score: 4.6
       mcp:
         source: https://github.com/bitrise-io/bitrise-mcp
         status: verified
@@ -3959,12 +3959,12 @@ stack:
       tier: declared
       url: /providers/bitrise/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id001
       name: GitHub Actions
       slug: github
@@ -3987,9 +3987,9 @@ stack:
       apps:
       - ConfigCat
       - LaunchDarkly
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.0
+      kin_score: 55.3
       mcp:
         source: https://github.com/JetBrains/mcp-server-plugin
         status: verified
@@ -4007,13 +4007,13 @@ stack:
       tier: declared
       url: /providers/jetbrains/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 1.3
       apps:
       - ConfigCat
       - LaunchDarkly
       band: emerging
       in_catalog: true
-      kin_score: 25.9
+      kin_score: 25.8
       mcp:
         status: none
       name: VS Code
@@ -4029,13 +4029,13 @@ stack:
       - Open Source
       tier: declared
       url: /providers/visual-studio-code/
-    - agent_band: agent-ready
-      agent_readiness: 35.2
+    - agent_band: agent-native
+      agent_readiness: 46.6
       apps:
       - LaunchDarkly
       band: strong
       in_catalog: true
-      kin_score: 56.3
+      kin_score: 58.4
       mcp:
         source: https://docs.devin.ai/work-with-devin/devin-mcp
         status: verified
@@ -4060,12 +4060,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.1
+      agent_readiness: 53.7
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 75.4
+      kin_score: 77.3
       mcp:
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
@@ -4081,13 +4081,13 @@ stack:
       - Software Catalog
       tier: declared
       url: /providers/atlassian-compass/
-    - agent_band: agent-aware
-      agent_readiness: 23.3
+    - agent_band: agent-ready
+      agent_readiness: 35.2
       apps:
       - LaunchDarkly
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 43.9
+      kin_score: 68.8
       mcp:
         source: https://github.com/port-labs/port-mcp-server
         status: verified
@@ -4104,12 +4104,12 @@ stack:
       tier: declared
       url: /providers/port-io/
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 61.3
       apps:
       - LaunchDarkly
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 33.3
+      kin_score: 54.5
       mcp:
         status: unknown
       name: Cortex
@@ -4125,12 +4125,12 @@ stack:
       tier: declared
       url: /providers/cortex-idp/
     - agent_band: agent-aware
-      agent_readiness: 24.4
+      agent_readiness: 26.7
       apps:
       - LaunchDarkly
       band: thin
       in_catalog: true
-      kin_score: 27.8
+      kin_score: 28.9
       mcp:
         status: unknown
       name: Roadie
@@ -4154,12 +4154,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.7
+      agent_readiness: 63.1
       apps:
       - Flagsmith
       band: exemplar
       in_catalog: true
-      kin_score: 84.5
+      kin_score: 85.0
       mcp:
         source: https://launchdarkly.com/docs/home/getting-started/mcp
         status: verified
@@ -4176,12 +4176,12 @@ stack:
       tier: observed
       url: /providers/launchdarkly/
     - agent_band: agent-ready
-      agent_readiness: 59.5
+      agent_readiness: 60.0
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 75.7
+      kin_score: 76.3
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=statsig
         status: verified
@@ -4198,12 +4198,33 @@ stack:
       tier: declared
       url: /providers/statsig/
     - agent_band: agent-ready
-      agent_readiness: 33.4
+      agent_readiness: 30.9
       apps:
       - LaunchDarkly
       band: developing
       in_catalog: true
-      kin_score: 42.7
+      kin_score: 44.4
+      mcp:
+        status: none
+      name: Split (Harness FME)
+      slug: split
+      sources:
+      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
+      status: profiled
+      tags:
+      - Experimentation
+      - Feature Flags
+      - Feature Management
+      - Rollouts
+      tier: declared
+      url: /providers/split/
+    - agent_band: agent-ready
+      agent_readiness: 37.2
+      apps:
+      - LaunchDarkly
+      band: developing
+      in_catalog: true
+      kin_score: 44.1
       mcp:
         source: https://github.com/Unleash/unleash-mcp
         status: verified
@@ -4219,27 +4240,6 @@ stack:
       - Progressive Delivery
       tier: declared
       url: /providers/unleash/
-    - agent_band: agent-aware
-      agent_readiness: 25.9
-      apps:
-      - LaunchDarkly
-      band: thin
-      in_catalog: true
-      kin_score: 35.9
-      mcp:
-        status: none
-      name: Split (Harness FME)
-      slug: split
-      sources:
-      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
-      status: profiled
-      tags:
-      - Experimentation
-      - Feature Flags
-      - Feature Management
-      - Rollouts
-      tier: declared
-      url: /providers/split/
   - capability:
       attribution: Turbo EA
       id: BC-4210
@@ -4249,12 +4249,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.6
+      agent_readiness: 56.3
       apps:
       - LaunchDarkly
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 50.8
+      kin_score: 67.3
       mcp:
         status: none
       name: ngrok
@@ -4270,12 +4270,12 @@ stack:
       tier: declared
       url: /providers/ngrok/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 27.0
       apps:
       - LaunchDarkly
       band: developing
       in_catalog: true
-      kin_score: 41.0
+      kin_score: 41.9
       mcp:
         source: https://github.com/kosli-dev/mcp-server
         status: verified
@@ -4292,12 +4292,33 @@ stack:
       tier: declared
       url: /providers/kosli/
     - agent_band: agent-aware
-      agent_readiness: 24.1
+      agent_readiness: 19.0
       apps:
       - LaunchDarkly
       band: thin
       in_catalog: true
-      kin_score: 30.1
+      kin_score: 34.3
+      mcp:
+        status: unchecked
+      name: Liquibase
+      slug: liquibase
+      sources:
+      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
+      status: profiled
+      tags:
+      - Automation
+      - Change Management
+      - Database
+      - DevOps
+      tier: declared
+      url: /providers/liquibase/
+    - agent_band: agent-aware
+      agent_readiness: 25.9
+      apps:
+      - LaunchDarkly
+      band: thin
+      in_catalog: true
+      kin_score: 32.6
       mcp:
         status: unknown
       name: Sleuth
@@ -4312,23 +4333,6 @@ stack:
       - Engineering Metrics
       tier: declared
       url: /providers/sleuth/
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - LaunchDarkly
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: Liquibase
-      slug: liquibase
-      sources:
-      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
-      status: queued for profiling
-      tags: []
-      tier: declared
-      url: null
   - capability:
       attribution: Turbo EA
       id: BC-3700
@@ -4338,12 +4342,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.7
+      agent_readiness: 45.7
       apps:
       - LaunchDarkly
       band: developing
       in_catalog: true
-      kin_score: 52.8
+      kin_score: 53.3
       mcp:
         source: https://developer.dittowords.com/mcp-reference/overview
         status: verified
@@ -4360,12 +4364,12 @@ stack:
       tier: declared
       url: /providers/dittowords/
     - agent_band: agent-ready
-      agent_readiness: 55.2
+      agent_readiness: 55.8
       apps:
       - LaunchDarkly
       band: developing
       in_catalog: true
-      kin_score: 43.9
+      kin_score: 44.8
       mcp:
         source: https://github.com/contentful/contentful-mcp-server
         status: verified
@@ -4390,12 +4394,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-native
-      agent_readiness: 41.0
+      agent_readiness: 43.7
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 84.3
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4412,12 +4416,12 @@ stack:
       tier: declared
       url: /providers/amazon-dynamodb/
     - agent_band: agent-ready
-      agent_readiness: 38.4
+      agent_readiness: 40.6
       apps:
       - LaunchDarkly
       band: developing
       in_catalog: true
-      kin_score: 50.7
+      kin_score: 51.7
       mcp:
         source: https://docs.convex.dev/ai/convex-mcp-server
         status: verified
@@ -4442,12 +4446,12 @@ stack:
       via_parent: Package Registries & Distribution
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.5
+      agent_readiness: 30.5
       apps:
       - Flipt
       band: exemplar
       in_catalog: true
-      kin_score: 75.2
+      kin_score: 77.8
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4474,7 +4478,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - ConfigCat
       - Flagsmith
@@ -4483,7 +4487,7 @@ stack:
       - Unleash
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -4502,14 +4506,14 @@ stack:
       tier: observed
       url: /providers/datadog/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Flagsmith
       - GrowthBook
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -4528,14 +4532,14 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Flagsmith
       - LaunchDarkly
       - Unleash
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -4554,13 +4558,13 @@ stack:
       tier: observed
       url: /providers/new-relic/
     - agent_band: agent-ready
-      agent_readiness: 43.8
+      agent_readiness: 47.3
       apps:
       - Flagsmith
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 85.6
+      kin_score: 85.8
       mcp:
         source: https://github.com/dynatrace-oss/dynatrace-mcp
         status: verified
@@ -4577,14 +4581,14 @@ stack:
       - Application Performance Monitoring
       tier: observed
       url: /providers/dynatrace/
-    - agent_band: agent-aware
-      agent_readiness: 27.6
+    - agent_band: agent-ready
+      agent_readiness: 30.8
       apps:
       - Flagsmith
       - LaunchDarkly
       band: strong
       in_catalog: true
-      kin_score: 66.0
+      kin_score: 64.7
       mcp:
         source: https://github.com/grafana/mcp-grafana
         status: verified
@@ -4602,12 +4606,12 @@ stack:
       tier: observed
       url: /providers/grafana-com/
     - agent_band: agent-native
-      agent_readiness: 43.4
+      agent_readiness: 41.4
       apps:
       - GrowthBook
       band: exemplar
       in_catalog: true
-      kin_score: 77.4
+      kin_score: 79.8
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4624,12 +4628,12 @@ stack:
       tier: observed
       url: /providers/amazon-cloudwatch/
     - agent_band: agent-ready
-      agent_readiness: 29.8
+      agent_readiness: 32.5
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 80.1
+      kin_score: 85.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4641,7 +4645,7 @@ stack:
       tags:
       - Amazon Web Services
       - Audit
-      - CloudTrail
+      - Cloud Trail
       - Compliance
       tier: declared
       url: /providers/amazon-cloudtrail/
@@ -4651,7 +4655,7 @@ stack:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 78.4
+      kin_score: 76.2
       mcp:
         source: https://www.elastic.co/docs/solutions/search/mcp
         status: verified
@@ -4667,35 +4671,13 @@ stack:
       - Security
       tier: declared
       url: /providers/elastic/
-    - agent_band: agent-ready
-      agent_readiness: 55.5
-      apps:
-      - LaunchDarkly
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.6
-      mcp:
-        source: https://docs.honeycomb.io/integrations/mcp/
-        status: verified
-      name: Honeycomb
-      slug: honeycomb
-      sources:
-      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
-      status: profiled
-      tags:
-      - Analytics
-      - Data Management
-      - Observability
-      - Telemetry
-      tier: declared
-      url: /providers/honeycomb/
     - agent_band: agent-aware
-      agent_readiness: 26.4
+      agent_readiness: 25.9
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 69.2
+      kin_score: 71.0
       mcp:
         status: none
       name: SolarWinds AppOptics
@@ -4711,77 +4693,34 @@ stack:
       tier: declared
       url: /providers/solarwinds/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 59.3
       apps:
       - LaunchDarkly
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 70.1
       mcp:
-        source: https://help.splunk.com/en/splunk-observability-cloud/splunk-ai-assistant/interact-with-your-observability-data-using-the-splunk-mcp-server
+        source: https://docs.honeycomb.io/integrations/mcp/
         status: verified
-      name: SignalFx (Splunk Observability)
-      slug: splunk-observability
-      sources:
-      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
-      status: profiled
-      tags:
-      - APM
-      - Monitoring
-      - Observability
-      - Telemetry
-      tier: declared
-      url: /providers/splunk-observability/
-    - agent_band: agent-ready
-      agent_readiness: 54.4
-      apps:
-      - LaunchDarkly
-      band: strong
-      in_catalog: true
-      kin_score: 63.1
-      mcp:
-        status: none
-      name: Splunk
-      slug: splunk
+      name: Honeycomb
+      slug: honeycomb
       sources:
       - https://github.com/launchdarkly/integration-framework/tree/main/integrations
       status: profiled
       tags:
       - Analytics
-      - Data Analysis
-      - Logging
-      - Machine Data
+      - Data Management
+      - Observability
+      - Telemetry
       tier: declared
-      url: /providers/splunk/
-    - agent_band: agent-native
-      agent_readiness: 58.7
+      url: /providers/honeycomb/
+    - agent_band: agent-ready
+      agent_readiness: 56.1
       apps:
       - LaunchDarkly
       band: strong
       in_catalog: true
-      kin_score: 59.5
-      mcp:
-        source: https://github.com/chronosphereio/chronosphere-mcp
-        status: verified
-      name: Chronosphere
-      slug: chronosphere
-      sources:
-      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
-      status: profiled
-      tags:
-      - AIOps
-      - Metrics
-      - Monitoring
-      - Observability
-      tier: declared
-      url: /providers/chronosphere/
-    - agent_band: agent-aware
-      agent_readiness: 27.1
-      apps:
-      - LaunchDarkly
-      band: developing
-      in_catalog: true
-      kin_score: 43.4
+      kin_score: 66.4
       mcp:
         source: https://github.com/mezmo/mezmo-mcp
         status: verified
@@ -4797,13 +4736,78 @@ stack:
       - Telemetry Pipeline
       tier: declared
       url: /providers/mezmo/
-    - agent_band: agent-aware
-      agent_readiness: 18.9
+    - agent_band: agent-ready
+      agent_readiness: 53.6
       apps:
       - LaunchDarkly
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 66.1
+      mcp:
+        status: none
+      name: Splunk
+      slug: splunk
+      sources:
+      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
+      status: profiled
+      tags:
+      - Analytics
+      - Data Analysis
+      - Logging
+      - Machine Data
+      tier: declared
+      url: /providers/splunk/
+    - agent_band: agent-native
+      agent_readiness: 60.9
+      apps:
+      - LaunchDarkly
+      band: strong
+      in_catalog: true
+      kin_score: 59.7
+      mcp:
+        source: https://github.com/chronosphereio/chronosphere-mcp
+        status: verified
+      name: Chronosphere
+      slug: chronosphere
+      sources:
+      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
+      status: profiled
+      tags:
+      - AIOps
+      - Metrics
+      - Monitoring
+      - Observability
+      tier: declared
+      url: /providers/chronosphere/
+    - agent_band: agent-ready
+      agent_readiness: 34.4
+      apps:
+      - LaunchDarkly
+      band: strong
+      in_catalog: true
+      kin_score: 57.4
+      mcp:
+        source: https://help.splunk.com/en/splunk-observability-cloud/splunk-ai-assistant/interact-with-your-observability-data-using-the-splunk-mcp-server
+        status: verified
+      name: SignalFx (Splunk Observability)
+      slug: splunk-observability
+      sources:
+      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
+      status: profiled
+      tags:
+      - APM
+      - Monitoring
+      - Observability
+      - Telemetry
+      tier: declared
+      url: /providers/splunk-observability/
+    - agent_band: agent-aware
+      agent_readiness: 21.3
+      apps:
+      - LaunchDarkly
+      band: developing
+      in_catalog: true
+      kin_score: 46.8
       mcp:
         status: none
       name: AppDynamics
@@ -4818,13 +4822,13 @@ stack:
       - Cloud Observability
       tier: declared
       url: /providers/appdynamics/
-    - agent_band: human-only
-      agent_readiness: 3.9
+    - agent_band: agent-aware
+      agent_readiness: 7.0
       apps:
       - LaunchDarkly
       band: emerging
       in_catalog: true
-      kin_score: 21.2
+      kin_score: 22.7
       mcp:
         source: https://last9.io/docs/mcp
         status: verified
@@ -4857,7 +4861,7 @@ stack:
       - Statsig
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp: *id003
       name: Twilio Segment
       slug: segment
@@ -4870,14 +4874,14 @@ stack:
       tier: observed
       url: /providers/segment/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 57.7
       apps:
       - Flagsmith
       - LaunchDarkly
       - Statsig
       band: exemplar
       in_catalog: true
-      kin_score: 79.1
+      kin_score: 77.7
       mcp:
         source: https://github.com/rudderlabs/rudderstack-mcp
         status: verified
@@ -4896,13 +4900,13 @@ stack:
       tier: observed
       url: /providers/rudderstack/
     - agent_band: agent-ready
-      agent_readiness: 62.8
+      agent_readiness: 62.2
       apps:
       - LaunchDarkly
       - Statsig
       band: exemplar
       in_catalog: true
-      kin_score: 66.9
+      kin_score: 69.3
       mcp:
         source: https://hightouch.com/docs/ai-integrations/mcp
         status: documented
@@ -4926,7 +4930,7 @@ stack:
       - Statsig
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 61.0
       mcp:
         status: none
       name: Census
@@ -4943,13 +4947,13 @@ stack:
       tier: declared
       url: /providers/getcensus/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 44.6
       apps:
       - LaunchDarkly
       - Statsig
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 59.5
+      kin_score: 51.7
       mcp:
         status: none
       name: mParticle
@@ -4966,12 +4970,12 @@ stack:
       tier: declared
       url: /providers/mparticle/
     - agent_band: agent-ready
-      agent_readiness: 58.4
+      agent_readiness: 57.9
       apps:
       - Statsig
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 71.6
       mcp:
         source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
         status: verified
@@ -4988,34 +4992,12 @@ stack:
       tier: declared
       url: /providers/braze/
     - agent_band: agent-ready
-      agent_readiness: 34.9
-      apps:
-      - LaunchDarkly
-      band: exemplar
-      in_catalog: true
-      kin_score: 66.5
-      mcp:
-        source: https://docs.tealium.com/server-side/config-mcp/about-config-mcp/
-        status: documented
-      name: Tealium
-      slug: tealium
-      sources:
-      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
-      status: profiled
-      tags:
-      - AudienceStream
-      - CDP
-      - Customer Data Platform
-      - Tag Management
-      tier: declared
-      url: /providers/tealium/
-    - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Statsig
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -5031,76 +5013,34 @@ stack:
       tier: declared
       url: /providers/google-tag-manager/
     - agent_band: agent-ready
-      agent_readiness: 38.9
+      agent_readiness: 34.3
       apps:
       - LaunchDarkly
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 66.3
       mcp:
-        status: none
-      name: Zeotap
-      slug: zeotap
+        source: https://docs.tealium.com/server-side/config-mcp/about-config-mcp/
+        status: documented
+      name: Tealium
+      slug: tealium
       sources:
       - https://github.com/launchdarkly/integration-framework/tree/main/integrations
       status: profiled
       tags:
-      - Artificial Intelligence
-      - Company
+      - Audience Stream
+      - CDP
       - Customer Data Platform
-      - Data Integration
+      - Tag Management
       tier: declared
-      url: /providers/zeotap/
-    - agent_band: human-only
-      agent_readiness: 3.8
-      apps:
-      - Statsig
-      band: thin
-      in_catalog: true
-      kin_score: 36.8
-      mcp:
-        status: none
-      name: Stitch Data
-      slug: stitch-data
-      sources:
-      - https://docs.statsig.com/integrations/introduction
-      status: profiled
-      tags:
-      - Cloud Data
-      - Data Integration
-      - Data Pipeline
-      - ETL
-      tier: declared
-      url: /providers/stitch-data/
+      url: /providers/tealium/
     - agent_band: agent-ready
-      agent_readiness: 32.2
+      agent_readiness: 45.0
       apps:
       - Statsig
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 34.2
-      mcp:
-        source: https://github.com/fivetran/fivetran-mcp
-        status: verified
-      name: Fivetran
-      slug: fivetran
-      sources:
-      - https://docs.statsig.com/integrations/introduction
-      status: profiled
-      tags:
-      - Connectors
-      - Data Integration
-      - Data Pipeline
-      - ETL
-      tier: declared
-      url: /providers/fivetran/
-    - agent_band: agent-aware
-      agent_readiness: 23.8
-      apps:
-      - Statsig
-      band: thin
-      in_catalog: true
-      kin_score: 27.4
+      kin_score: 57.8
       mcp:
         source: https://www.revenuecat.com/docs/tools/mcp
         status: verified
@@ -5116,6 +5056,70 @@ stack:
       - Subscription
       tier: declared
       url: /providers/revenuecat/
+    - agent_band: agent-ready
+      agent_readiness: 39.1
+      apps:
+      - LaunchDarkly
+      band: developing
+      in_catalog: true
+      kin_score: 51.9
+      mcp:
+        status: none
+      name: Zeotap
+      slug: zeotap
+      sources:
+      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Company
+      - Customer Data Platform
+      - Data Integration
+      tier: declared
+      url: /providers/zeotap/
+    - agent_band: human-only
+      agent_readiness: 1.0
+      apps:
+      - Statsig
+      band: thin
+      in_catalog: true
+      kin_score: 37.0
+      mcp:
+        status: none
+      name: Stitch Data
+      slug: stitch-data
+      sources:
+      - https://docs.statsig.com/integrations/introduction
+      status: profiled
+      tags:
+      - Cloud Data
+      - Data Integration
+      - Data Pipeline
+      - ETL
+      tier: declared
+      url: /providers/stitch-data/
+    - agent_band: agent-ready
+      agent_readiness: 33.1
+      apps:
+      - Statsig
+      band: thin
+      in_catalog: true
+      kin_score: 35.9
+      mcp:
+        source: https://github.com/fivetran/fivetran-mcp
+        status: verified
+      name: Fivetran
+      slug: fivetran
+      sources:
+      - https://docs.statsig.com/integrations/introduction
+      status: profiled
+      tags:
+      - Connectors
+      - Data Integration
+      - Data Pipeline
+      - ETL
+      tier: declared
+      url: /providers/fivetran/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -5142,7 +5146,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - ConfigCat
       - Flagsmith
@@ -5151,7 +5155,7 @@ stack:
       - Unleash
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -5170,13 +5174,13 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - LaunchDarkly
       - Unleash
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -5193,12 +5197,12 @@ stack:
       tier: observed
       url: /providers/microsoft-teams/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 27.3
       apps:
       - LaunchDarkly
       band: thin
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 38.6
       mcp:
         source: https://github.com/mattermost/mmctl-mcp
         status: verified
@@ -5223,14 +5227,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - ConfigCat
       - LaunchDarkly
       - Statsig
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -5249,13 +5253,13 @@ stack:
       tier: declared
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 30.3
       apps:
       - ConfigCat
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 74.8
+      kin_score: 76.0
       mcp:
         source: https://github.com/atlassian/trello-mcp-server
         status: verified
@@ -5273,12 +5277,12 @@ stack:
       tier: declared
       url: /providers/trello/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 54.1
       apps:
       - ConfigCat
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -5303,13 +5307,37 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 51.0
       apps:
       - Flipt
       - GrowthBook
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.6
+      mcp:
+        source: https://github.com/googleapis/gcloud-mcp
+        status: verified
+      name: Google Cloud Storage
+      slug: gcp-cloud-storage
+      sources:
+      - https://github.com/flipt-io/flipt/blob/main/go.mod
+      - https://github.com/growthbook/growthbook/blob/main/packages/back-end/package.json
+      status: profiled
+      tags:
+      - Archival
+      - Backup
+      - Blob Storage
+      - Cloud Storage
+      tier: observed
+      url: /providers/gcp-cloud-storage/
+    - agent_band: agent-native
+      agent_readiness: 43.3
+      apps:
+      - Flipt
+      - GrowthBook
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -5327,36 +5355,12 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
-      apps:
-      - Flipt
-      - GrowthBook
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.1
-      mcp:
-        source: https://github.com/googleapis/gcloud-mcp
-        status: verified
-      name: Google Cloud Storage
-      slug: gcp-cloud-storage
-      sources:
-      - https://github.com/flipt-io/flipt/blob/main/go.mod
-      - https://github.com/growthbook/growthbook/blob/main/packages/back-end/package.json
-      status: profiled
-      tags:
-      - Archival
-      - Backup
-      - Blob Storage
-      - Cloud Storage
-      tier: observed
-      url: /providers/gcp-cloud-storage/
-    - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Flipt
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -5381,12 +5385,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -5403,12 +5407,12 @@ stack:
       tier: declared
       url: /providers/okta/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -5425,12 +5429,12 @@ stack:
       tier: declared
       url: /providers/google-workspace/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft Entra ID
@@ -5451,7 +5455,7 @@ stack:
       - LaunchDarkly
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 31.1
       mcp:
         source: https://github.com/onelogin/onelogin-mcp
         status: verified
@@ -5476,13 +5480,13 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - ConfigCat
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -5500,12 +5504,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 60.3
+      agent_readiness: 60.6
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 89.5
+      kin_score: 86.9
       mcp:
         source: https://docs.tray.ai/
         status: documented
@@ -5547,13 +5551,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 62.5
       apps:
       - LaunchDarkly
       - Statsig
       band: developing
       in_catalog: true
-      kin_score: 52.1
+      kin_score: 53.7
       mcp:
         source: https://github.com/PagerDuty/pagerduty-mcp-server
         status: verified
@@ -5571,12 +5575,12 @@ stack:
       tier: declared
       url: /providers/pagerduty/
     - agent_band: agent-ready
-      agent_readiness: 42.3
+      agent_readiness: 42.4
       apps:
       - LaunchDarkly
       band: strong
       in_catalog: true
-      kin_score: 61.9
+      kin_score: 62.8
       mcp:
         status: none
       name: ServiceNow
@@ -5600,55 +5604,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.6
+      agent_readiness: 42.5
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
-      mcp:
-        status: none
-      name: Amazon Kinesis
-      slug: kinesis
-      sources:
-      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
-      status: profiled
-      tags:
-      - Amazon Web Services
-      - Analytics
-      - Apache Flink
-      - Big Data
-      tier: declared
-      url: /providers/kinesis/
-    - agent_band: agent-ready
-      agent_readiness: 33.9
-      apps:
-      - LaunchDarkly
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.4
-      mcp:
-        source: https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/tools/azure-event-hubs
-        status: verified
-      name: Azure Event Hubs
-      slug: microsoft-azure-event-hubs
-      sources:
-      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
-      status: profiled
-      tags:
-      - Big Data
-      - Event Streaming
-      - IoT
-      - Message Ingestion
-      tier: declared
-      url: /providers/microsoft-azure-event-hubs/
-    - agent_band: agent-ready
-      agent_readiness: 38.0
-      apps:
-      - LaunchDarkly
-      band: strong
-      in_catalog: true
-      kin_score: 64.1
+      kin_score: 73.7
       mcp:
         source: https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp
         status: verified
@@ -5664,6 +5625,49 @@ stack:
       - Pub/Sub
       tier: declared
       url: /providers/google-cloud-pubsub/
+    - agent_band: agent-ready
+      agent_readiness: 34.7
+      apps:
+      - LaunchDarkly
+      band: exemplar
+      in_catalog: true
+      kin_score: 73.7
+      mcp:
+        status: none
+      name: Amazon Kinesis
+      slug: kinesis
+      sources:
+      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
+      status: profiled
+      tags:
+      - Amazon Web Services
+      - Analytics
+      - Apache Flink
+      - Big Data
+      tier: declared
+      url: /providers/kinesis/
+    - agent_band: agent-ready
+      agent_readiness: 33.1
+      apps:
+      - LaunchDarkly
+      band: exemplar
+      in_catalog: true
+      kin_score: 67.6
+      mcp:
+        source: https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/tools/azure-event-hubs
+        status: verified
+      name: Azure Event Hubs
+      slug: microsoft-azure-event-hubs
+      sources:
+      - https://github.com/launchdarkly/integration-framework/tree/main/integrations
+      status: profiled
+      tags:
+      - Big Data
+      - Event Streaming
+      - IoT
+      - Message Ingestion
+      tier: declared
+      url: /providers/microsoft-azure-event-hubs/
   - capability:
       attribution: Turbo EA
       id: BC-1040.40
@@ -5673,12 +5677,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 34.5
       apps:
       - LaunchDarkly
       band: developing
       in_catalog: true
-      kin_score: 39.7
+      kin_score: 42.6
       mcp:
         source: https://github.com/cloudquery/mcp-releases
         status: verified
@@ -5725,7 +5729,7 @@ stack:
       - Flagsmith
       band: thin
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 30.9
       mcp:
         status: unknown
       name: Pylon (usepylon.com)
@@ -5741,12 +5745,12 @@ stack:
       tier: observed
       url: /providers/pylon/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -5770,12 +5774,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Flagsmith
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -5800,12 +5804,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 56.7
       apps:
       - LaunchDarkly
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 85.2
       mcp:
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
@@ -5830,7 +5834,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - GrowthBook
       band: exemplar
@@ -5860,12 +5864,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 34.3
       apps:
       - LaunchDarkly
       band: strong
       in_catalog: true
-      kin_score: 54.3
+      kin_score: 54.5
       mcp:
         status: none
       name: Osano
@@ -5889,12 +5893,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Flipt
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id001
       name: GitHub
       slug: github
@@ -5915,13 +5919,13 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - GrowthBook
       - Statsig
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -5939,12 +5943,12 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - GrowthBook
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -5961,12 +5965,12 @@ stack:
       tier: observed
       url: /providers/anthropic/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 43.2
       apps:
       - GrowthBook
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 74.3
       mcp:
         status: none
       name: Google Gemini
@@ -5981,34 +5985,13 @@ stack:
       - Embeddings
       tier: observed
       url: /providers/google-gemini/
-    - agent_band: agent-aware
-      agent_readiness: 28.2
-      apps:
-      - GrowthBook
-      band: developing
-      in_catalog: true
-      kin_score: 47.3
-      mcp:
-        status: none
-      name: Mistral
-      slug: mistral
-      sources:
-      - https://github.com/growthbook/growthbook/blob/main/packages/back-end/package.json
-      status: profiled
-      tags:
-      - Agents
-      - Embeddings
-      - Machine Learning
-      - OCR
-      tier: observed
-      url: /providers/mistral/
     - agent_band: agent-ready
-      agent_readiness: 39.4
+      agent_readiness: 48.9
       apps:
       - GrowthBook
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 67.9
       mcp:
         status: none
       name: xAI
@@ -6023,13 +6006,34 @@ stack:
       - LLM
       tier: observed
       url: /providers/xai/
+    - agent_band: agent-ready
+      agent_readiness: 46.3
+      apps:
+      - GrowthBook
+      band: strong
+      in_catalog: true
+      kin_score: 60.2
+      mcp:
+        status: none
+      name: Mistral
+      slug: mistral
+      sources:
+      - https://github.com/growthbook/growthbook/blob/main/packages/back-end/package.json
+      status: profiled
+      tags:
+      - Agents
+      - Embeddings
+      - Machine Learning
+      - OCR
+      tier: observed
+      url: /providers/mistral/
     - agent_band: agent-native
       agent_readiness: 69.4
       apps:
       - Statsig
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp: *id005
       name: Cloudflare Workers AI
       slug: cloudflare
@@ -6040,12 +6044,12 @@ stack:
       tier: declared
       url: /providers/cloudflare/
     - agent_band: agent-ready
-      agent_readiness: 29.9
+      agent_readiness: 30.7
       apps:
       - Statsig
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.3
+      kin_score: 63.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -6063,19 +6067,19 @@ stack:
       url: /providers/microsoft-azure-openai/
   layer: agent
 summary:
-  coverage_pct: 96.6
+  coverage_pct: 97.5
   declared_only: 82
   distinct_providers: 119
-  in_catalog: 115
+  in_catalog: 116
   mcp:
     documented: 4
     none: 25
     unchecked: 4
     verified: 78
   mcp_verified: 78
-  mean_kin_score: 60.4
+  mean_kin_score: 63.2
   observed: 37
-  queued: 4
+  queued: 3
   reference_apps: 7
 title: 'Feature Flags & Experimentation: application blueprint'
 ---

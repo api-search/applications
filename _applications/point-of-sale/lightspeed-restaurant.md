@@ -109,11 +109,11 @@ integrations:
     via_parent: Consumer Payment Options
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 17.6
+    agent_band: agent-ready
+    agent_readiness: 29.9
     band: emerging
     in_catalog: true
-    kin_score: 24.8
+    kin_score: 24.7
     mcp: &id001
       source: https://github.com/alipay/global-alipayplus-mcp
       status: verified
@@ -144,7 +144,7 @@ integrations:
     agent_readiness: 24.3
     band: thin
     in_catalog: true
-    kin_score: 33.0
+    kin_score: 33.3
     mcp: &id003
       status: none
     slug: deliveroo
@@ -171,10 +171,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.3
+    agent_readiness: 35.2
     band: exemplar
     in_catalog: true
-    kin_score: 67.1
+    kin_score: 69.9
     mcp: &id005
       status: none
     slug: deputy
@@ -201,10 +201,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_readiness: 36.8
     band: exemplar
     in_catalog: true
-    kin_score: 76.3
+    kin_score: 76.7
     mcp: &id007
       status: none
     slug: doordash
@@ -234,7 +234,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.3
+    kin_score: 11.5
     mcp: &id009
       status: unknown
     slug: epson
@@ -260,11 +260,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 9.1
+    agent_band: agent-ready
+    agent_readiness: 29.6
     band: developing
     in_catalog: true
-    kin_score: 47.5
+    kin_score: 50.9
     mcp: &id011
       status: unknown
     slug: marsello
@@ -294,7 +294,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.3
+    kin_score: 21.1
     mcp: &id013
       status: unknown
     slug: meandu
@@ -324,7 +324,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.8
+    kin_score: 7.1
     mcp: &id015
       status: none
     slug: mr-yum
@@ -332,7 +332,7 @@ integrations:
     tags: &id016
     - Hospitality
     - Ordering
-    - RestaurantTech
+    - Restaurant Tech
     - Software-as-a-Service
     url: /providers/mr-yum/
   layer: domain
@@ -351,10 +351,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 15.1
+    agent_readiness: 28.4
     band: emerging
     in_catalog: true
-    kin_score: 22.5
+    kin_score: 22.6
     mcp: &id017
       status: none
     slug: myob
@@ -381,10 +381,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id019
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -412,10 +412,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.6
+    agent_readiness: 33.4
     band: developing
     in_catalog: true
-    kin_score: 41.7
+    kin_score: 50.3
     mcp: &id021
       status: none
     slug: sage
@@ -445,7 +445,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.9
+    kin_score: 14.7
     mcp: &id023
       status: none
     slug: tanda
@@ -472,10 +472,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.1
-    band: developing
+    agent_readiness: 41.6
+    band: strong
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 57.0
     mcp: &id025
       status: none
     slug: uber-eats
@@ -501,11 +501,11 @@ integrations:
     via_parent: Consumer Payment Options
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.6
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 36.0
+    band: strong
     in_catalog: true
-    kin_score: 45.1
+    kin_score: 55.3
     mcp: &id027
       status: none
     slug: wechat
@@ -532,10 +532,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.5
+    agent_readiness: 36.5
     band: strong
     in_catalog: true
-    kin_score: 64.2
+    kin_score: 66.1
     mcp: &id029
       status: none
     slug: westpac
@@ -562,10 +562,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.0
+    agent_readiness: 67.5
     band: exemplar
     in_catalog: true
-    kin_score: 87.1
+    kin_score: 88.1
     mcp: &id031
       source: https://github.com/XeroAPI/xero-mcp-server
       status: verified
@@ -590,11 +590,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/point-of-sale/lightspeed-restaurant/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 17.6
+- agent_band: agent-ready
+  agent_readiness: 29.9
   band: emerging
   in_catalog: true
-  kin_score: 24.8
+  kin_score: 24.7
   mcp: *id001
   name: Alipay (Ant Group)
   slug: ant-group
@@ -605,7 +605,7 @@ providers:
   agent_readiness: 24.3
   band: thin
   in_catalog: true
-  kin_score: 33.0
+  kin_score: 33.3
   mcp: *id003
   name: Deliveroo
   slug: deliveroo
@@ -613,10 +613,10 @@ providers:
   tags: *id004
   url: /providers/deliveroo/
 - agent_band: agent-ready
-  agent_readiness: 30.3
+  agent_readiness: 35.2
   band: exemplar
   in_catalog: true
-  kin_score: 67.1
+  kin_score: 69.9
   mcp: *id005
   name: Deputy
   slug: deputy
@@ -624,10 +624,10 @@ providers:
   tags: *id006
   url: /providers/deputy/
 - agent_band: agent-ready
-  agent_readiness: 34.8
+  agent_readiness: 36.8
   band: exemplar
   in_catalog: true
-  kin_score: 76.3
+  kin_score: 76.7
   mcp: *id007
   name: DoorDash
   slug: doordash
@@ -638,18 +638,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.3
+  kin_score: 11.5
   mcp: *id009
   name: Epson (receipt/kitchen printers)
   slug: epson
   status: profiled
   tags: *id010
   url: /providers/epson/
-- agent_band: agent-aware
-  agent_readiness: 9.1
+- agent_band: agent-ready
+  agent_readiness: 29.6
   band: developing
   in_catalog: true
-  kin_score: 47.5
+  kin_score: 50.9
   mcp: *id011
   name: Marsello
   slug: marsello
@@ -660,7 +660,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.3
+  kin_score: 21.1
   mcp: *id013
   name: me&u
   slug: meandu
@@ -671,7 +671,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.8
+  kin_score: 7.1
   mcp: *id015
   name: Mr Yum
   slug: mr-yum
@@ -679,10 +679,10 @@ providers:
   tags: *id016
   url: /providers/mr-yum/
 - agent_band: agent-aware
-  agent_readiness: 15.1
+  agent_readiness: 28.4
   band: emerging
   in_catalog: true
-  kin_score: 22.5
+  kin_score: 22.6
   mcp: *id017
   name: MYOB
   slug: myob
@@ -690,10 +690,10 @@ providers:
   tags: *id018
   url: /providers/myob/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id019
   name: QuickBooks
   slug: quickbooks
@@ -701,10 +701,10 @@ providers:
   tags: *id020
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 30.6
+  agent_readiness: 33.4
   band: developing
   in_catalog: true
-  kin_score: 41.7
+  kin_score: 50.3
   mcp: *id021
   name: Sage
   slug: sage
@@ -715,7 +715,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.9
+  kin_score: 14.7
   mcp: *id023
   name: Tanda
   slug: tanda
@@ -723,21 +723,21 @@ providers:
   tags: *id024
   url: /providers/tanda/
 - agent_band: agent-ready
-  agent_readiness: 31.1
-  band: developing
+  agent_readiness: 41.6
+  band: strong
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 57.0
   mcp: *id025
   name: Uber Eats
   slug: uber-eats
   status: profiled
   tags: *id026
   url: /providers/uber-eats/
-- agent_band: agent-aware
-  agent_readiness: 23.6
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 36.0
+  band: strong
   in_catalog: true
-  kin_score: 45.1
+  kin_score: 55.3
   mcp: *id027
   name: WeChat Pay
   slug: wechat
@@ -745,10 +745,10 @@ providers:
   tags: *id028
   url: /providers/wechat/
 - agent_band: agent-ready
-  agent_readiness: 31.5
+  agent_readiness: 36.5
   band: strong
   in_catalog: true
-  kin_score: 64.2
+  kin_score: 66.1
   mcp: *id029
   name: Westpac Presto Smart
   slug: westpac
@@ -756,10 +756,10 @@ providers:
   tags: *id030
   url: /providers/westpac/
 - agent_band: agent-native
-  agent_readiness: 60.0
+  agent_readiness: 67.5
   band: exemplar
   in_catalog: true
-  kin_score: 87.1
+  kin_score: 88.1
   mcp: *id031
   name: Xero
   slug: xero

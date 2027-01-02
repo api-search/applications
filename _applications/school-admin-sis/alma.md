@@ -35,10 +35,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.8
+    agent_readiness: 38.2
     band: exemplar
     in_catalog: true
-    kin_score: 72.6
+    kin_score: 73.9
     mcp: &id001
       source: https://developers.google.com/workspace/classroom/guides/mcp/configure-mcp-server
       status: verified
@@ -64,10 +64,10 @@ noindex: false
 permalink: /applications/school-admin-sis/alma/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 37.8
+  agent_readiness: 38.2
   band: exemplar
   in_catalog: true
-  kin_score: 72.6
+  kin_score: 73.9
   mcp: *id001
   name: Google Classroom
   slug: google-classroom

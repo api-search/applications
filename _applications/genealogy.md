@@ -846,7 +846,7 @@ stack:
       - RootsMagic
       band: minimal
       in_catalog: true
-      kin_score: 9.0
+      kin_score: 7.4
       mcp:
         status: none
       name: FamilySearch Family Tree download + WebHints
@@ -869,7 +869,7 @@ stack:
       - RootsMagic
       band: minimal
       in_catalog: true
-      kin_score: 6.0
+      kin_score: 6.4
       mcp:
         status: none
       name: Ancestry TreeShare download + WebHints
@@ -889,9 +889,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - Gramps Web
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 16.9
+      kin_score: 7.2
       mcp:
         status: none
       name: CompGen DES / domus.genealogy.net historical building map
@@ -912,7 +912,7 @@ stack:
       - RootsMagic
       band: emerging
       in_catalog: true
-      kin_score: 13.0
+      kin_score: 13.6
       mcp:
         status: none
       name: MyHeritage WebHints
@@ -933,7 +933,7 @@ stack:
       - RootsMagic
       band: emerging
       in_catalog: true
-      kin_score: 12.6
+      kin_score: 12.8
       mcp:
         status: none
       name: Findmypast WebHints
@@ -962,7 +962,7 @@ stack:
       - Gramps Web
       band: minimal
       in_catalog: true
-      kin_score: 6.4
+      kin_score: 6.6
       mcp:
         status: none
       name: OpenHistoricalMap time-aware basemap style
@@ -986,12 +986,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.7
+      agent_readiness: 31.7
       apps:
       - Gramps Web
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.4
+      kin_score: 55.9
       mcp:
         source: https://www.wikidata.org/wiki/Wikidata:MCP
         status: verified
@@ -1021,7 +1021,7 @@ stack:
       - webtrees
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 3.7
       mcp:
         status: none
       name: GeoNames place autocomplete + geolocation (secure.geonames.org)
@@ -1045,12 +1045,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-native
-      agent_readiness: 54.4
+      agent_readiness: 64.2
       apps:
       - webtrees
       band: exemplar
       in_catalog: true
-      kin_score: 79.0
+      kin_score: 78.8
       mcp:
         status: none
       name: HERE map tiles (maps.hereapi.com)
@@ -1066,12 +1066,12 @@ stack:
       tier: observed
       url: /providers/here/
     - agent_band: agent-ready
-      agent_readiness: 49.1
+      agent_readiness: 51.4
       apps:
       - webtrees
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.4
       mcp:
         status: none
       name: Esri ArcGIS Online tiles (server.arcgisonline.com)
@@ -1087,12 +1087,12 @@ stack:
       tier: observed
       url: /providers/esri/
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - webtrees
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -1109,12 +1109,12 @@ stack:
       tier: observed
       url: /providers/google-maps/
     - agent_band: agent-ready
-      agent_readiness: 45.2
+      agent_readiness: 47.5
       apps:
       - webtrees
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.7
+      kin_score: 61.9
       mcp:
         source: https://github.com/mapbox/mcp-server
         status: verified
@@ -1130,13 +1130,13 @@ stack:
       - Maps
       tier: observed
       url: /providers/mapbox/
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.3
       apps:
       - webtrees
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 53.8
       mcp:
         status: none
       name: OpenStreetMap tiles
@@ -1157,7 +1157,7 @@ stack:
       - Gramps Web
       band: emerging
       in_catalog: true
-      kin_score: 12.7
+      kin_score: 13.1
       mcp:
         status: none
       name: OpenFreeMap vector styles (tiles.openfreemap.org)
@@ -1181,13 +1181,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Ancestry
       - FamilySearch
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1205,12 +1205,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - webtrees
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -1227,12 +1227,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 41.3
+      agent_readiness: 50.9
       apps:
       - webtrees
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 73.3
       mcp:
         source: https://github.com/matomo-org/plugin-McpServer
         status: verified
@@ -1249,12 +1249,12 @@ stack:
       tier: observed
       url: /providers/matomo/
     - agent_band: agent-ready
-      agent_readiness: 53.0
+      agent_readiness: 52.2
       apps:
       - FamilySearch
       band: strong
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 65.6
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -1276,7 +1276,7 @@ stack:
       - webtrees
       band: emerging
       in_catalog: true
-      kin_score: 19.2
+      kin_score: 19.5
       mcp:
         source: https://statcounter.com/api/docs/mcp
         status: verified
@@ -1301,13 +1301,13 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Ancestry
       - Gramps Web
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google OIDC sign-in (accounts.google.com)
@@ -1324,12 +1324,12 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 59.8
+      agent_readiness: 59.5
       apps:
       - Gramps Web
       band: exemplar
       in_catalog: true
-      kin_score: 85.1
+      kin_score: 85.4
       mcp:
         source: https://learn.microsoft.com/en-us/graph/mcp-server/overview
         status: verified
@@ -1346,12 +1346,12 @@ stack:
       tier: observed
       url: /providers/azure-ad/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Ancestry
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Sign in with Apple
@@ -1366,13 +1366,13 @@ stack:
       - macOS
       tier: declared
       url: /providers/apple/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Ancestry
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook sign-in
@@ -1396,13 +1396,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Ancestry
       - FamilySearch
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Google CrashLytics
       slug: google-firebase
@@ -1414,12 +1414,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Gramps Web
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -1436,12 +1436,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Ancestry
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -1466,13 +1466,13 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 28.4
       apps:
       - Gramps Web
       - webtrees
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 44.6
       mcp:
         status: none
       name: Nominatim place search (nominatim.openstreetmap.org)
@@ -1488,13 +1488,13 @@ stack:
       - OpenStreetMap
       tier: observed
       url: /providers/nominatim/
-    - agent_band: agent-aware
-      agent_readiness: 26.4
+    - agent_band: agent-ready
+      agent_readiness: 33.4
       apps:
       - webtrees
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.0
+      kin_score: 45.2
       mcp:
         status: none
       name: openrouteservice geocoding
@@ -1518,12 +1518,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 33.6
       apps:
       - webtrees
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 72.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1540,12 +1540,12 @@ stack:
       tier: observed
       url: /providers/microsoft/
     - agent_band: agent-ready
-      agent_readiness: 30.7
+      agent_readiness: 33.7
       apps:
       - webtrees
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 71.2
       mcp:
         status: none
       name: Google Search Console verification module
@@ -1569,12 +1569,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 54.1
       apps:
       - Ancestry
       band: exemplar
       in_catalog: true
-      kin_score: 77.6
+      kin_score: 76.8
       mcp:
         status: none
       name: Salesforce Marketing Cloud
@@ -1598,12 +1598,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.5
+      agent_readiness: 41.2
       apps:
       - Gramps Web
       band: developing
       in_catalog: true
-      kin_score: 46.5
+      kin_score: 49.5
       mcp:
         source: https://github.com/redis/mcp-redis
         status: verified
@@ -1633,7 +1633,7 @@ stack:
       - Ancestry
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -1653,13 +1653,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Gramps Web
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1686,12 +1686,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Gramps Web
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -1719,7 +1719,7 @@ summary:
     unchecked: 0
     verified: 15
   mcp_verified: 15
-  mean_kin_score: 49.5
+  mean_kin_score: 51.2
   observed: 28
   queued: 0
   reference_apps: 6

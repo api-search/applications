@@ -2981,7 +2981,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Chargebee
       - Invoice Ninja
@@ -2989,7 +2989,7 @@ stack:
       - Recurly
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp: &id005
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -3008,13 +3008,13 @@ stack:
       tier: observed
       url: /providers/quickbooks/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Chargebee
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -3038,7 +3038,7 @@ stack:
       - Recurly
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 11.8
       mcp:
         status: none
       name: NetSuite
@@ -3060,7 +3060,7 @@ stack:
       - Chargebee
       band: thin
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 27.6
       mcp:
         status: none
       name: Sage Intacct
@@ -3084,7 +3084,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Chargebee
       - Lago
@@ -3092,7 +3092,7 @@ stack:
       - Recurly
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -3111,13 +3111,13 @@ stack:
       tier: observed
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Chargebee
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -3135,12 +3135,12 @@ stack:
       tier: observed
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 43.3
+      agent_readiness: 40.2
       apps:
       - Chargebee
       band: exemplar
       in_catalog: true
-      kin_score: 85.4
+      kin_score: 86.0
       mcp:
         status: none
       name: Zoho CRM
@@ -3156,12 +3156,12 @@ stack:
       tier: declared
       url: /providers/zoho-crm/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 30.8
       apps:
       - Chargebee
       band: strong
       in_catalog: true
-      kin_score: 55.3
+      kin_score: 61.8
       mcp:
         status: none
       name: Pipedrive
@@ -3185,28 +3185,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 51.2
-      apps:
-      - Paddle
-      band: exemplar
-      in_catalog: true
-      kin_score: 83.2
-      mcp:
-        status: none
-      name: Recurly
-      slug: recurly
-      sources:
-      - https://www.paddle.com/integrations
-      status: profiled
-      tags:
-      - Billing
-      - Payments
-      - Recurring Revenue
-      - Subscription
-      tier: declared
-      url: /providers/recurly/
-    - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Paddle
       band: exemplar
@@ -3228,33 +3207,33 @@ stack:
       tier: declared
       url: /providers/stripe/
     - agent_band: agent-native
-      agent_readiness: 42.0
+      agent_readiness: 66.7
       apps:
       - Paddle
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 77.6
       mcp:
         status: none
-      name: Maxio
-      slug: maxio
+      name: Recurly
+      slug: recurly
       sources:
       - https://www.paddle.com/integrations
       status: profiled
       tags:
       - Billing
-      - Recurring Billing
-      - Revenue Recognition
+      - Payments
+      - Recurring Revenue
       - Subscription
       tier: declared
-      url: /providers/maxio/
+      url: /providers/recurly/
     - agent_band: agent-ready
-      agent_readiness: 53.0
+      agent_readiness: 61.2
       apps:
       - Paddle
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 59.9
+      kin_score: 75.2
       mcp:
         source: https://www.chargebee.com/docs/billing/2.0/ai-in-chargebee/chargebee-mcp
         status: verified
@@ -3270,13 +3249,34 @@ stack:
       - Subscription
       tier: declared
       url: /providers/chargebee/
+    - agent_band: agent-native
+      agent_readiness: 42.3
+      apps:
+      - Paddle
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.3
+      mcp:
+        status: none
+      name: Maxio
+      slug: maxio
+      sources:
+      - https://www.paddle.com/integrations
+      status: profiled
+      tags:
+      - Billing
+      - Recurring Billing
+      - Revenue Recognition
+      - Subscription
+      tier: declared
+      url: /providers/maxio/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 56.0
       apps:
       - Paddle
       band: developing
       in_catalog: true
-      kin_score: 44.7
+      kin_score: 45.6
       mcp: &id003
         status: none
       name: Braintree
@@ -3314,12 +3314,12 @@ stack:
       tier: declared
       url: /providers/uscreen/
     - agent_band: agent-native
-      agent_readiness: 57.0
+      agent_readiness: 72.8
       apps:
       - Paddle
       band: thin
       in_catalog: true
-      kin_score: 36.1
+      kin_score: 38.5
       mcp:
         source: https://docs.zuora.com/en/zuora-platform/system-management/zuora-ai/zuora-mcp-server
         status: verified
@@ -3339,9 +3339,9 @@ stack:
       agent_readiness: 26.4
       apps:
       - Paddle
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.9
+      kin_score: 30.3
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=rechargeapps
         status: verified
@@ -3366,7 +3366,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.7
+      agent_readiness: 46.0
       apps:
       - Chargebee
       - Kill Bill
@@ -3374,7 +3374,7 @@ stack:
       - Recurly
       band: exemplar
       in_catalog: true
-      kin_score: 69.3
+      kin_score: 73.4
       mcp:
         source: https://github.com/avadev/mcp
         status: verified
@@ -3389,6 +3389,7 @@ stack:
       - Accounting
       - Avalara
       - Tax
+      - Tax Compliance
       tier: observed
       url: /providers/avalara/
     - agent_band: agent-ready
@@ -3397,7 +3398,7 @@ stack:
       - Lago
       band: developing
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 53.5
       mcp:
         status: none
       name: Anrok
@@ -3413,12 +3414,12 @@ stack:
       tier: observed
       url: /providers/anrok/
     - agent_band: agent-ready
-      agent_readiness: 48.7
+      agent_readiness: 54.0
       apps:
       - Kill Bill
       band: thin
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 37.8
       mcp:
         status: none
       name: Kintsugi
@@ -3439,7 +3440,7 @@ stack:
       - Kill Bill
       band: thin
       in_catalog: true
-      kin_score: 33.2
+      kin_score: 30.4
       mcp:
         status: none
       name: Vertex (tax)
@@ -3463,13 +3464,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 52.8
       apps:
       - Lago
       - Recurly
       band: exemplar
       in_catalog: true
-      kin_score: 67.5
+      kin_score: 69.0
       mcp:
         source: https://github.com/googleapis/mcp-toolbox
         status: verified
@@ -3487,12 +3488,12 @@ stack:
       tier: declared
       url: /providers/google-cloud-platform/
     - agent_band: agent-ready
-      agent_readiness: 45.0
+      agent_readiness: 54.2
       apps:
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 76.0
+      kin_score: 74.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3509,12 +3510,12 @@ stack:
       tier: declared
       url: /providers/microsoft-azure/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp: &id007
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3539,12 +3540,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.5
+      agent_readiness: 35.7
       apps:
       - Recurly
       band: developing
       in_catalog: true
-      kin_score: 47.0
+      kin_score: 49.3
       mcp:
         source: https://docs.prosperstack.com/integrations/mcp-server
         status: verified
@@ -3564,9 +3565,9 @@ stack:
       agent_readiness: 22.2
       apps:
       - Recurly
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 32.5
+      kin_score: 26.0
       mcp:
         status: none
       name: Vindicia
@@ -3595,7 +3596,7 @@ stack:
       - Invoice Ninja
       band: minimal
       in_catalog: true
-      kin_score: 4.2
+      kin_score: 4.1
       mcp:
         source: https://github.com/gocardless/gc-mcp
         status: verified
@@ -3618,12 +3619,12 @@ stack:
       via_parent: Contract Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.5
+      agent_readiness: 37.0
       apps:
       - Chargebee
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 67.1
+      kin_score: 63.0
       mcp:
         status: none
       name: GetAccept
@@ -3647,12 +3648,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 49.6
+      agent_readiness: 49.7
       apps:
       - Recurly
       band: developing
       in_catalog: true
-      kin_score: 51.7
+      kin_score: 47.5
       mcp:
         status: none
       name: Reach (withreach.com)
@@ -3676,12 +3677,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Polar
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -3705,13 +3706,13 @@ stack:
       url: /capabilities/in-app-purchases-app-store-billing/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.8
+    - agent_band: agent-ready
+      agent_readiness: 45.0
       apps:
       - Paddle
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 27.4
+      kin_score: 57.8
       mcp:
         source: https://www.revenuecat.com/docs/tools/mcp
         status: verified
@@ -3736,12 +3737,12 @@ stack:
       via_parent: Logistics Operations Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.9
+      agent_readiness: 60.5
       apps:
       - Chargebee
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.1
+      kin_score: 63.0
       mcp:
         status: none
       name: ShipStation
@@ -3765,12 +3766,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.3
+      agent_readiness: 45.2
       apps:
       - Chargebee
       band: exemplar
       in_catalog: true
-      kin_score: 84.3
+      kin_score: 83.1
       mcp:
         source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
         status: verified
@@ -3797,7 +3798,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Chargebee
       - Invoice Ninja
@@ -3829,7 +3830,7 @@ stack:
       - Recurly
       band: developing
       in_catalog: true
-      kin_score: 50.0
+      kin_score: 49.6
       mcp:
         source: https://developer.gocardless.com/mcp
         status: verified
@@ -3848,7 +3849,7 @@ stack:
       tier: observed
       url: /providers/gocardless/
     - agent_band: agent-native
-      agent_readiness: 42.8
+      agent_readiness: 45.4
       apps:
       - Chargebee
       - Kill Bill
@@ -3856,7 +3857,7 @@ stack:
       - Recurly
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 73.2
       mcp:
         source: https://github.com/Adyen/adyen-mcp
         status: verified
@@ -3874,8 +3875,8 @@ stack:
       - Payments
       tier: observed
       url: /providers/adyen/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Chargebee
       - Invoice Ninja
@@ -3883,7 +3884,7 @@ stack:
       - Recurly
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -3901,35 +3902,15 @@ stack:
       - PayPal
       tier: observed
       url: /providers/paypal/
-    - agent_band: agent-ready
-      agent_readiness: 53.6
-      apps:
-      - Chargebee
-      - Invoice Ninja
-      - Kill Bill
-      band: developing
-      in_catalog: true
-      kin_score: 44.7
-      mcp: *id003
-      name: Braintree
-      slug: braintree
-      sources:
-      - https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/composer.json
-      - https://raw.githubusercontent.com/killbill/killbill-cloud/master/kpm/lib/kpm/plugins_directory.yml
-      - https://www.chargebee.com/payment-gateways/
-      status: profiled
-      tags: *id004
-      tier: observed
-      url: /providers/braintree/
     - agent_band: agent-aware
-      agent_readiness: 25.4
+      agent_readiness: 28.4
       apps:
       - Chargebee
       - Invoice Ninja
       - Recurly
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 45.8
       mcp:
         source: https://github.com/AuthorizeNet/authorize-net-mcp
         status: verified
@@ -3947,15 +3928,35 @@ stack:
       - Payments
       tier: observed
       url: /providers/authorizenet/
+    - agent_band: agent-ready
+      agent_readiness: 56.0
+      apps:
+      - Chargebee
+      - Invoice Ninja
+      - Kill Bill
+      band: developing
+      in_catalog: true
+      kin_score: 45.6
+      mcp: *id003
+      name: Braintree
+      slug: braintree
+      sources:
+      - https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/composer.json
+      - https://raw.githubusercontent.com/killbill/killbill-cloud/master/kpm/lib/kpm/plugins_directory.yml
+      - https://www.chargebee.com/payment-gateways/
+      status: profiled
+      tags: *id004
+      tier: observed
+      url: /providers/braintree/
     - agent_band: agent-native
-      agent_readiness: 46.9
+      agent_readiness: 48.6
       apps:
       - Chargebee
       - Invoice Ninja
       - Recurly
       band: thin
       in_catalog: true
-      kin_score: 35.4
+      kin_score: 38.6
       mcp:
         source: https://github.com/checkout/checkout-mcp
         status: verified
@@ -3974,14 +3975,14 @@ stack:
       tier: observed
       url: /providers/checkout-com/
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 26.1
       apps:
       - Chargebee
       - Kill Bill
       - Recurly
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 45.4
       mcp:
         status: none
       name: Chase (Orbital / Paymentech)
@@ -3999,14 +4000,14 @@ stack:
       tier: declared
       url: /providers/chase/
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 34.5
       apps:
       - Chargebee
       - Kill Bill
       - Recurly
       band: thin
       in_catalog: true
-      kin_score: 32.5
+      kin_score: 35.0
       mcp:
         source: https://github.com/CyberSource/cybersource-developer-mcp
         status: verified
@@ -4025,13 +4026,13 @@ stack:
       tier: declared
       url: /providers/cybersource/
     - agent_band: agent-native
-      agent_readiness: 71.7
+      agent_readiness: 71.8
       apps:
       - Chargebee
       - Invoice Ninja
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 68.7
       mcp:
         source: https://docs.mollie.com/docs/mcp-server
         status: verified
@@ -4048,14 +4049,14 @@ stack:
       - Payments
       tier: observed
       url: /providers/mollie/
-    - agent_band: agent-aware
-      agent_readiness: 27.7
+    - agent_band: agent-ready
+      agent_readiness: 45.2
       apps:
       - Chargebee
       - Invoice Ninja
       band: developing
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 52.1
       mcp:
         source: https://github.com/razorpay/razorpay-mcp-server
         status: verified
@@ -4073,36 +4074,13 @@ stack:
       tier: observed
       url: /providers/razorpay/
     - agent_band: agent-aware
-      agent_readiness: 5.3
-      apps:
-      - Chargebee
-      - Invoice Ninja
-      band: developing
-      in_catalog: true
-      kin_score: 46.6
-      mcp:
-        status: none
-      name: eWAY
-      slug: eway
-      sources:
-      - https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/composer.json
-      - https://www.chargebee.com/payment-gateways/
-      status: profiled
-      tags:
-      - Australia
-      - Payment Gateway
-      - Payment Processing
-      - Payments
-      tier: observed
-      url: /providers/eway/
-    - agent_band: agent-aware
       agent_readiness: 27.2
       apps:
       - Invoice Ninja
       - Kill Bill
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 47.1
       mcp:
         status: none
       name: Forte
@@ -4118,14 +4096,37 @@ stack:
       - Revenue Management
       tier: observed
       url: /providers/csg/
+    - agent_band: agent-aware
+      agent_readiness: 5.3
+      apps:
+      - Chargebee
+      - Invoice Ninja
+      band: developing
+      in_catalog: true
+      kin_score: 46.3
+      mcp:
+        status: none
+      name: eWAY
+      slug: eway
+      sources:
+      - https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/composer.json
+      - https://www.chargebee.com/payment-gateways/
+      status: profiled
+      tags:
+      - Australia
+      - Payment Gateway
+      - Payment Processing
+      - Payments
+      tier: observed
+      url: /providers/eway/
     - agent_band: agent-native
-      agent_readiness: 45.1
+      agent_readiness: 47.0
       apps:
       - Chargebee
       - Recurly
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.9
+      kin_score: 62.5
       mcp:
         status: none
       name: Worldpay
@@ -4148,7 +4149,7 @@ stack:
       - Recurly
       band: thin
       in_catalog: true
-      kin_score: 26.2
+      kin_score: 26.4
       mcp:
         status: none
       name: Nuvei
@@ -4171,7 +4172,7 @@ stack:
       - Recurly
       band: minimal
       in_catalog: true
-      kin_score: 7.7
+      kin_score: 7.0
       mcp:
         status: none
       name: BluePay
@@ -4185,12 +4186,12 @@ stack:
       tier: declared
       url: /providers/cardconnect/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - Invoice Ninja
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp:
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -4207,12 +4208,12 @@ stack:
       tier: observed
       url: /providers/square/
     - agent_band: agent-native
-      agent_readiness: 40.4
+      agent_readiness: 42.3
       apps:
       - Invoice Ninja
       band: strong
       in_catalog: true
-      kin_score: 60.5
+      kin_score: 64.5
       mcp:
         status: none
       name: Helcim
@@ -4228,12 +4229,12 @@ stack:
       tier: observed
       url: /providers/helcim/
     - agent_band: agent-ready
-      agent_readiness: 35.4
+      agent_readiness: 36.9
       apps:
       - Lago
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.3
+      kin_score: 58.2
       mcp:
         status: none
       name: Flutterwave
@@ -4248,76 +4249,13 @@ stack:
       - Payouts
       tier: observed
       url: /providers/flutterwave/
-    - agent_band: agent-ready
-      agent_readiness: 37.8
+    - agent_band: agent-native
+      agent_readiness: 64.4
       apps:
       - Lago
       band: developing
       in_catalog: true
-      kin_score: 40.4
-      mcp:
-        status: none
-      name: MoneyHash
-      slug: moneyhash
-      sources:
-      - https://api.github.com/repos/getlago/lago-api/contents/app/services/payment_providers
-      status: profiled
-      tags:
-      - Company
-      - Fintech
-      - Orchestration
-      - Payments
-      tier: observed
-      url: /providers/moneyhash/
-    - agent_band: agent-aware
-      agent_readiness: 14.4
-      apps:
-      - Invoice Ninja
-      band: developing
-      in_catalog: true
-      kin_score: 40.0
-      mcp:
-        status: none
-      name: LawPay
-      slug: lawpay
-      sources:
-      - https://api.github.com/repos/invoiceninja/invoiceninja/contents/app/PaymentDrivers?ref=v5-stable
-      status: profiled
-      tags:
-      - Company
-      - Fintech
-      - Legal Tech
-      - Payments
-      tier: observed
-      url: /providers/lawpay/
-    - agent_band: agent-aware
-      agent_readiness: 5.6
-      apps:
-      - Invoice Ninja
-      band: thin
-      in_catalog: true
-      kin_score: 37.4
-      mcp:
-        status: none
-      name: CHIP (Chip In Asia)
-      slug: chip-in-asia
-      sources:
-      - https://api.github.com/repos/invoiceninja/invoiceninja/contents/app/PaymentDrivers?ref=v5-stable
-      status: profiled
-      tags:
-      - Company
-      - Finance
-      - Payments
-      - Small Business
-      tier: observed
-      url: /providers/chip-in-asia/
-    - agent_band: agent-ready
-      agent_readiness: 38.3
-      apps:
-      - Lago
-      band: thin
-      in_catalog: true
-      kin_score: 36.4
+      kin_score: 53.6
       mcp:
         source: https://github.com/cashfree/cashfree-mcp
         status: verified
@@ -4333,34 +4271,13 @@ stack:
       - UPI
       tier: observed
       url: /providers/cashfree/
-    - agent_band: agent-aware
-      agent_readiness: 25.8
-      apps:
-      - Invoice Ninja
-      band: thin
-      in_catalog: true
-      kin_score: 34.4
-      mcp:
-        status: none
-      name: Rotessa
-      slug: rotessa
-      sources:
-      - https://api.github.com/repos/invoiceninja/invoiceninja/contents/app/PaymentDrivers?ref=v5-stable
-      status: profiled
-      tags:
-      - ACH
-      - Canada
-      - Payments
-      - Pre-Authorized Debit
-      tier: observed
-      url: /providers/rotessa/
     - agent_band: agent-ready
-      agent_readiness: 28.8
+      agent_readiness: 31.6
       apps:
       - Invoice Ninja
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 26.6
+      kin_score: 43.4
       mcp:
         status: none
       name: PayFast
@@ -4375,13 +4292,97 @@ stack:
       - Subscription
       tier: observed
       url: /providers/payfast/
+    - agent_band: agent-aware
+      agent_readiness: 12.7
+      apps:
+      - Invoice Ninja
+      band: developing
+      in_catalog: true
+      kin_score: 39.8
+      mcp:
+        status: none
+      name: LawPay
+      slug: lawpay
+      sources:
+      - https://api.github.com/repos/invoiceninja/invoiceninja/contents/app/PaymentDrivers?ref=v5-stable
+      status: profiled
+      tags:
+      - Company
+      - Fintech
+      - Legal Tech
+      - Payments
+      tier: observed
+      url: /providers/lawpay/
+    - agent_band: agent-ready
+      agent_readiness: 37.1
+      apps:
+      - Lago
+      band: thin
+      in_catalog: true
+      kin_score: 38.8
+      mcp:
+        status: none
+      name: MoneyHash
+      slug: moneyhash
+      sources:
+      - https://api.github.com/repos/getlago/lago-api/contents/app/services/payment_providers
+      status: profiled
+      tags:
+      - Company
+      - Fintech
+      - Orchestration
+      - Payments
+      tier: observed
+      url: /providers/moneyhash/
+    - agent_band: agent-aware
+      agent_readiness: 8.7
+      apps:
+      - Invoice Ninja
+      band: thin
+      in_catalog: true
+      kin_score: 37.9
+      mcp:
+        status: none
+      name: CHIP (Chip In Asia)
+      slug: chip-in-asia
+      sources:
+      - https://api.github.com/repos/invoiceninja/invoiceninja/contents/app/PaymentDrivers?ref=v5-stable
+      status: profiled
+      tags:
+      - Company
+      - Finance
+      - Payments
+      - Small Business
+      tier: observed
+      url: /providers/chip-in-asia/
+    - agent_band: agent-ready
+      agent_readiness: 30.0
+      apps:
+      - Invoice Ninja
+      band: thin
+      in_catalog: true
+      kin_score: 36.8
+      mcp:
+        status: none
+      name: Rotessa
+      slug: rotessa
+      sources:
+      - https://api.github.com/repos/invoiceninja/invoiceninja/contents/app/PaymentDrivers?ref=v5-stable
+      status: profiled
+      tags:
+      - ACH
+      - Canada
+      - Payments
+      - Pre-Authorized Debit
+      tier: observed
+      url: /providers/rotessa/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Invoice Ninja
       band: emerging
       in_catalog: true
-      kin_score: 22.5
+      kin_score: 22.7
       mcp:
         status: none
       name: PayTrace
@@ -4402,7 +4403,7 @@ stack:
       - Invoice Ninja
       band: minimal
       in_catalog: true
-      kin_score: 10.3
+      kin_score: 6.3
       mcp:
         status: unknown
       name: CBA PowerBoard
@@ -4439,12 +4440,12 @@ stack:
       tier: observed
       url: /providers/wepay/
     - agent_band: agent-native
-      agent_readiness: 53.1
+      agent_readiness: 52.6
       apps:
       - Kill Bill
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 65.9
       mcp:
         source: https://github.com/Dwolla/dwolla-mcp
         status: verified
@@ -4461,7 +4462,7 @@ stack:
       tier: declared
       url: /providers/dwolla/
     - agent_band: agent-native
-      agent_readiness: 54.1
+      agent_readiness: 51.3
       apps:
       - Chargebee
       band: strong
@@ -4482,12 +4483,12 @@ stack:
       tier: declared
       url: /providers/moneris/
     - agent_band: agent-aware
-      agent_readiness: 26.3
+      agent_readiness: 25.8
       apps:
       - Chargebee
       band: strong
       in_catalog: true
-      kin_score: 60.3
+      kin_score: 61.4
       mcp:
         status: none
       name: Pin Payments
@@ -4503,12 +4504,12 @@ stack:
       tier: declared
       url: /providers/pin-payments/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Chargebee
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp: *id005
       name: QuickBooks Payments
       slug: quickbooks
@@ -4518,34 +4519,13 @@ stack:
       tags: *id006
       tier: declared
       url: /providers/quickbooks/
-    - agent_band: agent-ready
-      agent_readiness: 33.7
-      apps:
-      - Kill Bill
-      band: strong
-      in_catalog: true
-      kin_score: 54.3
-      mcp:
-        status: none
-      name: Qualpay
-      slug: qualpay
-      sources:
-      - https://raw.githubusercontent.com/killbill/killbill-cloud/master/kpm/lib/kpm/plugins_directory.yml
-      status: profiled
-      tags:
-      - B2B Payments
-      - Merchant Services
-      - Payment Processing
-      - Payments
-      tier: declared
-      url: /providers/qualpay/
     - agent_band: agent-native
-      agent_readiness: 41.6
+      agent_readiness: 43.6
       apps:
       - Recurly
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.2
+      kin_score: 59.7
       mcp:
         status: none
       name: JPMorgan Chase
@@ -4561,12 +4541,12 @@ stack:
       tier: declared
       url: /providers/jp-morgan-chase/
     - agent_band: agent-native
-      agent_readiness: 43.6
+      agent_readiness: 51.0
       apps:
       - Chargebee
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.1
+      kin_score: 56.6
       mcp:
         status: none
       name: NMI
@@ -4581,34 +4561,34 @@ stack:
       - Tokenization
       tier: declared
       url: /providers/nmi/
+    - agent_band: agent-ready
+      agent_readiness: 33.7
+      apps:
+      - Kill Bill
+      band: developing
+      in_catalog: true
+      kin_score: 53.1
+      mcp:
+        status: none
+      name: Qualpay
+      slug: qualpay
+      sources:
+      - https://raw.githubusercontent.com/killbill/killbill-cloud/master/kpm/lib/kpm/plugins_directory.yml
+      status: profiled
+      tags:
+      - B2B Payments
+      - Merchant Services
+      - Payment Processing
+      - Payments
+      tier: declared
+      url: /providers/qualpay/
     - agent_band: agent-aware
-      agent_readiness: 19.9
+      agent_readiness: 28.0
       apps:
       - Recurly
       band: developing
       in_catalog: true
-      kin_score: 47.9
-      mcp:
-        status: unknown
-      name: Revolv3
-      slug: revolv3
-      sources:
-      - https://recurly.com/integrations/
-      status: profiled
-      tags:
-      - Company
-      - Enterprise
-      - Payments
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/revolv3/
-    - agent_band: agent-aware
-      agent_readiness: 24.5
-      apps:
-      - Recurly
-      band: thin
-      in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.2
       mcp:
         status: none
       name: Fiserv
@@ -4623,13 +4603,34 @@ stack:
       - Wealth Management
       tier: declared
       url: /providers/fiserv/
+    - agent_band: agent-aware
+      agent_readiness: 23.1
+      apps:
+      - Recurly
+      band: developing
+      in_catalog: true
+      kin_score: 49.3
+      mcp:
+        status: unknown
+      name: Revolv3
+      slug: revolv3
+      sources:
+      - https://recurly.com/integrations/
+      status: profiled
+      tags:
+      - Company
+      - Enterprise
+      - Payments
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/revolv3/
     - agent_band: agent-ready
       agent_readiness: 31.4
       apps:
       - Recurly
       band: thin
       in_catalog: true
-      kin_score: 33.3
+      kin_score: 34.0
       mcp:
         status: none
       name: Ebanx
@@ -4644,13 +4645,13 @@ stack:
       - Payouts
       tier: declared
       url: /providers/ebanx/
-    - agent_band: agent-ready
-      agent_readiness: 31.7
+    - agent_band: agent-aware
+      agent_readiness: 23.2
       apps:
       - Chargebee
       band: thin
       in_catalog: true
-      kin_score: 30.1
+      kin_score: 30.3
       mcp:
         status: none
       name: Elavon
@@ -4669,9 +4670,9 @@ stack:
       agent_readiness: 18.3
       apps:
       - Chargebee
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 24.9
       mcp:
         status: none
       name: BlueSnap
@@ -4692,7 +4693,7 @@ stack:
       - Chargebee
       band: emerging
       in_catalog: true
-      kin_score: 17.2
+      kin_score: 11.6
       mcp:
         status: none
       name: Bambora
@@ -4711,9 +4712,9 @@ stack:
       agent_readiness: 18.3
       apps:
       - Chargebee
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 12.7
+      kin_score: 11.1
       mcp:
         status: none
       name: Ingenico
@@ -4732,9 +4733,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - Recurly
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 11.8
+      kin_score: 3.2
       mcp:
         status: unknown
       name: MerchantE
@@ -4766,23 +4767,27 @@ stack:
       tags: []
       tier: declared
       url: null
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Kill Bill
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: minimal
+      in_catalog: true
+      kin_score: 0.0
       mcp:
         status: unchecked
       name: SecureNet
       slug: securenet
       sources:
       - https://raw.githubusercontent.com/killbill/killbill-cloud/master/kpm/lib/kpm/plugins_directory.yml
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Company
+      - Fintech
+      - Payment Gateway
+      - Payments
       tier: declared
-      url: null
+      url: /providers/securenet/
   - capability:
       attribution: Turbo EA
       id: BC-430
@@ -4792,13 +4797,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Chargebee
       - Paddle
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -4816,12 +4821,12 @@ stack:
       tier: declared
       url: /providers/intercom/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 52.6
       apps:
       - Polar
       band: strong
       in_catalog: true
-      kin_score: 61.8
+      kin_score: 62.3
       mcp:
         source: https://github.com/team-plain/cursor-plugin-mcp
         status: verified
@@ -4838,12 +4843,12 @@ stack:
       tier: observed
       url: /providers/plain/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Chargebee
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -4864,7 +4869,7 @@ stack:
       - Chargebee
       band: thin
       in_catalog: true
-      kin_score: 31.0
+      kin_score: 31.3
       mcp:
         status: none
       name: Groove
@@ -4885,7 +4890,7 @@ stack:
       - Chargebee
       band: thin
       in_catalog: true
-      kin_score: 29.7
+      kin_score: 30.4
       mcp:
         status: none
       name: Freshdesk
@@ -4909,14 +4914,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Invoice Ninja
       - Lago
       - Polar
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -4935,12 +4940,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -4957,12 +4962,12 @@ stack:
       tier: observed
       url: /providers/datadog/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -4979,12 +4984,12 @@ stack:
       tier: observed
       url: /providers/new-relic/
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 66.3
       apps:
       - Polar
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 53.6
+      kin_score: 72.0
       mcp:
         source: https://github.com/pydantic/mcp-run-python
         status: verified
@@ -5009,12 +5014,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 57.7
       apps:
       - Recurly
       band: strong
       in_catalog: true
-      kin_score: 59.3
+      kin_score: 59.7
       mcp:
         status: none
       name: Justt
@@ -5035,7 +5040,7 @@ stack:
       - Recurly
       band: developing
       in_catalog: true
-      kin_score: 47.1
+      kin_score: 46.8
       mcp:
         status: none
       name: Equifax
@@ -5056,7 +5061,7 @@ stack:
       - Recurly
       band: emerging
       in_catalog: true
-      kin_score: 19.5
+      kin_score: 19.4
       mcp:
         status: none
       name: Kount
@@ -5077,7 +5082,7 @@ stack:
       - Kill Bill
       band: minimal
       in_catalog: true
-      kin_score: 9.1
+      kin_score: 8.7
       mcp:
         status: unknown
       name: Accertify
@@ -5101,13 +5106,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Invoice Ninja
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft Entra ID
@@ -5124,12 +5129,12 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -5146,12 +5151,12 @@ stack:
       tier: observed
       url: /providers/okta/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Invoice Ninja
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple
@@ -5175,12 +5180,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.2
+      agent_readiness: 58.1
       apps:
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 77.5
+      kin_score: 83.3
       mcp:
         status: none
       name: Airbyte
@@ -5196,12 +5201,12 @@ stack:
       tier: declared
       url: /providers/airbyte/
     - agent_band: agent-ready
-      agent_readiness: 62.8
+      agent_readiness: 62.2
       apps:
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 66.9
+      kin_score: 69.3
       mcp:
         source: https://hightouch.com/docs/ai-integrations/mcp
         status: documented
@@ -5223,7 +5228,7 @@ stack:
       - Lago
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 47.3
       mcp:
         source: https://github.com/polytomic/mcp-connector
         status: verified
@@ -5240,12 +5245,12 @@ stack:
       tier: declared
       url: /providers/polytomic/
     - agent_band: human-only
-      agent_readiness: 3.8
+      agent_readiness: 1.0
       apps:
       - Chargebee
       band: thin
       in_catalog: true
-      kin_score: 36.8
+      kin_score: 37.0
       mcp:
         status: none
       name: Stitch (Stitch Data ETL)
@@ -5269,12 +5274,34 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 51.0
       apps:
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.6
+      mcp:
+        source: https://github.com/googleapis/gcloud-mcp
+        status: verified
+      name: Google Cloud Storage
+      slug: gcp-cloud-storage
+      sources:
+      - https://raw.githubusercontent.com/getlago/lago-api/main/Gemfile
+      status: profiled
+      tags:
+      - Archival
+      - Backup
+      - Blob Storage
+      - Cloud Storage
+      tier: observed
+      url: /providers/gcp-cloud-storage/
+    - agent_band: agent-native
+      agent_readiness: 43.3
+      apps:
+      - Lago
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -5291,34 +5318,12 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
-      apps:
-      - Lago
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.1
-      mcp:
-        source: https://github.com/googleapis/gcloud-mcp
-        status: verified
-      name: Google Cloud Storage
-      slug: gcp-cloud-storage
-      sources:
-      - https://raw.githubusercontent.com/getlago/lago-api/main/Gemfile
-      status: profiled
-      tags:
-      - Archival
-      - Backup
-      - Blob Storage
-      - Cloud Storage
-      tier: observed
-      url: /providers/gcp-cloud-storage/
-    - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Polar
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp: *id007
       name: Amazon Web Services
       slug: amazon-web-services
@@ -5334,7 +5339,7 @@ stack:
       - Polar
       band: thin
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 38.9
       mcp:
         source: https://github.com/cloudflare/mcp-server-cloudflare
         status: verified
@@ -5358,35 +5363,13 @@ stack:
       url: /capabilities/artificial-intelligence-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Polar
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Anthropic
-      slug: anthropic
-      sources:
-      - https://raw.githubusercontent.com/polarsource/polar/main/clients/apps/web/package.json
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: observed
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Polar
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -5403,12 +5386,34 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 52.5
       apps:
       - Polar
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Anthropic
+      slug: anthropic
+      sources:
+      - https://raw.githubusercontent.com/polarsource/polar/main/clients/apps/web/package.json
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: observed
+      url: /providers/anthropic/
+    - agent_band: agent-ready
+      agent_readiness: 43.2
+      apps:
+      - Polar
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.3
       mcp:
         status: none
       name: Google Gemini
@@ -5431,13 +5436,13 @@ stack:
       url: /capabilities/product-usage-analytics/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 56.2
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - Polar
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -5459,7 +5464,7 @@ stack:
       - Lago
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Twilio Segment
@@ -5475,12 +5480,12 @@ stack:
       tier: observed
       url: /providers/segment/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Chargebee
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -5505,12 +5510,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.4
+      agent_readiness: 58.9
       apps:
       - Invoice Ninja
       band: exemplar
       in_catalog: true
-      kin_score: 81.3
+      kin_score: 81.0
       mcp:
         source: https://developers.brevo.com/docs/mcp-protocol
         status: verified
@@ -5527,12 +5532,12 @@ stack:
       tier: observed
       url: /providers/brevo/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 43.4
       apps:
       - Invoice Ninja
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 70.9
       mcp:
         source: https://github.com/ActiveCampaign/postmark-mcp
         status: verified
@@ -5549,12 +5554,12 @@ stack:
       tier: observed
       url: /providers/postmark/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - Invoice Ninja
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -5579,13 +5584,13 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Chargebee
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -5603,12 +5608,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 35.7
+      agent_readiness: 38.6
       apps:
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 69.3
       mcp:
         source: https://docs.n8n.io/advanced-ai/accessing-n8n-mcp-server/
         status: verified
@@ -5633,12 +5638,12 @@ stack:
       via_parent: Stablecoin Payments
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.6
+      agent_readiness: 30.9
       apps:
       - Invoice Ninja
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 40.1
       mcp:
         status: none
       name: BTCPay Server
@@ -5659,7 +5664,7 @@ stack:
       - Invoice Ninja
       band: emerging
       in_catalog: true
-      kin_score: 22.5
+      kin_score: 21.6
       mcp:
         status: none
       name: Blockonomics
@@ -5683,13 +5688,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Chargebee
       - Recurly
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -5714,13 +5719,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Chargebee
       - Invoice Ninja
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -5751,7 +5756,7 @@ stack:
       - Paddle
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 59.3
       mcp:
         source: https://github.com/databox/databox-mcp
         status: verified
@@ -5781,7 +5786,7 @@ stack:
       - Lago
       band: thin
       in_catalog: true
-      kin_score: 34.8
+      kin_score: 36.4
       mcp:
         status: none
       name: Oso Cloud
@@ -5805,12 +5810,12 @@ stack:
       via_parent: Device & IP Location
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 53.9
       apps:
       - Polar
       band: strong
       in_catalog: true
-      kin_score: 63.6
+      kin_score: 65.0
       mcp:
         source: https://github.com/ipinfo/mcp
         status: verified
@@ -5835,12 +5840,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.6
+      agent_readiness: 34.7
       apps:
       - Lago
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 73.7
       mcp:
         status: none
       name: Amazon Kinesis
@@ -5864,12 +5869,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - Invoice Ninja
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 70.1
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -5894,12 +5899,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 31.2
       apps:
       - Invoice Ninja
       band: developing
       in_catalog: true
-      kin_score: 51.8
+      kin_score: 53.5
       mcp:
         status: none
       name: Mindee
@@ -5922,13 +5927,13 @@ stack:
       url: /capabilities/push-notifications/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 20.5
+    - agent_band: agent-ready
+      agent_readiness: 32.6
       apps:
       - Polar
       band: thin
       in_catalog: true
-      kin_score: 30.6
+      kin_score: 32.6
       mcp:
         source: https://github.com/expo/expo-mcp
         status: verified
@@ -5952,13 +5957,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Invoice Ninja
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -5982,12 +5987,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Invoice Ninja
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -6012,12 +6017,12 @@ stack:
       via_parent: Web Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 62.1
       apps:
       - Polar
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 64.3
       mcp:
         source: https://docs.firecrawl.dev/mcp-server
         status: verified
@@ -6035,19 +6040,19 @@ stack:
       url: /providers/firecrawl/
   layer: common
 summary:
-  coverage_pct: 98.4
+  coverage_pct: 99.2
   declared_only: 60
   distinct_providers: 122
-  in_catalog: 120
+  in_catalog: 121
   mcp:
     documented: 1
     none: 59
     unchecked: 2
     verified: 56
   mcp_verified: 56
-  mean_kin_score: 51.9
+  mean_kin_score: 53.8
   observed: 62
-  queued: 2
+  queued: 1
   reference_apps: 7
 title: 'Subscription Billing & Payments Ops: application blueprint'
 ---

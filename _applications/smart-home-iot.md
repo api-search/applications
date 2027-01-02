@@ -2592,7 +2592,7 @@ stack:
       - openHAB
       band: emerging
       in_catalog: true
-      kin_score: 18.3
+      kin_score: 18.7
       mcp:
         status: unknown
       name: Signify (Philips Hue, WiZ)
@@ -2610,15 +2610,15 @@ stack:
       tier: observed
       url: /providers/signify/
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 36.1
       apps:
       - Home Assistant
       - Homebridge
       - SmartThings
       - openHAB
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Nest (Smart Device Management)
@@ -2636,7 +2636,7 @@ stack:
       tier: observed
       url: /providers/google-nest/
     - agent_band: agent-ready
-      agent_readiness: 30.7
+      agent_readiness: 41.8
       apps:
       - Home Assistant
       - Homebridge
@@ -2644,7 +2644,7 @@ stack:
       - openHAB
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 47.9
       mcp:
         status: none
       name: LIFX
@@ -2661,8 +2661,8 @@ stack:
       - Wi‑Fi Bulbs
       tier: observed
       url: /providers/lifx/
-    - agent_band: agent-aware
-      agent_readiness: 23.1
+    - agent_band: agent-ready
+      agent_readiness: 33.8
       apps:
       - Home Assistant
       - Homebridge
@@ -2670,25 +2670,25 @@ stack:
       - openHAB
       band: thin
       in_catalog: true
-      kin_score: 33.0
+      kin_score: 37.6
       mcp:
-        status: none
-      name: Sonos
-      slug: sonos
+        status: unknown
+      name: Govee
+      slug: govee
       sources:
       - https://docs2.hubitat.com/en/apps
-      - https://github.com/home-assistant/core/tree/dev/homeassistant/components/sonos
+      - https://github.com/home-assistant/core/tree/dev/homeassistant/components/govee_light_local
       - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
       status: profiled
       tags:
-      - Audio
-      - Company
-      - Consumer
-      - Music
+      - IoT
+      - LED
+      - Smart Home
+      - Smart Lighting
       tier: observed
-      url: /providers/sonos/
+      url: /providers/govee/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 20.4
       apps:
       - Home Assistant
       - Homebridge
@@ -2696,7 +2696,7 @@ stack:
       - openHAB
       band: thin
       in_catalog: true
-      kin_score: 30.5
+      kin_score: 37.1
       mcp:
         source: https://github.com/tuya/tuya-mcp-sdk
         status: verified
@@ -2715,7 +2715,7 @@ stack:
       tier: observed
       url: /providers/tuya/
     - agent_band: agent-aware
-      agent_readiness: 23.9
+      agent_readiness: 22.5
       apps:
       - Home Assistant
       - Homebridge
@@ -2723,25 +2723,25 @@ stack:
       - openHAB
       band: thin
       in_catalog: true
-      kin_score: 28.0
+      kin_score: 33.1
       mcp:
-        status: unknown
-      name: Govee
-      slug: govee
+        status: none
+      name: Sonos
+      slug: sonos
       sources:
       - https://docs2.hubitat.com/en/apps
-      - https://github.com/home-assistant/core/tree/dev/homeassistant/components/govee_light_local
+      - https://github.com/home-assistant/core/tree/dev/homeassistant/components/sonos
       - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
       status: profiled
       tags:
-      - IoT
-      - LED
-      - Smart Home
-      - Smart Lighting
+      - Audio
+      - Company
+      - Consumer
+      - Music
       tier: observed
-      url: /providers/govee/
-    - agent_band: human-only
-      agent_readiness: 4.4
+      url: /providers/sonos/
+    - agent_band: agent-aware
+      agent_readiness: 19.2
       apps:
       - Home Assistant
       - Homebridge
@@ -2749,7 +2749,7 @@ stack:
       - openHAB
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.0
       mcp:
         source: https://shelly-api-docs.shelly.cloud/mcp
         status: verified
@@ -2776,7 +2776,7 @@ stack:
       - openHAB
       band: minimal
       in_catalog: true
-      kin_score: 9.4
+      kin_score: 10.0
       mcp:
         status: unknown
       name: TP-Link (Kasa / Tapo)
@@ -2793,31 +2793,6 @@ stack:
       - Networking
       tier: observed
       url: /providers/tp-link/
-    - agent_band: agent-ready
-      agent_readiness: 30.2
-      apps:
-      - Home Assistant
-      - Homebridge
-      - Hubitat Elevation
-      band: strong
-      in_catalog: true
-      kin_score: 58.5
-      mcp:
-        status: unknown
-      name: Rachio
-      slug: rachio
-      sources:
-      - https://docs2.hubitat.com/en/apps
-      - https://github.com/home-assistant/core/tree/dev/homeassistant/components/rachio
-      - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
-      status: profiled
-      tags:
-      - Company
-      - IoT
-      - Irrigation
-      - Smart Home
-      tier: observed
-      url: /providers/rachio/
     - agent_band: agent-native
       agent_readiness: 53.6
       apps:
@@ -2826,7 +2801,7 @@ stack:
       - openHAB
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -2844,65 +2819,40 @@ stack:
       - E-Commerce
       tier: observed
       url: /providers/amazon/
-    - agent_band: agent-aware
-      agent_readiness: 23.6
+    - agent_band: agent-ready
+      agent_readiness: 29.7
       apps:
       - Home Assistant
       - Homebridge
-      - openHAB
-      band: thin
+      - Hubitat Elevation
+      band: strong
       in_catalog: true
-      kin_score: 36.0
+      kin_score: 55.5
       mcp:
         status: unknown
-      name: tado
-      slug: tado
+      name: Rachio
+      slug: rachio
       sources:
-      - https://github.com/home-assistant/core/tree/dev/homeassistant/components/tado
+      - https://docs2.hubitat.com/en/apps
+      - https://github.com/home-assistant/core/tree/dev/homeassistant/components/rachio
       - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
-      - https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.tado
       status: profiled
       tags:
       - Company
-      - EnergySaving
-      - Heating
+      - IoT
+      - Irrigation
       - Smart Home
       tier: observed
-      url: /providers/tado/
-    - agent_band: agent-aware
-      agent_readiness: 24.8
+      url: /providers/rachio/
+    - agent_band: agent-ready
+      agent_readiness: 36.2
       apps:
       - Home Assistant
       - Homebridge
       - openHAB
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 30.2
-      mcp:
-        status: none
-      name: Nuki
-      slug: nuki
-      sources:
-      - https://github.com/home-assistant/core/tree/dev/homeassistant/components/nuki
-      - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
-      - https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.nuki
-      status: profiled
-      tags:
-      - Company
-      - Home Automation
-      - IoT
-      - Smart Lock
-      tier: observed
-      url: /providers/nuki/
-    - agent_band: agent-aware
-      agent_readiness: 25.9
-      apps:
-      - Home Assistant
-      - Homebridge
-      - openHAB
-      band: thin
-      in_catalog: true
-      kin_score: 29.0
+      kin_score: 48.3
       mcp:
         status: none
       name: Samsung SmartThings
@@ -2919,15 +2869,15 @@ stack:
       - Smart Home
       tier: observed
       url: /providers/smartthings/
-    - agent_band: agent-aware
-      agent_readiness: 26.4
+    - agent_band: agent-ready
+      agent_readiness: 35.6
       apps:
       - Home Assistant
       - Hubitat Elevation
       - openHAB
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 27.5
+      kin_score: 46.3
       mcp:
         status: none
       name: ecobee
@@ -2944,6 +2894,56 @@ stack:
       - Thermostat
       tier: observed
       url: /providers/ecobee/
+    - agent_band: agent-aware
+      agent_readiness: 17.1
+      apps:
+      - Home Assistant
+      - Homebridge
+      - openHAB
+      band: thin
+      in_catalog: true
+      kin_score: 36.8
+      mcp:
+        status: unknown
+      name: tado
+      slug: tado
+      sources:
+      - https://github.com/home-assistant/core/tree/dev/homeassistant/components/tado
+      - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
+      - https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.tado
+      status: profiled
+      tags:
+      - Company
+      - Energy Saving
+      - Heating
+      - Smart Home
+      tier: observed
+      url: /providers/tado/
+    - agent_band: agent-aware
+      agent_readiness: 25.9
+      apps:
+      - Home Assistant
+      - Homebridge
+      - openHAB
+      band: thin
+      in_catalog: true
+      kin_score: 31.1
+      mcp:
+        status: none
+      name: Nuki
+      slug: nuki
+      sources:
+      - https://github.com/home-assistant/core/tree/dev/homeassistant/components/nuki
+      - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
+      - https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.nuki
+      status: profiled
+      tags:
+      - Company
+      - Home Automation
+      - IoT
+      - Smart Lock
+      tier: observed
+      url: /providers/nuki/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -2952,7 +2952,7 @@ stack:
       - openHAB
       band: minimal
       in_catalog: true
-      kin_score: 5.4
+      kin_score: 5.8
       mcp:
         status: unknown
       name: Somfy (TaHoma / Overkiz)
@@ -2977,7 +2977,7 @@ stack:
       - openHAB
       band: minimal
       in_catalog: true
-      kin_score: 2.2
+      kin_score: 2.4
       mcp:
         status: unknown
       name: Daikin
@@ -3016,13 +3016,13 @@ stack:
       tier: observed
       url: /providers/resideo-technologies/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Home Assistant
       - Hubitat Elevation
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple HomeKit
@@ -3039,13 +3039,13 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 29.5
+      agent_readiness: 30.7
       apps:
       - Home Assistant
       - Hubitat Elevation
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 48.4
       mcp:
         status: unknown
       name: Google Assistant / Google Home
@@ -3062,13 +3062,13 @@ stack:
       tier: observed
       url: /providers/google-assistant/
     - agent_band: agent-aware
-      agent_readiness: 24.9
+      agent_readiness: 27.2
       apps:
       - Home Assistant
       - openHAB
       band: thin
       in_catalog: true
-      kin_score: 35.6
+      kin_score: 35.2
       mcp:
         status: none
       name: Xiaomi (Mi Home)
@@ -3084,6 +3084,28 @@ stack:
       - Smart Home
       tier: observed
       url: /providers/xiaomi/
+    - agent_band: agent-ready
+      agent_readiness: 32.7
+      apps:
+      - Homebridge
+      - openHAB
+      band: thin
+      in_catalog: true
+      kin_score: 32.1
+      mcp:
+        status: unknown
+      name: Home Connect (BSH appliances)
+      slug: home-connect
+      sources:
+      - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
+      - https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.homeconnect
+      status: profiled
+      tags:
+      - Appliances
+      - Connected Devices
+      - Smart Home
+      tier: observed
+      url: /providers/home-connect/
     - agent_band: agent-aware
       agent_readiness: 18.6
       apps:
@@ -3091,7 +3113,7 @@ stack:
       - openHAB
       band: thin
       in_catalog: true
-      kin_score: 31.2
+      kin_score: 30.5
       mcp:
         status: unknown
       name: Miele
@@ -3107,36 +3129,14 @@ stack:
       - Technology
       tier: observed
       url: /providers/miele/
-    - agent_band: agent-aware
-      agent_readiness: 28.0
-      apps:
-      - Homebridge
-      - openHAB
-      band: thin
-      in_catalog: true
-      kin_score: 30.4
-      mcp:
-        status: unknown
-      name: Home Connect (BSH appliances)
-      slug: home-connect
-      sources:
-      - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
-      - https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.homeconnect
-      status: profiled
-      tags:
-      - Appliances
-      - Connected Devices
-      - Smart Home
-      tier: observed
-      url: /providers/home-connect/
     - agent_band: agent-ready
-      agent_readiness: 29.6
+      agent_readiness: 45.1
       apps:
       - Homebridge
       - openHAB
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 29.9
       mcp:
         status: none
       name: Sensibo
@@ -3153,13 +3153,36 @@ stack:
       tier: observed
       url: /providers/sensibo/
     - agent_band: agent-aware
+      agent_readiness: 21.3
+      apps:
+      - Home Assistant
+      - Homebridge
+      band: emerging
+      in_catalog: true
+      kin_score: 20.1
+      mcp:
+        status: unknown
+      name: August Home
+      slug: august
+      sources:
+      - https://github.com/home-assistant/core/tree/dev/homeassistant/components/august
+      - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
+      status: profiled
+      tags:
+      - Company
+      - Consumer
+      - Smart Home
+      - Smart Lock
+      tier: observed
+      url: /providers/august/
+    - agent_band: agent-aware
       agent_readiness: 18.3
       apps:
       - Home Assistant
       - openHAB
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 18.0
       mcp:
         status: unknown
       name: Mill (heaters)
@@ -3172,17 +3195,17 @@ stack:
       - Company
       - Heating
       - IoT
-      - ScandinavianDesign
+      - Scandinavian Design
       tier: observed
       url: /providers/mill-heat/
-    - agent_band: human-only
-      agent_readiness: 4.4
+    - agent_band: agent-aware
+      agent_readiness: 19.2
       apps:
       - Home Assistant
       - openHAB
       band: emerging
       in_catalog: true
-      kin_score: 17.3
+      kin_score: 17.7
       mcp:
         source: https://nanoleaf.me
         status: documented
@@ -3206,7 +3229,7 @@ stack:
       - openHAB
       band: emerging
       in_catalog: true
-      kin_score: 15.2
+      kin_score: 15.3
       mcp:
         status: unknown
       name: Roborock
@@ -3223,36 +3246,13 @@ stack:
       tier: observed
       url: /providers/roborock/
     - agent_band: agent-aware
-      agent_readiness: 13.6
-      apps:
-      - Home Assistant
-      - Homebridge
-      band: emerging
-      in_catalog: true
-      kin_score: 14.7
-      mcp:
-        status: unknown
-      name: August Home
-      slug: august
-      sources:
-      - https://github.com/home-assistant/core/tree/dev/homeassistant/components/august
-      - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
-      status: profiled
-      tags:
-      - Company
-      - Consumer
-      - Smart Home
-      - Smart Lock
-      tier: observed
-      url: /providers/august/
-    - agent_band: human-only
-      agent_readiness: 4.4
+      agent_readiness: 19.2
       apps:
       - Home Assistant
       - SmartThings
       band: emerging
       in_catalog: true
-      kin_score: 13.5
+      kin_score: 13.9
       mcp:
         status: unknown
       name: Yale Home (smart locks)
@@ -3265,7 +3265,7 @@ stack:
       - Company
       - Home Security
       - IoT
-      - smart-locks
+      - Smart Locks
       tier: observed
       url: /providers/yale-home/
     - agent_band: human-only
@@ -3298,7 +3298,7 @@ stack:
       - openHAB
       band: emerging
       in_catalog: true
-      kin_score: 11.8
+      kin_score: 12.2
       mcp:
         source: https://github.com/ecovacs-ai/ecovacs-mcp
         status: verified
@@ -3322,7 +3322,7 @@ stack:
       - openHAB
       band: emerging
       in_catalog: true
-      kin_score: 11.2
+      kin_score: 11.6
       mcp:
         status: unknown
       name: Belkin WeMo
@@ -3339,13 +3339,13 @@ stack:
       tier: observed
       url: /providers/belkin/
     - agent_band: agent-aware
-      agent_readiness: 7.8
+      agent_readiness: 22.6
       apps:
       - Home Assistant
       - Homebridge
       band: minimal
       in_catalog: true
-      kin_score: 10.9
+      kin_score: 11.1
       mcp:
         status: unknown
       name: SwitchBot
@@ -3368,7 +3368,7 @@ stack:
       - Hubitat Elevation
       band: thin
       in_catalog: true
-      kin_score: 33.2
+      kin_score: 34.0
       mcp:
         status: none
       name: Bond (fan / shade bridge)
@@ -3391,7 +3391,7 @@ stack:
       - Hubitat Elevation
       band: minimal
       in_catalog: true
-      kin_score: 2.5
+      kin_score: 2.8
       mcp:
         status: unknown
       name: Lutron (Caseta)
@@ -3408,12 +3408,12 @@ stack:
       tier: declared
       url: /providers/lutron/
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - openHAB
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3435,7 +3435,7 @@ stack:
       - openHAB
       band: emerging
       in_catalog: true
-      kin_score: 11.7
+      kin_score: 11.8
       mcp:
         status: unknown
       name: Warmup (underfloor heating)
@@ -3451,12 +3451,12 @@ stack:
       tier: observed
       url: /providers/warmup/
     - agent_band: agent-ready
-      agent_readiness: 33.3
+      agent_readiness: 34.3
       apps:
       - Homebridge
       band: strong
       in_catalog: true
-      kin_score: 56.4
+      kin_score: 57.3
       mcp:
         status: none
       name: Airthings
@@ -3472,12 +3472,12 @@ stack:
       tier: declared
       url: /providers/airthings/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 33.7
       apps:
       - SmartThings
       band: developing
       in_catalog: true
-      kin_score: 41.9
+      kin_score: 42.9
       mcp:
         source: https://github.com/aqara/aqara-mcp-server
         status: verified
@@ -3499,7 +3499,7 @@ stack:
       - Hubitat Elevation
       band: thin
       in_catalog: true
-      kin_score: 32.1
+      kin_score: 32.6
       mcp:
         status: none
       name: SharpTools
@@ -3520,7 +3520,7 @@ stack:
       - Homebridge
       band: emerging
       in_catalog: true
-      kin_score: 19.2
+      kin_score: 19.6
       mcp:
         status: unknown
       name: Rain Bird
@@ -3536,33 +3536,33 @@ stack:
       tier: declared
       url: /providers/rainbird/
     - agent_band: human-only
-      agent_readiness: 4.4
+      agent_readiness: 0.0
       apps:
-      - Homebridge
+      - SmartThings
       band: emerging
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 14.0
       mcp:
-        status: unknown
-      name: Meross
-      slug: meross
+        status: none
+      name: Eve Systems
+      slug: eve-systems
       sources:
-      - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
+      - https://www.smartthings.com/works-with-smartthings
       status: profiled
       tags:
-      - Automation
-      - Consumer
+      - Company
+      - Home Kit
       - IoT
       - Smart Home
       tier: declared
-      url: /providers/meross/
+      url: /providers/eve-systems/
     - agent_band: human-only
       agent_readiness: 4.4
       apps:
       - Homebridge
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 16.7
+      kin_score: 10.9
       mcp:
         status: none
       name: eWeLink (ITEAD / Sonoff)
@@ -3578,33 +3578,33 @@ stack:
       tier: declared
       url: /providers/ewelink/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 4.4
       apps:
-      - SmartThings
-      band: emerging
+      - Homebridge
+      band: minimal
       in_catalog: true
-      kin_score: 13.6
+      kin_score: 9.9
       mcp:
-        status: none
-      name: Eve Systems
-      slug: eve-systems
+        status: unknown
+      name: Meross
+      slug: meross
       sources:
-      - https://www.smartthings.com/works-with-smartthings
+      - https://github.com/homebridge/homebridge/wiki/Verified-Plugins
       status: profiled
       tags:
-      - Company
-      - HomeKit
+      - Automation
+      - Consumer
       - IoT
       - Smart Home
       tier: declared
-      url: /providers/eve-systems/
+      url: /providers/meross/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Homebridge
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 5.4
       mcp:
         status: unknown
       name: iRobot
@@ -3625,7 +3625,7 @@ stack:
       - Homebridge
       band: minimal
       in_catalog: true
-      kin_score: 3.8
+      kin_score: 4.0
       mcp:
         status: unknown
       name: LG ThinQ
@@ -3646,7 +3646,7 @@ stack:
       - Homebridge
       band: minimal
       in_catalog: true
-      kin_score: 2.2
+      kin_score: 2.7
       mcp:
         status: unknown
       name: Chamberlain myQ
@@ -3679,7 +3679,7 @@ stack:
       - openHAB
       band: developing
       in_catalog: true
-      kin_score: 45.1
+      kin_score: 44.9
       mcp:
         status: none
       name: Ring
@@ -3703,7 +3703,7 @@ stack:
       - Homebridge
       band: emerging
       in_catalog: true
-      kin_score: 23.1
+      kin_score: 23.6
       mcp:
         status: none
       name: SimpliSafe
@@ -3726,7 +3726,7 @@ stack:
       - Homebridge
       band: emerging
       in_catalog: true
-      kin_score: 19.7
+      kin_score: 18.9
       mcp:
         status: unknown
       name: EZVIZ
@@ -3762,12 +3762,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-aware
-      agent_readiness: 20.4
+      agent_readiness: 20.8
       apps:
       - Home Assistant
       band: thin
       in_catalog: true
-      kin_score: 30.7
+      kin_score: 37.6
       mcp:
         status: none
       name: Reolink
@@ -3788,7 +3788,7 @@ stack:
       - Homebridge
       band: emerging
       in_catalog: true
-      kin_score: 14.3
+      kin_score: 14.6
       mcp:
         status: unknown
       name: eufy (Anker)
@@ -3811,15 +3811,15 @@ stack:
       url: /capabilities/home-network-dns-filtering/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 33.3
+    - agent_band: agent-native
+      agent_readiness: 45.8
       apps:
       - Home Assistant
       - Hubitat Elevation
       - openHAB
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.3
+      kin_score: 61.1
       mcp:
         status: none
       name: Ubiquiti UniFi
@@ -3842,7 +3842,7 @@ stack:
       - Home Assistant
       band: emerging
       in_catalog: true
-      kin_score: 20.5
+      kin_score: 20.7
       mcp:
         status: none
       name: NETGEAR
@@ -3873,7 +3873,7 @@ stack:
       - openHAB
       band: developing
       in_catalog: true
-      kin_score: 49.5
+      kin_score: 50.1
       mcp:
         status: none
       name: Tibber
@@ -3884,7 +3884,7 @@ stack:
       - https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.tibber
       status: profiled
       tags:
-      - ElectricityPricing
+      - Electricity Pricing
       - Energy
       - Smart Home
       - Smart Meter
@@ -3904,7 +3904,7 @@ stack:
       - openHAB
       band: developing
       in_catalog: true
-      kin_score: 46.9
+      kin_score: 47.8
       mcp:
         status: unknown
       name: Tesla Energy (Powerwall)
@@ -3920,12 +3920,12 @@ stack:
       tier: observed
       url: /providers/tesla-energy/
     - agent_band: agent-ready
-      agent_readiness: 32.6
+      agent_readiness: 32.7
       apps:
       - openHAB
       band: developing
       in_catalog: true
-      kin_score: 45.0
+      kin_score: 44.7
       mcp:
         source: https://docs.evcc.io/en/integrations/mcp.md
         status: verified
@@ -3942,12 +3942,12 @@ stack:
       tier: observed
       url: /providers/evcc/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 34.7
       apps:
       - Homebridge
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.6
+      kin_score: 65.1
       mcp:
         status: none
       name: Enphase Envoy
@@ -3971,14 +3971,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 63.2
+      agent_readiness: 62.7
       apps:
       - Home Assistant
       - Homebridge
       - openHAB
       band: strong
       in_catalog: true
-      kin_score: 56.7
+      kin_score: 58.2
       mcp:
         status: none
       name: Plex
@@ -4004,14 +4004,14 @@ stack:
       via_parent: Connected Vehicles
     providers:
     - agent_band: agent-aware
-      agent_readiness: 22.3
+      agent_readiness: 26.3
       apps:
       - Home Assistant
       - Homebridge
       - openHAB
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.8
+      kin_score: 40.2
       mcp:
         status: none
       name: Tesla (Fleet API)
@@ -4037,13 +4037,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.3
       apps:
       - Home Assistant
       - openHAB
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 62.1
       mcp:
         source: https://mcp.openweathermap.org/
         status: verified
@@ -4086,13 +4086,13 @@ stack:
       via_parent: Audio & Music
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 42.1
       apps:
       - Home Assistant
       - openHAB
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 62.0
       mcp:
         status: none
       name: Spotify
@@ -4117,12 +4117,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 22.5
+      agent_readiness: 18.9
       apps:
       - Home Assistant
       band: thin
       in_catalog: true
-      kin_score: 32.1
+      kin_score: 29.5
       mcp:
         status: none
       name: OctoPrint
@@ -4145,13 +4145,13 @@ stack:
       url: /capabilities/wearable-health-data-sync/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.4
+    - agent_band: agent-ready
+      agent_readiness: 46.7
       apps:
       - Home Assistant
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.4
+      kin_score: 51.4
       mcp:
         status: none
       name: Withings
@@ -4183,7 +4183,7 @@ stack:
       - openHAB
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 27.9
       mcp:
         status: none
       name: Pushover
@@ -4200,12 +4200,12 @@ stack:
       tier: observed
       url: /providers/pushover/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Home Assistant
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -4227,7 +4227,7 @@ stack:
       - openHAB
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 15.4
       mcp:
         status: none
       name: ntfy
@@ -4251,13 +4251,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Home Assistant
       - openHAB
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram Bot API
@@ -4282,12 +4282,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Home Assistant
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -4312,12 +4312,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Home Assistant
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -4342,12 +4342,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.4
+      agent_readiness: 44.0
       apps:
       - Home Assistant
-      band: emerging
+      band: developing
       in_catalog: true
-      kin_score: 24.1
+      kin_score: 51.7
       mcp:
         source: https://github.com/IFTTT/ifttt-plugins
         status: verified
@@ -4374,13 +4374,13 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Frigate
       - Home Assistant
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -4398,13 +4398,13 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 43.2
       apps:
       - Frigate
       - Home Assistant
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 74.3
       mcp:
         status: none
       name: Google Gemini
@@ -4421,12 +4421,12 @@ stack:
       tier: observed
       url: /providers/google-gemini/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - Home Assistant
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -4443,12 +4443,12 @@ stack:
       tier: observed
       url: /providers/anthropic/
     - agent_band: agent-ready
-      agent_readiness: 29.9
+      agent_readiness: 30.7
       apps:
       - Frigate
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.3
+      kin_score: 63.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -4472,14 +4472,14 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 41.3
       apps:
       - Frigate
       - Home Assistant
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 50.8
       mcp:
         status: none
       name: Ollama
@@ -4504,12 +4504,12 @@ stack:
       via_parent: Speech & Voice
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 31.5
       apps:
       - Home Assistant
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 76.4
       mcp:
         status: none
       name: Amazon Polly
@@ -4525,12 +4525,12 @@ stack:
       tier: observed
       url: /providers/amazon-polly/
     - agent_band: agent-ready
-      agent_readiness: 33.9
+      agent_readiness: 36.4
       apps:
       - Home Assistant
       band: exemplar
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 72.8
       mcp:
         status: none
       name: Google Translate TTS
@@ -4557,7 +4557,7 @@ summary:
     unchecked: 2
     verified: 15
   mcp_verified: 15
-  mean_kin_score: 34.8
+  mean_kin_score: 37.3
   observed: 65
   queued: 2
   reference_apps: 6

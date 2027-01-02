@@ -36,11 +36,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: minimal
+    agent_band: agent-aware
+    agent_readiness: 14.8
+    band: emerging
     in_catalog: true
-    kin_score: 3.0
+    kin_score: 17.4
     mcp: &id001
       status: unknown
     slug: realtor-com
@@ -64,11 +64,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/real-estate-home-search/homeharvest/
 providers:
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: minimal
+- agent_band: agent-aware
+  agent_readiness: 14.8
+  band: emerging
   in_catalog: true
-  kin_score: 3.0
+  kin_score: 17.4
   mcp: *id001
   name: Realtor.com
   slug: realtor-com

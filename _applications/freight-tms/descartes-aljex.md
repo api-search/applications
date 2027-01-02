@@ -155,10 +155,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 23.5
+    kin_score: 22.9
     mcp: &id003
       status: unchecked
     slug: 123loadboard
@@ -184,11 +184,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 29.7
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 38.7
+    band: strong
     in_catalog: true
-    kin_score: 51.7
+    kin_score: 56.5
     mcp: &id005
       source: https://developer.bill.com/docs/bill-mcp-server
       status: verified
@@ -216,10 +216,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.9
+    kin_score: 9.3
     mcp: &id007
       status: unchecked
     slug: breakthrough-fuel
@@ -246,10 +246,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.5
+    kin_score: 15.6
     mcp: &id009
       status: unchecked
     slug: carrier1
@@ -279,7 +279,7 @@ integrations:
     agent_readiness: 2.1
     band: minimal
     in_catalog: true
-    kin_score: 6.9
+    kin_score: 7.5
     mcp: &id011
       status: unknown
     slug: corpay
@@ -306,10 +306,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.9
-    band: thin
+    agent_readiness: 26.6
+    band: developing
     in_catalog: true
-    kin_score: 28.1
+    kin_score: 46.3
     mcp: &id013
       source: https://developer.dat.com/mcp
       status: verified
@@ -337,10 +337,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.2
+    agent_readiness: 24.7
     band: developing
     in_catalog: true
-    kin_score: 49.4
+    kin_score: 50.9
     mcp: &id015
       status: unknown
     slug: denim
@@ -370,7 +370,7 @@ integrations:
     agent_readiness: 26.8
     band: developing
     in_catalog: true
-    kin_score: 42.2
+    kin_score: 45.0
     mcp: &id017
       status: unknown
     slug: descartes
@@ -397,10 +397,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.0
+    agent_readiness: 32.9
     band: thin
     in_catalog: true
-    kin_score: 31.9
+    kin_score: 34.9
     mcp: &id019
       status: unchecked
     slug: direct-freight
@@ -427,10 +427,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 18.0
+    kin_score: 18.3
     mcp: &id021
       status: unchecked
     slug: epaymanager
@@ -460,7 +460,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 12.9
+    kin_score: 12.0
     mcp: &id023
       status: unchecked
     slug: fleetworks
@@ -513,10 +513,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.0
+    kin_score: 11.7
     mcp: &id027
       status: unchecked
     slug: haulpay
@@ -542,17 +542,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: agent-aware
+    agent_readiness: 10.6
+    band: emerging
+    in_catalog: true
+    kin_score: 19.6
     mcp: &id029
       status: unchecked
     slug: highway
-    status: queued for profiling
-    tags: &id030 []
-    url: null
+    status: profiled
+    tags: &id030
+    - Carrier Identity
+    - Compliance
+    - Freight
+    - Transportation
+    url: /providers/highway/
   layer: domain
   name: Highway
   provider: highway
@@ -572,7 +576,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.5
+    kin_score: 13.2
     mcp: &id031
       status: unchecked
     slug: kleinschmidt
@@ -625,10 +629,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.6
+    agent_readiness: 37.9
     band: exemplar
     in_catalog: true
-    kin_score: 67.7
+    kin_score: 68.1
     mcp: &id035
       source: https://github.com/microsoft/Dataverse-MCP
       status: verified
@@ -659,7 +663,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.7
+    kin_score: 10.2
     mcp: &id037
       status: none
     slug: wex
@@ -691,21 +695,21 @@ providers:
   tags: *id002
   url: /providers/1099-pro/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 23.5
+  kin_score: 22.9
   mcp: *id003
   name: 123Loadboard
   slug: 123loadboard
   status: profiled
   tags: *id004
   url: /providers/123loadboard/
-- agent_band: agent-ready
-  agent_readiness: 29.7
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 38.7
+  band: strong
   in_catalog: true
-  kin_score: 51.7
+  kin_score: 56.5
   mcp: *id005
   name: BILL
   slug: bill
@@ -713,10 +717,10 @@ providers:
   tags: *id006
   url: /providers/bill/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.9
+  kin_score: 9.3
   mcp: *id007
   name: Breakthrough Fuel
   slug: breakthrough-fuel
@@ -724,10 +728,10 @@ providers:
   tags: *id008
   url: /providers/breakthrough-fuel/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.5
+  kin_score: 15.6
   mcp: *id009
   name: Carrier1
   slug: carrier1
@@ -738,7 +742,7 @@ providers:
   agent_readiness: 2.1
   band: minimal
   in_catalog: true
-  kin_score: 6.9
+  kin_score: 7.5
   mcp: *id011
   name: Corpay
   slug: corpay
@@ -746,10 +750,10 @@ providers:
   tags: *id012
   url: /providers/corpay/
 - agent_band: agent-aware
-  agent_readiness: 23.9
-  band: thin
+  agent_readiness: 26.6
+  band: developing
   in_catalog: true
-  kin_score: 28.1
+  kin_score: 46.3
   mcp: *id013
   name: DAT Freight & Analytics
   slug: dat-freight
@@ -757,10 +761,10 @@ providers:
   tags: *id014
   url: /providers/dat-freight/
 - agent_band: agent-aware
-  agent_readiness: 25.2
+  agent_readiness: 24.7
   band: developing
   in_catalog: true
-  kin_score: 49.4
+  kin_score: 50.9
   mcp: *id015
   name: Denim
   slug: denim
@@ -771,7 +775,7 @@ providers:
   agent_readiness: 26.8
   band: developing
   in_catalog: true
-  kin_score: 42.2
+  kin_score: 45.0
   mcp: *id017
   name: Descartes Systems Group
   slug: descartes
@@ -779,10 +783,10 @@ providers:
   tags: *id018
   url: /providers/descartes/
 - agent_band: agent-ready
-  agent_readiness: 29.0
+  agent_readiness: 32.9
   band: thin
   in_catalog: true
-  kin_score: 31.9
+  kin_score: 34.9
   mcp: *id019
   name: Direct Freight
   slug: direct-freight
@@ -790,10 +794,10 @@ providers:
   tags: *id020
   url: /providers/direct-freight/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 18.0
+  kin_score: 18.3
   mcp: *id021
   name: EpayManager
   slug: epaymanager
@@ -804,7 +808,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 12.9
+  kin_score: 12.0
   mcp: *id023
   name: FleetWorks
   slug: fleetworks
@@ -823,32 +827,32 @@ providers:
   tags: *id026
   url: null
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.0
+  kin_score: 11.7
   mcp: *id027
   name: HaulPay
   slug: haulpay
   status: profiled
   tags: *id028
   url: /providers/haulpay/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: agent-aware
+  agent_readiness: 10.6
+  band: emerging
+  in_catalog: true
+  kin_score: 19.6
   mcp: *id029
   name: Highway
   slug: highway
-  status: queued for profiling
+  status: profiled
   tags: *id030
-  url: null
+  url: /providers/highway/
 - agent_band: human-only
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.5
+  kin_score: 13.2
   mcp: *id031
   name: Kleinschmidt
   slug: kleinschmidt
@@ -867,10 +871,10 @@ providers:
   tags: *id034
   url: null
 - agent_band: agent-ready
-  agent_readiness: 37.6
+  agent_readiness: 37.9
   band: exemplar
   in_catalog: true
-  kin_score: 67.7
+  kin_score: 68.1
   mcp: *id035
   name: Microsoft Dynamics GP
   slug: microsoft-dynamics-365
@@ -881,7 +885,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.7
+  kin_score: 10.2
   mcp: *id037
   name: WEX
   slug: wex

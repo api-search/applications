@@ -110,10 +110,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.6
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 52.7
     mcp: &id001
       status: none
     slug: discord
@@ -143,7 +143,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 21.4
+    kin_score: 21.2
     mcp: &id003
       status: none
     slug: emby
@@ -173,7 +173,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.9
+    kin_score: 11.1
     mcp: &id005
       source: https://gotify.net/docs/mcp
       status: verified
@@ -201,10 +201,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: minimal
     in_catalog: true
-    kin_score: 4.5
+    kin_score: 3.0
     mcp: &id007
       status: unknown
     slug: headphones
@@ -233,7 +233,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.8
+    kin_score: 11.0
     mcp: &id009
       status: unknown
     slug: joaoapps-join
@@ -257,10 +257,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: emerging
     in_catalog: true
-    kin_score: 21.4
+    kin_score: 20.5
     mcp: &id011
       status: none
     slug: kodi
@@ -286,11 +286,11 @@ integrations:
     via_parent: Audio & Music
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.9
+    agent_band: agent-ready
+    agent_readiness: 31.8
     band: strong
     in_catalog: true
-    kin_score: 54.4
+    kin_score: 57.3
     mcp: &id013
       status: none
     slug: lastfm
@@ -317,10 +317,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_readiness: 21.0
     band: thin
     in_catalog: true
-    kin_score: 31.6
+    kin_score: 33.4
     mcp: &id015
       source: https://github.com/mailgun/mailgun-mcp-server
       status: verified
@@ -347,11 +347,11 @@ integrations:
     via_parent: Audio & Music
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.2
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 33.4
+    band: developing
     in_catalog: true
-    kin_score: 38.2
+    kin_score: 45.4
     mcp: &id017
       status: none
     slug: musicbrainz
@@ -381,7 +381,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.2
+    kin_score: 2.4
     mcp: &id019
       source: https://notifiarr.com/api/mcp
       status: documented
@@ -412,7 +412,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.5
+    kin_score: 15.4
     mcp: &id021
       status: none
     slug: ntfy
@@ -439,10 +439,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 63.2
+    agent_readiness: 62.7
     band: strong
     in_catalog: true
-    kin_score: 56.7
+    kin_score: 58.2
     mcp: &id023
       status: none
     slug: plex
@@ -472,7 +472,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.0
+    kin_score: 8.4
     mcp: &id025
       status: unknown
     slug: prowl
@@ -502,7 +502,7 @@ integrations:
     agent_readiness: 24.4
     band: thin
     in_catalog: true
-    kin_score: 30.2
+    kin_score: 28.8
     mcp: &id027
       status: none
     slug: pushbullet
@@ -532,7 +532,7 @@ integrations:
     agent_readiness: 33.6
     band: developing
     in_catalog: true
-    kin_score: 45.9
+    kin_score: 45.7
     mcp: &id029
       status: unknown
     slug: pushcut
@@ -562,7 +562,7 @@ integrations:
     agent_readiness: 21.6
     band: thin
     in_catalog: true
-    kin_score: 28.1
+    kin_score: 27.9
     mcp: &id031
       status: none
     slug: pushover
@@ -589,10 +589,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
+    agent_readiness: 40.3
     band: exemplar
     in_catalog: true
-    kin_score: 84.0
+    kin_score: 84.3
     mcp: &id033
       status: none
     slug: sendgrid
@@ -619,10 +619,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.3
+    agent_readiness: 24.7
     band: developing
     in_catalog: true
-    kin_score: 43.2
+    kin_score: 45.3
     mcp: &id035
       status: none
     slug: signal
@@ -648,17 +648,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: agent-ready
+    agent_readiness: 50.4
+    band: developing
+    in_catalog: true
+    kin_score: 54.2
     mcp: &id037
       status: unchecked
     slug: simplepush
-    status: queued for profiling
-    tags: &id038 []
-    url: null
+    status: profiled
+    tags: &id038
+    - Company
+    - Field Service Management
+    - Mobile
+    - Push Notifications
+    url: /providers/simplepush/
   layer: common
   name: Simplepush
   provider: simplepush
@@ -675,10 +679,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id039
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -706,10 +710,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.7
-    band: developing
+    agent_readiness: 42.1
+    band: strong
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 62.0
     mcp: &id041
       status: none
     slug: spotify
@@ -736,10 +740,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.3
+    agent_readiness: 19.4
     band: emerging
     in_catalog: true
-    kin_score: 12.0
+    kin_score: 12.6
     mcp: &id043
       status: none
     slug: synology
@@ -766,10 +770,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id045
       status: none
     slug: telegram
@@ -796,10 +800,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.9
+    agent_readiness: 63.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.1
     mcp: &id047
       source: https://github.com/xdevplatform/xmcp
       status: verified
@@ -825,10 +829,10 @@ noindex: false
 permalink: /applications/music-streaming/lidarr/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.6
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 52.7
   mcp: *id001
   name: Discord
   slug: discord
@@ -839,7 +843,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 21.4
+  kin_score: 21.2
   mcp: *id003
   name: Emby
   slug: emby
@@ -850,7 +854,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.9
+  kin_score: 11.1
   mcp: *id005
   name: Gotify
   slug: gotify
@@ -858,10 +862,10 @@ providers:
   tags: *id006
   url: /providers/gotify/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: minimal
   in_catalog: true
-  kin_score: 4.5
+  kin_score: 3.0
   mcp: *id007
   name: Headphones
   slug: headphones
@@ -872,7 +876,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.8
+  kin_score: 11.0
   mcp: *id009
   name: Join (joaoapps)
   slug: joaoapps-join
@@ -880,21 +884,21 @@ providers:
   tags: *id010
   url: /providers/joaoapps-join/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: emerging
   in_catalog: true
-  kin_score: 21.4
+  kin_score: 20.5
   mcp: *id011
   name: Kodi
   slug: kodi
   status: profiled
   tags: *id012
   url: /providers/kodi/
-- agent_band: agent-aware
-  agent_readiness: 25.9
+- agent_band: agent-ready
+  agent_readiness: 31.8
   band: strong
   in_catalog: true
-  kin_score: 54.4
+  kin_score: 57.3
   mcp: *id013
   name: Last.fm
   slug: lastfm
@@ -902,21 +906,21 @@ providers:
   tags: *id014
   url: /providers/lastfm/
 - agent_band: agent-aware
-  agent_readiness: 19.2
+  agent_readiness: 21.0
   band: thin
   in_catalog: true
-  kin_score: 31.6
+  kin_score: 33.4
   mcp: *id015
   name: Mailgun
   slug: mailgun
   status: profiled
   tags: *id016
   url: /providers/mailgun/
-- agent_band: agent-aware
-  agent_readiness: 27.2
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 33.4
+  band: developing
   in_catalog: true
-  kin_score: 38.2
+  kin_score: 45.4
   mcp: *id017
   name: MusicBrainz
   slug: musicbrainz
@@ -927,7 +931,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.2
+  kin_score: 2.4
   mcp: *id019
   name: Notifiarr
   slug: notifiarr
@@ -938,7 +942,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.5
+  kin_score: 15.4
   mcp: *id021
   name: ntfy
   slug: ntfy
@@ -946,10 +950,10 @@ providers:
   tags: *id022
   url: /providers/ntfy/
 - agent_band: agent-ready
-  agent_readiness: 63.2
+  agent_readiness: 62.7
   band: strong
   in_catalog: true
-  kin_score: 56.7
+  kin_score: 58.2
   mcp: *id023
   name: Plex
   slug: plex
@@ -960,7 +964,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.0
+  kin_score: 8.4
   mcp: *id025
   name: Prowl
   slug: prowl
@@ -971,7 +975,7 @@ providers:
   agent_readiness: 24.4
   band: thin
   in_catalog: true
-  kin_score: 30.2
+  kin_score: 28.8
   mcp: *id027
   name: Pushbullet
   slug: pushbullet
@@ -982,7 +986,7 @@ providers:
   agent_readiness: 33.6
   band: developing
   in_catalog: true
-  kin_score: 45.9
+  kin_score: 45.7
   mcp: *id029
   name: Pushcut
   slug: pushcut
@@ -993,7 +997,7 @@ providers:
   agent_readiness: 21.6
   band: thin
   in_catalog: true
-  kin_score: 28.1
+  kin_score: 27.9
   mcp: *id031
   name: Pushover
   slug: pushover
@@ -1001,10 +1005,10 @@ providers:
   tags: *id032
   url: /providers/pushover/
 - agent_band: agent-ready
-  agent_readiness: 40.7
+  agent_readiness: 40.3
   band: exemplar
   in_catalog: true
-  kin_score: 84.0
+  kin_score: 84.3
   mcp: *id033
   name: SendGrid
   slug: sendgrid
@@ -1012,32 +1016,32 @@ providers:
   tags: *id034
   url: /providers/sendgrid/
 - agent_band: agent-aware
-  agent_readiness: 20.3
+  agent_readiness: 24.7
   band: developing
   in_catalog: true
-  kin_score: 43.2
+  kin_score: 45.3
   mcp: *id035
   name: Signal
   slug: signal
   status: profiled
   tags: *id036
   url: /providers/signal/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: agent-ready
+  agent_readiness: 50.4
+  band: developing
+  in_catalog: true
+  kin_score: 54.2
   mcp: *id037
   name: Simplepush
   slug: simplepush
-  status: queued for profiling
+  status: profiled
   tags: *id038
-  url: null
+  url: /providers/simplepush/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id039
   name: Slack
   slug: slack
@@ -1045,10 +1049,10 @@ providers:
   tags: *id040
   url: /providers/slack/
 - agent_band: agent-ready
-  agent_readiness: 32.7
-  band: developing
+  agent_readiness: 42.1
+  band: strong
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 62.0
   mcp: *id041
   name: Spotify
   slug: spotify
@@ -1056,10 +1060,10 @@ providers:
   tags: *id042
   url: /providers/spotify/
 - agent_band: agent-aware
-  agent_readiness: 18.3
+  agent_readiness: 19.4
   band: emerging
   in_catalog: true
-  kin_score: 12.0
+  kin_score: 12.6
   mcp: *id043
   name: Synology
   slug: synology
@@ -1067,10 +1071,10 @@ providers:
   tags: *id044
   url: /providers/synology/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id045
   name: Telegram
   slug: telegram
@@ -1078,10 +1082,10 @@ providers:
   tags: *id046
   url: /providers/telegram/
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   mcp: *id047
   name: X (Twitter)
   slug: x

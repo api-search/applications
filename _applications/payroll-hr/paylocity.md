@@ -55,10 +55,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id001
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -85,11 +85,11 @@ integrations:
     via_parent: Photo & Image Libraries
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.8
+    agent_band: agent-ready
+    agent_readiness: 32.2
     band: strong
     in_catalog: true
-    kin_score: 56.0
+    kin_score: 63.8
     mcp: &id003
       status: none
     slug: giphy
@@ -115,11 +115,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.9
+    agent_band: agent-native
+    agent_readiness: 39.3
     band: strong
     in_catalog: true
-    kin_score: 55.6
+    kin_score: 54.8
     mcp: &id005
       source: https://github.com/IABTechLab/agentic-real-time-framework
       status: verified
@@ -147,10 +147,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 34.3
     band: strong
     in_catalog: true
-    kin_score: 57.0
+    kin_score: 58.1
     mcp: &id007
       source: https://support.pendo.io/hc/en-us/articles/41102236924955
       status: verified
@@ -176,32 +176,32 @@ noindex: false
 permalink: /applications/payroll-hr/paylocity/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id001
   name: Firebase (Crashlytics / Analytics)
   slug: google-firebase
   status: profiled
   tags: *id002
   url: /providers/google-firebase/
-- agent_band: agent-aware
-  agent_readiness: 26.8
+- agent_band: agent-ready
+  agent_readiness: 32.2
   band: strong
   in_catalog: true
-  kin_score: 56.0
+  kin_score: 63.8
   mcp: *id003
   name: GIPHY
   slug: giphy
   status: profiled
   tags: *id004
   url: /providers/giphy/
-- agent_band: agent-ready
-  agent_readiness: 36.9
+- agent_band: agent-native
+  agent_readiness: 39.3
   band: strong
   in_catalog: true
-  kin_score: 55.6
+  kin_score: 54.8
   mcp: *id005
   name: IAB Open Measurement
   slug: iab-tech-lab
@@ -209,10 +209,10 @@ providers:
   tags: *id006
   url: /providers/iab-tech-lab/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 34.3
   band: strong
   in_catalog: true
-  kin_score: 57.0
+  kin_score: 58.1
   mcp: *id007
   name: Pendo
   slug: pendoio

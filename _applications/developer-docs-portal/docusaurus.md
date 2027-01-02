@@ -67,10 +67,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.9
+    agent_readiness: 66.8
     band: exemplar
     in_catalog: true
-    kin_score: 81.1
+    kin_score: 83.3
     mcp: &id002
       status: none
     slug: algolia
@@ -97,10 +97,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id006
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -128,10 +128,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id008
       status: none
     slug: google-tag-manager
@@ -158,10 +158,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 50.0
-    band: strong
+    agent_readiness: 57.1
+    band: exemplar
     in_catalog: true
-    kin_score: 63.1
+    kin_score: 70.9
     mcp: &id012
       source: https://vercel.com/docs/mcp/vercel-mcp
       status: verified
@@ -189,10 +189,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id004
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -220,10 +220,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.9
+    agent_readiness: 56.8
     band: exemplar
     in_catalog: true
-    kin_score: 72.2
+    kin_score: 73.4
     mcp: &id010
       source: https://github.com/netlify/netlify-mcp
       status: verified
@@ -264,10 +264,10 @@ noindex: false
 permalink: /applications/developer-docs-portal/docusaurus/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 61.9
+  agent_readiness: 66.8
   band: exemplar
   in_catalog: true
-  kin_score: 81.1
+  kin_score: 83.3
   mcp: *id002
   name: Algolia DocSearch
   slug: algolia
@@ -275,10 +275,10 @@ providers:
   tags: *id003
   url: /providers/algolia/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id004
   name: GitHub Pages
   slug: github
@@ -286,10 +286,10 @@ providers:
   tags: *id005
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id006
   name: Google Analytics (gtag)
   slug: google-analytics
@@ -297,10 +297,10 @@ providers:
   tags: *id007
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id008
   name: Google Tag Manager
   slug: google-tag-manager
@@ -308,10 +308,10 @@ providers:
   tags: *id009
   url: /providers/google-tag-manager/
 - agent_band: agent-ready
-  agent_readiness: 58.9
+  agent_readiness: 56.8
   band: exemplar
   in_catalog: true
-  kin_score: 72.2
+  kin_score: 73.4
   mcp: *id010
   name: Netlify
   slug: netlify
@@ -319,10 +319,10 @@ providers:
   tags: *id011
   url: /providers/netlify/
 - agent_band: agent-ready
-  agent_readiness: 50.0
-  band: strong
+  agent_readiness: 57.1
+  band: exemplar
   in_catalog: true
-  kin_score: 63.1
+  kin_score: 70.9
   mcp: *id012
   name: Vercel Analytics
   slug: vercel

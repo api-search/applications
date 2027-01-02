@@ -65,7 +65,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 17.5
+    kin_score: 17.6
     mcp: &id001
       status: unknown
     slug: answering-legal
@@ -92,10 +92,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.9
+    agent_readiness: 57.9
     band: exemplar
     in_catalog: true
-    kin_score: 72.5
+    kin_score: 72.3
     mcp: &id003
       source: https://docs.birdeye.com/mcp/introduction
       status: verified
@@ -126,7 +126,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.7
+    kin_score: 22.8
     mcp: &id005
       status: none
     slug: collbox
@@ -153,10 +153,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.8
+    agent_readiness: 1.0
     band: emerging
     in_catalog: true
-    kin_score: 25.4
+    kin_score: 25.8
     mcp: &id007
       status: unknown
     slug: vxt
@@ -184,7 +184,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 17.5
+  kin_score: 17.6
   mcp: *id001
   name: Answering Legal
   slug: answering-legal
@@ -192,10 +192,10 @@ providers:
   tags: *id002
   url: /providers/answering-legal/
 - agent_band: agent-ready
-  agent_readiness: 59.9
+  agent_readiness: 57.9
   band: exemplar
   in_catalog: true
-  kin_score: 72.5
+  kin_score: 72.3
   mcp: *id003
   name: Birdeye
   slug: birdeye
@@ -206,7 +206,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.7
+  kin_score: 22.8
   mcp: *id005
   name: CollBox
   slug: collbox
@@ -214,10 +214,10 @@ providers:
   tags: *id006
   url: /providers/collbox/
 - agent_band: human-only
-  agent_readiness: 3.8
+  agent_readiness: 1.0
   band: emerging
   in_catalog: true
-  kin_score: 25.4
+  kin_score: 25.8
   mcp: *id007
   name: VXT
   slug: vxt

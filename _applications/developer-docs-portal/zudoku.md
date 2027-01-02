@@ -88,10 +88,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.5
+    agent_readiness: 48.9
     band: exemplar
     in_catalog: true
-    kin_score: 71.8
+    kin_score: 85.0
     mcp: &id002
       source: https://auth0.com/docs/get-started/auth0-mcp-server
       status: verified
@@ -119,10 +119,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id004
       status: none
     slug: microsoft-entra
@@ -149,10 +149,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 51.9
+    agent_readiness: 72.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.4
+    kin_score: 82.0
     mcp: &id006
       source: https://github.com/clerk/mcp-tools
       status: verified
@@ -180,10 +180,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id008
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -211,10 +211,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.7
+    agent_readiness: 28.0
     band: thin
     in_catalog: true
-    kin_score: 31.4
+    kin_score: 33.3
     mcp: &id010
       source: https://docs.inkeep.com/talk-to-your-agents/mcp-server
       status: verified
@@ -256,11 +256,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id012
       source: https://github.com/PostHog/mcp
       status: verified
@@ -288,10 +288,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id014
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -318,11 +318,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 48.2
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 61.8
+    band: exemplar
     in_catalog: true
-    kin_score: 49.4
+    kin_score: 77.3
     mcp: &id016
       source: https://github.com/supabase/mcp
       status: verified
@@ -350,10 +350,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 57.2
+    agent_readiness: 62.5
     band: exemplar
     in_catalog: true
-    kin_score: 72.8
+    kin_score: 74.7
     mcp: &id018
       source: https://dev.zuplo.com/mcp
       status: verified
@@ -379,10 +379,10 @@ noindex: false
 permalink: /applications/developer-docs-portal/zudoku/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.5
+  agent_readiness: 48.9
   band: exemplar
   in_catalog: true
-  kin_score: 71.8
+  kin_score: 85.0
   mcp: *id002
   name: Auth0
   slug: auth0
@@ -390,10 +390,10 @@ providers:
   tags: *id003
   url: /providers/auth0/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id004
   name: Azure AD B2C
   slug: microsoft-entra
@@ -401,10 +401,10 @@ providers:
   tags: *id005
   url: /providers/microsoft-entra/
 - agent_band: agent-native
-  agent_readiness: 51.9
+  agent_readiness: 72.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.4
+  kin_score: 82.0
   mcp: *id006
   name: Clerk
   slug: clerk-com
@@ -412,10 +412,10 @@ providers:
   tags: *id007
   url: /providers/clerk-com/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id008
   name: Firebase Auth
   slug: google-firebase
@@ -423,21 +423,21 @@ providers:
   tags: *id009
   url: /providers/google-firebase/
 - agent_band: agent-aware
-  agent_readiness: 23.7
+  agent_readiness: 28.0
   band: thin
   in_catalog: true
-  kin_score: 31.4
+  kin_score: 33.3
   mcp: *id010
   name: Inkeep
   slug: inkeep
   status: profiled
   tags: *id011
   url: /providers/inkeep/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id012
   name: PostHog
   slug: posthog
@@ -445,21 +445,21 @@ providers:
   tags: *id013
   url: /providers/posthog/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id014
   name: Sentry
   slug: sentry-system
   status: profiled
   tags: *id015
   url: /providers/sentry-system/
-- agent_band: agent-ready
-  agent_readiness: 48.2
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 61.8
+  band: exemplar
   in_catalog: true
-  kin_score: 49.4
+  kin_score: 77.3
   mcp: *id016
   name: Supabase Auth
   slug: supabase
@@ -467,10 +467,10 @@ providers:
   tags: *id017
   url: /providers/supabase/
 - agent_band: agent-ready
-  agent_readiness: 57.2
+  agent_readiness: 62.5
   band: exemplar
   in_catalog: true
-  kin_score: 72.8
+  kin_score: 74.7
   mcp: *id018
   name: Zuplo
   slug: zuplo

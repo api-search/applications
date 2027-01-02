@@ -74,11 +74,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -106,10 +106,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id003
       source: https://github.com/microsoft/mcp
       status: verified
@@ -137,10 +137,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.3
-    band: thin
+    agent_readiness: 32.7
+    band: developing
     in_catalog: true
-    kin_score: 38.6
+    kin_score: 41.0
     mcp: &id005
       source: https://github.com/cloudflare/mcp-server-cloudflare
       status: verified
@@ -168,10 +168,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 31.1
     band: thin
     in_catalog: true
-    kin_score: 35.8
+    kin_score: 37.7
     mcp: &id007
       source: https://raw.githubusercontent.com/cloudflare/mcp/main/README.md
       status: verified
@@ -199,10 +199,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id009
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -229,11 +229,11 @@ integrations:
     via_parent: Email
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 49.8
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 69.7
+    band: exemplar
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 69.7
     mcp: &id011
       source: https://resend.com/docs/mcp-server
       status: verified
@@ -261,10 +261,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id013
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -292,7 +292,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -323,10 +323,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.0
-    band: strong
+    agent_readiness: 57.1
+    band: exemplar
     in_catalog: true
-    kin_score: 63.1
+    kin_score: 70.9
     mcp: &id017
       source: https://vercel.com/docs/mcp/vercel-mcp
       status: verified
@@ -351,11 +351,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/website-builder-cms/payload/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -363,10 +363,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id003
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -374,10 +374,10 @@ providers:
   tags: *id004
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-ready
-  agent_readiness: 30.3
-  band: thin
+  agent_readiness: 32.7
+  band: developing
   in_catalog: true
-  kin_score: 38.6
+  kin_score: 41.0
   mcp: *id005
   name: Cloudflare D1
   slug: cloudflare-d1
@@ -385,10 +385,10 @@ providers:
   tags: *id006
   url: /providers/cloudflare-d1/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 31.1
   band: thin
   in_catalog: true
-  kin_score: 35.8
+  kin_score: 37.7
   mcp: *id007
   name: Cloudflare R2
   slug: cloudflare-r2
@@ -396,21 +396,21 @@ providers:
   tags: *id008
   url: /providers/cloudflare-r2/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id009
   name: Google Cloud Storage
   slug: gcp-cloud-storage
   status: profiled
   tags: *id010
   url: /providers/gcp-cloud-storage/
-- agent_band: agent-ready
-  agent_readiness: 49.8
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 69.7
+  band: exemplar
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 69.7
   mcp: *id011
   name: Resend
   slug: resend
@@ -418,10 +418,10 @@ providers:
   tags: *id012
   url: /providers/resend/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id013
   name: Sentry
   slug: sentry-system
@@ -429,7 +429,7 @@ providers:
   tags: *id014
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -440,10 +440,10 @@ providers:
   tags: *id016
   url: /providers/stripe/
 - agent_band: agent-ready
-  agent_readiness: 50.0
-  band: strong
+  agent_readiness: 57.1
+  band: exemplar
   in_catalog: true
-  kin_score: 63.1
+  kin_score: 70.9
   mcp: *id017
   name: Vercel Postgres / Blob
   slug: vercel

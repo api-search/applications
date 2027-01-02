@@ -55,10 +55,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.6
+    agent_readiness: 49.4
     band: strong
     in_catalog: true
-    kin_score: 59.9
+    kin_score: 57.4
     mcp: &id001
       status: none
     slug: charthop
@@ -85,10 +85,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.8
-    band: thin
+    agent_readiness: 57.8
+    band: strong
     in_catalog: true
-    kin_score: 32.4
+    kin_score: 57.5
     mcp: &id003
       status: none
     slug: checkr
@@ -118,7 +118,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 27.0
+    kin_score: 27.3
     mcp: &id005
       status: unknown
     slug: criteria-corp
@@ -145,10 +145,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 52.0
-    band: strong
+    agent_readiness: 66.7
+    band: exemplar
     in_catalog: true
-    kin_score: 60.9
+    kin_score: 77.8
     mcp: &id007
       source: https://developer.deel.com/docs/mcp
       status: documented
@@ -179,7 +179,7 @@ integrations:
     agent_readiness: 23.4
     band: thin
     in_catalog: true
-    kin_score: 32.4
+    kin_score: 34.9
     mcp: &id009
       status: none
     slug: paylocity
@@ -204,10 +204,10 @@ noindex: false
 permalink: /applications/recruiting-ats/greenhouse/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 47.6
+  agent_readiness: 49.4
   band: strong
   in_catalog: true
-  kin_score: 59.9
+  kin_score: 57.4
   mcp: *id001
   name: ChartHop
   slug: charthop
@@ -215,10 +215,10 @@ providers:
   tags: *id002
   url: /providers/charthop/
 - agent_band: agent-ready
-  agent_readiness: 52.8
-  band: thin
+  agent_readiness: 57.8
+  band: strong
   in_catalog: true
-  kin_score: 32.4
+  kin_score: 57.5
   mcp: *id003
   name: Checkr
   slug: checkr
@@ -229,7 +229,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 27.0
+  kin_score: 27.3
   mcp: *id005
   name: Criteria Corp
   slug: criteria-corp
@@ -237,10 +237,10 @@ providers:
   tags: *id006
   url: /providers/criteria-corp/
 - agent_band: agent-native
-  agent_readiness: 52.0
-  band: strong
+  agent_readiness: 66.7
+  band: exemplar
   in_catalog: true
-  kin_score: 60.9
+  kin_score: 77.8
   mcp: *id007
   name: Deel
   slug: deel-com
@@ -251,7 +251,7 @@ providers:
   agent_readiness: 23.4
   band: thin
   in_catalog: true
-  kin_score: 32.4
+  kin_score: 34.9
   mcp: *id009
   name: Paylocity (Texting)
   slug: paylocity

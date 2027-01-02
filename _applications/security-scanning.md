@@ -2345,14 +2345,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 52.8
       apps:
       - Snyk
       - Tenable
       - Wazuh
       band: exemplar
       in_catalog: true
-      kin_score: 67.5
+      kin_score: 69.0
       mcp:
         source: https://github.com/googleapis/mcp-toolbox
         status: verified
@@ -2371,13 +2371,13 @@ stack:
       tier: observed
       url: /providers/google-cloud-platform/
     - agent_band: agent-ready
-      agent_readiness: 29.8
+      agent_readiness: 32.5
       apps:
       - Snyk
       - Wazuh
       band: exemplar
       in_catalog: true
-      kin_score: 80.1
+      kin_score: 85.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2390,18 +2390,18 @@ stack:
       tags:
       - Amazon Web Services
       - Audit
-      - CloudTrail
+      - Cloud Trail
       - Compliance
       tier: observed
       url: /providers/amazon-cloudtrail/
     - agent_band: agent-ready
-      agent_readiness: 45.0
+      agent_readiness: 54.2
       apps:
       - Snyk
       - Wazuh
       band: exemplar
       in_catalog: true
-      kin_score: 76.0
+      kin_score: 74.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2419,13 +2419,13 @@ stack:
       tier: observed
       url: /providers/microsoft-azure/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 53.6
       apps:
       - Nuclei
       - Tenable
       band: strong
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 66.1
       mcp:
         status: none
       name: Splunk
@@ -2442,13 +2442,13 @@ stack:
       tier: observed
       url: /providers/splunk/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Snyk
       - Tenable
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2466,12 +2466,12 @@ stack:
       tier: declared
       url: /providers/amazon-web-services/
     - agent_band: agent-native
-      agent_readiness: 43.4
+      agent_readiness: 41.4
       apps:
       - Wazuh
       band: exemplar
       in_catalog: true
-      kin_score: 77.4
+      kin_score: 79.8
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2487,13 +2487,13 @@ stack:
       - Observability
       tier: observed
       url: /providers/amazon-cloudwatch/
-    - agent_band: agent-native
-      agent_readiness: 42.2
+    - agent_band: agent-ready
+      agent_readiness: 31.0
       apps:
       - Wazuh
       band: exemplar
       in_catalog: true
-      kin_score: 73.8
+      kin_score: 77.1
       mcp:
         source: https://docs.aws.amazon.com/agent-toolkit/latest/userguide/mcp-server.html
         status: documented
@@ -2509,34 +2509,13 @@ stack:
       - Machine Learning
       tier: observed
       url: /providers/amazon-guardduty/
-    - agent_band: agent-aware
-      agent_readiness: 18.6
+    - agent_band: agent-ready
+      agent_readiness: 36.6
       apps:
       - Wazuh
       band: developing
       in_catalog: true
-      kin_score: 42.7
-      mcp:
-        status: unknown
-      name: Shuffle
-      slug: shuffle
-      sources:
-      - https://github.com/wazuh/wazuh/tree/v4.12.0/integrations
-      status: profiled
-      tags:
-      - Automation
-      - SOAR
-      - Security
-      - Workflows
-      tier: observed
-      url: /providers/shuffle/
-    - agent_band: agent-aware
-      agent_readiness: 26.1
-      apps:
-      - Wazuh
-      band: thin
-      in_catalog: true
-      kin_score: 39.0
+      kin_score: 49.3
       mcp:
         source: https://github.com/VirusTotal/virustotal-mcp
         status: verified
@@ -2552,13 +2531,34 @@ stack:
       - Threat Intelligence
       tier: observed
       url: /providers/virustotal/
+    - agent_band: agent-aware
+      agent_readiness: 18.6
+      apps:
+      - Wazuh
+      band: developing
+      in_catalog: true
+      kin_score: 44.4
+      mcp:
+        status: unknown
+      name: Shuffle
+      slug: shuffle
+      sources:
+      - https://github.com/wazuh/wazuh/tree/v4.12.0/integrations
+      status: profiled
+      tags:
+      - Automation
+      - SOAR
+      - Security
+      - Workflows
+      tier: observed
+      url: /providers/shuffle/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Wazuh
       band: minimal
       in_catalog: true
-      kin_score: 6.2
+      kin_score: 4.5
       mcp:
         status: unchecked
       name: Maltiverse
@@ -2569,39 +2569,17 @@ stack:
       tags:
       - Company
       - Cybersecurity
+      - Threat Feed
       - Threat Intelligence
-      - threat-feed
       tier: observed
       url: /providers/maltiverse/
-    - agent_band: agent-ready
-      agent_readiness: 62.4
-      apps:
-      - Wazuh
-      band: exemplar
-      in_catalog: true
-      kin_score: 85.0
-      mcp: &id001
-        source: https://github.com/github/github-mcp-server
-        status: verified
-      name: GitHub
-      slug: github
-      sources:
-      - https://github.com/wazuh/wazuh/tree/main/docs/ref/modules/integrations
-      status: profiled
-      tags: &id002
-      - Code
-      - Developer Tools
-      - Pipelines
-      - Platform
-      tier: declared
-      url: /providers/github/
     - agent_band: agent-native
       agent_readiness: 69.4
       apps:
       - Tenable
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -2617,13 +2595,35 @@ stack:
       - CDN
       tier: declared
       url: /providers/cloudflare/
+    - agent_band: agent-ready
+      agent_readiness: 62.0
+      apps:
+      - Wazuh
+      band: exemplar
+      in_catalog: true
+      kin_score: 80.1
+      mcp: &id001
+        source: https://github.com/github/github-mcp-server
+        status: verified
+      name: GitHub
+      slug: github
+      sources:
+      - https://github.com/wazuh/wazuh/tree/main/docs/ref/modules/integrations
+      status: profiled
+      tags: &id002
+      - Code
+      - Developer Tools
+      - Pipelines
+      - Platform
+      tier: declared
+      url: /providers/github/
     - agent_band: agent-aware
       agent_readiness: 25.9
       apps:
       - Wazuh
       band: exemplar
       in_catalog: true
-      kin_score: 74.6
+      kin_score: 75.7
       mcp:
         source: https://docs.aws.amazon.com/agent-toolkit/latest/userguide/mcp-server.html
         status: documented
@@ -2640,34 +2640,12 @@ stack:
       tier: declared
       url: /providers/amazon-security-lake/
     - agent_band: agent-ready
-      agent_readiness: 57.7
-      apps:
-      - Tenable
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.6
-      mcp:
-        source: https://mcp.recordedfuture.com/mcp
-        status: verified
-      name: Recorded Future
-      slug: recorded-future
-      sources:
-      - https://www.tenable.com/partners/technology
-      status: profiled
-      tags:
-      - Brand Intelligence
-      - Cybersecurity
-      - Intelligence Cloud
-      - Threat Intelligence
-      tier: declared
-      url: /providers/recorded-future/
-    - agent_band: agent-ready
-      agent_readiness: 42.8
+      agent_readiness: 47.3
       apps:
       - Wazuh
       band: exemplar
       in_catalog: true
-      kin_score: 70.1
+      kin_score: 72.4
       mcp:
         source: https://learn.microsoft.com/en-us/microsoft-agent-365/tooling-servers-overview
         status: verified
@@ -2684,12 +2662,12 @@ stack:
       tier: declared
       url: /providers/microsoft-office-365/
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - Wazuh
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 70.1
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2706,12 +2684,12 @@ stack:
       tier: declared
       url: /providers/microsoft-graph/
     - agent_band: agent-ready
-      agent_readiness: 38.5
+      agent_readiness: 42.1
       apps:
       - Tenable
       band: exemplar
       in_catalog: true
-      kin_score: 68.8
+      kin_score: 69.7
       mcp:
         source: https://github.com/PaloAltoNetworks/prisma-airs-mcp
         status: verified
@@ -2728,34 +2706,12 @@ stack:
       tier: declared
       url: /providers/palo-alto-networks/
     - agent_band: agent-ready
-      agent_readiness: 34.4
-      apps:
-      - Tenable
-      band: exemplar
-      in_catalog: true
-      kin_score: 67.2
-      mcp:
-        source: https://github.com/CrowdStrike/falcon-mcp
-        status: verified
-      name: CrowdStrike
-      slug: crowdstrike
-      sources:
-      - https://www.tenable.com/partners/technology
-      status: profiled
-      tags:
-      - Cybersecurity
-      - Endpoint Detection and Response
-      - Endpoint Security
-      - Threat Intelligence
-      tier: declared
-      url: /providers/crowdstrike/
-    - agent_band: agent-native
-      agent_readiness: 49.8
+      agent_readiness: 36.6
       apps:
       - Wazuh
       band: exemplar
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 68.7
       mcp:
         status: unknown
       name: AWS Security Hub
@@ -2771,56 +2727,56 @@ stack:
       tier: declared
       url: /providers/aws-security-hub/
     - agent_band: agent-ready
-      agent_readiness: 32.4
-      apps:
-      - Wazuh
-      band: developing
-      in_catalog: true
-      kin_score: 51.7
-      mcp: &id003
-        source: https://github.com/docker/mcp-gateway
-        status: verified
-      name: Docker
-      slug: docker
-      sources:
-      - https://github.com/wazuh/wazuh/tree/main/docs/ref/modules/integrations
-      status: profiled
-      tags: &id004
-      - Cloud
-      - Containers
-      - DevOps
-      - Developer Tools
-      tier: declared
-      url: /providers/docker/
-    - agent_band: agent-ready
-      agent_readiness: 40.6
+      agent_readiness: 36.7
       apps:
       - Tenable
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 47.6
+      kin_score: 67.3
       mcp:
-        source: https://www.anomali.com/llms.txt
-        status: documented
-      name: Anomali
-      slug: anomali
+        source: https://github.com/CrowdStrike/falcon-mcp
+        status: verified
+      name: CrowdStrike
+      slug: crowdstrike
       sources:
       - https://www.tenable.com/partners/technology
       status: profiled
       tags:
-      - Company
       - Cybersecurity
-      - Enterprise
+      - Endpoint Detection and Response
+      - Endpoint Security
       - Threat Intelligence
       tier: declared
-      url: /providers/anomali/
+      url: /providers/crowdstrike/
     - agent_band: agent-ready
-      agent_readiness: 48.2
+      agent_readiness: 59.0
       apps:
       - Tenable
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.3
+      kin_score: 65.9
+      mcp:
+        source: https://mcp.recordedfuture.com/mcp
+        status: verified
+      name: Recorded Future
+      slug: recorded-future
+      sources:
+      - https://www.tenable.com/partners/technology
+      status: profiled
+      tags:
+      - Brand Intelligence
+      - Cybersecurity
+      - Intelligence Cloud
+      - Threat Intelligence
+      tier: declared
+      url: /providers/recorded-future/
+    - agent_band: agent-ready
+      agent_readiness: 52.6
+      apps:
+      - Tenable
+      band: strong
+      in_catalog: true
+      kin_score: 64.9
       mcp:
         source: https://docs.sumologic.com/docs/search/mobot/
         status: documented
@@ -2837,12 +2793,77 @@ stack:
       tier: declared
       url: /providers/sumo-logic/
     - agent_band: agent-ready
-      agent_readiness: 29.0
+      agent_readiness: 38.3
+      apps:
+      - Wazuh
+      band: strong
+      in_catalog: true
+      kin_score: 55.1
+      mcp: &id003
+        source: https://github.com/docker/mcp-gateway
+        status: verified
+      name: Docker
+      slug: docker
+      sources:
+      - https://github.com/wazuh/wazuh/tree/main/docs/ref/modules/integrations
+      status: profiled
+      tags: &id004
+      - Cloud
+      - Containers
+      - DevOps
+      - Developer Tools
+      tier: declared
+      url: /providers/docker/
+    - agent_band: agent-ready
+      agent_readiness: 38.1
       apps:
       - Tenable
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 48.3
+      mcp:
+        source: https://www.anomali.com/llms.txt
+        status: documented
+      name: Anomali
+      slug: anomali
+      sources:
+      - https://www.tenable.com/partners/technology
+      status: profiled
+      tags:
+      - Company
+      - Cybersecurity
+      - Enterprise
+      - Threat Intelligence
+      tier: declared
+      url: /providers/anomali/
+    - agent_band: agent-aware
+      agent_readiness: 15.8
+      apps:
+      - Tenable
+      band: developing
+      in_catalog: true
+      kin_score: 43.7
+      mcp:
+        status: none
+      name: Fortinet
+      slug: fortinet
+      sources:
+      - https://www.tenable.com/partners/technology
+      status: profiled
+      tags:
+      - Cloud Security
+      - Cybersecurity
+      - Firewall
+      - Networking
+      tier: declared
+      url: /providers/fortinet/
+    - agent_band: agent-ready
+      agent_readiness: 32.1
+      apps:
+      - Tenable
+      band: developing
+      in_catalog: true
+      kin_score: 39.7
       mcp:
         source: https://www.tines.com/docs/mcp-server/
         status: verified
@@ -2859,12 +2880,34 @@ stack:
       tier: declared
       url: /providers/tines/
     - agent_band: agent-aware
-      agent_readiness: 23.6
+      agent_readiness: 24.4
       apps:
       - Tenable
       band: thin
       in_catalog: true
-      kin_score: 34.6
+      kin_score: 35.9
+      mcp:
+        source: https://mcp.swimlane.com/mcp
+        status: verified
+      name: Swimlane
+      slug: swimlane
+      sources:
+      - https://www.tenable.com/partners/technology
+      status: profiled
+      tags:
+      - Automation
+      - Incident Response
+      - SOAR
+      - Security Orchestration
+      tier: declared
+      url: /providers/swimlane/
+    - agent_band: agent-aware
+      agent_readiness: 22.7
+      apps:
+      - Tenable
+      band: thin
+      in_catalog: true
+      kin_score: 34.1
       mcp:
         source: https://github.com/zscaler/zscaler-mcp-server
         status: verified
@@ -2881,55 +2924,12 @@ stack:
       tier: declared
       url: /providers/zscaler/
     - agent_band: agent-aware
-      agent_readiness: 21.4
-      apps:
-      - Tenable
-      band: thin
-      in_catalog: true
-      kin_score: 32.9
-      mcp:
-        source: https://mcp.swimlane.com/mcp
-        status: verified
-      name: Swimlane
-      slug: swimlane
-      sources:
-      - https://www.tenable.com/partners/technology
-      status: profiled
-      tags:
-      - Automation
-      - Incident Response
-      - SOAR
-      - Security Orchestration
-      tier: declared
-      url: /providers/swimlane/
-    - agent_band: human-only
-      agent_readiness: 0.6
-      apps:
-      - Tenable
-      band: thin
-      in_catalog: true
-      kin_score: 26.5
-      mcp:
-        status: none
-      name: Fortinet
-      slug: fortinet
-      sources:
-      - https://www.tenable.com/partners/technology
-      status: profiled
-      tags:
-      - Cloud Security
-      - Cybersecurity
-      - Firewall
-      - Networking
-      tier: declared
-      url: /providers/fortinet/
-    - agent_band: agent-aware
       agent_readiness: 13.3
       apps:
       - Tenable
       band: emerging
       in_catalog: true
-      kin_score: 22.6
+      kin_score: 24.8
       mcp:
         source: https://torq.io/blog/model-context-protocol
         status: documented
@@ -2945,13 +2945,13 @@ stack:
       - Security Orchestration
       tier: declared
       url: /providers/torq/
-    - agent_band: human-only
-      agent_readiness: 2.5
+    - agent_band: agent-aware
+      agent_readiness: 5.6
       apps:
       - Tenable
       band: emerging
       in_catalog: true
-      kin_score: 22.0
+      kin_score: 23.2
       mcp:
         source: https://github.com/Sentinel-One/purple-mcp
         status: verified
@@ -2993,13 +2993,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.8
+      agent_readiness: 51.3
       apps:
       - OWASP Dependency-Track
       - Tenable
       band: exemplar
       in_catalog: true
-      kin_score: 80.8
+      kin_score: 81.6
       mcp:
         source: https://github.com/snyk/studio-mcp
         status: verified
@@ -3017,12 +3017,12 @@ stack:
       tier: observed
       url: /providers/snyk/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - OWASP Dependency-Track
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id001
       name: GitHub Advisory Database
       slug: github
@@ -3033,12 +3033,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 41.5
       apps:
       - DefectDojo
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 73.5
       mcp:
         source: https://github.com/SonarSource/sonarqube-mcp-server
         status: verified
@@ -3054,13 +3054,13 @@ stack:
       - Security
       tier: observed
       url: /providers/sonarqube/
-    - agent_band: agent-native
-      agent_readiness: 42.9
+    - agent_band: agent-ready
+      agent_readiness: 35.0
       apps:
       - Wazuh
       band: exemplar
       in_catalog: true
-      kin_score: 71.1
+      kin_score: 72.3
       mcp:
         status: none
       name: Amazon Inspector
@@ -3076,12 +3076,12 @@ stack:
       tier: observed
       url: /providers/amazon-inspector/
     - agent_band: agent-ready
-      agent_readiness: 33.4
+      agent_readiness: 32.9
       apps:
       - OWASP Dependency-Track
       band: strong
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 65.6
       mcp:
         source: https://github.com/sonatype/dependency-management-mcp-server
         status: verified
@@ -3098,12 +3098,12 @@ stack:
       tier: observed
       url: /providers/sonatype/
     - agent_band: agent-ready
-      agent_readiness: 38.4
+      agent_readiness: 39.4
       apps:
       - OWASP Dependency-Track
       band: strong
       in_catalog: true
-      kin_score: 62.1
+      kin_score: 61.6
       mcp:
         source: https://github.com/Checkmarx/cx-agentic-ai
         status: verified
@@ -3119,35 +3119,13 @@ stack:
       - SAST
       tier: observed
       url: /providers/checkmarx/
-    - agent_band: agent-ready
-      agent_readiness: 33.1
-      apps:
-      - OWASP Dependency-Track
-      band: strong
-      in_catalog: true
-      kin_score: 58.3
-      mcp:
-        source: https://github.com/vulncheck-oss/mcp
-        status: verified
-      name: VulnCheck
-      slug: vulncheck
-      sources:
-      - https://github.com/DependencyTrack/dependency-track/tree/main/kev-data-source/builtin
-      status: profiled
-      tags:
-      - Company
-      - Exploit Intelligence
-      - Security
-      - Vulnerability Intelligence
-      tier: observed
-      url: /providers/vulncheck/
     - agent_band: agent-aware
-      agent_readiness: 26.4
+      agent_readiness: 27.3
       apps:
       - OWASP Dependency-Track
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 58.7
       mcp:
         source: https://github.com/fortify/fcli
         status: verified
@@ -3164,12 +3142,34 @@ stack:
       tier: observed
       url: /providers/fortify/
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 37.0
+      apps:
+      - OWASP Dependency-Track
+      band: strong
+      in_catalog: true
+      kin_score: 58.7
+      mcp:
+        source: https://github.com/vulncheck-oss/mcp
+        status: verified
+      name: VulnCheck
+      slug: vulncheck
+      sources:
+      - https://github.com/DependencyTrack/dependency-track/tree/main/kev-data-source/builtin
+      status: profiled
+      tags:
+      - Company
+      - Exploit Intelligence
+      - Security
+      - Vulnerability Intelligence
+      tier: observed
+      url: /providers/vulncheck/
+    - agent_band: agent-ready
+      agent_readiness: 41.1
       apps:
       - OWASP Dependency-Track
       band: developing
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 53.9
       mcp:
         status: unchecked
       name: DefectDojo
@@ -3185,12 +3185,12 @@ stack:
       tier: observed
       url: /providers/defectdojo/
     - agent_band: agent-aware
-      agent_readiness: 18.1
+      agent_readiness: 18.9
       apps:
       - DefectDojo
       band: developing
       in_catalog: true
-      kin_score: 48.7
+      kin_score: 48.4
       mcp:
         source: https://github.com/blackducksoftware/mcp-server
         status: verified
@@ -3207,12 +3207,12 @@ stack:
       tier: observed
       url: /providers/black-duck/
     - agent_band: agent-aware
-      agent_readiness: 20.1
+      agent_readiness: 21.7
       apps:
       - DefectDojo
       band: developing
       in_catalog: true
-      kin_score: 46.1
+      kin_score: 47.5
       mcp:
         status: unchecked
       name: Vulners
@@ -3227,13 +3227,13 @@ stack:
       - Vulnerabilities
       tier: observed
       url: /providers/vulners/
-    - agent_band: agent-aware
-      agent_readiness: 28.0
+    - agent_band: agent-ready
+      agent_readiness: 30.4
       apps:
       - OWASP Dependency-Track
       band: developing
       in_catalog: true
-      kin_score: 43.8
+      kin_score: 46.8
       mcp:
         status: none
       name: Kenna Security
@@ -3249,33 +3249,12 @@ stack:
       tier: observed
       url: /providers/kenna-security/
     - agent_band: agent-ready
-      agent_readiness: 31.7
-      apps:
-      - OWASP Dependency-Track
-      band: thin
-      in_catalog: true
-      kin_score: 36.8
-      mcp:
-        status: none
-      name: NVD
-      slug: nvd
-      sources:
-      - https://github.com/DependencyTrack/dependency-track/tree/main/vuln-data-source/nvd
-      status: profiled
-      tags:
-      - CPE
-      - CVE
-      - Security
-      - Vulnerabilities
-      tier: observed
-      url: /providers/nvd/
-    - agent_band: agent-ready
       agent_readiness: 29.4
       apps:
       - OWASP Dependency-Track
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 32.9
       mcp:
         source: https://github.com/aquasecurity/trivy-mcp
         status: verified
@@ -3291,13 +3270,34 @@ stack:
       - Security
       tier: observed
       url: /providers/trivy/
+    - agent_band: agent-ready
+      agent_readiness: 31.7
+      apps:
+      - OWASP Dependency-Track
+      band: thin
+      in_catalog: true
+      kin_score: 32.8
+      mcp:
+        status: none
+      name: NVD
+      slug: nvd
+      sources:
+      - https://github.com/DependencyTrack/dependency-track/tree/main/vuln-data-source/nvd
+      status: profiled
+      tags:
+      - CPE
+      - CVE
+      - Security
+      - Vulnerabilities
+      tier: observed
+      url: /providers/nvd/
     - agent_band: agent-aware
       agent_readiness: 24.0
       apps:
       - OWASP Dependency-Track
       band: thin
       in_catalog: true
-      kin_score: 28.5
+      kin_score: 28.6
       mcp:
         status: unchecked
       name: FIRST EPSS
@@ -3318,7 +3318,7 @@ stack:
       - OWASP Dependency-Track
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 25.0
       mcp:
         source: https://flashpoint.io/resources/product-updates/introducing-the-flashpoint-mcp-server/
         status: verified
@@ -3340,7 +3340,7 @@ stack:
       - DefectDojo
       band: emerging
       in_catalog: true
-      kin_score: 23.5
+      kin_score: 24.0
       mcp:
         status: unknown
       name: Cobalt (pentest)
@@ -3361,7 +3361,7 @@ stack:
       - DefectDojo
       band: emerging
       in_catalog: true
-      kin_score: 15.8
+      kin_score: 16.1
       mcp:
         status: unknown
       name: Edgescan
@@ -3382,7 +3382,7 @@ stack:
       - DefectDojo
       band: minimal
       in_catalog: true
-      kin_score: 10.7
+      kin_score: 10.4
       mcp:
         source: https://docs.bugcrowd.com/customers/ai-capabilities/ai-connect/
         status: documented
@@ -3398,13 +3398,13 @@ stack:
       - Vulnerability Management
       tier: observed
       url: /providers/bugcrowd/
-    - agent_band: agent-aware
-      agent_readiness: 5.7
+    - agent_band: human-only
+      agent_readiness: 2.1
       apps:
       - OWASP Dependency-Track
       band: minimal
       in_catalog: true
-      kin_score: 9.1
+      kin_score: 9.2
       mcp:
         status: unchecked
       name: OSV (Google)
@@ -3425,7 +3425,7 @@ stack:
       - OWASP Dependency-Track
       band: minimal
       in_catalog: true
-      kin_score: 5.6
+      kin_score: 6.0
       mcp:
         status: unchecked
       name: ENISA EUVD
@@ -3446,7 +3446,7 @@ stack:
       - OWASP Dependency-Track
       band: minimal
       in_catalog: true
-      kin_score: 2.5
+      kin_score: 2.6
       mcp:
         status: unchecked
       name: JVN (Japan Vulnerability Notes)
@@ -3479,12 +3479,33 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 29.4
+      agent_readiness: 61.0
+      apps:
+      - Tenable
+      band: exemplar
+      in_catalog: true
+      kin_score: 77.0
+      mcp:
+        status: unchecked
+      name: SecurityScorecard
+      slug: securityscorecard
+      sources:
+      - https://www.tenable.com/partners/technology
+      status: profiled
+      tags:
+      - Company
+      - Cybersecurity
+      - Security Ratings
+      - Third-Party Risk Management
+      tier: declared
+      url: /providers/securityscorecard/
+    - agent_band: agent-ready
+      agent_readiness: 29.8
       apps:
       - Tenable
       band: strong
       in_catalog: true
-      kin_score: 58.3
+      kin_score: 60.2
       mcp:
         status: none
       name: Veracode
@@ -3500,12 +3521,12 @@ stack:
       tier: declared
       url: /providers/veracode/
     - agent_band: agent-aware
-      agent_readiness: 14.4
+      agent_readiness: 26.8
       apps:
       - Tenable
       band: thin
       in_catalog: true
-      kin_score: 34.4
+      kin_score: 34.2
       mcp:
         status: unknown
       name: Bitsight
@@ -3526,7 +3547,7 @@ stack:
       - Tenable
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 32.4
       mcp:
         source: https://app.armorcode.com/mcp
         status: verified
@@ -3543,12 +3564,12 @@ stack:
       tier: declared
       url: /providers/armorcode/
     - agent_band: agent-aware
-      agent_readiness: 5.3
+      agent_readiness: 8.5
       apps:
       - Tenable
       band: emerging
       in_catalog: true
-      kin_score: 24.7
+      kin_score: 26.2
       mcp:
         source: https://docs.brinqa.com/docs/brinqa-iq-mcp
         status: verified
@@ -3570,7 +3591,7 @@ stack:
       - Tenable
       band: emerging
       in_catalog: true
-      kin_score: 15.3
+      kin_score: 15.7
       mcp:
         source: https://www.wiz.io/blog/introducing-mcp-server-for-wiz
         status: verified
@@ -3592,7 +3613,7 @@ stack:
       - Tenable
       band: minimal
       in_catalog: true
-      kin_score: 5.5
+      kin_score: 5.6
       mcp:
         source: https://github.com/Hacker0x01/hackerone-graphql-mcp-server
         status: verified
@@ -3608,23 +3629,6 @@ stack:
       - Vulnerability Management
       tier: declared
       url: /providers/hackerone/
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - Tenable
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: SecurityScorecard
-      slug: securityscorecard
-      sources:
-      - https://www.tenable.com/partners/technology
-      status: queued for profiling
-      tags: []
-      tier: declared
-      url: null
   - capability:
       attribution: API Evangelist extension
       id: AE-250.10.20
@@ -3634,13 +3638,13 @@ stack:
       via_parent: Package Registries & Distribution
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.5
+      agent_readiness: 30.5
       apps:
       - Snyk
       - Trivy
       band: exemplar
       in_catalog: true
-      kin_score: 75.2
+      kin_score: 77.8
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3658,13 +3662,13 @@ stack:
       tier: observed
       url: /providers/amazon-ecr/
     - agent_band: agent-ready
-      agent_readiness: 28.8
+      agent_readiness: 38.3
       apps:
       - Snyk
       - Trivy
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 72.1
       mcp:
         source: https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/tools/azure-container-registry
         status: verified
@@ -3682,13 +3686,13 @@ stack:
       tier: observed
       url: /providers/azure-container-registry/
     - agent_band: agent-ready
-      agent_readiness: 37.7
+      agent_readiness: 39.4
       apps:
       - Snyk
       - Trivy
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 71.8
       mcp:
         status: none
       name: Google Artifact Registry / GCR
@@ -3711,7 +3715,7 @@ stack:
       - Trivy
       band: strong
       in_catalog: true
-      kin_score: 61.8
+      kin_score: 61.6
       mcp:
         source: https://github.com/github/github-mcp-server
         status: documented
@@ -3729,12 +3733,12 @@ stack:
       tier: declared
       url: /providers/github-container-registry/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 30.1
       apps:
       - Tenable
       band: exemplar
       in_catalog: true
-      kin_score: 76.8
+      kin_score: 80.1
       mcp: &id005
         source: https://github.com/jfrog/jfrog-mcp-server
         status: verified
@@ -3751,49 +3755,12 @@ stack:
       tier: declared
       url: /providers/jfrog/
     - agent_band: agent-ready
-      agent_readiness: 38.8
+      agent_readiness: 37.3
       apps:
       - Snyk
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.5
-      mcp:
-        status: none
-      name: Harbor
-      slug: goharbor
-      sources:
-      - https://docs.snyk.io/scan-fix-and-prevent/scan-with-snyk/snyk-container/container-registry-integrations/integrate-with-harbor-container-registry.md
-      status: profiled
-      tags:
-      - Artifacts
-      - Container Registry
-      - Containers
-      - Vulnerability Scanning
-      tier: declared
-      url: /providers/goharbor/
-    - agent_band: agent-ready
-      agent_readiness: 32.4
-      apps:
-      - Tenable
-      band: developing
-      in_catalog: true
-      kin_score: 51.7
-      mcp: *id003
-      name: Docker
-      slug: docker
-      sources:
-      - https://www.tenable.com/partners/technology
-      status: profiled
-      tags: *id004
-      tier: declared
-      url: /providers/docker/
-    - agent_band: agent-ready
-      agent_readiness: 30.6
-      apps:
-      - Snyk
-      band: developing
-      in_catalog: true
-      kin_score: 48.7
+      kin_score: 68.8
       mcp:
         source: https://github.com/docker/hub-mcp
         status: verified
@@ -3809,13 +3776,50 @@ stack:
       - Registry
       tier: declared
       url: /providers/docker-hub/
-    - agent_band: agent-aware
-      agent_readiness: 27.0
+    - agent_band: agent-ready
+      agent_readiness: 41.8
       apps:
       - Snyk
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 39.0
+      kin_score: 63.3
+      mcp:
+        status: none
+      name: Harbor
+      slug: goharbor
+      sources:
+      - https://docs.snyk.io/scan-fix-and-prevent/scan-with-snyk/snyk-container/container-registry-integrations/integrate-with-harbor-container-registry.md
+      status: profiled
+      tags:
+      - Artifacts
+      - Container Registry
+      - Containers
+      - Vulnerability Scanning
+      tier: declared
+      url: /providers/goharbor/
+    - agent_band: agent-ready
+      agent_readiness: 38.3
+      apps:
+      - Tenable
+      band: strong
+      in_catalog: true
+      kin_score: 55.1
+      mcp: *id003
+      name: Docker
+      slug: docker
+      sources:
+      - https://www.tenable.com/partners/technology
+      status: profiled
+      tags: *id004
+      tier: declared
+      url: /providers/docker/
+    - agent_band: agent-ready
+      agent_readiness: 28.9
+      apps:
+      - Snyk
+      band: developing
+      in_catalog: true
+      kin_score: 42.0
       mcp:
         source: https://github.com/quay/quay-mcp-server
         status: verified
@@ -3837,7 +3841,7 @@ stack:
       - Snyk
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 36.2
       mcp:
         status: unknown
       name: GitLab Container Registry
@@ -3877,13 +3881,13 @@ stack:
       url: /capabilities/internet-exposure-search-attack-surface-data/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.1
+    - agent_band: agent-ready
+      agent_readiness: 40.9
       apps:
       - Nuclei
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 66.2
+      kin_score: 73.6
       mcp:
         source: https://docs.censys.com/docs/platform-mcp-server
         status: verified
@@ -3900,12 +3904,12 @@ stack:
       tier: observed
       url: /providers/censys/
     - agent_band: agent-ready
-      agent_readiness: 28.6
+      agent_readiness: 30.5
       apps:
       - Nuclei
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.8
+      kin_score: 73.2
       mcp:
         source: https://github.com/GreyNoise-Intelligence/greynoise-mcp-server
         status: verified
@@ -3922,12 +3926,12 @@ stack:
       tier: observed
       url: /providers/greynoise/
     - agent_band: agent-aware
-      agent_readiness: 22.4
+      agent_readiness: 27.4
       apps:
       - Nuclei
       band: strong
       in_catalog: true
-      kin_score: 61.6
+      kin_score: 61.9
       mcp:
         status: unknown
       name: Shodan
@@ -3948,7 +3952,7 @@ stack:
       - Nuclei
       band: developing
       in_catalog: true
-      kin_score: 41.9
+      kin_score: 43.3
       mcp:
         status: unchecked
       name: ONYPHE
@@ -3964,12 +3968,12 @@ stack:
       tier: observed
       url: /providers/onyphe/
     - agent_band: agent-aware
-      agent_readiness: 19.3
+      agent_readiness: 16.9
       apps:
       - Nuclei
       band: thin
       in_catalog: true
-      kin_score: 36.3
+      kin_score: 37.2
       mcp:
         status: unchecked
       name: Netlas
@@ -3985,12 +3989,12 @@ stack:
       tier: observed
       url: /providers/netlas/
     - agent_band: agent-aware
-      agent_readiness: 17.1
+      agent_readiness: 20.1
       apps:
       - Nuclei
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 30.1
+      kin_score: 25.5
       mcp:
         status: unchecked
       name: ZoomEye
@@ -4011,7 +4015,7 @@ stack:
       - Nuclei
       band: emerging
       in_catalog: true
-      kin_score: 19.7
+      kin_score: 20.5
       mcp:
         status: unchecked
       name: Criminal IP
@@ -4032,7 +4036,7 @@ stack:
       - Nuclei
       band: minimal
       in_catalog: true
-      kin_score: 5.4
+      kin_score: 4.9
       mcp:
         status: unknown
       name: BinaryEdge
@@ -4046,12 +4050,12 @@ stack:
       tier: observed
       url: /providers/binaryedge/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Nuclei
       band: minimal
       in_catalog: true
-      kin_score: 4.0
+      kin_score: 4.1
       mcp:
         status: unchecked
       name: FOFA
@@ -4072,7 +4076,7 @@ stack:
       - Nuclei
       band: minimal
       in_catalog: true
-      kin_score: 2.2
+      kin_score: 2.4
       mcp:
         status: unchecked
       name: Quake (Qihoo 360)
@@ -4093,7 +4097,7 @@ stack:
       - Nuclei
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.6
       mcp:
         status: unchecked
       name: Hunter (Qi An Xin)
@@ -4114,13 +4118,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 22.5
+      agent_readiness: 24.0
       apps:
       - Snyk
       - Tenable
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 39.0
+      kin_score: 41.9
       mcp:
         source: https://github.com/jenkinsci/mcp-server-plugin
         status: verified
@@ -4138,12 +4142,12 @@ stack:
       tier: declared
       url: /providers/jenkins/
     - agent_band: agent-ready
-      agent_readiness: 48.0
+      agent_readiness: 55.2
       apps:
       - Snyk
       band: exemplar
       in_catalog: true
-      kin_score: 82.6
+      kin_score: 82.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: documented
@@ -4160,34 +4164,12 @@ stack:
       tier: declared
       url: /providers/github-actions/
     - agent_band: agent-ready
-      agent_readiness: 56.3
+      agent_readiness: 29.5
       apps:
       - Snyk
       band: exemplar
       in_catalog: true
-      kin_score: 73.5
-      mcp:
-        source: https://github.com/CircleCI-Public/mcp-server-circleci
-        status: verified
-      name: CircleCI
-      slug: circleci
-      sources:
-      - https://docs.snyk.io/developer-tools/integrations/snyk-ci-cd-integrations/circleci-integration-using-a-snyk-orb.md
-      status: profiled
-      tags:
-      - CI/CD
-      - Continuous Deployment
-      - Continuous Integration
-      - DevOps
-      tier: declared
-      url: /providers/circleci/
-    - agent_band: agent-aware
-      agent_readiness: 27.8
-      apps:
-      - Snyk
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.6
+      kin_score: 74.1
       mcp:
         source: https://docs.aws.amazon.com/agent-toolkit/latest/userguide/mcp-server.html
         status: documented
@@ -4204,12 +4186,34 @@ stack:
       tier: declared
       url: /providers/amazon-codepipeline/
     - agent_band: agent-ready
+      agent_readiness: 54.7
+      apps:
+      - Snyk
+      band: exemplar
+      in_catalog: true
+      kin_score: 72.6
+      mcp:
+        source: https://github.com/CircleCI-Public/mcp-server-circleci
+        status: verified
+      name: CircleCI
+      slug: circleci
+      sources:
+      - https://docs.snyk.io/developer-tools/integrations/snyk-ci-cd-integrations/circleci-integration-using-a-snyk-orb.md
+      status: profiled
+      tags:
+      - CI/CD
+      - Continuous Deployment
+      - Continuous Integration
+      - DevOps
+      tier: declared
+      url: /providers/circleci/
+    - agent_band: agent-ready
       agent_readiness: 34.3
       apps:
       - Snyk
       band: developing
       in_catalog: true
-      kin_score: 51.1
+      kin_score: 52.6
       mcp:
         source: https://www.atlassian.com/blog/bitbucket/connect-the-redesigned-atlassian-mcp-server-to-your-agentic-pipelines
         status: documented
@@ -4226,12 +4230,12 @@ stack:
       tier: declared
       url: /providers/bitbucket-pipelines/
     - agent_band: agent-ready
-      agent_readiness: 29.7
+      agent_readiness: 30.7
       apps:
       - Snyk
       band: developing
       in_catalog: true
-      kin_score: 42.5
+      kin_score: 44.8
       mcp:
         source: https://github.com/hashicorp/terraform-mcp-server
         status: verified
@@ -4247,13 +4251,13 @@ stack:
       - Open Source
       tier: declared
       url: /providers/terraform/
-    - agent_band: agent-aware
-      agent_readiness: 18.8
+    - agent_band: agent-ready
+      agent_readiness: 31.4
       apps:
       - Tenable
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 29.4
+      kin_score: 41.5
       mcp:
         source: https://github.com/hashicorp/terraform-mcp-server
         status: verified
@@ -4278,13 +4282,13 @@ stack:
       via_parent: Software Construction Management
     providers:
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Snyk
       - Tenable
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp: &id007
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -4302,13 +4306,13 @@ stack:
       tier: declared
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Snyk
       - Tenable
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id001
       name: GitHub
       slug: github
@@ -4320,34 +4324,12 @@ stack:
       tier: declared
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 37.7
+      agent_readiness: 55.4
       apps:
       - Snyk
       band: exemplar
       in_catalog: true
-      kin_score: 81.9
-      mcp:
-        source: https://github.com/microsoft/azure-devops-mcp
-        status: verified
-      name: Azure Repos / Azure Pipelines
-      slug: microsoft-azure-devops
-      sources:
-      - https://docs.snyk.io/developer-tools/integrations/scm-integrations/organization-level-integrations/azure-repositories-tfs.md
-      status: profiled
-      tags:
-      - Agile
-      - CI/CD
-      - DevOps
-      - Developer Tools
-      tier: declared
-      url: /providers/microsoft-azure-devops/
-    - agent_band: agent-ready
-      agent_readiness: 35.3
-      apps:
-      - Snyk
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.9
+      kin_score: 94.9
       mcp:
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
@@ -4363,6 +4345,28 @@ stack:
       - Code Review
       tier: declared
       url: /providers/bitbucket/
+    - agent_band: agent-ready
+      agent_readiness: 44.2
+      apps:
+      - Snyk
+      band: exemplar
+      in_catalog: true
+      kin_score: 82.4
+      mcp:
+        source: https://github.com/microsoft/azure-devops-mcp
+        status: verified
+      name: Azure Repos / Azure Pipelines
+      slug: microsoft-azure-devops
+      sources:
+      - https://docs.snyk.io/developer-tools/integrations/scm-integrations/organization-level-integrations/azure-repositories-tfs.md
+      status: profiled
+      tags:
+      - Agile
+      - CI/CD
+      - DevOps
+      - Developer Tools
+      tier: declared
+      url: /providers/microsoft-azure-devops/
   - capability:
       attribution: Turbo EA
       id: BC-1040.40
@@ -4393,12 +4397,12 @@ stack:
       tier: declared
       url: /providers/jamf/
     - agent_band: agent-ready
-      agent_readiness: 48.2
+      agent_readiness: 40.5
       apps:
       - Tenable
       band: strong
       in_catalog: true
-      kin_score: 55.9
+      kin_score: 56.3
       mcp:
         source: https://github.com/ArmisSecurity/armis-appsec-mcp
         status: verified
@@ -4415,12 +4419,12 @@ stack:
       tier: declared
       url: /providers/armis/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 27.9
       apps:
       - Tenable
       band: developing
       in_catalog: true
-      kin_score: 48.4
+      kin_score: 47.9
       mcp:
         source: https://docs.axonius.com/docs/axonius-mcp-server
         status: verified
@@ -4445,12 +4449,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.3
+      agent_readiness: 35.8
       apps:
       - Tenable
       band: exemplar
       in_catalog: true
-      kin_score: 68.6
+      kin_score: 67.3
       mcp:
         source: https://github.com/DelineaXPM/delinea-mcp
         status: verified
@@ -4472,7 +4476,7 @@ stack:
       - Tenable
       band: thin
       in_catalog: true
-      kin_score: 38.6
+      kin_score: 37.6
       mcp:
         source: https://docs.beyondtrust.com/bt-docs/docs/mcp-server-details
         status: verified
@@ -4489,12 +4493,12 @@ stack:
       tier: declared
       url: /providers/beyondtrust/
     - agent_band: agent-aware
-      agent_readiness: 18.8
+      agent_readiness: 5.9
       apps:
       - Tenable
       band: thin
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 33.3
       mcp:
         source: https://lp.cyberark.com/sca-mcp.html
         status: verified
@@ -4519,12 +4523,12 @@ stack:
       via_parent: Package Registries & Distribution
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 30.1
       apps:
       - Snyk
       band: exemplar
       in_catalog: true
-      kin_score: 76.8
+      kin_score: 80.1
       mcp: *id005
       name: JFrog Artifactory
       slug: jfrog
@@ -4535,12 +4539,12 @@ stack:
       tier: declared
       url: /providers/jfrog/
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 31.9
       apps:
       - Snyk
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 66.7
       mcp:
         source: https://github.com/sonatype/dependency-management-mcp-server
         status: verified
@@ -4567,7 +4571,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - DefectDojo
       - Nuclei
@@ -4576,7 +4580,7 @@ stack:
       - Tenable
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -4595,13 +4599,13 @@ stack:
       tier: observed
       url: /providers/jira/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - DefectDojo
       - Nuclei
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp: *id007
       name: GitLab
       slug: gitlab
@@ -4613,13 +4617,13 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - DefectDojo
       - Nuclei
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id001
       name: GitHub
       slug: github
@@ -4631,12 +4635,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 39.0
       apps:
       - Nuclei
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 70.5
       mcp:
         source: https://gitea.com/gitea/gitea-mcp
         status: verified
@@ -4653,12 +4657,12 @@ stack:
       tier: observed
       url: /providers/gitea/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 50.7
       apps:
       - Nuclei
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 39.6
+      kin_score: 59.3
       mcp:
         source: https://linear.app/docs/mcp
         status: verified
@@ -4683,7 +4687,7 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - DefectDojo
       - OWASP Dependency-Track
@@ -4692,7 +4696,7 @@ stack:
       - Wazuh
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -4711,13 +4715,13 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - DefectDojo
       - OWASP Dependency-Track
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -4734,12 +4738,12 @@ stack:
       tier: observed
       url: /providers/microsoft-teams/
     - agent_band: agent-ready
-      agent_readiness: 61.8
+      agent_readiness: 46.5
       apps:
       - OWASP Dependency-Track
       band: strong
       in_catalog: true
-      kin_score: 66.1
+      kin_score: 65.0
       mcp:
         source: https://github.com/WebexSamples/webex-messaging-mcp-server
         status: verified
@@ -4756,12 +4760,12 @@ stack:
       tier: observed
       url: /providers/webex/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 27.3
       apps:
       - OWASP Dependency-Track
       band: thin
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 38.6
       mcp:
         source: https://github.com/mattermost/mmctl-mcp
         status: verified
@@ -4792,7 +4796,7 @@ stack:
       - Tenable
       band: exemplar
       in_catalog: true
-      kin_score: 78.4
+      kin_score: 76.2
       mcp:
         source: https://www.elastic.co/docs/solutions/search/mcp
         status: verified
@@ -4810,12 +4814,12 @@ stack:
       tier: observed
       url: /providers/elastic/
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - Tenable
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -4840,12 +4844,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.6
+      agent_readiness: 56.0
       apps:
       - Tenable
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.9
+      kin_score: 64.2
       mcp:
         source: https://github.com/VantaInc/vanta-mcp-server
         status: verified
@@ -4867,7 +4871,7 @@ stack:
       - Tenable
       band: minimal
       in_catalog: true
-      kin_score: 2.5
+      kin_score: 2.7
       mcp:
         status: unknown
       name: Archer
@@ -4891,12 +4895,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Tenable
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -4913,12 +4917,12 @@ stack:
       tier: declared
       url: /providers/okta/
     - agent_band: agent-ready
-      agent_readiness: 40.9
+      agent_readiness: 30.9
       apps:
       - Tenable
       band: strong
       in_catalog: true
-      kin_score: 55.9
+      kin_score: 57.5
       mcp:
         source: https://github.com/pingidentity/pingone-mcp-server
         status: verified
@@ -4943,12 +4947,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.3
+      agent_readiness: 42.4
       apps:
       - Tenable
       band: strong
       in_catalog: true
-      kin_score: 61.9
+      kin_score: 62.8
       mcp:
         status: none
       name: ServiceNow
@@ -4972,12 +4976,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 62.5
       apps:
       - Wazuh
       band: developing
       in_catalog: true
-      kin_score: 52.1
+      kin_score: 53.7
       mcp:
         source: https://github.com/PagerDuty/pagerduty-mcp-server
         status: verified
@@ -5001,13 +5005,13 @@ stack:
       url: /capabilities/it-application-management/
       via_parent: IT Application Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.8
+    - agent_band: agent-ready
+      agent_readiness: 28.9
       apps:
       - OWASP Dependency-Track
       band: developing
       in_catalog: true
-      kin_score: 51.4
+      kin_score: 52.3
       mcp:
         status: none
       name: Apache Kafka
@@ -5024,19 +5028,19 @@ stack:
       url: /providers/apache-kafka/
   layer: common
 summary:
-  coverage_pct: 96.4
+  coverage_pct: 97.3
   declared_only: 55
   distinct_providers: 112
-  in_catalog: 108
+  in_catalog: 109
   mcp:
     documented: 10
     none: 12
     unchecked: 18
     verified: 63
   mcp_verified: 63
-  mean_kin_score: 50.0
+  mean_kin_score: 52.5
   observed: 57
-  queued: 4
+  queued: 3
   reference_apps: 7
 title: 'Security Scanning & Vulnerability Management: application blueprint'
 ---

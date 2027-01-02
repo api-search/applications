@@ -56,10 +56,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id001
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -87,10 +87,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id003
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -118,10 +118,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id005
       status: none
     slug: google-tag-manager
@@ -148,10 +148,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 34.3
     band: strong
     in_catalog: true
-    kin_score: 57.0
+    kin_score: 58.1
     mcp: &id007
       source: https://support.pendo.io/hc/en-us/articles/41102236924955
       status: verified
@@ -178,11 +178,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.9
+    band: developing
     in_catalog: true
-    kin_score: 35.9
+    kin_score: 44.4
     mcp: &id009
       status: none
     slug: split
@@ -207,10 +207,10 @@ noindex: false
 permalink: /applications/payroll-hr/adp-mobile-solutions/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id001
   name: Firebase (Crashlytics / Analytics)
   slug: google-firebase
@@ -218,10 +218,10 @@ providers:
   tags: *id002
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id003
   name: Google Analytics
   slug: google-analytics
@@ -229,10 +229,10 @@ providers:
   tags: *id004
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id005
   name: Google Tag Manager
   slug: google-tag-manager
@@ -240,21 +240,21 @@ providers:
   tags: *id006
   url: /providers/google-tag-manager/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 34.3
   band: strong
   in_catalog: true
-  kin_score: 57.0
+  kin_score: 58.1
   mcp: *id007
   name: Pendo
   slug: pendoio
   status: profiled
   tags: *id008
   url: /providers/pendoio/
-- agent_band: agent-aware
-  agent_readiness: 25.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.9
+  band: developing
   in_catalog: true
-  kin_score: 35.9
+  kin_score: 44.4
   mcp: *id009
   name: Split (Harness FME)
   slug: split

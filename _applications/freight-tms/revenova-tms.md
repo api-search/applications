@@ -71,10 +71,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.7
+    kin_score: 2.6
     mcp: &id001
       status: unchecked
     slug: borderconnect
@@ -101,7 +101,7 @@ integrations:
     agent_readiness: 3.0
     band: emerging
     in_catalog: true
-    kin_score: 17.2
+    kin_score: 18.4
     mcp: &id003
       status: unchecked
     slug: drumkit
@@ -128,10 +128,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 49.5
+    agent_readiness: 51.3
     band: developing
     in_catalog: true
-    kin_score: 54.0
+    kin_score: 51.1
     mcp: &id005
       status: unchecked
     slug: opentrack
@@ -158,10 +158,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.6
+    agent_readiness: 52.1
     band: exemplar
     in_catalog: true
-    kin_score: 88.0
+    kin_score: 88.6
     mcp: &id007
       source: https://github.com/salesforcecli/mcp
       status: verified
@@ -189,10 +189,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.8
+    agent_readiness: 16.0
     band: minimal
     in_catalog: true
-    kin_score: 7.7
+    kin_score: 8.2
     mcp: &id009
       status: unchecked
     slug: smc3
@@ -217,10 +217,10 @@ noindex: false
 permalink: /applications/freight-tms/revenova-tms/
 providers:
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.7
+  kin_score: 2.6
   mcp: *id001
   name: BorderConnect
   slug: borderconnect
@@ -231,7 +231,7 @@ providers:
   agent_readiness: 3.0
   band: emerging
   in_catalog: true
-  kin_score: 17.2
+  kin_score: 18.4
   mcp: *id003
   name: Drumkit
   slug: drumkit
@@ -239,10 +239,10 @@ providers:
   tags: *id004
   url: /providers/drumkit/
 - agent_band: agent-ready
-  agent_readiness: 49.5
+  agent_readiness: 51.3
   band: developing
   in_catalog: true
-  kin_score: 54.0
+  kin_score: 51.1
   mcp: *id005
   name: OpenTrack
   slug: opentrack
@@ -250,10 +250,10 @@ providers:
   tags: *id006
   url: /providers/opentrack/
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 52.1
   band: exemplar
   in_catalog: true
-  kin_score: 88.0
+  kin_score: 88.6
   mcp: *id007
   name: Salesforce
   slug: salesforce
@@ -261,10 +261,10 @@ providers:
   tags: *id008
   url: /providers/salesforce/
 - agent_band: agent-aware
-  agent_readiness: 17.8
+  agent_readiness: 16.0
   band: minimal
   in_catalog: true
-  kin_score: 7.7
+  kin_score: 8.2
   mcp: *id009
   name: SMC3
   slug: smc3

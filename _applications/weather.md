@@ -1440,13 +1440,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.4
+      agent_readiness: 30.9
       apps:
       - Breezy Weather
       - MagicMirror2 weather module
       band: strong
       in_catalog: true
-      kin_score: 64.3
+      kin_score: 64.5
       mcp: &id001
         status: none
       name: Met Office
@@ -1463,13 +1463,13 @@ stack:
       tier: observed
       url: /providers/met-office/
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.3
       apps:
       - Breezy Weather
       - MagicMirror2 weather module
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 62.1
       mcp:
         source: https://mcp.openweathermap.org/
         status: verified
@@ -1486,37 +1486,14 @@ stack:
       - Weather
       tier: observed
       url: /providers/openweathermap/
-    - agent_band: agent-aware
-      agent_readiness: 24.9
-      apps:
-      - Breezy Weather
-      - Carrot Weather
-      band: developing
-      in_catalog: true
-      kin_score: 39.8
-      mcp:
-        status: none
-      name: AccuWeather
-      slug: accuweather
-      sources:
-      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
-      - https://www.meetcarrot.com/weather/
-      status: profiled
-      tags:
-      - Forecast
-      - Location Services
-      - Meteorology
-      - Weather
-      tier: observed
-      url: /providers/accuweather/
     - agent_band: agent-ready
-      agent_readiness: 32.1
+      agent_readiness: 38.2
       apps:
       - Breezy Weather
       - Windy
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.9
+      kin_score: 47.8
       mcp:
         status: unknown
       name: NOAA NCEI
@@ -1533,13 +1510,13 @@ stack:
       tier: observed
       url: /providers/noaa-gov/
     - agent_band: agent-aware
-      agent_readiness: 22.8
+      agent_readiness: 27.4
       apps:
       - Breezy Weather
       - MagicMirror2 weather module
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.6
+      kin_score: 45.2
       mcp:
         status: none
       name: National Weather Service
@@ -1556,13 +1533,13 @@ stack:
       tier: observed
       url: /providers/weather-gov/
     - agent_band: agent-aware
-      agent_readiness: 17.4
+      agent_readiness: 28.2
       apps:
       - Breezy Weather
       - MagicMirror2 weather module
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 42.1
       mcp:
         status: none
       name: Open-Meteo
@@ -1578,6 +1555,29 @@ stack:
       - Weather
       tier: observed
       url: /providers/open-meteo/
+    - agent_band: agent-aware
+      agent_readiness: 24.9
+      apps:
+      - Breezy Weather
+      - Carrot Weather
+      band: thin
+      in_catalog: true
+      kin_score: 39.2
+      mcp:
+        status: none
+      name: AccuWeather
+      slug: accuweather
+      sources:
+      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
+      - https://www.meetcarrot.com/weather/
+      status: profiled
+      tags:
+      - Forecast
+      - Location Services
+      - Meteorology
+      - Weather
+      tier: observed
+      url: /providers/accuweather/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -1585,7 +1585,7 @@ stack:
       - MagicMirror2 weather module
       band: emerging
       in_catalog: true
-      kin_score: 12.5
+      kin_score: 12.8
       mcp:
         status: none
       name: SMHI
@@ -1608,7 +1608,7 @@ stack:
       - MagicMirror2 weather module
       band: minimal
       in_catalog: true
-      kin_score: 7.3
+      kin_score: 7.6
       mcp:
         status: none
       name: MET Norway
@@ -1629,7 +1629,7 @@ stack:
       - MagicMirror2 weather module
       band: minimal
       in_catalog: true
-      kin_score: 6.2
+      kin_score: 6.5
       mcp:
         status: none
       name: FMI
@@ -1652,7 +1652,7 @@ stack:
       - MagicMirror2 weather module
       band: minimal
       in_catalog: true
-      kin_score: 5.3
+      kin_score: 5.8
       mcp:
         status: none
       name: ECCC
@@ -1675,7 +1675,7 @@ stack:
       - MagicMirror2 weather module
       band: minimal
       in_catalog: true
-      kin_score: 2.4
+      kin_score: 1.8
       mcp:
         source: https://pirateweather.net/
         status: documented
@@ -1696,7 +1696,7 @@ stack:
       - MagicMirror2 weather module
       band: strong
       in_catalog: true
-      kin_score: 56.5
+      kin_score: 57.8
       mcp:
         status: unknown
       name: WeatherAPI.com
@@ -1712,12 +1712,12 @@ stack:
       tier: observed
       url: /providers/weatherapi/
     - agent_band: agent-ready
-      agent_readiness: 37.7
+      agent_readiness: 37.1
       apps:
       - Breezy Weather
       band: developing
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 51.4
       mcp:
         status: none
       name: Infoplaza
@@ -1736,9 +1736,9 @@ stack:
       agent_readiness: 22.2
       apps:
       - MagicMirror2 weather module
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.8
+      kin_score: 40.9
       mcp:
         status: none
       name: Weatherbit
@@ -1759,7 +1759,7 @@ stack:
       - Breezy Weather
       band: thin
       in_catalog: true
-      kin_score: 31.8
+      kin_score: 34.1
       mcp:
         status: unknown
       name: WMO Severe Weather
@@ -1780,7 +1780,7 @@ stack:
       - Breezy Weather
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 31.6
       mcp:
         status: none
       name: DMI
@@ -1795,13 +1795,13 @@ stack:
       - Meteorological
       tier: observed
       url: /providers/danish-meteorological-institutes/
-    - agent_band: agent-aware
-      agent_readiness: 25.0
+    - agent_band: agent-ready
+      agent_readiness: 30.6
       apps:
       - Breezy Weather
       band: thin
       in_catalog: true
-      kin_score: 28.4
+      kin_score: 30.0
       mcp:
         status: unknown
       name: Bright Sky (DWD open data)
@@ -1817,12 +1817,12 @@ stack:
       tier: observed
       url: /providers/bright-sky/
     - agent_band: agent-aware
-      agent_readiness: 15.1
+      agent_readiness: 14.3
       apps:
       - Breezy Weather
       band: emerging
       in_catalog: true
-      kin_score: 19.4
+      kin_score: 19.9
       mcp:
         status: unknown
       name: FOSS Public Alert Server
@@ -1843,7 +1843,7 @@ stack:
       - Breezy Weather
       band: emerging
       in_catalog: true
-      kin_score: 17.7
+      kin_score: 16.6
       mcp:
         status: unknown
       name: IMD
@@ -1864,7 +1864,7 @@ stack:
       - Breezy Weather
       band: emerging
       in_catalog: true
-      kin_score: 13.0
+      kin_score: 13.9
       mcp:
         status: unknown
       name: LHMT (Lithuania)
@@ -1906,28 +1906,7 @@ stack:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 10.6
-      mcp:
-        status: unknown
-      name: MeteoLux
-      slug: meteolux
-      sources:
-      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
-      status: profiled
-      tags:
-      - Climate
-      - Company
-      - Forecast
-      - Weather
-      tier: observed
-      url: /providers/meteolux/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Breezy Weather
-      band: minimal
-      in_catalog: true
-      kin_score: 9.5
+      kin_score: 8.3
       mcp:
         status: unknown
       name: Met Eireann
@@ -1948,70 +1927,28 @@ stack:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 6.7
+      kin_score: 8.3
       mcp:
         status: unknown
-      name: Ilmateenistus (Estonia)
-      slug: ilmateenistus
-      sources:
-      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
-      status: profiled
-      tags:
-      - Environment
-      - Estonia
-      - Government
-      - Weather
-      tier: observed
-      url: /providers/ilmateenistus/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Breezy Weather
-      band: minimal
-      in_catalog: true
-      kin_score: 5.9
-      mcp:
-        status: unknown
-      name: BMKG
-      slug: bmkg
+      name: MeteoLux
+      slug: meteolux
       sources:
       - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
       status: profiled
       tags:
       - Climate
       - Company
-      - Geophysics
+      - Forecast
       - Weather
       tier: observed
-      url: /providers/bmkg/
+      url: /providers/meteolux/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 5.7
-      mcp:
-        status: unknown
-      name: BMD
-      slug: bangladesh-meteorological-department
-      sources:
-      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
-      status: profiled
-      tags:
-      - Climate
-      - Company
-      - Government
-      - Weather
-      tier: observed
-      url: /providers/bangladesh-meteorological-department/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Breezy Weather
-      band: minimal
-      in_catalog: true
-      kin_score: 5.6
+      kin_score: 6.1
       mcp:
         status: unknown
       name: PAGASA
@@ -2032,7 +1969,28 @@ stack:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 4.7
+      kin_score: 6.0
+      mcp:
+        status: unknown
+      name: BMKG
+      slug: bmkg
+      sources:
+      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
+      status: profiled
+      tags:
+      - Climate
+      - Company
+      - Geophysics
+      - Weather
+      tier: observed
+      url: /providers/bmkg/
+    - agent_band: human-only
+      agent_readiness: 3.2
+      apps:
+      - Breezy Weather
+      band: minimal
+      in_catalog: true
+      kin_score: 5.9
       mcp:
         status: none
       name: Meteo-France
@@ -2053,47 +2011,28 @@ stack:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 4.4
+      kin_score: 5.8
       mcp:
         status: unknown
-      name: GeoSphere Austria
-      slug: geosphere-austria
+      name: Ilmateenistus (Estonia)
+      slug: ilmateenistus
       sources:
       - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
       status: profiled
       tags:
-      - Austria
-      - Climate
-      - Forecast
+      - Environment
+      - Estonia
+      - Government
       - Weather
       tier: observed
-      url: /providers/geosphere-austria/
+      url: /providers/ilmateenistus/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 4.3
-      mcp:
-        status: unknown
-      name: AEMET
-      slug: aemet
-      sources:
-      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
-      status: profiled
-      tags:
-      - Public APIs
-      - Weather
-      tier: observed
-      url: /providers/aemet/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Breezy Weather
-      band: minimal
-      in_catalog: true
-      kin_score: 4.3
+      kin_score: 4.2
       mcp:
         status: unknown
       name: Hong Kong Observatory
@@ -2112,7 +2051,26 @@ stack:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 4.0
+      mcp:
+        status: unknown
+      name: AEMET
+      slug: aemet
+      sources:
+      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
+      status: profiled
+      tags:
+      - Public APIs
+      - Weather
+      tier: observed
+      url: /providers/aemet/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Breezy Weather
+      band: minimal
+      in_catalog: true
+      kin_score: 3.9
       mcp:
         status: unknown
       name: IPMA
@@ -2126,54 +2084,12 @@ stack:
       tier: observed
       url: /providers/ipma/
     - agent_band: human-only
-      agent_readiness: 2.5
-      apps:
-      - Breezy Weather
-      band: minimal
-      in_catalog: true
-      kin_score: 4.3
-      mcp:
-        status: unknown
-      name: IMS
-      slug: israel-meteorological-service
-      sources:
-      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
-      status: profiled
-      tags:
-      - Government
-      - Israel
-      - Meteorology
-      - Weather
-      tier: observed
-      url: /providers/israel-meteorological-service/
-    - agent_band: human-only
-      agent_readiness: 2.5
-      apps:
-      - Breezy Weather
-      band: minimal
-      in_catalog: true
-      kin_score: 4.3
-      mcp:
-        status: unknown
-      name: JMA
-      slug: japan-meteorological-agency
-      sources:
-      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
-      status: profiled
-      tags:
-      - Company
-      - Japan
-      - Meteorology
-      - Weather
-      tier: observed
-      url: /providers/japan-meteorological-agency/
-    - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - MagicMirror2 weather module
       band: minimal
       in_catalog: true
-      kin_score: 3.6
+      kin_score: 3.8
       mcp:
         status: unknown
       name: Buienradar
@@ -2210,26 +2126,110 @@ stack:
       tier: observed
       url: /providers/polleninfo/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 2.3
       apps:
-      - MagicMirror2 weather module
+      - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 3.6
+      kin_score: 3.3
       mcp:
-        status: none
-      name: WeatherFlow (Tempest)
-      slug: weatherflow
+        status: unknown
+      name: IMS
+      slug: israel-meteorological-service
       sources:
-      - https://github.com/MagicMirrorOrg/MagicMirror/tree/master/defaultmodules/weather/providers
+      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
       status: profiled
       tags:
-      - Company
-      - IoT
-      - Real-Time
+      - Government
+      - Israel
+      - Meteorology
       - Weather
       tier: observed
-      url: /providers/weatherflow/
+      url: /providers/israel-meteorological-service/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Breezy Weather
+      band: minimal
+      in_catalog: true
+      kin_score: 3.2
+      mcp:
+        status: unknown
+      name: GeoSphere Austria
+      slug: geosphere-austria
+      sources:
+      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
+      status: profiled
+      tags:
+      - Austria
+      - Climate
+      - Forecast
+      - Weather
+      tier: observed
+      url: /providers/geosphere-austria/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Breezy Weather
+      band: minimal
+      in_catalog: true
+      kin_score: 3.1
+      mcp:
+        status: none
+      name: Atmo France
+      slug: atmo-france
+      sources:
+      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
+      status: profiled
+      tags:
+      - Air Quality
+      - Company
+      - Environment
+      - Public Service
+      tier: observed
+      url: /providers/atmo-france/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Breezy Weather
+      band: minimal
+      in_catalog: true
+      kin_score: 3.1
+      mcp:
+        status: unknown
+      name: Meteoroloji Genel Mudurlugu
+      slug: mgm
+      sources:
+      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
+      status: profiled
+      tags:
+      - Climate
+      - Company
+      - Forecast
+      - Weather
+      tier: observed
+      url: /providers/mgm/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Breezy Weather
+      band: minimal
+      in_catalog: true
+      kin_score: 3.0
+      mcp:
+        status: unknown
+      name: BMD
+      slug: bangladesh-meteorological-department
+      sources:
+      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
+      status: profiled
+      tags:
+      - Climate
+      - Company
+      - Government
+      - Weather
+      tier: observed
+      url: /providers/bangladesh-meteorological-department/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -2252,6 +2252,27 @@ stack:
       tier: observed
       url: /providers/vedur/
     - agent_band: human-only
+      agent_readiness: 2.3
+      apps:
+      - Breezy Weather
+      band: minimal
+      in_catalog: true
+      kin_score: 2.8
+      mcp:
+        status: unknown
+      name: JMA
+      slug: japan-meteorological-agency
+      sources:
+      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
+      status: profiled
+      tags:
+      - Company
+      - Japan
+      - Meteorology
+      - Weather
+      tier: observed
+      url: /providers/japan-meteorological-agency/
+    - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Breezy Weather
@@ -2259,19 +2280,19 @@ stack:
       in_catalog: true
       kin_score: 2.8
       mcp:
-        status: none
-      name: Atmo France
-      slug: atmo-france
+        status: unknown
+      name: NAMEM (Mongolia)
+      slug: namem
       sources:
       - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
       status: profiled
       tags:
-      - Air Quality
       - Company
-      - Environment
-      - Public Service
+      - Government
+      - Mongolia
+      - Weather
       tier: observed
-      url: /providers/atmo-france/
+      url: /providers/namem/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -2281,18 +2302,39 @@ stack:
       kin_score: 2.6
       mcp:
         status: unknown
-      name: Meteoroloji Genel Mudurlugu
-      slug: mgm
+      name: NCDR (Taiwan)
+      slug: ncdr
       sources:
       - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
       status: profiled
       tags:
-      - Climate
-      - Company
-      - Forecast
-      - Weather
+      - Disaster Management
+      - Government
+      - Public Safety
+      - Taiwan
       tier: observed
-      url: /providers/mgm/
+      url: /providers/ncdr/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Breezy Weather
+      band: minimal
+      in_catalog: true
+      kin_score: 2.5
+      mcp:
+        status: unknown
+      name: ClimWeb (WMO NMHS sites)
+      slug: climweb
+      sources:
+      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
+      status: profiled
+      tags:
+      - Climate Data
+      - Company
+      - Meteorology
+      - Open Source
+      tier: observed
+      url: /providers/climweb/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -2320,69 +2362,6 @@ stack:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 2.5
-      mcp:
-        status: unknown
-      name: NAMEM (Mongolia)
-      slug: namem
-      sources:
-      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
-      status: profiled
-      tags:
-      - Company
-      - Government
-      - Mongolia
-      - Weather
-      tier: observed
-      url: /providers/namem/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Breezy Weather
-      band: minimal
-      in_catalog: true
-      kin_score: 2.5
-      mcp:
-        status: unknown
-      name: NCDR (Taiwan)
-      slug: ncdr
-      sources:
-      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
-      status: profiled
-      tags:
-      - Disaster Management
-      - Government
-      - Public Safety
-      - Taiwan
-      tier: observed
-      url: /providers/ncdr/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Breezy Weather
-      band: minimal
-      in_catalog: true
-      kin_score: 2.2
-      mcp:
-        status: unknown
-      name: ClimWeb (WMO NMHS sites)
-      slug: climweb
-      sources:
-      - https://github.com/breezy-weather/breezy-weather/tree/main/app/src/main/java/org/breezyweather/sources
-      status: profiled
-      tags:
-      - Climate Data
-      - Company
-      - Meteorology
-      - Open Source
-      tier: observed
-      url: /providers/climweb/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Breezy Weather
-      band: minimal
-      in_catalog: true
       kin_score: 2.2
       mcp:
         status: unknown
@@ -2401,10 +2380,31 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
+      - MagicMirror2 weather module
+      band: minimal
+      in_catalog: true
+      kin_score: 1.7
+      mcp:
+        status: none
+      name: WeatherFlow (Tempest)
+      slug: weatherflow
+      sources:
+      - https://github.com/MagicMirrorOrg/MagicMirror/tree/master/defaultmodules/weather/providers
+      status: profiled
+      tags:
+      - Company
+      - IoT
+      - Real-Time
+      - Weather
+      tier: observed
+      url: /providers/weatherflow/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 1.3
+      kin_score: 1.6
       mcp:
         status: unknown
       name: SMG (Macao)
@@ -2422,7 +2422,7 @@ stack:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 1.0
       mcp:
         status: unknown
       name: CWA (Taiwan)
@@ -2440,7 +2440,7 @@ stack:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         status: unknown
       name: LVGMC (Latvia)
@@ -2504,12 +2504,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Carrot Weather
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Weather (WeatherKit)
@@ -2525,12 +2525,12 @@ stack:
       tier: declared
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.1
       apps:
       - Windy
       band: developing
       in_catalog: true
-      kin_score: 50.2
+      kin_score: 50.8
       mcp:
         status: none
       name: ECMWF
@@ -2551,7 +2551,7 @@ stack:
       - Windy
       band: emerging
       in_catalog: true
-      kin_score: 24.6
+      kin_score: 25.4
       mcp:
         status: none
       name: Meteoblue (NEMS)
@@ -2572,7 +2572,7 @@ stack:
       - Carrot Weather
       band: minimal
       in_catalog: true
-      kin_score: 5.5
+      kin_score: 5.4
       mcp:
         status: unknown
       name: Foreca
@@ -2591,7 +2591,7 @@ stack:
       - Windy
       band: minimal
       in_catalog: true
-      kin_score: 3.4
+      kin_score: 3.9
       mcp:
         status: none
       name: DWD (ICON-EU)
@@ -2615,12 +2615,12 @@ stack:
       via_parent: Weather & Environment
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.4
+      agent_readiness: 30.9
       apps:
       - WeeWX
       band: strong
       in_catalog: true
-      kin_score: 64.3
+      kin_score: 64.5
       mcp: *id001
       name: Met Office WOW
       slug: met-office
@@ -2631,12 +2631,12 @@ stack:
       tier: observed
       url: /providers/met-office/
     - agent_band: agent-ready
-      agent_readiness: 31.3
+      agent_readiness: 34.0
       apps:
       - WeeWX
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 50.5
       mcp:
         status: none
       name: Weather Underground
@@ -2657,7 +2657,7 @@ stack:
       - WeeWX
       band: emerging
       in_catalog: true
-      kin_score: 17.2
+      kin_score: 17.7
       mcp:
         status: none
       name: AWEKAS
@@ -2678,7 +2678,7 @@ stack:
       - WeeWX
       band: emerging
       in_catalog: true
-      kin_score: 13.3
+      kin_score: 11.9
       mcp:
         status: unknown
       name: PWSweather
@@ -2694,12 +2694,12 @@ stack:
       tier: observed
       url: /providers/pwsweather/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - WeeWX
       band: emerging
       in_catalog: true
-      kin_score: 12.4
+      kin_score: 11.2
       mcp:
         status: unknown
       name: RMI Belgium WOW-BE
@@ -2720,7 +2720,7 @@ stack:
       - WeeWX
       band: minimal
       in_catalog: true
-      kin_score: 4.6
+      kin_score: 4.5
       mcp:
         status: unknown
       name: Citizen Weather Observer Program
@@ -2731,7 +2731,7 @@ stack:
       tags:
       - Citizen Science
       - Data Collection
-      - PublicPrivatePartnership
+      - Public Private Partnership
       - Weather
       tier: observed
       url: /providers/cwop/
@@ -2749,7 +2749,7 @@ stack:
       - Breezy Weather
       band: thin
       in_catalog: true
-      kin_score: 30.6
+      kin_score: 30.2
       mcp:
         status: unknown
       name: IP.SB
@@ -2765,12 +2765,12 @@ stack:
       tier: observed
       url: /providers/ip-sb/
     - agent_band: agent-aware
-      agent_readiness: 5.8
+      agent_readiness: 8.3
       apps:
       - Breezy Weather
       band: emerging
       in_catalog: true
-      kin_score: 17.4
+      kin_score: 18.7
       mcp:
         source: https://github.com/baidu-maps/mcp
         status: verified
@@ -2795,12 +2795,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 28.4
       apps:
       - Breezy Weather
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 44.6
       mcp: &id003
         status: none
       name: Nominatim
@@ -2821,7 +2821,7 @@ stack:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.8
       mcp:
         status: unknown
       name: NLSC (Taiwan)
@@ -2847,7 +2847,7 @@ stack:
       - Breezy Weather
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 3.7
       mcp:
         status: none
       name: GeoNames
@@ -2871,12 +2871,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 28.4
       apps:
       - wttr.in
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 44.6
       mcp: *id003
       name: Nominatim
       slug: nominatim
@@ -2892,7 +2892,7 @@ stack:
       - wttr.in
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 9.0
       mcp:
         source: https://github.com/OpenCageData/opencage-geocoding-mcp
         status: verified
@@ -2913,7 +2913,7 @@ stack:
       - wttr.in
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 4.3
       mcp:
         status: none
       name: LocationIQ
@@ -2935,13 +2935,13 @@ stack:
       url: /capabilities/device-ip-location/
       via_parent: Device & IP Location
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.7
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - wttr.in
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 33.9
       mcp:
         status: none
       name: MaxMind GeoLite2
@@ -2965,12 +2965,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - AccuWeather
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -2994,12 +2994,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Windy
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -3024,12 +3024,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - AccuWeather
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -3059,7 +3059,7 @@ stack:
       - AccuWeather
       band: thin
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 30.2
       mcp:
         source: https://github.com/urbanairship/agent-tools
         status: verified
@@ -3083,13 +3083,13 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Windy
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook Analytics / Login / Share
@@ -3116,7 +3116,7 @@ summary:
     unchecked: 3
     verified: 6
   mcp_verified: 6
-  mean_kin_score: 18.8
+  mean_kin_score: 19.9
   observed: 69
   queued: 3
   reference_apps: 7

@@ -1978,7 +1978,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Dolibarr (Members module)
       - Galette
@@ -2005,8 +2005,8 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Dolibarr (Members module)
       - Galette
@@ -2014,7 +2014,7 @@ stack:
       - Paid Memberships Pro
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -2032,53 +2032,13 @@ stack:
       - PayPal
       tier: observed
       url: /providers/paypal/
-    - agent_band: agent-ready
-      agent_readiness: 53.6
-      apps:
-      - Paid Memberships Pro
-      band: developing
-      in_catalog: true
-      kin_score: 44.7
-      mcp:
-        status: none
-      name: Braintree
-      slug: braintree
-      sources:
-      - https://github.com/strangerstudios/paid-memberships-pro/tree/dev/classes/gateways
-      status: profiled
-      tags:
-      - Mobile
-      - Payments
-      - Subscription
-      - Transaction
-      tier: observed
-      url: /providers/braintree/
-    - agent_band: agent-ready
-      agent_readiness: 49.8
-      apps:
-      - Galette
-      band: developing
-      in_catalog: true
-      kin_score: 43.8
-      mcp:
-        status: unchecked
-      name: Helloasso
-      slug: helloasso
-      sources:
-      - https://github.com/galette-plugins/plugin-helloasso
-      status: profiled
-      tags:
-      - Crowdfunding
-      - E-Commerce
-      tier: observed
-      url: /providers/helloasso/
     - agent_band: agent-aware
-      agent_readiness: 25.4
+      agent_readiness: 28.4
       apps:
       - Paid Memberships Pro
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 45.8
       mcp:
         source: https://github.com/AuthorizeNet/authorize-net-mcp
         status: verified
@@ -2095,33 +2055,52 @@ stack:
       tier: observed
       url: /providers/authorizenet/
     - agent_band: agent-ready
-      agent_readiness: 37.3
+      agent_readiness: 56.0
       apps:
       - Paid Memberships Pro
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 45.6
       mcp:
         status: none
-      name: 2Checkout (Verifone)
-      slug: verifone
+      name: Braintree
+      slug: braintree
       sources:
       - https://github.com/strangerstudios/paid-memberships-pro/tree/dev/classes/gateways
       status: profiled
       tags:
-      - E-Commerce
+      - Mobile
       - Payments
-      - Point-of-Sale
-      - Terminal Management
+      - Subscription
+      - Transaction
       tier: observed
-      url: /providers/verifone/
+      url: /providers/braintree/
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 50.8
+      apps:
+      - Galette
+      band: developing
+      in_catalog: true
+      kin_score: 42.3
+      mcp:
+        status: unchecked
+      name: Helloasso
+      slug: helloasso
+      sources:
+      - https://github.com/galette-plugins/plugin-helloasso
+      status: profiled
+      tags:
+      - Crowdfunding
+      - E-Commerce
+      tier: observed
+      url: /providers/helloasso/
+    - agent_band: agent-ready
+      agent_readiness: 34.5
       apps:
       - Paid Memberships Pro
       band: thin
       in_catalog: true
-      kin_score: 32.5
+      kin_score: 35.0
       mcp:
         source: https://github.com/CyberSource/cybersource-developer-mcp
         status: verified
@@ -2137,13 +2116,34 @@ stack:
       - Tokenization
       tier: observed
       url: /providers/cybersource/
+    - agent_band: agent-ready
+      agent_readiness: 37.3
+      apps:
+      - Paid Memberships Pro
+      band: thin
+      in_catalog: true
+      kin_score: 35.0
+      mcp:
+        status: none
+      name: 2Checkout (Verifone)
+      slug: verifone
+      sources:
+      - https://github.com/strangerstudios/paid-memberships-pro/tree/dev/classes/gateways
+      status: profiled
+      tags:
+      - E-Commerce
+      - Payments
+      - Point-of-Sale
+      - Terminal Management
+      tier: observed
+      url: /providers/verifone/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - Paid Memberships Pro
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp:
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -2160,12 +2160,12 @@ stack:
       tier: declared
       url: /providers/square/
     - agent_band: agent-ready
-      agent_readiness: 29.8
+      agent_readiness: 30.2
       apps:
       - Paid Memberships Pro
       band: strong
       in_catalog: true
-      kin_score: 59.4
+      kin_score: 61.9
       mcp:
         source: https://github.com/PaystackOSS/paystack-mcp-server
         status: verified
@@ -2181,34 +2181,13 @@ stack:
       - Recurring Billing
       tier: declared
       url: /providers/paystack/
-    - agent_band: agent-aware
-      agent_readiness: 23.8
-      apps:
-      - Paid Memberships Pro
-      band: thin
-      in_catalog: true
-      kin_score: 27.3
-      mcp:
-        status: unchecked
-      name: Ccbill
-      slug: ccbill
-      sources:
-      - https://www.paidmembershipspro.com/add-ons/
-      status: profiled
-      tags:
-      - Billing
-      - Merchant Services
-      - Payments
-      - Subscription
-      tier: declared
-      url: /providers/ccbill/
     - agent_band: agent-ready
-      agent_readiness: 28.8
+      agent_readiness: 31.6
       apps:
       - Paid Memberships Pro
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 26.6
+      kin_score: 43.4
       mcp:
         status: none
       name: Payfast
@@ -2223,6 +2202,27 @@ stack:
       - Subscription
       tier: declared
       url: /providers/payfast/
+    - agent_band: agent-aware
+      agent_readiness: 23.8
+      apps:
+      - Paid Memberships Pro
+      band: thin
+      in_catalog: true
+      kin_score: 27.5
+      mcp:
+        status: unchecked
+      name: Ccbill
+      slug: ccbill
+      sources:
+      - https://www.paidmembershipspro.com/add-ons/
+      status: profiled
+      tags:
+      - Billing
+      - Merchant Services
+      - Payments
+      - Subscription
+      tier: declared
+      url: /providers/ccbill/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -2266,13 +2266,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Glue Up
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2290,13 +2290,13 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 44.5
+      agent_readiness: 44.0
       apps:
       - Novi AMS
       - Paid Memberships Pro
       band: strong
       in_catalog: true
-      kin_score: 65.0
+      kin_score: 55.2
       mcp:
         status: none
       name: Keap
@@ -2313,12 +2313,12 @@ stack:
       tier: declared
       url: /providers/keap/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2335,12 +2335,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-aware
-      agent_readiness: 21.8
+      agent_readiness: 21.0
       apps:
       - Paid Memberships Pro
       band: thin
       in_catalog: true
-      kin_score: 31.4
+      kin_score: 32.2
       mcp:
         status: unchecked
       name: Wp Fusion
@@ -2369,7 +2369,7 @@ stack:
       - Paid Memberships Pro
       band: thin
       in_catalog: true
-      kin_score: 32.5
+      kin_score: 33.2
       mcp:
         status: unchecked
       name: Lifterlms
@@ -2390,7 +2390,7 @@ stack:
       - Novi AMS
       band: thin
       in_catalog: true
-      kin_score: 29.0
+      kin_score: 31.1
       mcp:
         status: none
       name: D2L Brightspace
@@ -2411,7 +2411,7 @@ stack:
       - Paid Memberships Pro
       band: thin
       in_catalog: true
-      kin_score: 26.8
+      kin_score: 27.8
       mcp:
         status: unchecked
       name: Learndash
@@ -2426,13 +2426,13 @@ stack:
       - WordPress
       tier: declared
       url: /providers/learndash/
-    - agent_band: agent-aware
-      agent_readiness: 19.6
+    - agent_band: agent-ready
+      agent_readiness: 32.6
       apps:
       - Novi AMS
       band: emerging
       in_catalog: true
-      kin_score: 23.1
+      kin_score: 23.5
       mcp:
         source: https://www.docebo.com/products/mcp/
         status: verified
@@ -2454,7 +2454,7 @@ stack:
       - Novi AMS
       band: emerging
       in_catalog: true
-      kin_score: 21.3
+      kin_score: 22.2
       mcp:
         status: unchecked
       name: Learnupon
@@ -2470,12 +2470,12 @@ stack:
       tier: declared
       url: /providers/learnupon/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Glue Up
       band: emerging
       in_catalog: true
-      kin_score: 16.2
+      kin_score: 14.5
       mcp:
         status: unchecked
       name: Oasis Lms
@@ -2499,14 +2499,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Glue Up
       - Novi AMS
       - WildApricot
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2525,12 +2525,12 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Glue Up
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2547,12 +2547,12 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 33.4
       apps:
       - Glue Up
       band: developing
       in_catalog: true
-      kin_score: 41.7
+      kin_score: 50.3
       mcp:
         status: none
       name: Sage
@@ -2597,12 +2597,12 @@ stack:
       tier: declared
       url: /providers/openwater/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Novi AMS
       band: emerging
       in_catalog: true
-      kin_score: 13.2
+      kin_score: 14.3
       mcp:
         status: unchecked
       name: Cadmiumcd
@@ -2626,13 +2626,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 49.5
       apps:
       - Glue Up
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 72.6
+      kin_score: 70.0
       mcp:
         status: unknown
       name: Cvent
@@ -2662,7 +2662,7 @@ stack:
       - Paid Memberships Pro
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 29.5
       mcp:
         status: unchecked
       name: Buddyboss
@@ -2678,12 +2678,12 @@ stack:
       tier: declared
       url: /providers/buddyboss/
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 20.2
       apps:
       - Novi AMS
       band: emerging
       in_catalog: true
-      kin_score: 14.2
+      kin_score: 15.8
       mcp:
         status: none
       name: Higher Logic
@@ -2707,12 +2707,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Novi AMS
       band: emerging
       in_catalog: true
-      kin_score: 17.3
+      kin_score: 17.0
       mcp:
         status: unchecked
       name: Votervoice
@@ -2736,12 +2736,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.7
+      agent_readiness: 46.0
       apps:
       - Paid Memberships Pro
       band: exemplar
       in_catalog: true
-      kin_score: 69.3
+      kin_score: 73.4
       mcp:
         source: https://github.com/avadev/mcp
         status: verified
@@ -2754,6 +2754,7 @@ stack:
       - Accounting
       - Avalara
       - Tax
+      - Tax Compliance
       tier: declared
       url: /providers/avalara/
   - capability:
@@ -2765,12 +2766,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 35.6
       apps:
       - Glue Up
       band: developing
       in_catalog: true
-      kin_score: 52.7
+      kin_score: 54.1
       mcp:
         status: unknown
       name: Storecove
@@ -2794,7 +2795,7 @@ stack:
       via_parent: D2C Subscriptions
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 29.9
       apps:
       - Paid Memberships Pro
       band: developing
@@ -2825,13 +2826,13 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Novi AMS
       - Paid Memberships Pro
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -2848,13 +2849,13 @@ stack:
       tier: declared
       url: /providers/mailchimp/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 33.3
       apps:
       - Novi AMS
       - Paid Memberships Pro
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 64.4
       mcp:
         status: none
       name: Constant Contact
@@ -2871,12 +2872,12 @@ stack:
       tier: declared
       url: /providers/constant-contact/
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 64.0
       apps:
       - Paid Memberships Pro
       band: exemplar
       in_catalog: true
-      kin_score: 80.4
+      kin_score: 80.1
       mcp:
         status: none
       name: Kit (ConvertKit)
@@ -2892,34 +2893,12 @@ stack:
       tier: declared
       url: /providers/convertkit/
     - agent_band: agent-ready
-      agent_readiness: 41.8
+      agent_readiness: 54.5
       apps:
       - Paid Memberships Pro
       band: exemplar
       in_catalog: true
-      kin_score: 71.7
-      mcp:
-        source: https://github.com/aweber/aweber-mcp
-        status: verified
-      name: Aweber
-      slug: aweber
-      sources:
-      - https://www.paidmembershipspro.com/add-ons/
-      status: profiled
-      tags:
-      - Email
-      - Email Marketing
-      - Marketing Automation
-      - Newsletters
-      tier: declared
-      url: /providers/aweber/
-    - agent_band: agent-ready
-      agent_readiness: 53.4
-      apps:
-      - Paid Memberships Pro
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.4
+      kin_score: 72.3
       mcp:
         source: https://developers.mailerlite.com/
         status: documented
@@ -2936,12 +2915,34 @@ stack:
       tier: declared
       url: /providers/mailerlite/
     - agent_band: agent-ready
+      agent_readiness: 41.3
+      apps:
+      - Paid Memberships Pro
+      band: exemplar
+      in_catalog: true
+      kin_score: 71.1
+      mcp:
+        source: https://github.com/aweber/aweber-mcp
+        status: verified
+      name: Aweber
+      slug: aweber
+      sources:
+      - https://www.paidmembershipspro.com/add-ons/
+      status: profiled
+      tags:
+      - Email
+      - Email Marketing
+      - Marketing Automation
+      - Newsletters
+      tier: declared
+      url: /providers/aweber/
+    - agent_band: agent-ready
       agent_readiness: 31.0
       apps:
       - Paid Memberships Pro
       band: emerging
       in_catalog: true
-      kin_score: 24.0
+      kin_score: 25.5
       mcp:
         status: unchecked
       name: Mailpoet
@@ -2965,13 +2966,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 44.4
       apps:
       - Glue Up
       - WildApricot
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
+      kin_score: 70.2
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2989,13 +2990,13 @@ stack:
       tier: declared
       url: /providers/microsoft-outlook/
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Novi AMS
       - WildApricot
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3013,12 +3014,12 @@ stack:
       tier: declared
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 42.5
       apps:
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 75.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3035,12 +3036,12 @@ stack:
       tier: declared
       url: /providers/microsoft-365/
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -3064,14 +3065,14 @@ stack:
       url: /capabilities/social-networks-community/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Novi AMS
       - WildApricot
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -3088,12 +3089,12 @@ stack:
       tier: declared
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: Linkedin
@@ -3109,12 +3110,12 @@ stack:
       tier: declared
       url: /providers/linkedin/
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -3131,12 +3132,12 @@ stack:
       tier: declared
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 38.1
       apps:
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 67.8
+      kin_score: 69.0
       mcp:
         status: none
       name: Instagram
@@ -3160,13 +3161,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Glue Up
       - Novi AMS
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -3184,34 +3185,12 @@ stack:
       tier: declared
       url: /providers/zoom/
     - agent_band: agent-ready
-      agent_readiness: 61.8
+      agent_readiness: 32.2
       apps:
       - Novi AMS
       band: strong
       in_catalog: true
-      kin_score: 66.1
-      mcp:
-        source: https://github.com/WebexSamples/webex-messaging-mcp-server
-        status: verified
-      name: Webex
-      slug: webex
-      sources:
-      - https://www.noviams.com/integrations
-      status: profiled
-      tags:
-      - Calling
-      - Collaboration
-      - Communications
-      - Enterprise
-      tier: declared
-      url: /providers/webex/
-    - agent_band: agent-ready
-      agent_readiness: 30.4
-      apps:
-      - Novi AMS
-      band: strong
-      in_catalog: true
-      kin_score: 65.7
+      kin_score: 65.5
       mcp:
         source: https://mcp.goto.com/mcp
         status: verified
@@ -3227,13 +3206,35 @@ stack:
       - Event
       tier: declared
       url: /providers/gotowebinar/
+    - agent_band: agent-ready
+      agent_readiness: 46.5
+      apps:
+      - Novi AMS
+      band: strong
+      in_catalog: true
+      kin_score: 65.0
+      mcp:
+        source: https://github.com/WebexSamples/webex-messaging-mcp-server
+        status: verified
+      name: Webex
+      slug: webex
+      sources:
+      - https://www.noviams.com/integrations
+      status: profiled
+      tags:
+      - Calling
+      - Collaboration
+      - Communications
+      - Enterprise
+      tier: declared
+      url: /providers/webex/
     - agent_band: agent-aware
-      agent_readiness: 23.9
+      agent_readiness: 23.4
       apps:
       - Novi AMS
       band: developing
       in_catalog: true
-      kin_score: 43.6
+      kin_score: 44.7
       mcp:
         status: none
       name: On24
@@ -3257,7 +3258,7 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Dolibarr (Members module)
       - Novi AMS
@@ -3265,7 +3266,7 @@ stack:
       - WildApricot
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -3284,12 +3285,12 @@ stack:
       tier: observed
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - WildApricot
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -3314,12 +3315,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 26.0
+      agent_readiness: 23.7
       apps:
       - Novi AMS
       band: thin
       in_catalog: true
-      kin_score: 36.7
+      kin_score: 35.0
       mcp:
         status: none
       name: Feathr
@@ -3340,7 +3341,7 @@ stack:
       - Paid Memberships Pro
       band: thin
       in_catalog: true
-      kin_score: 32.8
+      kin_score: 34.6
       mcp:
         status: unchecked
       name: Post Affiliate Pro
@@ -3356,12 +3357,12 @@ stack:
       tier: declared
       url: /providers/post-affiliate-pro/
     - agent_band: agent-aware
-      agent_readiness: 17.1
+      agent_readiness: 14.1
       apps:
       - Novi AMS
       band: emerging
       in_catalog: true
-      kin_score: 14.1
+      kin_score: 15.0
       mcp:
         status: unchecked
       name: Propfuel
@@ -3385,14 +3386,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Glue Up
       - Novi AMS
       - Paid Memberships Pro
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -3419,13 +3420,13 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Novi AMS
       - Paid Memberships Pro
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -3443,12 +3444,12 @@ stack:
       tier: declared
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Novi AMS
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -3472,12 +3473,12 @@ stack:
       via_parent: Video Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.6
+      agent_readiness: 57.2
       apps:
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 75.5
+      kin_score: 76.2
       mcp:
         source: https://docs.wistia.com/docs/mcp-server-guide
         status: documented
@@ -3494,12 +3495,12 @@ stack:
       tier: declared
       url: /providers/wistia/
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Novi AMS
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: Youtube
@@ -3520,7 +3521,7 @@ stack:
       - Novi AMS
       band: thin
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 38.1
       mcp:
         source: https://developer.vimeo.com/api/mcp-server
         status: documented
@@ -3545,12 +3546,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 45.5
       apps:
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3567,12 +3568,12 @@ stack:
       tier: declared
       url: /providers/google-drive/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Novi AMS
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -3597,13 +3598,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 31.6
       apps:
       - Novi AMS
       - WildApricot
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.9
       mcp:
         source: https://github.com/WordPress/mcp-adapter
         status: verified
@@ -3629,13 +3630,13 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 37.7
       apps:
       - Novi AMS
       - Paid Memberships Pro
       band: strong
       in_catalog: true
-      kin_score: 54.6
+      kin_score: 55.9
       mcp:
         source: https://developer.woocommerce.com/docs/features/mcp/
         status: verified
@@ -3682,12 +3683,12 @@ stack:
       tier: declared
       url: /providers/wufoo/
     - agent_band: agent-ready
-      agent_readiness: 46.9
+      agent_readiness: 48.7
       apps:
       - Novi AMS
       band: thin
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 36.5
       mcp:
         source: https://www.surveymonkey.com/apps/
         status: documented
@@ -3712,34 +3713,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 58.8
       apps:
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 74.8
-      mcp:
-        source: https://github.com/atlassian/trello-mcp-server
-        status: verified
-      name: Trello
-      slug: trello
-      sources:
-      - https://www.noviams.com/integrations
-      status: profiled
-      tags:
-      - Collaboration
-      - Kanban
-      - Project Management
-      - Task Management
-      tier: declared
-      url: /providers/trello/
-    - agent_band: agent-ready
-      agent_readiness: 55.3
-      apps:
-      - Novi AMS
-      band: exemplar
-      in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -3755,6 +3734,28 @@ stack:
       - Project Management
       tier: declared
       url: /providers/asana/
+    - agent_band: agent-ready
+      agent_readiness: 30.3
+      apps:
+      - Novi AMS
+      band: exemplar
+      in_catalog: true
+      kin_score: 76.0
+      mcp:
+        source: https://github.com/atlassian/trello-mcp-server
+        status: verified
+      name: Trello
+      slug: trello
+      sources:
+      - https://www.noviams.com/integrations
+      status: profiled
+      tags:
+      - Collaboration
+      - Kanban
+      - Project Management
+      - Task Management
+      tier: declared
+      url: /providers/trello/
   - capability:
       attribution: API Evangelist extension
       id: AE-160.70
@@ -3764,12 +3765,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Paid Memberships Pro
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -3793,12 +3794,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 28.4
       apps:
       - Galette
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 44.6
       mcp:
         status: none
       name: Nominatim
@@ -3822,12 +3823,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - WildApricot
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -3850,12 +3851,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 40.3
       apps:
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
+      kin_score: 84.3
       mcp:
         status: none
       name: Sendgrid
@@ -3880,38 +3881,14 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Dolibarr (Members module)
-      - Novi AMS
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Anthropic (Claude)
-      slug: anthropic
-      sources:
-      - https://github.com/Dolibarr/dolibarr/blob/develop/htdocs/ai/lib/ai.lib.php
-      - https://www.noviams.com/integrations
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: observed
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Dolibarr (Members module)
       - Novi AMS
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -3928,13 +3905,80 @@ stack:
       - OpenAI
       tier: observed
       url: /providers/openai/
+    - agent_band: agent-ready
+      agent_readiness: 52.5
+      apps:
+      - Dolibarr (Members module)
+      - Novi AMS
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Anthropic (Claude)
+      slug: anthropic
+      sources:
+      - https://github.com/Dolibarr/dolibarr/blob/develop/htdocs/ai/lib/ai.lib.php
+      - https://www.noviams.com/integrations
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: observed
+      url: /providers/anthropic/
+    - agent_band: agent-ready
+      agent_readiness: 43.2
+      apps:
+      - Dolibarr (Members module)
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.3
+      mcp:
+        status: none
+      name: Google Gemini
+      slug: google-gemini
+      sources:
+      - https://github.com/Dolibarr/dolibarr/blob/develop/htdocs/ai/lib/ai.lib.php
+      status: profiled
+      tags:
+      - AI Agents
+      - Artificial Intelligence
+      - Code Generation
+      - Embeddings
+      tier: observed
+      url: /providers/google-gemini/
+    - agent_band: agent-ready
+      agent_readiness: 30.6
+      apps:
+      - Dolibarr (Members module)
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.8
+      mcp:
+        source: https://github.com/groq/groq-mcp-server
+        status: verified
+      name: Groq
+      slug: groq
+      sources:
+      - https://github.com/Dolibarr/dolibarr/blob/develop/htdocs/ai/lib/ai.lib.php
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Inference
+      - LLM
+      - LPU
+      tier: observed
+      url: /providers/groq/
     - agent_band: agent-native
-      agent_readiness: 66.6
+      agent_readiness: 62.4
       apps:
       - Dolibarr (Members module)
       band: strong
       in_catalog: true
-      kin_score: 65.7
+      kin_score: 64.4
       mcp:
         source: https://github.com/perplexityai/modelcontextprotocol
         status: verified
@@ -3951,33 +3995,12 @@ stack:
       tier: observed
       url: /providers/perplexity/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 46.3
       apps:
       - Dolibarr (Members module)
       band: strong
       in_catalog: true
-      kin_score: 61.7
-      mcp:
-        status: none
-      name: Google Gemini
-      slug: google-gemini
-      sources:
-      - https://github.com/Dolibarr/dolibarr/blob/develop/htdocs/ai/lib/ai.lib.php
-      status: profiled
-      tags:
-      - AI Agents
-      - Artificial Intelligence
-      - Code Generation
-      - Embeddings
-      tier: observed
-      url: /providers/google-gemini/
-    - agent_band: agent-aware
-      agent_readiness: 28.2
-      apps:
-      - Dolibarr (Members module)
-      band: developing
-      in_catalog: true
-      kin_score: 47.3
+      kin_score: 60.2
       mcp:
         status: none
       name: Mistral
@@ -3993,12 +4016,12 @@ stack:
       tier: observed
       url: /providers/mistral/
     - agent_band: agent-aware
-      agent_readiness: 22.4
+      agent_readiness: 25.5
       apps:
       - Dolibarr (Members module)
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 47.1
       mcp:
         status: none
       name: Deepseek
@@ -4013,28 +4036,6 @@ stack:
       - LLM
       tier: observed
       url: /providers/deepseek/
-    - agent_band: agent-aware
-      agent_readiness: 21.2
-      apps:
-      - Dolibarr (Members module)
-      band: thin
-      in_catalog: true
-      kin_score: 32.3
-      mcp:
-        source: https://github.com/groq/groq-mcp-server
-        status: verified
-      name: Groq
-      slug: groq
-      sources:
-      - https://github.com/Dolibarr/dolibarr/blob/develop/htdocs/ai/lib/ai.lib.php
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Inference
-      - LLM
-      - LPU
-      tier: observed
-      url: /providers/groq/
   layer: agent
 summary:
   coverage_pct: 97.6
@@ -4047,7 +4048,7 @@ summary:
     unchecked: 16
     verified: 35
   mcp_verified: 35
-  mean_kin_score: 54.1
+  mean_kin_score: 56.6
   observed: 17
   queued: 2
   reference_apps: 6

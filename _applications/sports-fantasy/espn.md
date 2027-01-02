@@ -85,10 +85,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.0
+    agent_readiness: 52.2
     band: strong
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 65.6
     mcp: &id001
       source: https://github.com/adobe/cq-quickstart-mcp-server
       status: verified
@@ -116,10 +116,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 12.0
+    agent_readiness: 26.8
     band: emerging
     in_catalog: true
-    kin_score: 17.9
+    kin_score: 21.6
     mcp: &id003
       status: none
     slug: comscore
@@ -146,10 +146,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.5
+    agent_readiness: 53.1
     band: strong
     in_catalog: true
-    kin_score: 58.3
+    kin_score: 58.1
     mcp: &id005
       source: https://github.com/Conviva/mcp-marketplace
       status: verified
@@ -177,10 +177,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
-    band: strong
+    agent_readiness: 34.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 70.8
     mcp: &id007
       status: none
     slug: google-admob
@@ -207,10 +207,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id009
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -237,11 +237,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.9
+    agent_band: agent-native
+    agent_readiness: 39.3
     band: strong
     in_catalog: true
-    kin_score: 55.6
+    kin_score: 54.8
     mcp: &id011
       source: https://github.com/IABTechLab/agentic-real-time-framework
       status: verified
@@ -268,17 +268,21 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 1.3
+    band: emerging
+    in_catalog: true
+    kin_score: 24.0
     mcp: &id013
       status: unchecked
     slug: kochava
-    status: queued for profiling
-    tags: &id014 []
-    url: null
+    status: profiled
+    tags: &id014
+    - Advertising
+    - Analytics
+    - Attribution
+    - Marketing
+    url: /providers/kochava/
   layer: common
   name: Kochava
   provider: kochava
@@ -295,10 +299,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
+    agent_readiness: 59.7
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 74.9
     mcp: &id015
       source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
       status: verified
@@ -329,7 +333,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.9
+    kin_score: 15.3
     mcp: &id017
       status: unknown
     slug: nielsen
@@ -337,7 +341,7 @@ integrations:
     tags: &id018
     - Audience Measurement
     - Company
-    - DataInsights
+    - Data Insights
     - Media Analytics
     url: /providers/nielsen/
   layer: common
@@ -380,10 +384,10 @@ noindex: false
 permalink: /applications/sports-fantasy/espn/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.0
+  agent_readiness: 52.2
   band: strong
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 65.6
   mcp: *id001
   name: Adobe Experience Cloud
   slug: adobe-experience-cloud
@@ -391,10 +395,10 @@ providers:
   tags: *id002
   url: /providers/adobe-experience-cloud/
 - agent_band: agent-aware
-  agent_readiness: 12.0
+  agent_readiness: 26.8
   band: emerging
   in_catalog: true
-  kin_score: 17.9
+  kin_score: 21.6
   mcp: *id003
   name: Comscore
   slug: comscore
@@ -402,10 +406,10 @@ providers:
   tags: *id004
   url: /providers/comscore/
 - agent_band: agent-ready
-  agent_readiness: 52.5
+  agent_readiness: 53.1
   band: strong
   in_catalog: true
-  kin_score: 58.3
+  kin_score: 58.1
   mcp: *id005
   name: Conviva
   slug: conviva
@@ -413,10 +417,10 @@ providers:
   tags: *id006
   url: /providers/conviva/
 - agent_band: agent-ready
-  agent_readiness: 35.3
-  band: strong
+  agent_readiness: 34.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   mcp: *id007
   name: Google AdMob
   slug: google-admob
@@ -424,43 +428,43 @@ providers:
   tags: *id008
   url: /providers/google-admob/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id009
   name: Google Firebase Analytics
   slug: google-firebase
   status: profiled
   tags: *id010
   url: /providers/google-firebase/
-- agent_band: agent-ready
-  agent_readiness: 36.9
+- agent_band: agent-native
+  agent_readiness: 39.3
   band: strong
   in_catalog: true
-  kin_score: 55.6
+  kin_score: 54.8
   mcp: *id011
   name: IAB Open Measurement
   slug: iab-tech-lab
   status: profiled
   tags: *id012
   url: /providers/iab-tech-lab/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 1.3
+  band: emerging
+  in_catalog: true
+  kin_score: 24.0
   mcp: *id013
   name: Kochava
   slug: kochava
-  status: queued for profiling
+  status: profiled
   tags: *id014
-  url: null
+  url: /providers/kochava/
 - agent_band: agent-ready
-  agent_readiness: 44.8
+  agent_readiness: 59.7
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 74.9
   mcp: *id015
   name: New Relic
   slug: new-relic
@@ -471,7 +475,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.9
+  kin_score: 15.3
   mcp: *id017
   name: Nielsen
   slug: nielsen

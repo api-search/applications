@@ -3838,14 +3838,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 36.8
       apps:
       - Brex
       - Expensify
       - Ramp
       band: strong
       in_catalog: true
-      kin_score: 54.7
+      kin_score: 62.0
       mcp: &id003
         status: none
       name: Workday
@@ -3863,14 +3863,14 @@ stack:
       tier: declared
       url: /providers/workday/
     - agent_band: agent-ready
-      agent_readiness: 44.9
+      agent_readiness: 50.0
       apps:
       - Brex
       - Expensify
       - Ramp
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 45.7
+      kin_score: 60.5
       mcp:
         status: none
       name: Justworks
@@ -3888,14 +3888,64 @@ stack:
       tier: declared
       url: /providers/justworks/
     - agent_band: agent-ready
-      agent_readiness: 39.8
+      agent_readiness: 36.3
       apps:
       - Brex
       - Expensify
       - Ramp
       band: developing
       in_catalog: true
-      kin_score: 45.6
+      kin_score: 53.1
+      mcp:
+        status: none
+      name: Paychex
+      slug: paychex-developer
+      sources:
+      - https://ramp.com/integrations
+      - https://use.expensify.com/integrations
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Benefits
+      - HCM
+      - Human Resources
+      - Paychex Flex
+      tier: declared
+      url: /providers/paychex-developer/
+    - agent_band: agent-ready
+      agent_readiness: 51.0
+      apps:
+      - Brex
+      - Expensify
+      - Ramp
+      band: developing
+      in_catalog: true
+      kin_score: 50.6
+      mcp:
+        status: none
+      name: Gusto
+      slug: gusto
+      sources:
+      - https://ramp.com/integrations
+      - https://use.expensify.com/integrations
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Benefits
+      - Enterprise Software
+      - Human Resources
+      - Payroll
+      tier: declared
+      url: /providers/gusto/
+    - agent_band: agent-ready
+      agent_readiness: 43.4
+      apps:
+      - Brex
+      - Expensify
+      - Ramp
+      band: developing
+      in_catalog: true
+      kin_score: 48.6
       mcp:
         status: none
       name: ADP
@@ -3913,30 +3963,30 @@ stack:
       tier: declared
       url: /providers/adp/
     - agent_band: agent-ready
-      agent_readiness: 31.7
+      agent_readiness: 38.6
       apps:
       - Brex
       - Expensify
       - Ramp
       band: developing
       in_catalog: true
-      kin_score: 44.9
+      kin_score: 42.4
       mcp:
         status: none
-      name: Gusto
-      slug: gusto
+      name: UKG
+      slug: ukg
       sources:
       - https://ramp.com/integrations
       - https://use.expensify.com/integrations
       - https://www.brex.com/product/integrations
       status: profiled
       tags:
-      - Benefits
-      - Enterprise Software
+      - HCM
       - Human Resources
       - Payroll
+      - Workforce Management
       tier: declared
-      url: /providers/gusto/
+      url: /providers/ukg/
     - agent_band: agent-aware
       agent_readiness: 26.3
       apps:
@@ -3945,7 +3995,7 @@ stack:
       - Ramp
       band: developing
       in_catalog: true
-      kin_score: 40.7
+      kin_score: 41.1
       mcp:
         source: https://documentation.bamboohr.com/docs/mcp-server
         status: verified
@@ -3963,31 +4013,6 @@ stack:
       - Time Tracking
       tier: declared
       url: /providers/bamboohr/
-    - agent_band: agent-ready
-      agent_readiness: 29.3
-      apps:
-      - Brex
-      - Expensify
-      - Ramp
-      band: thin
-      in_catalog: true
-      kin_score: 37.8
-      mcp:
-        status: none
-      name: Paychex
-      slug: paychex-developer
-      sources:
-      - https://ramp.com/integrations
-      - https://use.expensify.com/integrations
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Benefits
-      - HCM
-      - Human Resources
-      - Paychex Flex
-      tier: declared
-      url: /providers/paychex-developer/
     - agent_band: agent-aware
       agent_readiness: 23.4
       apps:
@@ -3996,7 +4021,7 @@ stack:
       - Ramp
       band: thin
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 34.9
       mcp:
         status: none
       name: Paylocity
@@ -4013,31 +4038,6 @@ stack:
       - Payroll
       tier: declared
       url: /providers/paylocity/
-    - agent_band: agent-aware
-      agent_readiness: 24.3
-      apps:
-      - Brex
-      - Expensify
-      - Ramp
-      band: thin
-      in_catalog: true
-      kin_score: 30.4
-      mcp:
-        status: none
-      name: UKG
-      slug: ukg
-      sources:
-      - https://ramp.com/integrations
-      - https://use.expensify.com/integrations
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - HCM
-      - Human Resources
-      - Payroll
-      - Workforce Management
-      tier: declared
-      url: /providers/ukg/
     - agent_band: human-only
       agent_readiness: 3.1
       apps:
@@ -4046,7 +4046,7 @@ stack:
       - Ramp
       band: emerging
       in_catalog: true
-      kin_score: 18.0
+      kin_score: 18.1
       mcp:
         status: none
       name: TriNet
@@ -4064,13 +4064,13 @@ stack:
       tier: declared
       url: /providers/trinet-group/
     - agent_band: agent-native
-      agent_readiness: 52.0
+      agent_readiness: 66.7
       apps:
       - Brex
       - Expensify
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 77.8
       mcp:
         source: https://developer.deel.com/docs/mcp
         status: documented
@@ -4087,14 +4087,14 @@ stack:
       - Payroll
       tier: declared
       url: /providers/deel-com/
-    - agent_band: agent-aware
-      agent_readiness: 25.3
+    - agent_band: agent-ready
+      agent_readiness: 40.3
       apps:
       - Brex
       - Expensify
       band: strong
       in_catalog: true
-      kin_score: 59.4
+      kin_score: 61.4
       mcp:
         status: none
       name: Namely
@@ -4117,7 +4117,7 @@ stack:
       - Expensify
       band: developing
       in_catalog: true
-      kin_score: 52.0
+      kin_score: 51.8
       mcp:
         status: none
       name: Humaans
@@ -4134,59 +4134,13 @@ stack:
       tier: declared
       url: /providers/humaans-io/
     - agent_band: agent-ready
-      agent_readiness: 42.3
+      agent_readiness: 47.1
       apps:
       - Brex
       - Expensify
       band: developing
       in_catalog: true
-      kin_score: 47.3
-      mcp:
-        status: none
-      name: Lucca
-      slug: lucca
-      sources:
-      - https://use.expensify.com/integrations
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Company
-      - Human Resources
-      - Payroll
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/lucca/
-    - agent_band: agent-aware
-      agent_readiness: 19.7
-      apps:
-      - Brex
-      - Expensify
-      band: thin
-      in_catalog: true
-      kin_score: 30.6
-      mcp:
-        status: none
-      name: Breathe
-      slug: breathe-hr
-      sources:
-      - https://use.expensify.com/integrations
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Absence Management
-      - Employee Management
-      - HRIS
-      - Human Resources
-      tier: declared
-      url: /providers/breathe-hr/
-    - agent_band: agent-aware
-      agent_readiness: 19.3
-      apps:
-      - Brex
-      - Expensify
-      band: thin
-      in_catalog: true
-      kin_score: 29.3
+      kin_score: 51.5
       mcp:
         source: https://apidocs.hibob.com/docs/hibob-mcp-server
         status: verified
@@ -4203,14 +4157,37 @@ stack:
       - Time Off
       tier: declared
       url: /providers/bob/
+    - agent_band: agent-ready
+      agent_readiness: 35.3
+      apps:
+      - Brex
+      - Expensify
+      band: developing
+      in_catalog: true
+      kin_score: 50.2
+      mcp:
+        status: none
+      name: Lucca
+      slug: lucca
+      sources:
+      - https://use.expensify.com/integrations
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Company
+      - Human Resources
+      - Payroll
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/lucca/
     - agent_band: agent-aware
-      agent_readiness: 23.8
+      agent_readiness: 26.2
       apps:
       - Brex
       - Ramp
       band: thin
       in_catalog: true
-      kin_score: 26.2
+      kin_score: 37.9
       mcp:
         status: none
       name: SAP SuccessFactors
@@ -4227,13 +4204,36 @@ stack:
       tier: declared
       url: /providers/sap-successfactors/
     - agent_band: agent-aware
+      agent_readiness: 19.7
+      apps:
+      - Brex
+      - Expensify
+      band: thin
+      in_catalog: true
+      kin_score: 32.4
+      mcp:
+        status: none
+      name: Breathe
+      slug: breathe-hr
+      sources:
+      - https://use.expensify.com/integrations
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Absence Management
+      - Employee Management
+      - HRIS
+      - Human Resources
+      tier: declared
+      url: /providers/breathe-hr/
+    - agent_band: agent-aware
       agent_readiness: 26.5
       apps:
       - Brex
       - Expensify
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 26.1
+      kin_score: 27.3
       mcp:
         status: none
       name: Freshteam
@@ -4249,14 +4249,14 @@ stack:
       - Recruiting
       tier: declared
       url: /providers/freshteam/
-    - agent_band: agent-aware
-      agent_readiness: 14.8
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Brex
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 20.1
+      kin_score: 20.4
       mcp:
         status: none
       name: Dayforce
@@ -4279,7 +4279,7 @@ stack:
       - Ramp
       band: emerging
       in_catalog: true
-      kin_score: 19.3
+      kin_score: 19.6
       mcp:
         status: none
       name: Zenefits
@@ -4302,7 +4302,7 @@ stack:
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 16.8
+      kin_score: 17.3
       mcp:
         status: unknown
       name: Kallidus
@@ -4325,7 +4325,7 @@ stack:
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 16.4
+      kin_score: 15.0
       mcp:
         status: none
       name: HR Cloud
@@ -4342,13 +4342,13 @@ stack:
       tier: declared
       url: /providers/hr-cloud/
     - agent_band: agent-aware
-      agent_readiness: 10.6
+      agent_readiness: 26.4
       apps:
       - Brex
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 14.6
+      kin_score: 14.7
       mcp:
         status: none
       name: Insperity
@@ -4371,7 +4371,7 @@ stack:
       - Expensify
       band: minimal
       in_catalog: true
-      kin_score: 9.8
+      kin_score: 10.1
       mcp:
         status: none
       name: Paycor
@@ -4407,12 +4407,12 @@ stack:
       tier: declared
       url: null
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp: &id009
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -4429,12 +4429,12 @@ stack:
       tier: declared
       url: /providers/square/
     - agent_band: agent-ready
-      agent_readiness: 59.8
+      agent_readiness: 42.4
       apps:
       - Brex
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 70.4
+      kin_score: 64.4
       mcp: &id001
         source: https://github.com/oracle/mcp
         status: verified
@@ -4451,12 +4451,12 @@ stack:
       tier: declared
       url: /providers/oracle/
     - agent_band: agent-ready
-      agent_readiness: 47.6
+      agent_readiness: 49.4
       apps:
       - Brex
       band: strong
       in_catalog: true
-      kin_score: 59.9
+      kin_score: 57.4
       mcp:
         status: none
       name: ChartHop
@@ -4471,99 +4471,13 @@ stack:
       - People Analytics
       tier: declared
       url: /providers/charthop/
-    - agent_band: agent-aware
-      agent_readiness: 20.3
+    - agent_band: agent-ready
+      agent_readiness: 41.6
       apps:
       - Brex
       band: developing
       in_catalog: true
-      kin_score: 43.2
-      mcp:
-        source: https://github.com/HR-Partner/hrpartner-mcp
-        status: verified
-      name: HR Partner
-      slug: hr-partner
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Employee Records
-      - HRIS
-      - Human Resources
-      - Leave Management
-      tier: declared
-      url: /providers/hr-partner/
-    - agent_band: agent-aware
-      agent_readiness: 25.9
-      apps:
-      - Brex
-      band: thin
-      in_catalog: true
-      kin_score: 35.6
-      mcp:
-        status: none
-      name: Lattice
-      slug: lattice
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Human Resources
-      - OKRs
-      - People Management
-      - Performance Management
-      tier: declared
-      url: /providers/lattice/
-    - agent_band: agent-aware
-      agent_readiness: 14.4
-      apps:
-      - Brex
-      band: thin
-      in_catalog: true
-      kin_score: 35.1
-      mcp:
-        source: https://www.clayhr.com/mcp-ai-powered-hr-data-access
-        status: verified
-      name: ClayHR
-      slug: clayhr
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - HRMS
-      - Human Resources
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/clayhr/
-    - agent_band: agent-aware
-      agent_readiness: 24.9
-      apps:
-      - Brex
-      band: thin
-      in_catalog: true
-      kin_score: 34.3
-      mcp:
-        status: none
-      name: Sage HR
-      slug: sage-hr
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - HRIS
-      - Human Resources
-      - People
-      - Small Business
-      tier: declared
-      url: /providers/sage-hr/
-    - agent_band: agent-aware
-      agent_readiness: 28.5
-      apps:
-      - Brex
-      band: thin
-      in_catalog: true
-      kin_score: 32.8
+      kin_score: 51.5
       mcp:
         status: none
       name: Rippling
@@ -4578,118 +4492,13 @@ stack:
       - Payroll
       tier: declared
       url: /providers/rippling/
-    - agent_band: agent-aware
-      agent_readiness: 14.5
+    - agent_band: agent-ready
+      agent_readiness: 52.7
       apps:
       - Expensify
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 30.6
-      mcp:
-        status: unknown
-      name: PeopleHR
-      slug: peoplehr
-      sources:
-      - https://use.expensify.com/integrations
-      status: profiled
-      tags:
-      - Company
-      - Human Resources
-      - Payroll
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/peoplehr/
-    - agent_band: agent-ready
-      agent_readiness: 34.3
-      apps:
-      - Brex
-      band: thin
-      in_catalog: true
-      kin_score: 30.5
-      mcp:
-        status: none
-      name: Charlie
-      slug: charliehr
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - HRIS
-      - Human Resources
-      - Leave
-      - People
-      tier: declared
-      url: /providers/charliehr/
-    - agent_band: agent-ready
-      agent_readiness: 41.0
-      apps:
-      - Brex
-      band: thin
-      in_catalog: true
-      kin_score: 29.8
-      mcp:
-        status: none
-      name: Personio
-      slug: personio
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Applicant Tracking
-      - HRIS
-      - Human Resources
-      - Recruiting
-      tier: declared
-      url: /providers/personio/
-    - agent_band: agent-ready
-      agent_readiness: 28.6
-      apps:
-      - Brex
-      band: thin
-      in_catalog: true
-      kin_score: 29.3
-      mcp:
-        status: none
-      name: Nmbrs
-      slug: nmbrs
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Employee Management
-      - HRIS
-      - Human Resources
-      - Payroll
-      tier: declared
-      url: /providers/nmbrs/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Brex
-      band: thin
-      in_catalog: true
-      kin_score: 29.1
-      mcp:
-        status: unknown
-      name: Lano
-      slug: lano
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Company
-      - Employer of Record
-      - Global Hiring
-      - Payroll
-      tier: declared
-      url: /providers/lano/
-    - agent_band: agent-ready
-      agent_readiness: 46.8
-      apps:
-      - Expensify
-      band: thin
-      in_catalog: true
-      kin_score: 28.9
+      kin_score: 49.0
       mcp:
         status: none
       name: Keka
@@ -4705,12 +4514,182 @@ stack:
       tier: declared
       url: /providers/keka/
     - agent_band: agent-ready
+      agent_readiness: 53.7
+      apps:
+      - Brex
+      band: developing
+      in_catalog: true
+      kin_score: 48.0
+      mcp:
+        status: none
+      name: Personio
+      slug: personio
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Applicant Tracking
+      - HRIS
+      - Human Resources
+      - Recruiting
+      tier: declared
+      url: /providers/personio/
+    - agent_band: agent-aware
+      agent_readiness: 20.3
+      apps:
+      - Brex
+      band: developing
+      in_catalog: true
+      kin_score: 44.8
+      mcp:
+        source: https://github.com/HR-Partner/hrpartner-mcp
+        status: verified
+      name: HR Partner
+      slug: hr-partner
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Employee Records
+      - HRIS
+      - Human Resources
+      - Leave Management
+      tier: declared
+      url: /providers/hr-partner/
+    - agent_band: agent-ready
+      agent_readiness: 43.6
+      apps:
+      - Brex
+      band: thin
+      in_catalog: true
+      kin_score: 38.7
+      mcp:
+        status: none
+      name: Nmbrs
+      slug: nmbrs
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Employee Management
+      - HRIS
+      - Human Resources
+      - Payroll
+      tier: declared
+      url: /providers/nmbrs/
+    - agent_band: agent-aware
+      agent_readiness: 28.4
+      apps:
+      - Brex
+      band: thin
+      in_catalog: true
+      kin_score: 37.1
+      mcp:
+        status: none
+      name: Lattice
+      slug: lattice
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Human Resources
+      - OKRs
+      - People Management
+      - Performance Management
+      tier: declared
+      url: /providers/lattice/
+    - agent_band: agent-aware
+      agent_readiness: 24.9
+      apps:
+      - Brex
+      band: thin
+      in_catalog: true
+      kin_score: 35.4
+      mcp:
+        status: none
+      name: Sage HR
+      slug: sage-hr
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - HRIS
+      - Human Resources
+      - People
+      - Small Business
+      tier: declared
+      url: /providers/sage-hr/
+    - agent_band: agent-aware
+      agent_readiness: 14.4
+      apps:
+      - Brex
+      band: thin
+      in_catalog: true
+      kin_score: 34.6
+      mcp:
+        source: https://www.clayhr.com/mcp-ai-powered-hr-data-access
+        status: verified
+      name: ClayHR
+      slug: clayhr
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - HRMS
+      - Human Resources
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/clayhr/
+    - agent_band: agent-native
+      agent_readiness: 39.6
+      apps:
+      - Brex
+      band: thin
+      in_catalog: true
+      kin_score: 32.4
+      mcp:
+        status: none
+      name: Charlie
+      slug: charliehr
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - HRIS
+      - Human Resources
+      - Leave
+      - People
+      tier: declared
+      url: /providers/charliehr/
+    - agent_band: agent-aware
+      agent_readiness: 14.5
+      apps:
+      - Expensify
+      band: thin
+      in_catalog: true
+      kin_score: 31.4
+      mcp:
+        status: unknown
+      name: PeopleHR
+      slug: peoplehr
+      sources:
+      - https://use.expensify.com/integrations
+      status: profiled
+      tags:
+      - Company
+      - Human Resources
+      - Payroll
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/peoplehr/
+    - agent_band: agent-ready
       agent_readiness: 47.3
       apps:
       - Brex
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 29.3
       mcp:
         status: none
       name: Sesame
@@ -4726,12 +4705,33 @@ stack:
       tier: declared
       url: /providers/sesame-hr/
     - agent_band: human-only
-      agent_readiness: 4.9
+      agent_readiness: 0.0
+      apps:
+      - Brex
+      band: thin
+      in_catalog: true
+      kin_score: 29.2
+      mcp:
+        status: unknown
+      name: Lano
+      slug: lano
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Company
+      - Employer of Record
+      - Global Hiring
+      - Payroll
+      tier: declared
+      url: /providers/lano/
+    - agent_band: human-only
+      agent_readiness: 3.0
       apps:
       - Brex
       band: emerging
       in_catalog: true
-      kin_score: 23.5
+      kin_score: 22.3
       mcp:
         status: unknown
       name: Alexis
@@ -4752,7 +4752,7 @@ stack:
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 16.9
+      kin_score: 17.4
       mcp:
         status: none
       name: Simployer
@@ -4773,7 +4773,7 @@ stack:
       - Brex
       band: emerging
       in_catalog: true
-      kin_score: 13.1
+      kin_score: 13.3
       mcp:
         status: unknown
       name: ProLiant
@@ -4794,7 +4794,7 @@ stack:
       - Expensify
       band: minimal
       in_catalog: true
-      kin_score: 7.7
+      kin_score: 8.0
       mcp:
         status: none
       name: Playroll
@@ -4852,14 +4852,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Brex
       - Expensify
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -4878,34 +4878,14 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-ready
-      agent_readiness: 59.8
+      agent_readiness: 37.9
       apps:
       - Brex
       - Expensify
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 70.4
-      mcp: *id001
-      name: Oracle
-      slug: oracle
-      sources:
-      - https://ramp.com/integrations
-      - https://use.expensify.com/integrations
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags: *id002
-      tier: declared
-      url: /providers/oracle/
-    - agent_band: agent-ready
-      agent_readiness: 37.6
-      apps:
-      - Brex
-      - Expensify
-      - Ramp
-      band: exemplar
-      in_catalog: true
-      kin_score: 67.7
+      kin_score: 68.1
       mcp:
         source: https://github.com/microsoft/Dataverse-MCP
         status: verified
@@ -4924,65 +4904,34 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 42.4
       apps:
       - Brex
       - Expensify
       - Ramp
       band: strong
       in_catalog: true
-      kin_score: 59.8
-      mcp:
-        source: https://github.com/intuit/quickbooks-online-mcp-server
-        status: verified
-      name: QuickBooks
-      slug: quickbooks
+      kin_score: 64.4
+      mcp: *id001
+      name: Oracle
+      slug: oracle
       sources:
       - https://ramp.com/integrations
       - https://use.expensify.com/integrations
       - https://www.brex.com/product/integrations
       status: profiled
-      tags:
-      - Accounting
-      - Bookkeeping
-      - Finance
-      - Small Business
+      tags: *id002
       tier: declared
-      url: /providers/quickbooks/
+      url: /providers/oracle/
     - agent_band: agent-native
-      agent_readiness: 50.4
+      agent_readiness: 57.5
       apps:
       - Brex
       - Expensify
       - Ramp
       band: strong
       in_catalog: true
-      kin_score: 57.2
-      mcp:
-        status: none
-      name: Rillet
-      slug: rillet
-      sources:
-      - https://ramp.com/integrations
-      - https://use.expensify.com/integrations
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Accounting
-      - Company
-      - ERP
-      - Fintech
-      tier: declared
-      url: /providers/rillet/
-    - agent_band: agent-ready
-      agent_readiness: 54.4
-      apps:
-      - Brex
-      - Expensify
-      - Ramp
-      band: strong
-      in_catalog: true
-      kin_score: 55.0
+      kin_score: 60.6
       mcp:
         source: https://docs.campfire.ai/guides/ai-integration
         status: verified
@@ -5001,14 +4950,65 @@ stack:
       tier: declared
       url: /providers/campfire/
     - agent_band: agent-ready
-      agent_readiness: 48.9
+      agent_readiness: 41.9
+      apps:
+      - Brex
+      - Expensify
+      - Ramp
+      band: strong
+      in_catalog: true
+      kin_score: 60.6
+      mcp:
+        source: https://github.com/intuit/quickbooks-online-mcp-server
+        status: verified
+      name: QuickBooks
+      slug: quickbooks
+      sources:
+      - https://ramp.com/integrations
+      - https://use.expensify.com/integrations
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Accounting
+      - Bookkeeping
+      - Finance
+      - Small Business
+      tier: declared
+      url: /providers/quickbooks/
+    - agent_band: agent-native
+      agent_readiness: 52.2
+      apps:
+      - Brex
+      - Expensify
+      - Ramp
+      band: strong
+      in_catalog: true
+      kin_score: 58.0
+      mcp:
+        status: none
+      name: Rillet
+      slug: rillet
+      sources:
+      - https://ramp.com/integrations
+      - https://use.expensify.com/integrations
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Accounting
+      - Company
+      - ERP
+      - Fintech
+      tier: declared
+      url: /providers/rillet/
+    - agent_band: agent-ready
+      agent_readiness: 53.1
       apps:
       - Brex
       - Expensify
       - Ramp
       band: developing
       in_catalog: true
-      kin_score: 49.1
+      kin_score: 51.1
       mcp:
         source: https://docs.dualentry.com/developers/guides/integrations-and-tools/mcp
         status: documented
@@ -5034,7 +5034,7 @@ stack:
       - Ramp
       band: thin
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 27.6
       mcp:
         status: none
       name: Sage Intacct
@@ -5059,7 +5059,7 @@ stack:
       - Ramp
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 11.8
       mcp:
         status: none
       name: NetSuite
@@ -5077,13 +5077,13 @@ stack:
       tier: declared
       url: /providers/netsuite/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 43.9
       apps:
       - Brex
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 75.4
       mcp:
         status: none
       name: Microsoft Dynamics 365 Business Central
@@ -5100,13 +5100,31 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365-business-central/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 36.8
       apps:
       - Brex
       - Ramp
       band: strong
       in_catalog: true
-      kin_score: 58.9
+      kin_score: 62.0
+      mcp: *id003
+      name: Workday Financial Management
+      slug: workday
+      sources:
+      - https://ramp.com/integrations
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags: *id004
+      tier: declared
+      url: /providers/workday/
+    - agent_band: agent-ready
+      agent_readiness: 37.3
+      apps:
+      - Brex
+      - Ramp
+      band: strong
+      in_catalog: true
+      kin_score: 59.5
       mcp:
         source: https://github.com/digits/mcp-skills
         status: documented
@@ -5124,31 +5142,13 @@ stack:
       tier: declared
       url: /providers/digits-com/
     - agent_band: agent-ready
-      agent_readiness: 38.3
-      apps:
-      - Brex
-      - Ramp
-      band: strong
-      in_catalog: true
-      kin_score: 54.7
-      mcp: *id003
-      name: Workday Financial Management
-      slug: workday
-      sources:
-      - https://ramp.com/integrations
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags: *id004
-      tier: declared
-      url: /providers/workday/
-    - agent_band: agent-ready
-      agent_readiness: 34.1
+      agent_readiness: 33.8
       apps:
       - Brex
       - Ramp
       band: developing
       in_catalog: true
-      kin_score: 49.3
+      kin_score: 51.3
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=io.puzzle/puzzle
         status: verified
@@ -5166,12 +5166,12 @@ stack:
       tier: declared
       url: /providers/puzzle/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 39.5
       apps:
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 66.6
+      kin_score: 76.1
       mcp:
         status: none
       name: Viewpoint Spectrum / Vista
@@ -5187,33 +5187,12 @@ stack:
       tier: declared
       url: /providers/trimble/
     - agent_band: agent-ready
-      agent_readiness: 31.6
+      agent_readiness: 43.3
       apps:
       - Ramp
       band: strong
       in_catalog: true
-      kin_score: 55.3
-      mcp:
-        status: none
-      name: Blackbaud
-      slug: blackbaud
-      sources:
-      - https://ramp.com/integrations
-      status: profiled
-      tags:
-      - CRM
-      - Donor Management
-      - Fundraising
-      - Non-Profit
-      tier: declared
-      url: /providers/blackbaud/
-    - agent_band: agent-aware
-      agent_readiness: 18.6
-      apps:
-      - Ramp
-      band: developing
-      in_catalog: true
-      kin_score: 47.5
+      kin_score: 61.2
       mcp:
         source: https://www.zoho.com/mcp/
         status: documented
@@ -5230,12 +5209,33 @@ stack:
       tier: declared
       url: /providers/zoho-books/
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 36.3
       apps:
       - Ramp
       band: developing
       in_catalog: true
-      kin_score: 41.7
+      kin_score: 52.1
+      mcp:
+        status: none
+      name: Blackbaud
+      slug: blackbaud
+      sources:
+      - https://ramp.com/integrations
+      status: profiled
+      tags:
+      - CRM
+      - Donor Management
+      - Fundraising
+      - Non-Profit
+      tier: declared
+      url: /providers/blackbaud/
+    - agent_band: agent-ready
+      agent_readiness: 33.4
+      apps:
+      - Ramp
+      band: developing
+      in_catalog: true
+      kin_score: 50.3
       mcp:
         status: none
       name: Sage 100 / Sage 300
@@ -5250,13 +5250,13 @@ stack:
       - ERP
       tier: declared
       url: /providers/sage/
-    - agent_band: agent-aware
-      agent_readiness: 25.0
+    - agent_band: agent-ready
+      agent_readiness: 36.7
       apps:
       - Ramp
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.6
+      kin_score: 42.0
       mcp:
         source: https://claude.com/connectors/yardi-virtuoso
         status: documented
@@ -5278,7 +5278,7 @@ stack:
       - Ramp
       band: thin
       in_catalog: true
-      kin_score: 29.7
+      kin_score: 29.8
       mcp:
         status: none
       name: Aplos
@@ -5299,7 +5299,7 @@ stack:
       - Ramp
       band: thin
       in_catalog: true
-      kin_score: 27.6
+      kin_score: 29.6
       mcp:
         status: none
       name: Odoo
@@ -5320,7 +5320,7 @@ stack:
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 21.0
+      kin_score: 21.2
       mcp:
         status: unknown
       name: Fintua
@@ -5335,13 +5335,13 @@ stack:
       - VAT
       tier: declared
       url: /providers/fintua/
-    - agent_band: agent-aware
-      agent_readiness: 14.8
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Ramp
       band: emerging
       in_catalog: true
-      kin_score: 20.5
+      kin_score: 20.7
       mcp:
         source: https://learning.deltek.com/bundle/MCP_Server_Setup_Guide_for_REST_APIs/page/overview.html
         status: documented
@@ -5357,34 +5357,13 @@ stack:
       - Software
       tier: declared
       url: /providers/deltek/
-    - agent_band: human-only
-      agent_readiness: 0.7
-      apps:
-      - Brex
-      band: emerging
-      in_catalog: true
-      kin_score: 17.7
-      mcp:
-        status: none
-      name: Hanover Park
-      slug: hanover-park
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Company
-      - Enterprise Software
-      - Fund Administration
-      - Private Equity
-      tier: declared
-      url: /providers/hanover-park/
     - agent_band: agent-aware
-      agent_readiness: 13.3
+      agent_readiness: 16.5
       apps:
       - Ramp
       band: emerging
       in_catalog: true
-      kin_score: 17.1
+      kin_score: 20.1
       mcp:
         status: none
       name: Acumatica
@@ -5399,13 +5378,13 @@ stack:
       - Inventory
       tier: declared
       url: /providers/acumatica/
-    - agent_band: agent-aware
-      agent_readiness: 13.0
+    - agent_band: agent-ready
+      agent_readiness: 31.0
       apps:
       - Ramp
       band: emerging
       in_catalog: true
-      kin_score: 16.6
+      kin_score: 18.2
       mcp:
         status: none
       name: Finaloop
@@ -5421,12 +5400,33 @@ stack:
       tier: declared
       url: /providers/finaloop/
     - agent_band: human-only
-      agent_readiness: 3.1
+      agent_readiness: 0.7
+      apps:
+      - Brex
+      band: emerging
+      in_catalog: true
+      kin_score: 18.2
+      mcp:
+        status: none
+      name: Hanover Park
+      slug: hanover-park
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Company
+      - Enterprise Software
+      - Fund Administration
+      - Private Equity
+      tier: declared
+      url: /providers/hanover-park/
+    - agent_band: agent-aware
+      agent_readiness: 6.3
       apps:
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 12.7
+      kin_score: 14.3
       mcp:
         status: none
       name: Certinia
@@ -5450,12 +5450,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 51.8
+      agent_readiness: 51.3
       apps:
       - Expensify
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 57.9
       mcp:
         status: none
       name: Citi
@@ -5471,12 +5471,12 @@ stack:
       tier: declared
       url: /providers/citi/
     - agent_band: agent-ready
-      agent_readiness: 28.8
+      agent_readiness: 32.0
       apps:
       - Expensify
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.8
+      kin_score: 57.5
       mcp:
         status: none
       name: ANZ
@@ -5492,12 +5492,12 @@ stack:
       tier: declared
       url: /providers/anz/
     - agent_band: agent-aware
-      agent_readiness: 24.8
+      agent_readiness: 27.1
       apps:
       - Expensify
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 51.6
       mcp: &id005
         status: none
       name: Wells Fargo
@@ -5508,16 +5508,38 @@ stack:
       tags: &id006
       - Banking
       - Consumer Banking
+      - Finance
       - Fortune 100
       tier: declared
       url: /providers/wells-fargo/
+    - agent_band: agent-aware
+      agent_readiness: 26.1
+      apps:
+      - Expensify
+      band: developing
+      in_catalog: true
+      kin_score: 45.4
+      mcp:
+        status: none
+      name: Chase
+      slug: chase
+      sources:
+      - https://use.expensify.com/integrations
+      status: profiled
+      tags:
+      - Account Aggregation
+      - Banking
+      - Consent
+      - Credit Cards
+      tier: declared
+      url: /providers/chase/
     - agent_band: agent-ready
-      agent_readiness: 29.2
+      agent_readiness: 29.5
       apps:
       - Expensify
       band: thin
       in_catalog: true
-      kin_score: 36.3
+      kin_score: 38.6
       mcp: &id007
         status: none
       name: Bank of America
@@ -5533,33 +5555,12 @@ stack:
       tier: declared
       url: /providers/bank-of-america/
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 17.7
       apps:
       - Expensify
       band: thin
       in_catalog: true
-      kin_score: 34.9
-      mcp:
-        status: none
-      name: Chase
-      slug: chase
-      sources:
-      - https://use.expensify.com/integrations
-      status: profiled
-      tags:
-      - Account Aggregation
-      - Banking
-      - Consent
-      - Credit Cards
-      tier: declared
-      url: /providers/chase/
-    - agent_band: human-only
-      agent_readiness: 3.1
-      apps:
-      - Expensify
-      band: thin
-      in_catalog: true
-      kin_score: 34.0
+      kin_score: 35.6
       mcp:
         status: none
       name: Capital One
@@ -5580,7 +5581,7 @@ stack:
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 20.3
+      kin_score: 22.6
       mcp:
         status: none
       name: American Express
@@ -5601,7 +5602,7 @@ stack:
       - Brex
       band: emerging
       in_catalog: true
-      kin_score: 16.8
+      kin_score: 16.2
       mcp:
         status: unknown
       name: Conferma
@@ -5622,7 +5623,7 @@ stack:
       - Expensify
       band: minimal
       in_catalog: true
-      kin_score: 9.5
+      kin_score: 9.9
       mcp:
         status: none
       name: AirPlus International
@@ -5643,7 +5644,7 @@ stack:
       - Expensify
       band: minimal
       in_catalog: true
-      kin_score: 2.0
+      kin_score: 2.3
       mcp:
         status: unknown
       name: Kiwibank
@@ -5671,9 +5672,9 @@ stack:
       apps:
       - Expensify
       - Ramp
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.2
+      kin_score: 27.1
       mcp:
         status: none
       name: American Airlines
@@ -5690,12 +5691,12 @@ stack:
       tier: declared
       url: /providers/american-airlines/
     - agent_band: agent-ready
-      agent_readiness: 36.7
+      agent_readiness: 36.2
       apps:
       - Expensify
       band: exemplar
       in_catalog: true
-      kin_score: 70.2
+      kin_score: 69.9
       mcp:
         status: none
       name: Perk
@@ -5711,54 +5712,12 @@ stack:
       tier: declared
       url: /providers/perk/
     - agent_band: agent-ready
-      agent_readiness: 46.1
-      apps:
-      - Expensify
-      band: developing
-      in_catalog: true
-      kin_score: 52.0
-      mcp:
-        status: none
-      name: Spotnana
-      slug: spotnana
-      sources:
-      - https://use.expensify.com/integrations
-      status: profiled
-      tags:
-      - Company
-      - Corporate Travel
-      - Travel
-      - Travel Management
-      tier: declared
-      url: /providers/spotnana/
-    - agent_band: agent-ready
-      agent_readiness: 47.4
+      agent_readiness: 49.9
       apps:
       - Brex
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 40.3
-      mcp:
-        status: none
-      name: Sabre
-      slug: sabre
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Airlines
-      - GDS
-      - Hotels
-      - Travel
-      tier: declared
-      url: /providers/sabre/
-    - agent_band: agent-ready
-      agent_readiness: 39.6
-      apps:
-      - Brex
-      band: thin
-      in_catalog: true
-      kin_score: 31.5
+      kin_score: 58.0
       mcp:
         source: https://developer.navan.com/mcp/
         status: verified
@@ -5774,13 +5733,55 @@ stack:
       - Spend Management
       tier: declared
       url: /providers/navan/
+    - agent_band: agent-ready
+      agent_readiness: 47.9
+      apps:
+      - Expensify
+      band: developing
+      in_catalog: true
+      kin_score: 50.3
+      mcp:
+        status: none
+      name: Spotnana
+      slug: spotnana
+      sources:
+      - https://use.expensify.com/integrations
+      status: profiled
+      tags:
+      - Company
+      - Corporate Travel
+      - Travel
+      - Travel Management
+      tier: declared
+      url: /providers/spotnana/
+    - agent_band: agent-ready
+      agent_readiness: 48.0
+      apps:
+      - Brex
+      band: developing
+      in_catalog: true
+      kin_score: 43.2
+      mcp:
+        status: none
+      name: Sabre
+      slug: sabre
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Airlines
+      - GDS
+      - Hotels
+      - Travel
+      tier: declared
+      url: /providers/sabre/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 22.7
+      kin_score: 22.9
       mcp:
         status: none
       name: KAYAK for Business
@@ -5799,9 +5800,9 @@ stack:
       agent_readiness: 0.6
       apps:
       - Expensify
-      band: minimal
+      band: emerging
       in_catalog: true
-      kin_score: 10.9
+      kin_score: 11.2
       mcp:
         status: none
       name: Delta
@@ -5859,39 +5860,14 @@ stack:
       via_parent: Ground Transport
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 48.1
       apps:
       - Brex
       - Expensify
       - Ramp
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.3
-      mcp:
-        status: none
-      name: Lyft
-      slug: lyft
-      sources:
-      - https://ramp.com/integrations
-      - https://use.expensify.com/integrations
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Micromobility
-      - Mobility
-      - Ride Hailing
-      - Transportation
-      tier: declared
-      url: /providers/lyft/
-    - agent_band: agent-aware
-      agent_readiness: 21.3
-      apps:
-      - Brex
-      - Expensify
-      - Ramp
-      band: developing
-      in_catalog: true
-      kin_score: 49.0
+      kin_score: 61.3
       mcp:
         status: none
       name: Uber
@@ -5908,34 +5884,38 @@ stack:
       - Transportation
       tier: declared
       url: /providers/uber/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 35.8
       apps:
+      - Brex
       - Expensify
-      band: thin
+      - Ramp
+      band: developing
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 52.7
       mcp:
         status: none
-      name: Bolt
-      slug: bolt-eu
+      name: Lyft
+      slug: lyft
       sources:
+      - https://ramp.com/integrations
       - https://use.expensify.com/integrations
+      - https://www.brex.com/product/integrations
       status: profiled
       tags:
+      - Micromobility
       - Mobility
-      - Ride Booking
       - Ride Hailing
       - Transportation
       tier: declared
-      url: /providers/bolt-eu/
-    - agent_band: agent-aware
-      agent_readiness: 20.9
+      url: /providers/lyft/
+    - agent_band: agent-ready
+      agent_readiness: 35.7
       apps:
       - Expensify
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 49.1
       mcp:
         status: none
       name: Grab
@@ -5950,6 +5930,27 @@ stack:
       - Ride Hailing
       tier: declared
       url: /providers/grab/
+    - agent_band: agent-aware
+      agent_readiness: 24.8
+      apps:
+      - Expensify
+      band: developing
+      in_catalog: true
+      kin_score: 46.4
+      mcp:
+        status: none
+      name: Bolt
+      slug: bolt-eu
+      sources:
+      - https://use.expensify.com/integrations
+      status: profiled
+      tags:
+      - Mobility
+      - Ride Booking
+      - Ride Hailing
+      - Transportation
+      tier: declared
+      url: /providers/bolt-eu/
   - capability:
       attribution: Turbo EA
       id: BC-210.10
@@ -5958,29 +5959,13 @@ stack:
       url: /capabilities/cash-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.8
-      apps:
-      - Ramp
-      band: developing
-      in_catalog: true
-      kin_score: 43.4
-      mcp: *id005
-      name: Wells Fargo
-      slug: wells-fargo
-      sources:
-      - https://ramp.com/integrations
-      status: profiled
-      tags: *id006
-      tier: declared
-      url: /providers/wells-fargo/
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 54.0
       apps:
       - Ramp
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 56.3
       mcp:
         source: https://mercury.com/mcp
         status: verified
@@ -5997,12 +5982,12 @@ stack:
       tier: declared
       url: /providers/mercury/
     - agent_band: agent-aware
-      agent_readiness: 24.1
+      agent_readiness: 28.5
       apps:
       - Ramp
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.6
+      kin_score: 52.0
       mcp:
         status: none
       name: TD Bank
@@ -6017,13 +6002,29 @@ stack:
       - Banking
       tier: declared
       url: /providers/td-bank/
+    - agent_band: agent-aware
+      agent_readiness: 27.1
+      apps:
+      - Ramp
+      band: developing
+      in_catalog: true
+      kin_score: 51.6
+      mcp: *id005
+      name: Wells Fargo
+      slug: wells-fargo
+      sources:
+      - https://ramp.com/integrations
+      status: profiled
+      tags: *id006
+      tier: declared
+      url: /providers/wells-fargo/
     - agent_band: agent-ready
-      agent_readiness: 29.2
+      agent_readiness: 29.5
       apps:
       - Ramp
       band: thin
       in_catalog: true
-      kin_score: 36.3
+      kin_score: 38.6
       mcp: *id007
       name: Bank of America
       slug: bank-of-america
@@ -6039,7 +6040,7 @@ stack:
       - Ramp
       band: thin
       in_catalog: true
-      kin_score: 28.0
+      kin_score: 28.8
       mcp:
         status: none
       name: US Bank
@@ -6055,12 +6056,12 @@ stack:
       tier: declared
       url: /providers/us-bancorp/
     - agent_band: agent-aware
-      agent_readiness: 10.6
+      agent_readiness: 11.8
       apps:
       - Ramp
       band: emerging
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 14.7
       mcp:
         status: unknown
       name: Alpine Bank
@@ -6079,9 +6080,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - Ramp
-      band: minimal
+      band: emerging
       in_catalog: true
-      kin_score: 10.4
+      kin_score: 13.2
       mcp:
         status: none
       name: Ally Bank
@@ -6110,7 +6111,7 @@ stack:
       - Ramp
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -6127,12 +6128,12 @@ stack:
       tier: declared
       url: /providers/amazon/
     - agent_band: agent-ready
-      agent_readiness: 37.7
+      agent_readiness: 39.2
       apps:
       - Brex
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.6
+      kin_score: 57.2
       mcp:
         status: none
       name: Coupa
@@ -6147,34 +6148,13 @@ stack:
       - Enterprise
       tier: declared
       url: /providers/coupa/
-    - agent_band: agent-aware
-      agent_readiness: 27.0
-      apps:
-      - Ramp
-      band: thin
-      in_catalog: true
-      kin_score: 33.0
-      mcp:
-        status: none
-      name: CloudEagle
-      slug: cloudeagle
-      sources:
-      - https://ramp.com/integrations
-      status: profiled
-      tags:
-      - Access Governance
-      - Cost Optimization
-      - License Management
-      - Procurement
-      tier: declared
-      url: /providers/cloudeagle/
-    - agent_band: agent-aware
-      agent_readiness: 13.3
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - Brex
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 26.4
+      kin_score: 42.9
       mcp:
         status: none
       name: Zip
@@ -6190,12 +6170,33 @@ stack:
       tier: declared
       url: /providers/zip/
     - agent_band: agent-aware
-      agent_readiness: 21.7
+      agent_readiness: 27.0
+      apps:
+      - Ramp
+      band: thin
+      in_catalog: true
+      kin_score: 32.9
+      mcp:
+        status: none
+      name: CloudEagle
+      slug: cloudeagle
+      sources:
+      - https://ramp.com/integrations
+      status: profiled
+      tags:
+      - Access Governance
+      - Cost Optimization
+      - License Management
+      - Procurement
+      tier: declared
+      url: /providers/cloudeagle/
+    - agent_band: agent-aware
+      agent_readiness: 16.9
       apps:
       - Brex
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 26.1
       mcp:
         status: none
       name: GEP
@@ -6219,33 +6220,12 @@ stack:
       via_parent: Ground Transport
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 57.5
       apps:
       - Expensify
       band: thin
       in_catalog: true
-      kin_score: 33.4
-      mcp:
-        status: none
-      name: ParkWhiz
-      slug: parkwhiz
-      sources:
-      - https://use.expensify.com/integrations
-      status: profiled
-      tags:
-      - Booking
-      - Mobility
-      - Parking
-      - Reservations
-      tier: declared
-      url: /providers/parkwhiz/
-    - agent_band: agent-ready
-      agent_readiness: 38.3
-      apps:
-      - Expensify
-      band: thin
-      in_catalog: true
-      kin_score: 30.8
+      kin_score: 35.2
       mcp:
         status: none
       name: SpotHero
@@ -6260,13 +6240,34 @@ stack:
       - Transportation
       tier: declared
       url: /providers/spothero/
+    - agent_band: agent-ready
+      agent_readiness: 34.8
+      apps:
+      - Expensify
+      band: thin
+      in_catalog: true
+      kin_score: 34.5
+      mcp:
+        status: none
+      name: ParkWhiz
+      slug: parkwhiz
+      sources:
+      - https://use.expensify.com/integrations
+      status: profiled
+      tags:
+      - Booking
+      - Mobility
+      - Parking
+      - Reservations
+      tier: declared
+      url: /providers/parkwhiz/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Expensify
       band: minimal
       in_catalog: true
-      kin_score: 1.1
+      kin_score: 1.5
       mcp:
         status: unknown
       name: The Parking Spot
@@ -6287,12 +6288,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.1
+      agent_readiness: 40.2
       apps:
       - Expensify
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 66.9
+      kin_score: 63.9
       mcp:
         status: none
       name: Thomson Reuters
@@ -6307,13 +6308,13 @@ stack:
       - Tax
       tier: declared
       url: /providers/thomson-reuters/
-    - agent_band: human-only
-      agent_readiness: 3.9
+    - agent_band: agent-aware
+      agent_readiness: 5.8
       apps:
       - Brex
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 31.8
       mcp:
         status: unknown
       name: Inkle
@@ -6353,13 +6354,13 @@ stack:
       url: /capabilities/accounts-payable-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.2
+    - agent_band: agent-ready
+      agent_readiness: 36.6
       apps:
       - Brex
       band: developing
       in_catalog: true
-      kin_score: 42.3
+      kin_score: 51.5
       mcp:
         status: none
       name: SAP Concur
@@ -6374,13 +6375,13 @@ stack:
       - SAP
       tier: declared
       url: /providers/concur/
-    - agent_band: agent-aware
-      agent_readiness: 14.4
+    - agent_band: agent-ready
+      agent_readiness: 31.1
       apps:
       - Brex
       band: thin
       in_catalog: true
-      kin_score: 27.0
+      kin_score: 30.3
       mcp:
         status: none
       name: Expensify
@@ -6392,7 +6393,7 @@ stack:
       - Corporate Cards
       - Expense Management
       - Expense Reporting
-      - Receipt Scanning
+      - Receipt-Scanning
       tier: declared
       url: /providers/expensify/
   - capability:
@@ -6409,7 +6410,7 @@ stack:
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 17.0
+      kin_score: 17.3
       mcp:
         status: unknown
       name: IRIS Practice Engine
@@ -6430,7 +6431,7 @@ stack:
       - Expensify
       band: minimal
       in_catalog: true
-      kin_score: 9.9
+      kin_score: 10.3
       mcp:
         status: none
       name: 9Spokes
@@ -6454,13 +6455,13 @@ stack:
       via_parent: Quick & Local Commerce
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 36.8
       apps:
       - Expensify
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.7
       mcp:
         status: none
       name: DoorDash
@@ -6490,7 +6491,7 @@ stack:
       - Expensify
       band: thin
       in_catalog: true
-      kin_score: 30.9
+      kin_score: 30.6
       mcp:
         status: none
       name: CTM
@@ -6511,7 +6512,7 @@ stack:
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 18.6
+      kin_score: 18.7
       mcp:
         status: none
       name: Corporate Traveler
@@ -6541,7 +6542,7 @@ stack:
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 16.5
+      kin_score: 14.7
       mcp:
         status: unknown
       name: VAT IT
@@ -6566,12 +6567,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - Brex
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp: *id009
       name: Square
       slug: square
@@ -6587,7 +6588,7 @@ stack:
       - Expensify
       band: emerging
       in_catalog: true
-      kin_score: 19.6
+      kin_score: 20.1
       mcp:
         status: none
       name: Revel Systems
@@ -6635,13 +6636,13 @@ stack:
       url: /capabilities/market-financial-data/
       via_parent: Market & Financial Data
     providers:
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 12.7
       apps:
       - IHateMoney
-      band: minimal
+      band: thin
       in_catalog: true
-      kin_score: 5.0
+      kin_score: 28.0
       mcp:
         status: none
       name: exchangerate.host
@@ -6650,6 +6651,7 @@ stack:
       - https://raw.githubusercontent.com/spiral-project/ihatemoney/master/ihatemoney/currency_convertor.py
       status: profiled
       tags:
+      - Currency Conversion
       - Exchange Rates
       - Foreign Exchange
       - Public APIs
@@ -6664,12 +6666,12 @@ stack:
       via_parent: Lodging & Stays
     providers:
     - agent_band: agent-aware
-      agent_readiness: 26.7
+      agent_readiness: 26.1
       apps:
       - Expensify
       band: strong
       in_catalog: true
-      kin_score: 64.0
+      kin_score: 61.3
       mcp:
         status: none
       name: Hotel Engine
@@ -6693,12 +6695,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 60.3
+      agent_readiness: 58.3
       apps:
       - Expensify
       band: exemplar
       in_catalog: true
-      kin_score: 77.9
+      kin_score: 71.6
       mcp:
         status: none
       name: Greenhouse
@@ -6724,12 +6726,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Splitwise
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -6746,34 +6748,12 @@ stack:
       tier: observed
       url: /providers/amazon-web-services/
     - agent_band: agent-ready
-      agent_readiness: 53.0
-      apps:
-      - SAP Concur
-      band: strong
-      in_catalog: true
-      kin_score: 65.1
-      mcp:
-        source: https://github.com/adobe/cq-quickstart-mcp-server
-        status: verified
-      name: Adobe Experience Cloud
-      slug: adobe-experience-cloud
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.concur.breeze/latest/
-      status: profiled
-      tags:
-      - Analytics
-      - Customer Experience
-      - Digital Marketing
-      - Personalization
-      tier: observed
-      url: /providers/adobe-experience-cloud/
-    - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Expensify
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id011
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -6789,13 +6769,35 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
+    - agent_band: agent-ready
+      agent_readiness: 52.2
+      apps:
+      - SAP Concur
+      band: strong
+      in_catalog: true
+      kin_score: 65.6
+      mcp:
+        source: https://github.com/adobe/cq-quickstart-mcp-server
+        status: verified
+      name: Adobe Experience Cloud
+      slug: adobe-experience-cloud
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.concur.breeze/latest/
+      status: profiled
+      tags:
+      - Analytics
+      - Customer Experience
+      - Digital Marketing
+      - Personalization
+      tier: observed
+      url: /providers/adobe-experience-cloud/
     - agent_band: agent-aware
       agent_readiness: 27.7
       apps:
       - Ramp
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -6811,12 +6813,12 @@ stack:
       tier: observed
       url: /providers/segment/
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.9
       apps:
       - Expensify
       band: thin
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 39.0
       mcp:
         source: https://developer.fullstory.com/mcp/introduction/
         status: documented
@@ -6833,12 +6835,12 @@ stack:
       tier: observed
       url: /providers/fullstory/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 37.5
       apps:
       - Spliit
       band: exemplar
       in_catalog: true
-      kin_score: 72.8
+      kin_score: 75.6
       mcp:
         status: none
       name: Umami
@@ -6853,13 +6855,13 @@ stack:
       - Web Analytics
       tier: declared
       url: /providers/umami/
-    - agent_band: agent-aware
-      agent_readiness: 22.6
+    - agent_band: agent-ready
+      agent_readiness: 36.6
       apps:
       - Spliit
       band: strong
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 66.2
       mcp:
         status: none
       name: Plausible
@@ -6883,13 +6885,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Brex
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -6907,55 +6909,12 @@ stack:
       tier: declared
       url: /providers/okta/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.4
       apps:
       - Brex
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
-      mcp:
-        source: https://github.com/gemini-cli-extensions/workspace
-        status: verified
-      name: Google Workspace
-      slug: google-workspace
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Calendar
-      - Collaboration
-      - Email
-      - Productivity
-      tier: declared
-      url: /providers/google-workspace/
-    - agent_band: agent-ready
-      agent_readiness: 28.7
-      apps:
-      - Brex
-      band: exemplar
-      in_catalog: true
-      kin_score: 70.3
-      mcp:
-        status: none
-      name: Microsoft Azure AD
-      slug: microsoft-entra
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Authentication
-      - Azure AD
-      - Entra
-      - Identity and Access Management
-      tier: declared
-      url: /providers/microsoft-entra/
-    - agent_band: agent-ready
-      agent_readiness: 33.6
-      apps:
-      - Brex
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.8
+      kin_score: 80.5
       mcp:
         source: https://1password.dev/environments/mcp-server
         status: verified
@@ -6972,12 +6931,55 @@ stack:
       tier: declared
       url: /providers/1password/
     - agent_band: agent-ready
-      agent_readiness: 31.3
+      agent_readiness: 46.6
+      apps:
+      - Brex
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.7
+      mcp:
+        source: https://github.com/gemini-cli-extensions/workspace
+        status: verified
+      name: Google Workspace
+      slug: google-workspace
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Calendar
+      - Collaboration
+      - Email
+      - Productivity
+      tier: declared
+      url: /providers/google-workspace/
+    - agent_band: agent-ready
+      agent_readiness: 39.7
+      apps:
+      - Brex
+      band: exemplar
+      in_catalog: true
+      kin_score: 71.6
+      mcp:
+        status: none
+      name: Microsoft Azure AD
+      slug: microsoft-entra
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Authentication
+      - Azure AD
+      - Entra
+      - Identity and Access Management
+      tier: declared
+      url: /providers/microsoft-entra/
+    - agent_band: agent-ready
+      agent_readiness: 48.2
       apps:
       - Expensify
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 33.6
+      kin_score: 66.0
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=jumpcloud
         status: verified
@@ -7002,13 +7004,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Brex
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -7026,13 +7028,13 @@ stack:
       tier: declared
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Brex
       - Ramp
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -7057,13 +7059,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Expensify
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -7081,12 +7083,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 43.8
+      agent_readiness: 47.3
       apps:
       - SAP Concur
       band: exemplar
       in_catalog: true
-      kin_score: 85.6
+      kin_score: 85.8
       mcp:
         source: https://github.com/dynatrace-oss/dynatrace-mcp
         status: verified
@@ -7103,12 +7105,12 @@ stack:
       tier: observed
       url: /providers/dynatrace/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Splitwise
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id011
       name: Google Crashlytics
       slug: google-firebase
@@ -7127,12 +7129,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -7149,12 +7151,12 @@ stack:
       tier: declared
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 55.3
+      agent_readiness: 58.8
       apps:
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -7171,12 +7173,12 @@ stack:
       tier: declared
       url: /providers/asana/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 50.7
       apps:
       - Ramp
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 39.6
+      kin_score: 59.3
       mcp:
         source: https://linear.app/docs/mcp
         status: verified
@@ -7201,12 +7203,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Brex
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -7223,34 +7225,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 53.8
+      agent_readiness: 39.3
       apps:
       - Brex
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
-      mcp:
-        source: https://docs.workato.com/mcp.html
-        status: verified
-      name: Workato
-      slug: workato
-      sources:
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - AI Agents
-      - API Management
-      - Automation
-      - B2B
-      tier: declared
-      url: /providers/workato/
-    - agent_band: agent-ready
-      agent_readiness: 31.1
-      apps:
-      - Brex
-      band: strong
-      in_catalog: true
-      kin_score: 65.5
+      kin_score: 71.6
       mcp:
         source: https://pipedream.com/docs/connect/mcp
         status: verified
@@ -7266,6 +7246,28 @@ stack:
       - Workflows
       tier: declared
       url: /providers/pipedream/
+    - agent_band: agent-ready
+      agent_readiness: 55.7
+      apps:
+      - Brex
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.4
+      mcp:
+        source: https://docs.workato.com/mcp.html
+        status: verified
+      name: Workato
+      slug: workato
+      sources:
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - AI Agents
+      - API Management
+      - Automation
+      - B2B
+      tier: declared
+      url: /providers/workato/
   - capability:
       attribution: Turbo EA
       id: BC-150.10
@@ -7275,12 +7277,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 50.1
       apps:
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 71.5
+      kin_score: 79.7
       mcp:
         source: https://www.docusign.com/products/mcp
         status: documented
@@ -7297,12 +7299,12 @@ stack:
       tier: declared
       url: /providers/docusign/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 44.6
       apps:
       - Ramp
       band: developing
       in_catalog: true
-      kin_score: 52.3
+      kin_score: 53.2
       mcp:
         status: none
       name: Ironclad
@@ -7313,8 +7315,8 @@ stack:
       tags:
       - Contract Lifecycle Management
       - Contracts
+      - Legal Ops
       - Legal Tech
-      - LegalOps
       tier: declared
       url: /providers/ironclad/
   - capability:
@@ -7325,34 +7327,13 @@ stack:
       url: /capabilities/customer-feedback-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 19.6
-      apps:
-      - Brex
-      band: developing
-      in_catalog: true
-      kin_score: 45.7
-      mcp:
-        status: none
-      name: Qualtrics
-      slug: qualtrics
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.brex.mobile/latest/
-      status: profiled
-      tags:
-      - Customer Experience
-      - Employee Experience
-      - Experience Management
-      - Surveys
-      tier: observed
-      url: /providers/qualtrics/
-    - agent_band: agent-aware
-      agent_readiness: 25.5
+    - agent_band: agent-ready
+      agent_readiness: 33.7
       apps:
       - SAP Concur
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 40.0
+      kin_score: 58.2
       mcp:
         status: none
       name: Apptentive
@@ -7367,6 +7348,27 @@ stack:
       - Mobile
       tier: observed
       url: /providers/apptentive/
+    - agent_band: agent-aware
+      agent_readiness: 22.0
+      apps:
+      - Brex
+      band: developing
+      in_catalog: true
+      kin_score: 46.2
+      mcp:
+        status: none
+      name: Qualtrics
+      slug: qualtrics
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.brex.mobile/latest/
+      status: profiled
+      tags:
+      - Customer Experience
+      - Employee Experience
+      - Experience Management
+      - Surveys
+      tier: observed
+      url: /providers/qualtrics/
   - capability:
       attribution: Turbo EA
       id: BC-3710.30
@@ -7375,13 +7377,13 @@ stack:
       url: /capabilities/asset-storage-tiering/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Spliit
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -7406,12 +7408,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Ramp
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -7436,12 +7438,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Ramp
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -7471,7 +7473,7 @@ stack:
       - Ramp
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -7522,7 +7524,7 @@ stack:
       - Expensify
       band: thin
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 30.2
       mcp:
         source: https://github.com/urbanairship/agent-tools
         status: verified
@@ -7546,13 +7548,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Expensify
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -7576,12 +7578,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 55.0
       apps:
       - Ramp
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 72.3
       mcp:
         source: https://developers.drata.com/developer-portal/v2/mcp-server
         status: verified
@@ -7606,12 +7608,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Brex
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -7636,12 +7638,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Brex
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -7666,38 +7668,14 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Brex
-      - Expensify
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Claude
-      slug: anthropic
-      sources:
-      - https://use.expensify.com/integrations
-      - https://www.brex.com/product/integrations
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: declared
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Brex
       - Expensify
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp: &id013
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -7715,12 +7693,36 @@ stack:
       tier: declared
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 39.4
+      agent_readiness: 52.5
+      apps:
+      - Brex
+      - Expensify
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Claude
+      slug: anthropic
+      sources:
+      - https://use.expensify.com/integrations
+      - https://www.brex.com/product/integrations
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: declared
+      url: /providers/anthropic/
+    - agent_band: agent-ready
+      agent_readiness: 48.9
       apps:
       - Expensify
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 67.9
       mcp:
         status: none
       name: Grok
@@ -7749,7 +7751,7 @@ stack:
       - Expensify
       band: strong
       in_catalog: true
-      kin_score: 60.0
+      kin_score: 58.7
       mcp:
         status: none
       name: Cursor
@@ -7773,12 +7775,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Spliit
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp: *id013
       name: OpenAI
       slug: openai
@@ -7800,7 +7802,7 @@ summary:
     unchecked: 8
     verified: 38
   mcp_verified: 38
-  mean_kin_score: 42.2
+  mean_kin_score: 46.6
   observed: 15
   queued: 8
   reference_apps: 7

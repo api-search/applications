@@ -87,11 +87,11 @@ integrations:
     via_parent: IT Application Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.8
+    agent_band: agent-ready
+    agent_readiness: 28.9
     band: developing
     in_catalog: true
-    kin_score: 51.4
+    kin_score: 52.3
     mcp: &id001
       status: none
     slug: apache-kafka
@@ -118,10 +118,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.4
+    agent_readiness: 39.4
     band: strong
     in_catalog: true
-    kin_score: 62.1
+    kin_score: 61.6
     mcp: &id003
       source: https://github.com/Checkmarx/cx-agentic-ai
       status: verified
@@ -175,10 +175,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.0
+    agent_readiness: 41.1
     band: developing
     in_catalog: true
-    kin_score: 52.2
+    kin_score: 53.9
     mcp: &id007
       status: unchecked
     slug: defectdojo
@@ -208,7 +208,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.6
+    kin_score: 6.0
     mcp: &id009
       status: unchecked
     slug: enisa
@@ -238,7 +238,7 @@ integrations:
     agent_readiness: 24.0
     band: thin
     in_catalog: true
-    kin_score: 28.5
+    kin_score: 28.6
     mcp: &id011
       status: unchecked
     slug: first-org
@@ -265,10 +265,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 26.4
+    agent_readiness: 27.3
     band: strong
     in_catalog: true
-    kin_score: 57.0
+    kin_score: 58.7
     mcp: &id013
       source: https://github.com/fortify/fcli
       status: verified
@@ -296,10 +296,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id015
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -327,10 +327,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 64.4
+    agent_readiness: 68.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.4
+    kin_score: 91.0
     mcp: &id017
       source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
       status: verified
@@ -361,7 +361,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.5
+    kin_score: 2.6
     mcp: &id019
       status: unchecked
     slug: jvn
@@ -387,11 +387,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.0
+    agent_band: agent-ready
+    agent_readiness: 30.4
     band: developing
     in_catalog: true
-    kin_score: 43.8
+    kin_score: 46.8
     mcp: &id021
       status: none
     slug: kenna-security
@@ -418,10 +418,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.2
+    agent_readiness: 27.3
     band: thin
     in_catalog: true
-    kin_score: 37.0
+    kin_score: 38.6
     mcp: &id023
       source: https://github.com/mattermost/mmctl-mcp
       status: verified
@@ -449,10 +449,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: strong
+    agent_readiness: 42.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.4
     mcp: &id025
       status: none
     slug: microsoft-teams
@@ -482,7 +482,7 @@ integrations:
     agent_readiness: 31.7
     band: thin
     in_catalog: true
-    kin_score: 36.8
+    kin_score: 32.8
     mcp: &id027
       status: none
     slug: nvd
@@ -508,11 +508,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 5.7
+    agent_band: human-only
+    agent_readiness: 2.1
     band: minimal
     in_catalog: true
-    kin_score: 9.1
+    kin_score: 9.2
     mcp: &id029
       status: unchecked
     slug: osv-dev
@@ -539,10 +539,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id031
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -570,10 +570,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.8
+    agent_readiness: 51.3
     band: exemplar
     in_catalog: true
-    kin_score: 80.8
+    kin_score: 81.6
     mcp: &id033
       source: https://github.com/snyk/studio-mcp
       status: verified
@@ -601,10 +601,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.4
+    agent_readiness: 32.9
     band: strong
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 65.6
     mcp: &id035
       source: https://github.com/sonatype/dependency-management-mcp-server
       status: verified
@@ -635,7 +635,7 @@ integrations:
     agent_readiness: 29.4
     band: thin
     in_catalog: true
-    kin_score: 31.6
+    kin_score: 32.9
     mcp: &id037
       source: https://github.com/aquasecurity/trivy-mcp
       status: verified
@@ -663,10 +663,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 37.0
     band: strong
     in_catalog: true
-    kin_score: 58.3
+    kin_score: 58.7
     mcp: &id039
       source: https://github.com/vulncheck-oss/mcp
       status: verified
@@ -697,7 +697,7 @@ integrations:
     agent_readiness: 29.2
     band: emerging
     in_catalog: true
-    kin_score: 24.8
+    kin_score: 25.0
     mcp: &id041
       source: https://flashpoint.io/resources/product-updates/introducing-the-flashpoint-mcp-server/
       status: verified
@@ -725,10 +725,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.8
+    agent_readiness: 46.5
     band: strong
     in_catalog: true
-    kin_score: 66.1
+    kin_score: 65.0
     mcp: &id043
       source: https://github.com/WebexSamples/webex-messaging-mcp-server
       status: verified
@@ -753,11 +753,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/security-scanning/owasp-dependency-track/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 27.8
+- agent_band: agent-ready
+  agent_readiness: 28.9
   band: developing
   in_catalog: true
-  kin_score: 51.4
+  kin_score: 52.3
   mcp: *id001
   name: Apache Kafka
   slug: apache-kafka
@@ -765,10 +765,10 @@ providers:
   tags: *id002
   url: /providers/apache-kafka/
 - agent_band: agent-ready
-  agent_readiness: 38.4
+  agent_readiness: 39.4
   band: strong
   in_catalog: true
-  kin_score: 62.1
+  kin_score: 61.6
   mcp: *id003
   name: Checkmarx
   slug: checkmarx
@@ -787,10 +787,10 @@ providers:
   tags: *id006
   url: null
 - agent_band: agent-ready
-  agent_readiness: 39.0
+  agent_readiness: 41.1
   band: developing
   in_catalog: true
-  kin_score: 52.2
+  kin_score: 53.9
   mcp: *id007
   name: DefectDojo
   slug: defectdojo
@@ -801,7 +801,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.6
+  kin_score: 6.0
   mcp: *id009
   name: ENISA EUVD
   slug: enisa
@@ -812,7 +812,7 @@ providers:
   agent_readiness: 24.0
   band: thin
   in_catalog: true
-  kin_score: 28.5
+  kin_score: 28.6
   mcp: *id011
   name: FIRST EPSS
   slug: first-org
@@ -820,10 +820,10 @@ providers:
   tags: *id012
   url: /providers/first-org/
 - agent_band: agent-aware
-  agent_readiness: 26.4
+  agent_readiness: 27.3
   band: strong
   in_catalog: true
-  kin_score: 57.0
+  kin_score: 58.7
   mcp: *id013
   name: Fortify SSC
   slug: fortify
@@ -831,10 +831,10 @@ providers:
   tags: *id014
   url: /providers/fortify/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id015
   name: GitHub Advisory Database
   slug: github
@@ -842,10 +842,10 @@ providers:
   tags: *id016
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 64.4
+  agent_readiness: 68.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.4
+  kin_score: 91.0
   mcp: *id017
   name: Jira
   slug: jira
@@ -856,18 +856,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.5
+  kin_score: 2.6
   mcp: *id019
   name: JVN (Japan Vulnerability Notes)
   slug: jvn
   status: profiled
   tags: *id020
   url: /providers/jvn/
-- agent_band: agent-aware
-  agent_readiness: 28.0
+- agent_band: agent-ready
+  agent_readiness: 30.4
   band: developing
   in_catalog: true
-  kin_score: 43.8
+  kin_score: 46.8
   mcp: *id021
   name: Kenna Security
   slug: kenna-security
@@ -875,10 +875,10 @@ providers:
   tags: *id022
   url: /providers/kenna-security/
 - agent_band: agent-aware
-  agent_readiness: 25.2
+  agent_readiness: 27.3
   band: thin
   in_catalog: true
-  kin_score: 37.0
+  kin_score: 38.6
   mcp: *id023
   name: Mattermost
   slug: mattermost
@@ -886,10 +886,10 @@ providers:
   tags: *id024
   url: /providers/mattermost/
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: strong
+  agent_readiness: 42.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   mcp: *id025
   name: Microsoft Teams
   slug: microsoft-teams
@@ -900,18 +900,18 @@ providers:
   agent_readiness: 31.7
   band: thin
   in_catalog: true
-  kin_score: 36.8
+  kin_score: 32.8
   mcp: *id027
   name: NVD
   slug: nvd
   status: profiled
   tags: *id028
   url: /providers/nvd/
-- agent_band: agent-aware
-  agent_readiness: 5.7
+- agent_band: human-only
+  agent_readiness: 2.1
   band: minimal
   in_catalog: true
-  kin_score: 9.1
+  kin_score: 9.2
   mcp: *id029
   name: OSV (Google)
   slug: osv-dev
@@ -919,10 +919,10 @@ providers:
   tags: *id030
   url: /providers/osv-dev/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id031
   name: Slack
   slug: slack
@@ -930,10 +930,10 @@ providers:
   tags: *id032
   url: /providers/slack/
 - agent_band: agent-ready
-  agent_readiness: 45.8
+  agent_readiness: 51.3
   band: exemplar
   in_catalog: true
-  kin_score: 80.8
+  kin_score: 81.6
   mcp: *id033
   name: Snyk
   slug: snyk
@@ -941,10 +941,10 @@ providers:
   tags: *id034
   url: /providers/snyk/
 - agent_band: agent-ready
-  agent_readiness: 33.4
+  agent_readiness: 32.9
   band: strong
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 65.6
   mcp: *id035
   name: Sonatype OSS Index
   slug: sonatype
@@ -955,7 +955,7 @@ providers:
   agent_readiness: 29.4
   band: thin
   in_catalog: true
-  kin_score: 31.6
+  kin_score: 32.9
   mcp: *id037
   name: Trivy
   slug: trivy
@@ -963,10 +963,10 @@ providers:
   tags: *id038
   url: /providers/trivy/
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 37.0
   band: strong
   in_catalog: true
-  kin_score: 58.3
+  kin_score: 58.7
   mcp: *id039
   name: VulnCheck
   slug: vulncheck
@@ -977,7 +977,7 @@ providers:
   agent_readiness: 29.2
   band: emerging
   in_catalog: true
-  kin_score: 24.8
+  kin_score: 25.0
   mcp: *id041
   name: VulnDB (Flashpoint)
   slug: flashpoint
@@ -985,10 +985,10 @@ providers:
   tags: *id042
   url: /providers/flashpoint/
 - agent_band: agent-ready
-  agent_readiness: 61.8
+  agent_readiness: 46.5
   band: strong
   in_catalog: true
-  kin_score: 66.1
+  kin_score: 65.0
   mcp: *id043
   name: Webex
   slug: webex

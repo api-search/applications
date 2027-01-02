@@ -101,11 +101,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 44.1
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 64.7
+    band: exemplar
     in_catalog: true
-    kin_score: 47.4
+    kin_score: 70.7
     mcp: &id001
       source: https://docs.digitalocean.com/reference/mcp/
       status: verified
@@ -136,7 +136,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 14.9
+    kin_score: 11.6
     mcp: &id003
       status: none
     slug: ensemble-scientific
@@ -163,10 +163,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id005
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -194,10 +194,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id007
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -225,10 +225,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id009
       status: none
     slug: google-identity-platform
@@ -255,10 +255,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.0
+    agent_readiness: 31.3
     band: strong
     in_catalog: true
-    kin_score: 59.1
+    kin_score: 62.1
     mcp: &id011
       source: https://mcp.openweathermap.org/
       status: verified
@@ -286,10 +286,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id013
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -317,10 +317,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: minimal
     in_catalog: true
-    kin_score: 6.9
+    kin_score: 5.5
     mcp: &id015
       status: unknown
     slug: surveystack
@@ -344,11 +344,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/farm-agriculture/litefarm/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 44.1
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 64.7
+  band: exemplar
   in_catalog: true
-  kin_score: 47.4
+  kin_score: 70.7
   mcp: *id001
   name: DigitalOcean Spaces
   slug: digital-ocean
@@ -359,7 +359,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 14.9
+  kin_score: 11.6
   mcp: *id003
   name: Ensemble Scientific (ESCI)
   slug: ensemble-scientific
@@ -367,10 +367,10 @@ providers:
   tags: *id004
   url: /providers/ensemble-scientific/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id005
   name: Gmail API
   slug: google-gmail
@@ -378,10 +378,10 @@ providers:
   tags: *id006
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id007
   name: Google Maps Platform
   slug: google-maps
@@ -389,10 +389,10 @@ providers:
   tags: *id008
   url: /providers/google-maps/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id009
   name: Google sign-in
   slug: google-identity-platform
@@ -400,10 +400,10 @@ providers:
   tags: *id010
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 30.0
+  agent_readiness: 31.3
   band: strong
   in_catalog: true
-  kin_score: 59.1
+  kin_score: 62.1
   mcp: *id011
   name: OpenWeather
   slug: openweathermap
@@ -411,10 +411,10 @@ providers:
   tags: *id012
   url: /providers/openweathermap/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id013
   name: Sentry
   slug: sentry-system
@@ -422,10 +422,10 @@ providers:
   tags: *id014
   url: /providers/sentry-system/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: minimal
   in_catalog: true
-  kin_score: 6.9
+  kin_score: 5.5
   mcp: *id015
   name: SurveyStack
   slug: surveystack

@@ -55,11 +55,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 17.5
+    agent_band: agent-ready
+    agent_readiness: 33.4
     band: thin
     in_catalog: true
-    kin_score: 27.9
+    kin_score: 26.7
     mcp: &id001
       status: none
     slug: friendly-captcha
@@ -85,11 +85,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 22.1
+    agent_band: agent-ready
+    agent_readiness: 31.3
     band: thin
     in_catalog: true
-    kin_score: 34.2
+    kin_score: 36.5
     mcp: &id003
       status: none
     slug: orcid
@@ -119,7 +119,7 @@ integrations:
     agent_readiness: 47.8
     band: thin
     in_catalog: true
-    kin_score: 37.6
+    kin_score: 38.1
     mcp: &id005
       source: https://developer.vimeo.com/api/mcp-server
       status: documented
@@ -147,10 +147,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.4
+    agent_readiness: 40.9
     band: strong
     in_catalog: true
-    kin_score: 65.4
+    kin_score: 66.0
     mcp: &id007
       status: none
     slug: youtube
@@ -174,22 +174,22 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/event-ticketing/pretalx/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 17.5
+- agent_band: agent-ready
+  agent_readiness: 33.4
   band: thin
   in_catalog: true
-  kin_score: 27.9
+  kin_score: 26.7
   mcp: *id001
   name: Friendly Captcha
   slug: friendly-captcha
   status: profiled
   tags: *id002
   url: /providers/friendly-captcha/
-- agent_band: agent-aware
-  agent_readiness: 22.1
+- agent_band: agent-ready
+  agent_readiness: 31.3
   band: thin
   in_catalog: true
-  kin_score: 34.2
+  kin_score: 36.5
   mcp: *id003
   name: ORCID
   slug: orcid
@@ -200,7 +200,7 @@ providers:
   agent_readiness: 47.8
   band: thin
   in_catalog: true
-  kin_score: 37.6
+  kin_score: 38.1
   mcp: *id005
   name: Vimeo
   slug: vimeo
@@ -208,10 +208,10 @@ providers:
   tags: *id006
   url: /providers/vimeo/
 - agent_band: agent-ready
-  agent_readiness: 41.4
+  agent_readiness: 40.9
   band: strong
   in_catalog: true
-  kin_score: 65.4
+  kin_score: 66.0
   mcp: *id007
   name: YouTube
   slug: youtube

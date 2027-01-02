@@ -1346,13 +1346,13 @@ stack:
       via_parent: Event Ticketing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Indico
       - pretix
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Wallet (Passbook)
@@ -1369,12 +1369,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 40.5
+      agent_readiness: 41.3
       apps:
       - Indico
       band: strong
       in_catalog: true
-      kin_score: 61.3
+      kin_score: 64.7
       mcp:
         source: https://developers.google.com/pay-wallet/ai-tools/mcp-server/mcp-server
         status: verified
@@ -1399,12 +1399,12 @@ stack:
       via_parent: Video Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - pretalx
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -1425,7 +1425,7 @@ stack:
       - pretalx
       band: thin
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 38.1
       mcp:
         source: https://developer.vimeo.com/api/mcp-server
         status: documented
@@ -1449,13 +1449,13 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 22.1
+    - agent_band: agent-ready
+      agent_readiness: 31.3
       apps:
       - pretalx
       band: thin
       in_catalog: true
-      kin_score: 34.2
+      kin_score: 36.5
       mcp:
         status: none
       name: ORCID
@@ -1484,7 +1484,7 @@ stack:
       - pretix
       band: minimal
       in_catalog: true
-      kin_score: 3.4
+      kin_score: 3.8
       mcp:
         status: none
       name: TicketSwap
@@ -1505,12 +1505,12 @@ stack:
       via_parent: Lodging & Stays
     providers:
     - agent_band: agent-aware
-      agent_readiness: 27.3
+      agent_readiness: 21.5
       apps:
       - pretix
       band: developing
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 50.8
       mcp:
         status: none
       name: Stay22
@@ -1522,7 +1522,7 @@ stack:
       - Affiliate Marketing
       - Event
       - Software-as-a-Service
-      - TravelTech
+      - Travel Tech
       tier: declared
       url: /providers/stay22/
   - capability:
@@ -1559,12 +1559,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 29.9
       apps:
       - pretix
       band: developing
       in_catalog: true
-      kin_score: 53.7
+      kin_score: 54.0
       mcp:
         status: none
       name: ready2order
@@ -1590,7 +1590,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Hi.Events
       - Indico
@@ -1617,8 +1617,8 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Indico
       - Tito
@@ -1626,7 +1626,7 @@ stack:
       - pretix
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -1645,18 +1645,18 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-ready
-      agent_readiness: 41.5
+      agent_readiness: 41.6
       apps:
       - Indico
       - alf.io
       - pretix
       band: developing
       in_catalog: true
-      kin_score: 54.0
+      kin_score: 52.9
       mcp:
         status: none
       name: Worldline Direct / Saferpay
-      slug: wordline
+      slug: worldline
       sources:
       - https://github.com/alfio-event/alf.io/tree/main/src/main/java/alfio/manager/payment
       - https://github.com/indico/indico-plugins/tree/master/payment_sixpay
@@ -1664,19 +1664,19 @@ stack:
       status: profiled
       tags:
       - Acquiring
-      - Issuing
-      - Payment Processing
+      - Financial Services
+      - Partners
       - Payments
       tier: observed
-      url: /providers/wordline/
+      url: /providers/worldline/
     - agent_band: agent-native
-      agent_readiness: 71.7
+      agent_readiness: 71.8
       apps:
       - alf.io
       - pretix
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 68.7
       mcp:
         source: https://docs.mollie.com/docs/mcp-server
         status: verified
@@ -1697,9 +1697,9 @@ stack:
       agent_readiness: 50.9
       apps:
       - alf.io
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 69.6
+      kin_score: 66.0
       mcp:
         status: none
       name: Revolut Business
@@ -1715,12 +1715,12 @@ stack:
       tier: observed
       url: /providers/revolut/
     - agent_band: agent-native
-      agent_readiness: 42.8
+      agent_readiness: 45.4
       apps:
       - pretix
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 73.2
       mcp:
         source: https://github.com/Adyen/adyen-mcp
         status: verified
@@ -1736,34 +1736,13 @@ stack:
       - Payments
       tier: declared
       url: /providers/adyen/
-    - agent_band: agent-aware
-      agent_readiness: 24.6
+    - agent_band: agent-ready
+      agent_readiness: 32.1
       apps:
       - pretix
       band: developing
       in_catalog: true
-      kin_score: 48.3
-      mcp:
-        status: none
-      name: iyzico
-      slug: iyzico
-      sources:
-      - https://marketplace.pretix.eu/
-      status: profiled
-      tags:
-      - Company
-      - Fintech
-      - Payment Gateway
-      - Payments
-      tier: declared
-      url: /providers/iyzico/
-    - agent_band: agent-aware
-      agent_readiness: 26.3
-      apps:
-      - pretix
-      band: thin
-      in_catalog: true
-      kin_score: 36.9
+      kin_score: 48.5
       mcp:
         status: none
       name: Przelewy24
@@ -1779,12 +1758,33 @@ stack:
       tier: declared
       url: /providers/przelewy24/
     - agent_band: agent-aware
-      agent_readiness: 25.4
+      agent_readiness: 25.7
       apps:
       - pretix
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 48.1
+      mcp:
+        status: none
+      name: iyzico
+      slug: iyzico
+      sources:
+      - https://marketplace.pretix.eu/
+      status: profiled
+      tags:
+      - Company
+      - Fintech
+      - Payment Gateway
+      - Payments
+      tier: declared
+      url: /providers/iyzico/
+    - agent_band: agent-aware
+      agent_readiness: 28.4
+      apps:
+      - pretix
+      band: developing
+      in_catalog: true
+      kin_score: 45.8
       mcp:
         source: https://github.com/AuthorizeNet/authorize-net-mcp
         status: verified
@@ -1801,12 +1801,12 @@ stack:
       tier: declared
       url: /providers/authorizenet/
     - agent_band: agent-ready
-      agent_readiness: 35.9
+      agent_readiness: 33.2
       apps:
       - pretix
       band: thin
       in_catalog: true
-      kin_score: 33.9
+      kin_score: 34.9
       mcp:
         status: none
       name: BitPay
@@ -1822,33 +1822,12 @@ stack:
       tier: declared
       url: /providers/bitpay/
     - agent_band: agent-aware
-      agent_readiness: 14.5
-      apps:
-      - pretix
-      band: thin
-      in_catalog: true
-      kin_score: 28.2
-      mcp:
-        status: none
-      name: Computop
-      slug: computop
-      sources:
-      - https://marketplace.pretix.eu/
-      status: profiled
-      tags:
-      - E-Commerce
-      - Fintech
-      - Germany
-      - Payments
-      tier: declared
-      url: /providers/computop/
-    - agent_band: agent-aware
       agent_readiness: 16.8
       apps:
       - pretix
       band: thin
       in_catalog: true
-      kin_score: 27.7
+      kin_score: 29.4
       mcp:
         status: none
       name: Nets Easy
@@ -1863,13 +1842,34 @@ stack:
       - Payments
       tier: declared
       url: /providers/nexi/
+    - agent_band: agent-aware
+      agent_readiness: 13.7
+      apps:
+      - pretix
+      band: thin
+      in_catalog: true
+      kin_score: 27.6
+      mcp:
+        status: none
+      name: Computop
+      slug: computop
+      sources:
+      - https://marketplace.pretix.eu/
+      status: profiled
+      tags:
+      - E-Commerce
+      - Fintech
+      - Germany
+      - Payments
+      tier: declared
+      url: /providers/computop/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - pretix
       band: emerging
       in_catalog: true
-      kin_score: 21.6
+      kin_score: 21.9
       mcp:
         status: none
       name: Quickpay
@@ -1890,7 +1890,7 @@ stack:
       - pretix
       band: emerging
       in_catalog: true
-      kin_score: 16.5
+      kin_score: 16.6
       mcp:
         source: https://github.com/PAYONE-GmbH/omnichannel-mcp
         status: verified
@@ -1932,13 +1932,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Indico
       - alf.io
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: reCAPTCHA
@@ -1958,9 +1958,9 @@ stack:
       agent_readiness: 17.5
       apps:
       - Indico
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 31.1
+      kin_score: 41.3
       mcp:
         status: none
       name: hCaptcha
@@ -1981,7 +1981,7 @@ stack:
       - Hi.Events
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 27.9
       mcp:
         source: https://github.com/cloudflare/mcp
         status: verified
@@ -1997,13 +1997,13 @@ stack:
       - Turnstile
       tier: observed
       url: /providers/cloudflare-turnstile/
-    - agent_band: agent-aware
-      agent_readiness: 17.5
+    - agent_band: agent-ready
+      agent_readiness: 33.4
       apps:
       - pretalx
       band: thin
       in_catalog: true
-      kin_score: 27.9
+      kin_score: 26.7
       mcp:
         status: none
       name: Friendly Captcha
@@ -2027,13 +2027,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Tito
       - alf.io
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -2051,12 +2051,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 41.3
+      agent_readiness: 50.9
       apps:
       - Indico
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 73.3
       mcp:
         source: https://github.com/matomo-org/plugin-McpServer
         status: verified
@@ -2073,12 +2073,12 @@ stack:
       tier: observed
       url: /providers/matomo/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Ticketmaster
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2103,12 +2103,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 40.3
       apps:
       - alf.io
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
+      kin_score: 84.3
       mcp:
         status: none
       name: SendGrid
@@ -2124,12 +2124,12 @@ stack:
       tier: observed
       url: /providers/sendgrid/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 43.4
       apps:
       - Hi.Events
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 70.9
       mcp:
         source: https://github.com/ActiveCampaign/postmark-mcp
         status: verified
@@ -2146,12 +2146,12 @@ stack:
       tier: observed
       url: /providers/postmark/
     - agent_band: agent-aware
-      agent_readiness: 22.9
+      agent_readiness: 23.9
       apps:
       - alf.io
       band: developing
       in_catalog: true
-      kin_score: 50.5
+      kin_score: 52.2
       mcp:
         source: https://github.com/mailgun/mailjet-mcp-server
         status: verified
@@ -2168,12 +2168,12 @@ stack:
       tier: observed
       url: /providers/mailjet/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - alf.io
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -2198,13 +2198,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Luma
       - pretix
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2222,12 +2222,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Luma
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2252,14 +2252,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Hi.Events
       - Indico
       - pretix
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2286,12 +2286,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-native
-      agent_readiness: 54.4
+      agent_readiness: 64.2
       apps:
       - alf.io
       band: exemplar
       in_catalog: true
-      kin_score: 79.0
+      kin_score: 78.8
       mcp:
         status: none
       name: HERE
@@ -2307,12 +2307,12 @@ stack:
       tier: observed
       url: /providers/here/
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - alf.io
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -2337,12 +2337,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 45.1
       apps:
       - Hi.Events
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.4
+      kin_score: 72.9
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -2367,12 +2367,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.0
+      agent_readiness: 32.9
       apps:
       - Indico
       band: developing
       in_catalog: true
-      kin_score: 44.9
+      kin_score: 45.2
       mcp:
         source: https://github.com/owncloud/ocis-mcp-server
         status: verified
@@ -2397,12 +2397,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 44.6
       apps:
       - Ticketmaster
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 59.5
+      kin_score: 51.7
       mcp:
         status: none
       name: mParticle
@@ -2426,12 +2426,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 54.1
       apps:
       - Ticketmaster
       band: exemplar
       in_catalog: true
-      kin_score: 77.6
+      kin_score: 76.8
       mcp:
         status: none
       name: Salesforce Marketing Cloud
@@ -2455,12 +2455,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.4
+      agent_readiness: 58.9
       apps:
       - pretix
       band: exemplar
       in_catalog: true
-      kin_score: 81.3
+      kin_score: 81.0
       mcp:
         source: https://developers.brevo.com/docs/mcp-protocol
         status: verified
@@ -2484,13 +2484,13 @@ stack:
       url: /capabilities/device-ip-location/
       via_parent: Device & IP Location
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.7
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - pretix
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 33.9
       mcp:
         status: none
       name: MaxMind
@@ -2514,12 +2514,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - pretix
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2544,12 +2544,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Ticketmaster
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -2574,12 +2574,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Indico
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -2604,12 +2604,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Luma
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2636,12 +2636,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - Hi.Events
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -2669,7 +2669,7 @@ summary:
     unchecked: 2
     verified: 26
   mcp_verified: 26
-  mean_kin_score: 56.1
+  mean_kin_score: 57.7
   observed: 29
   queued: 2
   reference_apps: 8

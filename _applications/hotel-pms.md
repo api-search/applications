@@ -1545,14 +1545,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.9
+      agent_readiness: 44.6
       apps:
       - Beds24
       - Cloudbeds
       - Mews
       band: exemplar
       in_catalog: true
-      kin_score: 66.6
+      kin_score: 67.4
       mcp:
         status: none
       name: Booking.com
@@ -1570,14 +1570,14 @@ stack:
       tier: declared
       url: /providers/booking-com/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 32.9
       apps:
       - Beds24
       - Cloudbeds
       - Mews
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 51.7
       mcp:
         source: https://github.com/ExpediaGroup/expedia-travel-recommendations-mcp
         status: verified
@@ -1596,13 +1596,13 @@ stack:
       tier: declared
       url: /providers/expedia-group/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 34.6
       apps:
       - Beds24
       - Cloudbeds
       band: developing
       in_catalog: true
-      kin_score: 44.1
+      kin_score: 53.3
       mcp:
         status: none
       name: Airbnb
@@ -1619,12 +1619,12 @@ stack:
       tier: declared
       url: /providers/airbnb/
     - agent_band: agent-ready
-      agent_readiness: 31.0
+      agent_readiness: 45.5
       apps:
       - Mews
       band: developing
       in_catalog: true
-      kin_score: 42.2
+      kin_score: 44.0
       mcp:
         status: none
       name: Amadeus iHotelier
@@ -1639,13 +1639,34 @@ stack:
       - Travel Technology
       tier: declared
       url: /providers/amadeus/
+    - agent_band: agent-ready
+      agent_readiness: 29.2
+      apps:
+      - Beds24
+      band: developing
+      in_catalog: true
+      kin_score: 39.8
+      mcp:
+        status: unknown
+      name: Hotelbeds
+      slug: hotelbeds
+      sources:
+      - https://beds24.com/channel-manager.html
+      status: profiled
+      tags:
+      - Accommodation
+      - Bedbank
+      - Hotels
+      - Travel
+      tier: declared
+      url: /providers/hotelbeds/
     - agent_band: agent-aware
       agent_readiness: 25.5
       apps:
       - Beds24
       band: thin
       in_catalog: true
-      kin_score: 29.4
+      kin_score: 27.0
       mcp:
         source: https://www.agoda.com/press/agoda-launches-open-source-api-agent-to-simplify-mcp-server-integrations/
         status: documented
@@ -1662,33 +1683,12 @@ stack:
       tier: declared
       url: /providers/agoda/
     - agent_band: agent-aware
-      agent_readiness: 20.9
-      apps:
-      - Beds24
-      band: thin
-      in_catalog: true
-      kin_score: 26.4
-      mcp:
-        status: unknown
-      name: Hotelbeds
-      slug: hotelbeds
-      sources:
-      - https://beds24.com/channel-manager.html
-      status: profiled
-      tags:
-      - Accommodation
-      - Bedbank
-      - Hotels
-      - Travel
-      tier: declared
-      url: /providers/hotelbeds/
-    - agent_band: agent-aware
-      agent_readiness: 18.8
+      agent_readiness: 18.3
       apps:
       - Beds24
       band: emerging
       in_catalog: true
-      kin_score: 24.1
+      kin_score: 25.2
       mcp:
         status: unknown
       name: Trip.com
@@ -1709,7 +1709,7 @@ stack:
       - Beds24
       band: emerging
       in_catalog: true
-      kin_score: 15.2
+      kin_score: 13.4
       mcp:
         status: none
       name: Hostelworld
@@ -1725,12 +1725,12 @@ stack:
       tier: declared
       url: /providers/hostelworld/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Beds24
       band: minimal
       in_catalog: true
-      kin_score: 5.1
+      kin_score: 5.3
       mcp:
         status: unchecked
       name: Vrbo
@@ -1750,14 +1750,14 @@ stack:
       url: /capabilities/payment-processing-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Hotelogix
       - QloApps
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -1780,7 +1780,7 @@ stack:
       - QloApps
       band: thin
       in_catalog: true
-      kin_score: 26.4
+      kin_score: 26.8
       mcp:
         status: unknown
       name: Duitku
@@ -1796,7 +1796,7 @@ stack:
       tier: observed
       url: /providers/duitku/
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Hotelogix
       band: exemplar
@@ -1817,13 +1817,13 @@ stack:
       - Payments
       tier: declared
       url: /providers/stripe/
-    - agent_band: agent-native
-      agent_readiness: 45.2
+    - agent_band: agent-ready
+      agent_readiness: 49.3
       apps:
       - Hotelogix
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.5
+      kin_score: 73.4
       mcp:
         source: https://mcp.doku.com/mcp
         status: verified
@@ -1839,13 +1839,55 @@ stack:
       - Payments
       tier: declared
       url: /providers/doku/
+    - agent_band: agent-ready
+      agent_readiness: 41.6
+      apps:
+      - Hotelogix
+      band: developing
+      in_catalog: true
+      kin_score: 52.9
+      mcp:
+        status: unchecked
+      name: Worldline
+      slug: worldline
+      sources:
+      - https://www.hotelogix.com/marketplace/
+      status: profiled
+      tags:
+      - Acquiring
+      - Financial Services
+      - Partners
+      - Payments
+      tier: declared
+      url: /providers/worldline/
+    - agent_band: agent-aware
+      agent_readiness: 28.0
+      apps:
+      - Hotelogix
+      band: developing
+      in_catalog: true
+      kin_score: 52.2
+      mcp:
+        status: none
+      name: First Data
+      slug: fiserv
+      sources:
+      - https://www.hotelogix.com/marketplace/
+      status: profiled
+      tags:
+      - Banking
+      - Finance
+      - Payments
+      - Wealth Management
+      tier: declared
+      url: /providers/fiserv/
     - agent_band: agent-aware
       agent_readiness: 5.3
       apps:
       - Hotelogix
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.3
       mcp:
         status: none
       name: eWAY
@@ -1860,35 +1902,13 @@ stack:
       - Payments
       tier: declared
       url: /providers/eway/
-    - agent_band: agent-ready
-      agent_readiness: 30.2
-      apps:
-      - Hotelogix
-      band: thin
-      in_catalog: true
-      kin_score: 38.9
-      mcp:
-        source: https://github.com/payu-intrepos/payu-developer-mcp
-        status: verified
-      name: PayU
-      slug: payu
-      sources:
-      - https://www.hotelogix.com/marketplace/
-      status: profiled
-      tags:
-      - Financial Services
-      - Fintech
-      - Payment Processing
-      - Payments
-      tier: declared
-      url: /providers/payu/
     - agent_band: agent-aware
-      agent_readiness: 25.4
+      agent_readiness: 28.4
       apps:
       - Hotelogix
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 45.8
       mcp:
         source: https://github.com/AuthorizeNet/authorize-net-mcp
         status: verified
@@ -1904,34 +1924,35 @@ stack:
       - Payments
       tier: declared
       url: /providers/authorizenet/
-    - agent_band: agent-aware
-      agent_readiness: 19.7
+    - agent_band: agent-ready
+      agent_readiness: 30.2
       apps:
       - Hotelogix
       band: thin
       in_catalog: true
-      kin_score: 32.7
+      kin_score: 36.3
       mcp:
-        status: unchecked
-      name: Worldline
-      slug: worldline
+        source: https://github.com/payu-intrepos/payu-developer-mcp
+        status: verified
+      name: PayU
+      slug: payu
       sources:
       - https://www.hotelogix.com/marketplace/
       status: profiled
       tags:
-      - Acquiring
       - Financial Services
-      - Partners
+      - Fintech
+      - Payment Processing
       - Payments
       tier: declared
-      url: /providers/worldline/
+      url: /providers/payu/
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 34.5
       apps:
       - Hotelogix
       band: thin
       in_catalog: true
-      kin_score: 32.5
+      kin_score: 35.0
       mcp:
         source: https://github.com/CyberSource/cybersource-developer-mcp
         status: verified
@@ -1953,7 +1974,7 @@ stack:
       - Hotelogix
       band: thin
       in_catalog: true
-      kin_score: 27.1
+      kin_score: 28.2
       mcp:
         status: unknown
       name: 2C2P
@@ -1974,7 +1995,7 @@ stack:
       - Hotelogix
       band: emerging
       in_catalog: true
-      kin_score: 23.3
+      kin_score: 21.7
       mcp:
         status: unchecked
       name: CCAvenue
@@ -1989,27 +2010,6 @@ stack:
       - Payments
       tier: declared
       url: /providers/ccavenue/
-    - agent_band: agent-aware
-      agent_readiness: 7.0
-      apps:
-      - Hotelogix
-      band: emerging
-      in_catalog: true
-      kin_score: 15.8
-      mcp:
-        status: none
-      name: First Data
-      slug: first-data
-      sources:
-      - https://www.hotelogix.com/marketplace/
-      status: profiled
-      tags:
-      - Financial Services
-      - Merchant Services
-      - Payments
-      - Transaction Processing
-      tier: declared
-      url: /providers/first-data/
   - capability:
       attribution: Turbo EA
       id: BC-4010.50
@@ -2025,7 +2025,7 @@ stack:
       - Mews
       band: thin
       in_catalog: true
-      kin_score: 30.8
+      kin_score: 30.6
       mcp:
         status: none
       name: SiteMinder
@@ -2042,12 +2042,33 @@ stack:
       tier: declared
       url: /providers/siteminder/
     - agent_band: agent-ready
-      agent_readiness: 47.4
+      agent_readiness: 46.6
       apps:
       - Hotelogix
       band: developing
       in_catalog: true
-      kin_score: 40.3
+      kin_score: 45.1
+      mcp:
+        status: unknown
+      name: HotelRunner
+      slug: hotelrunner
+      sources:
+      - https://www.hotelogix.com/marketplace/
+      status: profiled
+      tags:
+      - Booking Engine
+      - Channel Manager
+      - Hospitality
+      - Hotels
+      tier: declared
+      url: /providers/hotelrunner/
+    - agent_band: agent-ready
+      agent_readiness: 48.0
+      apps:
+      - Hotelogix
+      band: developing
+      in_catalog: true
+      kin_score: 43.2
       mcp:
         status: none
       name: SynXis
@@ -2068,7 +2089,7 @@ stack:
       - Hotelogix
       band: thin
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 29.5
       mcp:
         status: unknown
       name: RateGain
@@ -2080,37 +2101,16 @@ stack:
       - Company
       - Hospitality
       - Software-as-a-Service
-      - TravelTech
+      - Travel Tech
       tier: declared
       url: /providers/rategain/
     - agent_band: agent-aware
-      agent_readiness: 26.4
-      apps:
-      - Hotelogix
-      band: thin
-      in_catalog: true
-      kin_score: 27.4
-      mcp:
-        status: unknown
-      name: HotelRunner
-      slug: hotelrunner
-      sources:
-      - https://www.hotelogix.com/marketplace/
-      status: profiled
-      tags:
-      - Booking Engine
-      - Channel Manager
-      - Hospitality
-      - Hotels
-      tier: declared
-      url: /providers/hotelrunner/
-    - agent_band: agent-aware
-      agent_readiness: 21.4
+      agent_readiness: 18.3
       apps:
       - Hotelogix
       band: emerging
       in_catalog: true
-      kin_score: 20.8
+      kin_score: 21.5
       mcp:
         status: unchecked
       name: STAAH
@@ -2129,9 +2129,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - Hotelogix
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 15.2
+      kin_score: 9.8
       mcp:
         status: unchecked
       name: AxisRooms
@@ -2155,12 +2155,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Hotelogix
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2177,12 +2177,34 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.3
       apps:
       - Hotelogix
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 61.2
+      mcp:
+        source: https://www.zoho.com/mcp/
+        status: documented
+      name: Zoho Books
+      slug: zoho-books
+      sources:
+      - https://www.hotelogix.com/marketplace/
+      status: profiled
+      tags:
+      - Accounting
+      - Bookkeeping
+      - Expenses
+      - Invoicing
+      tier: declared
+      url: /providers/zoho-books/
+    - agent_band: agent-ready
+      agent_readiness: 41.9
+      apps:
+      - Hotelogix
+      band: strong
+      in_catalog: true
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2199,12 +2221,12 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-ready
-      agent_readiness: 58.7
+      agent_readiness: 52.0
       apps:
       - Hotelogix
       band: strong
       in_catalog: true
-      kin_score: 58.3
+      kin_score: 59.6
       mcp:
         source: https://github.com/SAP/mdk-mcp-server
         status: verified
@@ -2220,35 +2242,13 @@ stack:
       - SAP
       tier: declared
       url: /providers/sap/
-    - agent_band: agent-aware
-      agent_readiness: 18.6
-      apps:
-      - Hotelogix
-      band: developing
-      in_catalog: true
-      kin_score: 47.5
-      mcp:
-        source: https://www.zoho.com/mcp/
-        status: documented
-      name: Zoho Books
-      slug: zoho-books
-      sources:
-      - https://www.hotelogix.com/marketplace/
-      status: profiled
-      tags:
-      - Accounting
-      - Bookkeeping
-      - Expenses
-      - Invoicing
-      tier: declared
-      url: /providers/zoho-books/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Hotelogix
       band: thin
       in_catalog: true
-      kin_score: 27.0
+      kin_score: 27.1
       mcp:
         status: unchecked
       name: Tally (TallyPrime)
@@ -2264,12 +2264,12 @@ stack:
       tier: declared
       url: /providers/tallyprime/
     - agent_band: agent-aware
-      agent_readiness: 19.3
+      agent_readiness: 16.9
       apps:
       - Mews
       band: emerging
       in_catalog: true
-      kin_score: 25.2
+      kin_score: 25.6
       mcp:
         status: unchecked
       name: 24SevenOffice
@@ -2290,7 +2290,7 @@ stack:
       - Hotelogix
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 11.8
       mcp:
         status: none
       name: NetSuite
@@ -2320,7 +2320,7 @@ stack:
       - Mews
       band: emerging
       in_catalog: true
-      kin_score: 19.3
+      kin_score: 19.5
       mcp:
         source: https://beonx.com
         status: documented
@@ -2338,12 +2338,12 @@ stack:
       tier: declared
       url: /providers/beonx/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - apaleo
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 23.4
       mcp:
         status: none
       name: happyhotel
@@ -2436,13 +2436,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Cloudbeds
       - Hotelogix
       band: emerging
       in_catalog: true
-      kin_score: 20.4
+      kin_score: 20.6
       mcp:
         status: unchecked
       name: TrustYou
@@ -2458,13 +2458,13 @@ stack:
       - Hospitality
       tier: declared
       url: /providers/trustyou/
-    - agent_band: agent-aware
-      agent_readiness: 23.9
+    - agent_band: agent-ready
+      agent_readiness: 29.8
       apps:
       - Mews
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.7
+      kin_score: 41.5
       mcp: &id001
         status: none
       name: Tripadvisor
@@ -2480,12 +2480,12 @@ stack:
       tier: declared
       url: /providers/tripadvisor/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Hotelogix
       band: emerging
       in_catalog: true
-      kin_score: 18.3
+      kin_score: 18.8
       mcp:
         status: unchecked
       name: ReviewPro
@@ -2501,12 +2501,12 @@ stack:
       tier: declared
       url: /providers/reviewpro/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Cloudbeds
       band: minimal
       in_catalog: true
-      kin_score: 9.4
+      kin_score: 9.6
       mcp:
         status: unchecked
       name: Reputize
@@ -2530,13 +2530,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Beds24
       - QloApps
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2553,13 +2553,13 @@ stack:
       - Google
       tier: observed
       url: /providers/google/
-    - agent_band: agent-aware
-      agent_readiness: 23.9
+    - agent_band: agent-ready
+      agent_readiness: 29.8
       apps:
       - Beds24
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.7
+      kin_score: 41.5
       mcp: *id001
       name: Tripadvisor
       slug: tripadvisor
@@ -2570,12 +2570,12 @@ stack:
       tier: declared
       url: /providers/tripadvisor/
     - agent_band: agent-aware
-      agent_readiness: 8.5
+      agent_readiness: 9.7
       apps:
       - Beds24
       band: thin
       in_catalog: true
-      kin_score: 27.6
+      kin_score: 27.4
       mcp:
         source: https://mcp.trivago.com/mcp
         status: verified
@@ -2659,12 +2659,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 40.0
       apps:
       - Mews
       band: strong
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 66.2
       mcp:
         status: none
       name: Google Pay
@@ -2680,12 +2680,12 @@ stack:
       tier: declared
       url: /providers/google-pay/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 31.6
       apps:
       - Mews
       band: developing
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 44.9
       mcp:
         status: none
       name: Apple Pay
@@ -2709,12 +2709,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Hotelogix
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2736,7 +2736,7 @@ stack:
       - apaleo
       band: minimal
       in_catalog: true
-      kin_score: 10.1
+      kin_score: 10.2
       mcp:
         status: unknown
       name: umnify
@@ -2759,34 +2759,13 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: null
     providers:
-    - agent_band: human-only
-      agent_readiness: 3.2
-      apps:
-      - Cloudbeds
-      band: emerging
-      in_catalog: true
-      kin_score: 24.5
-      mcp:
-        status: unchecked
-      name: The Hotels Network
-      slug: the-hotels-network
-      sources:
-      - https://cloudbeds.com/wp-content/uploads/2022/12/Integrations-to-enhance-the-guest-journey.pdf
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Direct Booking
-      - Hospitality
-      - HotelTech
-      tier: declared
-      url: /providers/the-hotels-network/
     - agent_band: agent-aware
       agent_readiness: 10.6
       apps:
       - Cloudbeds
       band: emerging
       in_catalog: true
-      kin_score: 22.8
+      kin_score: 23.6
       mcp:
         status: unchecked
       name: CartStack
@@ -2801,6 +2780,27 @@ stack:
       - Software-as-a-Service
       tier: declared
       url: /providers/cartstack/
+    - agent_band: human-only
+      agent_readiness: 1.3
+      apps:
+      - Cloudbeds
+      band: emerging
+      in_catalog: true
+      kin_score: 15.1
+      mcp:
+        status: unchecked
+      name: The Hotels Network
+      slug: the-hotels-network
+      sources:
+      - https://cloudbeds.com/wp-content/uploads/2022/12/Integrations-to-enhance-the-guest-journey.pdf
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Direct Booking
+      - Hospitality
+      - Hotel Tech
+      tier: declared
+      url: /providers/the-hotels-network/
   - capability:
       attribution: API Evangelist extension
       id: AE-160.30.10
@@ -2816,7 +2816,7 @@ stack:
       - Mews
       band: emerging
       in_catalog: true
-      kin_score: 22.0
+      kin_score: 21.8
       mcp:
         status: unknown
       name: Chekin
@@ -2846,7 +2846,7 @@ stack:
       - apaleo
       band: developing
       in_catalog: true
-      kin_score: 43.3
+      kin_score: 42.4
       mcp:
         status: unknown
       name: LIKE MAGIC
@@ -2867,7 +2867,7 @@ stack:
       - Mews
       band: emerging
       in_catalog: true
-      kin_score: 13.6
+      kin_score: 12.1
       mcp:
         status: none
       name: Alliants
@@ -2877,7 +2877,7 @@ stack:
       status: profiled
       tags:
       - Company
-      - DigitalKeys
+      - Digital Keys
       - Hospitality
       - Software-as-a-Service
       tier: declared
@@ -2891,12 +2891,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.1
+      agent_readiness: 44.8
       apps:
       - Cloudbeds
       band: exemplar
       in_catalog: true
-      kin_score: 84.5
+      kin_score: 84.7
       mcp:
         status: none
       name: Lightspeed
@@ -2937,12 +2937,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Beds24
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2964,7 +2964,7 @@ stack:
       - Mews
       band: minimal
       in_catalog: true
-      kin_score: 5.9
+      kin_score: 6.2
       mcp:
         status: unknown
       name: Spalopia
@@ -2988,12 +2988,12 @@ stack:
       via_parent: Front Office Operations
     providers:
     - agent_band: agent-aware
-      agent_readiness: 24.2
+      agent_readiness: 26.0
       apps:
       - Cloudbeds
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 42.1
+      kin_score: 39.2
       mcp:
         status: unchecked
       name: UpsellGuru
@@ -3009,12 +3009,12 @@ stack:
       tier: declared
       url: /providers/upsellguru/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - apaleo
       band: emerging
       in_catalog: true
-      kin_score: 12.5
+      kin_score: 12.9
       mcp:
         status: unchecked
       name: Sponteous
@@ -3043,7 +3043,7 @@ stack:
       - apaleo
       band: minimal
       in_catalog: true
-      kin_score: 4.6
+      kin_score: 4.9
       mcp:
         status: unchecked
       name: GauVendi
@@ -3066,12 +3066,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Hotelogix
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -3095,12 +3095,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Cloudbeds
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 12.3
       mcp:
         status: unchecked
       name: Welcome PickUps
@@ -3129,7 +3129,7 @@ stack:
       - Cloudbeds
       band: minimal
       in_catalog: true
-      kin_score: 7.1
+      kin_score: 7.4
       mcp:
         status: unknown
       name: Flexkeeping
@@ -3153,12 +3153,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.3
+      agent_readiness: 29.9
       apps:
       - Cloudbeds
       band: developing
       in_catalog: true
-      kin_score: 42.0
+      kin_score: 40.2
       mcp:
         source: https://docs.autohost.ai/docs/remote-mcp-server
         status: verified
@@ -3183,12 +3183,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 27.1
+      agent_readiness: 24.9
       apps:
       - Hotelogix
       band: emerging
       in_catalog: true
-      kin_score: 23.5
+      kin_score: 20.1
       mcp:
         source: https://docs.capillarytech.com/docs/mcp
         status: verified
@@ -3237,13 +3237,13 @@ stack:
       url: /capabilities/sms-messaging-apps/
       via_parent: SMS & Messaging Apps
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.7
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - Hotelogix
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 24.9
+      kin_score: 26.8
       mcp:
         status: none
       name: Gupshup
@@ -3270,7 +3270,7 @@ summary:
     unchecked: 25
     verified: 16
   mcp_verified: 16
-  mean_kin_score: 34.6
+  mean_kin_score: 37.0
   observed: 3
   queued: 8
   reference_apps: 6

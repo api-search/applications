@@ -48,10 +48,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.9
-    band: exemplar
+    agent_readiness: 30.7
+    band: strong
     in_catalog: true
-    kin_score: 68.3
+    kin_score: 63.5
     mcp: &id001
       source: https://github.com/microsoft/mcp
       status: verified
@@ -79,10 +79,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id003
       status: none
     slug: google-gemini
@@ -108,11 +108,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 41.3
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 50.8
     mcp: &id005
       status: none
     slug: ollama
@@ -139,10 +139,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id007
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -168,10 +168,10 @@ noindex: false
 permalink: /applications/smart-home-iot/frigate/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 29.9
-  band: exemplar
+  agent_readiness: 30.7
+  band: strong
   in_catalog: true
-  kin_score: 68.3
+  kin_score: 63.5
   mcp: *id001
   name: Azure OpenAI
   slug: microsoft-azure-openai
@@ -179,21 +179,21 @@ providers:
   tags: *id002
   url: /providers/microsoft-azure-openai/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id003
   name: Google Gemini
   slug: google-gemini
   status: profiled
   tags: *id004
   url: /providers/google-gemini/
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 41.3
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 50.8
   mcp: *id005
   name: Ollama
   slug: ollama
@@ -201,10 +201,10 @@ providers:
   tags: *id006
   url: /providers/ollama/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id007
   name: OpenAI
   slug: openai

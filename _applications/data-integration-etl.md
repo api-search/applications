@@ -5942,7 +5942,7 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.1
+      agent_readiness: 62.4
       apps:
       - Airbyte
       - Apache NiFi
@@ -5951,7 +5951,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 79.9
+      kin_score: 77.9
       mcp:
         source: https://github.com/mongodb-js/mongodb-mcp-server
         status: verified
@@ -5970,7 +5970,7 @@ stack:
       tier: observed
       url: /providers/mongodb/
     - agent_band: agent-native
-      agent_readiness: 41.0
+      agent_readiness: 43.7
       apps:
       - Airbyte
       - Apache NiFi
@@ -5978,7 +5978,7 @@ stack:
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 84.3
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -6005,7 +6005,7 @@ stack:
       - dlt (dltHub)
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.1
       mcp:
         status: none
       name: PostgreSQL
@@ -6023,40 +6023,14 @@ stack:
       tier: observed
       url: /providers/postgresql/
     - agent_band: agent-ready
-      agent_readiness: 59.8
+      agent_readiness: 34.2
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 70.4
-      mcp:
-        source: https://github.com/oracle/mcp
-        status: verified
-      name: Oracle Database
-      slug: oracle
-      sources:
-      - https://fivetran.com/docs/destinations
-      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-oracle
-      - https://github.com/estuary/connectors/tree/main/source-oracle
-      status: profiled
-      tags:
-      - Cloud
-      - Database
-      - Enterprise
-      - Oracle
-      tier: observed
-      url: /providers/oracle/
-    - agent_band: agent-ready
-      agent_readiness: 31.9
-      apps:
-      - Airbyte
-      - Estuary Flow
-      - Fivetran
-      band: exemplar
-      in_catalog: true
-      kin_score: 67.0
+      kin_score: 68.4
       mcp:
         source: https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/
         status: verified
@@ -6075,14 +6049,14 @@ stack:
       tier: observed
       url: /providers/microsoft-sql-server/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -6100,40 +6074,41 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 19.2
+    - agent_band: agent-ready
+      agent_readiness: 42.4
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 30.5
+      kin_score: 64.4
       mcp:
-        status: none
-      name: MySQL
-      slug: mysql
+        source: https://github.com/oracle/mcp
+        status: verified
+      name: Oracle Database
+      slug: oracle
       sources:
       - https://fivetran.com/docs/destinations
-      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-mysql
-      - https://github.com/estuary/connectors/tree/main/materialize-mysql
+      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-oracle
+      - https://github.com/estuary/connectors/tree/main/source-oracle
       status: profiled
       tags:
+      - Cloud
       - Database
-      - Open Source
-      - RDBMS
-      - Relational Database
+      - Enterprise
+      - Oracle
       tier: observed
-      url: /providers/mysql/
-    - agent_band: human-only
-      agent_readiness: 0.0
+      url: /providers/oracle/
+    - agent_band: agent-ready
+      agent_readiness: 46.6
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
-      band: emerging
+      band: strong
       in_catalog: true
-      kin_score: 14.0
+      kin_score: 55.6
       mcp:
         status: none
       name: IBM Db2
@@ -6150,14 +6125,39 @@ stack:
       - SQL
       tier: observed
       url: /providers/ibm-db2/
+    - agent_band: agent-aware
+      agent_readiness: 19.2
+      apps:
+      - Airbyte
+      - Estuary Flow
+      - Fivetran
+      band: thin
+      in_catalog: true
+      kin_score: 30.9
+      mcp:
+        status: none
+      name: MySQL
+      slug: mysql
+      sources:
+      - https://fivetran.com/docs/destinations
+      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-mysql
+      - https://github.com/estuary/connectors/tree/main/materialize-mysql
+      status: profiled
+      tags:
+      - Database
+      - Open Source
+      - RDBMS
+      - Relational Database
+      tier: observed
+      url: /providers/mysql/
     - agent_band: agent-ready
-      agent_readiness: 30.9
+      agent_readiness: 33.4
       apps:
       - Apache NiFi
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 69.4
+      kin_score: 70.6
       mcp:
         source: https://raw.githubusercontent.com/microsoft/mcp/main/servers/Azure.Mcp.Server/README.md
         status: verified
@@ -6175,13 +6175,13 @@ stack:
       tier: observed
       url: /providers/azure-cosmos-db/
     - agent_band: agent-aware
-      agent_readiness: 28.4
+      agent_readiness: 27.9
       apps:
       - Airbyte
       - Apache NiFi
       band: strong
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 65.9
       mcp:
         source: https://github.com/couchbase/mcp-server-couchbase
         status: verified
@@ -6199,13 +6199,13 @@ stack:
       tier: observed
       url: /providers/couchbase/
     - agent_band: agent-ready
-      agent_readiness: 38.4
+      agent_readiness: 40.6
       apps:
       - Airbyte
       - Fivetran
       band: developing
       in_catalog: true
-      kin_score: 50.7
+      kin_score: 51.7
       mcp:
         source: https://docs.convex.dev/ai/convex-mcp-server
         status: verified
@@ -6223,13 +6223,13 @@ stack:
       tier: observed
       url: /providers/convex/
     - agent_band: agent-ready
-      agent_readiness: 41.5
+      agent_readiness: 41.2
       apps:
       - Airbyte
       - Apache NiFi
       band: developing
       in_catalog: true
-      kin_score: 46.5
+      kin_score: 49.5
       mcp:
         source: https://github.com/redis/mcp-redis
         status: verified
@@ -6247,13 +6247,13 @@ stack:
       tier: observed
       url: /providers/redis/
     - agent_band: agent-aware
-      agent_readiness: 24.8
+      agent_readiness: 27.9
       apps:
       - Airbyte
       - Fivetran
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 42.4
       mcp:
         status: unchecked
       name: MariaDB
@@ -6269,14 +6269,14 @@ stack:
       - Open Source
       tier: observed
       url: /providers/mariadb/
-    - agent_band: agent-aware
-      agent_readiness: 16.1
+    - agent_band: agent-ready
+      agent_readiness: 37.2
       apps:
       - Airbyte
       - Fivetran
       band: thin
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 38.1
       mcp:
         source: https://github.com/surrealdb/surrealmcp
         status: verified
@@ -6294,12 +6294,12 @@ stack:
       tier: observed
       url: /providers/surrealdb/
     - agent_band: agent-ready
-      agent_readiness: 40.5
+      agent_readiness: 40.4
       apps:
       - Airbyte
       band: exemplar
       in_catalog: true
-      kin_score: 68.4
+      kin_score: 71.6
       mcp:
         source: https://docs.pingcap.com/ai/tidb-mcp-server/
         status: verified
@@ -6316,34 +6316,12 @@ stack:
       tier: observed
       url: /providers/pingcap/
     - agent_band: agent-ready
-      agent_readiness: 30.8
-      apps:
-      - Airbyte
-      band: exemplar
-      in_catalog: true
-      kin_score: 67.3
-      mcp:
-        source: https://github.com/yugabyte/yugabytedb-mcp-server
-        status: verified
-      name: YugabyteDB
-      slug: yugabyte
-      sources:
-      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-yugabytedb
-      status: profiled
-      tags:
-      - Company
-      - Database
-      - Distributed SQL
-      - PostgreSQL
-      tier: observed
-      url: /providers/yugabyte/
-    - agent_band: agent-ready
-      agent_readiness: 37.3
+      agent_readiness: 38.7
       apps:
       - Estuary Flow
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.5
+      kin_score: 70.7
       mcp:
         source: https://docs.cloud.google.com/bigtable/docs/use-bigtable-mcp
         status: verified
@@ -6360,12 +6338,34 @@ stack:
       tier: observed
       url: /providers/google-cloud-bigtable/
     - agent_band: agent-ready
-      agent_readiness: 37.1
+      agent_readiness: 34.0
+      apps:
+      - Airbyte
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.9
+      mcp:
+        source: https://github.com/yugabyte/yugabytedb-mcp-server
+        status: verified
+      name: YugabyteDB
+      slug: yugabyte
+      sources:
+      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-yugabytedb
+      status: profiled
+      tags:
+      - Company
+      - Database
+      - Distributed SQL
+      - PostgreSQL
+      tier: observed
+      url: /providers/yugabyte/
+    - agent_band: agent-ready
+      agent_readiness: 42.1
       apps:
       - Estuary Flow
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 69.2
       mcp:
         source: https://github.com/googleapis/mcp-toolbox
         status: verified
@@ -6381,13 +6381,13 @@ stack:
       - Relational
       tier: observed
       url: /providers/google-cloud-spanner/
-    - agent_band: agent-aware
-      agent_readiness: 23.2
+    - agent_band: agent-ready
+      agent_readiness: 29.4
       apps:
       - Airbyte
       band: developing
       in_catalog: true
-      kin_score: 53.2
+      kin_score: 52.6
       mcp:
         source: https://github.com/datastax/astra-db-mcp
         status: verified
@@ -6404,12 +6404,12 @@ stack:
       tier: observed
       url: /providers/datastax/
     - agent_band: agent-aware
-      agent_readiness: 19.9
+      agent_readiness: 26.5
       apps:
       - Airbyte
       band: developing
       in_catalog: true
-      kin_score: 45.2
+      kin_score: 48.3
       mcp:
         source: https://cloud.docs.scylladb.com/stable/api-docs/mcp.html
         status: verified
@@ -6426,12 +6426,12 @@ stack:
       tier: observed
       url: /providers/scylladb/
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 38.1
       apps:
       - Airbyte
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 39.0
+      kin_score: 41.7
       mcp:
         source: https://github.com/xataio/mcp
         status: verified
@@ -6453,7 +6453,7 @@ stack:
       - Airbyte
       band: thin
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 39.2
       mcp:
         status: none
       name: Apache Cassandra
@@ -6469,12 +6469,12 @@ stack:
       tier: observed
       url: /providers/cassandra/
     - agent_band: agent-aware
-      agent_readiness: 19.3
+      agent_readiness: 16.9
       apps:
       - Apache NiFi
       band: thin
       in_catalog: true
-      kin_score: 28.5
+      kin_score: 29.4
       mcp:
         status: unchecked
       name: Apache IoTDB
@@ -6489,13 +6489,13 @@ stack:
       - Time Series
       tier: observed
       url: /providers/apache-iotdb/
-    - agent_band: agent-aware
-      agent_readiness: 16.8
+    - agent_band: agent-ready
+      agent_readiness: 34.7
       apps:
       - Apache NiFi
       band: emerging
       in_catalog: true
-      kin_score: 22.8
+      kin_score: 24.2
       mcp:
         status: none
       name: Hazelcast
@@ -6519,7 +6519,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 44.9
+      agent_readiness: 49.0
       apps:
       - Airbyte
       - Apache NiFi
@@ -6527,7 +6527,7 @@ stack:
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 82.3
+      kin_score: 81.9
       mcp:
         source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
         status: verified
@@ -6554,7 +6554,7 @@ stack:
       - Fivetran
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 60.8
       mcp:
         source: https://cloud.google.com/bigquery/docs/use-bigquery-mcp
         status: verified
@@ -6573,14 +6573,40 @@ stack:
       tier: observed
       url: /providers/google-bigquery/
     - agent_band: agent-ready
-      agent_readiness: 58.5
+      agent_readiness: 36.2
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 77.1
+      kin_score: 78.1
+      mcp:
+        source: https://github.com/awslabs/mcp/tree/main/src/redshift-mcp-server
+        status: verified
+      name: Amazon Redshift
+      slug: amazon-redshift
+      sources:
+      - https://fivetran.com/docs/destinations
+      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-redshift
+      - https://github.com/estuary/connectors/tree/main/materialize-redshift
+      status: profiled
+      tags:
+      - Analytics
+      - Big Data
+      - Cloud
+      - Data Lake
+      tier: observed
+      url: /providers/amazon-redshift/
+    - agent_band: agent-ready
+      agent_readiness: 59.8
+      apps:
+      - Airbyte
+      - Estuary Flow
+      - Fivetran
+      band: exemplar
+      in_catalog: true
+      kin_score: 75.6
       mcp:
         source: https://github.com/ClickHouse/mcp-clickhouse
         status: verified
@@ -6599,40 +6625,14 @@ stack:
       tier: observed
       url: /providers/clickhouse/
     - agent_band: agent-native
-      agent_readiness: 44.5
-      apps:
-      - Airbyte
-      - Estuary Flow
-      - Fivetran
-      band: exemplar
-      in_catalog: true
-      kin_score: 75.1
-      mcp:
-        source: https://github.com/awslabs/mcp/tree/main/src/redshift-mcp-server
-        status: verified
-      name: Amazon Redshift
-      slug: amazon-redshift
-      sources:
-      - https://fivetran.com/docs/destinations
-      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-redshift
-      - https://github.com/estuary/connectors/tree/main/materialize-redshift
-      status: profiled
-      tags:
-      - Analytics
-      - Big Data
-      - Cloud
-      - Data Lake
-      tier: observed
-      url: /providers/amazon-redshift/
-    - agent_band: agent-native
-      agent_readiness: 65.5
+      agent_readiness: 61.1
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: strong
       in_catalog: true
-      kin_score: 58.7
+      kin_score: 60.6
       mcp:
         source: https://docs.databricks.com/aws/en/generative-ai/mcp/
         status: verified
@@ -6651,14 +6651,14 @@ stack:
       tier: observed
       url: /providers/databricks/
     - agent_band: agent-ready
-      agent_readiness: 32.1
+      agent_readiness: 30.8
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: emerging
       in_catalog: true
-      kin_score: 18.6
+      kin_score: 18.9
       mcp:
         source: https://github.com/motherduckdb/mcp-server-motherduck
         status: verified
@@ -6676,14 +6676,14 @@ stack:
       - Serverless
       tier: observed
       url: /providers/motherduck/
-    - agent_band: agent-aware
-      agent_readiness: 27.7
+    - agent_band: agent-ready
+      agent_readiness: 30.6
       apps:
       - Airbyte
       - Fivetran
       band: developing
       in_catalog: true
-      kin_score: 52.8
+      kin_score: 54.0
       mcp:
         source: https://github.com/Teradata/teradata-mcp-server
         status: verified
@@ -6707,7 +6707,7 @@ stack:
       - Fivetran
       band: developing
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 52.7
       mcp:
         source: https://github.com/singlestore-labs/mcp-server-singlestore
         status: verified
@@ -6731,7 +6731,7 @@ stack:
       - Estuary Flow
       band: developing
       in_catalog: true
-      kin_score: 47.3
+      kin_score: 48.9
       mcp:
         status: unknown
       name: Apache Iceberg
@@ -6748,12 +6748,12 @@ stack:
       tier: observed
       url: /providers/apache-iceberg/
     - agent_band: agent-ready
-      agent_readiness: 28.8
+      agent_readiness: 30.2
       apps:
       - Estuary Flow
       band: strong
       in_catalog: true
-      kin_score: 66.4
+      kin_score: 62.7
       mcp:
         source: https://github.com/microsoft/fabric-rti-mcp
         status: verified
@@ -6775,7 +6775,7 @@ stack:
       - Airbyte
       band: developing
       in_catalog: true
-      kin_score: 42.4
+      kin_score: 41.7
       mcp:
         status: unchecked
       name: Databend
@@ -6791,12 +6791,12 @@ stack:
       tier: observed
       url: /providers/databend/
     - agent_band: human-only
-      agent_readiness: 1.8
+      agent_readiness: 3.8
       apps:
       - Airbyte
       band: developing
       in_catalog: true
-      kin_score: 39.3
+      kin_score: 40.7
       mcp:
         source: https://github.com/apache/doris-mcp-server
         status: verified
@@ -6818,7 +6818,7 @@ stack:
       - Airbyte
       band: thin
       in_catalog: true
-      kin_score: 38.4
+      kin_score: 38.9
       mcp:
         source: https://developer.luzmo.com/guide/mcp--introduction
         status: verified
@@ -6837,7 +6837,7 @@ stack:
       - Airbyte
       band: thin
       in_catalog: true
-      kin_score: 36.5
+      kin_score: 36.2
       mcp:
         source: https://docs.starburst.io/starburst-galaxy/starburst-ai/mcp-server.html
         status: verified
@@ -6853,34 +6853,13 @@ stack:
       - SQL Query Engine
       tier: observed
       url: /providers/starburst/
-    - agent_band: agent-aware
-      agent_readiness: 17.8
-      apps:
-      - Airbyte
-      band: thin
-      in_catalog: true
-      kin_score: 34.3
-      mcp:
-        status: unchecked
-      name: Timeplus
-      slug: timeplus
-      sources:
-      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-timeplus
-      status: profiled
-      tags:
-      - Analytics
-      - Data Streaming
-      - Open Source
-      - Real-Time
-      tier: observed
-      url: /providers/timeplus/
     - agent_band: agent-ready
       agent_readiness: 29.4
       apps:
       - Airbyte
       band: thin
       in_catalog: true
-      kin_score: 34.2
+      kin_score: 35.2
       mcp:
         source: https://github.com/firebolt-db/mcp-server
         status: verified
@@ -6896,13 +6875,34 @@ stack:
       - SQL
       tier: observed
       url: /providers/firebolt/
-    - agent_band: human-only
-      agent_readiness: 1.3
+    - agent_band: agent-aware
+      agent_readiness: 18.8
       apps:
       - Airbyte
       band: thin
       in_catalog: true
-      kin_score: 27.8
+      kin_score: 35.0
+      mcp:
+        status: unchecked
+      name: Timeplus
+      slug: timeplus
+      sources:
+      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-timeplus
+      status: profiled
+      tags:
+      - Analytics
+      - Data Streaming
+      - Open Source
+      - Real-Time
+      tier: observed
+      url: /providers/timeplus/
+    - agent_band: human-only
+      agent_readiness: 4.5
+      apps:
+      - Airbyte
+      band: thin
+      in_catalog: true
+      kin_score: 28.9
       mcp:
         status: none
       name: DuckDB
@@ -6918,33 +6918,12 @@ stack:
       tier: observed
       url: /providers/duckdb/
     - agent_band: agent-aware
-      agent_readiness: 26.4
+      agent_readiness: 17.4
       apps:
       - Airbyte
       band: emerging
       in_catalog: true
-      kin_score: 22.9
-      mcp:
-        status: none
-      name: Vertica
-      slug: vertica
-      sources:
-      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-vertica
-      status: profiled
-      tags:
-      - Analytics Database
-      - Data Lakehouse
-      - Data Warehouse
-      - Database
-      tier: observed
-      url: /providers/vertica/
-    - agent_band: agent-aware
-      agent_readiness: 15.5
-      apps:
-      - Airbyte
-      band: emerging
-      in_catalog: true
-      kin_score: 22.6
+      kin_score: 25.2
       mcp:
         status: unchecked
       name: Exasol
@@ -6959,6 +6938,27 @@ stack:
       - Database
       tier: observed
       url: /providers/exasol/
+    - agent_band: agent-aware
+      agent_readiness: 26.4
+      apps:
+      - Airbyte
+      band: emerging
+      in_catalog: true
+      kin_score: 23.6
+      mcp:
+        status: none
+      name: Vertica
+      slug: vertica
+      sources:
+      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-vertica
+      status: profiled
+      tags:
+      - Analytics Database
+      - Data Lakehouse
+      - Data Warehouse
+      - Database
+      tier: observed
+      url: /providers/vertica/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -6997,12 +6997,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-aware
-      agent_readiness: 24.8
+      agent_readiness: 27.6
       apps:
       - Fivetran
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.9
+      kin_score: 69.0
       mcp:
         status: none
       name: Azure Synapse
@@ -7018,12 +7018,12 @@ stack:
       tier: declared
       url: /providers/microsoft-azure-synapse-analytics/
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 21.7
       apps:
       - Fivetran
       band: thin
       in_catalog: true
-      kin_score: 34.3
+      kin_score: 37.0
       mcp:
         source: https://github.com/MaterializeInc/materialize-mcp-server
         status: verified
@@ -7048,7 +7048,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.1
+      agent_readiness: 40.8
       apps:
       - Airbyte
       - Estuary Flow
@@ -7057,7 +7057,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 73.4
+      kin_score: 71.9
       mcp:
         source: https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
         status: verified
@@ -7075,8 +7075,8 @@ stack:
       - Google
       tier: observed
       url: /providers/google-ads/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Airbyte
       - Estuary Flow
@@ -7085,7 +7085,7 @@ stack:
       - dlt (dltHub)
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook / Meta Ads
@@ -7103,7 +7103,7 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 33.9
+      agent_readiness: 35.8
       apps:
       - Airbyte
       - Estuary Flow
@@ -7111,7 +7111,7 @@ stack:
       - Hightouch
       band: exemplar
       in_catalog: true
-      kin_score: 66.9
+      kin_score: 66.7
       mcp:
         status: none
       name: LinkedIn Ads
@@ -7129,14 +7129,14 @@ stack:
       tier: observed
       url: /providers/linkedin-ads/
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -7155,14 +7155,14 @@ stack:
       tier: observed
       url: /providers/appsflyer/
     - agent_band: agent-aware
-      agent_readiness: 11.7
+      agent_readiness: 24.3
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: developing
       in_catalog: true
-      kin_score: 47.4
+      kin_score: 54.3
       mcp:
         status: none
       name: Microsoft Advertising (Bing Ads)
@@ -7180,13 +7180,13 @@ stack:
       tier: observed
       url: /providers/microsoft-advertising/
     - agent_band: agent-ready
-      agent_readiness: 30.7
+      agent_readiness: 33.7
       apps:
       - Airbyte
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 71.2
       mcp:
         status: none
       name: Google Search Console
@@ -7203,13 +7203,13 @@ stack:
       tier: observed
       url: /providers/google-search-console/
     - agent_band: agent-ready
-      agent_readiness: 38.9
+      agent_readiness: 38.4
       apps:
       - Estuary Flow
       - Fivetran
       band: strong
       in_catalog: true
-      kin_score: 62.2
+      kin_score: 63.3
       mcp:
         status: none
       name: Criteo
@@ -7225,14 +7225,14 @@ stack:
       - Audiences
       tier: observed
       url: /providers/criteo/
-    - agent_band: agent-aware
-      agent_readiness: 19.2
+    - agent_band: agent-ready
+      agent_readiness: 37.0
       apps:
       - Airbyte
       - Estuary Flow
       band: developing
       in_catalog: true
-      kin_score: 40.5
+      kin_score: 45.5
       mcp:
         status: none
       name: TikTok Ads
@@ -7249,12 +7249,12 @@ stack:
       tier: observed
       url: /providers/tiktok/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 33.6
       apps:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 72.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -7271,12 +7271,12 @@ stack:
       tier: observed
       url: /providers/microsoft/
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 49.0
       apps:
       - Airbyte
       band: strong
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 66.0
       mcp:
         status: none
       name: Snapchat Ads
@@ -7292,12 +7292,12 @@ stack:
       tier: observed
       url: /providers/snapchat/
     - agent_band: agent-aware
-      agent_readiness: 18.2
+      agent_readiness: 18.6
       apps:
       - Airbyte
       band: thin
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 36.7
       mcp:
         source: https://advertising-ai.amazon.com/mcp
         status: verified
@@ -7322,7 +7322,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Airbyte
       - Apache NiFi
@@ -7332,7 +7332,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -7350,7 +7350,7 @@ stack:
       tier: observed
       url: /providers/zendesk/
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Airbyte
       - Estuary Flow
@@ -7358,7 +7358,7 @@ stack:
       - Hightouch
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -7377,14 +7377,14 @@ stack:
       tier: observed
       url: /providers/intercom/
     - agent_band: agent-ready
-      agent_readiness: 43.6
+      agent_readiness: 47.5
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 59.4
+      kin_score: 67.7
       mcp:
         source: https://developers.ringcentral.com/mcp
         status: documented
@@ -7403,14 +7403,14 @@ stack:
       tier: observed
       url: /providers/ringcentral/
     - agent_band: agent-aware
-      agent_readiness: 26.4
+      agent_readiness: 28.4
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: developing
       in_catalog: true
-      kin_score: 53.6
+      kin_score: 54.2
       mcp:
         source: https://dev.frontapp.com/docs/mcp
         status: documented
@@ -7436,7 +7436,7 @@ stack:
       - Fivetran
       band: thin
       in_catalog: true
-      kin_score: 30.0
+      kin_score: 30.7
       mcp:
         status: none
       name: Aircall
@@ -7461,7 +7461,7 @@ stack:
       - dlt (dltHub)
       band: thin
       in_catalog: true
-      kin_score: 29.7
+      kin_score: 30.4
       mcp:
         status: none
       name: Freshdesk
@@ -7479,13 +7479,13 @@ stack:
       tier: observed
       url: /providers/freshdesk/
     - agent_band: agent-native
-      agent_readiness: 53.2
+      agent_readiness: 50.8
       apps:
       - Estuary Flow
       - Fivetran
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 66.2
+      kin_score: 73.1
       mcp:
         status: none
       name: Genesys
@@ -7502,13 +7502,13 @@ stack:
       tier: observed
       url: /providers/genesys/
     - agent_band: agent-ready
-      agent_readiness: 42.3
+      agent_readiness: 42.4
       apps:
       - Fivetran
       - dlt (dltHub)
       band: strong
       in_catalog: true
-      kin_score: 61.9
+      kin_score: 62.8
       mcp:
         status: none
       name: ServiceNow
@@ -7525,13 +7525,13 @@ stack:
       tier: observed
       url: /providers/servicenow/
     - agent_band: agent-ready
-      agent_readiness: 34.3
+      agent_readiness: 36.7
       apps:
       - Estuary Flow
       - Fivetran
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.0
+      kin_score: 55.0
       mcp:
         status: none
       name: Gladly
@@ -7556,7 +7556,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Airbyte
       - Apache NiFi
@@ -7566,7 +7566,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -7585,7 +7585,7 @@ stack:
       tier: observed
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Airbyte
       - Apache NiFi
@@ -7595,7 +7595,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -7614,14 +7614,14 @@ stack:
       tier: observed
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 51.5
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 78.7
+      kin_score: 73.8
       mcp:
         status: none
       name: Outreach
@@ -7639,14 +7639,14 @@ stack:
       tier: observed
       url: /providers/outreach/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 37.9
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 68.1
       mcp:
         source: https://github.com/microsoft/Dataverse-MCP
         status: verified
@@ -7665,14 +7665,14 @@ stack:
       tier: observed
       url: /providers/microsoft-dynamics-365/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 53.9
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 63.3
       mcp:
         status: none
       name: Gong
@@ -7690,14 +7690,14 @@ stack:
       tier: observed
       url: /providers/gong/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 30.8
       apps:
       - Airbyte
       - Fivetran
       - dlt (dltHub)
       band: strong
       in_catalog: true
-      kin_score: 55.3
+      kin_score: 61.8
       mcp:
         status: none
       name: Pipedrive
@@ -7715,12 +7715,12 @@ stack:
       tier: observed
       url: /providers/pipedrive/
     - agent_band: agent-ready
-      agent_readiness: 32.4
+      agent_readiness: 41.1
       apps:
       - Airbyte
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 69.5
       mcp:
         source: https://www.zoho.com/mcp/
         status: verified
@@ -7745,7 +7745,7 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.6
+      agent_readiness: 34.7
       apps:
       - Airbyte
       - Apache NiFi
@@ -7754,7 +7754,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 73.7
       mcp:
         status: none
       name: Amazon Kinesis
@@ -7771,8 +7771,8 @@ stack:
       - Big Data
       tier: observed
       url: /providers/kinesis/
-    - agent_band: agent-aware
-      agent_readiness: 27.8
+    - agent_band: agent-ready
+      agent_readiness: 28.9
       apps:
       - Airbyte
       - Apache NiFi
@@ -7781,7 +7781,7 @@ stack:
       - dlt (dltHub)
       band: developing
       in_catalog: true
-      kin_score: 51.4
+      kin_score: 52.3
       mcp:
         status: none
       name: Apache Kafka
@@ -7799,40 +7799,14 @@ stack:
       tier: observed
       url: /providers/apache-kafka/
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 42.5
       apps:
       - Airbyte
       - Apache NiFi
       - Estuary Flow
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
-      mcp:
-        source: https://github.com/awslabs/mcp
-        status: verified
-      name: Amazon SQS
-      slug: amazon-sqs
-      sources:
-      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-amazon-sqs
-      - https://github.com/apache/nifi/tree/main/nifi-extension-bundles/nifi-aws-bundle/nifi-aws-processors/src/main/java/org/apache/nifi/processors/aws/sqs
-      - https://github.com/estuary/connectors/tree/main/source-sqs
-      status: profiled
-      tags:
-      - Amazon Web Services
-      - Cloud
-      - Distributed Systems
-      - Messaging
-      tier: observed
-      url: /providers/amazon-sqs/
-    - agent_band: agent-ready
-      agent_readiness: 38.0
-      apps:
-      - Airbyte
-      - Apache NiFi
-      - Estuary Flow
-      band: strong
-      in_catalog: true
-      kin_score: 64.1
+      kin_score: 73.7
       mcp:
         source: https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp
         status: verified
@@ -7851,13 +7825,39 @@ stack:
       tier: observed
       url: /providers/google-cloud-pubsub/
     - agent_band: agent-ready
-      agent_readiness: 45.3
+      agent_readiness: 36.9
+      apps:
+      - Airbyte
+      - Apache NiFi
+      - Estuary Flow
+      band: exemplar
+      in_catalog: true
+      kin_score: 73.3
+      mcp:
+        source: https://github.com/awslabs/mcp
+        status: verified
+      name: Amazon SQS
+      slug: amazon-sqs
+      sources:
+      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-amazon-sqs
+      - https://github.com/apache/nifi/tree/main/nifi-extension-bundles/nifi-aws-bundle/nifi-aws-processors/src/main/java/org/apache/nifi/processors/aws/sqs
+      - https://github.com/estuary/connectors/tree/main/source-sqs
+      status: profiled
+      tags:
+      - Amazon Web Services
+      - Cloud
+      - Distributed Systems
+      - Messaging
+      tier: observed
+      url: /providers/amazon-sqs/
+    - agent_band: agent-ready
+      agent_readiness: 51.9
       apps:
       - Apache NiFi
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 87.2
+      kin_score: 84.7
       mcp:
         source: https://github.com/confluentinc/mcp-confluent
         status: verified
@@ -7875,13 +7875,13 @@ stack:
       tier: observed
       url: /providers/confluent/
     - agent_band: agent-ready
-      agent_readiness: 41.7
+      agent_readiness: 33.0
       apps:
       - Apache NiFi
       - Estuary Flow
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 66.4
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -7899,12 +7899,12 @@ stack:
       tier: observed
       url: /providers/amazon-sns/
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 35.4
       apps:
       - Estuary Flow
       band: exemplar
       in_catalog: true
-      kin_score: 75.4
+      kin_score: 79.1
       mcp:
         status: unknown
       name: Amazon EventBridge
@@ -7920,12 +7920,12 @@ stack:
       tier: observed
       url: /providers/amazon-eventbridge/
     - agent_band: agent-ready
-      agent_readiness: 33.9
+      agent_readiness: 33.1
       apps:
       - Apache NiFi
       band: exemplar
       in_catalog: true
-      kin_score: 68.4
+      kin_score: 67.6
       mcp:
         source: https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/tools/azure-event-hubs
         status: verified
@@ -7941,13 +7941,13 @@ stack:
       - Message Ingestion
       tier: observed
       url: /providers/microsoft-azure-event-hubs/
-    - agent_band: agent-aware
-      agent_readiness: 27.6
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - Airbyte
       band: thin
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 37.8
       mcp:
         source: https://docs.redpanda.com/agentic-data-plane/connect/mcp-overview/
         status: verified
@@ -7969,7 +7969,7 @@ stack:
       - Airbyte
       band: thin
       in_catalog: true
-      kin_score: 30.7
+      kin_score: 31.5
       mcp:
         status: none
       name: Apache Pulsar
@@ -7990,7 +7990,7 @@ stack:
       - Airbyte
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 29.4
       mcp:
         status: none
       name: RabbitMQ
@@ -8014,7 +8014,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Airbyte
       - Estuary Flow
@@ -8022,7 +8022,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -8041,15 +8041,15 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 47.7
+      agent_readiness: 46.9
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       - Hightouch
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -8067,41 +8067,15 @@ stack:
       - Product Analytics
       tier: observed
       url: /providers/mixpanel/
-    - agent_band: agent-ready
-      agent_readiness: 56.9
-      apps:
-      - Airbyte
-      - Fivetran
-      - Hightouch
-      band: strong
-      in_catalog: true
-      kin_score: 65.2
-      mcp:
-        source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
-        status: verified
-      name: Amplitude
-      slug: amplitude
-      sources:
-      - https://docs.hightouch.com/destinations/overview
-      - https://fivetran.com/docs/connectors
-      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/source-amplitude
-      status: profiled
-      tags:
-      - A/B Testing
-      - Analytics
-      - Experimentation
-      - Feature Flags
-      tier: observed
-      url: /providers/amplitude/
-    - agent_band: agent-ready
-      agent_readiness: 56.2
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -8120,13 +8094,39 @@ stack:
       tier: observed
       url: /providers/posthog/
     - agent_band: agent-ready
-      agent_readiness: 41.3
+      agent_readiness: 60.5
+      apps:
+      - Airbyte
+      - Fivetran
+      - Hightouch
+      band: exemplar
+      in_catalog: true
+      kin_score: 73.1
+      mcp:
+        source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
+        status: verified
+      name: Amplitude
+      slug: amplitude
+      sources:
+      - https://docs.hightouch.com/destinations/overview
+      - https://fivetran.com/docs/connectors
+      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/source-amplitude
+      status: profiled
+      tags:
+      - A/B Testing
+      - Analytics
+      - Experimentation
+      - Feature Flags
+      tier: observed
+      url: /providers/amplitude/
+    - agent_band: agent-ready
+      agent_readiness: 50.9
       apps:
       - Fivetran
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 73.3
       mcp:
         source: https://github.com/matomo-org/plugin-McpServer
         status: verified
@@ -8144,13 +8144,13 @@ stack:
       tier: observed
       url: /providers/matomo/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 34.3
       apps:
       - Estuary Flow
       - Fivetran
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 58.1
       mcp:
         source: https://support.pendo.io/hc/en-us/articles/41102236924955
         status: verified
@@ -8173,7 +8173,7 @@ stack:
       - Airbyte
       band: developing
       in_catalog: true
-      kin_score: 52.3
+      kin_score: 53.9
       mcp:
         status: none
       name: Keen
@@ -8197,7 +8197,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - Airbyte
       - Estuary Flow
@@ -8205,7 +8205,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -8224,7 +8224,7 @@ stack:
       tier: observed
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 55.3
+      agent_readiness: 58.8
       apps:
       - Airbyte
       - Estuary Flow
@@ -8232,7 +8232,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -8251,15 +8251,15 @@ stack:
       tier: observed
       url: /providers/asana/
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 65.0
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       - dlt (dltHub)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 78.8
       mcp:
         source: https://developers.notion.com/docs/mcp
         status: verified
@@ -8278,14 +8278,14 @@ stack:
       tier: observed
       url: /providers/notion/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 50.7
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 39.6
+      kin_score: 59.3
       mcp:
         source: https://linear.app/docs/mcp
         status: verified
@@ -8304,14 +8304,14 @@ stack:
       tier: observed
       url: /providers/linear-app/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 54.1
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -8330,12 +8330,12 @@ stack:
       tier: observed
       url: /providers/monday-com/
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 56.7
       apps:
       - Airbyte
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 85.2
       mcp:
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
@@ -8360,7 +8360,7 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 45.5
       apps:
       - Airbyte
       - Apache NiFi
@@ -8368,7 +8368,7 @@ stack:
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -8387,7 +8387,7 @@ stack:
       tier: observed
       url: /providers/google-drive/
     - agent_band: agent-ready
-      agent_readiness: 32.3
+      agent_readiness: 36.5
       apps:
       - Airbyte
       - Estuary Flow
@@ -8395,7 +8395,7 @@ stack:
       - dlt (dltHub)
       band: strong
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 63.7
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -8414,14 +8414,14 @@ stack:
       tier: observed
       url: /providers/sharepoint/
     - agent_band: agent-ready
-      agent_readiness: 56.6
+      agent_readiness: 55.6
       apps:
       - Airbyte
       - Apache NiFi
       - Fivetran
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.0
+      kin_score: 78.7
       mcp:
         source: https://developer.box.com/guides/box-mcp/
         status: verified
@@ -8440,14 +8440,14 @@ stack:
       tier: observed
       url: /providers/box/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Apache NiFi
       - Estuary Flow
       - Fivetran
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -8466,13 +8466,13 @@ stack:
       tier: observed
       url: /providers/dropbox/
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 28.4
       apps:
       - Airbyte
       - Estuary Flow
       band: developing
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 54.1
       mcp:
         status: none
       name: Microsoft OneDrive
@@ -8497,7 +8497,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 51.0
       apps:
       - Airbyte
       - Apache NiFi
@@ -8505,7 +8505,34 @@ stack:
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.6
+      mcp:
+        source: https://github.com/googleapis/gcloud-mcp
+        status: verified
+      name: Google Cloud Storage
+      slug: gcp-cloud-storage
+      sources:
+      - https://fivetran.com/docs/connectors
+      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-gcs
+      - https://github.com/apache/nifi/tree/main/nifi-extension-bundles/nifi-gcp-bundle/nifi-gcp-processors/src/main/java/org/apache/nifi/processors/gcp/storage
+      status: profiled
+      tags:
+      - Archival
+      - Backup
+      - Blob Storage
+      - Cloud Storage
+      tier: observed
+      url: /providers/gcp-cloud-storage/
+    - agent_band: agent-native
+      agent_readiness: 43.3
+      apps:
+      - Airbyte
+      - Apache NiFi
+      - Estuary Flow
+      - Fivetran
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -8524,34 +8551,7 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
-      apps:
-      - Airbyte
-      - Apache NiFi
-      - Estuary Flow
-      - Fivetran
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.1
-      mcp:
-        source: https://github.com/googleapis/gcloud-mcp
-        status: verified
-      name: Google Cloud Storage
-      slug: gcp-cloud-storage
-      sources:
-      - https://fivetran.com/docs/connectors
-      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-gcs
-      - https://github.com/apache/nifi/tree/main/nifi-extension-bundles/nifi-gcp-bundle/nifi-gcp-processors/src/main/java/org/apache/nifi/processors/gcp/storage
-      status: profiled
-      tags:
-      - Archival
-      - Backup
-      - Blob Storage
-      - Cloud Storage
-      tier: observed
-      url: /providers/gcp-cloud-storage/
-    - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Airbyte
       - Apache NiFi
@@ -8559,7 +8559,7 @@ stack:
       - Fivetran
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -8583,7 +8583,7 @@ stack:
       - Airbyte
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -8600,12 +8600,12 @@ stack:
       tier: observed
       url: /providers/cloudflare/
     - agent_band: agent-aware
-      agent_readiness: 28.5
+      agent_readiness: 28.1
       apps:
       - Apache NiFi
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.9
+      kin_score: 69.3
       mcp:
         status: none
       name: Azure Data Lake Storage
@@ -8629,7 +8629,7 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 52.9
       apps:
       - Airbyte
       - Apache NiFi
@@ -8638,7 +8638,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 75.9
       mcp:
         source: https://github.com/Airtable/airtable-mcp-cli
         status: verified
@@ -8657,15 +8657,15 @@ stack:
       tier: observed
       url: /providers/airtable/
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       - dlt (dltHub)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -8688,7 +8688,7 @@ stack:
       - Estuary Flow
       band: developing
       in_catalog: true
-      kin_score: 41.4
+      kin_score: 43.0
       mcp:
         source: https://github.com/smartsheet-platform/smar-mcp
         status: verified
@@ -8714,13 +8714,13 @@ stack:
       via_parent: Retrieval & Embeddings
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.4
+      agent_readiness: 51.5
       apps:
       - Airbyte
       - Estuary Flow
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.1
+      kin_score: 75.8
       mcp:
         source: https://github.com/pinecone-io/pinecone-mcp
         status: verified
@@ -8738,13 +8738,13 @@ stack:
       tier: observed
       url: /providers/pinecone/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 20.3
       apps:
       - Airbyte
       - Fivetran
       band: developing
       in_catalog: true
-      kin_score: 40.0
+      kin_score: 42.4
       mcp:
         source: https://github.com/zilliztech/mcp-server-milvus
         status: verified
@@ -8762,12 +8762,12 @@ stack:
       tier: observed
       url: /providers/milvus/
     - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 43.9
       apps:
       - Airbyte
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 59.2
+      kin_score: 73.0
       mcp:
         source: https://github.com/chroma-core/chroma-mcp
         status: verified
@@ -8784,12 +8784,12 @@ stack:
       tier: observed
       url: /providers/chroma/
     - agent_band: agent-aware
-      agent_readiness: 21.6
+      agent_readiness: 23.5
       apps:
       - Airbyte
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.4
+      kin_score: 57.7
       mcp:
         source: https://github.com/vectara/vectara-mcp
         status: verified
@@ -8806,12 +8806,12 @@ stack:
       tier: observed
       url: /providers/vectara/
     - agent_band: agent-ready
-      agent_readiness: 32.1
+      agent_readiness: 36.4
       apps:
       - Airbyte
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 52.5
       mcp:
         source: https://github.com/weaviate/mcp-server-weaviate
         status: verified
@@ -8828,12 +8828,12 @@ stack:
       tier: observed
       url: /providers/weaviate/
     - agent_band: agent-native
-      agent_readiness: 53.6
+      agent_readiness: 54.6
       apps:
       - Airbyte
       band: developing
       in_catalog: true
-      kin_score: 46.9
+      kin_score: 50.0
       mcp:
         source: https://github.com/deepset-ai/deepset-mcp-server
         status: verified
@@ -8849,13 +8849,34 @@ stack:
       - Open Source
       tier: observed
       url: /providers/deepset/
+    - agent_band: agent-ready
+      agent_readiness: 34.7
+      apps:
+      - Airbyte
+      band: developing
+      in_catalog: true
+      kin_score: 40.4
+      mcp:
+        source: https://github.com/qdrant/mcp-server-qdrant
+        status: verified
+      name: Qdrant
+      slug: qdrant
+      sources:
+      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-qdrant
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Database
+      - Vector Search
+      tier: observed
+      url: /providers/qdrant/
     - agent_band: agent-aware
-      agent_readiness: 24.7
+      agent_readiness: 27.8
       apps:
       - Airbyte
       band: thin
       in_catalog: true
-      kin_score: 38.2
+      kin_score: 37.9
       mcp:
         source: https://github.com/ragieai/ragie-mcp-server
         status: verified
@@ -8871,34 +8892,13 @@ stack:
       - Vector Search
       tier: observed
       url: /providers/ragie-ai/
-    - agent_band: agent-ready
-      agent_readiness: 30.6
-      apps:
-      - Airbyte
-      band: thin
-      in_catalog: true
-      kin_score: 36.6
-      mcp:
-        source: https://github.com/qdrant/mcp-server-qdrant
-        status: verified
-      name: Qdrant
-      slug: qdrant
-      sources:
-      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/destination-qdrant
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Database
-      - Vector Search
-      tier: observed
-      url: /providers/qdrant/
     - agent_band: human-only
-      agent_readiness: 1.6
+      agent_readiness: 1.1
       apps:
       - Airbyte
       band: emerging
       in_catalog: true
-      kin_score: 16.7
+      kin_score: 16.5
       mcp:
         status: unknown
       name: pgvector
@@ -8922,14 +8922,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.0
+      agent_readiness: 61.2
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 59.9
+      kin_score: 75.2
       mcp:
         source: https://www.chargebee.com/docs/billing/2.0/ai-in-chargebee/chargebee-mcp
         status: verified
@@ -8948,14 +8948,14 @@ stack:
       tier: observed
       url: /providers/chargebee/
     - agent_band: agent-native
-      agent_readiness: 57.0
+      agent_readiness: 72.8
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: thin
       in_catalog: true
-      kin_score: 36.1
+      kin_score: 38.5
       mcp:
         source: https://docs.zuora.com/en/zuora-platform/system-management/zuora-ai/zuora-mcp-server
         status: verified
@@ -8979,9 +8979,9 @@ stack:
       - Airbyte
       - Estuary Flow
       - Fivetran
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.9
+      kin_score: 30.3
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=rechargeapps
         status: verified
@@ -9008,14 +9008,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -9040,7 +9040,7 @@ stack:
       - Fivetran
       band: thin
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 27.6
       mcp:
         status: none
       name: Sage Intacct
@@ -9063,7 +9063,7 @@ stack:
       - Fivetran
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 11.8
       mcp:
         status: none
       name: Oracle NetSuite
@@ -9080,12 +9080,12 @@ stack:
       tier: observed
       url: /providers/netsuite/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Airbyte
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -9110,14 +9110,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 60.3
+      agent_readiness: 58.3
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 77.9
+      kin_score: 71.6
       mcp:
         status: none
       name: Greenhouse
@@ -9135,14 +9135,14 @@ stack:
       tier: observed
       url: /providers/greenhouse/
     - agent_band: agent-ready
-      agent_readiness: 31.2
+      agent_readiness: 54.6
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.4
+      kin_score: 66.2
       mcp:
         status: none
       name: Ashby
@@ -9159,14 +9159,14 @@ stack:
       - Recruiting
       tier: observed
       url: /providers/ashby/
-    - agent_band: agent-aware
-      agent_readiness: 20.3
+    - agent_band: agent-ready
+      agent_readiness: 29.5
       apps:
       - Airbyte
       - dlt (dltHub)
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 38.1
+      kin_score: 55.0
       mcp:
         source: https://mcp.workable.com/mcp
         status: verified
@@ -9192,7 +9192,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Airbyte
       - Apache NiFi
@@ -9200,7 +9200,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -9219,14 +9219,14 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Airbyte
       - Apache NiFi
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -9253,7 +9253,7 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - Airbyte
       - Apache NiFi
@@ -9262,7 +9262,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -9287,7 +9287,7 @@ stack:
       - Fivetran
       band: emerging
       in_catalog: true
-      kin_score: 18.0
+      kin_score: 18.1
       mcp:
         status: none
       name: Adobe Commerce (Magento)
@@ -9312,7 +9312,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Airbyte
       - Estuary Flow
@@ -9339,14 +9339,14 @@ stack:
       tier: observed
       url: /providers/stripe/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 56.0
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: developing
       in_catalog: true
-      kin_score: 44.7
+      kin_score: 45.6
       mcp:
         status: none
       name: Braintree
@@ -9371,15 +9371,15 @@ stack:
       url: /capabilities/human-capital-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 19.3
+    - agent_band: agent-ready
+      agent_readiness: 47.1
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 29.3
+      kin_score: 51.5
       mcp:
         source: https://apidocs.hibob.com/docs/hibob-mcp-server
         status: verified
@@ -9398,13 +9398,13 @@ stack:
       tier: observed
       url: /providers/bob/
     - agent_band: agent-ready
-      agent_readiness: 41.0
+      agent_readiness: 53.7
       apps:
       - Fivetran
       - dlt (dltHub)
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 29.8
+      kin_score: 48.0
       mcp:
         status: none
       name: Personio
@@ -9421,12 +9421,12 @@ stack:
       tier: observed
       url: /providers/personio/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 36.8
       apps:
       - Apache NiFi
       band: strong
       in_catalog: true
-      kin_score: 54.7
+      kin_score: 62.0
       mcp:
         status: none
       name: Workday
@@ -9457,7 +9457,7 @@ stack:
       - Estuary Flow
       band: exemplar
       in_catalog: true
-      kin_score: 78.4
+      kin_score: 76.2
       mcp:
         source: https://www.elastic.co/docs/solutions/search/mcp
         status: verified
@@ -9475,13 +9475,13 @@ stack:
       - Security
       tier: observed
       url: /providers/elastic/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 28.7
       apps:
       - Airbyte
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.5
+      kin_score: 55.6
       mcp:
         source: https://github.com/meilisearch/meilisearch-mcp
         status: verified
@@ -9498,12 +9498,12 @@ stack:
       tier: observed
       url: /providers/meilisearch/
     - agent_band: agent-ready
-      agent_readiness: 47.3
+      agent_readiness: 58.5
       apps:
       - Airbyte
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 39.2
+      kin_score: 50.0
       mcp:
         source: https://typesense.org/docs/guide/typesense-cloud/mcp-server.html
         status: verified
@@ -9528,14 +9528,14 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.5
+      agent_readiness: 39.5
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: strong
       in_catalog: true
-      kin_score: 61.5
+      kin_score: 61.7
       mcp:
         source: https://github.com/commercetools/mcp-essentials
         status: verified
@@ -9562,14 +9562,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 49.9
+      agent_readiness: 65.5
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 34.1
+      kin_score: 66.8
       mcp:
         source: https://help.incident.io/
         status: documented
@@ -9602,7 +9602,7 @@ stack:
       - Fivetran
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Twilio Segment
@@ -9627,13 +9627,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - Estuary Flow
       - Fivetran
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp:
         status: none
       name: Google Play Console
@@ -9658,12 +9658,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 17.9
+      agent_readiness: 21.0
       apps:
       - Airbyte
       band: thin
       in_catalog: true
-      kin_score: 34.6
+      kin_score: 36.6
       mcp:
         status: unchecked
       name: GlassFlow
@@ -9689,7 +9689,7 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.8
+      agent_readiness: 38.1
       apps:
       - Airbyte
       - Estuary Flow
@@ -9697,7 +9697,7 @@ stack:
       - Hightouch
       band: exemplar
       in_catalog: true
-      kin_score: 68.3
+      kin_score: 69.0
       mcp:
         source: https://github.com/Iterable/mcp-server
         status: verified
@@ -9716,14 +9716,14 @@ stack:
       tier: observed
       url: /providers/iterable/
     - agent_band: agent-ready
-      agent_readiness: 56.4
+      agent_readiness: 58.9
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 81.3
+      kin_score: 81.0
       mcp:
         source: https://developers.brevo.com/docs/mcp-protocol
         status: verified
@@ -9741,15 +9741,40 @@ stack:
       - Transactional Email
       tier: observed
       url: /providers/brevo/
-    - agent_band: agent-native
-      agent_readiness: 58.7
+    - agent_band: agent-ready
+      agent_readiness: 41.4
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.7
+      mcp:
+        status: none
+      name: Mailchimp
+      slug: mailchimp
+      sources:
+      - https://fivetran.com/docs/connectors
+      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/source-mailchimp
+      - https://github.com/estuary/connectors/tree/main/source-mailchimp-native
+      status: profiled
+      tags:
+      - Campaigns
+      - Email Marketing
+      - Marketing Automation
+      - Newsletters
+      tier: observed
+      url: /providers/mailchimp/
+    - agent_band: agent-native
+      agent_readiness: 63.6
+      apps:
+      - Airbyte
+      - Estuary Flow
+      - Fivetran
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.0
       mcp:
         source: https://developers.klaviyo.com/en/docs/klaviyo_mcp_server
         status: verified
@@ -9768,39 +9793,14 @@ stack:
       tier: observed
       url: /providers/klaviyo/
     - agent_band: agent-ready
-      agent_readiness: 41.9
-      apps:
-      - Airbyte
-      - Estuary Flow
-      - Fivetran
-      band: exemplar
-      in_catalog: true
-      kin_score: 77.7
-      mcp:
-        status: none
-      name: Mailchimp
-      slug: mailchimp
-      sources:
-      - https://fivetran.com/docs/connectors
-      - https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors/source-mailchimp
-      - https://github.com/estuary/connectors/tree/main/source-mailchimp-native
-      status: profiled
-      tags:
-      - Campaigns
-      - Email Marketing
-      - Marketing Automation
-      - Newsletters
-      tier: observed
-      url: /providers/mailchimp/
-    - agent_band: agent-ready
-      agent_readiness: 58.4
+      agent_readiness: 57.9
       apps:
       - Airbyte
       - Fivetran
       - Hightouch
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 71.6
       mcp:
         source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
         status: verified
@@ -9819,14 +9819,14 @@ stack:
       tier: observed
       url: /providers/braze/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 29.9
       apps:
       - Airbyte
       - Fivetran
       - Hightouch
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 57.8
       mcp:
         status: none
       name: Marketo
@@ -9844,13 +9844,13 @@ stack:
       tier: observed
       url: /providers/marketo/
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 40.3
       apps:
       - Airbyte
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
+      kin_score: 84.3
       mcp:
         status: none
       name: SendGrid
@@ -9867,7 +9867,7 @@ stack:
       tier: observed
       url: /providers/sendgrid/
     - agent_band: agent-ready
-      agent_readiness: 70.1
+      agent_readiness: 71.6
       apps:
       - Airbyte
       band: exemplar
@@ -9897,14 +9897,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -9923,14 +9923,14 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -9949,12 +9949,12 @@ stack:
       tier: observed
       url: /providers/datadog/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 53.6
       apps:
       - Apache NiFi
       band: strong
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 66.1
       mcp:
         status: none
       name: Splunk
@@ -9978,7 +9978,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Airbyte
       - Apache NiFi
@@ -9986,7 +9986,7 @@ stack:
       - dlt (dltHub)
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -10005,13 +10005,13 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Airbyte
       - Fivetran
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -10036,14 +10036,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Airbyte
       - Estuary Flow
       - Fivetran
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -10070,13 +10070,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Airbyte
       - Estuary Flow
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -10105,7 +10105,7 @@ summary:
     unchecked: 7
     verified: 101
   mcp_verified: 101
-  mean_kin_score: 56.2
+  mean_kin_score: 59.7
   observed: 160
   queued: 1
   reference_apps: 6

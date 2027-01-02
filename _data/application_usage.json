@@ -55699,6 +55699,21 @@
   ],
   "categories": 1
  },
+ "pricelabs": {
+  "apps": [
+   {
+    "app": "Guesty",
+    "category": "Property & Rental Management",
+    "url": "/applications/property-management/guesty/"
+   },
+   {
+    "app": "Hostaway",
+    "category": "Property & Rental Management",
+    "url": "/applications/property-management/hostaway/"
+   }
+  ],
+  "categories": 1
+ },
  "printful": {
   "apps": [
    {
@@ -59394,12 +59409,32 @@
   ],
   "categories": 1
  },
+ "runllm": {
+  "apps": [
+   {
+    "app": "GitBook",
+    "category": "Developer Docs & API Portals",
+    "url": "/applications/developer-docs-portal/gitbook/"
+   }
+  ],
+  "categories": 1
+ },
  "runpod": {
   "apps": [
    {
     "app": "Postiz",
     "category": "Social Media Management & Scheduling",
     "url": "/applications/social-media-management/postiz/"
+   }
+  ],
+  "categories": 1
+ },
+ "rustore": {
+  "apps": [
+   {
+    "app": "Open Condo",
+    "category": "Property & Rental Management",
+    "url": "/applications/property-management/open-condo/"
    }
   ],
   "categories": 1
@@ -60224,6 +60259,16 @@
   ],
   "categories": 1
  },
+ "salsa-labs": {
+  "apps": [
+   {
+    "app": "GoFundMe Pro (Classy)",
+    "category": "Donations & Crowdfunding",
+    "url": "/applications/donations-crowdfunding/gofundme-pro-classy/"
+   }
+  ],
+  "categories": 1
+ },
  "salsify": {
   "apps": [
    {
@@ -60514,6 +60559,16 @@
   ],
   "categories": 4
  },
+ "scality": {
+  "apps": [
+   {
+    "app": "rclone",
+    "category": "Cloud Storage & File Sync",
+    "url": "/applications/cloud-storage-file-sync/rclone/"
+   }
+  ],
+  "categories": 1
+ },
  "scandit": {
   "apps": [
    {
@@ -60730,6 +60785,26 @@
     "app": "Reactive Resume",
     "category": "Job Search",
     "url": "/applications/job-search/reactive-resume/"
+   }
+  ],
+  "categories": 1
+ },
+ "securenet": {
+  "apps": [
+   {
+    "app": "Kill Bill",
+    "category": "Subscription Billing & Payments Ops",
+    "url": "/applications/subscription-billing/kill-bill/"
+   }
+  ],
+  "categories": 1
+ },
+ "securityscorecard": {
+  "apps": [
+   {
+    "app": "Tenable",
+    "category": "Security Scanning & Vulnerability Management",
+    "url": "/applications/security-scanning/tenable/"
    }
   ],
   "categories": 1
@@ -63424,6 +63499,16 @@
   ],
   "categories": 1
  },
+ "simplepush": {
+  "apps": [
+   {
+    "app": "Lidarr",
+    "category": "Music & Audio Streaming",
+    "url": "/applications/music-streaming/lidarr/"
+   }
+  ],
+  "categories": 1
+ },
  "simpletix": {
   "apps": [
    {
@@ -63470,6 +63555,16 @@
     "app": "Expensify",
     "category": "Expense & Spend Management",
     "url": "/applications/expense-management/expensify/"
+   }
+  ],
+  "categories": 1
+ },
+ "simplyhired": {
+  "apps": [
+   {
+    "app": "OpenCATS",
+    "category": "Recruiting & Applicant Tracking",
+    "url": "/applications/recruiting-ats/opencats/"
    }
   ],
   "categories": 1
@@ -63709,6 +63804,26 @@
   ],
   "categories": 1
  },
+ "skeerel": {
+  "apps": [
+   {
+    "app": "pH7Builder",
+    "category": "Dating",
+    "url": "/applications/dating/ph7builder/"
+   }
+  ],
+  "categories": 1
+ },
+ "sken-ai": {
+  "apps": [
+   {
+    "app": "CircleCI",
+    "category": "Code Hosting, CI/CD & DevOps",
+    "url": "/applications/ci-cd-devops/circleci/"
+   }
+  ],
+  "categories": 1
+ },
  "sketch": {
   "apps": [
    {
@@ -63794,12 +63909,32 @@
   ],
   "categories": 1
  },
+ "skyflag": {
+  "apps": [
+   {
+    "app": "Clash of Clans",
+    "category": "Mobile & Casual Games (live-ops backend)",
+    "url": "/applications/mobile-games/clash-of-clans/"
+   }
+  ],
+  "categories": 1
+ },
  "skylight": {
   "apps": [
    {
     "app": "Maybe",
     "category": "Personal Finance & Budgeting",
     "url": "/applications/personal-finance-budgeting/maybe/"
+   }
+  ],
+  "categories": 1
+ },
+ "skytab": {
+  "apps": [
+   {
+    "app": "ChowNow",
+    "category": "Food Delivery & Restaurant Ordering",
+    "url": "/applications/food-delivery-ordering/chownow/"
    }
   ],
   "categories": 1
@@ -64599,6 +64734,16 @@
   ],
   "categories": 1
  },
+ "smaato": {
+  "apps": [
+   {
+    "app": "Subway Surfers",
+    "category": "Mobile & Casual Games (live-ops backend)",
+    "url": "/applications/mobile-games/subway-surfers/"
+   }
+  ],
+  "categories": 1
+ },
  "smappee": {
   "apps": [
    {
@@ -65234,6 +65379,16 @@
   ],
   "categories": 2
  },
+ "sochain": {
+  "apps": [
+   {
+    "app": "rotki",
+    "category": "Investing & Trading",
+    "url": "/applications/investing-trading/rotki/"
+   }
+  ],
+  "categories": 1
+ },
  "soiloptix": {
   "apps": [
    {
@@ -65449,6 +65604,16 @@
   ],
   "categories": 2
  },
+ "soos": {
+  "apps": [
+   {
+    "app": "CircleCI",
+    "category": "Code Hosting, CI/CD & DevOps",
+    "url": "/applications/ci-cd-devops/circleci/"
+   }
+  ],
+  "categories": 1
+ },
  "sophtron": {
   "apps": [
    {
@@ -65610,6 +65775,16 @@
     "app": "rclone",
     "category": "Cloud Storage & File Sync",
     "url": "/applications/cloud-storage-file-sync/rclone/"
+   }
+  ],
+  "categories": 1
+ },
+ "spectralops": {
+  "apps": [
+   {
+    "app": "CircleCI",
+    "category": "Code Hosting, CI/CD & DevOps",
+    "url": "/applications/ci-cd-devops/circleci/"
    }
   ],
   "categories": 1
@@ -69200,9 +69375,14 @@
     "app": "Traccar",
     "category": "Fleet Management & Telematics",
     "url": "/applications/fleet-telematics/traccar/"
+   },
+   {
+    "app": "Clash of Clans",
+    "category": "Mobile & Casual Games (live-ops backend)",
+    "url": "/applications/mobile-games/clash-of-clans/"
    }
   ],
-  "categories": 1
+  "categories": 2
  },
  "tencent-qq": {
   "apps": [
@@ -71294,6 +71474,16 @@
   ],
   "categories": 1
  },
+ "turno": {
+  "apps": [
+   {
+    "app": "Hostaway",
+    "category": "Property & Rental Management",
+    "url": "/applications/property-management/hostaway/"
+   }
+  ],
+  "categories": 1
+ },
  "tuya": {
   "apps": [
    {
@@ -72864,6 +73054,16 @@
   ],
   "categories": 2
  },
+ "valuefirst": {
+  "apps": [
+   {
+    "app": "Namma Yatri",
+    "category": "Ride-Hailing & Micromobility",
+    "url": "/applications/ride-hailing-mobility/namma-yatri/"
+   }
+  ],
+  "categories": 1
+ },
  "vanta": {
   "apps": [
    {
@@ -73350,6 +73550,16 @@
     "app": "Hootsuite",
     "category": "Social Media Management & Scheduling",
     "url": "/applications/social-media-management/hootsuite/"
+   }
+  ],
+  "categories": 1
+ },
+ "viettel": {
+  "apps": [
+   {
+    "app": "Odoo",
+    "category": "ERP & Business Operations",
+    "url": "/applications/erp-operations/odoo/"
    }
   ],
   "categories": 1

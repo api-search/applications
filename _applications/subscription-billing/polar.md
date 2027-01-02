@@ -122,10 +122,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -153,10 +153,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id003
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -187,7 +187,7 @@ integrations:
     agent_readiness: 26.3
     band: thin
     in_catalog: true
-    kin_score: 37.4
+    kin_score: 38.9
     mcp: &id005
       source: https://github.com/cloudflare/mcp-server-cloudflare
       status: verified
@@ -214,11 +214,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 20.5
+    agent_band: agent-ready
+    agent_readiness: 32.6
     band: thin
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 32.6
     mcp: &id007
       source: https://github.com/expo/expo-mcp
       status: verified
@@ -246,10 +246,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
-    band: developing
+    agent_readiness: 62.1
+    band: strong
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 64.3
     mcp: &id009
       source: https://docs.firecrawl.dev/mcp-server
       status: verified
@@ -277,10 +277,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id011
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -308,10 +308,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id013
       status: none
     slug: google-gemini
@@ -338,10 +338,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 53.9
     band: strong
     in_catalog: true
-    kin_score: 63.6
+    kin_score: 65.0
     mcp: &id015
       source: https://github.com/ipinfo/mcp
       status: verified
@@ -369,10 +369,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id017
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -400,10 +400,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.3
+    agent_readiness: 52.6
     band: strong
     in_catalog: true
-    kin_score: 61.8
+    kin_score: 62.3
     mcp: &id019
       source: https://github.com/team-plain/cursor-plugin-mcp
       status: verified
@@ -430,11 +430,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id021
       source: https://github.com/PostHog/mcp
       status: verified
@@ -462,10 +462,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
-    band: developing
+    agent_readiness: 66.3
+    band: exemplar
     in_catalog: true
-    kin_score: 53.6
+    kin_score: 72.0
     mcp: &id023
       source: https://github.com/pydantic/mcp-run-python
       status: verified
@@ -493,10 +493,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id025
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -524,7 +524,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -553,10 +553,10 @@ noindex: false
 permalink: /applications/subscription-billing/polar/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id001
   name: Amazon Web Services
   slug: amazon-web-services
@@ -564,10 +564,10 @@ providers:
   tags: *id002
   url: /providers/amazon-web-services/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id003
   name: Anthropic
   slug: anthropic
@@ -578,18 +578,18 @@ providers:
   agent_readiness: 26.3
   band: thin
   in_catalog: true
-  kin_score: 37.4
+  kin_score: 38.9
   mcp: *id005
   name: Cloudflare Stream
   slug: cloudflare-stream
   status: profiled
   tags: *id006
   url: /providers/cloudflare-stream/
-- agent_band: agent-aware
-  agent_readiness: 20.5
+- agent_band: agent-ready
+  agent_readiness: 32.6
   band: thin
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 32.6
   mcp: *id007
   name: Expo
   slug: expo
@@ -597,10 +597,10 @@ providers:
   tags: *id008
   url: /providers/expo/
 - agent_band: agent-ready
-  agent_readiness: 40.7
-  band: developing
+  agent_readiness: 62.1
+  band: strong
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 64.3
   mcp: *id009
   name: Firecrawl
   slug: firecrawl
@@ -608,10 +608,10 @@ providers:
   tags: *id010
   url: /providers/firecrawl/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id011
   name: GitHub
   slug: github
@@ -619,10 +619,10 @@ providers:
   tags: *id012
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id013
   name: Google Gemini
   slug: google-gemini
@@ -630,10 +630,10 @@ providers:
   tags: *id014
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 53.9
   band: strong
   in_catalog: true
-  kin_score: 63.6
+  kin_score: 65.0
   mcp: *id015
   name: IPinfo
   slug: ipinfo
@@ -641,10 +641,10 @@ providers:
   tags: *id016
   url: /providers/ipinfo/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id017
   name: OpenAI
   slug: openai
@@ -652,21 +652,21 @@ providers:
   tags: *id018
   url: /providers/openai/
 - agent_band: agent-ready
-  agent_readiness: 50.3
+  agent_readiness: 52.6
   band: strong
   in_catalog: true
-  kin_score: 61.8
+  kin_score: 62.3
   mcp: *id019
   name: Plain
   slug: plain
   status: profiled
   tags: *id020
   url: /providers/plain/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id021
   name: PostHog
   slug: posthog
@@ -674,10 +674,10 @@ providers:
   tags: *id022
   url: /providers/posthog/
 - agent_band: agent-ready
-  agent_readiness: 40.7
-  band: developing
+  agent_readiness: 66.3
+  band: exemplar
   in_catalog: true
-  kin_score: 53.6
+  kin_score: 72.0
   mcp: *id023
   name: Pydantic Logfire
   slug: pydantic-ai
@@ -685,10 +685,10 @@ providers:
   tags: *id024
   url: /providers/pydantic-ai/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id025
   name: Sentry
   slug: sentry-system
@@ -696,7 +696,7 @@ providers:
   tags: *id026
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

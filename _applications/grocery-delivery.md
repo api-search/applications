@@ -932,13 +932,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Ever Demand
       - Open Food Network
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -964,12 +964,12 @@ stack:
       via_parent: Nutrition & Food Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 30.0
       apps:
       - Grocy
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 66.2
+      kin_score: 67.2
       mcp:
         status: none
       name: Open Food Facts
@@ -998,7 +998,7 @@ stack:
       - Open Food Network
       band: minimal
       in_catalog: true
-      kin_score: 5.6
+      kin_score: 5.7
       mcp:
         status: unchecked
       name: Data Food Consortium
@@ -1024,15 +1024,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Instacart
       - Picnic
       - Shipt
       - Weee!
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1050,14 +1050,14 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Instacart
       - Weee!
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id003
         status: none
       name: Facebook
@@ -1080,7 +1080,7 @@ stack:
       - Shipt
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -1097,12 +1097,12 @@ stack:
       tier: observed
       url: /providers/segment/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Ever Demand
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -1119,12 +1119,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 47.7
+      agent_readiness: 46.9
       apps:
       - Ever Demand
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -1141,12 +1141,12 @@ stack:
       tier: observed
       url: /providers/mixpanel/
     - agent_band: agent-aware
-      agent_readiness: 20.1
+      agent_readiness: 24.4
       apps:
       - Picnic
       band: developing
       in_catalog: true
-      kin_score: 42.3
+      kin_score: 46.7
       mcp:
         source: https://github.com/snowplow/snowplow-cli
         status: verified
@@ -1163,12 +1163,12 @@ stack:
       tier: observed
       url: /providers/snowplow/
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.9
       apps:
       - Instacart
       band: thin
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 39.0
       mcp:
         source: https://developer.fullstory.com/mcp/introduction/
         status: documented
@@ -1193,14 +1193,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Ever Demand
       - Instacart
       - Picnic
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -1219,13 +1219,13 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Open Food Network
       - Shipt
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -1243,12 +1243,12 @@ stack:
       tier: observed
       url: /providers/bugsnag/
     - agent_band: agent-native
-      agent_readiness: 43.4
+      agent_readiness: 41.4
       apps:
       - Ever Demand
       band: exemplar
       in_catalog: true
-      kin_score: 77.4
+      kin_score: 79.8
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1265,12 +1265,12 @@ stack:
       tier: observed
       url: /providers/amazon-cloudwatch/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Open Food Network
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -1287,12 +1287,12 @@ stack:
       tier: observed
       url: /providers/new-relic/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Weee!
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase
       slug: google-firebase
@@ -1310,8 +1310,8 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Ever Demand
       - Instacart
@@ -1319,7 +1319,7 @@ stack:
       - Weee!
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook
       slug: facebook
@@ -1332,12 +1332,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Ever Demand
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -1367,7 +1367,7 @@ stack:
       - Shipt
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -1381,12 +1381,12 @@ stack:
       tier: observed
       url: /providers/branch-io/
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Weee!
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -1403,12 +1403,12 @@ stack:
       tier: observed
       url: /providers/appsflyer/
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 18.7
       apps:
       - Picnic
       band: thin
       in_catalog: true
-      kin_score: 30.9
+      kin_score: 31.0
       mcp:
         status: none
       name: Adjust
@@ -1432,7 +1432,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Ever Demand
       - Open Food Network
@@ -1455,13 +1455,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Open Food Network
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -1478,12 +1478,12 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-aware
-      agent_readiness: 12.7
+      agent_readiness: 13.3
       apps:
       - Open Food Network
       band: thin
       in_catalog: true
-      kin_score: 28.0
+      kin_score: 28.6
       mcp:
         status: unknown
       name: GNU Taler
@@ -1506,14 +1506,14 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Instacart
       - Weee!
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook
       slug: facebook
@@ -1532,14 +1532,14 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Ever Demand
       - Open Food Network
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1565,12 +1565,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Ever Demand
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -1595,12 +1595,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.4
+      agent_readiness: 37.2
       apps:
       - Ever Demand
       band: developing
       in_catalog: true
-      kin_score: 42.7
+      kin_score: 44.1
       mcp:
         source: https://github.com/Unleash/unleash-mcp
         status: verified
@@ -1625,12 +1625,12 @@ stack:
       via_parent: Device & IP Location
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.0
+      agent_readiness: 33.0
       apps:
       - Ever Demand
       band: developing
       in_catalog: true
-      kin_score: 43.3
+      kin_score: 42.3
       mcp:
         status: none
       name: ipstack
@@ -1659,7 +1659,7 @@ stack:
       - Weee!
       band: thin
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 30.2
       mcp:
         source: https://github.com/urbanairship/agent-tools
         status: verified
@@ -1687,7 +1687,7 @@ summary:
     unchecked: 1
     verified: 16
   mcp_verified: 16
-  mean_kin_score: 54.8
+  mean_kin_score: 56.4
   observed: 26
   queued: 0
   reference_apps: 7

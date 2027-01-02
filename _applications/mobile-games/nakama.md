@@ -66,10 +66,10 @@ integrations:
   credit: null
   facts: &id002
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -95,11 +95,11 @@ integrations:
     via_parent: null
   credit: null
   facts: &id001
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id005
       status: none
     slug: facebook
@@ -167,10 +167,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.7
+    agent_readiness: 43.5
     band: developing
     in_catalog: true
-    kin_score: 51.3
+    kin_score: 54.1
     mcp: &id009
       status: none
     slug: google-play
@@ -197,10 +197,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id011
       status: none
     slug: google-identity-platform
@@ -253,10 +253,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.6
-    band: thin
+    agent_readiness: 41.4
+    band: developing
     in_catalog: true
-    kin_score: 33.2
+    kin_score: 39.7
     mcp: &id015
       status: none
     slug: samsung
@@ -299,9 +299,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 22.1
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 34.5
+    kin_score: 40.3
     mcp: &id017
       status: none
     slug: steam
@@ -326,21 +326,21 @@ noindex: false
 permalink: /applications/mobile-games/nakama/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: App Store receipt validation (verifyReceipt)
   slug: apple
   status: profiled
   tags: *id004
   url: /providers/apple/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id005
   name: Facebook Instant Games purchases
   slug: facebook
@@ -359,10 +359,10 @@ providers:
   tags: *id008
   url: null
 - agent_band: agent-ready
-  agent_readiness: 38.7
+  agent_readiness: 43.5
   band: developing
   in_catalog: true
-  kin_score: 51.3
+  kin_score: 54.1
   mcp: *id009
   name: Google Play purchases/subscriptions validation (androidpublisher v3)
   slug: google-play
@@ -370,10 +370,10 @@ providers:
   tags: *id010
   url: /providers/google-play/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id011
   name: Google sign-in (ID token check)
   slug: google-identity-platform
@@ -392,10 +392,10 @@ providers:
   tags: *id014
   url: null
 - agent_band: agent-ready
-  agent_readiness: 36.6
-  band: thin
+  agent_readiness: 41.4
+  band: developing
   in_catalog: true
-  kin_score: 33.2
+  kin_score: 39.7
   mcp: *id015
   name: Samsung IAP server API
   slug: samsung
@@ -404,9 +404,9 @@ providers:
   url: /providers/samsung/
 - agent_band: agent-aware
   agent_readiness: 22.1
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 34.5
+  kin_score: 40.3
   mcp: *id017
   name: 'Steam (Steamworks partner API: AuthenticateUserTicket, GetFriendList)'
   slug: steam

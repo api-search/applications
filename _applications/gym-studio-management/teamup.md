@@ -44,10 +44,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: strong
+    agent_readiness: 42.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.4
     mcp: &id001
       status: none
     slug: microsoft-teams
@@ -74,10 +74,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id003
       source: https://zapier.com/mcp
       status: verified
@@ -103,10 +103,10 @@ noindex: false
 permalink: /applications/gym-studio-management/teamup/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: strong
+  agent_readiness: 42.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   mcp: *id001
   name: Microsoft Teams
   slug: microsoft-teams
@@ -114,10 +114,10 @@ providers:
   tags: *id002
   url: /providers/microsoft-teams/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id003
   name: Zapier
   slug: zapier

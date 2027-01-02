@@ -52,11 +52,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -83,11 +83,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.4
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 31.8
+    band: strong
     in_catalog: true
-    kin_score: 49.6
+    kin_score: 58.8
     mcp: &id003
       source: https://github.com/backblaze-labs/b2-mcp
       status: verified
@@ -115,10 +115,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
-    band: developing
+    agent_readiness: 67.7
+    band: exemplar
     in_catalog: true
-    kin_score: 45.9
+    kin_score: 71.1
     mcp: &id005
       source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
       status: verified
@@ -146,10 +146,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id007
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -177,10 +177,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 45.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.2
+    kin_score: 76.0
     mcp: &id009
       source: https://github.com/google/mcp
       status: verified
@@ -208,10 +208,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.6
+    agent_readiness: 28.5
     band: strong
     in_catalog: true
-    kin_score: 56.7
+    kin_score: 58.3
     mcp: &id011
       source: https://github.com/minio/mcp-server-aistor
       status: verified
@@ -239,10 +239,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.9
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 50.9
+    kin_score: 54.1
     mcp: &id013
       status: none
     slug: microsoft-onedrive
@@ -269,10 +269,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 4.9
-    band: thin
+    agent_readiness: 4.7
+    band: emerging
     in_catalog: true
-    kin_score: 33.2
+    kin_score: 20.1
     mcp: &id015
       source: https://mcp.pcloud.com/.well-known/oauth-protected-resource/mcp
       status: verified
@@ -300,10 +300,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.3
+    agent_readiness: 36.5
     band: strong
     in_catalog: true
-    kin_score: 60.9
+    kin_score: 63.7
     mcp: &id017
       source: https://github.com/microsoft/mcp
       status: verified
@@ -334,7 +334,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.7
+    kin_score: 5.4
     mcp: &id019
       status: none
     slug: storj
@@ -364,7 +364,7 @@ integrations:
     agent_readiness: 3.1
     band: emerging
     in_catalog: true
-    kin_score: 23.4
+    kin_score: 24.0
     mcp: &id021
       status: none
     slug: wasabi
@@ -388,22 +388,22 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/backup/arq-backup/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: AWS S3 and Glacier
   slug: amazon-s3
   status: profiled
   tags: *id002
   url: /providers/amazon-s3/
-- agent_band: agent-aware
-  agent_readiness: 27.4
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 31.8
+  band: strong
   in_catalog: true
-  kin_score: 49.6
+  kin_score: 58.8
   mcp: *id003
   name: Backblaze B2
   slug: backblaze
@@ -411,10 +411,10 @@ providers:
   tags: *id004
   url: /providers/backblaze/
 - agent_band: agent-ready
-  agent_readiness: 44.8
-  band: developing
+  agent_readiness: 67.7
+  band: exemplar
   in_catalog: true
-  kin_score: 45.9
+  kin_score: 71.1
   mcp: *id005
   name: Dropbox
   slug: dropbox
@@ -422,10 +422,10 @@ providers:
   tags: *id006
   url: /providers/dropbox/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id007
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -433,10 +433,10 @@ providers:
   tags: *id008
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 45.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.2
+  kin_score: 76.0
   mcp: *id009
   name: Google Drive
   slug: google-drive
@@ -444,10 +444,10 @@ providers:
   tags: *id010
   url: /providers/google-drive/
 - agent_band: agent-aware
-  agent_readiness: 25.6
+  agent_readiness: 28.5
   band: strong
   in_catalog: true
-  kin_score: 56.7
+  kin_score: 58.3
   mcp: *id011
   name: MinIO
   slug: minio
@@ -455,10 +455,10 @@ providers:
   tags: *id012
   url: /providers/minio/
 - agent_band: agent-aware
-  agent_readiness: 25.9
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 50.9
+  kin_score: 54.1
   mcp: *id013
   name: OneDrive
   slug: microsoft-onedrive
@@ -466,10 +466,10 @@ providers:
   tags: *id014
   url: /providers/microsoft-onedrive/
 - agent_band: human-only
-  agent_readiness: 4.9
-  band: thin
+  agent_readiness: 4.7
+  band: emerging
   in_catalog: true
-  kin_score: 33.2
+  kin_score: 20.1
   mcp: *id015
   name: pCloud
   slug: pcloud
@@ -477,10 +477,10 @@ providers:
   tags: *id016
   url: /providers/pcloud/
 - agent_band: agent-ready
-  agent_readiness: 32.3
+  agent_readiness: 36.5
   band: strong
   in_catalog: true
-  kin_score: 60.9
+  kin_score: 63.7
   mcp: *id017
   name: SharePoint
   slug: sharepoint
@@ -491,7 +491,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.7
+  kin_score: 5.4
   mcp: *id019
   name: Storj
   slug: storj
@@ -502,7 +502,7 @@ providers:
   agent_readiness: 3.1
   band: emerging
   in_catalog: true
-  kin_score: 23.4
+  kin_score: 24.0
   mcp: *id021
   name: Wasabi
   slug: wasabi

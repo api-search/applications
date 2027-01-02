@@ -113,7 +113,7 @@ integrations:
     agent_readiness: 0.9
     band: minimal
     in_catalog: true
-    kin_score: 4.6
+    kin_score: 4.9
     mcp: &id003
       status: unchecked
     slug: gauvendi
@@ -139,10 +139,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: emerging
     in_catalog: true
-    kin_score: 24.8
+    kin_score: 23.4
     mcp: &id005
       status: none
     slug: happyhotel
@@ -198,7 +198,7 @@ integrations:
     agent_readiness: 21.4
     band: developing
     in_catalog: true
-    kin_score: 43.3
+    kin_score: 42.4
     mcp: &id009
       status: unknown
     slug: like-magic
@@ -251,10 +251,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.5
+    kin_score: 12.9
     mcp: &id013
       status: unchecked
     slug: sponteous
@@ -284,7 +284,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.1
+    kin_score: 10.2
     mcp: &id015
       status: unknown
     slug: umnify
@@ -323,7 +323,7 @@ providers:
   agent_readiness: 0.9
   band: minimal
   in_catalog: true
-  kin_score: 4.6
+  kin_score: 4.9
   mcp: *id003
   name: GauVendi
   slug: gauvendi
@@ -331,10 +331,10 @@ providers:
   tags: *id004
   url: /providers/gauvendi/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: emerging
   in_catalog: true
-  kin_score: 24.8
+  kin_score: 23.4
   mcp: *id005
   name: happyhotel
   slug: happyhotel
@@ -356,7 +356,7 @@ providers:
   agent_readiness: 21.4
   band: developing
   in_catalog: true
-  kin_score: 43.3
+  kin_score: 42.4
   mcp: *id009
   name: LIKE MAGIC
   slug: like-magic
@@ -375,10 +375,10 @@ providers:
   tags: *id012
   url: null
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.5
+  kin_score: 12.9
   mcp: *id013
   name: Sponteous
   slug: sponteous
@@ -389,7 +389,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.1
+  kin_score: 10.2
   mcp: *id015
   name: umnify
   slug: umnify

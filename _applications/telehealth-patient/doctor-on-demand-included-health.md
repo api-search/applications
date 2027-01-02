@@ -73,10 +73,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
-    band: strong
+    agent_readiness: 60.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 73.1
     mcp: &id001
       source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
       status: verified
@@ -104,10 +104,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id003
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -135,10 +135,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id005
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -165,11 +165,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.3
+    band: developing
     in_catalog: true
-    kin_score: 38.0
+    kin_score: 52.1
     mcp: &id007
       status: none
     slug: pusher
@@ -196,10 +196,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.6
+    agent_readiness: 22.0
     band: developing
     in_catalog: true
-    kin_score: 45.7
+    kin_score: 46.2
     mcp: &id009
       status: none
     slug: qualtrics
@@ -226,10 +226,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.3
+    agent_readiness: 54.1
     band: exemplar
     in_catalog: true
-    kin_score: 77.6
+    kin_score: 76.8
     mcp: &id011
       status: none
     slug: salesforce-marketing-cloud
@@ -254,10 +254,10 @@ noindex: false
 permalink: /applications/telehealth-patient/doctor-on-demand-included-health/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 56.9
-  band: strong
+  agent_readiness: 60.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   mcp: *id001
   name: Amplitude
   slug: amplitude
@@ -265,10 +265,10 @@ providers:
   tags: *id002
   url: /providers/amplitude/
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id003
   name: AppsFlyer
   slug: appsflyer
@@ -276,21 +276,21 @@ providers:
   tags: *id004
   url: /providers/appsflyer/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id005
   name: Google Firebase Analytics + Crashlytics
   slug: google-firebase
   status: profiled
   tags: *id006
   url: /providers/google-firebase/
-- agent_band: agent-aware
-  agent_readiness: 25.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.3
+  band: developing
   in_catalog: true
-  kin_score: 38.0
+  kin_score: 52.1
   mcp: *id007
   name: Pusher
   slug: pusher
@@ -298,10 +298,10 @@ providers:
   tags: *id008
   url: /providers/pusher/
 - agent_band: agent-aware
-  agent_readiness: 19.6
+  agent_readiness: 22.0
   band: developing
   in_catalog: true
-  kin_score: 45.7
+  kin_score: 46.2
   mcp: *id009
   name: Qualtrics
   slug: qualtrics
@@ -309,10 +309,10 @@ providers:
   tags: *id010
   url: /providers/qualtrics/
 - agent_band: agent-ready
-  agent_readiness: 52.3
+  agent_readiness: 54.1
   band: exemplar
   in_catalog: true
-  kin_score: 77.6
+  kin_score: 76.8
   mcp: *id011
   name: Salesforce Marketing Cloud
   slug: salesforce-marketing-cloud

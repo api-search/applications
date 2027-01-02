@@ -1355,16 +1355,16 @@ stack:
       url: /capabilities/ground-transport/
       via_parent: Ground Transport
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 21.3
+    - agent_band: agent-ready
+      agent_readiness: 48.1
       apps:
       - Citymapper
       - Moovit
       - OpenTripPlanner
       - Transit
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.0
+      kin_score: 61.3
       mcp:
         status: none
       name: Uber
@@ -1382,14 +1382,14 @@ stack:
       tier: observed
       url: /providers/uber/
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 35.8
       apps:
       - Citymapper
       - Moovit
       - Transit
       band: developing
       in_catalog: true
-      kin_score: 52.3
+      kin_score: 52.7
       mcp: &id001
         status: none
       name: Lyft
@@ -1407,12 +1407,12 @@ stack:
       tier: declared
       url: /providers/lyft/
     - agent_band: agent-aware
-      agent_readiness: 8.7
+      agent_readiness: 5.9
       apps:
       - Transit
       band: emerging
       in_catalog: true
-      kin_score: 25.1
+      kin_score: 23.5
       mcp:
         status: unknown
       name: Ola
@@ -1433,7 +1433,7 @@ stack:
       - Transit
       band: emerging
       in_catalog: true
-      kin_score: 18.9
+      kin_score: 19.0
       mcp:
         status: unknown
       name: Via
@@ -1449,12 +1449,12 @@ stack:
       tier: declared
       url: /providers/via-transportation/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Transit
       band: minimal
       in_catalog: true
-      kin_score: 8.7
+      kin_score: 9.0
       mcp:
         status: unchecked
       name: Curb
@@ -1470,12 +1470,12 @@ stack:
       tier: declared
       url: /providers/curb-mobility/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Transit
       band: minimal
       in_catalog: true
-      kin_score: 7.3
+      kin_score: 8.6
       mcp:
         status: unchecked
       name: iCabbi
@@ -1499,12 +1499,12 @@ stack:
       via_parent: Ground Transport
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 35.8
       apps:
       - Citymapper
       band: developing
       in_catalog: true
-      kin_score: 52.3
+      kin_score: 52.7
       mcp: *id001
       name: Lyft bikeshare systems
       slug: lyft
@@ -1514,34 +1514,13 @@ stack:
       tags: *id002
       tier: declared
       url: /providers/lyft/
-    - agent_band: agent-aware
-      agent_readiness: 20.7
+    - agent_band: agent-ready
+      agent_readiness: 29.7
       apps:
       - Citymapper
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.0
-      mcp:
-        status: unknown
-      name: Bird
-      slug: bird-rides
-      sources:
-      - https://apps.apple.com/us/app/citymapper-all-live-transit/id469463298
-      status: profiled
-      tags:
-      - E-Scooter
-      - Electric Scooters
-      - Micromobility
-      - Shared Mobility
-      tier: declared
-      url: /providers/bird-rides/
-    - agent_band: agent-aware
-      agent_readiness: 16.7
-      apps:
-      - Citymapper
-      band: thin
-      in_catalog: true
-      kin_score: 33.3
+      kin_score: 42.2
       mcp:
         status: none
       name: Lime
@@ -1556,13 +1535,34 @@ stack:
       - Shared Mobility
       tier: declared
       url: /providers/lime/
+    - agent_band: agent-aware
+      agent_readiness: 22.1
+      apps:
+      - Citymapper
+      band: thin
+      in_catalog: true
+      kin_score: 37.3
+      mcp:
+        status: unknown
+      name: Bird
+      slug: bird-rides
+      sources:
+      - https://apps.apple.com/us/app/citymapper-all-live-transit/id469463298
+      status: profiled
+      tags:
+      - E-Scooter
+      - Electric Scooters
+      - Micromobility
+      - Shared Mobility
+      tier: declared
+      url: /providers/bird-rides/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - MOTIS (Transitous)
       band: emerging
       in_catalog: true
-      kin_score: 16.4
+      kin_score: 15.6
       mcp:
         status: unchecked
       name: MobiData BW
@@ -1578,12 +1578,12 @@ stack:
       tier: declared
       url: /providers/mobidata-bw/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - MOTIS (Transitous)
       band: emerging
       in_catalog: true
-      kin_score: 11.3
+      kin_score: 11.5
       mcp:
         status: unchecked
       name: BIXI Montreal
@@ -1601,7 +1601,7 @@ stack:
       - MOTIS (Transitous)
       band: minimal
       in_catalog: true
-      kin_score: 10.6
+      kin_score: 10.8
       mcp:
         status: none
       name: nextbike
@@ -1617,32 +1617,12 @@ stack:
       tier: declared
       url: /providers/nextbike/
     - agent_band: human-only
-      agent_readiness: 3.0
-      apps:
-      - Citymapper
-      band: minimal
-      in_catalog: true
-      kin_score: 8.1
-      mcp:
-        status: unchecked
-      name: BCycle
-      slug: bcycle
-      sources:
-      - https://apps.apple.com/us/app/citymapper-all-live-transit/id469463298
-      status: profiled
-      tags:
-      - Bike Share
-      - Docked Systems
-      - Operator Tools
-      tier: declared
-      url: /providers/bcycle/
-    - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Citymapper
       band: minimal
       in_catalog: true
-      kin_score: 8.1
+      kin_score: 8.5
       mcp:
         status: unchecked
       name: Spin
@@ -1657,6 +1637,26 @@ stack:
       - Transportation
       tier: declared
       url: /providers/spin-scooters/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Citymapper
+      band: minimal
+      in_catalog: true
+      kin_score: 8.2
+      mcp:
+        status: unchecked
+      name: BCycle
+      slug: bcycle
+      sources:
+      - https://apps.apple.com/us/app/citymapper-all-live-transit/id469463298
+      status: profiled
+      tags:
+      - Bike Share
+      - Docked Systems
+      - Operator Tools
+      tier: declared
+      url: /providers/bcycle/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -1687,12 +1687,12 @@ stack:
       via_parent: Ground Transport
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.4
+      agent_readiness: 38.1
       apps:
       - OpenTripPlanner
       band: thin
       in_catalog: true
-      kin_score: 35.6
+      kin_score: 36.3
       mcp:
         status: unchecked
       name: Bikeep
@@ -1708,7 +1708,7 @@ stack:
       tier: observed
       url: /providers/bikeep/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - OpenTripPlanner
       band: minimal
@@ -1734,7 +1734,7 @@ stack:
       - OpenTripPlanner
       band: minimal
       in_catalog: true
-      kin_score: 2.6
+      kin_score: 3.4
       mcp:
         status: unchecked
       name: Bikely
@@ -1775,12 +1775,12 @@ stack:
       via_parent: Ground Transport
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.2
+      agent_readiness: 39.8
       apps:
       - OneBusAway Android
       band: thin
       in_catalog: true
-      kin_score: 32.0
+      kin_score: 34.4
       mcp:
         status: unchecked
       name: MobilityData
@@ -1801,7 +1801,7 @@ stack:
       - MOTIS (Transitous)
       band: minimal
       in_catalog: true
-      kin_score: 5.6
+      kin_score: 6.0
       mcp:
         status: unknown
       name: Deutsche Bahn (FaSta)
@@ -1822,7 +1822,7 @@ stack:
       - MOTIS (Transitous)
       band: minimal
       in_catalog: true
-      kin_score: 5.6
+      kin_score: 5.9
       mcp:
         status: unchecked
       name: OVapi
@@ -1862,13 +1862,13 @@ stack:
       url: /capabilities/location-mapping/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.3
       apps:
       - MOTIS (Transitous)
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 53.8
       mcp:
         status: none
       name: OpenStreetMap
@@ -1894,13 +1894,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Citymapper
       - Moovit
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -1916,14 +1916,14 @@ stack:
       - App Monetization
       tier: observed
       url: /providers/google-admob/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Citymapper
       - Moovit
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id003
         status: none
       name: Facebook
@@ -1945,7 +1945,7 @@ stack:
       - Moovit
       band: strong
       in_catalog: true
-      kin_score: 60.3
+      kin_score: 61.3
       mcp:
         status: none
       name: BidMachine
@@ -1966,7 +1966,7 @@ stack:
       - Citymapper
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -2003,13 +2003,55 @@ stack:
       - Enterprise
       tier: observed
       url: /providers/inmobi/
+    - agent_band: agent-ready
+      agent_readiness: 36.7
+      apps:
+      - Citymapper
+      band: developing
+      in_catalog: true
+      kin_score: 39.9
+      mcp:
+        status: none
+      name: AppLovin
+      slug: applovin
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.citymapper.app.release/latest/
+      status: profiled
+      tags:
+      - AdTech
+      - Advertising
+      - App Monetization
+      - Mobile
+      tier: observed
+      url: /providers/applovin/
+    - agent_band: agent-ready
+      agent_readiness: 29.2
+      apps:
+      - Moovit
+      band: thin
+      in_catalog: true
+      kin_score: 37.0
+      mcp:
+        status: none
+      name: Appodeal
+      slug: appodeal
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.tranzmate/latest/
+      status: profiled
+      tags:
+      - Advertising
+      - Company
+      - Mobile
+      - Monetization
+      tier: observed
+      url: /providers/appodeal/
     - agent_band: agent-aware
       agent_readiness: 20.3
       apps:
       - Moovit
       band: thin
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 36.0
       mcp:
         status: none
       name: Digital Turbine (Fyber)
@@ -2025,54 +2067,12 @@ stack:
       tier: observed
       url: /providers/digital-turbine/
     - agent_band: agent-ready
-      agent_readiness: 35.5
+      agent_readiness: 31.3
       apps:
       - Citymapper
       band: thin
       in_catalog: true
-      kin_score: 37.6
-      mcp:
-        status: none
-      name: AppLovin
-      slug: applovin
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.citymapper.app.release/latest/
-      status: profiled
-      tags:
-      - AdTech
-      - Advertising
-      - App Monetization
-      - Mobile
-      tier: observed
-      url: /providers/applovin/
-    - agent_band: agent-aware
-      agent_readiness: 28.5
-      apps:
-      - Moovit
-      band: thin
-      in_catalog: true
-      kin_score: 34.0
-      mcp:
-        status: none
-      name: Appodeal
-      slug: appodeal
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.tranzmate/latest/
-      status: profiled
-      tags:
-      - Advertising
-      - Company
-      - Mobile
-      - Monetization
-      tier: observed
-      url: /providers/appodeal/
-    - agent_band: agent-ready
-      agent_readiness: 33.5
-      apps:
-      - Citymapper
-      band: thin
-      in_catalog: true
-      kin_score: 28.1
+      kin_score: 28.0
       mcp:
         source: https://github.com/PubMatic/pubmatic-mcp-server
         status: verified
@@ -2097,15 +2097,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Citymapper
       - Moovit
       - OneBusAway Android
       - Transit
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id005
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2123,14 +2123,14 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Citymapper
       - Moovit
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook
       slug: facebook
@@ -2141,34 +2141,13 @@ stack:
       tags: *id004
       tier: observed
       url: /providers/facebook/
-    - agent_band: agent-aware
-      agent_readiness: 22.6
-      apps:
-      - OneBusAway Android
-      band: strong
-      in_catalog: true
-      kin_score: 65.3
-      mcp:
-        status: none
-      name: Plausible
-      slug: plausible
-      sources:
-      - https://github.com/OneBusAway/onebusaway-android/blob/master/gradle/libs.versions.toml
-      status: profiled
-      tags:
-      - Analytics
-      - Cookie-Free
-      - Event Tracking
-      - GDPR
-      tier: observed
-      url: /providers/plausible/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Transit
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -2185,12 +2164,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 47.7
+      agent_readiness: 46.9
       apps:
       - Citymapper
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -2206,6 +2185,27 @@ stack:
       - Product Analytics
       tier: observed
       url: /providers/mixpanel/
+    - agent_band: agent-ready
+      agent_readiness: 36.6
+      apps:
+      - OneBusAway Android
+      band: strong
+      in_catalog: true
+      kin_score: 66.2
+      mcp:
+        status: none
+      name: Plausible
+      slug: plausible
+      sources:
+      - https://github.com/OneBusAway/onebusaway-android/blob/master/gradle/libs.versions.toml
+      status: profiled
+      tags:
+      - Analytics
+      - Cookie-Free
+      - Event Tracking
+      - GDPR
+      tier: observed
+      url: /providers/plausible/
   - capability:
       attribution: Turbo EA
       id: BC-4220.20
@@ -2215,15 +2215,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Citymapper
       - Moovit
       - OneBusAway Android
       - Transit
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id005
       name: Firebase Crashlytics
       slug: google-firebase
@@ -2244,12 +2244,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 38.0
       apps:
       - OpenTripPlanner
       band: exemplar
       in_catalog: true
-      kin_score: 77.2
+      kin_score: 76.2
       mcp:
         source: https://raw.githubusercontent.com/microsoft/mcp/main/servers/Azure.Mcp.Server/README.md
         status: verified
@@ -2266,12 +2266,12 @@ stack:
       tier: observed
       url: /providers/azure-service-bus/
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 42.5
       apps:
       - OpenTripPlanner
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.1
+      kin_score: 73.7
       mcp:
         source: https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp
         status: verified
@@ -2288,12 +2288,12 @@ stack:
       tier: observed
       url: /providers/google-cloud-pubsub/
     - agent_band: agent-aware
-      agent_readiness: 21.3
+      agent_readiness: 21.5
       apps:
       - OpenTripPlanner
       band: strong
       in_catalog: true
-      kin_score: 58.3
+      kin_score: 59.1
       mcp:
         status: none
       name: HiveMQ MQTT client
@@ -2317,12 +2317,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - OneBusAway Android
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -2339,12 +2339,12 @@ stack:
       tier: observed
       url: /providers/google-maps/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 3.2
       apps:
       - OneBusAway Android
       band: emerging
       in_catalog: true
-      kin_score: 17.3
+      kin_score: 17.8
       mcp:
         status: unchecked
       name: MapLibre
@@ -2368,13 +2368,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Citymapper
       - Moovit
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -2400,13 +2400,13 @@ stack:
       via_parent: Event Ticketing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Citymapper
       - Moovit
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Wallet
@@ -2430,14 +2430,14 @@ stack:
       url: /capabilities/programmatic-sales-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Citymapper
       - Moovit
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 54.8
       mcp:
         source: https://github.com/IABTechLab/agentic-real-time-framework
         status: verified
@@ -2462,14 +2462,14 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Citymapper
       - Moovit
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook
       slug: facebook
@@ -2489,12 +2489,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - OpenTripPlanner
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -2519,12 +2519,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.8
+      agent_readiness: 34.2
       apps:
       - Citymapper
       band: exemplar
       in_catalog: true
-      kin_score: 78.8
+      kin_score: 69.6
       mcp:
         status: none
       name: Didomi
@@ -2547,13 +2547,13 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Moovit
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook
       slug: facebook
@@ -2577,7 +2577,7 @@ stack:
       - OneBusAway Android
       band: emerging
       in_catalog: true
-      kin_score: 22.9
+      kin_score: 24.0
       mcp:
         status: none
       name: Pelias
@@ -2601,12 +2601,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.3
+      agent_readiness: 34.5
       apps:
       - Moovit
       band: developing
       in_catalog: true
-      kin_score: 45.8
+      kin_score: 46.0
       mcp:
         status: unchecked
       name: Carto
@@ -2630,12 +2630,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - OneBusAway Android
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id005
       name: Firebase Cloud Messaging
       slug: google-firebase
@@ -2654,12 +2654,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 28.2
+      agent_readiness: 27.7
       apps:
       - Moovit
       band: strong
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 56.4
       mcp:
         status: unknown
       name: Button
@@ -2686,7 +2686,7 @@ summary:
     unchecked: 15
     verified: 11
   mcp_verified: 11
-  mean_kin_score: 38.9
+  mean_kin_score: 40.7
   observed: 32
   queued: 2
   reference_apps: 6

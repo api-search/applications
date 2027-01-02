@@ -1758,7 +1758,7 @@ stack:
       - PVOutput
       band: developing
       in_catalog: true
-      kin_score: 46.9
+      kin_score: 47.8
       mcp:
         status: unknown
       name: Tesla Powerwall
@@ -1783,7 +1783,7 @@ stack:
       - PVOutput
       band: thin
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 32.9
       mcp:
         status: unknown
       name: SMA Solar Technology
@@ -1801,13 +1801,13 @@ stack:
       tier: observed
       url: /providers/sma-solar/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 34.7
       apps:
       - PVOutput
       - Predbat
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.6
+      kin_score: 65.1
       mcp:
         status: none
       name: Enphase Energy
@@ -1823,14 +1823,14 @@ stack:
       - United States
       tier: observed
       url: /providers/enphase/
-    - agent_band: agent-aware
-      agent_readiness: 28.5
+    - agent_band: agent-ready
+      agent_readiness: 35.5
       apps:
       - OpenEMS
       - PVOutput
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 42.7
+      kin_score: 55.3
       mcp:
         status: none
       name: SolarEdge
@@ -1853,7 +1853,7 @@ stack:
       - OpenEnergyMonitor (emonHub)
       band: thin
       in_catalog: true
-      kin_score: 33.9
+      kin_score: 35.6
       mcp:
         status: none
       name: Victron Energy
@@ -1876,7 +1876,7 @@ stack:
       - PVOutput
       band: emerging
       in_catalog: true
-      kin_score: 15.9
+      kin_score: 16.1
       mcp:
         status: unchecked
       name: Solar-Log
@@ -1899,7 +1899,7 @@ stack:
       - PVOutput
       band: emerging
       in_catalog: true
-      kin_score: 12.3
+      kin_score: 12.6
       mcp:
         status: none
       name: Fronius
@@ -1915,14 +1915,14 @@ stack:
       - Welding
       tier: observed
       url: /providers/fronius/
-    - agent_band: human-only
-      agent_readiness: 4.4
+    - agent_band: agent-aware
+      agent_readiness: 19.2
       apps:
       - OpenEMS
       - OpenEnergyMonitor (emonHub)
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.0
       mcp:
         source: https://shelly-api-docs.shelly.cloud/mcp
         status: verified
@@ -1946,7 +1946,7 @@ stack:
       - Predbat
       band: emerging
       in_catalog: true
-      kin_score: 11.5
+      kin_score: 11.6
       mcp:
         status: unknown
       name: Growatt
@@ -1969,7 +1969,7 @@ stack:
       - PVOutput
       band: minimal
       in_catalog: true
-      kin_score: 6.9
+      kin_score: 7.8
       mcp:
         status: unchecked
       name: KACO new energy
@@ -1992,7 +1992,7 @@ stack:
       - OpenEnergyMonitor (emonHub)
       band: minimal
       in_catalog: true
-      kin_score: 2.5
+      kin_score: 2.6
       mcp:
         status: unchecked
       name: GoodWe
@@ -2009,12 +2009,12 @@ stack:
       tier: observed
       url: /providers/goodwe/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 46.5
       apps:
       - Predbat
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.6
+      kin_score: 55.0
       mcp:
         status: unchecked
       name: Teslemetry (Tesla Fleet API proxy, Powerwall)
@@ -2030,12 +2030,12 @@ stack:
       tier: observed
       url: /providers/teslemetry/
     - agent_band: agent-aware
-      agent_readiness: 18.7
+      agent_readiness: 16.3
       apps:
       - OpenEMS
       band: thin
       in_catalog: true
-      kin_score: 30.3
+      kin_score: 30.7
       mcp:
         status: unchecked
       name: Discovergy (inexogy)
@@ -2051,33 +2051,12 @@ stack:
       tier: observed
       url: /providers/discovergy/
     - agent_band: agent-aware
-      agent_readiness: 15.1
-      apps:
-      - Predbat
-      band: thin
-      in_catalog: true
-      kin_score: 29.8
-      mcp:
-        status: unchecked
-      name: SolisCloud (Ginlong)
-      slug: soliscloud
-      sources:
-      - https://github.com/springfall2008/batpred/blob/main/apps/predbat/solis.py
-      status: profiled
-      tags:
-      - Company
-      - Monitoring
-      - Software-as-a-Service
-      - Solar
-      tier: observed
-      url: /providers/soliscloud/
-    - agent_band: agent-aware
       agent_readiness: 22.2
       apps:
       - Predbat
       band: thin
       in_catalog: true
-      kin_score: 29.6
+      kin_score: 30.4
       mcp:
         status: unchecked
       name: Hanchu ESS
@@ -2093,12 +2072,33 @@ stack:
       tier: observed
       url: /providers/hanchu-ess/
     - agent_band: agent-aware
+      agent_readiness: 15.1
+      apps:
+      - Predbat
+      band: emerging
+      in_catalog: true
+      kin_score: 24.7
+      mcp:
+        status: unchecked
+      name: SolisCloud (Ginlong)
+      slug: soliscloud
+      sources:
+      - https://github.com/springfall2008/batpred/blob/main/apps/predbat/solis.py
+      status: profiled
+      tags:
+      - Company
+      - Monitoring
+      - Software-as-a-Service
+      - Solar
+      tier: observed
+      url: /providers/soliscloud/
+    - agent_band: agent-aware
       agent_readiness: 5.3
       apps:
       - OpenEMS
       band: emerging
       in_catalog: true
-      kin_score: 19.5
+      kin_score: 17.1
       mcp:
         status: unknown
       name: OpenDTU
@@ -2113,34 +2113,13 @@ stack:
       - Solar
       tier: observed
       url: /providers/opendtu/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - OpenEMS
-      band: emerging
-      in_catalog: true
-      kin_score: 15.6
-      mcp:
-        status: unknown
-      name: Huawei FusionSolar
-      slug: huawei-fusionsolar
-      sources:
-      - https://github.com/OpenEMS/openems/tree/develop/io.openems.edge.huawei
-      status: profiled
-      tags:
-      - Company
-      - Energy
-      - IoT
-      - Solar
-      tier: observed
-      url: /providers/huawei-fusionsolar/
     - agent_band: agent-aware
-      agent_readiness: 22.2
+      agent_readiness: 19.2
       apps:
       - Predbat
       band: emerging
       in_catalog: true
-      kin_score: 13.6
+      kin_score: 14.5
       mcp:
         status: unchecked
       name: AlphaESS
@@ -2156,12 +2135,33 @@ stack:
       tier: observed
       url: /providers/alpha-ess/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - OpenEMS
       band: emerging
       in_catalog: true
-      kin_score: 11.3
+      kin_score: 13.6
+      mcp:
+        status: unknown
+      name: Huawei FusionSolar
+      slug: huawei-fusionsolar
+      sources:
+      - https://github.com/OpenEMS/openems/tree/develop/io.openems.edge.huawei
+      status: profiled
+      tags:
+      - Company
+      - Energy
+      - IoT
+      - Solar
+      tier: observed
+      url: /providers/huawei-fusionsolar/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - OpenEMS
+      band: emerging
+      in_catalog: true
+      kin_score: 11.4
       mcp:
         status: unchecked
       name: KOSTAL Solar Electric
@@ -2182,7 +2182,7 @@ stack:
       - OpenEMS
       band: minimal
       in_catalog: true
-      kin_score: 10.0
+      kin_score: 9.4
       mcp:
         status: unchecked
       name: Sungrow
@@ -2203,7 +2203,49 @@ stack:
       - Predbat
       band: minimal
       in_catalog: true
-      kin_score: 9.6
+      kin_score: 8.2
+      mcp:
+        status: unchecked
+      name: GivEnergy Cloud
+      slug: givenergy
+      sources:
+      - https://github.com/springfall2008/batpred/blob/main/apps/predbat/gecloud.py
+      status: profiled
+      tags:
+      - Battery
+      - Energy
+      - Renewables
+      - Storage
+      tier: observed
+      url: /providers/givenergy/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - OpenEnergyMonitor (emonHub)
+      band: minimal
+      in_catalog: true
+      kin_score: 8.0
+      mcp:
+        status: unchecked
+      name: Sunamp
+      slug: sunamp
+      sources:
+      - https://github.com/openenergymonitor/emonhub/blob/master/src/interfacers/EmonHubSunampInterfacer.py
+      status: profiled
+      tags:
+      - Company
+      - Energy
+      - Heat Batteries
+      - Thermal Storage
+      tier: observed
+      url: /providers/sunamp/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Predbat
+      band: minimal
+      in_catalog: true
+      kin_score: 7.6
       mcp:
         status: unchecked
       name: Deye Cloud
@@ -2221,52 +2263,10 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
-      - Predbat
-      band: minimal
-      in_catalog: true
-      kin_score: 9.3
-      mcp:
-        status: unchecked
-      name: GivEnergy Cloud
-      slug: givenergy
-      sources:
-      - https://github.com/springfall2008/batpred/blob/main/apps/predbat/gecloud.py
-      status: profiled
-      tags:
-      - Battery
-      - Energy
-      - Renewables
-      - Storage
-      tier: observed
-      url: /providers/givenergy/
-    - agent_band: human-only
-      agent_readiness: 3.0
-      apps:
       - OpenEnergyMonitor (emonHub)
       band: minimal
       in_catalog: true
-      kin_score: 7.9
-      mcp:
-        status: unchecked
-      name: Sunamp
-      slug: sunamp
-      sources:
-      - https://github.com/openenergymonitor/emonhub/blob/master/src/interfacers/EmonHubSunampInterfacer.py
-      status: profiled
-      tags:
-      - Company
-      - Energy
-      - Heat Batteries
-      - Thermal Storage
-      tier: observed
-      url: /providers/sunamp/
-    - agent_band: human-only
-      agent_readiness: 3.0
-      apps:
-      - OpenEnergyMonitor (emonHub)
-      band: minimal
-      in_catalog: true
-      kin_score: 5.1
+      kin_score: 5.4
       mcp:
         status: unchecked
       name: Eastron (SDM120 meter)
@@ -2287,7 +2287,7 @@ stack:
       - OpenEMS
       band: minimal
       in_catalog: true
-      kin_score: 5.0
+      kin_score: 5.3
       mcp:
         status: none
       name: BYD
@@ -2302,34 +2302,13 @@ stack:
       - Technology
       tier: observed
       url: /providers/byd/
-    - agent_band: human-only
-      agent_readiness: 3.0
-      apps:
-      - Predbat
-      band: minimal
-      in_catalog: true
-      kin_score: 4.4
-      mcp:
-        status: unchecked
-      name: SolaX Cloud
-      slug: solax-power
-      sources:
-      - https://github.com/springfall2008/batpred/blob/main/apps/predbat/solax.py
-      status: profiled
-      tags:
-      - Company
-      - Energy
-      - Monitoring
-      - Solar
-      tier: observed
-      url: /providers/solax-power/
     - agent_band: agent-aware
-      agent_readiness: 7.4
+      agent_readiness: 19.2
       apps:
       - OpenEnergyMonitor (emonHub)
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 4.7
       mcp:
         status: unchecked
       name: Renogy
@@ -2350,7 +2329,7 @@ stack:
       - OpenEMS
       band: minimal
       in_catalog: true
-      kin_score: 2.5
+      kin_score: 2.7
       mcp:
         status: unchecked
       name: Pylontech
@@ -2366,30 +2345,33 @@ stack:
       tier: observed
       url: /providers/pylontech/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Predbat
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 2.6
       mcp:
         status: unchecked
-      name: FoxESS Cloud
-      slug: fox-ess
+      name: SolaX Cloud
+      slug: solax-power
       sources:
-      - https://github.com/springfall2008/batpred/blob/main/apps/predbat/fox.py
+      - https://github.com/springfall2008/batpred/blob/main/apps/predbat/solax.py
       status: profiled
       tags:
       - Company
+      - Energy
+      - Monitoring
+      - Solar
       tier: observed
-      url: /providers/fox-ess/
+      url: /providers/solax-power/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Predbat
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.8
       mcp:
         status: unchecked
       name: Sigenergy
@@ -2402,12 +2384,30 @@ stack:
       tier: observed
       url: /providers/sigenergy/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Predbat
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.6
+      mcp:
+        status: unchecked
+      name: FoxESS Cloud
+      slug: fox-ess
+      sources:
+      - https://github.com/springfall2008/batpred/blob/main/apps/predbat/fox.py
+      status: profiled
+      tags:
+      - Company
+      tier: observed
+      url: /providers/fox-ess/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Predbat
+      band: minimal
+      in_catalog: true
+      kin_score: 0.6
       mcp:
         status: unchecked
       name: Sunsynk
@@ -2420,12 +2420,12 @@ stack:
       tier: observed
       url: /providers/sunsynk/
     - agent_band: agent-aware
-      agent_readiness: 6.9
+      agent_readiness: 19.2
       apps:
       - PVOutput
       band: thin
       in_catalog: true
-      kin_score: 27.7
+      kin_score: 26.7
       mcp:
         status: unchecked
       name: EKM Metering
@@ -2446,7 +2446,7 @@ stack:
       - PVOutput
       band: emerging
       in_catalog: true
-      kin_score: 21.1
+      kin_score: 20.3
       mcp:
         status: unchecked
       name: Wattvision
@@ -2462,12 +2462,12 @@ stack:
       tier: declared
       url: /providers/wattvision/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - PVOutput
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 12.7
+      kin_score: 9.7
       mcp:
         status: unchecked
       name: Rainforest Automation (Eagle)
@@ -2483,12 +2483,12 @@ stack:
       tier: declared
       url: /providers/rainforest-automation/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - PVOutput
       band: minimal
       in_catalog: true
-      kin_score: 10.8
+      kin_score: 8.8
       mcp:
         status: unchecked
       name: Flukso
@@ -2504,12 +2504,12 @@ stack:
       tier: declared
       url: /providers/flukso/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - PVOutput
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 8.7
       mcp:
         status: unchecked
       name: Zevercloud (Zeversolar)
@@ -2525,12 +2525,12 @@ stack:
       tier: declared
       url: /providers/zeversolar/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - PVOutput
       band: minimal
       in_catalog: true
-      kin_score: 7.5
+      kin_score: 7.7
       mcp:
         status: unchecked
       name: Current Cost
@@ -2546,12 +2546,12 @@ stack:
       tier: declared
       url: /providers/current-cost/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - PVOutput
       band: minimal
       in_catalog: true
-      kin_score: 6.6
+      kin_score: 6.9
       mcp:
         status: unchecked
       name: Smappee
@@ -2567,12 +2567,12 @@ stack:
       tier: declared
       url: /providers/smappee/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - PVOutput
       band: minimal
       in_catalog: true
-      kin_score: 6.4
+      kin_score: 6.8
       mcp:
         status: unchecked
       name: TED (The Energy Detective)
@@ -2593,7 +2593,7 @@ stack:
       - PVOutput
       band: minimal
       in_catalog: true
-      kin_score: 2.5
+      kin_score: 2.7
       mcp:
         status: unchecked
       name: Trannergy
@@ -2614,7 +2614,7 @@ stack:
       - PVOutput
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.6
       mcp:
         status: unchecked
       name: Efergy
@@ -2651,13 +2651,13 @@ stack:
       url: /capabilities/home-energy/
       via_parent: Home Energy
     providers:
-    - agent_band: agent-native
-      agent_readiness: 42.2
+    - agent_band: agent-ready
+      agent_readiness: 41.7
       apps:
       - Predbat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 69.8
       mcp:
         status: none
       name: EDF Energy (Kraken API)
@@ -2678,7 +2678,7 @@ stack:
       - OpenEMS
       band: developing
       in_catalog: true
-      kin_score: 49.5
+      kin_score: 50.1
       mcp:
         status: none
       name: Tibber
@@ -2687,19 +2687,19 @@ stack:
       - https://github.com/OpenEMS/openems/tree/develop/io.openems.edge.timeofusetariff.tibber
       status: profiled
       tags:
-      - ElectricityPricing
+      - Electricity Pricing
       - Energy
       - Smart Home
       - Smart Meter
       tier: observed
       url: /providers/tibber/
     - agent_band: agent-aware
-      agent_readiness: 23.5
+      agent_readiness: 26.4
       apps:
       - Predbat
       band: developing
       in_catalog: true
-      kin_score: 44.1
+      kin_score: 49.7
       mcp:
         status: none
       name: Octopus Energy
@@ -2714,13 +2714,13 @@ stack:
       - Renewable Energy
       tier: observed
       url: /providers/octopus-energy/
-    - agent_band: agent-aware
-      agent_readiness: 28.4
+    - agent_band: agent-ready
+      agent_readiness: 33.5
       apps:
       - OpenEMS
       band: thin
       in_catalog: true
-      kin_score: 26.8
+      kin_score: 37.7
       mcp:
         status: none
       name: aWATTar
@@ -2741,7 +2741,7 @@ stack:
       - Predbat
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 23.9
       mcp:
         status: unknown
       name: E.ON Next (Kraken API)
@@ -2762,7 +2762,7 @@ stack:
       - Predbat
       band: emerging
       in_catalog: true
-      kin_score: 16.2
+      kin_score: 15.9
       mcp:
         status: unchecked
       name: AgilePredict
@@ -2778,33 +2778,12 @@ stack:
       tier: observed
       url: /providers/agilepredict/
     - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - OpenEMS
-      band: minimal
-      in_catalog: true
-      kin_score: 10.7
-      mcp:
-        status: unchecked
-      name: Stadtwerk Hassfurt
-      slug: stadtwerk-hassfurt
-      sources:
-      - https://github.com/OpenEMS/openems/tree/develop/io.openems.edge.timeofusetariff.hassfurt
-      status: profiled
-      tags:
-      - Energy
-      - Germany
-      - Municipal
-      - Utilities
-      tier: observed
-      url: /providers/stadtwerk-hassfurt/
-    - agent_band: human-only
       agent_readiness: 0.7
       apps:
       - OpenEMS
       band: minimal
       in_catalog: true
-      kin_score: 10.6
+      kin_score: 10.9
       mcp:
         status: unknown
       name: Rabot Energy
@@ -2820,12 +2799,12 @@ stack:
       tier: observed
       url: /providers/rabotenergy/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - OpenEMS
       band: minimal
       in_catalog: true
-      kin_score: 9.0
+      kin_score: 9.1
       mcp:
         status: unchecked
       name: Corrently (STROMDAO)
@@ -2846,28 +2825,28 @@ stack:
       - OpenEMS
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 8.9
       mcp:
         status: unchecked
-      name: Swisspower
-      slug: swisspower
+      name: Stadtwerk Hassfurt
+      slug: stadtwerk-hassfurt
       sources:
-      - https://github.com/OpenEMS/openems/tree/develop/io.openems.edge.timeofusetariff.swisspower
+      - https://github.com/OpenEMS/openems/tree/develop/io.openems.edge.timeofusetariff.hassfurt
       status: profiled
       tags:
-      - Alliance
       - Energy
-      - Switzerland
+      - Germany
+      - Municipal
       - Utilities
       tier: observed
-      url: /providers/swisspower/
+      url: /providers/stadtwerk-hassfurt/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - OpenEMS
       band: minimal
       in_catalog: true
-      kin_score: 7.4
+      kin_score: 7.6
       mcp:
         status: unchecked
       name: EWS Elektrizitaetswerke Schoenau
@@ -2888,7 +2867,28 @@ stack:
       - OpenEMS
       band: minimal
       in_catalog: true
-      kin_score: 5.9
+      kin_score: 7.5
+      mcp:
+        status: unchecked
+      name: Swisspower
+      slug: swisspower
+      sources:
+      - https://github.com/OpenEMS/openems/tree/develop/io.openems.edge.timeofusetariff.swisspower
+      status: profiled
+      tags:
+      - Alliance
+      - Energy
+      - Switzerland
+      - Utilities
+      tier: observed
+      url: /providers/swisspower/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - OpenEMS
+      band: minimal
+      in_catalog: true
+      kin_score: 6.3
       mcp:
         status: unchecked
       name: Luox Energy
@@ -2909,7 +2909,7 @@ stack:
       - OpenEMS
       band: minimal
       in_catalog: true
-      kin_score: 3.1
+      kin_score: 3.4
       mcp:
         status: unknown
       name: Groupe E
@@ -2933,13 +2933,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 17.4
+      agent_readiness: 28.2
       apps:
       - OpenEMS
       - Predbat
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 42.1
       mcp:
         status: none
       name: Open-Meteo
@@ -2956,12 +2956,12 @@ stack:
       tier: observed
       url: /providers/open-meteo/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Predbat
       band: emerging
       in_catalog: true
-      kin_score: 11.1
+      kin_score: 11.4
       mcp:
         status: unchecked
       name: MeteoAlarm (EUMETNET)
@@ -2970,19 +2970,19 @@ stack:
       - https://github.com/springfall2008/batpred/blob/main/apps/predbat/alertfeed.py
       status: profiled
       tags:
-      - EarlyWarning
+      - Early Warning
       - Europe
       - Public Service
       - Weather
       tier: observed
       url: /providers/meteoalarm/
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.3
       apps:
       - PVOutput
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 62.1
       mcp:
         source: https://mcp.openweathermap.org/
         status: verified
@@ -2999,12 +2999,12 @@ stack:
       tier: declared
       url: /providers/openweathermap/
     - agent_band: agent-ready
-      agent_readiness: 31.3
+      agent_readiness: 34.0
       apps:
       - PVOutput
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 50.5
       mcp:
         status: none
       name: Weather Underground
@@ -3020,12 +3020,12 @@ stack:
       tier: declared
       url: /providers/wunderground/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - PVOutput
       band: minimal
       in_catalog: true
-      kin_score: 3.2
+      kin_score: 3.3
       mcp:
         status: unchecked
       name: Ambient Weather
@@ -3049,12 +3049,12 @@ stack:
       via_parent: Connected Vehicles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.9
+      agent_readiness: 40.3
       apps:
       - Predbat
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.6
+      kin_score: 39.6
       mcp:
         status: unchecked
       name: myenergi
@@ -3070,12 +3070,12 @@ stack:
       tier: observed
       url: /providers/myenergi/
     - agent_band: agent-aware
-      agent_readiness: 21.8
+      agent_readiness: 23.7
       apps:
       - Predbat
       band: thin
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 33.1
       mcp:
         status: unchecked
       name: Hypervolt
@@ -3096,7 +3096,7 @@ stack:
       - Predbat
       band: emerging
       in_catalog: true
-      kin_score: 16.0
+      kin_score: 14.2
       mcp:
         status: unknown
       name: Wallbox
@@ -3112,12 +3112,12 @@ stack:
       tier: observed
       url: /providers/wallbox/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Predbat
       band: minimal
       in_catalog: true
-      kin_score: 7.7
+      kin_score: 7.8
       mcp:
         status: unchecked
       name: Ohme
@@ -3140,13 +3140,13 @@ stack:
       url: /capabilities/der-forecasting/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 29.6
+    - agent_band: agent-aware
+      agent_readiness: 21.5
       apps:
       - Predbat
       band: developing
       in_catalog: true
-      kin_score: 53.7
+      kin_score: 50.6
       mcp:
         status: none
       name: Solcast
@@ -3162,12 +3162,12 @@ stack:
       tier: observed
       url: /providers/solcast/
     - agent_band: agent-ready
-      agent_readiness: 29.0
+      agent_readiness: 32.4
       apps:
       - Predbat
       band: thin
       in_catalog: true
-      kin_score: 35.4
+      kin_score: 34.6
       mcp:
         status: unknown
       name: Forecast.Solar
@@ -3190,13 +3190,13 @@ stack:
       url: /capabilities/connected-vehicles/
       via_parent: Connected Vehicles
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.7
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - OpenEnergyMonitor (emonHub)
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 28.9
+      kin_score: 45.0
       mcp:
         source: https://api.bmw.com/mcp
         status: documented
@@ -3218,7 +3218,7 @@ stack:
       - OpenEnergyMonitor (emonHub)
       band: emerging
       in_catalog: true
-      kin_score: 13.6
+      kin_score: 14.0
       mcp:
         status: unknown
       name: Jaguar Land Rover
@@ -3242,12 +3242,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.4
+      agent_readiness: 32.1
       apps:
       - Predbat
       band: thin
       in_catalog: true
-      kin_score: 31.3
+      kin_score: 32.9
       mcp:
         status: none
       name: Carbon Intensity API (NESO)
@@ -3271,12 +3271,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.9
+      agent_readiness: 32.5
       apps:
       - Predbat
       band: developing
       in_catalog: true
-      kin_score: 44.2
+      kin_score: 42.2
       mcp:
         status: none
       name: Axle Energy
@@ -3302,14 +3302,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Enphase App (Enlighten)
       - Sense
       - mySolarEdge
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -3328,13 +3328,13 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Enphase App (Enlighten)
       - Sense
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -3352,12 +3352,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Sense
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -3382,14 +3382,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Enphase App (Enlighten)
       - Sense
       - mySolarEdge
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase
       slug: google-firebase
@@ -3402,13 +3402,13 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 37.9
       apps:
       - OpenEMS
       - OpenEnergyMonitor (emonHub)
       band: strong
       in_catalog: true
-      kin_score: 63.3
+      kin_score: 64.8
       mcp:
         source: https://github.com/influxdata/influxdb3_mcp_server
         status: verified
@@ -3434,13 +3434,13 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Enphase App (Enlighten)
       - Sense
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -3470,7 +3470,7 @@ stack:
       - Sense
       band: thin
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 31.1
       mcp:
         status: none
       name: Wootric
@@ -3499,7 +3499,7 @@ stack:
       - Predbat
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 4.0
       mcp:
         status: unknown
       name: Postcodes.io
@@ -3553,12 +3553,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Predbat
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -3574,13 +3574,13 @@ stack:
       - OpenAI
       tier: observed
       url: /providers/openai/
-    - agent_band: agent-ready
-      agent_readiness: 46.4
+    - agent_band: agent-native
+      agent_readiness: 68.5
       apps:
       - Predbat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 54.8
+      kin_score: 76.6
       mcp:
         source: https://openrouter.ai/docs/guides/overview/mcp-server
         status: verified
@@ -3604,13 +3604,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 41.3
       apps:
       - Predbat
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 50.8
       mcp:
         status: none
       name: Ollama
@@ -3637,7 +3637,7 @@ summary:
     unchecked: 42
     verified: 9
   mcp_verified: 9
-  mean_kin_score: 24.5
+  mean_kin_score: 25.9
   observed: 67
   queued: 1
   reference_apps: 7

@@ -87,10 +87,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.0
+    agent_readiness: 52.2
     band: strong
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 65.6
     mcp: &id002
       source: https://github.com/adobe/cq-quickstart-mcp-server
       status: verified
@@ -121,7 +121,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 31.0
     mcp: &id006
       status: none
     slug: branch-io
@@ -145,10 +145,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id008
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -191,10 +191,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
-    band: strong
+    agent_readiness: 34.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 70.8
     mcp: &id010
       status: none
     slug: google-admob
@@ -221,10 +221,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id012
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -252,10 +252,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id014
       status: none
     slug: google-tag-manager
@@ -282,10 +282,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id004
       status: none
     slug: apple
@@ -310,10 +310,10 @@ noindex: false
 permalink: /applications/pharmacy-prescriptions/walgreens/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.0
+  agent_readiness: 52.2
   band: strong
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 65.6
   mcp: *id002
   name: Adobe Experience Cloud
   slug: adobe-experience-cloud
@@ -321,10 +321,10 @@ providers:
   tags: *id003
   url: /providers/adobe-experience-cloud/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id004
   name: Apple Health app
   slug: apple
@@ -335,7 +335,7 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 31.0
   mcp: *id006
   name: Branch
   slug: branch-io
@@ -343,10 +343,10 @@ providers:
   tags: *id007
   url: /providers/branch-io/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id008
   name: Firebase
   slug: google-firebase
@@ -354,10 +354,10 @@ providers:
   tags: *id009
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 35.3
-  band: strong
+  agent_readiness: 34.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   mcp: *id010
   name: Google AdMob
   slug: google-admob
@@ -365,10 +365,10 @@ providers:
   tags: *id011
   url: /providers/google-admob/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id012
   name: Google Analytics
   slug: google-analytics
@@ -376,10 +376,10 @@ providers:
   tags: *id013
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id014
   name: Google Tag Manager
   slug: google-tag-manager

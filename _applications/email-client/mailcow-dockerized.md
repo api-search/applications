@@ -49,7 +49,7 @@ integrations:
     agent_readiness: 16.8
     band: emerging
     in_catalog: true
-    kin_score: 23.7
+    kin_score: 25.1
     mcp: &id001
       status: none
     slug: lets-encrypt
@@ -79,7 +79,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 21.5
+    kin_score: 21.7
     mcp: &id003
       status: none
     slug: spamhaus
@@ -107,7 +107,7 @@ providers:
   agent_readiness: 16.8
   band: emerging
   in_catalog: true
-  kin_score: 23.7
+  kin_score: 25.1
   mcp: *id001
   name: Let's Encrypt
   slug: lets-encrypt
@@ -118,7 +118,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 21.5
+  kin_score: 21.7
   mcp: *id003
   name: Spamhaus
   slug: spamhaus

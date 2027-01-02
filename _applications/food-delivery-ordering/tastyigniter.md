@@ -93,10 +93,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.4
-    band: thin
+    agent_readiness: 28.4
+    band: developing
     in_catalog: true
-    kin_score: 35.5
+    kin_score: 45.8
     mcp: &id002
       source: https://github.com/AuthorizeNet/authorize-net-mcp
       status: verified
@@ -124,10 +124,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id006
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -155,10 +155,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 71.7
+    agent_readiness: 71.8
     band: exemplar
     in_catalog: true
-    kin_score: 68.1
+    kin_score: 68.7
     mcp: &id008
       source: https://docs.mollie.com/docs/mcp-server
       status: verified
@@ -186,10 +186,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 44.6
     mcp: &id010
       status: none
     slug: nominatim
@@ -215,11 +215,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id012
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -247,10 +247,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-native
-    agent_readiness: 61.5
+    agent_readiness: 65.3
     band: exemplar
     in_catalog: true
-    kin_score: 78.2
+    kin_score: 75.7
     mcp: &id016
       source: https://developer.squareup.com/docs/mcp
       status: verified
@@ -278,7 +278,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -312,7 +312,7 @@ integrations:
     agent_readiness: 16.9
     band: thin
     in_catalog: true
-    kin_score: 28.4
+    kin_score: 28.8
     mcp: &id004
       status: unknown
     slug: gift-up
@@ -342,7 +342,7 @@ integrations:
     agent_readiness: 18.6
     band: thin
     in_catalog: true
-    kin_score: 27.9
+    kin_score: 28.9
     mcp: &id014
       source: https://registry.modelcontextprotocol.io/v0/servers?search=com.shipday&limit=3
       status: verified
@@ -388,7 +388,7 @@ integrations:
     agent_readiness: 1.7
     band: emerging
     in_catalog: true
-    kin_score: 18.6
+    kin_score: 17.3
     mcp: &id018
       status: none
     slug: star-micronics
@@ -415,10 +415,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.2
+    agent_readiness: 61.7
     band: developing
     in_catalog: true
-    kin_score: 44.0
+    kin_score: 48.3
     mcp: &id022
       source: https://github.com/sumup/sumup-mcp
       status: verified
@@ -445,11 +445,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.6
-    band: emerging
+    agent_band: agent-ready
+    agent_readiness: 28.6
+    band: thin
     in_catalog: true
-    kin_score: 24.4
+    kin_score: 34.6
     mcp: &id024
       status: none
     slug: uber-direct
@@ -474,10 +474,10 @@ noindex: false
 permalink: /applications/food-delivery-ordering/tastyigniter/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 25.4
-  band: thin
+  agent_readiness: 28.4
+  band: developing
   in_catalog: true
-  kin_score: 35.5
+  kin_score: 45.8
   mcp: *id002
   name: Authorize.Net
   slug: authorizenet
@@ -488,7 +488,7 @@ providers:
   agent_readiness: 16.9
   band: thin
   in_catalog: true
-  kin_score: 28.4
+  kin_score: 28.8
   mcp: *id004
   name: Gift Up!
   slug: gift-up
@@ -496,10 +496,10 @@ providers:
   tags: *id005
   url: /providers/gift-up/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id006
   name: Google Maps Platform
   slug: google-maps
@@ -507,10 +507,10 @@ providers:
   tags: *id007
   url: /providers/google-maps/
 - agent_band: agent-native
-  agent_readiness: 71.7
+  agent_readiness: 71.8
   band: exemplar
   in_catalog: true
-  kin_score: 68.1
+  kin_score: 68.7
   mcp: *id008
   name: Mollie
   slug: mollie
@@ -518,21 +518,21 @@ providers:
   tags: *id009
   url: /providers/mollie/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 44.6
   mcp: *id010
   name: Nominatim
   slug: nominatim
   status: profiled
   tags: *id011
   url: /providers/nominatim/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id012
   name: PayPal
   slug: paypal
@@ -543,7 +543,7 @@ providers:
   agent_readiness: 18.6
   band: thin
   in_catalog: true
-  kin_score: 27.9
+  kin_score: 28.9
   mcp: *id014
   name: Shipday
   slug: shipday
@@ -551,10 +551,10 @@ providers:
   tags: *id015
   url: /providers/shipday/
 - agent_band: agent-native
-  agent_readiness: 61.5
+  agent_readiness: 65.3
   band: exemplar
   in_catalog: true
-  kin_score: 78.2
+  kin_score: 75.7
   mcp: *id016
   name: Square
   slug: square
@@ -565,7 +565,7 @@ providers:
   agent_readiness: 1.7
   band: emerging
   in_catalog: true
-  kin_score: 18.6
+  kin_score: 17.3
   mcp: *id018
   name: Star Micronics CloudPRNT
   slug: star-micronics
@@ -573,7 +573,7 @@ providers:
   tags: *id019
   url: /providers/star-micronics/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -584,21 +584,21 @@ providers:
   tags: *id021
   url: /providers/stripe/
 - agent_band: agent-ready
-  agent_readiness: 53.2
+  agent_readiness: 61.7
   band: developing
   in_catalog: true
-  kin_score: 44.0
+  kin_score: 48.3
   mcp: *id022
   name: SumUp
   slug: sumup
   status: profiled
   tags: *id023
   url: /providers/sumup/
-- agent_band: agent-aware
-  agent_readiness: 24.6
-  band: emerging
+- agent_band: agent-ready
+  agent_readiness: 28.6
+  band: thin
   in_catalog: true
-  kin_score: 24.4
+  kin_score: 34.6
   mcp: *id024
   name: Uber Direct
   slug: uber-direct

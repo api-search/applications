@@ -126,10 +126,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 55.3
+    agent_readiness: 58.8
     band: exemplar
     in_catalog: true
-    kin_score: 72.5
+    kin_score: 79.6
     mcp: &id001
       source: https://developers.asana.com/docs/using-asanas-mcp-server
       status: verified
@@ -157,10 +157,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.7
-    band: thin
+    agent_readiness: 20.0
+    band: strong
     in_catalog: true
-    kin_score: 36.0
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: statuspage
@@ -187,10 +187,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id005
       source: https://github.com/awslabs/mcp
       status: verified
@@ -218,7 +218,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 60.9
+    agent_readiness: 58.4
     band: strong
     in_catalog: true
     kin_score: 60.5
@@ -249,10 +249,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 54.3
+    agent_readiness: 53.8
     band: exemplar
     in_catalog: true
-    kin_score: 72.7
+    kin_score: 72.3
     mcp: &id009
       source: https://docs.bigpanda.io/en/api---mcp-usage.html
       status: documented
@@ -280,10 +280,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 55.8
+    agent_readiness: 58.1
     band: exemplar
     in_catalog: true
-    kin_score: 72.6
+    kin_score: 72.5
     mcp: &id011
       source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
       status: verified
@@ -311,10 +311,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.4
-    band: thin
+    agent_readiness: 61.3
+    band: strong
     in_catalog: true
-    kin_score: 33.3
+    kin_score: 54.5
     mcp: &id013
       status: unknown
     slug: cortex-idp
@@ -341,10 +341,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id015
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -372,10 +372,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.5
+    agent_readiness: 67.0
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 83.7
     mcp: &id017
       source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
       status: verified
@@ -403,10 +403,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 64.4
+    agent_readiness: 68.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.4
+    kin_score: 91.0
     mcp: &id019
       source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
       status: verified
@@ -434,10 +434,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.2
-    band: developing
+    agent_readiness: 50.7
+    band: strong
     in_catalog: true
-    kin_score: 39.6
+    kin_score: 59.3
     mcp: &id021
       source: https://linear.app/docs/mcp
       status: verified
@@ -468,7 +468,7 @@ integrations:
     agent_readiness: 26.5
     band: developing
     in_catalog: true
-    kin_score: 48.6
+    kin_score: 49.1
     mcp: &id023
       status: none
     slug: opsgenie
@@ -495,10 +495,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.4
+    agent_readiness: 46.8
     band: developing
     in_catalog: true
-    kin_score: 49.0
+    kin_score: 50.6
     mcp: &id025
       source: https://github.com/OpsLevel/opslevel-mcp
       status: verified
@@ -526,10 +526,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 54.4
+    agent_readiness: 62.5
     band: developing
     in_catalog: true
-    kin_score: 52.1
+    kin_score: 53.7
     mcp: &id027
       source: https://github.com/PagerDuty/pagerduty-mcp-server
       status: verified
@@ -557,10 +557,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id029
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -588,10 +588,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.3
+    agent_readiness: 42.4
     band: strong
     in_catalog: true
-    kin_score: 61.9
+    kin_score: 62.8
     mcp: &id031
       status: none
     slug: servicenow
@@ -618,10 +618,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.5
+    agent_readiness: 54.2
     band: exemplar
     in_catalog: true
-    kin_score: 71.4
+    kin_score: 68.7
     mcp: &id033
       source: https://github.com/useshortcut/mcp-server-shortcut
       status: verified
@@ -649,10 +649,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id035
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -680,10 +680,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 36.6
     band: exemplar
     in_catalog: true
-    kin_score: 72.4
+    kin_score: 77.2
     mcp: &id037
       status: none
     slug: zendesk
@@ -710,10 +710,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.8
+    agent_readiness: 57.6
     band: strong
     in_catalog: true
-    kin_score: 57.1
+    kin_score: 63.4
     mcp: &id039
       source: https://developers.zoom.us/docs/mcp/
       status: verified
@@ -739,10 +739,10 @@ noindex: false
 permalink: /applications/incident-status-pages/incident-io/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 55.3
+  agent_readiness: 58.8
   band: exemplar
   in_catalog: true
-  kin_score: 72.5
+  kin_score: 79.6
   mcp: *id001
   name: Asana
   slug: asana
@@ -750,10 +750,10 @@ providers:
   tags: *id002
   url: /providers/asana/
 - agent_band: agent-aware
-  agent_readiness: 19.7
-  band: thin
+  agent_readiness: 20.0
+  band: strong
   in_catalog: true
-  kin_score: 36.0
+  kin_score: 57.6
   mcp: *id003
   name: Atlassian Statuspage
   slug: statuspage
@@ -761,10 +761,10 @@ providers:
   tags: *id004
   url: /providers/statuspage/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id005
   name: AWS
   slug: amazon-web-services
@@ -772,7 +772,7 @@ providers:
   tags: *id006
   url: /providers/amazon-web-services/
 - agent_band: agent-ready
-  agent_readiness: 60.9
+  agent_readiness: 58.4
   band: strong
   in_catalog: true
   kin_score: 60.5
@@ -783,10 +783,10 @@ providers:
   tags: *id008
   url: /providers/backstage/
 - agent_band: agent-ready
-  agent_readiness: 54.3
+  agent_readiness: 53.8
   band: exemplar
   in_catalog: true
-  kin_score: 72.7
+  kin_score: 72.3
   mcp: *id009
   name: BigPanda
   slug: bigpanda
@@ -794,10 +794,10 @@ providers:
   tags: *id010
   url: /providers/bigpanda/
 - agent_band: agent-ready
-  agent_readiness: 55.8
+  agent_readiness: 58.1
   band: exemplar
   in_catalog: true
-  kin_score: 72.6
+  kin_score: 72.5
   mcp: *id011
   name: ClickUp
   slug: clickup
@@ -805,10 +805,10 @@ providers:
   tags: *id012
   url: /providers/clickup/
 - agent_band: agent-ready
-  agent_readiness: 41.4
-  band: thin
+  agent_readiness: 61.3
+  band: strong
   in_catalog: true
-  kin_score: 33.3
+  kin_score: 54.5
   mcp: *id013
   name: Cortex
   slug: cortex-idp
@@ -816,10 +816,10 @@ providers:
   tags: *id014
   url: /providers/cortex-idp/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id015
   name: GitHub
   slug: github
@@ -827,10 +827,10 @@ providers:
   tags: *id016
   url: /providers/github/
 - agent_band: agent-native
-  agent_readiness: 54.5
+  agent_readiness: 67.0
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 83.7
   mcp: *id017
   name: GitLab
   slug: gitlab
@@ -838,10 +838,10 @@ providers:
   tags: *id018
   url: /providers/gitlab/
 - agent_band: agent-ready
-  agent_readiness: 64.4
+  agent_readiness: 68.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.4
+  kin_score: 91.0
   mcp: *id019
   name: Jira
   slug: jira
@@ -849,10 +849,10 @@ providers:
   tags: *id020
   url: /providers/jira/
 - agent_band: agent-ready
-  agent_readiness: 35.2
-  band: developing
+  agent_readiness: 50.7
+  band: strong
   in_catalog: true
-  kin_score: 39.6
+  kin_score: 59.3
   mcp: *id021
   name: Linear
   slug: linear-app
@@ -863,7 +863,7 @@ providers:
   agent_readiness: 26.5
   band: developing
   in_catalog: true
-  kin_score: 48.6
+  kin_score: 49.1
   mcp: *id023
   name: Opsgenie
   slug: opsgenie
@@ -871,10 +871,10 @@ providers:
   tags: *id024
   url: /providers/opsgenie/
 - agent_band: agent-ready
-  agent_readiness: 34.4
+  agent_readiness: 46.8
   band: developing
   in_catalog: true
-  kin_score: 49.0
+  kin_score: 50.6
   mcp: *id025
   name: OpsLevel
   slug: opslevel
@@ -882,10 +882,10 @@ providers:
   tags: *id026
   url: /providers/opslevel/
 - agent_band: agent-ready
-  agent_readiness: 54.4
+  agent_readiness: 62.5
   band: developing
   in_catalog: true
-  kin_score: 52.1
+  kin_score: 53.7
   mcp: *id027
   name: PagerDuty
   slug: pagerduty
@@ -893,10 +893,10 @@ providers:
   tags: *id028
   url: /providers/pagerduty/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id029
   name: Sentry
   slug: sentry-system
@@ -904,10 +904,10 @@ providers:
   tags: *id030
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 42.3
+  agent_readiness: 42.4
   band: strong
   in_catalog: true
-  kin_score: 61.9
+  kin_score: 62.8
   mcp: *id031
   name: ServiceNow
   slug: servicenow
@@ -915,10 +915,10 @@ providers:
   tags: *id032
   url: /providers/servicenow/
 - agent_band: agent-ready
-  agent_readiness: 53.5
+  agent_readiness: 54.2
   band: exemplar
   in_catalog: true
-  kin_score: 71.4
+  kin_score: 68.7
   mcp: *id033
   name: Shortcut
   slug: shortcut-software
@@ -926,10 +926,10 @@ providers:
   tags: *id034
   url: /providers/shortcut-software/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id035
   name: Slack
   slug: slack
@@ -937,10 +937,10 @@ providers:
   tags: *id036
   url: /providers/slack/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 36.6
   band: exemplar
   in_catalog: true
-  kin_score: 72.4
+  kin_score: 77.2
   mcp: *id037
   name: Zendesk
   slug: zendesk
@@ -948,10 +948,10 @@ providers:
   tags: *id038
   url: /providers/zendesk/
 - agent_band: agent-ready
-  agent_readiness: 56.8
+  agent_readiness: 57.6
   band: strong
   in_catalog: true
-  kin_score: 57.1
+  kin_score: 63.4
   mcp: *id039
   name: Zoom
   slug: zoom

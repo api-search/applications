@@ -164,10 +164,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.8
+    agent_readiness: 23.9
     band: thin
     in_catalog: true
-    kin_score: 29.9
+    kin_score: 31.0
     mcp: &id001
       source: https://mcp.apiant.ai/mcp
       status: verified
@@ -198,7 +198,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 30.4
+    kin_score: 30.6
     mcp: &id003
       status: unknown
     slug: bench
@@ -225,10 +225,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.9
+    agent_readiness: 57.9
     band: exemplar
     in_catalog: true
-    kin_score: 72.5
+    kin_score: 72.3
     mcp: &id005
       source: https://docs.birdeye.com/mcp/introduction
       status: verified
@@ -256,10 +256,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.4
+    agent_readiness: 32.0
     band: thin
     in_catalog: true
-    kin_score: 35.4
+    kin_score: 36.3
     mcp: &id007
       status: unknown
     slug: bookkeep-com
@@ -289,7 +289,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.4
+    kin_score: 5.1
     mcp: &id009
       status: unchecked
     slug: brijpay
@@ -315,11 +315,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
+    agent_band: agent-aware
+    agent_readiness: 6.3
     band: emerging
     in_catalog: true
-    kin_score: 11.0
+    kin_score: 19.0
     mcp: &id011
       status: none
     slug: classpass
@@ -375,7 +375,7 @@ integrations:
     agent_readiness: 7.7
     band: developing
     in_catalog: true
-    kin_score: 47.1
+    kin_score: 46.8
     mcp: &id015
       status: none
     slug: equifax
@@ -405,7 +405,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.2
+    kin_score: 12.4
     mcp: &id017
       status: unknown
     slug: fiton
@@ -435,7 +435,7 @@ integrations:
     agent_readiness: 2.5
     band: thin
     in_catalog: true
-    kin_score: 29.6
+    kin_score: 28.2
     mcp: &id019
       status: unknown
     slug: appypie
@@ -462,10 +462,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 11.5
     mcp: &id021
       status: unchecked
     slug: gymsales
@@ -518,10 +518,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 57.2
     band: exemplar
     in_catalog: true
-    kin_score: 91.9
+    kin_score: 94.3
     mcp: &id025
       source: https://developers.hubspot.com/mcp
       status: verified
@@ -548,11 +548,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 6.2
+    agent_band: human-only
+    agent_readiness: 1.3
     band: emerging
     in_catalog: true
-    kin_score: 17.5
+    kin_score: 18.7
     mcp: &id027
       status: unchecked
     slug: keepme
@@ -579,10 +579,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.1
+    agent_readiness: 35.9
     band: strong
     in_catalog: true
-    kin_score: 57.6
+    kin_score: 59.7
     mcp: &id029
       status: none
     slug: kisi
@@ -609,10 +609,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.5
+    agent_readiness: 14.5
     band: emerging
     in_catalog: true
-    kin_score: 22.7
+    kin_score: 23.4
     mcp: &id031
       status: unchecked
     slug: listen360
@@ -639,10 +639,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
-    band: emerging
+    agent_readiness: 2.3
+    band: minimal
     in_catalog: true
-    kin_score: 18.4
+    kin_score: 10.7
     mcp: &id033
       status: none
     slug: nicejob
@@ -669,10 +669,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.1
+    agent_readiness: 37.6
     band: developing
     in_catalog: true
-    kin_score: 42.6
+    kin_score: 42.9
     mcp: &id035
       status: unknown
     slug: nift
@@ -699,10 +699,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.3
-    band: thin
+    agent_readiness: 36.3
+    band: developing
     in_catalog: true
-    kin_score: 37.8
+    kin_score: 53.1
     mcp: &id037
       status: none
     slug: paychex-developer
@@ -729,10 +729,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 40.1
+    agent_readiness: 39.6
     band: strong
     in_catalog: true
-    kin_score: 59.1
+    kin_score: 56.5
     mcp: &id039
       status: none
     slug: podium
@@ -785,10 +785,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 55.0
-    band: developing
+    agent_readiness: 55.6
+    band: strong
     in_catalog: true
-    kin_score: 52.3
+    kin_score: 54.9
     mcp: &id043
       status: unchecked
     slug: truemed
@@ -813,10 +813,10 @@ noindex: false
 permalink: /applications/salon-spa-management/mindbody/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 20.8
+  agent_readiness: 23.9
   band: thin
   in_catalog: true
-  kin_score: 29.9
+  kin_score: 31.0
   mcp: *id001
   name: APIANT (CRMConnect, ShopifyConnect)
   slug: apiant
@@ -827,7 +827,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 30.4
+  kin_score: 30.6
   mcp: *id003
   name: Bench
   slug: bench
@@ -835,10 +835,10 @@ providers:
   tags: *id004
   url: /providers/bench/
 - agent_band: agent-ready
-  agent_readiness: 59.9
+  agent_readiness: 57.9
   band: exemplar
   in_catalog: true
-  kin_score: 72.5
+  kin_score: 72.3
   mcp: *id005
   name: Birdeye
   slug: birdeye
@@ -846,10 +846,10 @@ providers:
   tags: *id006
   url: /providers/birdeye/
 - agent_band: agent-ready
-  agent_readiness: 34.4
+  agent_readiness: 32.0
   band: thin
   in_catalog: true
-  kin_score: 35.4
+  kin_score: 36.3
   mcp: *id007
   name: Bookkeep.com
   slug: bookkeep-com
@@ -860,18 +860,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.4
+  kin_score: 5.1
   mcp: *id009
   name: Brijpay
   slug: brijpay
   status: profiled
   tags: *id010
   url: /providers/brijpay/
-- agent_band: human-only
-  agent_readiness: 0.0
+- agent_band: agent-aware
+  agent_readiness: 6.3
   band: emerging
   in_catalog: true
-  kin_score: 11.0
+  kin_score: 19.0
   mcp: *id011
   name: ClassPass
   slug: classpass
@@ -893,7 +893,7 @@ providers:
   agent_readiness: 7.7
   band: developing
   in_catalog: true
-  kin_score: 47.1
+  kin_score: 46.8
   mcp: *id015
   name: Equifax
   slug: equifax
@@ -904,7 +904,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.2
+  kin_score: 12.4
   mcp: *id017
   name: FitOn
   slug: fiton
@@ -915,7 +915,7 @@ providers:
   agent_readiness: 2.5
   band: thin
   in_catalog: true
-  kin_score: 29.6
+  kin_score: 28.2
   mcp: *id019
   name: Flozic by Appy Pie
   slug: appypie
@@ -923,10 +923,10 @@ providers:
   tags: *id020
   url: /providers/appypie/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 11.5
   mcp: *id021
   name: GymSales
   slug: gymsales
@@ -945,21 +945,21 @@ providers:
   tags: *id024
   url: null
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 57.2
   band: exemplar
   in_catalog: true
-  kin_score: 91.9
+  kin_score: 94.3
   mcp: *id025
   name: HubSpot
   slug: hubspot
   status: profiled
   tags: *id026
   url: /providers/hubspot/
-- agent_band: agent-aware
-  agent_readiness: 6.2
+- agent_band: human-only
+  agent_readiness: 1.3
   band: emerging
   in_catalog: true
-  kin_score: 17.5
+  kin_score: 18.7
   mcp: *id027
   name: Keepme
   slug: keepme
@@ -967,10 +967,10 @@ providers:
   tags: *id028
   url: /providers/keepme/
 - agent_band: agent-ready
-  agent_readiness: 34.1
+  agent_readiness: 35.9
   band: strong
   in_catalog: true
-  kin_score: 57.6
+  kin_score: 59.7
   mcp: *id029
   name: Kisi
   slug: kisi
@@ -978,10 +978,10 @@ providers:
   tags: *id030
   url: /providers/kisi/
 - agent_band: agent-aware
-  agent_readiness: 17.5
+  agent_readiness: 14.5
   band: emerging
   in_catalog: true
-  kin_score: 22.7
+  kin_score: 23.4
   mcp: *id031
   name: Listen360
   slug: listen360
@@ -989,10 +989,10 @@ providers:
   tags: *id032
   url: /providers/listen360/
 - agent_band: human-only
-  agent_readiness: 2.5
-  band: emerging
+  agent_readiness: 2.3
+  band: minimal
   in_catalog: true
-  kin_score: 18.4
+  kin_score: 10.7
   mcp: *id033
   name: NiceJob
   slug: nicejob
@@ -1000,10 +1000,10 @@ providers:
   tags: *id034
   url: /providers/nicejob/
 - agent_band: agent-ready
-  agent_readiness: 38.1
+  agent_readiness: 37.6
   band: developing
   in_catalog: true
-  kin_score: 42.6
+  kin_score: 42.9
   mcp: *id035
   name: Nift
   slug: nift
@@ -1011,10 +1011,10 @@ providers:
   tags: *id036
   url: /providers/nift/
 - agent_band: agent-ready
-  agent_readiness: 29.3
-  band: thin
+  agent_readiness: 36.3
+  band: developing
   in_catalog: true
-  kin_score: 37.8
+  kin_score: 53.1
   mcp: *id037
   name: Paychex
   slug: paychex-developer
@@ -1022,10 +1022,10 @@ providers:
   tags: *id038
   url: /providers/paychex-developer/
 - agent_band: agent-native
-  agent_readiness: 40.1
+  agent_readiness: 39.6
   band: strong
   in_catalog: true
-  kin_score: 59.1
+  kin_score: 56.5
   mcp: *id039
   name: Podium
   slug: podium
@@ -1044,10 +1044,10 @@ providers:
   tags: *id042
   url: null
 - agent_band: agent-native
-  agent_readiness: 55.0
-  band: developing
+  agent_readiness: 55.6
+  band: strong
   in_catalog: true
-  kin_score: 52.3
+  kin_score: 54.9
   mcp: *id043
   name: Truemed
   slug: truemed

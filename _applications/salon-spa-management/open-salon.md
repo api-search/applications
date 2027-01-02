@@ -44,10 +44,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.3
-    band: thin
+    agent_readiness: 32.7
+    band: developing
     in_catalog: true
-    kin_score: 38.6
+    kin_score: 41.0
     mcp: &id001
       source: https://github.com/cloudflare/mcp-server-cloudflare
       status: verified
@@ -78,7 +78,7 @@ integrations:
     agent_readiness: 69.4
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 89.9
     mcp: &id003
       source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
       status: verified
@@ -104,10 +104,10 @@ noindex: false
 permalink: /applications/salon-spa-management/open-salon/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 30.3
-  band: thin
+  agent_readiness: 32.7
+  band: developing
   in_catalog: true
-  kin_score: 38.6
+  kin_score: 41.0
   mcp: *id001
   name: Cloudflare D1
   slug: cloudflare-d1
@@ -118,7 +118,7 @@ providers:
   agent_readiness: 69.4
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 89.9
   mcp: *id003
   name: Cloudflare Workers
   slug: cloudflare

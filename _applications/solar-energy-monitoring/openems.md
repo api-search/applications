@@ -86,11 +86,11 @@ integrations:
     via_parent: Home Energy
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.4
+    agent_band: agent-ready
+    agent_readiness: 33.5
     band: thin
     in_catalog: true
-    kin_score: 26.8
+    kin_score: 37.7
     mcp: &id001
       status: none
     slug: awattar
@@ -120,7 +120,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.0
+    kin_score: 5.3
     mcp: &id003
       status: none
     slug: byd
@@ -147,10 +147,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.0
+    kin_score: 9.1
     mcp: &id005
       status: unchecked
     slug: corrently
@@ -177,10 +177,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.7
+    agent_readiness: 16.3
     band: thin
     in_catalog: true
-    kin_score: 30.3
+    kin_score: 30.7
     mcp: &id007
       status: unchecked
     slug: discovergy
@@ -207,10 +207,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.4
+    kin_score: 7.6
     mcp: &id009
       status: unchecked
     slug: ews-schoenau
@@ -240,7 +240,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.3
+    kin_score: 12.6
     mcp: &id011
       status: none
     slug: fronius
@@ -270,7 +270,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.5
+    kin_score: 2.6
     mcp: &id013
       status: unchecked
     slug: goodwe
@@ -300,7 +300,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.1
+    kin_score: 3.4
     mcp: &id015
       status: unknown
     slug: groupe-e
@@ -330,7 +330,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.6
+    kin_score: 13.6
     mcp: &id017
       status: unknown
     slug: huawei-fusionsolar
@@ -357,10 +357,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.4
+    agent_readiness: 37.9
     band: strong
     in_catalog: true
-    kin_score: 63.3
+    kin_score: 64.8
     mcp: &id019
       source: https://github.com/influxdata/influxdb3_mcp_server
       status: verified
@@ -391,7 +391,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.9
+    kin_score: 7.8
     mcp: &id021
       status: unchecked
     slug: kaco-new-energy
@@ -418,10 +418,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.3
+    kin_score: 11.4
     mcp: &id023
       status: unchecked
     slug: kostal
@@ -451,7 +451,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.9
+    kin_score: 6.3
     mcp: &id025
       status: unchecked
     slug: luox-energy
@@ -478,10 +478,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.4
-    band: thin
+    agent_readiness: 28.2
+    band: developing
     in_catalog: true
-    kin_score: 28.3
+    kin_score: 42.1
     mcp: &id027
       status: none
     slug: open-meteo
@@ -511,7 +511,7 @@ integrations:
     agent_readiness: 5.3
     band: emerging
     in_catalog: true
-    kin_score: 19.5
+    kin_score: 17.1
     mcp: &id029
       status: unknown
     slug: opendtu
@@ -541,7 +541,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.5
+    kin_score: 2.7
     mcp: &id031
       status: unchecked
     slug: pylontech
@@ -571,7 +571,7 @@ integrations:
     agent_readiness: 0.7
     band: minimal
     in_catalog: true
-    kin_score: 10.6
+    kin_score: 10.9
     mcp: &id033
       status: unknown
     slug: rabotenergy
@@ -597,11 +597,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.4
+    agent_band: agent-aware
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.0
     mcp: &id035
       source: https://shelly-api-docs.shelly.cloud/mcp
       status: verified
@@ -632,7 +632,7 @@ integrations:
     agent_readiness: 14.5
     band: thin
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 32.9
     mcp: &id037
       status: unknown
     slug: sma-solar
@@ -662,7 +662,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.9
+    kin_score: 16.1
     mcp: &id039
       status: unchecked
     slug: solar-log
@@ -688,11 +688,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.5
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 35.5
+    band: strong
     in_catalog: true
-    kin_score: 42.7
+    kin_score: 55.3
     mcp: &id041
       status: none
     slug: solar-edge
@@ -722,7 +722,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.7
+    kin_score: 8.9
     mcp: &id043
       status: unchecked
     slug: stadtwerk-hassfurt
@@ -752,7 +752,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.0
+    kin_score: 9.4
     mcp: &id045
       status: unchecked
     slug: sungrow
@@ -782,7 +782,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.5
+    kin_score: 7.5
     mcp: &id047
       status: unchecked
     slug: swisspower
@@ -812,7 +812,7 @@ integrations:
     agent_readiness: 31.2
     band: developing
     in_catalog: true
-    kin_score: 46.9
+    kin_score: 47.8
     mcp: &id049
       status: unknown
     slug: tesla-energy
@@ -842,13 +842,13 @@ integrations:
     agent_readiness: 25.6
     band: developing
     in_catalog: true
-    kin_score: 49.5
+    kin_score: 50.1
     mcp: &id051
       status: none
     slug: tibber
     status: profiled
     tags: &id052
-    - ElectricityPricing
+    - Electricity Pricing
     - Energy
     - Smart Home
     - Smart Meter
@@ -872,7 +872,7 @@ integrations:
     agent_readiness: 27.5
     band: thin
     in_catalog: true
-    kin_score: 33.9
+    kin_score: 35.6
     mcp: &id053
       status: none
     slug: victron-energy
@@ -896,11 +896,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/solar-energy-monitoring/openems/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 28.4
+- agent_band: agent-ready
+  agent_readiness: 33.5
   band: thin
   in_catalog: true
-  kin_score: 26.8
+  kin_score: 37.7
   mcp: *id001
   name: aWATTar
   slug: awattar
@@ -911,7 +911,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.0
+  kin_score: 5.3
   mcp: *id003
   name: BYD
   slug: byd
@@ -919,10 +919,10 @@ providers:
   tags: *id004
   url: /providers/byd/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.0
+  kin_score: 9.1
   mcp: *id005
   name: Corrently (STROMDAO)
   slug: corrently
@@ -930,10 +930,10 @@ providers:
   tags: *id006
   url: /providers/corrently/
 - agent_band: agent-aware
-  agent_readiness: 18.7
+  agent_readiness: 16.3
   band: thin
   in_catalog: true
-  kin_score: 30.3
+  kin_score: 30.7
   mcp: *id007
   name: Discovergy (inexogy)
   slug: discovergy
@@ -941,10 +941,10 @@ providers:
   tags: *id008
   url: /providers/discovergy/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.4
+  kin_score: 7.6
   mcp: *id009
   name: EWS Elektrizitaetswerke Schoenau
   slug: ews-schoenau
@@ -955,7 +955,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.3
+  kin_score: 12.6
   mcp: *id011
   name: Fronius
   slug: fronius
@@ -966,7 +966,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.5
+  kin_score: 2.6
   mcp: *id013
   name: GoodWe
   slug: goodwe
@@ -977,7 +977,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.1
+  kin_score: 3.4
   mcp: *id015
   name: Groupe E
   slug: groupe-e
@@ -988,7 +988,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.6
+  kin_score: 13.6
   mcp: *id017
   name: Huawei FusionSolar
   slug: huawei-fusionsolar
@@ -996,10 +996,10 @@ providers:
   tags: *id018
   url: /providers/huawei-fusionsolar/
 - agent_band: agent-ready
-  agent_readiness: 34.4
+  agent_readiness: 37.9
   band: strong
   in_catalog: true
-  kin_score: 63.3
+  kin_score: 64.8
   mcp: *id019
   name: InfluxDB
   slug: influxdata
@@ -1010,7 +1010,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.9
+  kin_score: 7.8
   mcp: *id021
   name: KACO new energy
   slug: kaco-new-energy
@@ -1018,10 +1018,10 @@ providers:
   tags: *id022
   url: /providers/kaco-new-energy/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.3
+  kin_score: 11.4
   mcp: *id023
   name: KOSTAL Solar Electric
   slug: kostal
@@ -1032,7 +1032,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.9
+  kin_score: 6.3
   mcp: *id025
   name: Luox Energy
   slug: luox-energy
@@ -1040,10 +1040,10 @@ providers:
   tags: *id026
   url: /providers/luox-energy/
 - agent_band: agent-aware
-  agent_readiness: 17.4
-  band: thin
+  agent_readiness: 28.2
+  band: developing
   in_catalog: true
-  kin_score: 28.3
+  kin_score: 42.1
   mcp: *id027
   name: Open-Meteo
   slug: open-meteo
@@ -1054,7 +1054,7 @@ providers:
   agent_readiness: 5.3
   band: emerging
   in_catalog: true
-  kin_score: 19.5
+  kin_score: 17.1
   mcp: *id029
   name: OpenDTU
   slug: opendtu
@@ -1065,7 +1065,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.5
+  kin_score: 2.7
   mcp: *id031
   name: Pylontech
   slug: pylontech
@@ -1076,18 +1076,18 @@ providers:
   agent_readiness: 0.7
   band: minimal
   in_catalog: true
-  kin_score: 10.6
+  kin_score: 10.9
   mcp: *id033
   name: Rabot Energy
   slug: rabotenergy
   status: profiled
   tags: *id034
   url: /providers/rabotenergy/
-- agent_band: human-only
-  agent_readiness: 4.4
+- agent_band: agent-aware
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.0
   mcp: *id035
   name: Shelly
   slug: shelly
@@ -1098,7 +1098,7 @@ providers:
   agent_readiness: 14.5
   band: thin
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 32.9
   mcp: *id037
   name: SMA Solar Technology
   slug: sma-solar
@@ -1109,18 +1109,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.9
+  kin_score: 16.1
   mcp: *id039
   name: Solar-Log
   slug: solar-log
   status: profiled
   tags: *id040
   url: /providers/solar-log/
-- agent_band: agent-aware
-  agent_readiness: 28.5
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 35.5
+  band: strong
   in_catalog: true
-  kin_score: 42.7
+  kin_score: 55.3
   mcp: *id041
   name: SolarEdge
   slug: solar-edge
@@ -1131,7 +1131,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.7
+  kin_score: 8.9
   mcp: *id043
   name: Stadtwerk Hassfurt
   slug: stadtwerk-hassfurt
@@ -1142,7 +1142,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.0
+  kin_score: 9.4
   mcp: *id045
   name: Sungrow
   slug: sungrow
@@ -1153,7 +1153,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.5
+  kin_score: 7.5
   mcp: *id047
   name: Swisspower
   slug: swisspower
@@ -1164,7 +1164,7 @@ providers:
   agent_readiness: 31.2
   band: developing
   in_catalog: true
-  kin_score: 46.9
+  kin_score: 47.8
   mcp: *id049
   name: Tesla Powerwall
   slug: tesla-energy
@@ -1175,7 +1175,7 @@ providers:
   agent_readiness: 25.6
   band: developing
   in_catalog: true
-  kin_score: 49.5
+  kin_score: 50.1
   mcp: *id051
   name: Tibber
   slug: tibber
@@ -1186,7 +1186,7 @@ providers:
   agent_readiness: 27.5
   band: thin
   in_catalog: true
-  kin_score: 33.9
+  kin_score: 35.6
   mcp: *id053
   name: Victron Energy
   slug: victron-energy

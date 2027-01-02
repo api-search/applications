@@ -65,11 +65,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.6
+    agent_band: agent-ready
+    agent_readiness: 34.3
     band: thin
     in_catalog: true
-    kin_score: 35.2
+    kin_score: 35.7
     mcp: &id001
       source: https://github.com/bitwarden/mcp-server
       status: verified
@@ -97,10 +97,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.2
+    agent_readiness: 22.2
     band: developing
     in_catalog: true
-    kin_score: 39.4
+    kin_score: 47.0
     mcp: &id003
       status: none
     slug: duckduckgo
@@ -126,11 +126,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 20.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 29.6
+    band: strong
     in_catalog: true
-    kin_score: 34.7
+    kin_score: 66.0
     mcp: &id005
       status: none
     slug: duo-security
@@ -157,10 +157,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id007
       source: https://github.com/google/mcp
       status: verified
@@ -188,10 +188,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.8
-    band: developing
+    agent_readiness: 55.4
+    band: strong
     in_catalog: true
-    kin_score: 49.5
+    kin_score: 60.8
     mcp: &id009
       status: none
     slug: have-i-been-pwned
@@ -218,10 +218,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.0
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 58.0
+    kin_score: 60.1
     mcp: &id011
       status: none
     slug: yubico
@@ -245,11 +245,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/password-manager/vaultwarden/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 26.6
+- agent_band: agent-ready
+  agent_readiness: 34.3
   band: thin
   in_catalog: true
-  kin_score: 35.2
+  kin_score: 35.7
   mcp: *id001
   name: Bitwarden
   slug: bitwarden
@@ -257,21 +257,21 @@ providers:
   tags: *id002
   url: /providers/bitwarden/
 - agent_band: agent-aware
-  agent_readiness: 20.2
+  agent_readiness: 22.2
   band: developing
   in_catalog: true
-  kin_score: 39.4
+  kin_score: 47.0
   mcp: *id003
   name: DuckDuckGo
   slug: duckduckgo
   status: profiled
   tags: *id004
   url: /providers/duckduckgo/
-- agent_band: agent-aware
-  agent_readiness: 20.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 29.6
+  band: strong
   in_catalog: true
-  kin_score: 34.7
+  kin_score: 66.0
   mcp: *id005
   name: Duo Security
   slug: duo-security
@@ -279,10 +279,10 @@ providers:
   tags: *id006
   url: /providers/duo-security/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id007
   name: Google
   slug: google
@@ -290,10 +290,10 @@ providers:
   tags: *id008
   url: /providers/google/
 - agent_band: agent-ready
-  agent_readiness: 31.8
-  band: developing
+  agent_readiness: 55.4
+  band: strong
   in_catalog: true
-  kin_score: 49.5
+  kin_score: 60.8
   mcp: *id009
   name: Have I Been Pwned
   slug: have-i-been-pwned
@@ -301,10 +301,10 @@ providers:
   tags: *id010
   url: /providers/have-i-been-pwned/
 - agent_band: agent-aware
-  agent_readiness: 25.0
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 58.0
+  kin_score: 60.1
   mcp: *id011
   name: Yubico
   slug: yubico

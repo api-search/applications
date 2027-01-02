@@ -122,10 +122,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id005
       source: https://github.com/awslabs/mcp
       status: verified
@@ -152,11 +152,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id017
       status: none
     slug: facebook
@@ -213,10 +213,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id002
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id019
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -259,10 +259,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.1
+    agent_readiness: 30.9
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 56.0
     mcp: &id003
       status: none
     slug: accela
@@ -289,10 +289,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.1
+    kin_score: 5.4
     mcp: &id007
       status: unchecked
     slug: bigbelly
@@ -344,11 +344,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 30.5
+    agent_band: agent-aware
+    agent_readiness: 12.7
     band: emerging
     in_catalog: true
-    kin_score: 23.3
+    kin_score: 24.5
     mcp: &id011
       status: unchecked
     slug: centralsquare
@@ -401,10 +401,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 49.1
+    agent_readiness: 51.4
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.4
     mcp: &id015
       status: none
     slug: esri
@@ -431,10 +431,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.6
-    band: strong
+    agent_readiness: 36.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 67.2
     mcp: &id021
       source: https://github.com/IBM/mcp
       status: verified
@@ -462,10 +462,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.5
+    agent_readiness: 32.1
     band: exemplar
     in_catalog: true
-    kin_score: 71.0
+    kin_score: 72.0
     mcp: &id023
       status: none
     slug: infor
@@ -492,10 +492,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.6
+    agent_readiness: 37.9
     band: exemplar
     in_catalog: true
-    kin_score: 67.7
+    kin_score: 68.1
     mcp: &id025
       source: https://github.com/microsoft/Dataverse-MCP
       status: verified
@@ -523,10 +523,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.1
+    agent_readiness: 59.6
     band: developing
     in_catalog: true
-    kin_score: 48.1
+    kin_score: 48.4
     mcp: &id027
       status: none
     slug: opengov
@@ -553,10 +553,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.8
-    band: exemplar
+    agent_readiness: 42.4
+    band: strong
     in_catalog: true
-    kin_score: 70.4
+    kin_score: 64.4
     mcp: &id029
       source: https://github.com/oracle/mcp
       status: verified
@@ -584,10 +584,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.2
+    kin_score: 6.6
     mcp: &id031
       status: unchecked
     slug: pubworks
@@ -617,7 +617,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.1
+    kin_score: 15.7
     mcp: &id033
       status: unknown
     slug: tyler-technologies
@@ -647,7 +647,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 7.9
+    kin_score: 8.2
     mcp: &id035
       status: none
     slug: verint-systems
@@ -673,10 +673,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 14.4
-    band: thin
+    agent_readiness: 16.7
+    band: emerging
     in_catalog: true
-    kin_score: 30.0
+    kin_score: 17.5
     mcp: &id037
       status: unchecked
     slug: vueworks
@@ -701,10 +701,10 @@ noindex: false
 permalink: /applications/civic-government-services/seeclickfix-civicplus/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.1
+  agent_readiness: 30.9
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 56.0
   mcp: *id003
   name: Accela Automation
   slug: accela
@@ -712,10 +712,10 @@ providers:
   tags: *id004
   url: /providers/accela/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id005
   name: Amazon Web Services (Mobile Analytics / Amplify)
   slug: amazon-web-services
@@ -723,10 +723,10 @@ providers:
   tags: *id006
   url: /providers/amazon-web-services/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.1
+  kin_score: 5.4
   mcp: *id007
   name: Bigbelly
   slug: bigbelly
@@ -744,11 +744,11 @@ providers:
   status: queued for profiling
   tags: *id010
   url: null
-- agent_band: agent-ready
-  agent_readiness: 30.5
+- agent_band: agent-aware
+  agent_readiness: 12.7
   band: emerging
   in_catalog: true
-  kin_score: 23.3
+  kin_score: 24.5
   mcp: *id011
   name: CentralSquare Technologies
   slug: centralsquare
@@ -767,21 +767,21 @@ providers:
   tags: *id014
   url: null
 - agent_band: agent-ready
-  agent_readiness: 49.1
+  agent_readiness: 51.4
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.4
   mcp: *id015
   name: Esri ArcGIS
   slug: esri
   status: profiled
   tags: *id016
   url: /providers/esri/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id017
   name: Facebook
   slug: facebook
@@ -789,10 +789,10 @@ providers:
   tags: *id018
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id019
   name: Firebase
   slug: google-firebase
@@ -800,10 +800,10 @@ providers:
   tags: *id020
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 35.6
-  band: strong
+  agent_readiness: 36.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 67.2
   mcp: *id021
   name: IBM (Maximo)
   slug: ibm
@@ -811,10 +811,10 @@ providers:
   tags: *id022
   url: /providers/ibm/
 - agent_band: agent-ready
-  agent_readiness: 32.5
+  agent_readiness: 32.1
   band: exemplar
   in_catalog: true
-  kin_score: 71.0
+  kin_score: 72.0
   mcp: *id023
   name: Infor
   slug: infor
@@ -822,10 +822,10 @@ providers:
   tags: *id024
   url: /providers/infor/
 - agent_band: agent-ready
-  agent_readiness: 37.6
+  agent_readiness: 37.9
   band: exemplar
   in_catalog: true
-  kin_score: 67.7
+  kin_score: 68.1
   mcp: *id025
   name: Microsoft Dynamics
   slug: microsoft-dynamics-365
@@ -833,10 +833,10 @@ providers:
   tags: *id026
   url: /providers/microsoft-dynamics-365/
 - agent_band: agent-native
-  agent_readiness: 60.1
+  agent_readiness: 59.6
   band: developing
   in_catalog: true
-  kin_score: 48.1
+  kin_score: 48.4
   mcp: *id027
   name: OpenGov
   slug: opengov
@@ -844,10 +844,10 @@ providers:
   tags: *id028
   url: /providers/opengov/
 - agent_band: agent-ready
-  agent_readiness: 59.8
-  band: exemplar
+  agent_readiness: 42.4
+  band: strong
   in_catalog: true
-  kin_score: 70.4
+  kin_score: 64.4
   mcp: *id029
   name: Oracle Service Cloud
   slug: oracle
@@ -855,10 +855,10 @@ providers:
   tags: *id030
   url: /providers/oracle/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.2
+  kin_score: 6.6
   mcp: *id031
   name: PubWorks
   slug: pubworks
@@ -869,7 +869,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.1
+  kin_score: 15.7
   mcp: *id033
   name: Tyler Technologies
   slug: tyler-technologies
@@ -880,7 +880,7 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 7.9
+  kin_score: 8.2
   mcp: *id035
   name: Verint (KANA Lagan)
   slug: verint-systems
@@ -888,10 +888,10 @@ providers:
   tags: *id036
   url: /providers/verint-systems/
 - agent_band: agent-aware
-  agent_readiness: 14.4
-  band: thin
+  agent_readiness: 16.7
+  band: emerging
   in_catalog: true
-  kin_score: 30.0
+  kin_score: 17.5
   mcp: *id037
   name: VUEWorks
   slug: vueworks

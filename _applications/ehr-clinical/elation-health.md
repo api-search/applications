@@ -175,7 +175,7 @@ integrations:
     agent_readiness: 1.7
     band: emerging
     in_catalog: true
-    kin_score: 14.9
+    kin_score: 15.2
     mcp: &id001
       status: unknown
     slug: aledade
@@ -205,14 +205,14 @@ integrations:
     agent_readiness: 20.3
     band: developing
     in_catalog: true
-    kin_score: 43.6
+    kin_score: 43.3
     mcp: &id003
       status: unchecked
     slug: awell
     status: profiled
     tags: &id004
     - Artificial Intelligence
-    - CareOps
+    - Care Ops
     - Healthcare
     - Platform
     url: /providers/awell/
@@ -232,10 +232,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.6
-    band: exemplar
+    agent_readiness: 34.9
+    band: strong
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 66.2
     mcp: &id005
       status: none
     slug: candid-health
@@ -265,7 +265,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.7
+    kin_score: 10.1
     mcp: &id007
       status: unchecked
     slug: cozeva
@@ -291,11 +291,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 7.4
+    agent_band: human-only
+    agent_readiness: 4.4
     band: emerging
     in_catalog: true
-    kin_score: 16.7
+    kin_score: 14.0
     mcp: &id009
       status: unchecked
     slug: flexscanmd
@@ -322,10 +322,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.4
+    agent_readiness: 18.3
     band: thin
     in_catalog: true
-    kin_score: 31.8
+    kin_score: 31.7
     mcp: &id011
       status: unchecked
     slug: formdr
@@ -355,7 +355,7 @@ integrations:
     agent_readiness: 10.6
     band: emerging
     in_catalog: true
-    kin_score: 25.4
+    kin_score: 25.5
     mcp: &id013
       status: unchecked
     slug: fullscript
@@ -385,7 +385,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 26.0
+    kin_score: 26.1
     mcp: &id015
       status: unchecked
     slug: heads-up-health
@@ -415,7 +415,7 @@ integrations:
     agent_readiness: 29.6
     band: thin
     in_catalog: true
-    kin_score: 26.7
+    kin_score: 27.8
     mcp: &id017
       status: unknown
     slug: intakeq
@@ -442,10 +442,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.4
+    agent_readiness: 22.0
     band: developing
     in_catalog: true
-    kin_score: 43.0
+    kin_score: 41.8
     mcp: &id019
       status: unchecked
     slug: keragon
@@ -472,10 +472,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.0
-    band: strong
+    agent_readiness: 43.4
+    band: developing
     in_catalog: true
-    kin_score: 55.0
+    kin_score: 53.5
     mcp: &id021
       status: unchecked
     slug: medsender
@@ -505,7 +505,7 @@ integrations:
     agent_readiness: 32.8
     band: strong
     in_catalog: true
-    kin_score: 65.7
+    kin_score: 62.0
     mcp: &id023
       source: https://mcp.metriport.com/.well-known/oauth-protected-resource
       status: verified
@@ -532,11 +532,11 @@ integrations:
     via_parent: Process Automation Governance
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.5
+    agent_band: agent-ready
+    agent_readiness: 31.7
     band: developing
     in_catalog: true
-    kin_score: 47.0
+    kin_score: 46.3
     mcp: &id025
       status: none
     slug: morf
@@ -566,7 +566,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.7
+    kin_score: 13.1
     mcp: &id027
       status: unchecked
     slug: nsight-health
@@ -596,7 +596,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.5
+    kin_score: 11.7
     mcp: &id029
       status: unchecked
     slug: prevounce
@@ -623,10 +623,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.6
+    agent_readiness: 10.6
     band: minimal
     in_catalog: true
-    kin_score: 4.4
+    kin_score: 4.8
     mcp: &id031
       status: unchecked
     slug: rater8
@@ -653,10 +653,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.7
+    agent_readiness: 24.3
     band: developing
     in_catalog: true
-    kin_score: 40.7
+    kin_score: 41.5
     mcp: &id033
       status: unchecked
     slug: talkie-ai
@@ -665,7 +665,7 @@ integrations:
     - Artificial Intelligence
     - Company
     - Healthcare
-    - MedicalReceptionist
+    - Medical Receptionist
     url: /providers/talkie-ai/
   layer: domain
   name: Talkie.ai
@@ -683,10 +683,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.6
     mcp: &id035
       status: unchecked
     slug: thoroughcare
@@ -710,10 +710,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 16.8
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 23.8
+    kin_score: 25.1
     mcp: &id037
       status: unknown
     slug: updox
@@ -740,10 +740,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 33.5
     band: thin
     in_catalog: true
-    kin_score: 36.5
+    kin_score: 36.8
     mcp: &id039
       status: unchecked
     slug: vaxcare
@@ -773,7 +773,7 @@ integrations:
     agent_readiness: 31.6
     band: strong
     in_catalog: true
-    kin_score: 58.1
+    kin_score: 58.3
     mcp: &id041
       status: none
     slug: weave
@@ -800,10 +800,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.0
+    kin_score: 8.9
     mcp: &id043
       status: unchecked
     slug: yosi-health
@@ -830,10 +830,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 49.4
+    agent_readiness: 52.9
     band: strong
     in_catalog: true
-    kin_score: 55.0
+    kin_score: 55.2
     mcp: &id045
       source: https://api-docs.zocdoc.com/guides
       status: documented
@@ -861,10 +861,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.4
+    agent_readiness: 32.3
     band: strong
     in_catalog: true
-    kin_score: 57.2
+    kin_score: 57.3
     mcp: &id047
       status: none
     slug: zus
@@ -892,7 +892,7 @@ providers:
   agent_readiness: 1.7
   band: emerging
   in_catalog: true
-  kin_score: 14.9
+  kin_score: 15.2
   mcp: *id001
   name: Aledade
   slug: aledade
@@ -903,7 +903,7 @@ providers:
   agent_readiness: 20.3
   band: developing
   in_catalog: true
-  kin_score: 43.6
+  kin_score: 43.3
   mcp: *id003
   name: Awell
   slug: awell
@@ -911,10 +911,10 @@ providers:
   tags: *id004
   url: /providers/awell/
 - agent_band: agent-ready
-  agent_readiness: 36.6
-  band: exemplar
+  agent_readiness: 34.9
+  band: strong
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 66.2
   mcp: *id005
   name: Candid Health
   slug: candid-health
@@ -925,18 +925,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.7
+  kin_score: 10.1
   mcp: *id007
   name: Cozeva
   slug: cozeva
   status: profiled
   tags: *id008
   url: /providers/cozeva/
-- agent_band: agent-aware
-  agent_readiness: 7.4
+- agent_band: human-only
+  agent_readiness: 4.4
   band: emerging
   in_catalog: true
-  kin_score: 16.7
+  kin_score: 14.0
   mcp: *id009
   name: FlexScanMD
   slug: flexscanmd
@@ -944,10 +944,10 @@ providers:
   tags: *id010
   url: /providers/flexscanmd/
 - agent_band: agent-aware
-  agent_readiness: 21.4
+  agent_readiness: 18.3
   band: thin
   in_catalog: true
-  kin_score: 31.8
+  kin_score: 31.7
   mcp: *id011
   name: FormDr
   slug: formdr
@@ -958,7 +958,7 @@ providers:
   agent_readiness: 10.6
   band: emerging
   in_catalog: true
-  kin_score: 25.4
+  kin_score: 25.5
   mcp: *id013
   name: Fullscript
   slug: fullscript
@@ -969,7 +969,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 26.0
+  kin_score: 26.1
   mcp: *id015
   name: Heads Up Health
   slug: heads-up-health
@@ -980,7 +980,7 @@ providers:
   agent_readiness: 29.6
   band: thin
   in_catalog: true
-  kin_score: 26.7
+  kin_score: 27.8
   mcp: *id017
   name: IntakeQ
   slug: intakeq
@@ -988,10 +988,10 @@ providers:
   tags: *id018
   url: /providers/intakeq/
 - agent_band: agent-aware
-  agent_readiness: 20.4
+  agent_readiness: 22.0
   band: developing
   in_catalog: true
-  kin_score: 43.0
+  kin_score: 41.8
   mcp: *id019
   name: Keragon
   slug: keragon
@@ -999,10 +999,10 @@ providers:
   tags: *id020
   url: /providers/keragon/
 - agent_band: agent-ready
-  agent_readiness: 44.0
-  band: strong
+  agent_readiness: 43.4
+  band: developing
   in_catalog: true
-  kin_score: 55.0
+  kin_score: 53.5
   mcp: *id021
   name: Medsender
   slug: medsender
@@ -1013,18 +1013,18 @@ providers:
   agent_readiness: 32.8
   band: strong
   in_catalog: true
-  kin_score: 65.7
+  kin_score: 62.0
   mcp: *id023
   name: Metriport
   slug: metriport
   status: profiled
   tags: *id024
   url: /providers/metriport/
-- agent_band: agent-aware
-  agent_readiness: 27.5
+- agent_band: agent-ready
+  agent_readiness: 31.7
   band: developing
   in_catalog: true
-  kin_score: 47.0
+  kin_score: 46.3
   mcp: *id025
   name: Morf Health
   slug: morf
@@ -1035,7 +1035,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.7
+  kin_score: 13.1
   mcp: *id027
   name: Nsight Health
   slug: nsight-health
@@ -1046,7 +1046,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.5
+  kin_score: 11.7
   mcp: *id029
   name: Prevounce
   slug: prevounce
@@ -1054,10 +1054,10 @@ providers:
   tags: *id030
   url: /providers/prevounce/
 - agent_band: agent-aware
-  agent_readiness: 13.6
+  agent_readiness: 10.6
   band: minimal
   in_catalog: true
-  kin_score: 4.4
+  kin_score: 4.8
   mcp: *id031
   name: rater8
   slug: rater8
@@ -1065,10 +1065,10 @@ providers:
   tags: *id032
   url: /providers/rater8/
 - agent_band: agent-aware
-  agent_readiness: 22.7
+  agent_readiness: 24.3
   band: developing
   in_catalog: true
-  kin_score: 40.7
+  kin_score: 41.5
   mcp: *id033
   name: Talkie.ai
   slug: talkie-ai
@@ -1076,10 +1076,10 @@ providers:
   tags: *id034
   url: /providers/talkie-ai/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.6
   mcp: *id035
   name: ThoroughCare
   slug: thoroughcare
@@ -1087,10 +1087,10 @@ providers:
   tags: *id036
   url: /providers/thoroughcare/
 - agent_band: agent-aware
-  agent_readiness: 16.8
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 23.8
+  kin_score: 25.1
   mcp: *id037
   name: Updox
   slug: updox
@@ -1098,10 +1098,10 @@ providers:
   tags: *id038
   url: /providers/updox/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 33.5
   band: thin
   in_catalog: true
-  kin_score: 36.5
+  kin_score: 36.8
   mcp: *id039
   name: VaxCare
   slug: vaxcare
@@ -1112,7 +1112,7 @@ providers:
   agent_readiness: 31.6
   band: strong
   in_catalog: true
-  kin_score: 58.1
+  kin_score: 58.3
   mcp: *id041
   name: Weave
   slug: weave
@@ -1120,10 +1120,10 @@ providers:
   tags: *id042
   url: /providers/weave/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.0
+  kin_score: 8.9
   mcp: *id043
   name: Yosi Health
   slug: yosi-health
@@ -1131,10 +1131,10 @@ providers:
   tags: *id044
   url: /providers/yosi-health/
 - agent_band: agent-ready
-  agent_readiness: 49.4
+  agent_readiness: 52.9
   band: strong
   in_catalog: true
-  kin_score: 55.0
+  kin_score: 55.2
   mcp: *id045
   name: Zocdoc
   slug: zocdoc
@@ -1142,10 +1142,10 @@ providers:
   tags: *id046
   url: /providers/zocdoc/
 - agent_band: agent-ready
-  agent_readiness: 30.4
+  agent_readiness: 32.3
   band: strong
   in_catalog: true
-  kin_score: 57.2
+  kin_score: 57.3
   mcp: *id047
   name: Zus Health
   slug: zus

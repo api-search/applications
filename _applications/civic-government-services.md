@@ -1223,12 +1223,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 32.1
       apps:
       - SeeClickFix (CivicPlus)
       band: exemplar
       in_catalog: true
-      kin_score: 71.0
+      kin_score: 72.0
       mcp:
         status: none
       name: Infor
@@ -1244,12 +1244,12 @@ stack:
       tier: declared
       url: /providers/infor/
     - agent_band: agent-ready
-      agent_readiness: 35.6
+      agent_readiness: 36.5
       apps:
       - SeeClickFix (CivicPlus)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 67.2
       mcp:
         source: https://github.com/IBM/mcp
         status: verified
@@ -1266,12 +1266,12 @@ stack:
       tier: declared
       url: /providers/ibm/
     - agent_band: agent-native
-      agent_readiness: 60.1
+      agent_readiness: 59.6
       apps:
       - SeeClickFix (CivicPlus)
       band: developing
       in_catalog: true
-      kin_score: 48.1
+      kin_score: 48.4
       mcp:
         status: none
       name: OpenGov
@@ -1287,12 +1287,12 @@ stack:
       tier: declared
       url: /providers/opengov/
     - agent_band: agent-aware
-      agent_readiness: 14.4
+      agent_readiness: 16.7
       apps:
       - SeeClickFix (CivicPlus)
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 30.0
+      kin_score: 17.5
       mcp:
         status: unchecked
       name: VUEWorks
@@ -1308,12 +1308,12 @@ stack:
       tier: declared
       url: /providers/vueworks/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - SeeClickFix (CivicPlus)
       band: minimal
       in_catalog: true
-      kin_score: 6.2
+      kin_score: 6.6
       mcp:
         status: unchecked
       name: PubWorks
@@ -1370,14 +1370,14 @@ stack:
       url: /capabilities/maps-tiles/
       via_parent: Maps & Tiles
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.3
       apps:
       - Decidim
       - FixMyStreet
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 53.8
       mcp:
         status: none
       name: OpenStreetMap
@@ -1394,12 +1394,12 @@ stack:
       tier: declared
       url: /providers/openstreetmap/
     - agent_band: agent-native
-      agent_readiness: 54.4
+      agent_readiness: 64.2
       apps:
       - Decidim
       band: exemplar
       in_catalog: true
-      kin_score: 79.0
+      kin_score: 78.8
       mcp:
         status: none
       name: HERE
@@ -1415,12 +1415,12 @@ stack:
       tier: declared
       url: /providers/here/
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - FixMyStreet
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -1442,7 +1442,7 @@ stack:
       - FixMyStreet
       band: thin
       in_catalog: true
-      kin_score: 28.9
+      kin_score: 29.0
       mcp:
         status: none
       name: Bing Maps
@@ -1466,34 +1466,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.8
+      agent_readiness: 37.9
       apps:
       - SeeClickFix (CivicPlus)
       band: exemplar
       in_catalog: true
-      kin_score: 70.4
-      mcp:
-        source: https://github.com/oracle/mcp
-        status: verified
-      name: Oracle Service Cloud
-      slug: oracle
-      sources:
-      - https://www.civicplus.com/seeclickfix-311-crm/integrations/
-      status: profiled
-      tags:
-      - Cloud
-      - Database
-      - Enterprise
-      - Oracle
-      tier: declared
-      url: /providers/oracle/
-    - agent_band: agent-ready
-      agent_readiness: 37.6
-      apps:
-      - SeeClickFix (CivicPlus)
-      band: exemplar
-      in_catalog: true
-      kin_score: 67.7
+      kin_score: 68.1
       mcp:
         source: https://github.com/microsoft/Dataverse-MCP
         status: verified
@@ -1509,13 +1487,35 @@ stack:
       - Enterprise
       tier: declared
       url: /providers/microsoft-dynamics-365/
+    - agent_band: agent-ready
+      agent_readiness: 42.4
+      apps:
+      - SeeClickFix (CivicPlus)
+      band: strong
+      in_catalog: true
+      kin_score: 64.4
+      mcp:
+        source: https://github.com/oracle/mcp
+        status: verified
+      name: Oracle Service Cloud
+      slug: oracle
+      sources:
+      - https://www.civicplus.com/seeclickfix-311-crm/integrations/
+      status: profiled
+      tags:
+      - Cloud
+      - Database
+      - Enterprise
+      - Oracle
+      tier: declared
+      url: /providers/oracle/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Accela Civic Platform
       band: emerging
       in_catalog: true
-      kin_score: 11.0
+      kin_score: 11.7
       mcp:
         status: unchecked
       name: buildingeye (AgencyCounter)
@@ -1536,7 +1536,7 @@ stack:
       - SeeClickFix (CivicPlus)
       band: minimal
       in_catalog: true
-      kin_score: 7.9
+      kin_score: 8.2
       mcp:
         status: none
       name: Verint (KANA Lagan)
@@ -1559,12 +1559,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.1
+      agent_readiness: 30.9
       apps:
       - SeeClickFix (CivicPlus)
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 56.0
       mcp:
         status: none
       name: Accela Automation
@@ -1579,13 +1579,13 @@ stack:
       - Permitting
       tier: declared
       url: /providers/accela/
-    - agent_band: agent-ready
-      agent_readiness: 30.5
+    - agent_band: agent-aware
+      agent_readiness: 12.7
       apps:
       - SeeClickFix (CivicPlus)
       band: emerging
       in_catalog: true
-      kin_score: 23.3
+      kin_score: 24.5
       mcp:
         status: unchecked
       name: CentralSquare Technologies
@@ -1606,7 +1606,7 @@ stack:
       - SeeClickFix (CivicPlus)
       band: emerging
       in_catalog: true
-      kin_score: 15.1
+      kin_score: 15.7
       mcp:
         status: unknown
       name: Tyler Technologies
@@ -1630,12 +1630,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 28.4
       apps:
       - Decidim
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 44.6
       mcp:
         status: none
       name: Nominatim
@@ -1656,7 +1656,7 @@ stack:
       - FixMyStreet
       band: minimal
       in_catalog: true
-      kin_score: 2.5
+      kin_score: 2.8
       mcp:
         status: unchecked
       name: MapIt (mySociety)
@@ -1680,7 +1680,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Alaveteli
       band: exemplar
@@ -1702,12 +1702,12 @@ stack:
       tier: observed
       url: /providers/stripe/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 22.5
       apps:
       - Accela Civic Platform
       band: developing
       in_catalog: true
-      kin_score: 46.5
+      kin_score: 49.6
       mcp:
         source: https://docs.aciworldwide.com/node/323
         status: verified
@@ -1737,7 +1737,7 @@ stack:
       - Accela Civic Platform
       band: minimal
       in_catalog: true
-      kin_score: 9.3
+      kin_score: 7.7
       mcp:
         status: unchecked
       name: Avolve Software
@@ -1761,12 +1761,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.9
+      agent_readiness: 72.5
       apps:
       - Accela Civic Platform
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 84.5
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -1791,12 +1791,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 49.1
+      agent_readiness: 51.4
       apps:
       - SeeClickFix (CivicPlus)
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.4
       mcp:
         status: none
       name: Esri ArcGIS
@@ -1819,13 +1819,13 @@ stack:
       url: /capabilities/social-networks-community/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - SeeClickFix (CivicPlus)
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id001
         status: none
       name: Facebook
@@ -1849,12 +1849,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - SeeClickFix (CivicPlus)
       band: minimal
       in_catalog: true
-      kin_score: 5.1
+      kin_score: 5.4
       mcp:
         status: unchecked
       name: Bigbelly
@@ -1879,8 +1879,8 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - CONSUL Democracy
       - Decidim
@@ -1889,7 +1889,7 @@ stack:
       - SeeClickFix (CivicPlus)
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook
       slug: facebook
@@ -1902,14 +1902,14 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - CONSUL Democracy
       - Decidim
       - FixMyStreet
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -1928,14 +1928,14 @@ stack:
       tier: observed
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - CONSUL Democracy
       - Decidim
       - Go Vocal (CitizenLab)
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -1960,15 +1960,15 @@ stack:
       url: /capabilities/asset-storage-tiering/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Alaveteli
       - FixMyStreet
       - Go Vocal (CitizenLab)
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1987,12 +1987,12 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Alaveteli
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -2017,12 +2017,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - SeeClickFix (CivicPlus)
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp: &id005
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2039,12 +2039,12 @@ stack:
       tier: observed
       url: /providers/amazon-web-services/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - SeeClickFix (CivicPlus)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2060,13 +2060,13 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - SeeClickFix (CivicPlus)
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook
       slug: facebook
@@ -2082,7 +2082,7 @@ stack:
       - Go Vocal (CitizenLab)
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -2106,12 +2106,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Go Vocal (CitizenLab)
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2128,12 +2128,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - SeeClickFix (CivicPlus)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase
       slug: google-firebase
@@ -2147,9 +2147,9 @@ stack:
       agent_readiness: 18.6
       apps:
       - CONSUL Democracy
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.8
+      kin_score: 27.6
       mcp:
         status: none
       name: Airbrake
@@ -2190,12 +2190,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 25.7
       apps:
       - Decidim
       band: emerging
       in_catalog: true
-      kin_score: 24.3
+      kin_score: 24.1
       mcp:
         source: https://github.com/LibreTranslate/LibreTranslate-MCP
         status: verified
@@ -2220,13 +2220,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - FixMyStreet
       - Go Vocal (CitizenLab)
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -2252,12 +2252,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Alaveteli
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -2281,12 +2281,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 40.4
       apps:
       - Go Vocal (CitizenLab)
       band: exemplar
       in_catalog: true
-      kin_score: 79.6
+      kin_score: 82.0
       mcp:
         status: none
       name: Amazon CloudFront
@@ -2310,12 +2310,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Go Vocal (CitizenLab)
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -2340,12 +2340,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Granicus (govDelivery)
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp: *id005
       name: Amazon Web Services
       slug: amazon-web-services
@@ -2364,12 +2364,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - Go Vocal (CitizenLab)
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -2396,12 +2396,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 48.3
+      agent_readiness: 40.3
       apps:
       - Go Vocal (CitizenLab)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.3
+      kin_score: 67.0
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2429,7 +2429,7 @@ summary:
     unchecked: 10
     verified: 18
   mcp_verified: 18
-  mean_kin_score: 50.1
+  mean_kin_score: 51.2
   observed: 17
   queued: 3
   reference_apps: 8

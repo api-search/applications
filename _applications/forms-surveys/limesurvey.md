@@ -47,10 +47,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id001
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -78,10 +78,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.9
+    agent_readiness: 36.4
     band: exemplar
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 72.8
     mcp: &id003
       status: none
     slug: google-translate
@@ -108,10 +108,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.0
-    band: strong
+    agent_readiness: 41.0
+    band: exemplar
     in_catalog: true
-    kin_score: 64.9
+    kin_score: 66.7
     mcp: &id005
       status: none
     slug: microsoft-exchange
@@ -136,10 +136,10 @@ noindex: false
 permalink: /applications/forms-surveys/limesurvey/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id001
   name: Gmail SMTP (OAuth)
   slug: google-gmail
@@ -147,10 +147,10 @@ providers:
   tags: *id002
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 33.9
+  agent_readiness: 36.4
   band: exemplar
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 72.8
   mcp: *id003
   name: google-translate
   slug: google-translate
@@ -158,10 +158,10 @@ providers:
   tags: *id004
   url: /providers/google-translate/
 - agent_band: agent-ready
-  agent_readiness: 36.0
-  band: strong
+  agent_readiness: 41.0
+  band: exemplar
   in_catalog: true
-  kin_score: 64.9
+  kin_score: 66.7
   mcp: *id005
   name: Microsoft 365 / Exchange Online SMTP
   slug: microsoft-exchange

@@ -904,14 +904,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Firezone
       - NetBird
       - Tailscale
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -930,14 +930,14 @@ stack:
       tier: declared
       url: /providers/okta/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Firezone
       - NetBird
       - Tailscale
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft Entra ID
@@ -955,12 +955,12 @@ stack:
       tier: declared
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 37.2
+      agent_readiness: 37.5
       apps:
       - NetBird
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 70.9
       mcp:
         status: none
       name: Authentik
@@ -975,13 +975,13 @@ stack:
       - LDAP
       tier: declared
       url: /providers/authentik/
-    - agent_band: agent-aware
-      agent_readiness: 25.9
+    - agent_band: agent-native
+      agent_readiness: 57.2
       apps:
       - NetBird
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 54.1
+      kin_score: 69.9
       mcp:
         status: none
       name: Zitadel
@@ -996,34 +996,13 @@ stack:
       - Open Source
       tier: declared
       url: /providers/zitadel/
-    - agent_band: agent-aware
-      agent_readiness: 17.3
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - NetBird
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 35.3
-      mcp:
-        status: none
-      name: Keycloak
-      slug: keycloak
-      sources:
-      - https://docs.netbird.io/selfhosted/identity-providers
-      status: profiled
-      tags:
-      - Authentication
-      - Authorization
-      - Identity and Access Management
-      - OAuth
-      tier: declared
-      url: /providers/keycloak/
-    - agent_band: agent-aware
-      agent_readiness: 20.9
-      apps:
-      - NetBird
-      band: thin
-      in_catalog: true
-      kin_score: 34.7
+      kin_score: 66.0
       mcp:
         status: none
       name: Duo SSO
@@ -1039,12 +1018,12 @@ stack:
       tier: declared
       url: /providers/duo-security/
     - agent_band: agent-ready
-      agent_readiness: 31.3
+      agent_readiness: 48.2
       apps:
       - NetBird
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 33.6
+      kin_score: 66.0
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=jumpcloud
         status: verified
@@ -1061,12 +1040,33 @@ stack:
       tier: declared
       url: /providers/jumpcloud/
     - agent_band: agent-aware
+      agent_readiness: 18.0
+      apps:
+      - NetBird
+      band: developing
+      in_catalog: true
+      kin_score: 48.4
+      mcp:
+        status: none
+      name: Keycloak
+      slug: keycloak
+      sources:
+      - https://docs.netbird.io/selfhosted/identity-providers
+      status: profiled
+      tags:
+      - Authentication
+      - Authorization
+      - Identity and Access Management
+      - OAuth
+      tier: declared
+      url: /providers/keycloak/
+    - agent_band: agent-aware
       agent_readiness: 24.3
       apps:
       - Tailscale
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 31.1
       mcp:
         source: https://github.com/onelogin/onelogin-mcp
         status: verified
@@ -1088,7 +1088,7 @@ stack:
       - NetBird
       band: emerging
       in_catalog: true
-      kin_score: 25.1
+      kin_score: 23.7
       mcp:
         status: none
       name: Pocket ID
@@ -1112,13 +1112,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - NetBird
       - Tailscale
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -1141,7 +1141,7 @@ stack:
       - Tailscale
       band: exemplar
       in_catalog: true
-      kin_score: 78.4
+      kin_score: 76.2
       mcp:
         source: https://www.elastic.co/docs/solutions/search/mcp
         status: verified
@@ -1157,13 +1157,13 @@ stack:
       - Security
       tier: declared
       url: /providers/elastic/
-    - agent_band: agent-ready
-      agent_readiness: 35.3
+    - agent_band: agent-aware
+      agent_readiness: 26.8
       apps:
       - NetBird
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 75.1
       mcp:
         status: none
       name: Amazon Data Firehose
@@ -1179,12 +1179,12 @@ stack:
       tier: declared
       url: /providers/amazon-kinesis-firehose/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 53.6
       apps:
       - Tailscale
       band: strong
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 66.1
       mcp:
         status: none
       name: Splunk (HEC)
@@ -1199,34 +1199,13 @@ stack:
       - Machine Data
       tier: declared
       url: /providers/splunk/
-    - agent_band: agent-aware
-      agent_readiness: 20.2
-      apps:
-      - Tailscale
-      band: developing
-      in_catalog: true
-      kin_score: 51.6
-      mcp:
-        status: none
-      name: Cribl
-      slug: cribl
-      sources:
-      - https://tailscale.com/kb/1255/log-streaming
-      status: profiled
-      tags:
-      - Configuration
-      - Data Lake
-      - Data Pipeline
-      - Data Routing
-      tier: declared
-      url: /providers/cribl/
     - agent_band: agent-ready
-      agent_readiness: 45.7
+      agent_readiness: 55.8
       apps:
       - Tailscale
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 37.3
+      kin_score: 62.0
       mcp:
         source: https://github.com/axiomhq/mcp-server-axiom
         status: verified
@@ -1243,12 +1222,33 @@ stack:
       tier: declared
       url: /providers/axiom-co/
     - agent_band: agent-aware
-      agent_readiness: 24.9
+      agent_readiness: 23.0
+      apps:
+      - Tailscale
+      band: strong
+      in_catalog: true
+      kin_score: 55.0
+      mcp:
+        status: none
+      name: Cribl
+      slug: cribl
+      sources:
+      - https://tailscale.com/kb/1255/log-streaming
+      status: profiled
+      tags:
+      - Configuration
+      - Data Lake
+      - Data Pipeline
+      - Data Routing
+      tier: declared
+      url: /providers/cribl/
+    - agent_band: agent-aware
+      agent_readiness: 28.5
       apps:
       - Tailscale
       band: emerging
       in_catalog: true
-      kin_score: 23.1
+      kin_score: 23.8
       mcp:
         status: none
       name: Vector
@@ -1272,13 +1272,13 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 32.9
       apps:
       - NetBird
       - Tailscale
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 70.9
       mcp:
         status: none
       name: Microsoft Intune
@@ -1295,12 +1295,12 @@ stack:
       tier: declared
       url: /providers/microsoft-intune/
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 37.0
       apps:
       - Tailscale
       band: strong
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 65.0
       mcp:
         source: https://docs.iru.com/en/endpoint/integrations/ai-assistants/iru-mcp
         status: verified
@@ -1310,19 +1310,19 @@ stack:
       - https://tailscale.com/kb/1380/integrations-devices
       status: profiled
       tags:
+      - Apple Management
       - Company
       - Device Management
       - Mobile Device Management
-      - apple-management
       tier: declared
       url: /providers/kandji/
-    - agent_band: agent-aware
-      agent_readiness: 27.4
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - NetBird
       band: strong
       in_catalog: true
-      kin_score: 64.0
+      kin_score: 64.4
       mcp:
         source: https://fleetdm.com/guides/fleet-mcp
         status: documented
@@ -1388,14 +1388,14 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - NetBird
       - Tailscale
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1413,12 +1413,12 @@ stack:
       tier: declared
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Tailscale
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -1435,12 +1435,12 @@ stack:
       tier: declared
       url: /providers/gcp-cloud-storage/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Tailscale
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1462,7 +1462,7 @@ stack:
       - Tailscale
       band: emerging
       in_catalog: true
-      kin_score: 23.4
+      kin_score: 24.0
       mcp:
         status: none
       name: Wasabi
@@ -1483,7 +1483,7 @@ stack:
       - Tailscale
       band: minimal
       in_catalog: true
-      kin_score: 5.7
+      kin_score: 5.4
       mcp:
         status: none
       name: Storj
@@ -1506,14 +1506,14 @@ stack:
       url: /capabilities/threat-detection-response-management/
       via_parent: null
     providers:
-    - agent_band: human-only
-      agent_readiness: 2.5
+    - agent_band: agent-aware
+      agent_readiness: 5.6
       apps:
       - NetBird
       - Tailscale
       band: emerging
       in_catalog: true
-      kin_score: 22.0
+      kin_score: 23.2
       mcp:
         source: https://github.com/Sentinel-One/purple-mcp
         status: verified
@@ -1531,12 +1531,33 @@ stack:
       tier: declared
       url: /providers/sentinelone/
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 52.4
       apps:
       - NetBird
       band: exemplar
       in_catalog: true
-      kin_score: 67.2
+      kin_score: 68.3
+      mcp:
+        status: none
+      name: Huntress
+      slug: huntress
+      sources:
+      - https://docs.netbird.io/manage/access-control/endpoint-detection-and-response
+      status: profiled
+      tags:
+      - Company
+      - Cybersecurity
+      - Managed Detection and Response
+      - Security
+      tier: declared
+      url: /providers/huntress/
+    - agent_band: agent-ready
+      agent_readiness: 36.7
+      apps:
+      - NetBird
+      band: exemplar
+      in_catalog: true
+      kin_score: 67.3
       mcp:
         source: https://github.com/CrowdStrike/falcon-mcp
         status: verified
@@ -1553,33 +1574,12 @@ stack:
       tier: declared
       url: /providers/crowdstrike/
     - agent_band: agent-ready
-      agent_readiness: 55.3
-      apps:
-      - NetBird
-      band: strong
-      in_catalog: true
-      kin_score: 63.5
-      mcp:
-        status: none
-      name: Huntress
-      slug: huntress
-      sources:
-      - https://docs.netbird.io/manage/access-control/endpoint-detection-and-response
-      status: profiled
-      tags:
-      - Company
-      - Cybersecurity
-      - Managed Detection and Response
-      - Security
-      tier: declared
-      url: /providers/huntress/
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 36.1
       apps:
       - Tailscale
       band: strong
       in_catalog: true
-      kin_score: 56.9
+      kin_score: 57.4
       mcp:
         source: https://github.com/panther-labs/mcp-panther
         status: verified
@@ -1596,12 +1596,12 @@ stack:
       tier: declared
       url: /providers/panther/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 4.3
       apps:
       - NetBird
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 17.5
       mcp:
         status: none
       name: Wazuh
@@ -1625,12 +1625,12 @@ stack:
       via_parent: Security Architecture Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 21.0
+      agent_readiness: 25.5
       apps:
       - Headscale
       band: developing
       in_catalog: true
-      kin_score: 40.8
+      kin_score: 45.2
       mcp:
         status: none
       name: Tailscale DERP relay map
@@ -1641,7 +1641,7 @@ stack:
       tags:
       - Mesh Networking
       - VPN
-      - WireGuard
+      - Wire Guard
       - Zero Trust
       tier: observed
       url: /providers/tailscale/
@@ -1656,14 +1656,14 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Firezone
       - NetBird
       - Tailscale
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google / Google Workspace sign-in
@@ -1681,12 +1681,12 @@ stack:
       tier: declared
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Tailscale
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -1703,12 +1703,12 @@ stack:
       tier: declared
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Tailscale
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Sign in with Apple
@@ -1732,12 +1732,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - Mullvad VPN
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp: &id001
         status: none
       name: Google Play Billing
@@ -1761,12 +1761,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - Proton VPN
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp: *id001
       name: Google Play Install Referrer
       slug: google-play
@@ -1785,12 +1785,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Proton VPN
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -1818,7 +1818,7 @@ summary:
     unchecked: 0
     verified: 15
   mcp_verified: 15
-  mean_kin_score: 53.6
+  mean_kin_score: 57.7
   observed: 3
   queued: 0
   reference_apps: 7

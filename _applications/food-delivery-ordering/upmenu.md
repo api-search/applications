@@ -138,10 +138,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 42.8
+    agent_readiness: 45.4
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 73.2
     mcp: &id001
       source: https://github.com/Adyen/adyen-mcp
       status: verified
@@ -172,7 +172,7 @@ integrations:
     agent_readiness: 34.5
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 34.5
     mcp: &id003
       status: none
     slug: affirm
@@ -202,7 +202,7 @@ integrations:
     agent_readiness: 12.8
     band: minimal
     in_catalog: true
-    kin_score: 9.2
+    kin_score: 9.4
     mcp: &id005
       status: none
     slug: afterpay
@@ -229,10 +229,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.4
+    agent_readiness: 31.6
     band: developing
     in_catalog: true
-    kin_score: 43.0
+    kin_score: 44.9
     mcp: &id007
       status: none
     slug: apple-pay
@@ -259,10 +259,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 49.8
+    agent_readiness: 54.7
     band: strong
     in_catalog: true
-    kin_score: 62.1
+    kin_score: 63.0
     mcp: &id009
       status: none
     slug: bancontact
@@ -289,10 +289,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.1
     band: developing
     in_catalog: true
-    kin_score: 41.3
+    kin_score: 47.7
     mcp: &id011
       status: none
     slug: clover
@@ -319,10 +319,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.3
+    agent_readiness: 32.1
     band: thin
     in_catalog: true
-    kin_score: 31.9
+    kin_score: 33.3
     mcp: &id013
       status: none
     slug: cookieyes
@@ -378,7 +378,7 @@ integrations:
     agent_readiness: 29.7
     band: thin
     in_catalog: true
-    kin_score: 35.5
+    kin_score: 34.7
     mcp: &id017
       source: https://developer.duda.co/docs/duda-mcp-server
       status: documented
@@ -405,17 +405,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: emerging
+    in_catalog: true
+    kin_score: 15.9
     mcp: &id019
       status: unchecked
     slug: glovo
-    status: queued for profiling
-    tags: &id020 []
-    url: null
+    status: profiled
+    tags: &id020
+    - Delivery
+    - E-Commerce
+    - Logistics
+    - On-Demand
+    url: /providers/glovo/
   layer: domain
   name: Glovo on Demand
   provider: glovo
@@ -432,10 +436,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id021
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -463,10 +467,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.7
+    agent_readiness: 40.0
     band: strong
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 66.2
     mcp: &id023
       status: none
     slug: google-pay
@@ -493,10 +497,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id025
       status: none
     slug: google-tag-manager
@@ -523,10 +527,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 45.1
+    agent_readiness: 46.9
     band: exemplar
     in_catalog: true
-    kin_score: 73.1
+    kin_score: 68.8
     mcp: &id027
       status: none
     slug: klarna
@@ -553,10 +557,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.1
+    agent_readiness: 44.8
     band: exemplar
     in_catalog: true
-    kin_score: 84.5
+    kin_score: 84.7
     mcp: &id029
       status: none
     slug: lightspeed
@@ -582,11 +586,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id031
       status: none
     slug: facebook
@@ -613,10 +617,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.9
+    agent_readiness: 24.3
     band: thin
     in_catalog: true
-    kin_score: 26.8
+    kin_score: 30.5
     mcp: &id033
       status: none
     slug: ncr
@@ -643,10 +647,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.8
-    band: exemplar
+    agent_readiness: 42.4
+    band: strong
     in_catalog: true
-    kin_score: 70.4
+    kin_score: 64.4
     mcp: &id035
       source: https://github.com/oracle/mcp
       status: verified
@@ -673,11 +677,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id037
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -708,7 +712,7 @@ integrations:
     agent_readiness: 30.2
     band: thin
     in_catalog: true
-    kin_score: 38.9
+    kin_score: 36.3
     mcp: &id039
       source: https://github.com/payu-intrepos/payu-developer-mcp
       status: verified
@@ -735,11 +739,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.3
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 32.1
+    band: developing
     in_catalog: true
-    kin_score: 36.9
+    kin_score: 48.5
     mcp: &id041
       status: none
     slug: przelewy24
@@ -765,17 +769,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: agent-aware
+    agent_readiness: 21.0
+    band: emerging
+    in_catalog: true
+    kin_score: 22.6
     mcp: &id043
       status: unchecked
     slug: relay-delivery
-    status: queued for profiling
-    tags: &id044 []
-    url: null
+    status: profiled
+    tags: &id044
+    - Company
+    - E-Commerce
+    - Logistics
+    - Shipping
+    url: /providers/relay-delivery/
   layer: domain
   name: Relay
   provider: relay-delivery
@@ -795,7 +803,7 @@ integrations:
     agent_readiness: 18.6
     band: thin
     in_catalog: true
-    kin_score: 27.9
+    kin_score: 28.9
     mcp: &id045
       source: https://registry.modelcontextprotocol.io/v0/servers?search=com.shipday&limit=3
       status: verified
@@ -823,10 +831,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 61.5
+    agent_readiness: 65.3
     band: exemplar
     in_catalog: true
-    kin_score: 78.2
+    kin_score: 75.7
     mcp: &id047
       source: https://developer.squareup.com/docs/mcp
       status: verified
@@ -854,10 +862,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 48.5
+    agent_readiness: 48.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.7
+    kin_score: 68.4
     mcp: &id049
       status: none
     slug: squarespace
@@ -884,7 +892,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -914,17 +922,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: agent-aware
+    agent_readiness: 16.9
+    band: thin
+    in_catalog: true
+    kin_score: 37.0
     mcp: &id053
       status: unchecked
     slug: stuart
-    status: queued for profiling
-    tags: &id054 []
-    url: null
+    status: profiled
+    tags: &id054
+    - Company
+    - Delivery
+    - E-Commerce
+    - Logistics
+    url: /providers/stuart/
   layer: domain
   name: Stuart
   provider: stuart
@@ -941,10 +953,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.8
-    band: exemplar
+    agent_readiness: 38.3
+    band: strong
     in_catalog: true
-    kin_score: 68.3
+    kin_score: 65.1
     mcp: &id055
       status: none
     slug: toast
@@ -970,11 +982,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.6
-    band: emerging
+    agent_band: agent-ready
+    agent_readiness: 28.6
+    band: thin
     in_catalog: true
-    kin_score: 24.4
+    kin_score: 34.6
     mcp: &id057
       status: none
     slug: uber-direct
@@ -1001,10 +1013,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.2
+    agent_readiness: 46.0
     band: thin
     in_catalog: true
-    kin_score: 35.5
+    kin_score: 35.8
     mcp: &id059
       source: https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp
       status: verified
@@ -1035,7 +1047,7 @@ integrations:
     agent_readiness: 26.2
     band: thin
     in_catalog: true
-    kin_score: 38.0
+    kin_score: 37.8
     mcp: &id061
       status: none
     slug: wolt
@@ -1062,10 +1074,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.9
+    agent_readiness: 31.6
     band: developing
     in_catalog: true
-    kin_score: 46.6
+    kin_score: 46.9
     mcp: &id063
       source: https://github.com/WordPress/mcp-adapter
       status: verified
@@ -1091,10 +1103,10 @@ noindex: false
 permalink: /applications/food-delivery-ordering/upmenu/
 providers:
 - agent_band: agent-native
-  agent_readiness: 42.8
+  agent_readiness: 45.4
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 73.2
   mcp: *id001
   name: Adyen
   slug: adyen
@@ -1105,7 +1117,7 @@ providers:
   agent_readiness: 34.5
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 34.5
   mcp: *id003
   name: Affirm
   slug: affirm
@@ -1116,7 +1128,7 @@ providers:
   agent_readiness: 12.8
   band: minimal
   in_catalog: true
-  kin_score: 9.2
+  kin_score: 9.4
   mcp: *id005
   name: Afterpay
   slug: afterpay
@@ -1124,10 +1136,10 @@ providers:
   tags: *id006
   url: /providers/afterpay/
 - agent_band: agent-ready
-  agent_readiness: 30.4
+  agent_readiness: 31.6
   band: developing
   in_catalog: true
-  kin_score: 43.0
+  kin_score: 44.9
   mcp: *id007
   name: Apple Pay
   slug: apple-pay
@@ -1135,10 +1147,10 @@ providers:
   tags: *id008
   url: /providers/apple-pay/
 - agent_band: agent-native
-  agent_readiness: 49.8
+  agent_readiness: 54.7
   band: strong
   in_catalog: true
-  kin_score: 62.1
+  kin_score: 63.0
   mcp: *id009
   name: Bancontact
   slug: bancontact
@@ -1146,10 +1158,10 @@ providers:
   tags: *id010
   url: /providers/bancontact/
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.1
   band: developing
   in_catalog: true
-  kin_score: 41.3
+  kin_score: 47.7
   mcp: *id011
   name: Clover
   slug: clover
@@ -1157,10 +1169,10 @@ providers:
   tags: *id012
   url: /providers/clover/
 - agent_band: agent-ready
-  agent_readiness: 29.3
+  agent_readiness: 32.1
   band: thin
   in_catalog: true
-  kin_score: 31.9
+  kin_score: 33.3
   mcp: *id013
   name: CookieYes
   slug: cookieyes
@@ -1182,29 +1194,29 @@ providers:
   agent_readiness: 29.7
   band: thin
   in_catalog: true
-  kin_score: 35.5
+  kin_score: 34.7
   mcp: *id017
   name: Duda
   slug: duda
   status: profiled
   tags: *id018
   url: /providers/duda/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: emerging
+  in_catalog: true
+  kin_score: 15.9
   mcp: *id019
   name: Glovo on Demand
   slug: glovo
-  status: queued for profiling
+  status: profiled
   tags: *id020
-  url: null
+  url: /providers/glovo/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id021
   name: Google Analytics
   slug: google-analytics
@@ -1212,10 +1224,10 @@ providers:
   tags: *id022
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 39.7
+  agent_readiness: 40.0
   band: strong
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 66.2
   mcp: *id023
   name: Google Pay
   slug: google-pay
@@ -1223,10 +1235,10 @@ providers:
   tags: *id024
   url: /providers/google-pay/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id025
   name: Google Tag Manager
   slug: google-tag-manager
@@ -1234,10 +1246,10 @@ providers:
   tags: *id026
   url: /providers/google-tag-manager/
 - agent_band: agent-native
-  agent_readiness: 45.1
+  agent_readiness: 46.9
   band: exemplar
   in_catalog: true
-  kin_score: 73.1
+  kin_score: 68.8
   mcp: *id027
   name: Klarna
   slug: klarna
@@ -1245,21 +1257,21 @@ providers:
   tags: *id028
   url: /providers/klarna/
 - agent_band: agent-ready
-  agent_readiness: 42.1
+  agent_readiness: 44.8
   band: exemplar
   in_catalog: true
-  kin_score: 84.5
+  kin_score: 84.7
   mcp: *id029
   name: Lightspeed
   slug: lightspeed
   status: profiled
   tags: *id030
   url: /providers/lightspeed/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id031
   name: Meta
   slug: facebook
@@ -1267,10 +1279,10 @@ providers:
   tags: *id032
   url: /providers/facebook/
 - agent_band: agent-aware
-  agent_readiness: 23.9
+  agent_readiness: 24.3
   band: thin
   in_catalog: true
-  kin_score: 26.8
+  kin_score: 30.5
   mcp: *id033
   name: NCR Aloha
   slug: ncr
@@ -1278,21 +1290,21 @@ providers:
   tags: *id034
   url: /providers/ncr/
 - agent_band: agent-ready
-  agent_readiness: 59.8
-  band: exemplar
+  agent_readiness: 42.4
+  band: strong
   in_catalog: true
-  kin_score: 70.4
+  kin_score: 64.4
   mcp: *id035
   name: Oracle Simphony
   slug: oracle
   status: profiled
   tags: *id036
   url: /providers/oracle/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id037
   name: PayPal
   slug: paypal
@@ -1303,40 +1315,40 @@ providers:
   agent_readiness: 30.2
   band: thin
   in_catalog: true
-  kin_score: 38.9
+  kin_score: 36.3
   mcp: *id039
   name: PayU
   slug: payu
   status: profiled
   tags: *id040
   url: /providers/payu/
-- agent_band: agent-aware
-  agent_readiness: 26.3
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 32.1
+  band: developing
   in_catalog: true
-  kin_score: 36.9
+  kin_score: 48.5
   mcp: *id041
   name: Przelewy24
   slug: przelewy24
   status: profiled
   tags: *id042
   url: /providers/przelewy24/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: agent-aware
+  agent_readiness: 21.0
+  band: emerging
+  in_catalog: true
+  kin_score: 22.6
   mcp: *id043
   name: Relay
   slug: relay-delivery
-  status: queued for profiling
+  status: profiled
   tags: *id044
-  url: null
+  url: /providers/relay-delivery/
 - agent_band: agent-aware
   agent_readiness: 18.6
   band: thin
   in_catalog: true
-  kin_score: 27.9
+  kin_score: 28.9
   mcp: *id045
   name: ShipDay
   slug: shipday
@@ -1344,10 +1356,10 @@ providers:
   tags: *id046
   url: /providers/shipday/
 - agent_band: agent-native
-  agent_readiness: 61.5
+  agent_readiness: 65.3
   band: exemplar
   in_catalog: true
-  kin_score: 78.2
+  kin_score: 75.7
   mcp: *id047
   name: Square
   slug: square
@@ -1355,10 +1367,10 @@ providers:
   tags: *id048
   url: /providers/square/
 - agent_band: agent-native
-  agent_readiness: 48.5
+  agent_readiness: 48.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.7
+  kin_score: 68.4
   mcp: *id049
   name: Squarespace
   slug: squarespace
@@ -1366,7 +1378,7 @@ providers:
   tags: *id050
   url: /providers/squarespace/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -1376,33 +1388,33 @@ providers:
   status: profiled
   tags: *id052
   url: /providers/stripe/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: agent-aware
+  agent_readiness: 16.9
+  band: thin
+  in_catalog: true
+  kin_score: 37.0
   mcp: *id053
   name: Stuart
   slug: stuart
-  status: queued for profiling
+  status: profiled
   tags: *id054
-  url: null
+  url: /providers/stuart/
 - agent_band: agent-ready
-  agent_readiness: 38.8
-  band: exemplar
+  agent_readiness: 38.3
+  band: strong
   in_catalog: true
-  kin_score: 68.3
+  kin_score: 65.1
   mcp: *id055
   name: Toast
   slug: toast
   status: profiled
   tags: *id056
   url: /providers/toast/
-- agent_band: agent-aware
-  agent_readiness: 24.6
-  band: emerging
+- agent_band: agent-ready
+  agent_readiness: 28.6
+  band: thin
   in_catalog: true
-  kin_score: 24.4
+  kin_score: 34.6
   mcp: *id057
   name: Uber Direct
   slug: uber-direct
@@ -1410,10 +1422,10 @@ providers:
   tags: *id058
   url: /providers/uber-direct/
 - agent_band: agent-ready
-  agent_readiness: 47.2
+  agent_readiness: 46.0
   band: thin
   in_catalog: true
-  kin_score: 35.5
+  kin_score: 35.8
   mcp: *id059
   name: Wix
   slug: wix
@@ -1424,7 +1436,7 @@ providers:
   agent_readiness: 26.2
   band: thin
   in_catalog: true
-  kin_score: 38.0
+  kin_score: 37.8
   mcp: *id061
   name: Wolt Drive
   slug: wolt
@@ -1432,10 +1444,10 @@ providers:
   tags: *id062
   url: /providers/wolt/
 - agent_band: agent-ready
-  agent_readiness: 31.9
+  agent_readiness: 31.6
   band: developing
   in_catalog: true
-  kin_score: 46.6
+  kin_score: 46.9
   mcp: *id063
   name: WordPress
   slug: wordpress

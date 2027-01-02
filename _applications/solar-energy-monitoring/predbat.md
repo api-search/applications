@@ -150,7 +150,7 @@ integrations:
     agent_readiness: 14.5
     band: emerging
     in_catalog: true
-    kin_score: 16.2
+    kin_score: 15.9
     mcp: &id001
       status: unchecked
     slug: agilepredict
@@ -177,10 +177,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.2
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 13.6
+    kin_score: 14.5
     mcp: &id003
       status: unchecked
     slug: alpha-ess
@@ -207,10 +207,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.9
+    agent_readiness: 32.5
     band: developing
     in_catalog: true
-    kin_score: 44.2
+    kin_score: 42.2
     mcp: &id005
       status: none
     slug: axle-energy
@@ -237,10 +237,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.4
+    agent_readiness: 32.1
     band: thin
     in_catalog: true
-    kin_score: 31.3
+    kin_score: 32.9
     mcp: &id007
       status: none
     slug: carbon-intensity
@@ -270,7 +270,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.6
+    kin_score: 7.6
     mcp: &id009
       status: unchecked
     slug: deye
@@ -300,7 +300,7 @@ integrations:
     agent_readiness: 14.8
     band: emerging
     in_catalog: true
-    kin_score: 24.8
+    kin_score: 23.9
     mcp: &id011
       status: unknown
     slug: eon-next
@@ -326,11 +326,11 @@ integrations:
     via_parent: Home Energy
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 42.2
-    band: strong
+    agent_band: agent-ready
+    agent_readiness: 41.7
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 69.8
     mcp: &id013
       status: none
     slug: edf-energy
@@ -357,10 +357,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.2
-    band: exemplar
+    agent_readiness: 34.7
+    band: strong
     in_catalog: true
-    kin_score: 68.6
+    kin_score: 65.1
     mcp: &id015
       status: none
     slug: enphase
@@ -387,10 +387,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.0
+    agent_readiness: 32.4
     band: thin
     in_catalog: true
-    kin_score: 35.4
+    kin_score: 34.6
     mcp: &id017
       status: unknown
     slug: forecast-solar
@@ -417,10 +417,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.6
     mcp: &id019
       status: unchecked
     slug: fox-ess
@@ -447,7 +447,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.3
+    kin_score: 8.2
     mcp: &id021
       status: unchecked
     slug: givenergy
@@ -477,7 +477,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 11.5
+    kin_score: 11.6
     mcp: &id023
       status: unknown
     slug: growatt
@@ -507,7 +507,7 @@ integrations:
     agent_readiness: 22.2
     band: thin
     in_catalog: true
-    kin_score: 29.6
+    kin_score: 30.4
     mcp: &id025
       status: unchecked
     slug: hanchu-ess
@@ -565,10 +565,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.8
+    agent_readiness: 23.7
     band: thin
     in_catalog: true
-    kin_score: 35.9
+    kin_score: 33.1
     mcp: &id029
       status: unchecked
     slug: hypervolt
@@ -595,16 +595,16 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.1
+    kin_score: 11.4
     mcp: &id031
       status: unchecked
     slug: meteoalarm
     status: profiled
     tags: &id032
-    - EarlyWarning
+    - Early Warning
     - Europe
     - Public Service
     - Weather
@@ -625,10 +625,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.9
-    band: thin
+    agent_readiness: 40.3
+    band: developing
     in_catalog: true
-    kin_score: 38.6
+    kin_score: 39.6
     mcp: &id033
       status: unchecked
     slug: myenergi
@@ -655,10 +655,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.5
+    agent_readiness: 26.4
     band: developing
     in_catalog: true
-    kin_score: 44.1
+    kin_score: 49.7
     mcp: &id035
       status: none
     slug: octopus-energy
@@ -685,10 +685,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.7
+    kin_score: 7.8
     mcp: &id037
       status: unchecked
     slug: ohme
@@ -714,11 +714,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 41.3
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 50.8
     mcp: &id039
       status: none
     slug: ollama
@@ -745,10 +745,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.4
-    band: thin
+    agent_readiness: 28.2
+    band: developing
     in_catalog: true
-    kin_score: 28.3
+    kin_score: 42.1
     mcp: &id041
       status: none
     slug: open-meteo
@@ -775,10 +775,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id043
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -805,11 +805,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 46.4
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 68.5
+    band: exemplar
     in_catalog: true
-    kin_score: 54.8
+    kin_score: 76.6
     mcp: &id045
       source: https://openrouter.ai/docs/guides/overview/mcp-server
       status: verified
@@ -840,7 +840,7 @@ integrations:
     agent_readiness: 0.7
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 4.0
     mcp: &id047
       status: unknown
     slug: postcodes-io
@@ -865,10 +865,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.8
     mcp: &id049
       status: unchecked
     slug: sigenergy
@@ -892,10 +892,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.4
+    kin_score: 2.6
     mcp: &id051
       status: unchecked
     slug: solax-power
@@ -921,11 +921,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 29.6
+    agent_band: agent-aware
+    agent_readiness: 21.5
     band: developing
     in_catalog: true
-    kin_score: 53.7
+    kin_score: 50.6
     mcp: &id053
       status: none
     slug: solcast
@@ -953,9 +953,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 15.1
-    band: thin
+    band: emerging
     in_catalog: true
-    kin_score: 29.8
+    kin_score: 24.7
     mcp: &id055
       status: unchecked
     slug: soliscloud
@@ -982,10 +982,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.6
     mcp: &id057
       status: unchecked
     slug: sunsynk
@@ -1009,10 +1009,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
-    band: developing
+    agent_readiness: 46.5
+    band: strong
     in_catalog: true
-    kin_score: 53.6
+    kin_score: 55.0
     mcp: &id059
       status: unchecked
     slug: teslemetry
@@ -1042,7 +1042,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.0
+    kin_score: 14.2
     mcp: &id061
       status: unknown
     slug: wallbox
@@ -1070,7 +1070,7 @@ providers:
   agent_readiness: 14.5
   band: emerging
   in_catalog: true
-  kin_score: 16.2
+  kin_score: 15.9
   mcp: *id001
   name: AgilePredict
   slug: agilepredict
@@ -1078,10 +1078,10 @@ providers:
   tags: *id002
   url: /providers/agilepredict/
 - agent_band: agent-aware
-  agent_readiness: 22.2
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 13.6
+  kin_score: 14.5
   mcp: *id003
   name: AlphaESS
   slug: alpha-ess
@@ -1089,10 +1089,10 @@ providers:
   tags: *id004
   url: /providers/alpha-ess/
 - agent_band: agent-ready
-  agent_readiness: 32.9
+  agent_readiness: 32.5
   band: developing
   in_catalog: true
-  kin_score: 44.2
+  kin_score: 42.2
   mcp: *id005
   name: Axle Energy
   slug: axle-energy
@@ -1100,10 +1100,10 @@ providers:
   tags: *id006
   url: /providers/axle-energy/
 - agent_band: agent-ready
-  agent_readiness: 29.4
+  agent_readiness: 32.1
   band: thin
   in_catalog: true
-  kin_score: 31.3
+  kin_score: 32.9
   mcp: *id007
   name: Carbon Intensity API (NESO)
   slug: carbon-intensity
@@ -1114,7 +1114,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.6
+  kin_score: 7.6
   mcp: *id009
   name: Deye Cloud
   slug: deye
@@ -1125,18 +1125,18 @@ providers:
   agent_readiness: 14.8
   band: emerging
   in_catalog: true
-  kin_score: 24.8
+  kin_score: 23.9
   mcp: *id011
   name: E.ON Next (Kraken API)
   slug: eon-next
   status: profiled
   tags: *id012
   url: /providers/eon-next/
-- agent_band: agent-native
-  agent_readiness: 42.2
-  band: strong
+- agent_band: agent-ready
+  agent_readiness: 41.7
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 69.8
   mcp: *id013
   name: EDF Energy (Kraken API)
   slug: edf-energy
@@ -1144,10 +1144,10 @@ providers:
   tags: *id014
   url: /providers/edf-energy/
 - agent_band: agent-ready
-  agent_readiness: 35.2
-  band: exemplar
+  agent_readiness: 34.7
+  band: strong
   in_catalog: true
-  kin_score: 68.6
+  kin_score: 65.1
   mcp: *id015
   name: Enphase Energy
   slug: enphase
@@ -1155,10 +1155,10 @@ providers:
   tags: *id016
   url: /providers/enphase/
 - agent_band: agent-ready
-  agent_readiness: 29.0
+  agent_readiness: 32.4
   band: thin
   in_catalog: true
-  kin_score: 35.4
+  kin_score: 34.6
   mcp: *id017
   name: Forecast.Solar
   slug: forecast-solar
@@ -1166,10 +1166,10 @@ providers:
   tags: *id018
   url: /providers/forecast-solar/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.6
   mcp: *id019
   name: FoxESS Cloud
   slug: fox-ess
@@ -1180,7 +1180,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.3
+  kin_score: 8.2
   mcp: *id021
   name: GivEnergy Cloud
   slug: givenergy
@@ -1191,7 +1191,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 11.5
+  kin_score: 11.6
   mcp: *id023
   name: Growatt
   slug: growatt
@@ -1202,7 +1202,7 @@ providers:
   agent_readiness: 22.2
   band: thin
   in_catalog: true
-  kin_score: 29.6
+  kin_score: 30.4
   mcp: *id025
   name: Hanchu ESS
   slug: hanchu-ess
@@ -1221,10 +1221,10 @@ providers:
   tags: *id028
   url: /providers/home-assistant/
 - agent_band: agent-aware
-  agent_readiness: 21.8
+  agent_readiness: 23.7
   band: thin
   in_catalog: true
-  kin_score: 35.9
+  kin_score: 33.1
   mcp: *id029
   name: Hypervolt
   slug: hypervolt
@@ -1232,10 +1232,10 @@ providers:
   tags: *id030
   url: /providers/hypervolt/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.1
+  kin_score: 11.4
   mcp: *id031
   name: MeteoAlarm (EUMETNET)
   slug: meteoalarm
@@ -1243,10 +1243,10 @@ providers:
   tags: *id032
   url: /providers/meteoalarm/
 - agent_band: agent-ready
-  agent_readiness: 40.9
-  band: thin
+  agent_readiness: 40.3
+  band: developing
   in_catalog: true
-  kin_score: 38.6
+  kin_score: 39.6
   mcp: *id033
   name: myenergi
   slug: myenergi
@@ -1254,10 +1254,10 @@ providers:
   tags: *id034
   url: /providers/myenergi/
 - agent_band: agent-aware
-  agent_readiness: 23.5
+  agent_readiness: 26.4
   band: developing
   in_catalog: true
-  kin_score: 44.1
+  kin_score: 49.7
   mcp: *id035
   name: Octopus Energy
   slug: octopus-energy
@@ -1265,21 +1265,21 @@ providers:
   tags: *id036
   url: /providers/octopus-energy/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.7
+  kin_score: 7.8
   mcp: *id037
   name: Ohme
   slug: ohme
   status: profiled
   tags: *id038
   url: /providers/ohme/
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 41.3
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 50.8
   mcp: *id039
   name: Ollama
   slug: ollama
@@ -1287,10 +1287,10 @@ providers:
   tags: *id040
   url: /providers/ollama/
 - agent_band: agent-aware
-  agent_readiness: 17.4
-  band: thin
+  agent_readiness: 28.2
+  band: developing
   in_catalog: true
-  kin_score: 28.3
+  kin_score: 42.1
   mcp: *id041
   name: Open-Meteo
   slug: open-meteo
@@ -1298,21 +1298,21 @@ providers:
   tags: *id042
   url: /providers/open-meteo/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id043
   name: OpenAI
   slug: openai
   status: profiled
   tags: *id044
   url: /providers/openai/
-- agent_band: agent-ready
-  agent_readiness: 46.4
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 68.5
+  band: exemplar
   in_catalog: true
-  kin_score: 54.8
+  kin_score: 76.6
   mcp: *id045
   name: OpenRouter
   slug: openrouter
@@ -1323,7 +1323,7 @@ providers:
   agent_readiness: 0.7
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 4.0
   mcp: *id047
   name: Postcodes.io
   slug: postcodes-io
@@ -1331,10 +1331,10 @@ providers:
   tags: *id048
   url: /providers/postcodes-io/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.8
   mcp: *id049
   name: Sigenergy
   slug: sigenergy
@@ -1342,21 +1342,21 @@ providers:
   tags: *id050
   url: /providers/sigenergy/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.4
+  kin_score: 2.6
   mcp: *id051
   name: SolaX Cloud
   slug: solax-power
   status: profiled
   tags: *id052
   url: /providers/solax-power/
-- agent_band: agent-ready
-  agent_readiness: 29.6
+- agent_band: agent-aware
+  agent_readiness: 21.5
   band: developing
   in_catalog: true
-  kin_score: 53.7
+  kin_score: 50.6
   mcp: *id053
   name: Solcast
   slug: solcast
@@ -1365,9 +1365,9 @@ providers:
   url: /providers/solcast/
 - agent_band: agent-aware
   agent_readiness: 15.1
-  band: thin
+  band: emerging
   in_catalog: true
-  kin_score: 29.8
+  kin_score: 24.7
   mcp: *id055
   name: SolisCloud (Ginlong)
   slug: soliscloud
@@ -1375,10 +1375,10 @@ providers:
   tags: *id056
   url: /providers/soliscloud/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.6
   mcp: *id057
   name: Sunsynk
   slug: sunsynk
@@ -1386,10 +1386,10 @@ providers:
   tags: *id058
   url: /providers/sunsynk/
 - agent_band: agent-ready
-  agent_readiness: 50.2
-  band: developing
+  agent_readiness: 46.5
+  band: strong
   in_catalog: true
-  kin_score: 53.6
+  kin_score: 55.0
   mcp: *id059
   name: Teslemetry (Tesla Fleet API proxy, Powerwall)
   slug: teslemetry
@@ -1400,7 +1400,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.0
+  kin_score: 14.2
   mcp: *id061
   name: Wallbox
   slug: wallbox

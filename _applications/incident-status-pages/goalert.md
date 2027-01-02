@@ -86,10 +86,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id002
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -116,11 +116,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.6
+    agent_band: agent-ready
+    agent_readiness: 30.8
     band: strong
     in_catalog: true
-    kin_score: 66.0
+    kin_score: 64.7
     mcp: &id004
       source: https://github.com/grafana/mcp-grafana
       status: verified
@@ -148,10 +148,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_readiness: 21.0
     band: thin
     in_catalog: true
-    kin_score: 31.6
+    kin_score: 33.4
     mcp: &id006
       source: https://github.com/mailgun/mailgun-mcp-server
       status: verified
@@ -179,10 +179,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.7
-    band: thin
+    agent_readiness: 27.2
+    band: developing
     in_catalog: true
-    kin_score: 35.9
+    kin_score: 46.7
     mcp: &id008
       source: https://github.com/prometheus/prometheus-mcp
       status: verified
@@ -209,11 +209,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.7
+    agent_band: agent-ready
+    agent_readiness: 28.6
     band: developing
     in_catalog: true
-    kin_score: 40.7
+    kin_score: 42.9
     mcp: &id010
       source: https://www.site24x7.com/help/aiops/mcp-server.html
       status: documented
@@ -241,10 +241,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id012
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -272,10 +272,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id014
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -316,21 +316,21 @@ noindex: false
 permalink: /applications/incident-status-pages/goalert/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id002
   name: GitHub
   slug: github
   status: profiled
   tags: *id003
   url: /providers/github/
-- agent_band: agent-aware
-  agent_readiness: 27.6
+- agent_band: agent-ready
+  agent_readiness: 30.8
   band: strong
   in_catalog: true
-  kin_score: 66.0
+  kin_score: 64.7
   mcp: *id004
   name: Grafana
   slug: grafana-com
@@ -338,10 +338,10 @@ providers:
   tags: *id005
   url: /providers/grafana-com/
 - agent_band: agent-aware
-  agent_readiness: 19.2
+  agent_readiness: 21.0
   band: thin
   in_catalog: true
-  kin_score: 31.6
+  kin_score: 33.4
   mcp: *id006
   name: Mailgun
   slug: mailgun
@@ -349,21 +349,21 @@ providers:
   tags: *id007
   url: /providers/mailgun/
 - agent_band: agent-aware
-  agent_readiness: 23.7
-  band: thin
+  agent_readiness: 27.2
+  band: developing
   in_catalog: true
-  kin_score: 35.9
+  kin_score: 46.7
   mcp: *id008
   name: Prometheus Alertmanager
   slug: prometheus-io
   status: profiled
   tags: *id009
   url: /providers/prometheus-io/
-- agent_band: agent-aware
-  agent_readiness: 24.7
+- agent_band: agent-ready
+  agent_readiness: 28.6
   band: developing
   in_catalog: true
-  kin_score: 40.7
+  kin_score: 42.9
   mcp: *id010
   name: Site24x7
   slug: site24x7
@@ -371,10 +371,10 @@ providers:
   tags: *id011
   url: /providers/site24x7/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id012
   name: Slack
   slug: slack
@@ -382,10 +382,10 @@ providers:
   tags: *id013
   url: /providers/slack/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id014
   name: Twilio
   slug: twilio

@@ -2039,17 +2039,17 @@ stack:
       url: /capabilities/audio-music/
       via_parent: Audio & Music
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.2
+    - agent_band: agent-ready
+      agent_readiness: 33.4
       apps:
       - Ampache
       - Funkwhale
       - Koel
       - Lidarr
       - beets
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.2
+      kin_score: 45.4
       mcp:
         status: none
       name: MusicBrainz
@@ -2066,8 +2066,8 @@ stack:
       - Open Data
       tier: observed
       url: /providers/musicbrainz/
-    - agent_band: agent-aware
-      agent_readiness: 25.9
+    - agent_band: agent-ready
+      agent_readiness: 31.8
       apps:
       - Koel
       - Lidarr
@@ -2075,7 +2075,7 @@ stack:
       - beets
       band: strong
       in_catalog: true
-      kin_score: 54.4
+      kin_score: 57.3
       mcp: &id001
         status: none
       name: Last.fm
@@ -2093,14 +2093,14 @@ stack:
       tier: observed
       url: /providers/lastfm/
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 42.1
       apps:
       - Koel
       - Lidarr
       - beets
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 62.0
       mcp:
         status: none
       name: Spotify
@@ -2118,14 +2118,14 @@ stack:
       tier: observed
       url: /providers/spotify/
     - agent_band: agent-aware
-      agent_readiness: 24.1
+      agent_readiness: 25.4
       apps:
       - Ampache
       - Navidrome
       - beets
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 30.7
+      kin_score: 40.6
       mcp:
         status: none
       name: Deezer
@@ -2149,7 +2149,7 @@ stack:
       - beets
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -2167,13 +2167,13 @@ stack:
       tier: observed
       url: /providers/amazon/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Ampache
       - beets
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple (iTunes)
@@ -2189,14 +2189,14 @@ stack:
       - macOS
       tier: observed
       url: /providers/apple/
-    - agent_band: agent-aware
-      agent_readiness: 27.6
+    - agent_band: agent-ready
+      agent_readiness: 33.3
       apps:
       - Ampache
       - beets
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.1
+      kin_score: 39.7
       mcp:
         status: none
       name: Discogs
@@ -2213,12 +2213,12 @@ stack:
       tier: observed
       url: /providers/discogs/
     - agent_band: agent-ready
-      agent_readiness: 39.3
+      agent_readiness: 42.0
       apps:
       - beets
       band: developing
       in_catalog: true
-      kin_score: 46.9
+      kin_score: 52.7
       mcp:
         status: none
       name: TIDAL
@@ -2233,34 +2233,13 @@ stack:
       - Streaming
       tier: observed
       url: /providers/tidal/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 7.4
       apps:
       - beets
-      band: minimal
+      band: emerging
       in_catalog: true
-      kin_score: 10.3
-      mcp:
-        status: unknown
-      name: Fanart.tv
-      slug: fanart-tv
-      sources:
-      - https://github.com/beetbox/beets/blob/master/beetsplug/fetchart.py
-      status: profiled
-      tags:
-      - Company
-      - Image
-      - Media
-      - Movies
-      tier: observed
-      url: /providers/fanart-tv/
-    - agent_band: human-only
-      agent_readiness: 3.5
-      apps:
-      - beets
-      band: minimal
-      in_catalog: true
-      kin_score: 8.5
+      kin_score: 15.8
       mcp:
         status: none
       name: Beatport
@@ -2283,6 +2262,27 @@ stack:
       in_catalog: true
       kin_score: 7.9
       mcp:
+        status: unknown
+      name: Fanart.tv
+      slug: fanart-tv
+      sources:
+      - https://github.com/beetbox/beets/blob/master/beetsplug/fetchart.py
+      status: profiled
+      tags:
+      - Company
+      - Image
+      - Media
+      - Movies
+      tier: observed
+      url: /providers/fanart-tv/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - beets
+      band: minimal
+      in_catalog: true
+      kin_score: 7.8
+      mcp:
         status: none
       name: Cover Art Archive
       slug: cover-art-archive
@@ -2291,7 +2291,7 @@ stack:
       status: profiled
       tags:
       - Community
-      - CoverArt
+      - Cover Art
       - Music
       - Open Data
       tier: observed
@@ -2302,7 +2302,7 @@ stack:
       - Ampache
       band: minimal
       in_catalog: true
-      kin_score: 2.4
+      kin_score: 1.7
       mcp:
         status: none
       name: TheAudioDB
@@ -2321,7 +2321,7 @@ stack:
       - beets
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 1.1
       mcp:
         status: unknown
       name: AlbumArt.org
@@ -2349,9 +2349,9 @@ stack:
       - Koel
       - Navidrome
       - beets
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 6.1
       mcp:
         status: none
       name: ListenBrainz
@@ -2368,8 +2368,8 @@ stack:
       - Open Source
       tier: observed
       url: /providers/listenbrainz/
-    - agent_band: agent-aware
-      agent_readiness: 25.9
+    - agent_band: agent-ready
+      agent_readiness: 31.8
       apps:
       - Ampache
       - Funkwhale
@@ -2377,7 +2377,7 @@ stack:
       - beets
       band: strong
       in_catalog: true
-      kin_score: 54.4
+      kin_score: 57.3
       mcp: *id001
       name: Last.fm
       slug: lastfm
@@ -2396,7 +2396,7 @@ stack:
       - Funkwhale
       band: emerging
       in_catalog: true
-      kin_score: 25.4
+      kin_score: 22.2
       mcp:
         status: none
       name: Libre.fm
@@ -2418,7 +2418,7 @@ stack:
       - Funkwhale
       band: emerging
       in_catalog: true
-      kin_score: 20.1
+      kin_score: 20.3
       mcp:
         status: unknown
       name: Maloja
@@ -2442,13 +2442,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 63.2
+      agent_readiness: 62.7
       apps:
       - Lidarr
       - beets
       band: strong
       in_catalog: true
-      kin_score: 56.7
+      kin_score: 58.2
       mcp:
         status: none
       name: Plex
@@ -2471,7 +2471,7 @@ stack:
       - beets
       band: emerging
       in_catalog: true
-      kin_score: 21.4
+      kin_score: 21.2
       mcp:
         status: none
       name: Emby
@@ -2488,13 +2488,13 @@ stack:
       tier: observed
       url: /providers/emby/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Lidarr
       - beets
       band: emerging
       in_catalog: true
-      kin_score: 21.4
+      kin_score: 20.5
       mcp:
         status: none
       name: Kodi
@@ -2511,13 +2511,13 @@ stack:
       tier: observed
       url: /providers/kodi/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Ampache
       - Lidarr
       band: minimal
       in_catalog: true
-      kin_score: 4.5
+      kin_score: 3.0
       mcp:
         status: unknown
       name: Headphones
@@ -2533,33 +2533,12 @@ stack:
       tier: observed
       url: /providers/headphones/
     - agent_band: agent-aware
-      agent_readiness: 7.7
-      apps:
-      - Ampache
-      band: emerging
-      in_catalog: true
-      kin_score: 12.9
-      mcp:
-        status: unknown
-      name: AudioMuse-AI
-      slug: audiomuse
-      sources:
-      - https://github.com/ampache/ampache/tree/develop/src/Plugin
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Music
-      - Open Source
-      - Self-Hosted
-      tier: observed
-      url: /providers/audiomuse/
-    - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 19.4
       apps:
       - Lidarr
       band: emerging
       in_catalog: true
-      kin_score: 12.0
+      kin_score: 12.6
       mcp:
         status: none
       name: Synology
@@ -2574,6 +2553,27 @@ stack:
       - Storage
       tier: observed
       url: /providers/synology/
+    - agent_band: agent-aware
+      agent_readiness: 7.7
+      apps:
+      - Ampache
+      band: emerging
+      in_catalog: true
+      kin_score: 11.7
+      mcp:
+        status: unknown
+      name: AudioMuse-AI
+      slug: audiomuse
+      sources:
+      - https://github.com/ampache/ampache/tree/develop/src/Plugin
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Music
+      - Open Source
+      - Self-Hosted
+      tier: observed
+      url: /providers/audiomuse/
   - capability:
       attribution: API Evangelist extension
       id: AE-170.20.50
@@ -2589,7 +2589,7 @@ stack:
       - beets
       band: minimal
       in_catalog: true
-      kin_score: 9.9
+      kin_score: 4.3
       mcp:
         status: unknown
       name: LRCLIB
@@ -2606,12 +2606,33 @@ stack:
       tier: observed
       url: /providers/lrclib/
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 27.7
+      apps:
+      - beets
+      band: developing
+      in_catalog: true
+      kin_score: 52.4
+      mcp:
+        status: none
+      name: Musixmatch
+      slug: musixmatch
+      sources:
+      - https://github.com/beetbox/beets/blob/master/beetsplug/lyrics.py
+      status: profiled
+      tags:
+      - Data
+      - Lyrics
+      - Music
+      - Translation
+      tier: observed
+      url: /providers/musixmatch/
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - beets
       band: thin
       in_catalog: true
-      kin_score: 34.8
+      kin_score: 35.0
       mcp:
         status: none
       name: Genius
@@ -2627,32 +2648,12 @@ stack:
       tier: observed
       url: /providers/genius/
     - agent_band: agent-aware
-      agent_readiness: 22.1
-      apps:
-      - beets
-      band: thin
-      in_catalog: true
-      kin_score: 33.2
-      mcp:
-        status: none
-      name: Musixmatch
-      slug: musixmatch
-      sources:
-      - https://github.com/beetbox/beets/blob/master/beetsplug/lyrics.py
-      status: profiled
-      tags:
-      - Lyrics
-      - Music
-      - Translation
-      tier: observed
-      url: /providers/musixmatch/
-    - agent_band: agent-aware
-      agent_readiness: 21.8
+      agent_readiness: 25.2
       apps:
       - beets
       band: emerging
       in_catalog: true
-      kin_score: 23.5
+      kin_score: 26.0
       mcp:
         status: unknown
       name: LRCMux
@@ -2673,7 +2674,7 @@ stack:
       - Ampache
       band: minimal
       in_catalog: true
-      kin_score: 7.7
+      kin_score: 7.6
       mcp:
         status: unknown
       name: Lyrist
@@ -2694,7 +2695,7 @@ stack:
       - beets
       band: minimal
       in_catalog: true
-      kin_score: 2.6
+      kin_score: 3.1
       mcp:
         status: unknown
       name: Tekstowo
@@ -2735,12 +2736,12 @@ stack:
       via_parent: Audio & Music
     providers:
     - agent_band: human-only
-      agent_readiness: 0.6
+      agent_readiness: 1.9
       apps:
       - beets
-      band: minimal
+      band: emerging
       in_catalog: true
-      kin_score: 10.9
+      kin_score: 25.7
       mcp:
         status: none
       name: AcoustID
@@ -2781,12 +2782,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.3
+      agent_readiness: 30.4
       apps:
       - beets
       band: developing
       in_catalog: true
-      kin_score: 41.8
+      kin_score: 44.4
       mcp:
         status: none
       name: Wikipedia
@@ -2807,7 +2808,7 @@ stack:
       - beets
       band: emerging
       in_catalog: true
-      kin_score: 12.7
+      kin_score: 13.4
       mcp:
         status: none
       name: DBpedia
@@ -2830,13 +2831,13 @@ stack:
       url: /capabilities/event-ticketing/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 22.1
+    - agent_band: agent-ready
+      agent_readiness: 40.9
       apps:
       - Koel
       band: developing
       in_catalog: true
-      kin_score: 39.7
+      kin_score: 49.0
       mcp:
         status: none
       name: Ticketmaster
@@ -2859,13 +2860,13 @@ stack:
       url: /capabilities/photo-image-libraries/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.1
+    - agent_band: agent-ready
+      agent_readiness: 29.9
       apps:
       - Ampache
       band: developing
       in_catalog: true
-      kin_score: 49.1
+      kin_score: 47.4
       mcp:
         status: none
       name: Flickr
@@ -2889,12 +2890,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.1
+      agent_readiness: 22.5
       apps:
       - beets
       band: thin
       in_catalog: true
-      kin_score: 33.0
+      kin_score: 33.1
       mcp:
         status: none
       name: Sonos
@@ -2918,12 +2919,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Koel
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -2949,12 +2950,33 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
+      agent_readiness: 50.4
+      apps:
+      - Lidarr
+      band: developing
+      in_catalog: true
+      kin_score: 54.2
+      mcp:
+        status: unchecked
+      name: Simplepush
+      slug: simplepush
+      sources:
+      - https://github.com/Lidarr/Lidarr/tree/develop/src/NzbDrone.Core/Notifications
+      status: profiled
+      tags:
+      - Company
+      - Field Service Management
+      - Mobile
+      - Push Notifications
+      tier: observed
+      url: /providers/simplepush/
+    - agent_band: agent-ready
       agent_readiness: 33.6
       apps:
       - Lidarr
       band: developing
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 45.7
       mcp:
         status: unknown
       name: Pushcut
@@ -2975,7 +2997,7 @@ stack:
       - Lidarr
       band: thin
       in_catalog: true
-      kin_score: 30.2
+      kin_score: 28.8
       mcp:
         status: none
       name: Pushbullet
@@ -2996,7 +3018,7 @@ stack:
       - Lidarr
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 27.9
       mcp:
         status: none
       name: Pushover
@@ -3017,7 +3039,7 @@ stack:
       - Lidarr
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 15.4
       mcp:
         status: none
       name: ntfy
@@ -3038,7 +3060,7 @@ stack:
       - Lidarr
       band: minimal
       in_catalog: true
-      kin_score: 10.9
+      kin_score: 11.1
       mcp:
         source: https://gotify.net/docs/mcp
         status: verified
@@ -3060,7 +3082,7 @@ stack:
       - Lidarr
       band: minimal
       in_catalog: true
-      kin_score: 10.8
+      kin_score: 11.0
       mcp:
         status: unknown
       name: Join (joaoapps)
@@ -3078,7 +3100,7 @@ stack:
       - Lidarr
       band: minimal
       in_catalog: true
-      kin_score: 8.0
+      kin_score: 8.4
       mcp:
         status: unknown
       name: Prowl
@@ -3099,7 +3121,7 @@ stack:
       - Lidarr
       band: minimal
       in_catalog: true
-      kin_score: 2.2
+      kin_score: 2.4
       mcp:
         source: https://notifiarr.com/api/mcp
         status: documented
@@ -3115,23 +3137,6 @@ stack:
       - Notification
       tier: observed
       url: /providers/notifiarr/
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - Lidarr
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: Simplepush
-      slug: simplepush
-      sources:
-      - https://github.com/Lidarr/Lidarr/tree/develop/src/NzbDrone.Core/Notifications
-      status: queued for profiling
-      tags: []
-      tier: observed
-      url: null
   - capability:
       attribution: API Evangelist extension
       id: AE-170.50
@@ -3141,13 +3146,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Ampache
       - Lidarr
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -3164,13 +3169,13 @@ stack:
       - X
       tier: observed
       url: /providers/x/
-    - agent_band: agent-aware
-      agent_readiness: 25.7
+    - agent_band: agent-ready
+      agent_readiness: 38.8
       apps:
       - Ampache
       band: developing
       in_catalog: true
-      kin_score: 46.3
+      kin_score: 51.8
       mcp:
         status: none
       name: Bluesky
@@ -3185,13 +3190,13 @@ stack:
       - Open Source
       tier: observed
       url: /providers/bluesky/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Ampache
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -3212,7 +3217,7 @@ stack:
       - Ampache
       band: emerging
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 26.0
       mcp:
         status: none
       name: Mastodon
@@ -3236,13 +3241,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Funkwhale
       - Koel
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -3260,12 +3265,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.9
+      agent_readiness: 52.3
       apps:
       - Koel
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.3
       mcp:
         source: https://github.com/laravel/mcp
         status: verified
@@ -3282,12 +3287,12 @@ stack:
       tier: observed
       url: /providers/laravel/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Spotify
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -3318,7 +3323,7 @@ stack:
       - Koel
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 43.5
       mcp:
         source: https://github.com/Automattic/mcp-server-gravatar
         status: verified
@@ -3341,7 +3346,7 @@ stack:
       - Ampache
       band: emerging
       in_catalog: true
-      kin_score: 21.5
+      kin_score: 21.6
       mcp:
         status: none
       name: Libravatar
@@ -3365,12 +3370,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Ampache
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -3387,12 +3392,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 41.3
+      agent_readiness: 50.9
       apps:
       - Ampache
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 73.3
       mcp:
         source: https://github.com/matomo-org/plugin-McpServer
         status: verified
@@ -3409,12 +3414,12 @@ stack:
       tier: observed
       url: /providers/matomo/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Spotify
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase
       slug: google-firebase
@@ -3433,12 +3438,12 @@ stack:
       via_parent: Knowledge Curation & Taxonomy Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 61.9
+      agent_readiness: 66.8
       apps:
       - Koel
       band: exemplar
       in_catalog: true
-      kin_score: 81.1
+      kin_score: 83.3
       mcp:
         status: none
       name: Algolia
@@ -3453,13 +3458,13 @@ stack:
       - Search
       tier: observed
       url: /providers/algolia/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 28.7
       apps:
       - Koel
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.5
+      kin_score: 55.6
       mcp:
         source: https://github.com/meilisearch/meilisearch-mcp
         status: verified
@@ -3476,12 +3481,12 @@ stack:
       tier: observed
       url: /providers/meilisearch/
     - agent_band: agent-ready
-      agent_readiness: 47.3
+      agent_readiness: 58.5
       apps:
       - Funkwhale
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 39.2
+      kin_score: 50.0
       mcp:
         source: https://typesense.org/docs/guide/typesense-cloud/mcp-server.html
         status: verified
@@ -3505,13 +3510,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Koel
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3527,13 +3532,13 @@ stack:
       - Cloud Storage
       tier: declared
       url: /providers/amazon-s3/
-    - agent_band: agent-ready
-      agent_readiness: 44.1
+    - agent_band: agent-native
+      agent_readiness: 64.7
       apps:
       - Koel
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 47.4
+      kin_score: 70.7
       mcp:
         source: https://docs.digitalocean.com/reference/mcp/
         status: verified
@@ -3550,12 +3555,12 @@ stack:
       tier: declared
       url: /providers/digital-ocean/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 31.1
       apps:
       - Koel
       band: thin
       in_catalog: true
-      kin_score: 35.8
+      kin_score: 37.7
       mcp:
         source: https://raw.githubusercontent.com/cloudflare/mcp/main/README.md
         status: verified
@@ -3580,12 +3585,12 @@ stack:
       via_parent: Digital Marketing Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.2
+      agent_readiness: 60.4
       apps:
       - Ampache
       band: exemplar
       in_catalog: true
-      kin_score: 73.0
+      kin_score: 73.1
       mcp:
         source: https://dev.bitly.com/bitly-mcp/
         status: verified
@@ -3607,7 +3612,7 @@ stack:
       - Ampache
       band: emerging
       in_catalog: true
-      kin_score: 20.4
+      kin_score: 20.5
       mcp:
         status: none
       name: YOURLS
@@ -3631,12 +3636,12 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Lidarr
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -3653,12 +3658,12 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Lidarr
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -3682,12 +3687,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 40.3
       apps:
       - Lidarr
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
+      kin_score: 84.3
       mcp:
         status: none
       name: SendGrid
@@ -3703,12 +3708,12 @@ stack:
       tier: observed
       url: /providers/sendgrid/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - Lidarr
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -3733,12 +3738,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Lidarr
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -3754,12 +3759,12 @@ stack:
       tier: observed
       url: /providers/telegram/
     - agent_band: agent-aware
-      agent_readiness: 20.3
+      agent_readiness: 24.7
       apps:
       - Lidarr
       band: developing
       in_catalog: true
-      kin_score: 43.2
+      kin_score: 45.3
       mcp:
         status: none
       name: Signal
@@ -3783,12 +3788,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 12.0
+      agent_readiness: 26.8
       apps:
       - Spotify
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 21.6
       mcp:
         status: none
       name: Comscore
@@ -3812,12 +3817,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Ampache
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -3842,12 +3847,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Koel
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -3875,9 +3880,9 @@ stack:
       agent_readiness: 36.2
       apps:
       - beets
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 26.3
+      kin_score: 19.9
       mcp:
         status: none
       name: IPFS
@@ -3901,12 +3906,12 @@ stack:
       via_parent: Device & IP Location
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 53.9
       apps:
       - Koel
       band: strong
       in_catalog: true
-      kin_score: 63.6
+      kin_score: 65.0
       mcp:
         source: https://github.com/ipinfo/mcp
         status: verified
@@ -3931,12 +3936,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.2
+      agent_readiness: 31.6
       apps:
       - beets
       band: strong
       in_catalog: true
-      kin_score: 62.4
+      kin_score: 66.4
       mcp:
         source: https://github.com/microsoft/azure-speech-mcp-server
         status: verified
@@ -3966,7 +3971,7 @@ stack:
       - Spotify
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -3986,13 +3991,13 @@ stack:
       url: /capabilities/payment-processing-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Ampache
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -4016,13 +4021,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Koel
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -4046,12 +4051,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Koel
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -4074,13 +4079,13 @@ stack:
       url: /capabilities/web-data/
       via_parent: Web Data
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 38.6
+    - agent_band: agent-native
+      agent_readiness: 39.6
       apps:
       - beets
       band: strong
       in_catalog: true
-      kin_score: 61.6
+      kin_score: 66.2
       mcp:
         status: none
       name: Google Custom Search
@@ -4097,19 +4102,19 @@ stack:
       url: /providers/google-custom-search/
   layer: common
 summary:
-  coverage_pct: 96.3
+  coverage_pct: 97.6
   declared_only: 7
   distinct_providers: 82
-  in_catalog: 79
+  in_catalog: 80
   mcp:
     documented: 1
     none: 44
     unchecked: 3
     verified: 22
   mcp_verified: 22
-  mean_kin_score: 38.2
+  mean_kin_score: 41.2
   observed: 75
-  queued: 3
+  queued: 2
   reference_apps: 7
 title: 'Music & Audio Streaming: application blueprint'
 ---

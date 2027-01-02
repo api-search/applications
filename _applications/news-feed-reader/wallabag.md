@@ -71,10 +71,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id001
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -102,10 +102,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 8.5
-    band: thin
+    agent_readiness: 19.5
+    band: emerging
     in_catalog: true
-    kin_score: 30.7
+    kin_score: 24.8
     mcp: &id003
       status: none
     slug: instapaper
@@ -113,7 +113,7 @@ integrations:
     tags: &id004
     - Company
     - Productivity
-    - Read-it-later
+    - Read-it-Later
     - Web Service
     url: /providers/instapaper/
   layer: domain
@@ -132,10 +132,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.3
+    agent_readiness: 50.9
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 73.3
     mcp: &id005
       source: https://github.com/matomo-org/plugin-McpServer
       status: verified
@@ -192,7 +192,7 @@ integrations:
     agent_readiness: 5.3
     band: thin
     in_catalog: true
-    kin_score: 30.5
+    kin_score: 28.7
     mcp: &id009
       status: unknown
     slug: pinboard
@@ -222,7 +222,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.3
+    kin_score: 2.9
     mcp: &id011
       status: none
     slug: pocket
@@ -248,10 +248,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id013
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -280,9 +280,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 20.2
-    band: thin
+    band: emerging
     in_catalog: true
-    kin_score: 26.8
+    kin_score: 25.5
     mcp: &id015
       status: none
     slug: shaarli
@@ -307,10 +307,10 @@ noindex: false
 permalink: /applications/news-feed-reader/wallabag/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id001
   name: Gmail
   slug: google-gmail
@@ -318,10 +318,10 @@ providers:
   tags: *id002
   url: /providers/google-gmail/
 - agent_band: agent-aware
-  agent_readiness: 8.5
-  band: thin
+  agent_readiness: 19.5
+  band: emerging
   in_catalog: true
-  kin_score: 30.7
+  kin_score: 24.8
   mcp: *id003
   name: Instapaper
   slug: instapaper
@@ -329,10 +329,10 @@ providers:
   tags: *id004
   url: /providers/instapaper/
 - agent_band: agent-ready
-  agent_readiness: 41.3
+  agent_readiness: 50.9
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 73.3
   mcp: *id005
   name: Matomo (Piwik)
   slug: matomo
@@ -354,7 +354,7 @@ providers:
   agent_readiness: 5.3
   band: thin
   in_catalog: true
-  kin_score: 30.5
+  kin_score: 28.7
   mcp: *id009
   name: Pinboard
   slug: pinboard
@@ -365,7 +365,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.3
+  kin_score: 2.9
   mcp: *id011
   name: Pocket
   slug: pocket
@@ -373,10 +373,10 @@ providers:
   tags: *id012
   url: /providers/pocket/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id013
   name: Sentry
   slug: sentry-system
@@ -385,9 +385,9 @@ providers:
   url: /providers/sentry-system/
 - agent_band: agent-aware
   agent_readiness: 20.2
-  band: thin
+  band: emerging
   in_catalog: true
-  kin_score: 26.8
+  kin_score: 25.5
   mcp: *id015
   name: Shaarli
   slug: shaarli

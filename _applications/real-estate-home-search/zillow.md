@@ -129,10 +129,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.3
+    agent_readiness: 18.7
     band: thin
     in_catalog: true
-    kin_score: 30.9
+    kin_score: 31.0
     mcp: &id002
       status: none
     slug: adjust
@@ -162,7 +162,7 @@ integrations:
     agent_readiness: 19.2
     band: thin
     in_catalog: true
-    kin_score: 28.3
+    kin_score: 30.2
     mcp: &id004
       source: https://github.com/urbanairship/agent-tools
       status: verified
@@ -189,11 +189,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.5
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 33.7
+    band: strong
     in_catalog: true
-    kin_score: 40.0
+    kin_score: 58.2
     mcp: &id006
       status: none
     slug: apptentive
@@ -220,10 +220,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 12.0
+    agent_readiness: 26.8
     band: emerging
     in_catalog: true
-    kin_score: 17.9
+    kin_score: 21.6
     mcp: &id008
       status: none
     slug: comscore
@@ -249,11 +249,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id010
       status: none
     slug: facebook
@@ -310,10 +310,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
-    band: strong
+    agent_readiness: 34.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 70.8
     mcp: &id012
       status: none
     slug: google-admob
@@ -340,10 +340,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id014
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -371,10 +371,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id016
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -402,10 +402,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id018
       status: none
     slug: google-tag-manager
@@ -431,11 +431,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 48.8
+    band: strong
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 56.5
     mcp: &id020
       source: https://mcp.radar.com/mcp
       status: verified
@@ -463,10 +463,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id022
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -493,11 +493,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.9
+    band: developing
     in_catalog: true
-    kin_score: 35.9
+    kin_score: 44.4
     mcp: &id024
       status: none
     slug: split
@@ -522,10 +522,10 @@ noindex: false
 permalink: /applications/real-estate-home-search/zillow/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 23.3
+  agent_readiness: 18.7
   band: thin
   in_catalog: true
-  kin_score: 30.9
+  kin_score: 31.0
   mcp: *id002
   name: Adjust
   slug: adjust
@@ -536,18 +536,18 @@ providers:
   agent_readiness: 19.2
   band: thin
   in_catalog: true
-  kin_score: 28.3
+  kin_score: 30.2
   mcp: *id004
   name: Airship (Urbanairship)
   slug: airship
   status: profiled
   tags: *id005
   url: /providers/airship/
-- agent_band: agent-aware
-  agent_readiness: 25.5
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 33.7
+  band: strong
   in_catalog: true
-  kin_score: 40.0
+  kin_score: 58.2
   mcp: *id006
   name: Apptentive (Alchemer Mobile)
   slug: apptentive
@@ -555,21 +555,21 @@ providers:
   tags: *id007
   url: /providers/apptentive/
 - agent_band: agent-aware
-  agent_readiness: 12.0
+  agent_readiness: 26.8
   band: emerging
   in_catalog: true
-  kin_score: 17.9
+  kin_score: 21.6
   mcp: *id008
   name: Comscore
   slug: comscore
   status: profiled
   tags: *id009
   url: /providers/comscore/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id010
   name: Facebook Analytics
   slug: facebook
@@ -577,10 +577,10 @@ providers:
   tags: *id011
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 35.3
-  band: strong
+  agent_readiness: 34.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   mcp: *id012
   name: Google AdMob
   slug: google-admob
@@ -588,10 +588,10 @@ providers:
   tags: *id013
   url: /providers/google-admob/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id014
   name: Google Analytics
   slug: google-analytics
@@ -599,10 +599,10 @@ providers:
   tags: *id015
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id016
   name: Google Firebase Analytics
   slug: google-firebase
@@ -610,21 +610,21 @@ providers:
   tags: *id017
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id018
   name: Google Tag Manager
   slug: google-tag-manager
   status: profiled
   tags: *id019
   url: /providers/google-tag-manager/
-- agent_band: agent-aware
-  agent_readiness: 23.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 48.8
+  band: strong
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 56.5
   mcp: *id020
   name: Radar
   slug: radar-io
@@ -632,21 +632,21 @@ providers:
   tags: *id021
   url: /providers/radar-io/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id022
   name: Sentry
   slug: sentry-system
   status: profiled
   tags: *id023
   url: /providers/sentry-system/
-- agent_band: agent-aware
-  agent_readiness: 25.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.9
+  band: developing
   in_catalog: true
-  kin_score: 35.9
+  kin_score: 44.4
   mcp: *id024
   name: Split (Harness FME)
   slug: split

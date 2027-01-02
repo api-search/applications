@@ -97,10 +97,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.9
+    agent_readiness: 60.9
     band: exemplar
     in_catalog: true
-    kin_score: 83.3
+    kin_score: 82.6
     mcp: &id001
       source: https://github.com/AfterShip/tracking-and-returns-mcp
       status: verified
@@ -128,10 +128,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
-    band: strong
+    agent_readiness: 60.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 73.1
     mcp: &id003
       source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
       status: verified
@@ -159,10 +159,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id007
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -190,10 +190,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id009
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -221,10 +221,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
-    band: emerging
+    agent_readiness: 25.1
+    band: developing
     in_catalog: true
-    kin_score: 26.0
+    kin_score: 46.9
     mcp: &id013
       status: none
     slug: judge-me
@@ -251,10 +251,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 85.0
     mcp: &id017
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
@@ -282,10 +282,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.4
+    agent_readiness: 31.6
     band: developing
     in_catalog: true
-    kin_score: 43.0
+    kin_score: 44.9
     mcp: &id005
       status: none
     slug: apple-pay
@@ -312,10 +312,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.7
+    agent_readiness: 40.0
     band: strong
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 66.2
     mcp: &id011
       status: none
     slug: google-pay
@@ -341,11 +341,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id015
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -373,10 +373,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.8
+    agent_readiness: 1.0
     band: thin
     in_catalog: true
-    kin_score: 29.8
+    kin_score: 30.8
     mcp: &id019
       status: none
     slug: venmo
@@ -401,10 +401,10 @@ noindex: false
 permalink: /applications/pet-care/petlibro/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 61.9
+  agent_readiness: 60.9
   band: exemplar
   in_catalog: true
-  kin_score: 83.3
+  kin_score: 82.6
   mcp: *id001
   name: AfterShip
   slug: aftership
@@ -412,10 +412,10 @@ providers:
   tags: *id002
   url: /providers/aftership/
 - agent_band: agent-ready
-  agent_readiness: 56.9
-  band: strong
+  agent_readiness: 60.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   mcp: *id003
   name: Amplitude
   slug: amplitude
@@ -423,10 +423,10 @@ providers:
   tags: *id004
   url: /providers/amplitude/
 - agent_band: agent-ready
-  agent_readiness: 30.4
+  agent_readiness: 31.6
   band: developing
   in_catalog: true
-  kin_score: 43.0
+  kin_score: 44.9
   mcp: *id005
   name: Apple Pay
   slug: apple-pay
@@ -434,10 +434,10 @@ providers:
   tags: *id006
   url: /providers/apple-pay/
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id007
   name: AppsFlyer
   slug: appsflyer
@@ -445,10 +445,10 @@ providers:
   tags: *id008
   url: /providers/appsflyer/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id009
   name: Google Firebase Analytics / Crashlytics
   slug: google-firebase
@@ -456,10 +456,10 @@ providers:
   tags: *id010
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 39.7
+  agent_readiness: 40.0
   band: strong
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 66.2
   mcp: *id011
   name: Google Pay
   slug: google-pay
@@ -467,21 +467,21 @@ providers:
   tags: *id012
   url: /providers/google-pay/
 - agent_band: agent-aware
-  agent_readiness: 19.2
-  band: emerging
+  agent_readiness: 25.1
+  band: developing
   in_catalog: true
-  kin_score: 26.0
+  kin_score: 46.9
   mcp: *id013
   name: Judge.me
   slug: judge-me
   status: profiled
   tags: *id014
   url: /providers/judge-me/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id015
   name: PayPal
   slug: paypal
@@ -489,10 +489,10 @@ providers:
   tags: *id016
   url: /providers/paypal/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   mcp: *id017
   name: Shopify
   slug: shopify
@@ -500,10 +500,10 @@ providers:
   tags: *id018
   url: /providers/shopify/
 - agent_band: human-only
-  agent_readiness: 3.8
+  agent_readiness: 1.0
   band: thin
   in_catalog: true
-  kin_score: 29.8
+  kin_score: 30.8
   mcp: *id019
   name: Venmo
   slug: venmo

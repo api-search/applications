@@ -1825,8 +1825,8 @@ stack:
       url: /capabilities/sms-messaging-apps/
       via_parent: SMS & Messaging Apps
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Chatwoot
       - FreeScout
@@ -1834,7 +1834,7 @@ stack:
       - Zammad
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook (omniauth-facebook, koala)
@@ -1852,14 +1852,14 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - FreeScout
       - Help Scout
       - Zammad
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp (whatsapp_sdk)
@@ -1877,13 +1877,13 @@ stack:
       tier: observed
       url: /providers/whatsapp/
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Chatwoot
       - FreeScout
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp: &id005
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -1901,13 +1901,13 @@ stack:
       tier: observed
       url: /providers/x/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - FreeScout
       - Zammad
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram (telegram-bot-ruby)
@@ -1924,12 +1924,12 @@ stack:
       tier: observed
       url: /providers/telegram/
     - agent_band: agent-native
-      agent_readiness: 47.0
+      agent_readiness: 46.8
       apps:
       - Chatwoot
       band: exemplar
       in_catalog: true
-      kin_score: 71.3
+      kin_score: 71.5
       mcp:
         source: https://github.com/line/line-bot-mcp-server
         status: verified
@@ -1946,12 +1946,12 @@ stack:
       tier: observed
       url: /providers/line/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 38.1
       apps:
       - Help Scout
       band: exemplar
       in_catalog: true
-      kin_score: 67.8
+      kin_score: 69.0
       mcp:
         status: none
       name: Instagram
@@ -1975,14 +1975,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - FreeScout
       - Freshdesk
       - Help Scout
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -2001,13 +2001,13 @@ stack:
       tier: declared
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 50.7
       apps:
       - Chatwoot
       - Help Scout
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 39.6
+      kin_score: 59.3
       mcp:
         source: https://linear.app/docs/mcp
         status: verified
@@ -2025,12 +2025,12 @@ stack:
       tier: observed
       url: /providers/linear-app/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Help Scout
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: &id003
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -2047,34 +2047,12 @@ stack:
       tier: declared
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 58.8
       apps:
       - Help Scout
       band: exemplar
       in_catalog: true
-      kin_score: 74.8
-      mcp:
-        source: https://github.com/atlassian/trello-mcp-server
-        status: verified
-      name: Trello
-      slug: trello
-      sources:
-      - https://www.helpscout.com/apps/
-      status: profiled
-      tags:
-      - Collaboration
-      - Kanban
-      - Project Management
-      - Task Management
-      tier: declared
-      url: /providers/trello/
-    - agent_band: agent-ready
-      agent_readiness: 55.3
-      apps:
-      - Help Scout
-      band: exemplar
-      in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -2090,6 +2068,28 @@ stack:
       - Project Management
       tier: declared
       url: /providers/asana/
+    - agent_band: agent-ready
+      agent_readiness: 30.3
+      apps:
+      - Help Scout
+      band: exemplar
+      in_catalog: true
+      kin_score: 76.0
+      mcp:
+        source: https://github.com/atlassian/trello-mcp-server
+        status: verified
+      name: Trello
+      slug: trello
+      sources:
+      - https://www.helpscout.com/apps/
+      status: profiled
+      tags:
+      - Collaboration
+      - Kanban
+      - Project Management
+      - Task Management
+      tier: declared
+      url: /providers/trello/
   - capability:
       attribution: Turbo EA
       id: BC-430.30
@@ -2099,12 +2099,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Chatwoot
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp: &id001
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -2121,12 +2121,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-native
-      agent_readiness: 53.8
+      agent_readiness: 47.8
       apps:
       - Help Scout
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.1
+      kin_score: 72.8
       mcp:
         status: none
       name: Talkdesk
@@ -2147,7 +2147,7 @@ stack:
       - Help Scout
       band: thin
       in_catalog: true
-      kin_score: 30.0
+      kin_score: 30.7
       mcp:
         status: none
       name: Aircall
@@ -2163,12 +2163,12 @@ stack:
       tier: declared
       url: /providers/aircall/
     - agent_band: agent-aware
-      agent_readiness: 6.3
+      agent_readiness: 6.6
       apps:
       - Zammad
       band: thin
       in_catalog: true
-      kin_score: 27.1
+      kin_score: 28.2
       mcp:
         source: https://github.com/sipgate/sipgate-ai-demo-auth-mcp-server
         status: documented
@@ -2190,7 +2190,7 @@ stack:
       - Zammad
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 15.7
       mcp:
         status: none
       name: Placetel CTI
@@ -2220,7 +2220,7 @@ stack:
       - Zendesk
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -2237,12 +2237,12 @@ stack:
       tier: observed
       url: /providers/segment/
     - agent_band: agent-ready
-      agent_readiness: 36.0
+      agent_readiness: 41.0
       apps:
       - Zammad
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.9
+      kin_score: 66.7
       mcp:
         status: none
       name: Microsoft Exchange (viewpoint EWS, importer)
@@ -2263,7 +2263,7 @@ stack:
       - Zammad
       band: strong
       in_catalog: true
-      kin_score: 59.3
+      kin_score: 59.4
       mcp:
         status: none
       name: Clearbit
@@ -2287,12 +2287,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 35.4
       apps:
       - Chatwoot
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 69.4
       mcp:
         status: none
       name: LeadSquared
@@ -2308,12 +2308,12 @@ stack:
       tier: observed
       url: /providers/leadsquared/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Help Scout
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2330,12 +2330,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Help Scout
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2352,12 +2352,12 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 30.8
       apps:
       - Help Scout
       band: strong
       in_catalog: true
-      kin_score: 55.3
+      kin_score: 61.8
       mcp:
         status: none
       name: Pipedrive
@@ -2381,13 +2381,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - FreeScout
       - Zammad
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp: *id001
       name: Twilio (twilio-ruby, SMS driver)
       slug: twilio
@@ -2399,12 +2399,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-native
-      agent_readiness: 70.3
+      agent_readiness: 75.3
       apps:
       - Zammad
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 50.0
+      kin_score: 73.1
       mcp: &id009
         source: https://github.com/messagebird/bird-ai
         status: verified
@@ -2426,7 +2426,7 @@ stack:
       - Zammad
       band: emerging
       in_catalog: true
-      kin_score: 15.3
+      kin_score: 15.4
       mcp:
         status: unknown
       name: Massenversand (SMS driver)
@@ -2450,12 +2450,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Zammad
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk (zendesk_api importer)
@@ -2476,7 +2476,7 @@ stack:
       - Zammad
       band: thin
       in_catalog: true
-      kin_score: 29.7
+      kin_score: 30.4
       mcp:
         status: none
       name: Freshdesk (importer)
@@ -2497,7 +2497,7 @@ stack:
       - Zammad
       band: emerging
       in_catalog: true
-      kin_score: 23.4
+      kin_score: 23.3
       mcp:
         status: none
       name: Kayako (importer)
@@ -2521,12 +2521,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.9
+      agent_readiness: 48.7
       apps:
       - Help Scout
       band: thin
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 36.5
       mcp:
         source: https://www.surveymonkey.com/apps/
         status: documented
@@ -2551,12 +2551,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 65.0
       apps:
       - Chatwoot
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 78.8
       mcp:
         source: https://developers.notion.com/docs/mcp
         status: verified
@@ -2586,7 +2586,7 @@ stack:
       - Zammad
       band: exemplar
       in_catalog: true
-      kin_score: 78.4
+      kin_score: 76.2
       mcp: &id007
         source: https://www.elastic.co/docs/solutions/search/mcp
         status: verified
@@ -2611,12 +2611,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.9
+      agent_readiness: 26.3
       apps:
       - Chatwoot
       band: thin
       in_catalog: true
-      kin_score: 27.4
+      kin_score: 28.8
       mcp:
         status: none
       name: Dyte
@@ -2640,12 +2640,12 @@ stack:
       via_parent: Web Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 62.1
       apps:
       - Chatwoot
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 64.3
       mcp:
         source: https://docs.firecrawl.dev/mcp-server
         status: verified
@@ -2672,14 +2672,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Chatwoot
       - FreeScout
       - Zammad
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in (omniauth-google-oauth2)
@@ -2697,13 +2697,13 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - FreeScout
       - Zammad
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft (omniauth-microsoft-office365)
@@ -2720,12 +2720,12 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Zammad
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -2742,12 +2742,12 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Zammad
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id003
       name: GitHub (omniauth-github)
       slug: github
@@ -2758,12 +2758,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Zammad
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn (omniauth-linkedin-oauth2)
@@ -2779,12 +2779,12 @@ stack:
       tier: observed
       url: /providers/linkedin/
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Zammad
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp: *id005
       name: X / Twitter (omniauth-twitter)
       slug: x
@@ -2800,7 +2800,7 @@ stack:
       - Zammad
       band: minimal
       in_catalog: true
-      kin_score: 8.0
+      kin_score: 5.8
       mcp:
         status: none
       name: Weibo (omniauth-weibo-oauth2)
@@ -2824,13 +2824,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Chatwoot
       - Intercom
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2848,12 +2848,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - Chatwoot
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -2869,29 +2869,13 @@ stack:
       - Visualization
       tier: observed
       url: /providers/datadog/
-    - agent_band: agent-aware
-      agent_readiness: 28.5
-      apps:
-      - Chatwoot
-      band: exemplar
-      in_catalog: true
-      kin_score: 78.4
-      mcp: *id007
-      name: Elastic APM (elastic-apm)
-      slug: elastic
-      sources:
-      - https://raw.githubusercontent.com/chatwoot/chatwoot/develop/Gemfile
-      status: profiled
-      tags: *id008
-      tier: observed
-      url: /providers/elastic/
     - agent_band: agent-native
-      agent_readiness: 43.4
+      agent_readiness: 41.4
       apps:
       - Chatwoot
       band: exemplar
       in_catalog: true
-      kin_score: 77.4
+      kin_score: 79.8
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2907,13 +2891,29 @@ stack:
       - Observability
       tier: observed
       url: /providers/amazon-cloudwatch/
-    - agent_band: agent-ready
-      agent_readiness: 44.8
+    - agent_band: agent-aware
+      agent_readiness: 28.5
       apps:
       - Chatwoot
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 76.2
+      mcp: *id007
+      name: Elastic APM (elastic-apm)
+      slug: elastic
+      sources:
+      - https://raw.githubusercontent.com/chatwoot/chatwoot/develop/Gemfile
+      status: profiled
+      tags: *id008
+      tier: observed
+      url: /providers/elastic/
+    - agent_band: agent-ready
+      agent_readiness: 59.7
+      apps:
+      - Chatwoot
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -2929,13 +2929,13 @@ stack:
       - DevOps
       tier: observed
       url: /providers/new-relic/
-    - agent_band: agent-aware
-      agent_readiness: 21.7
+    - agent_band: agent-ready
+      agent_readiness: 29.5
       apps:
       - Chatwoot
       band: developing
       in_catalog: true
-      kin_score: 41.8
+      kin_score: 43.2
       mcp:
         source: https://github.com/scoutapp/scout-mcp-local
         status: verified
@@ -2960,7 +2960,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Chatwoot
       - FreeScout
@@ -2968,7 +2968,7 @@ stack:
       - Help Scout
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2986,13 +2986,29 @@ stack:
       - Messaging
       tier: observed
       url: /providers/slack/
+    - agent_band: agent-native
+      agent_readiness: 75.3
+      apps:
+      - FreeScout
+      band: exemplar
+      in_catalog: true
+      kin_score: 73.1
+      mcp: *id009
+      name: SMS notifications via MessageBird
+      slug: bird
+      sources:
+      - https://freescout.net/modules/
+      status: profiled
+      tags: *id010
+      tier: declared
+      url: /providers/bird/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Freshdesk
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -3007,22 +3023,6 @@ stack:
       - Microsoft Teams
       tier: declared
       url: /providers/microsoft-teams/
-    - agent_band: agent-native
-      agent_readiness: 70.3
-      apps:
-      - FreeScout
-      band: developing
-      in_catalog: true
-      kin_score: 50.0
-      mcp: *id009
-      name: SMS notifications via MessageBird
-      slug: bird
-      sources:
-      - https://freescout.net/modules/
-      status: profiled
-      tags: *id010
-      tier: declared
-      url: /providers/bird/
   - capability:
       attribution: Turbo EA
       id: BC-1340.20
@@ -3032,13 +3032,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - Chatwoot
       - Help Scout
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -3056,7 +3056,7 @@ stack:
       tier: observed
       url: /providers/shopify/
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Chatwoot
       - Help Scout
@@ -3080,13 +3080,13 @@ stack:
       tier: observed
       url: /providers/stripe/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 37.7
       apps:
       - FreeScout
       - Help Scout
       band: strong
       in_catalog: true
-      kin_score: 54.6
+      kin_score: 55.9
       mcp:
         source: https://developer.woocommerce.com/docs/features/mcp/
         status: verified
@@ -3112,13 +3112,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Freshdesk
       - Zendesk
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id011
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -3136,12 +3136,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Chatwoot
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -3158,12 +3158,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 47.7
+      agent_readiness: 46.9
       apps:
       - Help Scout
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -3187,14 +3187,14 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Chatwoot
       - Zammad
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3212,12 +3212,12 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Chatwoot
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -3234,12 +3234,12 @@ stack:
       tier: observed
       url: /providers/gcp-cloud-storage/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Chatwoot
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3264,13 +3264,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - Chatwoot
       - Help Scout
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -3288,12 +3288,12 @@ stack:
       tier: observed
       url: /providers/google-gmail/
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - Zammad
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 70.1
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3321,9 +3321,9 @@ stack:
       agent_readiness: 17.5
       apps:
       - Chatwoot
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 31.1
+      kin_score: 41.3
       mcp:
         status: none
       name: hCaptcha (@hcaptcha/vue3-hcaptcha)
@@ -3339,12 +3339,12 @@ stack:
       tier: observed
       url: /providers/hcaptcha/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - FreeScout
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Extra Security Module (reCAPTCHA)
@@ -3367,13 +3367,34 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: null
     providers:
-    - agent_band: agent-native
-      agent_readiness: 58.7
+    - agent_band: agent-ready
+      agent_readiness: 41.4
       apps:
       - Help Scout
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.7
+      mcp:
+        status: none
+      name: Mailchimp
+      slug: mailchimp
+      sources:
+      - https://www.helpscout.com/apps/
+      status: profiled
+      tags:
+      - Campaigns
+      - Email Marketing
+      - Marketing Automation
+      - Newsletters
+      tier: declared
+      url: /providers/mailchimp/
+    - agent_band: agent-native
+      agent_readiness: 63.6
+      apps:
+      - Help Scout
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.0
       mcp:
         source: https://developers.klaviyo.com/en/docs/klaviyo_mcp_server
         status: verified
@@ -3389,27 +3410,6 @@ stack:
       - SMS
       tier: declared
       url: /providers/klaviyo/
-    - agent_band: agent-ready
-      agent_readiness: 41.9
-      apps:
-      - Help Scout
-      band: exemplar
-      in_catalog: true
-      kin_score: 77.7
-      mcp:
-        status: none
-      name: Mailchimp
-      slug: mailchimp
-      sources:
-      - https://www.helpscout.com/apps/
-      status: profiled
-      tags:
-      - Campaigns
-      - Email Marketing
-      - Marketing Automation
-      - Newsletters
-      tier: declared
-      url: /providers/mailchimp/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.30
@@ -3419,12 +3419,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Chatwoot
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id011
       name: Firebase Cloud Messaging (fcm)
       slug: google-firebase
@@ -3435,12 +3435,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Chatwoot
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Push Notification service (apnotic)
@@ -3469,7 +3469,7 @@ stack:
       - Chatwoot
       band: emerging
       in_catalog: true
-      kin_score: 25.1
+      kin_score: 25.2
       mcp:
         status: unknown
       name: Judoscale (production group)
@@ -3492,13 +3492,13 @@ stack:
       url: /capabilities/device-ip-location/
       via_parent: Device & IP Location
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.7
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - Chatwoot
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 33.9
       mcp:
         status: none
       name: MaxMind (maxminddb)
@@ -3522,12 +3522,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.9
+      agent_readiness: 36.4
       apps:
       - Chatwoot
       band: exemplar
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 72.8
       mcp:
         status: none
       name: Google Cloud Translation
@@ -3556,7 +3556,7 @@ stack:
       - Freshdesk
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -3577,12 +3577,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Freshdesk
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3607,12 +3607,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - Chatwoot
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES (aws-sdk-sesv2, aws-actionmailbox-ses)
@@ -3636,12 +3636,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Help Scout
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -3668,12 +3668,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Chatwoot
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -3690,12 +3690,12 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 35.4
+      agent_readiness: 35.2
       apps:
       - Chatwoot
       band: exemplar
       in_catalog: true
-      kin_score: 74.7
+      kin_score: 75.7
       mcp:
         status: none
       name: Dialogflow
@@ -3722,7 +3722,7 @@ summary:
     unchecked: 0
     verified: 36
   mcp_verified: 36
-  mean_kin_score: 61.0
+  mean_kin_score: 64.1
   observed: 49
   queued: 0
   reference_apps: 7

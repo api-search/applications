@@ -1810,7 +1810,7 @@ stack:
       - Lawmatics
       band: developing
       in_catalog: true
-      kin_score: 42.1
+      kin_score: 41.7
       mcp:
         status: unknown
       name: Rocket Matter
@@ -1849,34 +1849,13 @@ stack:
       - Software-as-a-Service
       tier: declared
       url: /providers/docketwise/
-    - agent_band: agent-aware
-      agent_readiness: 22.4
-      apps:
-      - Lawmatics
-      band: strong
-      in_catalog: true
-      kin_score: 54.9
-      mcp:
-        status: none
-      name: Filevine
-      slug: filevine
-      sources:
-      - https://www.lawmatics.com/integrations
-      status: profiled
-      tags:
-      - Case Management
-      - Intake
-      - Legal
-      - Matter
-      tier: declared
-      url: /providers/filevine/
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 45.0
       apps:
       - Lawmatics
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 51.7
+      kin_score: 67.5
       mcp:
         status: none
       name: Clio
@@ -1892,33 +1871,33 @@ stack:
       tier: declared
       url: /providers/clio/
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 34.0
       apps:
       - Lawmatics
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 36.8
+      kin_score: 63.1
       mcp:
         status: none
-      name: Smokeball
-      slug: smokeball
+      name: Filevine
+      slug: filevine
       sources:
       - https://www.lawmatics.com/integrations
       status: profiled
       tags:
-      - Law Firms
+      - Case Management
+      - Intake
       - Legal
       - Matter
-      - Practice Management
       tier: declared
-      url: /providers/smokeball/
-    - agent_band: agent-aware
-      agent_readiness: 23.3
+      url: /providers/filevine/
+    - agent_band: agent-ready
+      agent_readiness: 31.3
       apps:
       - Lawmatics
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.8
+      kin_score: 46.9
       mcp:
         source: https://www.mycase.com/integrations/mycase-mcp/
         status: documented
@@ -1934,13 +1913,13 @@ stack:
       - Client Portal
       tier: declared
       url: /providers/mycase/
-    - agent_band: agent-aware
-      agent_readiness: 25.6
+    - agent_band: agent-ready
+      agent_readiness: 35.9
       apps:
       - Lawmatics
       band: thin
       in_catalog: true
-      kin_score: 34.8
+      kin_score: 36.4
       mcp:
         status: unknown
       name: PracticePanther
@@ -1956,12 +1935,33 @@ stack:
       tier: declared
       url: /providers/practicepanther/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 35.0
       apps:
       - Lawmatics
       band: thin
       in_catalog: true
-      kin_score: 34.1
+      kin_score: 36.3
+      mcp:
+        status: none
+      name: Smokeball
+      slug: smokeball
+      sources:
+      - https://www.lawmatics.com/integrations
+      status: profiled
+      tags:
+      - Law Firms
+      - Legal
+      - Matter
+      - Practice Management
+      tier: declared
+      url: /providers/smokeball/
+    - agent_band: agent-ready
+      agent_readiness: 37.0
+      apps:
+      - Lawmatics
+      band: thin
+      in_catalog: true
+      kin_score: 34.4
       mcp:
         status: unknown
       name: SurePoint Pro
@@ -1982,7 +1982,7 @@ stack:
       - Lawmatics
       band: emerging
       in_catalog: true
-      kin_score: 25.0
+      kin_score: 25.2
       mcp:
         status: unknown
       name: Neostella
@@ -2003,7 +2003,7 @@ stack:
       - Lawmatics
       band: emerging
       in_catalog: true
-      kin_score: 24.0
+      kin_score: 23.9
       mcp:
         status: unknown
       name: CARET Legal
@@ -2019,12 +2019,33 @@ stack:
       tier: declared
       url: /providers/caret-legal/
     - agent_band: agent-aware
-      agent_readiness: 6.8
+      agent_readiness: 15.1
       apps:
       - Lawmatics
       band: emerging
       in_catalog: true
-      kin_score: 15.6
+      kin_score: 23.2
+      mcp:
+        status: none
+      name: LEAP Legal Software
+      slug: leap-legal
+      sources:
+      - https://www.lawmatics.com/integrations
+      status: profiled
+      tags:
+      - Legal
+      - Legal Accounting
+      - Legal Tech
+      - Practice Management
+      tier: declared
+      url: /providers/leap-legal/
+    - agent_band: agent-aware
+      agent_readiness: 6.5
+      apps:
+      - Lawmatics
+      band: emerging
+      in_catalog: true
+      kin_score: 14.4
       mcp:
         status: unknown
       name: SmartAdvocate
@@ -2045,7 +2066,7 @@ stack:
       - CosmoLex
       band: emerging
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 14.0
       mcp:
         status: none
       name: Orion Law
@@ -2060,27 +2081,6 @@ stack:
       - Software-as-a-Service
       tier: declared
       url: /providers/orion-law/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Lawmatics
-      band: minimal
-      in_catalog: true
-      kin_score: 5.3
-      mcp:
-        status: none
-      name: LEAP Legal Software
-      slug: leap-legal
-      sources:
-      - https://www.lawmatics.com/integrations
-      status: profiled
-      tags:
-      - Legal
-      - Legal Accounting
-      - Legal Tech
-      - Practice Management
-      tier: declared
-      url: /providers/leap-legal/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.50.30
@@ -2090,14 +2090,14 @@ stack:
       via_parent: Voice & Telephony
     providers:
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Lawmatics
       - MyCase
       - PracticePanther
       band: thin
       in_catalog: true
-      kin_score: 29.0
+      kin_score: 27.6
       mcp:
         status: unknown
       name: Smith.ai
@@ -2122,7 +2122,7 @@ stack:
       - Smokeball
       band: emerging
       in_catalog: true
-      kin_score: 17.5
+      kin_score: 17.6
       mcp:
         status: unknown
       name: Answering Legal
@@ -2140,13 +2140,13 @@ stack:
       tier: declared
       url: /providers/answering-legal/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Lawmatics
       - MyCase
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 23.2
+      kin_score: 8.5
       mcp:
         status: unknown
       name: Intaker
@@ -2168,7 +2168,7 @@ stack:
       - MyCase
       band: emerging
       in_catalog: true
-      kin_score: 20.1
+      kin_score: 18.9
       mcp:
         status: unknown
       name: Ruby Receptionists
@@ -2177,7 +2177,7 @@ stack:
       - https://www.mycase.com/integrations/
       status: profiled
       tags:
-      - 24-7-support
+      - 24 7 Support
       - Live Chat
       - Small Business
       - Virtual Receptionist
@@ -2192,12 +2192,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.9
+      agent_readiness: 34.0
       apps:
       - Lawmatics
       band: developing
       in_catalog: true
-      kin_score: 49.2
+      kin_score: 49.1
       mcp:
         status: none
       name: Confido Legal
@@ -2213,12 +2213,12 @@ stack:
       tier: declared
       url: /providers/confido-legal/
     - agent_band: agent-aware
-      agent_readiness: 14.4
+      agent_readiness: 12.7
       apps:
       - Lawmatics
       band: developing
       in_catalog: true
-      kin_score: 40.0
+      kin_score: 39.8
       mcp:
         status: none
       name: 8am LawPay
@@ -2239,7 +2239,7 @@ stack:
       - PracticePanther
       band: minimal
       in_catalog: true
-      kin_score: 10.9
+      kin_score: 11.1
       mcp:
         status: none
       name: TrustBooks
@@ -2268,7 +2268,7 @@ stack:
       - MyCase
       band: emerging
       in_catalog: true
-      kin_score: 22.6
+      kin_score: 23.0
       mcp:
         status: unknown
       name: Supio
@@ -2284,12 +2284,12 @@ stack:
       tier: declared
       url: /providers/supio/
     - agent_band: agent-aware
-      agent_readiness: 17.5
+      agent_readiness: 18.6
       apps:
       - MyCase
       band: emerging
       in_catalog: true
-      kin_score: 19.3
+      kin_score: 19.7
       mcp:
         source: https://api.briefpoint.ai/mcp
         status: verified
@@ -2311,7 +2311,7 @@ stack:
       - MyCase
       band: emerging
       in_catalog: true
-      kin_score: 14.3
+      kin_score: 14.5
       mcp:
         status: unknown
       name: Clearbrief
@@ -2335,13 +2335,13 @@ stack:
       via_parent: Litigation & Dispute Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 16.1
+      agent_readiness: 15.2
       apps:
       - MyCase
       - PracticePanther
       band: thin
       in_catalog: true
-      kin_score: 29.6
+      kin_score: 27.9
       mcp:
         status: none
       name: LawToolBox
@@ -2363,7 +2363,7 @@ stack:
       - MyCase
       band: emerging
       in_catalog: true
-      kin_score: 21.8
+      kin_score: 22.1
       mcp:
         source: https://courtdrive.com/
         status: documented
@@ -2394,7 +2394,7 @@ stack:
       - Smokeball
       band: emerging
       in_catalog: true
-      kin_score: 22.7
+      kin_score: 22.8
       mcp:
         status: none
       name: CollBox
@@ -2441,7 +2441,7 @@ stack:
       - MyCase
       band: emerging
       in_catalog: true
-      kin_score: 14.9
+      kin_score: 15.1
       mcp:
         source: https://netdocuments.com
         status: documented
@@ -2466,13 +2466,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.4
+      agent_readiness: 38.9
       apps:
       - MyCase
       - PracticePanther
       band: strong
       in_catalog: true
-      kin_score: 57.3
+      kin_score: 57.5
       mcp:
         status: unknown
       name: Lawmatics
@@ -2527,7 +2527,7 @@ stack:
       - PracticePanther
       band: minimal
       in_catalog: true
-      kin_score: 7.8
+      kin_score: 8.2
       mcp:
         status: unknown
       name: WealthCounsel
@@ -2601,12 +2601,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 12.0
+      agent_readiness: 26.8
       apps:
       - MyCase
       band: emerging
       in_catalog: true
-      kin_score: 19.3
+      kin_score: 19.6
       mcp:
         status: none
       name: Case Status
@@ -2635,7 +2635,7 @@ stack:
       - CosmoLex
       band: emerging
       in_catalog: true
-      kin_score: 22.8
+      kin_score: 23.4
       mcp:
         status: unknown
       name: Tabs3
@@ -2664,7 +2664,7 @@ stack:
       - CosmoLex
       band: thin
       in_catalog: true
-      kin_score: 27.2
+      kin_score: 27.5
       mcp:
         status: unknown
       name: TimeSolv
@@ -2690,7 +2690,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 43.4
       apps:
       - Filevine
       - Lawmatics
@@ -2698,34 +2698,7 @@ stack:
       - PracticePanther
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Microsoft Outlook
-      slug: microsoft-outlook
-      sources:
-      - https://www.filevine.com/integrations/
-      - https://www.lawmatics.com/integrations
-      - https://www.mycase.com/integrations/
-      status: profiled
-      tags:
-      - Calendar
-      - Contacts
-      - Email
-      - Enterprise
-      tier: declared
-      url: /providers/microsoft-outlook/
-    - agent_band: agent-ready
-      agent_readiness: 43.2
-      apps:
-      - Filevine
-      - Lawmatics
-      - MyCase
-      - PracticePanther
-      band: exemplar
-      in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -2744,13 +2717,40 @@ stack:
       tier: declared
       url: /providers/google-gmail/
     - agent_band: agent-ready
-      agent_readiness: 36.0
+      agent_readiness: 44.4
+      apps:
+      - Filevine
+      - Lawmatics
+      - MyCase
+      - PracticePanther
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.2
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Microsoft Outlook
+      slug: microsoft-outlook
+      sources:
+      - https://www.filevine.com/integrations/
+      - https://www.lawmatics.com/integrations
+      - https://www.mycase.com/integrations/
+      status: profiled
+      tags:
+      - Calendar
+      - Contacts
+      - Email
+      - Enterprise
+      tier: declared
+      url: /providers/microsoft-outlook/
+    - agent_band: agent-ready
+      agent_readiness: 41.0
       apps:
       - ArkCase
       - PracticePanther
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.9
+      kin_score: 66.7
       mcp:
         status: none
       name: Microsoft Exchange
@@ -2767,13 +2767,13 @@ stack:
       tier: observed
       url: /providers/microsoft-exchange/
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - MyCase
       - PracticePanther
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2791,12 +2791,12 @@ stack:
       tier: declared
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 42.8
+      agent_readiness: 47.3
       apps:
       - CosmoLex
       band: exemplar
       in_catalog: true
-      kin_score: 70.1
+      kin_score: 72.4
       mcp:
         source: https://learn.microsoft.com/en-us/microsoft-agent-365/tooling-servers-overview
         status: verified
@@ -2821,14 +2821,14 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - CosmoLex
       - MyCase
       - PracticePanther
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -2847,13 +2847,13 @@ stack:
       tier: declared
       url: /providers/dropbox/
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 28.4
       apps:
       - Lawmatics
       - PracticePanther
       band: developing
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 54.1
       mcp:
         status: none
       name: OneDrive
@@ -2870,34 +2870,12 @@ stack:
       tier: declared
       url: /providers/microsoft-onedrive/
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 55.6
       apps:
       - PracticePanther
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
-      mcp:
-        source: https://github.com/google/mcp
-        status: verified
-      name: Google Drive
-      slug: google-drive
-      sources:
-      - https://www.practicepanther.com/integrations/
-      status: profiled
-      tags:
-      - Cloud Storage
-      - Collaboration
-      - Document Management
-      - Drives
-      tier: declared
-      url: /providers/google-drive/
-    - agent_band: agent-ready
-      agent_readiness: 56.6
-      apps:
-      - PracticePanther
-      band: strong
-      in_catalog: true
-      kin_score: 63.0
+      kin_score: 78.7
       mcp:
         source: https://developer.box.com/guides/box-mcp/
         status: verified
@@ -2913,6 +2891,28 @@ stack:
       - Documents
       tier: declared
       url: /providers/box/
+    - agent_band: agent-ready
+      agent_readiness: 45.5
+      apps:
+      - PracticePanther
+      band: exemplar
+      in_catalog: true
+      kin_score: 76.0
+      mcp:
+        source: https://github.com/google/mcp
+        status: verified
+      name: Google Drive
+      slug: google-drive
+      sources:
+      - https://www.practicepanther.com/integrations/
+      status: profiled
+      tags:
+      - Cloud Storage
+      - Collaboration
+      - Document Management
+      - Drives
+      tier: declared
+      url: /providers/google-drive/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.50
@@ -2922,13 +2922,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.8
+      agent_readiness: 1.0
       apps:
       - MyCase
       - Smokeball
       band: emerging
       in_catalog: true
-      kin_score: 25.4
+      kin_score: 25.8
       mcp:
         status: unknown
       name: VXT
@@ -2945,12 +2945,12 @@ stack:
       tier: declared
       url: /providers/vxt/
     - agent_band: agent-ready
-      agent_readiness: 43.6
+      agent_readiness: 47.5
       apps:
       - Lawmatics
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 59.4
+      kin_score: 67.7
       mcp:
         source: https://developers.ringcentral.com/mcp
         status: documented
@@ -2972,7 +2972,7 @@ stack:
       - Filevine
       band: thin
       in_catalog: true
-      kin_score: 31.2
+      kin_score: 31.9
       mcp:
         status: none
       name: Dialpad
@@ -2993,7 +2993,7 @@ stack:
       - Lawmatics
       band: minimal
       in_catalog: true
-      kin_score: 9.6
+      kin_score: 10.1
       mcp:
         status: unknown
       name: Ooma
@@ -3017,12 +3017,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.1
+      agent_readiness: 40.8
       apps:
       - Lawmatics
       band: exemplar
       in_catalog: true
-      kin_score: 73.4
+      kin_score: 71.9
       mcp:
         source: https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
         status: verified
@@ -3038,13 +3038,13 @@ stack:
       - Google
       tier: declared
       url: /providers/google-ads/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Lawmatics
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Meta Ads
@@ -3065,7 +3065,7 @@ stack:
       - MyCase
       band: minimal
       in_catalog: true
-      kin_score: 8.6
+      kin_score: 8.8
       mcp:
         status: none
       name: Scorpion
@@ -3089,14 +3089,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Lawmatics
       - MyCase
       - PracticePanther
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -3127,9 +3127,9 @@ stack:
       apps:
       - Lawmatics
       - MyCase
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.1
+      kin_score: 54.5
       mcp:
         status: none
       name: CallRail
@@ -3146,12 +3146,12 @@ stack:
       tier: declared
       url: /providers/callrail/
     - agent_band: agent-ready
-      agent_readiness: 45.3
+      agent_readiness: 50.7
       apps:
       - MyCase
       band: strong
       in_catalog: true
-      kin_score: 61.2
+      kin_score: 57.4
       mcp:
         status: unknown
       name: Levitate
@@ -3163,7 +3163,7 @@ stack:
       - CRM
       - Contacts
       - Email Marketing
-      - relationship-marketing
+      - Relationship Marketing
       tier: declared
       url: /providers/levitate/
   - capability:
@@ -3181,7 +3181,7 @@ stack:
       - PracticePanther
       band: emerging
       in_catalog: true
-      kin_score: 23.6
+      kin_score: 14.8
       mcp:
         status: unknown
       name: Kenect
@@ -3201,9 +3201,9 @@ stack:
       agent_readiness: 46.4
       apps:
       - PracticePanther
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 54.3
+      kin_score: 51.5
       mcp:
         source: https://www.apptoto.com
         status: documented
@@ -3228,13 +3228,13 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - MyCase
       - PracticePanther
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -3252,12 +3252,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 53.8
+      agent_readiness: 55.7
       apps:
       - Filevine
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 69.4
       mcp:
         source: https://docs.workato.com/mcp.html
         status: verified
@@ -3282,13 +3282,13 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - MyCase
       - PracticePanther
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -3313,12 +3313,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Lawmatics
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -3334,12 +3334,12 @@ stack:
       tier: declared
       url: /providers/microsoft-teams/
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Lawmatics
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -3369,7 +3369,7 @@ stack:
       - Filevine
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.0
       mcp:
         status: none
       name: Domo
@@ -3393,12 +3393,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.8
+      agent_readiness: 32.4
       apps:
       - ArkCase
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 76.0
       mcp:
         status: none
       name: Amazon Comprehend Medical
@@ -3447,12 +3447,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.9
+      agent_readiness: 57.9
       apps:
       - Smokeball
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 72.3
       mcp:
         source: https://docs.birdeye.com/mcp/introduction
         status: verified
@@ -3476,13 +3476,13 @@ stack:
       url: /capabilities/speech-voice/
       via_parent: Speech & Voice
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.5
+    - agent_band: agent-aware
+      agent_readiness: 26.6
       apps:
       - ArkCase
       band: exemplar
       in_catalog: true
-      kin_score: 75.6
+      kin_score: 77.7
       mcp:
         status: none
       name: Amazon Transcribe
@@ -3505,13 +3505,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - ArkCase
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3536,12 +3536,12 @@ stack:
       via_parent: Content Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.6
+      agent_readiness: 46.1
       apps:
       - MyCase
       band: developing
       in_catalog: true
-      kin_score: 50.2
+      kin_score: 50.8
       mcp:
         source: https://github.com/MotaWord/mcp
         status: verified
@@ -3567,35 +3567,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - MyCase
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Claude (Anthropic)
-      slug: anthropic
-      sources:
-      - https://www.mycase.com/integrations/
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: declared
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - MyCase
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -3611,6 +3589,28 @@ stack:
       - OpenAI
       tier: declared
       url: /providers/openai/
+    - agent_band: agent-ready
+      agent_readiness: 52.5
+      apps:
+      - MyCase
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Claude (Anthropic)
+      slug: anthropic
+      sources:
+      - https://www.mycase.com/integrations/
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: declared
+      url: /providers/anthropic/
   layer: agent
 summary:
   coverage_pct: 93.0
@@ -3623,7 +3623,7 @@ summary:
     unchecked: 5
     verified: 18
   mcp_verified: 18
-  mean_kin_score: 42.6
+  mean_kin_score: 44.4
   observed: 8
   queued: 5
   reference_apps: 8

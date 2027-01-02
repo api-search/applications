@@ -71,10 +71,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id001
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -102,10 +102,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.1
+    agent_readiness: 40.8
     band: exemplar
     in_catalog: true
-    kin_score: 73.4
+    kin_score: 71.9
     mcp: &id003
       source: https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
       status: verified
@@ -136,7 +136,7 @@ integrations:
     agent_readiness: 40.8
     band: strong
     in_catalog: true
-    kin_score: 57.1
+    kin_score: 60.8
     mcp: &id005
       source: https://cloud.google.com/bigquery/docs/use-bigquery-mcp
       status: verified
@@ -164,10 +164,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.7
+    agent_readiness: 33.7
     band: exemplar
     in_catalog: true
-    kin_score: 69.7
+    kin_score: 71.2
     mcp: &id007
       status: none
     slug: google-search-console
@@ -192,10 +192,10 @@ noindex: false
 permalink: /applications/web-analytics/google-analytics/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id001
   name: Firebase (Analytics)
   slug: google-firebase
@@ -203,10 +203,10 @@ providers:
   tags: *id002
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 42.1
+  agent_readiness: 40.8
   band: exemplar
   in_catalog: true
-  kin_score: 73.4
+  kin_score: 71.9
   mcp: *id003
   name: Google Ads
   slug: google-ads
@@ -217,7 +217,7 @@ providers:
   agent_readiness: 40.8
   band: strong
   in_catalog: true
-  kin_score: 57.1
+  kin_score: 60.8
   mcp: *id005
   name: Google BigQuery
   slug: google-bigquery
@@ -225,10 +225,10 @@ providers:
   tags: *id006
   url: /providers/google-bigquery/
 - agent_band: agent-ready
-  agent_readiness: 30.7
+  agent_readiness: 33.7
   band: exemplar
   in_catalog: true
-  kin_score: 69.7
+  kin_score: 71.2
   mcp: *id007
   name: Google Search Console
   slug: google-search-console

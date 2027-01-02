@@ -86,10 +86,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.4
+    agent_readiness: 34.6
     band: developing
     in_catalog: true
-    kin_score: 44.1
+    kin_score: 53.3
     mcp: &id001
       status: none
     slug: airbnb
@@ -116,10 +116,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
-    band: thin
+    agent_readiness: 50.3
+    band: developing
     in_catalog: true
-    kin_score: 28.7
+    kin_score: 49.8
     mcp: &id003
       status: none
     slug: airdna
@@ -146,10 +146,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.3
+    agent_readiness: 29.9
     band: developing
     in_catalog: true
-    kin_score: 42.0
+    kin_score: 40.2
     mcp: &id005
       source: https://docs.autohost.ai/docs/remote-mcp-server
       status: verified
@@ -177,10 +177,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.2
+    agent_readiness: 49.5
     band: strong
     in_catalog: true
-    kin_score: 56.0
+    kin_score: 64.8
     mcp: &id007
       status: none
     slug: beyond-pricing
@@ -207,10 +207,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.9
+    agent_readiness: 44.6
     band: exemplar
     in_catalog: true
-    kin_score: 66.6
+    kin_score: 67.4
     mcp: &id009
       status: none
     slug: booking-com
@@ -240,7 +240,7 @@ integrations:
     agent_readiness: 19.4
     band: developing
     in_catalog: true
-    kin_score: 43.3
+    kin_score: 39.8
     mcp: &id011
       status: unknown
     slug: breezeway
@@ -270,7 +270,7 @@ integrations:
     agent_readiness: 17.6
     band: thin
     in_catalog: true
-    kin_score: 30.7
+    kin_score: 31.1
     mcp: &id013
       status: unknown
     slug: key-data
@@ -322,17 +322,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: agent-ready
+    agent_readiness: 49.3
+    band: strong
+    in_catalog: true
+    kin_score: 63.7
     mcp: &id017
       status: unchecked
     slug: pricelabs
-    status: queued for profiling
-    tags: &id018 []
-    url: null
+    status: profiled
+    tags: &id018
+    - Company
+    - Dynamic Pricing
+    - Revenue Management
+    - Vacation Rentals
+    url: /providers/pricelabs/
   layer: domain
   name: PriceLabs
   provider: pricelabs
@@ -349,10 +353,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.1
+    kin_score: 5.3
     mcp: &id019
       status: unchecked
     slug: vrbo
@@ -403,9 +407,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 24.1
+    kin_score: 5.4
     mcp: &id023
       status: unknown
     slug: ximplifi
@@ -430,10 +434,10 @@ noindex: false
 permalink: /applications/property-management/guesty/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 30.4
+  agent_readiness: 34.6
   band: developing
   in_catalog: true
-  kin_score: 44.1
+  kin_score: 53.3
   mcp: *id001
   name: Airbnb
   slug: airbnb
@@ -441,10 +445,10 @@ providers:
   tags: *id002
   url: /providers/airbnb/
 - agent_band: agent-ready
-  agent_readiness: 44.4
-  band: thin
+  agent_readiness: 50.3
+  band: developing
   in_catalog: true
-  kin_score: 28.7
+  kin_score: 49.8
   mcp: *id003
   name: AirDNA
   slug: airdna
@@ -452,10 +456,10 @@ providers:
   tags: *id004
   url: /providers/airdna/
 - agent_band: agent-ready
-  agent_readiness: 33.3
+  agent_readiness: 29.9
   band: developing
   in_catalog: true
-  kin_score: 42.0
+  kin_score: 40.2
   mcp: *id005
   name: Autohost
   slug: autohost
@@ -463,10 +467,10 @@ providers:
   tags: *id006
   url: /providers/autohost/
 - agent_band: agent-ready
-  agent_readiness: 46.2
+  agent_readiness: 49.5
   band: strong
   in_catalog: true
-  kin_score: 56.0
+  kin_score: 64.8
   mcp: *id007
   name: Beyond
   slug: beyond-pricing
@@ -474,10 +478,10 @@ providers:
   tags: *id008
   url: /providers/beyond-pricing/
 - agent_band: agent-ready
-  agent_readiness: 44.9
+  agent_readiness: 44.6
   band: exemplar
   in_catalog: true
-  kin_score: 66.6
+  kin_score: 67.4
   mcp: *id009
   name: Booking.com
   slug: booking-com
@@ -488,7 +492,7 @@ providers:
   agent_readiness: 19.4
   band: developing
   in_catalog: true
-  kin_score: 43.3
+  kin_score: 39.8
   mcp: *id011
   name: Breezeway
   slug: breezeway
@@ -499,7 +503,7 @@ providers:
   agent_readiness: 17.6
   band: thin
   in_catalog: true
-  kin_score: 30.7
+  kin_score: 31.1
   mcp: *id013
   name: Key Data
   slug: key-data
@@ -517,22 +521,22 @@ providers:
   status: queued for profiling
   tags: *id016
   url: null
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: agent-ready
+  agent_readiness: 49.3
+  band: strong
+  in_catalog: true
+  kin_score: 63.7
   mcp: *id017
   name: PriceLabs
   slug: pricelabs
-  status: queued for profiling
+  status: profiled
   tags: *id018
-  url: null
+  url: /providers/pricelabs/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.1
+  kin_score: 5.3
   mcp: *id019
   name: Vrbo
   slug: vrbo
@@ -552,9 +556,9 @@ providers:
   url: null
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 24.1
+  kin_score: 5.4
   mcp: *id023
   name: Ximplifi
   slug: ximplifi

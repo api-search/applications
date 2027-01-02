@@ -75,11 +75,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -107,10 +107,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 52.7
     band: exemplar
     in_catalog: true
-    kin_score: 76.3
+    kin_score: 76.8
     mcp: &id003
       source: https://github.com/SmartBear/smartbear-mcp
       status: verified
@@ -141,7 +141,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.6
+    kin_score: 5.7
     mcp: &id005
       status: unchecked
     slug: data-food-consortium
@@ -168,10 +168,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 12.7
+    agent_readiness: 13.3
     band: thin
     in_catalog: true
-    kin_score: 28.0
+    kin_score: 28.6
     mcp: &id007
       status: unknown
     slug: gnu-taler
@@ -198,10 +198,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id009
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -229,10 +229,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
+    agent_readiness: 59.7
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 74.9
     mcp: &id011
       source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
       status: verified
@@ -259,11 +259,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id013
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -291,7 +291,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -319,11 +319,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/grocery-delivery/open-food-network/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -331,10 +331,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 52.7
   band: exemplar
   in_catalog: true
-  kin_score: 76.3
+  kin_score: 76.8
   mcp: *id003
   name: Bugsnag
   slug: bugsnag
@@ -345,7 +345,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.6
+  kin_score: 5.7
   mcp: *id005
   name: Data Food Consortium
   slug: data-food-consortium
@@ -353,10 +353,10 @@ providers:
   tags: *id006
   url: /providers/data-food-consortium/
 - agent_band: agent-aware
-  agent_readiness: 12.7
+  agent_readiness: 13.3
   band: thin
   in_catalog: true
-  kin_score: 28.0
+  kin_score: 28.6
   mcp: *id007
   name: GNU Taler
   slug: gnu-taler
@@ -364,10 +364,10 @@ providers:
   tags: *id008
   url: /providers/gnu-taler/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id009
   name: Google Maps
   slug: google-maps
@@ -375,21 +375,21 @@ providers:
   tags: *id010
   url: /providers/google-maps/
 - agent_band: agent-ready
-  agent_readiness: 44.8
+  agent_readiness: 59.7
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 74.9
   mcp: *id011
   name: New Relic
   slug: new-relic
   status: profiled
   tags: *id012
   url: /providers/new-relic/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id013
   name: PayPal
   slug: paypal
@@ -397,7 +397,7 @@ providers:
   tags: *id014
   url: /providers/paypal/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

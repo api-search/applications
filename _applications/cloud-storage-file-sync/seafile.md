@@ -53,10 +53,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id007
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -83,11 +83,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -118,7 +118,7 @@ integrations:
     agent_readiness: 18.5
     band: thin
     in_catalog: true
-    kin_score: 28.4
+    kin_score: 30.0
     mcp: &id003
       status: none
     slug: ceph
@@ -145,10 +145,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 26.0
+    agent_readiness: 27.0
     band: developing
     in_catalog: true
-    kin_score: 47.1
+    kin_score: 49.0
     mcp: &id005
       status: none
     slug: exoscale
@@ -175,10 +175,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 26.7
     band: developing
     in_catalog: true
-    kin_score: 41.6
+    kin_score: 51.0
     mcp: &id009
       status: none
     slug: hetzner
@@ -205,10 +205,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.6
+    agent_readiness: 28.5
     band: strong
     in_catalog: true
-    kin_score: 56.7
+    kin_score: 58.3
     mcp: &id011
       source: https://github.com/minio/mcp-server-aistor
       status: verified
@@ -239,7 +239,7 @@ integrations:
     agent_readiness: 19.2
     band: thin
     in_catalog: true
-    kin_score: 34.5
+    kin_score: 36.0
     mcp: &id013
       status: none
     slug: openstack
@@ -269,7 +269,7 @@ integrations:
     agent_readiness: 3.1
     band: emerging
     in_catalog: true
-    kin_score: 23.4
+    kin_score: 24.0
     mcp: &id015
       status: none
     slug: wasabi
@@ -293,11 +293,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/cloud-storage-file-sync/seafile/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -308,7 +308,7 @@ providers:
   agent_readiness: 18.5
   band: thin
   in_catalog: true
-  kin_score: 28.4
+  kin_score: 30.0
   mcp: *id003
   name: Ceph
   slug: ceph
@@ -316,10 +316,10 @@ providers:
   tags: *id004
   url: /providers/ceph/
 - agent_band: agent-aware
-  agent_readiness: 26.0
+  agent_readiness: 27.0
   band: developing
   in_catalog: true
-  kin_score: 47.1
+  kin_score: 49.0
   mcp: *id005
   name: Exoscale
   slug: exoscale
@@ -327,10 +327,10 @@ providers:
   tags: *id006
   url: /providers/exoscale/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id007
   name: Firebase (Crashlytics)
   slug: google-firebase
@@ -338,10 +338,10 @@ providers:
   tags: *id008
   url: /providers/google-firebase/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 26.7
   band: developing
   in_catalog: true
-  kin_score: 41.6
+  kin_score: 51.0
   mcp: *id009
   name: Hetzner
   slug: hetzner
@@ -349,10 +349,10 @@ providers:
   tags: *id010
   url: /providers/hetzner/
 - agent_band: agent-aware
-  agent_readiness: 25.6
+  agent_readiness: 28.5
   band: strong
   in_catalog: true
-  kin_score: 56.7
+  kin_score: 58.3
   mcp: *id011
   name: MinIO
   slug: minio
@@ -363,7 +363,7 @@ providers:
   agent_readiness: 19.2
   band: thin
   in_catalog: true
-  kin_score: 34.5
+  kin_score: 36.0
   mcp: *id013
   name: OpenStack Swift
   slug: openstack
@@ -374,7 +374,7 @@ providers:
   agent_readiness: 3.1
   band: emerging
   in_catalog: true
-  kin_score: 23.4
+  kin_score: 24.0
   mcp: *id015
   name: Wasabi
   slug: wasabi

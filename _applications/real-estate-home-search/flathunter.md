@@ -96,10 +96,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.4
-    band: strong
+    agent_readiness: 39.1
+    band: exemplar
     in_catalog: true
-    kin_score: 64.4
+    kin_score: 69.3
     mcp: &id001
       source: https://firebase.google.com/docs/cli/mcp-server
       status: verified
@@ -126,17 +126,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: minimal
+    in_catalog: true
+    kin_score: 4.5
     mcp: &id005
       status: unchecked
     slug: idealista
-    status: queued for profiling
-    tags: &id006 []
-    url: null
+    status: profiled
+    tags: &id006
+    - Company
+    - Europe
+    - Marketplace
+    - Real Estate
+    url: /providers/idealista/
   layer: domain
   name: idealista
   provider: idealista
@@ -156,7 +160,7 @@ integrations:
     agent_readiness: 2.8
     band: emerging
     in_catalog: true
-    kin_score: 13.6
+    kin_score: 13.4
     mcp: &id007
       status: unknown
     slug: imagetyperz
@@ -186,7 +190,7 @@ integrations:
     agent_readiness: 7.7
     band: emerging
     in_catalog: true
-    kin_score: 15.6
+    kin_score: 15.7
     mcp: &id009
       status: none
     slug: immobiliare
@@ -213,10 +217,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.3
+    agent_readiness: 20.8
     band: strong
     in_catalog: true
-    kin_score: 57.8
+    kin_score: 56.1
     mcp: &id011
       status: none
     slug: immobilienscout24
@@ -242,11 +246,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 15.7
-    band: emerging
+    agent_band: agent-ready
+    agent_readiness: 38.0
+    band: thin
     in_catalog: true
-    kin_score: 23.9
+    kin_score: 34.1
     mcp: &id013
       status: unknown
     slug: immowelt
@@ -276,14 +280,14 @@ integrations:
     agent_readiness: 20.4
     band: thin
     in_catalog: true
-    kin_score: 29.7
+    kin_score: 28.6
     mcp: &id015
       status: none
     slug: kleinanzeigen
     status: profiled
     tags: &id016
     - Classifieds
-    - FreeAds
+    - Free Ads
     - Germany
     - Marketplace
     url: /providers/kleinanzeigen/
@@ -303,10 +307,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.2
+    agent_readiness: 27.3
     band: thin
     in_catalog: true
-    kin_score: 37.0
+    kin_score: 38.6
     mcp: &id017
       source: https://github.com/mattermost/mmctl-mcp
       status: verified
@@ -334,10 +338,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id019
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -368,7 +372,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.2
+    kin_score: 12.1
     mcp: &id021
       status: unknown
     slug: subito
@@ -395,10 +399,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id023
       status: none
     slug: telegram
@@ -428,7 +432,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.2
+    kin_score: 5.5
     mcp: &id025
       status: unknown
     slug: vrm-immo
@@ -458,7 +462,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.6
+    kin_score: 2.9
     mcp: &id027
       status: unknown
     slug: wg-gesucht
@@ -485,10 +489,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id003
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -514,10 +518,10 @@ noindex: false
 permalink: /applications/real-estate-home-search/flathunter/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.4
-  band: strong
+  agent_readiness: 39.1
+  band: exemplar
   in_catalog: true
-  kin_score: 64.4
+  kin_score: 69.3
   mcp: *id001
   name: Google Cloud Firestore
   slug: google-cloud-firestore
@@ -525,32 +529,32 @@ providers:
   tags: *id002
   url: /providers/google-cloud-firestore/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id003
   name: Google Maps Distance Matrix API
   slug: google-maps
   status: profiled
   tags: *id004
   url: /providers/google-maps/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: minimal
+  in_catalog: true
+  kin_score: 4.5
   mcp: *id005
   name: idealista
   slug: idealista
-  status: queued for profiling
+  status: profiled
   tags: *id006
-  url: null
+  url: /providers/idealista/
 - agent_band: human-only
   agent_readiness: 2.8
   band: emerging
   in_catalog: true
-  kin_score: 13.6
+  kin_score: 13.4
   mcp: *id007
   name: ImageTyperz
   slug: imagetyperz
@@ -561,7 +565,7 @@ providers:
   agent_readiness: 7.7
   band: emerging
   in_catalog: true
-  kin_score: 15.6
+  kin_score: 15.7
   mcp: *id009
   name: Immobiliare.it
   slug: immobiliare
@@ -569,21 +573,21 @@ providers:
   tags: *id010
   url: /providers/immobiliare/
 - agent_band: agent-aware
-  agent_readiness: 21.3
+  agent_readiness: 20.8
   band: strong
   in_catalog: true
-  kin_score: 57.8
+  kin_score: 56.1
   mcp: *id011
   name: ImmobilienScout24
   slug: immobilienscout24
   status: profiled
   tags: *id012
   url: /providers/immobilienscout24/
-- agent_band: agent-aware
-  agent_readiness: 15.7
-  band: emerging
+- agent_band: agent-ready
+  agent_readiness: 38.0
+  band: thin
   in_catalog: true
-  kin_score: 23.9
+  kin_score: 34.1
   mcp: *id013
   name: Immowelt
   slug: immowelt
@@ -594,7 +598,7 @@ providers:
   agent_readiness: 20.4
   band: thin
   in_catalog: true
-  kin_score: 29.7
+  kin_score: 28.6
   mcp: *id015
   name: Kleinanzeigen
   slug: kleinanzeigen
@@ -602,10 +606,10 @@ providers:
   tags: *id016
   url: /providers/kleinanzeigen/
 - agent_band: agent-aware
-  agent_readiness: 25.2
+  agent_readiness: 27.3
   band: thin
   in_catalog: true
-  kin_score: 37.0
+  kin_score: 38.6
   mcp: *id017
   name: Mattermost
   slug: mattermost
@@ -613,10 +617,10 @@ providers:
   tags: *id018
   url: /providers/mattermost/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id019
   name: Slack
   slug: slack
@@ -627,7 +631,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.2
+  kin_score: 12.1
   mcp: *id021
   name: Subito.it
   slug: subito
@@ -635,10 +639,10 @@ providers:
   tags: *id022
   url: /providers/subito/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id023
   name: Telegram Bot API
   slug: telegram
@@ -649,7 +653,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.2
+  kin_score: 5.5
   mcp: *id025
   name: VRM Immo
   slug: vrm-immo
@@ -660,7 +664,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.6
+  kin_score: 2.9
   mcp: *id027
   name: WG-Gesucht
   slug: wg-gesucht

@@ -70,10 +70,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.3
+    agent_readiness: 18.7
     band: thin
     in_catalog: true
-    kin_score: 30.9
+    kin_score: 31.0
     mcp: &id001
       status: none
     slug: adjust
@@ -100,10 +100,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-native
-    agent_readiness: 65.1
+    agent_readiness: 65.2
     band: exemplar
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 66.8
     mcp: &id007
       status: none
     slug: moengage
@@ -130,10 +130,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id011
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -161,10 +161,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -190,11 +190,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: emerging
+    agent_band: agent-aware
+    agent_readiness: 16.9
+    band: thin
     in_catalog: true
-    kin_score: 20.0
+    kin_score: 28.5
     mcp: &id005
       status: none
     slug: garmin
@@ -220,11 +220,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.5
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 39.2
+    band: strong
     in_catalog: true
-    kin_score: 50.4
+    kin_score: 57.7
     mcp: &id009
       status: none
     slug: oura-ring
@@ -251,10 +251,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.3
-    band: developing
+    agent_readiness: 38.5
+    band: strong
     in_catalog: true
-    kin_score: 49.1
+    kin_score: 57.2
     mcp: &id013
       status: none
     slug: whoop
@@ -279,10 +279,10 @@ noindex: false
 permalink: /applications/period-fertility-tracking/natural-cycles/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 23.3
+  agent_readiness: 18.7
   band: thin
   in_catalog: true
-  kin_score: 30.9
+  kin_score: 31.0
   mcp: *id001
   name: Adjust
   slug: adjust
@@ -290,21 +290,21 @@ providers:
   tags: *id002
   url: /providers/adjust/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple
   slug: apple
   status: profiled
   tags: *id004
   url: /providers/apple/
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: emerging
+- agent_band: agent-aware
+  agent_readiness: 16.9
+  band: thin
   in_catalog: true
-  kin_score: 20.0
+  kin_score: 28.5
   mcp: *id005
   name: Garmin
   slug: garmin
@@ -312,21 +312,21 @@ providers:
   tags: *id006
   url: /providers/garmin/
 - agent_band: agent-native
-  agent_readiness: 65.1
+  agent_readiness: 65.2
   band: exemplar
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 66.8
   mcp: *id007
   name: MoEngage
   slug: moengage
   status: profiled
   tags: *id008
   url: /providers/moengage/
-- agent_band: agent-aware
-  agent_readiness: 27.5
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 39.2
+  band: strong
   in_catalog: true
-  kin_score: 50.4
+  kin_score: 57.7
   mcp: *id009
   name: Oura
   slug: oura-ring
@@ -334,10 +334,10 @@ providers:
   tags: *id010
   url: /providers/oura-ring/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id011
   name: Sentry
   slug: sentry-system
@@ -345,10 +345,10 @@ providers:
   tags: *id012
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 34.3
-  band: developing
+  agent_readiness: 38.5
+  band: strong
   in_catalog: true
-  kin_score: 49.1
+  kin_score: 57.2
   mcp: *id013
   name: WHOOP
   slug: whoop

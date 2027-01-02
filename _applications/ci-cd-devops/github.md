@@ -59,10 +59,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id004
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -105,10 +105,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id002
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -136,10 +136,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id006
       status: none
     slug: google-gemini
@@ -166,10 +166,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id008
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -197,10 +197,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.4
-    band: thin
+    agent_readiness: 48.9
+    band: exemplar
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 67.9
     mcp: &id010
       status: none
     slug: xai
@@ -225,10 +225,10 @@ noindex: false
 permalink: /applications/ci-cd-devops/github/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id002
   name: Anthropic (Claude models in Copilot)
   slug: anthropic
@@ -236,10 +236,10 @@ providers:
   tags: *id003
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id004
   name: Firebase (Crashlytics)
   slug: google-firebase
@@ -247,10 +247,10 @@ providers:
   tags: *id005
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id006
   name: Google Gemini (in Copilot)
   slug: google-gemini
@@ -258,10 +258,10 @@ providers:
   tags: *id007
   url: /providers/google-gemini/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id008
   name: OpenAI (GPT models in Copilot)
   slug: openai
@@ -269,10 +269,10 @@ providers:
   tags: *id009
   url: /providers/openai/
 - agent_band: agent-ready
-  agent_readiness: 39.4
-  band: thin
+  agent_readiness: 48.9
+  band: exemplar
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 67.9
   mcp: *id010
   name: xAI Grok (in Copilot)
   slug: xai

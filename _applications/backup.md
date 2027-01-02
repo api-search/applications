@@ -1620,7 +1620,7 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 51.0
       apps:
       - Arq Backup
       - Duplicati
@@ -1629,7 +1629,35 @@ stack:
       - Velero
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.6
+      mcp:
+        source: https://github.com/googleapis/gcloud-mcp
+        status: verified
+      name: Google Cloud Storage
+      slug: gcp-cloud-storage
+      sources:
+      - https://github.com/duplicati/duplicati/tree/master/Duplicati/Library/Backend
+      - https://github.com/kopia/kopia/tree/master/repo/blob
+      - https://github.com/restic/restic/tree/master/internal/backend
+      status: profiled
+      tags:
+      - Archival
+      - Backup
+      - Blob Storage
+      - Cloud Storage
+      tier: observed
+      url: /providers/gcp-cloud-storage/
+    - agent_band: agent-native
+      agent_readiness: 43.3
+      apps:
+      - Arq Backup
+      - Duplicati
+      - Kopia
+      - Restic
+      - Velero
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1648,35 +1676,7 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
-      apps:
-      - Arq Backup
-      - Duplicati
-      - Kopia
-      - Restic
-      - Velero
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.1
-      mcp:
-        source: https://github.com/googleapis/gcloud-mcp
-        status: verified
-      name: Google Cloud Storage
-      slug: gcp-cloud-storage
-      sources:
-      - https://github.com/duplicati/duplicati/tree/master/Duplicati/Library/Backend
-      - https://github.com/kopia/kopia/tree/master/repo/blob
-      - https://github.com/restic/restic/tree/master/internal/backend
-      status: profiled
-      tags:
-      - Archival
-      - Backup
-      - Blob Storage
-      - Cloud Storage
-      tier: observed
-      url: /providers/gcp-cloud-storage/
-    - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Duplicati
       - Kopia
@@ -1684,7 +1684,7 @@ stack:
       - Velero
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1702,16 +1702,16 @@ stack:
       - Microsoft Azure
       tier: observed
       url: /providers/microsoft-azure-blob-storage/
-    - agent_band: agent-aware
-      agent_readiness: 27.4
+    - agent_band: agent-ready
+      agent_readiness: 31.8
       apps:
       - Arq Backup
       - Duplicati
       - Kopia
       - Restic
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.6
+      kin_score: 58.8
       mcp:
         source: https://github.com/backblaze-labs/b2-mcp
         status: verified
@@ -1737,7 +1737,7 @@ stack:
       - Velero
       band: thin
       in_catalog: true
-      kin_score: 34.5
+      kin_score: 36.0
       mcp:
         status: none
       name: OpenStack Swift
@@ -1762,7 +1762,7 @@ stack:
       - Velero
       band: minimal
       in_catalog: true
-      kin_score: 5.7
+      kin_score: 5.4
       mcp:
         status: none
       name: Storj
@@ -1780,13 +1780,13 @@ stack:
       tier: observed
       url: /providers/storj/
     - agent_band: agent-ready
-      agent_readiness: 35.6
+      agent_readiness: 36.5
       apps:
       - Duplicati
       - Velero
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 67.2
       mcp:
         source: https://github.com/IBM/mcp
         status: verified
@@ -1810,7 +1810,7 @@ stack:
       - Velero
       band: thin
       in_catalog: true
-      kin_score: 30.5
+      kin_score: 30.4
       mcp:
         source: https://github.com/TencentCloud/cos-mcp
         status: verified
@@ -1834,7 +1834,7 @@ stack:
       - Duplicati
       band: emerging
       in_catalog: true
-      kin_score: 23.4
+      kin_score: 24.0
       mcp:
         status: none
       name: Wasabi
@@ -1857,7 +1857,7 @@ stack:
       - Velero
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 18.1
       mcp:
         source: https://github.com/aliyun/alibaba-cloud-ops-mcp-server
         status: verified
@@ -1875,13 +1875,13 @@ stack:
       tier: observed
       url: /providers/alibaba/
     - agent_band: agent-aware
-      agent_readiness: 25.6
+      agent_readiness: 28.5
       apps:
       - Arq Backup
       - Velero
       band: strong
       in_catalog: true
-      kin_score: 56.7
+      kin_score: 58.3
       mcp:
         source: https://github.com/minio/mcp-server-aistor
         status: verified
@@ -1899,12 +1899,12 @@ stack:
       tier: declared
       url: /providers/minio/
     - agent_band: agent-ready
-      agent_readiness: 34.0
+      agent_readiness: 38.6
       apps:
       - Duplicati
       band: strong
       in_catalog: true
-      kin_score: 62.6
+      kin_score: 64.8
       mcp:
         status: none
       name: Sakura Cloud object storage
@@ -1920,12 +1920,12 @@ stack:
       tier: observed
       url: /providers/sakura-internet/
     - agent_band: agent-aware
-      agent_readiness: 18.0
+      agent_readiness: 21.0
       apps:
       - Duplicati
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 60.8
       mcp:
         status: none
       name: Impossible Cloud
@@ -1940,13 +1940,13 @@ stack:
       - S3
       tier: observed
       url: /providers/impossible-cloud/
-    - agent_band: agent-aware
-      agent_readiness: 26.6
+    - agent_band: agent-ready
+      agent_readiness: 32.8
       apps:
       - Duplicati
       band: developing
       in_catalog: true
-      kin_score: 51.6
+      kin_score: 53.8
       mcp:
         source: https://github.com/scaleway/scaleway-cli
         status: verified
@@ -1963,12 +1963,12 @@ stack:
       tier: observed
       url: /providers/scaleway/
     - agent_band: agent-ready
-      agent_readiness: 42.2
+      agent_readiness: 37.4
       apps:
       - Duplicati
       band: developing
       in_catalog: true
-      kin_score: 49.4
+      kin_score: 48.1
       mcp:
         status: none
       name: IDrive e2
@@ -1984,12 +1984,12 @@ stack:
       tier: observed
       url: /providers/idrive/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 31.1
       apps:
       - Duplicati
       band: thin
       in_catalog: true
-      kin_score: 35.8
+      kin_score: 37.7
       mcp:
         source: https://raw.githubusercontent.com/cloudflare/mcp/main/README.md
         status: verified
@@ -2011,7 +2011,7 @@ stack:
       - Duplicati
       band: thin
       in_catalog: true
-      kin_score: 29.3
+      kin_score: 29.4
       mcp:
         status: none
       name: DreamHost DreamObjects
@@ -2027,12 +2027,12 @@ stack:
       tier: observed
       url: /providers/dreamhost/
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 16.4
       apps:
       - Duplicati
       band: thin
       in_catalog: true
-      kin_score: 27.0
+      kin_score: 28.0
       mcp:
         status: none
       name: Selectel
@@ -2047,13 +2047,13 @@ stack:
       - VPS
       tier: observed
       url: /providers/selectel/
-    - agent_band: agent-aware
-      agent_readiness: 5.6
+    - agent_band: human-only
+      agent_readiness: 3.5
       apps:
       - Duplicati
       band: emerging
       in_catalog: true
-      kin_score: 22.8
+      kin_score: 21.1
       mcp:
         status: unknown
       name: Storadera
@@ -2068,13 +2068,34 @@ stack:
       - Storage
       tier: observed
       url: /providers/storadera/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 10.6
       apps:
       - Duplicati
       band: emerging
       in_catalog: true
-      kin_score: 19.4
+      kin_score: 19.6
+      mcp:
+        status: unknown
+      name: Seagate Lyve Cloud
+      slug: seagate
+      sources:
+      - https://raw.githubusercontent.com/duplicati/duplicati/master/Duplicati/Library/Backend/S3/S3Backend.cs
+      status: profiled
+      tags:
+      - Company
+      - Data
+      - Enterprise
+      - Storage
+      tier: observed
+      url: /providers/seagate/
+    - agent_band: human-only
+      agent_readiness: 1.3
+      apps:
+      - Duplicati
+      band: emerging
+      in_catalog: true
+      kin_score: 18.5
       mcp:
         status: none
       name: Internxt
@@ -2090,33 +2111,12 @@ stack:
       tier: observed
       url: /providers/internxt/
     - agent_band: agent-aware
-      agent_readiness: 10.6
+      agent_readiness: 17.7
       apps:
       - Duplicati
       band: emerging
       in_catalog: true
-      kin_score: 19.4
-      mcp:
-        status: unknown
-      name: Seagate Lyve Cloud
-      slug: seagate
-      sources:
-      - https://raw.githubusercontent.com/duplicati/duplicati/master/Duplicati/Library/Backend/S3/S3Backend.cs
-      status: profiled
-      tags:
-      - Company
-      - Data
-      - Enterprise
-      - Storage
-      tier: observed
-      url: /providers/seagate/
-    - agent_band: agent-aware
-      agent_readiness: 13.4
-      apps:
-      - Duplicati
-      band: emerging
-      in_catalog: true
-      kin_score: 16.0
+      kin_score: 17.6
       mcp:
         source: https://github.com/Infomaniak/mcp-server-kdrive
         status: verified
@@ -2133,34 +2133,12 @@ stack:
       tier: observed
       url: /providers/infomaniak/
     - agent_band: agent-ready
-      agent_readiness: 45.0
+      agent_readiness: 55.6
       apps:
       - Velero
       band: exemplar
       in_catalog: true
-      kin_score: 76.0
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Azure Managed Disks
-      slug: microsoft-azure
-      sources:
-      - https://raw.githubusercontent.com/vmware-tanzu/velero/main/site/content/docs/main/supported-providers.md
-      status: profiled
-      tags:
-      - Cloud
-      - Cloud Computing
-      - Enterprise
-      - Microsoft Azure
-      tier: declared
-      url: /providers/microsoft-azure/
-    - agent_band: agent-native
-      agent_readiness: 53.7
-      apps:
-      - Velero
-      band: exemplar
-      in_catalog: true
-      kin_score: 75.6
+      kin_score: 76.6
       mcp:
         source: https://github.com/oracle/mcp
         status: verified
@@ -2177,12 +2155,12 @@ stack:
       tier: declared
       url: /providers/oracle-cloud/
     - agent_band: agent-ready
-      agent_readiness: 34.0
+      agent_readiness: 34.8
       apps:
       - Velero
       band: exemplar
       in_catalog: true
-      kin_score: 72.6
+      kin_score: 76.5
       mcp:
         status: none
       name: Amazon EBS
@@ -2198,12 +2176,56 @@ stack:
       tier: declared
       url: /providers/amazon-ebs/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 54.2
       apps:
       - Velero
       band: exemplar
       in_catalog: true
-      kin_score: 67.5
+      kin_score: 74.5
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Azure Managed Disks
+      slug: microsoft-azure
+      sources:
+      - https://raw.githubusercontent.com/vmware-tanzu/velero/main/site/content/docs/main/supported-providers.md
+      status: profiled
+      tags:
+      - Cloud
+      - Cloud Computing
+      - Enterprise
+      - Microsoft Azure
+      tier: declared
+      url: /providers/microsoft-azure/
+    - agent_band: agent-native
+      agent_readiness: 64.7
+      apps:
+      - Velero
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.7
+      mcp:
+        source: https://docs.digitalocean.com/reference/mcp/
+        status: verified
+      name: DigitalOcean
+      slug: digital-ocean
+      sources:
+      - https://raw.githubusercontent.com/vmware-tanzu/velero/main/site/content/docs/main/supported-providers.md
+      status: profiled
+      tags:
+      - Cloud
+      - Compute
+      - Infrastructure
+      - Servers
+      tier: declared
+      url: /providers/digital-ocean/
+    - agent_band: agent-ready
+      agent_readiness: 52.8
+      apps:
+      - Velero
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.0
       mcp:
         source: https://github.com/googleapis/mcp-toolbox
         status: verified
@@ -2220,12 +2242,12 @@ stack:
       tier: declared
       url: /providers/google-cloud-platform/
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 24.3
       apps:
       - Velero
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.8
+      kin_score: 56.3
       mcp:
         status: none
       name: VMware vSphere
@@ -2240,35 +2262,13 @@ stack:
       - Infrastructure
       tier: declared
       url: /providers/vmware/
-    - agent_band: agent-ready
-      agent_readiness: 44.1
-      apps:
-      - Velero
-      band: developing
-      in_catalog: true
-      kin_score: 47.4
-      mcp:
-        source: https://docs.digitalocean.com/reference/mcp/
-        status: verified
-      name: DigitalOcean
-      slug: digital-ocean
-      sources:
-      - https://raw.githubusercontent.com/vmware-tanzu/velero/main/site/content/docs/main/supported-providers.md
-      status: profiled
-      tags:
-      - Cloud
-      - Compute
-      - Infrastructure
-      - Servers
-      tier: declared
-      url: /providers/digital-ocean/
     - agent_band: agent-aware
-      agent_readiness: 21.9
+      agent_readiness: 21.4
       apps:
       - Velero
       band: developing
       in_catalog: true
-      kin_score: 39.7
+      kin_score: 41.3
       mcp:
         source: https://github.com/HewlettPackard/gl-mcp
         status: verified
@@ -2285,12 +2285,12 @@ stack:
       tier: declared
       url: /providers/hpe/
     - agent_band: agent-aware
-      agent_readiness: 20.9
+      agent_readiness: 21.9
       apps:
       - Velero
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 39.8
       mcp:
         status: none
       name: Portworx
@@ -2327,12 +2327,12 @@ stack:
       tier: declared
       url: /providers/openebs/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 3.7
       apps:
       - Velero
       band: emerging
       in_catalog: true
-      kin_score: 24.4
+      kin_score: 24.1
       mcp:
         status: none
       name: Cloudian HyperStore
@@ -2353,7 +2353,7 @@ stack:
       - Velero
       band: emerging
       in_catalog: true
-      kin_score: 15.7
+      kin_score: 15.9
       mcp:
         source: https://github.com/huaweicloud/huaweicloud-mcp
         status: verified
@@ -2378,14 +2378,14 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 45.5
       apps:
       - Arq Backup
       - Duplicati
       - Kopia
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2404,13 +2404,37 @@ stack:
       tier: observed
       url: /providers/google-drive/
     - agent_band: agent-ready
-      agent_readiness: 32.3
+      agent_readiness: 67.7
+      apps:
+      - Arq Backup
+      - Duplicati
+      band: exemplar
+      in_catalog: true
+      kin_score: 71.1
+      mcp: &id003
+        source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
+        status: verified
+      name: Dropbox
+      slug: dropbox
+      sources:
+      - https://github.com/duplicati/duplicati/tree/master/Duplicati/Library/Backend
+      - https://www.arqbackup.com/documentation/arq7/English.lproj/storageLocations.html
+      status: profiled
+      tags: &id004
+      - Cloud Storage
+      - Collaboration
+      - Documents
+      - Storage
+      tier: observed
+      url: /providers/dropbox/
+    - agent_band: agent-ready
+      agent_readiness: 36.5
       apps:
       - Arq Backup
       - Duplicati
       band: strong
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 63.7
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2428,13 +2452,13 @@ stack:
       tier: observed
       url: /providers/sharepoint/
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 28.4
       apps:
       - Arq Backup
       - Duplicati
       band: developing
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 54.1
       mcp:
         status: none
       name: OneDrive
@@ -2450,38 +2474,14 @@ stack:
       - Microsoft
       tier: observed
       url: /providers/microsoft-onedrive/
-    - agent_band: agent-ready
-      agent_readiness: 44.8
-      apps:
-      - Arq Backup
-      - Duplicati
-      band: developing
-      in_catalog: true
-      kin_score: 45.9
-      mcp: &id003
-        source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
-        status: verified
-      name: Dropbox
-      slug: dropbox
-      sources:
-      - https://github.com/duplicati/duplicati/tree/master/Duplicati/Library/Backend
-      - https://www.arqbackup.com/documentation/arq7/English.lproj/storageLocations.html
-      status: profiled
-      tags: &id004
-      - Cloud Storage
-      - Collaboration
-      - Documents
-      - Storage
-      tier: observed
-      url: /providers/dropbox/
     - agent_band: human-only
-      agent_readiness: 4.9
+      agent_readiness: 4.7
       apps:
       - Arq Backup
       - Duplicati
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 33.2
+      kin_score: 20.1
       mcp:
         source: https://mcp.pcloud.com/.well-known/oauth-protected-resource/mcp
         status: verified
@@ -2499,12 +2499,12 @@ stack:
       tier: observed
       url: /providers/pcloud/
     - agent_band: agent-ready
-      agent_readiness: 56.6
+      agent_readiness: 55.6
       apps:
       - Duplicati
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.0
+      kin_score: 78.7
       mcp: &id001
         source: https://developer.box.com/guides/box-mcp/
         status: verified
@@ -2521,12 +2521,12 @@ stack:
       tier: observed
       url: /providers/box/
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 31.3
       apps:
       - Duplicati
       band: strong
       in_catalog: true
-      kin_score: 54.3
+      kin_score: 55.3
       mcp:
         status: none
       name: Filen
@@ -2542,12 +2542,12 @@ stack:
       tier: observed
       url: /providers/filen/
     - agent_band: agent-aware
-      agent_readiness: 19.4
+      agent_readiness: 22.3
       apps:
       - Duplicati
       band: developing
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 47.8
       mcp:
         status: none
       name: Jottacloud
@@ -2568,7 +2568,7 @@ stack:
       - Duplicati
       band: emerging
       in_catalog: true
-      kin_score: 13.0
+      kin_score: 13.3
       mcp:
         source: https://github.com/meganz/mega-mcp
         status: verified
@@ -2590,12 +2590,12 @@ stack:
       via_parent: Disaster Recovery Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - IDrive
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2612,12 +2612,28 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 55.6
       apps:
       - IDrive
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 78.7
+      mcp: *id001
+      name: Box
+      slug: box
+      sources:
+      - https://www.idrive.com/
+      status: profiled
+      tags: *id002
+      tier: declared
+      url: /providers/box/
+    - agent_band: agent-ready
+      agent_readiness: 42.5
+      apps:
+      - IDrive
+      band: exemplar
+      in_catalog: true
+      kin_score: 75.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2634,12 +2650,12 @@ stack:
       tier: declared
       url: /providers/microsoft-365/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - IDrive
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -2656,12 +2672,12 @@ stack:
       tier: declared
       url: /providers/google-workspace/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - IDrive
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft Entra ID
@@ -2677,28 +2693,12 @@ stack:
       tier: declared
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 56.6
+      agent_readiness: 67.7
       apps:
       - IDrive
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.0
-      mcp: *id001
-      name: Box
-      slug: box
-      sources:
-      - https://www.idrive.com/
-      status: profiled
-      tags: *id002
-      tier: declared
-      url: /providers/box/
-    - agent_band: agent-ready
-      agent_readiness: 44.8
-      apps:
-      - IDrive
-      band: developing
-      in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp: *id003
       name: Dropbox
       slug: dropbox
@@ -2719,13 +2719,13 @@ stack:
       via_parent: IT Operations Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 17.2
+      agent_readiness: 14.8
       apps:
       - Backrest
       - borgmatic
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 44.8
       mcp:
         status: none
       name: Healthchecks.io
@@ -2742,12 +2742,12 @@ stack:
       tier: observed
       url: /providers/healthchecks-io/
     - agent_band: agent-ready
-      agent_readiness: 43.9
+      agent_readiness: 49.9
       apps:
       - borgmatic
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.8
+      kin_score: 40.1
       mcp:
         status: none
       name: Cronitor
@@ -2768,7 +2768,7 @@ stack:
       - borgmatic
       band: thin
       in_catalog: true
-      kin_score: 34.0
+      kin_score: 33.6
       mcp:
         status: none
       name: Zabbix
@@ -2789,7 +2789,7 @@ stack:
       - borgmatic
       band: emerging
       in_catalog: true
-      kin_score: 20.6
+      kin_score: 21.1
       mcp:
         status: none
       name: Uptime Kuma
@@ -2813,13 +2813,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Backblaze Computer Backup
       - IDrive
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id005
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2837,12 +2837,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - borgmatic
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2858,13 +2858,13 @@ stack:
       - Developer Tools
       tier: observed
       url: /providers/sentry-system/
-    - agent_band: agent-aware
-      agent_readiness: 27.6
+    - agent_band: agent-ready
+      agent_readiness: 30.8
       apps:
       - borgmatic
       band: strong
       in_catalog: true
-      kin_score: 66.0
+      kin_score: 64.7
       mcp:
         source: https://github.com/grafana/mcp-grafana
         status: verified
@@ -2895,7 +2895,7 @@ stack:
       - borgmatic
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 27.9
       mcp:
         status: none
       name: Pushover
@@ -2917,7 +2917,7 @@ stack:
       - borgmatic
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 15.4
       mcp:
         status: none
       name: ntfy
@@ -2938,7 +2938,7 @@ stack:
       - Backrest
       band: minimal
       in_catalog: true
-      kin_score: 10.9
+      kin_score: 11.1
       mcp:
         source: https://gotify.net/docs/mcp
         status: verified
@@ -2963,12 +2963,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Backrest
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2985,12 +2985,12 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Backrest
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -3014,13 +3014,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Backblaze Computer Backup
       - IDrive
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id005
       name: Firebase
       slug: google-firebase
@@ -3040,13 +3040,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Backrest
       - Duplicati
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -3071,12 +3071,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 62.5
       apps:
       - borgmatic
       band: developing
       in_catalog: true
-      kin_score: 52.1
+      kin_score: 53.7
       mcp:
         source: https://github.com/PagerDuty/pagerduty-mcp-server
         status: verified
@@ -3104,7 +3104,7 @@ summary:
     unchecked: 0
     verified: 32
   mcp_verified: 32
-  mean_kin_score: 46.5
+  mean_kin_score: 48.9
   observed: 42
   queued: 0
   reference_apps: 9

@@ -45,11 +45,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -77,10 +77,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.9
+    agent_readiness: 52.3
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.3
     mcp: &id003
       source: https://github.com/laravel/mcp
       status: verified
@@ -105,11 +105,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/incident-status-pages/cachet/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -117,10 +117,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 44.9
+  agent_readiness: 52.3
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.3
   mcp: *id003
   name: Laravel Nightwatch
   slug: laravel

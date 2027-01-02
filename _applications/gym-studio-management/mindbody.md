@@ -200,7 +200,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 31.0
     mcp: &id007
       status: none
     slug: branch-io
@@ -223,11 +223,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id013
       status: none
     slug: facebook
@@ -284,10 +284,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id002
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id015
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -330,10 +330,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.7
-    band: strong
+    agent_readiness: 46.9
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 67.1
     mcp: &id023
       source: https://docs.mixpanel.com/docs/features/mcp
       status: verified
@@ -361,10 +361,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
+    agent_readiness: 59.7
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 74.9
     mcp: &id025
       source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
       status: verified
@@ -392,10 +392,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.6
+    agent_readiness: 62.8
     band: exemplar
     in_catalog: true
-    kin_score: 78.1
+    kin_score: 78.6
     mcp: &id027
       source: https://support.optimizely.com/hc/en-us/articles/45320607594893
       status: documented
@@ -423,17 +423,17 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: exemplar
+    agent_readiness: 34.3
+    band: strong
     in_catalog: true
-    kin_score: 66.5
+    kin_score: 66.3
     mcp: &id039
       source: https://docs.tealium.com/server-side/config-mcp/about-config-mcp/
       status: documented
     slug: tealium
     status: profiled
     tags: &id040
-    - AudienceStream
+    - Audience Stream
     - CDP
     - Customer Data Platform
     - Tag Management
@@ -457,7 +457,7 @@ integrations:
     agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 81.1
+    kin_score: 80.8
     mcp: &id003
       source: https://developers.activecampaign.com/page/mcp
       status: documented
@@ -488,7 +488,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 30.4
+    kin_score: 30.6
     mcp: &id005
       status: unknown
     slug: bench
@@ -514,11 +514,11 @@ integrations:
     via_parent: Activity & Fitness Tracking
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
+    agent_band: agent-aware
+    agent_readiness: 6.3
     band: emerging
     in_catalog: true
-    kin_score: 11.0
+    kin_score: 19.0
     mcp: &id009
       status: none
     slug: classpass
@@ -545,10 +545,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.4
-    band: exemplar
+    agent_readiness: 33.3
+    band: strong
     in_catalog: true
-    kin_score: 67.7
+    kin_score: 64.4
     mcp: &id011
       status: none
     slug: constant-contact
@@ -578,7 +578,7 @@ integrations:
     agent_readiness: 9.4
     band: thin
     in_catalog: true
-    kin_score: 28.1
+    kin_score: 28.2
     mcp: &id017
       status: none
     slug: groupon
@@ -631,10 +631,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 58.7
+    agent_readiness: 63.6
     band: exemplar
     in_catalog: true
-    kin_score: 78.1
+    kin_score: 78.0
     mcp: &id021
       source: https://developers.klaviyo.com/en/docs/klaviyo_mcp_server
       status: verified
@@ -714,10 +714,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.4
+    agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 19.7
+    kin_score: 20.2
     mcp: &id033
       status: unchecked
     slug: referrizer
@@ -744,10 +744,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 85.0
     mcp: &id035
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
@@ -804,7 +804,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 20.1
+    kin_score: 20.2
     mcp: &id041
       status: unchecked
     slug: waiverking
@@ -834,7 +834,7 @@ integrations:
     agent_readiness: 31.6
     band: strong
     in_catalog: true
-    kin_score: 58.1
+    kin_score: 58.3
     mcp: &id043
       status: none
     slug: weave
@@ -862,7 +862,7 @@ providers:
   agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 81.1
+  kin_score: 80.8
   mcp: *id003
   name: ActiveCampaign
   slug: activecampaign
@@ -873,7 +873,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 30.4
+  kin_score: 30.6
   mcp: *id005
   name: Bench
   slug: bench
@@ -884,18 +884,18 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 31.0
   mcp: *id007
   name: Branch
   slug: branch-io
   status: profiled
   tags: *id008
   url: /providers/branch-io/
-- agent_band: human-only
-  agent_readiness: 0.0
+- agent_band: agent-aware
+  agent_readiness: 6.3
   band: emerging
   in_catalog: true
-  kin_score: 11.0
+  kin_score: 19.0
   mcp: *id009
   name: ClassPass
   slug: classpass
@@ -903,21 +903,21 @@ providers:
   tags: *id010
   url: /providers/classpass/
 - agent_band: agent-ready
-  agent_readiness: 31.4
-  band: exemplar
+  agent_readiness: 33.3
+  band: strong
   in_catalog: true
-  kin_score: 67.7
+  kin_score: 64.4
   mcp: *id011
   name: Constant Contact
   slug: constant-contact
   status: profiled
   tags: *id012
   url: /providers/constant-contact/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id013
   name: Facebook
   slug: facebook
@@ -925,10 +925,10 @@ providers:
   tags: *id014
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id015
   name: Firebase
   slug: google-firebase
@@ -939,7 +939,7 @@ providers:
   agent_readiness: 9.4
   band: thin
   in_catalog: true
-  kin_score: 28.1
+  kin_score: 28.2
   mcp: *id017
   name: Groupon
   slug: groupon
@@ -958,10 +958,10 @@ providers:
   tags: *id020
   url: null
 - agent_band: agent-native
-  agent_readiness: 58.7
+  agent_readiness: 63.6
   band: exemplar
   in_catalog: true
-  kin_score: 78.1
+  kin_score: 78.0
   mcp: *id021
   name: Klaviyo
   slug: klaviyo
@@ -969,10 +969,10 @@ providers:
   tags: *id022
   url: /providers/klaviyo/
 - agent_band: agent-ready
-  agent_readiness: 47.7
-  band: strong
+  agent_readiness: 46.9
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 67.1
   mcp: *id023
   name: Mixpanel
   slug: mixpanel
@@ -980,10 +980,10 @@ providers:
   tags: *id024
   url: /providers/mixpanel/
 - agent_band: agent-ready
-  agent_readiness: 44.8
+  agent_readiness: 59.7
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 74.9
   mcp: *id025
   name: New Relic
   slug: new-relic
@@ -991,10 +991,10 @@ providers:
   tags: *id026
   url: /providers/new-relic/
 - agent_band: agent-ready
-  agent_readiness: 61.6
+  agent_readiness: 62.8
   band: exemplar
   in_catalog: true
-  kin_score: 78.1
+  kin_score: 78.6
   mcp: *id027
   name: Optimizely
   slug: optimizely
@@ -1024,10 +1024,10 @@ providers:
   tags: *id032
   url: null
 - agent_band: agent-aware
-  agent_readiness: 21.4
+  agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 19.7
+  kin_score: 20.2
   mcp: *id033
   name: Referrizer
   slug: referrizer
@@ -1035,10 +1035,10 @@ providers:
   tags: *id034
   url: /providers/referrizer/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   mcp: *id035
   name: Shopify (ShopifyConnect)
   slug: shopify
@@ -1057,10 +1057,10 @@ providers:
   tags: *id038
   url: null
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: exemplar
+  agent_readiness: 34.3
+  band: strong
   in_catalog: true
-  kin_score: 66.5
+  kin_score: 66.3
   mcp: *id039
   name: Tealium
   slug: tealium
@@ -1071,7 +1071,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 20.1
+  kin_score: 20.2
   mcp: *id041
   name: WaiverKing
   slug: waiverking
@@ -1082,7 +1082,7 @@ providers:
   agent_readiness: 31.6
   band: strong
   in_catalog: true
-  kin_score: 58.1
+  kin_score: 58.3
   mcp: *id043
   name: Weave
   slug: weave

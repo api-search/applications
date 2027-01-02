@@ -75,10 +75,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.5
+    agent_readiness: 30.5
     band: exemplar
     in_catalog: true
-    kin_score: 75.2
+    kin_score: 77.8
     mcp: &id002
       source: https://github.com/awslabs/mcp
       status: verified
@@ -105,11 +105,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id004
       source: https://github.com/awslabs/mcp
       status: verified
@@ -137,10 +137,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id006
       source: https://github.com/microsoft/mcp
       status: verified
@@ -168,10 +168,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id008
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -214,10 +214,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id010
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -248,7 +248,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id012
       status: none
     slug: segment
@@ -273,21 +273,21 @@ noindex: false
 permalink: /applications/feature-flags-experimentation/flipt/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 29.5
+  agent_readiness: 30.5
   band: exemplar
   in_catalog: true
-  kin_score: 75.2
+  kin_score: 77.8
   mcp: *id002
   name: Amazon ECR
   slug: amazon-ecr
   status: profiled
   tags: *id003
   url: /providers/amazon-ecr/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id004
   name: Amazon S3
   slug: amazon-s3
@@ -295,10 +295,10 @@ providers:
   tags: *id005
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id006
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -306,10 +306,10 @@ providers:
   tags: *id007
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id008
   name: GitHub
   slug: github
@@ -317,10 +317,10 @@ providers:
   tags: *id009
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id010
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -331,7 +331,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id012
   name: Twilio Segment
   slug: segment

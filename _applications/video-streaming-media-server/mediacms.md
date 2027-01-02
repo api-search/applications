@@ -49,7 +49,7 @@ integrations:
     agent_readiness: 1.7
     band: minimal
     in_catalog: true
-    kin_score: 10.6
+    kin_score: 11.0
     mcp: &id001
       status: none
     slug: moodle
@@ -76,10 +76,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id003
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -108,7 +108,7 @@ providers:
   agent_readiness: 1.7
   band: minimal
   in_catalog: true
-  kin_score: 10.6
+  kin_score: 11.0
   mcp: *id001
   name: Moodle
   slug: moodle
@@ -116,10 +116,10 @@ providers:
   tags: *id002
   url: /providers/moodle/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id003
   name: Sentry
   slug: sentry-system

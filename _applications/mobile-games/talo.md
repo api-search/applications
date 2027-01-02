@@ -69,10 +69,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id001
       status: none
     slug: apple
@@ -126,9 +126,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 17.5
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 31.1
+    kin_score: 41.3
     mcp: &id005
       status: none
     slug: hcaptcha
@@ -155,10 +155,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.0
+    agent_readiness: 38.4
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 68.7
     mcp: &id007
       status: none
     slug: hyperdx
@@ -185,10 +185,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id009
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -217,9 +217,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 22.1
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 34.5
+    kin_score: 40.3
     mcp: &id011
       status: none
     slug: steam
@@ -246,7 +246,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -275,10 +275,10 @@ noindex: false
 permalink: /applications/mobile-games/talo/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id001
   name: Game Center
   slug: apple
@@ -298,9 +298,9 @@ providers:
   url: null
 - agent_band: agent-aware
   agent_readiness: 17.5
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 31.1
+  kin_score: 41.3
   mcp: *id005
   name: hCaptcha
   slug: hcaptcha
@@ -308,10 +308,10 @@ providers:
   tags: *id006
   url: /providers/hcaptcha/
 - agent_band: agent-ready
-  agent_readiness: 37.0
+  agent_readiness: 38.4
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 68.7
   mcp: *id007
   name: HyperDX (@hyperdx/node-opentelemetry)
   slug: hyperdx
@@ -319,10 +319,10 @@ providers:
   tags: *id008
   url: /providers/hyperdx/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id009
   name: Sentry (@sentry/node)
   slug: sentry-system
@@ -331,9 +331,9 @@ providers:
   url: /providers/sentry-system/
 - agent_band: agent-aware
   agent_readiness: 22.1
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 34.5
+  kin_score: 40.3
   mcp: *id011
   name: Steamworks (leaderboards, stats, players)
   slug: steam
@@ -341,7 +341,7 @@ providers:
   tags: *id012
   url: /providers/steam/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

@@ -56,10 +56,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.3
+    agent_readiness: 29.4
     band: exemplar
     in_catalog: true
-    kin_score: 74.5
+    kin_score: 75.1
     mcp: &id001
       status: none
     slug: amazon-cognito
@@ -85,11 +85,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id003
       source: https://github.com/PostHog/mcp
       status: verified
@@ -117,10 +117,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id005
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -146,21 +146,21 @@ noindex: false
 permalink: /applications/notes-knowledge/logseq/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 37.3
+  agent_readiness: 29.4
   band: exemplar
   in_catalog: true
-  kin_score: 74.5
+  kin_score: 75.1
   mcp: *id001
   name: Amazon Cognito (via aws-amplify)
   slug: amazon-cognito
   status: profiled
   tags: *id002
   url: /providers/amazon-cognito/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id003
   name: PostHog
   slug: posthog
@@ -168,10 +168,10 @@ providers:
   tags: *id004
   url: /providers/posthog/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id005
   name: Sentry
   slug: sentry-system

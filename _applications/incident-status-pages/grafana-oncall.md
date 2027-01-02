@@ -105,7 +105,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.2
+    kin_score: 2.5
     mcp: &id002
       status: unchecked
     slug: elastalert
@@ -135,7 +135,7 @@ integrations:
     agent_readiness: 25.8
     band: thin
     in_catalog: true
-    kin_score: 27.7
+    kin_score: 27.9
     mcp: &id004
       source: https://github.com/exotel/ExotelMCP
       status: verified
@@ -163,10 +163,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id006
       source: https://github.com/google/mcp
       status: verified
@@ -194,10 +194,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id008
       source: https://github.com/google/mcp
       status: verified
@@ -225,10 +225,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.4
+    agent_readiness: 37.9
     band: strong
     in_catalog: true
-    kin_score: 63.3
+    kin_score: 64.8
     mcp: &id010
       source: https://github.com/influxdata/influxdb3_mcp_server
       status: verified
@@ -256,10 +256,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.2
+    agent_readiness: 27.3
     band: thin
     in_catalog: true
-    kin_score: 37.0
+    kin_score: 38.6
     mcp: &id012
       source: https://github.com/mattermost/mmctl-mcp
       status: verified
@@ -287,10 +287,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.7
-    band: thin
+    agent_readiness: 27.2
+    band: developing
     in_catalog: true
-    kin_score: 35.9
+    kin_score: 46.7
     mcp: &id014
       source: https://github.com/prometheus/prometheus-mcp
       status: verified
@@ -321,7 +321,7 @@ integrations:
     agent_readiness: 14.8
     band: thin
     in_catalog: true
-    kin_score: 33.1
+    kin_score: 33.0
     mcp: &id016
       status: unchecked
     slug: paessler
@@ -348,10 +348,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id018
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -379,10 +379,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id020
       status: none
     slug: telegram
@@ -409,10 +409,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id022
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -458,7 +458,7 @@ integrations:
     agent_readiness: 21.6
     band: thin
     in_catalog: true
-    kin_score: 34.0
+    kin_score: 33.6
     mcp: &id024
       status: none
     slug: zabbix
@@ -485,10 +485,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.5
+    agent_readiness: 24.0
     band: thin
     in_catalog: true
-    kin_score: 29.3
+    kin_score: 31.9
     mcp: &id026
       status: unchecked
     slug: zvonok
@@ -516,7 +516,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.2
+  kin_score: 2.5
   mcp: *id002
   name: ElastAlert
   slug: elastalert
@@ -527,7 +527,7 @@ providers:
   agent_readiness: 25.8
   band: thin
   in_catalog: true
-  kin_score: 27.7
+  kin_score: 27.9
   mcp: *id004
   name: Exotel
   slug: exotel
@@ -535,10 +535,10 @@ providers:
   tags: *id005
   url: /providers/exotel/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id006
   name: Google Calendar
   slug: google-calendar
@@ -546,10 +546,10 @@ providers:
   tags: *id007
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id008
   name: Google sign-in
   slug: google
@@ -557,10 +557,10 @@ providers:
   tags: *id009
   url: /providers/google/
 - agent_band: agent-ready
-  agent_readiness: 34.4
+  agent_readiness: 37.9
   band: strong
   in_catalog: true
-  kin_score: 63.3
+  kin_score: 64.8
   mcp: *id010
   name: Kapacitor
   slug: influxdata
@@ -568,10 +568,10 @@ providers:
   tags: *id011
   url: /providers/influxdata/
 - agent_band: agent-aware
-  agent_readiness: 25.2
+  agent_readiness: 27.3
   band: thin
   in_catalog: true
-  kin_score: 37.0
+  kin_score: 38.6
   mcp: *id012
   name: Mattermost
   slug: mattermost
@@ -579,10 +579,10 @@ providers:
   tags: *id013
   url: /providers/mattermost/
 - agent_band: agent-aware
-  agent_readiness: 23.7
-  band: thin
+  agent_readiness: 27.2
+  band: developing
   in_catalog: true
-  kin_score: 35.9
+  kin_score: 46.7
   mcp: *id014
   name: Prometheus Alertmanager
   slug: prometheus-io
@@ -593,7 +593,7 @@ providers:
   agent_readiness: 14.8
   band: thin
   in_catalog: true
-  kin_score: 33.1
+  kin_score: 33.0
   mcp: *id016
   name: PRTG
   slug: paessler
@@ -601,10 +601,10 @@ providers:
   tags: *id017
   url: /providers/paessler/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id018
   name: Slack
   slug: slack
@@ -612,10 +612,10 @@ providers:
   tags: *id019
   url: /providers/slack/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id020
   name: Telegram
   slug: telegram
@@ -623,10 +623,10 @@ providers:
   tags: *id021
   url: /providers/telegram/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id022
   name: Twilio
   slug: twilio
@@ -637,7 +637,7 @@ providers:
   agent_readiness: 21.6
   band: thin
   in_catalog: true
-  kin_score: 34.0
+  kin_score: 33.6
   mcp: *id024
   name: Zabbix
   slug: zabbix
@@ -645,10 +645,10 @@ providers:
   tags: *id025
   url: /providers/zabbix/
 - agent_band: agent-aware
-  agent_readiness: 24.5
+  agent_readiness: 24.0
   band: thin
   in_catalog: true
-  kin_score: 29.3
+  kin_score: 31.9
   mcp: *id026
   name: Zvonok
   slug: zvonok

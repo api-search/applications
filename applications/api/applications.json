@@ -3,11 +3,11 @@
  "author": "API Evangelist",
  "categories": [
   {
-   "coverage_pct": 98.9,
+   "coverage_pct": 100.0,
    "declared_only": 6,
    "distinct_providers": 88,
    "id": "accounting-invoicing",
-   "in_catalog": 87,
+   "in_catalog": 88,
    "mcp": {
     "documented": 0,
     "none": 41,
@@ -15,10 +15,10 @@
     "verified": 45
    },
    "mcp_verified": 45,
-   "mean_kin_score": 55.3,
+   "mean_kin_score": 57.4,
    "name": "Accounting & Invoicing",
    "observed": 82,
-   "queued": 1,
+   "queued": 0,
    "reference_apps": 9,
    "top": [
     "Stripe",
@@ -39,15 +39,15 @@
     "verified": 62
    },
    "mcp_verified": 62,
-   "mean_kin_score": 53.2,
+   "mean_kin_score": 60.1,
    "name": "AI Assistant & Chat",
    "observed": 93,
    "queued": 3,
    "reference_apps": 8,
    "top": [
-    "Anthropic",
     "OpenAI",
-    "Perplexity"
+    "Anthropic",
+    "Google Gemini"
    ]
   },
   {
@@ -63,7 +63,7 @@
     "verified": 64
    },
    "mcp_verified": 64,
-   "mean_kin_score": 54.2,
+   "mean_kin_score": 58.3,
    "name": "API Management & Gateways",
    "observed": 72,
    "queued": 1,
@@ -71,7 +71,7 @@
    "top": [
     "Keycloak",
     "Casdoor",
-    "Okta"
+    "Auth0"
    ]
   },
   {
@@ -87,7 +87,7 @@
     "verified": 6
    },
    "mcp_verified": 6,
-   "mean_kin_score": 20.3,
+   "mean_kin_score": 21.2,
    "name": "Auto Dealership Management",
    "observed": 0,
    "queued": 3,
@@ -111,14 +111,14 @@
     "verified": 32
    },
    "mcp_verified": 32,
-   "mean_kin_score": 46.5,
+   "mean_kin_score": 48.9,
    "name": "Backup & Device Restore",
    "observed": 42,
    "queued": 0,
    "reference_apps": 9,
    "top": [
-    "Amazon S3",
     "Google Cloud Storage",
+    "Amazon S3",
     "Azure Blob Storage"
    ]
   },
@@ -135,7 +135,7 @@
     "verified": 73
    },
    "mcp_verified": 73,
-   "mean_kin_score": 47.9,
+   "mean_kin_score": 50.9,
    "name": "BI & Dashboards",
    "observed": 110,
    "queued": 8,
@@ -159,7 +159,7 @@
     "verified": 55
    },
    "mcp_verified": 55,
-   "mean_kin_score": 57.9,
+   "mean_kin_score": 61.4,
    "name": "Appointment Booking & Scheduling",
    "observed": 84,
    "queued": 0,
@@ -183,7 +183,7 @@
     "verified": 19
    },
    "mcp_verified": 19,
-   "mean_kin_score": 47.4,
+   "mean_kin_score": 50.9,
    "name": "Calendar & Contacts",
    "observed": 17,
    "queued": 1,
@@ -207,7 +207,7 @@
     "verified": 25
    },
    "mcp_verified": 25,
-   "mean_kin_score": 44.1,
+   "mean_kin_score": 46.5,
    "name": "Church & Faith Community Management",
    "observed": 38,
    "queued": 1,
@@ -219,11 +219,11 @@
    ]
   },
   {
-   "coverage_pct": 86.8,
+   "coverage_pct": 89.1,
    "declared_only": 74,
    "distinct_providers": 129,
    "id": "ci-cd-devops",
-   "in_catalog": 112,
+   "in_catalog": 115,
    "mcp": {
     "documented": 1,
     "none": 39,
@@ -231,10 +231,10 @@
     "verified": 69
    },
    "mcp_verified": 69,
-   "mean_kin_score": 53.3,
+   "mean_kin_score": 55.9,
    "name": "Code Hosting, CI/CD & DevOps",
    "observed": 55,
-   "queued": 17,
+   "queued": 14,
    "reference_apps": 6,
    "top": [
     "GitGuardian",
@@ -255,7 +255,7 @@
     "verified": 18
    },
    "mcp_verified": 18,
-   "mean_kin_score": 50.1,
+   "mean_kin_score": 51.2,
    "name": "Civic & Government Services",
    "observed": 17,
    "queued": 3,
@@ -267,11 +267,11 @@
    ]
   },
   {
-   "coverage_pct": 96.9,
+   "coverage_pct": 97.7,
    "declared_only": 49,
    "distinct_providers": 129,
    "id": "cloud-storage-file-sync",
-   "in_catalog": 125,
+   "in_catalog": 126,
    "mcp": {
     "documented": 3,
     "none": 52,
@@ -279,10 +279,10 @@
     "verified": 62
    },
    "mcp_verified": 62,
-   "mean_kin_score": 46.7,
+   "mean_kin_score": 49.6,
    "name": "Cloud Storage & File Sync",
    "observed": 80,
-   "queued": 4,
+   "queued": 3,
    "reference_apps": 8,
    "top": [
     "Amazon S3",
@@ -291,11 +291,11 @@
    ]
   },
   {
-   "coverage_pct": 97.8,
+   "coverage_pct": 98.9,
    "declared_only": 33,
    "distinct_providers": 92,
    "id": "community-forums",
-   "in_catalog": 90,
+   "in_catalog": 91,
    "mcp": {
     "documented": 4,
     "none": 43,
@@ -303,15 +303,15 @@
     "verified": 38
    },
    "mcp_verified": 38,
-   "mean_kin_score": 52.5,
+   "mean_kin_score": 55.7,
    "name": "Community & Forums",
    "observed": 59,
-   "queued": 2,
+   "queued": 1,
    "reference_apps": 6,
    "top": [
     "Slack",
     "Google Chat",
-    "Webex"
+    "Microsoft Teams"
    ]
   },
   {
@@ -327,7 +327,7 @@
     "verified": 10
    },
    "mcp_verified": 10,
-   "mean_kin_score": 23.9,
+   "mean_kin_score": 24.6,
    "name": "Connected Car & EV Charging",
    "observed": 96,
    "queued": 6,
@@ -351,7 +351,7 @@
     "verified": 18
    },
    "mcp_verified": 18,
-   "mean_kin_score": 41.6,
+   "mean_kin_score": 45.4,
    "name": "Construction Management",
    "observed": 1,
    "queued": 5,
@@ -359,7 +359,7 @@
    "top": [
     "HighLevel",
     "AccuLynx",
-    "Aspire (Powered by MindCloud)"
+    "Roofr"
    ]
   },
   {
@@ -375,7 +375,7 @@
     "verified": 32
    },
    "mcp_verified": 32,
-   "mean_kin_score": 64.0,
+   "mean_kin_score": 67.1,
    "name": "CRM & Sales Pipeline",
    "observed": 36,
    "queued": 0,
@@ -399,7 +399,7 @@
     "verified": 23
    },
    "mcp_verified": 23,
-   "mean_kin_score": 35.0,
+   "mean_kin_score": 37.6,
    "name": "Crypto Wallets & Exchanges",
    "observed": 78,
    "queued": 4,
@@ -423,7 +423,7 @@
     "verified": 46
    },
    "mcp_verified": 46,
-   "mean_kin_score": 60.8,
+   "mean_kin_score": 63.4,
    "name": "Customer Feedback & NPS",
    "observed": 38,
    "queued": 1,
@@ -447,7 +447,7 @@
     "verified": 101
    },
    "mcp_verified": 101,
-   "mean_kin_score": 56.2,
+   "mean_kin_score": 59.7,
    "name": "Data Integration & ETL",
    "observed": 160,
    "queued": 1,
@@ -459,11 +459,11 @@
    ]
   },
   {
-   "coverage_pct": 96.4,
+   "coverage_pct": 98.8,
    "declared_only": 47,
    "distinct_providers": 83,
    "id": "dating",
-   "in_catalog": 80,
+   "in_catalog": 82,
    "mcp": {
     "documented": 2,
     "none": 38,
@@ -471,10 +471,10 @@
     "verified": 33
    },
    "mcp_verified": 33,
-   "mean_kin_score": 47.7,
+   "mean_kin_score": 49.0,
    "name": "Dating",
    "observed": 36,
-   "queued": 3,
+   "queued": 1,
    "reference_apps": 7,
    "top": [
     "Instagram",
@@ -482,11 +482,11 @@
    ]
   },
   {
-   "coverage_pct": 96.7,
+   "coverage_pct": 97.5,
    "declared_only": 37,
    "distinct_providers": 122,
    "id": "developer-docs-portal",
-   "in_catalog": 118,
+   "in_catalog": 119,
    "mcp": {
     "documented": 5,
     "none": 36,
@@ -494,10 +494,10 @@
     "verified": 68
    },
    "mcp_verified": 68,
-   "mean_kin_score": 61.2,
+   "mean_kin_score": 63.5,
    "name": "Developer Docs & API Portals",
    "observed": 85,
-   "queued": 4,
+   "queued": 3,
    "reference_apps": 7,
    "top": [
     "GitLab",
@@ -507,18 +507,18 @@
   },
   {
    "coverage_pct": 99.2,
-   "declared_only": 113,
-   "distinct_providers": 123,
+   "declared_only": 111,
+   "distinct_providers": 121,
    "id": "digital-asset-management",
-   "in_catalog": 122,
+   "in_catalog": 120,
    "mcp": {
-    "documented": 6,
+    "documented": 5,
     "none": 35,
     "unchecked": 11,
     "verified": 63
    },
    "mcp_verified": 63,
-   "mean_kin_score": 53.8,
+   "mean_kin_score": 56.0,
    "name": "Digital Asset Management",
    "observed": 10,
    "queued": 1,
@@ -542,23 +542,23 @@
     "verified": 32
    },
    "mcp_verified": 32,
-   "mean_kin_score": 53.5,
+   "mean_kin_score": 59.2,
    "name": "Document Management & OCR",
    "observed": 23,
    "queued": 1,
    "reference_apps": 7,
    "top": [
     "Google Drive",
-    "Microsoft 365",
-    "Box"
+    "Box",
+    "Microsoft 365"
    ]
   },
   {
-   "coverage_pct": 92.3,
+   "coverage_pct": 93.2,
    "declared_only": 94,
    "distinct_providers": 117,
    "id": "donations-crowdfunding",
-   "in_catalog": 108,
+   "in_catalog": 109,
    "mcp": {
     "documented": 2,
     "none": 43,
@@ -566,14 +566,14 @@
     "verified": 46
    },
    "mcp_verified": 46,
-   "mean_kin_score": 49.8,
+   "mean_kin_score": 51.3,
    "name": "Donations & Crowdfunding",
    "observed": 23,
-   "queued": 9,
+   "queued": 8,
    "reference_apps": 7,
    "top": [
-    "Raiser's Edge NXT (Blackbaud)",
     "Bloomerang",
+    "Raiser's Edge NXT (Blackbaud)",
     "Little Green Light"
    ]
   },
@@ -590,7 +590,7 @@
     "verified": 33
    },
    "mcp_verified": 33,
-   "mean_kin_score": 57.8,
+   "mean_kin_score": 60.8,
    "name": "E-signature & Contract Management",
    "observed": 26,
    "queued": 1,
@@ -614,7 +614,7 @@
     "verified": 13
    },
    "mcp_verified": 13,
-   "mean_kin_score": 50.2,
+   "mean_kin_score": 55.0,
    "name": "E-books, Reading & Comics",
    "observed": 33,
    "queued": 2,
@@ -638,15 +638,15 @@
     "verified": 23
    },
    "mcp_verified": 23,
-   "mean_kin_score": 55.0,
+   "mean_kin_score": 58.4,
    "name": "E-commerce Storefront",
    "observed": 29,
    "queued": 1,
    "reference_apps": 9,
    "top": [
     "FedEx",
-    "DHL",
-    "USPS"
+    "USPS",
+    "DHL"
    ]
   },
   {
@@ -662,7 +662,7 @@
     "verified": 17
    },
    "mcp_verified": 17,
-   "mean_kin_score": 45.0,
+   "mean_kin_score": 46.9,
    "name": "EHR & Clinical Practice",
    "observed": 28,
    "queued": 4,
@@ -686,14 +686,14 @@
     "verified": 23
    },
    "mcp_verified": 23,
-   "mean_kin_score": 43.4,
+   "mean_kin_score": 48.5,
    "name": "Email Client & Hosting",
    "observed": 58,
    "queued": 1,
    "reference_apps": 7,
    "top": [
-    "Outlook.com",
     "Gmail",
+    "Outlook.com",
     "AOL Mail"
    ]
   },
@@ -710,23 +710,23 @@
     "verified": 42
    },
    "mcp_verified": 42,
-   "mean_kin_score": 56.4,
+   "mean_kin_score": 59.4,
    "name": "Email Marketing & Newsletters",
    "observed": 37,
    "queued": 0,
    "reference_apps": 8,
    "top": [
-    "SendGrid",
     "Amazon SES",
+    "SendGrid",
     "Postmark"
    ]
   },
   {
-   "coverage_pct": 95.0,
+   "coverage_pct": 95.8,
    "declared_only": 45,
    "distinct_providers": 120,
    "id": "erp-operations",
-   "in_catalog": 114,
+   "in_catalog": 115,
    "mcp": {
     "documented": 1,
     "none": 57,
@@ -734,10 +734,10 @@
     "verified": 43
    },
    "mcp_verified": 43,
-   "mean_kin_score": 45.6,
+   "mean_kin_score": 47.6,
    "name": "ERP & Business Operations",
    "observed": 75,
-   "queued": 6,
+   "queued": 5,
    "reference_apps": 6,
    "top": [
     "Stripe",
@@ -758,7 +758,7 @@
     "verified": 26
    },
    "mcp_verified": 26,
-   "mean_kin_score": 56.1,
+   "mean_kin_score": 57.7,
    "name": "Events & Ticketing",
    "observed": 29,
    "queued": 2,
@@ -781,7 +781,7 @@
     "verified": 38
    },
    "mcp_verified": 38,
-   "mean_kin_score": 42.2,
+   "mean_kin_score": 46.6,
    "name": "Expense & Spend Management",
    "observed": 15,
    "queued": 8,
@@ -789,15 +789,15 @@
    "top": [
     "Workday",
     "Justworks",
-    "ADP"
+    "Paychex"
    ]
   },
   {
-   "coverage_pct": 88.9,
+   "coverage_pct": 90.3,
    "declared_only": 57,
    "distinct_providers": 72,
    "id": "farm-agriculture",
-   "in_catalog": 64,
+   "in_catalog": 65,
    "mcp": {
     "documented": 0,
     "none": 14,
@@ -805,10 +805,10 @@
     "verified": 21
    },
    "mcp_verified": 21,
-   "mean_kin_score": 39.1,
+   "mean_kin_score": 39.8,
    "name": "Farm & Agriculture Management",
    "observed": 15,
-   "queued": 8,
+   "queued": 7,
    "reference_apps": 7,
    "top": [
     "Agvance (SSI)",
@@ -817,11 +817,11 @@
    ]
   },
   {
-   "coverage_pct": 96.6,
+   "coverage_pct": 97.5,
    "declared_only": 82,
    "distinct_providers": 119,
    "id": "feature-flags-experimentation",
-   "in_catalog": 115,
+   "in_catalog": 116,
    "mcp": {
     "documented": 4,
     "none": 25,
@@ -829,10 +829,10 @@
     "verified": 78
    },
    "mcp_verified": 78,
-   "mean_kin_score": 60.4,
+   "mean_kin_score": 63.2,
    "name": "Feature Flags & Experimentation",
    "observed": 37,
-   "queued": 4,
+   "queued": 3,
    "reference_apps": 7,
    "top": [
     "Amplitude",
@@ -853,7 +853,7 @@
     "verified": 18
    },
    "mcp_verified": 18,
-   "mean_kin_score": 45.5,
+   "mean_kin_score": 46.2,
    "name": "Field Service & Dispatch",
    "observed": 8,
    "queued": 2,
@@ -877,7 +877,7 @@
     "verified": 15
    },
    "mcp_verified": 15,
-   "mean_kin_score": 42.0,
+   "mean_kin_score": 45.3,
    "name": "Fitness & Nutrition Tracking",
    "observed": 24,
    "queued": 2,
@@ -895,13 +895,13 @@
    "id": "fleet-telematics",
    "in_catalog": 83,
    "mcp": {
-    "documented": 2,
-    "none": 29,
+    "documented": 1,
+    "none": 30,
     "unchecked": 29,
     "verified": 17
    },
    "mcp_verified": 17,
-   "mean_kin_score": 30.0,
+   "mean_kin_score": 31.8,
    "name": "Fleet Management & Telematics",
    "observed": 47,
    "queued": 3,
@@ -909,15 +909,15 @@
    "top": [
     "HERE",
     "Google Maps",
-    "Geoapify"
+    "TomTom"
    ]
   },
   {
-   "coverage_pct": 90.9,
+   "coverage_pct": 95.5,
    "declared_only": 75,
    "distinct_providers": 88,
    "id": "food-delivery-ordering",
-   "in_catalog": 80,
+   "in_catalog": 84,
    "mcp": {
     "documented": 1,
     "none": 50,
@@ -925,10 +925,10 @@
     "verified": 25
    },
    "mcp_verified": 25,
-   "mean_kin_score": 43.6,
+   "mean_kin_score": 45.0,
    "name": "Food Delivery & Restaurant Ordering",
    "observed": 13,
-   "queued": 8,
+   "queued": 4,
    "reference_apps": 6,
    "top": [
     "Square POS",
@@ -949,7 +949,7 @@
     "verified": 46
    },
    "mcp_verified": 46,
-   "mean_kin_score": 61.4,
+   "mean_kin_score": 67.0,
    "name": "Forms & Surveys",
    "observed": 47,
    "queued": 1,
@@ -957,15 +957,15 @@
    "top": [
     "salesforce",
     "hubspot",
-    "keap"
+    "pipedrive"
    ]
   },
   {
-   "coverage_pct": 91.9,
+   "coverage_pct": 93.5,
    "declared_only": 46,
    "distinct_providers": 62,
    "id": "freight-tms",
-   "in_catalog": 57,
+   "in_catalog": 58,
    "mcp": {
     "documented": 3,
     "none": 8,
@@ -973,15 +973,15 @@
     "verified": 17
    },
    "mcp_verified": 17,
-   "mean_kin_score": 39.3,
+   "mean_kin_score": 41.7,
    "name": "Freight & Transportation Management",
    "observed": 16,
-   "queued": 5,
+   "queued": 4,
    "reference_apps": 5,
    "top": [
     "Geotab",
-    "flespi",
-    "Samsara"
+    "Samsara",
+    "flespi"
    ]
   },
   {
@@ -997,7 +997,7 @@
     "verified": 15
    },
    "mcp_verified": 15,
-   "mean_kin_score": 49.5,
+   "mean_kin_score": 51.2,
    "name": "Genealogy & Family History",
    "observed": 28,
    "queued": 0,
@@ -1021,7 +1021,7 @@
     "verified": 16
    },
    "mcp_verified": 16,
-   "mean_kin_score": 54.8,
+   "mean_kin_score": 56.4,
    "name": "Grocery Delivery",
    "observed": 26,
    "queued": 0,
@@ -1043,7 +1043,7 @@
     "verified": 19
    },
    "mcp_verified": 19,
-   "mean_kin_score": 53.0,
+   "mean_kin_score": 55.1,
    "name": "Gym & Fitness Studio Management",
    "observed": 15,
    "queued": 5,
@@ -1067,7 +1067,7 @@
     "verified": 36
    },
    "mcp_verified": 36,
-   "mean_kin_score": 61.0,
+   "mean_kin_score": 64.1,
    "name": "Help Desk & Customer Support",
    "observed": 49,
    "queued": 0,
@@ -1091,7 +1091,7 @@
     "verified": 16
    },
    "mcp_verified": 16,
-   "mean_kin_score": 51.5,
+   "mean_kin_score": 53.6,
    "name": "Home Services Marketplaces",
    "observed": 24,
    "queued": 2,
@@ -1103,11 +1103,11 @@
    ]
   },
   {
-   "coverage_pct": 92.1,
+   "coverage_pct": 93.7,
    "declared_only": 50,
    "distinct_providers": 63,
    "id": "hospitality-restaurant-ops",
-   "in_catalog": 58,
+   "in_catalog": 59,
    "mcp": {
     "documented": 1,
     "none": 27,
@@ -1115,15 +1115,15 @@
     "verified": 13
    },
    "mcp_verified": 13,
-   "mean_kin_score": 36.3,
+   "mean_kin_score": 38.7,
    "name": "Hotel & Restaurant Operations",
    "observed": 13,
-   "queued": 5,
+   "queued": 4,
    "reference_apps": 7,
    "top": [
     "Lightspeed",
     "Square",
-    "Oracle MICROS 3700"
+    "Toast"
    ]
   },
   {
@@ -1139,7 +1139,7 @@
     "verified": 16
    },
    "mcp_verified": 16,
-   "mean_kin_score": 34.6,
+   "mean_kin_score": 37.0,
    "name": "Hotel Property Management",
    "observed": 3,
    "queued": 8,
@@ -1163,7 +1163,7 @@
     "verified": 40
    },
    "mcp_verified": 40,
-   "mean_kin_score": 47.2,
+   "mean_kin_score": 50.6,
    "name": "Identity, SSO & Access Management",
    "observed": 72,
    "queued": 4,
@@ -1187,7 +1187,7 @@
     "verified": 47
    },
    "mcp_verified": 47,
-   "mean_kin_score": 58.0,
+   "mean_kin_score": 61.3,
    "name": "Incident Management & Status Pages",
    "observed": 34,
    "queued": 0,
@@ -1211,7 +1211,7 @@
     "verified": 8
    },
    "mcp_verified": 8,
-   "mean_kin_score": 32.7,
+   "mean_kin_score": 34.8,
    "name": "Insurance Policy & Claims",
    "observed": 6,
    "queued": 4,
@@ -1235,7 +1235,7 @@
     "verified": 26
    },
    "mcp_verified": 26,
-   "mean_kin_score": 44.6,
+   "mean_kin_score": 48.3,
    "name": "Inventory & Warehouse Management",
    "observed": 33,
    "queued": 2,
@@ -1247,11 +1247,11 @@
    ]
   },
   {
-   "coverage_pct": 97.0,
+   "coverage_pct": 98.0,
    "declared_only": 13,
    "distinct_providers": 100,
    "id": "investing-trading",
-   "in_catalog": 97,
+   "in_catalog": 98,
    "mcp": {
     "documented": 3,
     "none": 54,
@@ -1259,10 +1259,10 @@
     "verified": 36
    },
    "mcp_verified": 36,
-   "mean_kin_score": 42.7,
+   "mean_kin_score": 47.3,
    "name": "Investing & Trading",
    "observed": 87,
-   "queued": 3,
+   "queued": 2,
    "reference_apps": 7,
    "top": [
     "Kraken",
@@ -1283,7 +1283,7 @@
     "verified": 22
    },
    "mcp_verified": 22,
-   "mean_kin_score": 47.3,
+   "mean_kin_score": 54.2,
    "name": "Job Search",
    "observed": 46,
    "queued": 2,
@@ -1307,7 +1307,7 @@
     "verified": 17
    },
    "mcp_verified": 17,
-   "mean_kin_score": 48.0,
+   "mean_kin_score": 49.8,
    "name": "Kids, Family & Parenting",
    "observed": 29,
    "queued": 1,
@@ -1331,7 +1331,7 @@
     "verified": 4
    },
    "mcp_verified": 4,
-   "mean_kin_score": 30.1,
+   "mean_kin_score": 31.9,
    "name": "Language Learning",
    "observed": 15,
    "queued": 0,
@@ -1355,7 +1355,7 @@
     "verified": 18
    },
    "mcp_verified": 18,
-   "mean_kin_score": 42.6,
+   "mean_kin_score": 44.4,
    "name": "Legal Practice Management",
    "observed": 8,
    "queued": 5,
@@ -1363,7 +1363,7 @@
    "top": [
     "Rocket Matter",
     "Docketwise",
-    "Filevine"
+    "Clio"
    ]
   },
   {
@@ -1379,7 +1379,7 @@
     "verified": 71
    },
    "mcp_verified": 71,
-   "mean_kin_score": 60.3,
+   "mean_kin_score": 64.0,
    "name": "Low-code & Internal Tools",
    "observed": 90,
    "queued": 2,
@@ -1403,14 +1403,14 @@
     "verified": 22
    },
    "mcp_verified": 22,
-   "mean_kin_score": 54.8,
+   "mean_kin_score": 57.3,
    "name": "Loyalty, Rewards & Coupons",
    "observed": 20,
    "queued": 4,
    "reference_apps": 8,
    "top": [
-    "Klaviyo",
     "Mailchimp",
+    "Klaviyo",
     "Omnisend"
    ]
   },
@@ -1427,7 +1427,7 @@
     "verified": 12
    },
    "mcp_verified": 12,
-   "mean_kin_score": 39.6,
+   "mean_kin_score": 41.6,
    "name": "Maps, Navigation & GPS",
    "observed": 44,
    "queued": 4,
@@ -1439,11 +1439,11 @@
    ]
   },
   {
-   "coverage_pct": 98.8,
+   "coverage_pct": 100.0,
    "declared_only": 34,
    "distinct_providers": 84,
    "id": "marketing-automation",
-   "in_catalog": 83,
+   "in_catalog": 84,
    "mcp": {
     "documented": 4,
     "none": 39,
@@ -1451,10 +1451,10 @@
     "verified": 38
    },
    "mcp_verified": 38,
-   "mean_kin_score": 60.3,
+   "mean_kin_score": 62.5,
    "name": "Marketing Automation & Ads",
    "observed": 50,
-   "queued": 1,
+   "queued": 0,
    "reference_apps": 7,
    "top": [
     "Google Ads",
@@ -1475,7 +1475,7 @@
     "verified": 35
    },
    "mcp_verified": 35,
-   "mean_kin_score": 54.1,
+   "mean_kin_score": 56.6,
    "name": "Membership & Association Management",
    "observed": 17,
    "queued": 2,
@@ -1483,7 +1483,7 @@
    "top": [
     "Stripe",
     "Paypal",
-    "Braintree"
+    "Authorizenet"
    ]
   },
   {
@@ -1499,7 +1499,7 @@
     "verified": 13
    },
    "mcp_verified": 13,
-   "mean_kin_score": 48.1,
+   "mean_kin_score": 52.3,
    "name": "Mental Health, Meditation & Sleep",
    "observed": 17,
    "queued": 1,
@@ -1523,7 +1523,7 @@
     "verified": 41
    },
    "mcp_verified": 41,
-   "mean_kin_score": 59.1,
+   "mean_kin_score": 63.4,
    "name": "Messaging & Team Chat",
    "observed": 36,
    "queued": 0,
@@ -1547,7 +1547,7 @@
     "verified": 10
    },
    "mcp_verified": 10,
-   "mean_kin_score": 47.0,
+   "mean_kin_score": 49.6,
    "name": "Mobile Banking & Payments Wallet",
    "observed": 12,
    "queued": 0,
@@ -1555,26 +1555,26 @@
    "top": [
     "Xero",
     "Microsoft Dynamics 365 Business Central",
-    "QuickBooks"
+    "Zoho Books"
    ]
   },
   {
-   "coverage_pct": 84.4,
+   "coverage_pct": 88.3,
    "declared_only": 42,
    "distinct_providers": 77,
    "id": "mobile-games",
-   "in_catalog": 65,
+   "in_catalog": 68,
    "mcp": {
     "documented": 0,
     "none": 45,
-    "unchecked": 12,
-    "verified": 17
+    "unchecked": 11,
+    "verified": 18
    },
-   "mcp_verified": 17,
-   "mean_kin_score": 42.4,
+   "mcp_verified": 18,
+   "mean_kin_score": 43.6,
    "name": "Mobile & Casual Games (live-ops backend)",
    "observed": 35,
-   "queued": 12,
+   "queued": 9,
    "reference_apps": 8,
    "top": [
     "Twitter",
@@ -1583,11 +1583,11 @@
    ]
   },
   {
-   "coverage_pct": 96.3,
+   "coverage_pct": 97.6,
    "declared_only": 7,
    "distinct_providers": 82,
    "id": "music-streaming",
-   "in_catalog": 79,
+   "in_catalog": 80,
    "mcp": {
     "documented": 1,
     "none": 44,
@@ -1595,10 +1595,10 @@
     "verified": 22
    },
    "mcp_verified": 22,
-   "mean_kin_score": 38.2,
+   "mean_kin_score": 41.2,
    "name": "Music & Audio Streaming",
    "observed": 75,
-   "queued": 3,
+   "queued": 2,
    "reference_apps": 7,
    "top": [
     "MusicBrainz",
@@ -1619,23 +1619,23 @@
     "verified": 44
    },
    "mcp_verified": 44,
-   "mean_kin_score": 47.8,
+   "mean_kin_score": 52.1,
    "name": "News, Feeds & Read-Later",
    "observed": 99,
    "queued": 4,
    "reference_apps": 8,
    "top": [
-    "Instapaper",
     "Pinboard",
-    "Shaarli"
+    "Shaarli",
+    "Instapaper"
    ]
   },
   {
-   "coverage_pct": 94.8,
+   "coverage_pct": 95.7,
    "declared_only": 106,
    "distinct_providers": 116,
    "id": "nonprofit-crm-fundraising",
-   "in_catalog": 110,
+   "in_catalog": 111,
    "mcp": {
     "documented": 1,
     "none": 56,
@@ -1643,15 +1643,15 @@
     "verified": 28
    },
    "mcp_verified": 28,
-   "mean_kin_score": 42.5,
+   "mean_kin_score": 43.7,
    "name": "Nonprofit CRM & Fundraising",
    "observed": 10,
-   "queued": 6,
+   "queued": 5,
    "reference_apps": 6,
    "top": [
     "Givebutter",
-    "Givecloud",
-    "Give Lively"
+    "Fundraise Up",
+    "Givecloud"
    ]
   },
   {
@@ -1667,7 +1667,7 @@
     "verified": 39
    },
    "mcp_verified": 39,
-   "mean_kin_score": 59.9,
+   "mean_kin_score": 64.8,
    "name": "Notes & Personal Knowledge Management",
    "observed": 52,
    "queued": 1,
@@ -1691,7 +1691,7 @@
     "verified": 70
    },
    "mcp_verified": 70,
-   "mean_kin_score": 53.1,
+   "mean_kin_score": 57.1,
    "name": "Observability, Monitoring & Status Pages",
    "observed": 104,
    "queued": 1,
@@ -1703,11 +1703,11 @@
    ]
   },
   {
-   "coverage_pct": 94.8,
+   "coverage_pct": 95.7,
    "declared_only": 55,
    "distinct_providers": 116,
    "id": "online-courses-lms",
-   "in_catalog": 110,
+   "in_catalog": 111,
    "mcp": {
     "documented": 7,
     "none": 57,
@@ -1715,10 +1715,10 @@
     "verified": 41
    },
    "mcp_verified": 41,
-   "mean_kin_score": 53.7,
+   "mean_kin_score": 55.8,
    "name": "Online Courses & Learning Management",
    "observed": 61,
-   "queued": 6,
+   "queued": 5,
    "reference_apps": 8,
    "top": [
     "Webex",
@@ -1739,7 +1739,7 @@
     "verified": 32
    },
    "mcp_verified": 32,
-   "mean_kin_score": 61.2,
+   "mean_kin_score": 64.8,
    "name": "Password Manager",
    "observed": 31,
    "queued": 0,
@@ -1747,7 +1747,7 @@
    "top": [
     "Datadog",
     "Elastic",
-    "Microsoft Sentinel"
+    "Splunk"
    ]
   },
   {
@@ -1763,7 +1763,7 @@
     "verified": 5
    },
    "mcp_verified": 5,
-   "mean_kin_score": 52.7,
+   "mean_kin_score": 54.5,
    "name": "Pastebin, File Drop & Quick Share",
    "observed": 10,
    "queued": 0,
@@ -1786,14 +1786,14 @@
     "verified": 26
    },
    "mcp_verified": 26,
-   "mean_kin_score": 48.8,
+   "mean_kin_score": 52.2,
    "name": "HR, Payroll & People Ops",
    "observed": 19,
    "queued": 3,
    "reference_apps": 9,
    "top": [
-    "Lightspeed",
     "Shopify POS",
+    "Lightspeed",
     "Square (POS + Square Payroll)"
    ]
   },
@@ -1810,14 +1810,14 @@
     "verified": 6
    },
    "mcp_verified": 6,
-   "mean_kin_score": 54.1,
+   "mean_kin_score": 59.6,
    "name": "Period, Fertility & Pregnancy Tracking",
    "observed": 10,
    "queued": 3,
    "reference_apps": 7,
    "top": [
-    "Apple",
     "Oura",
+    "Apple",
     "WHOOP"
    ]
   },
@@ -1834,7 +1834,7 @@
     "verified": 29
    },
    "mcp_verified": 29,
-   "mean_kin_score": 30.1,
+   "mean_kin_score": 31.9,
    "name": "Personal Dashboard & Homelab",
    "observed": 139,
    "queued": 4,
@@ -1858,7 +1858,7 @@
     "verified": 23
    },
    "mcp_verified": 23,
-   "mean_kin_score": 54.4,
+   "mean_kin_score": 56.4,
    "name": "Personal Finance & Budgeting",
    "observed": 41,
    "queued": 1,
@@ -1882,7 +1882,7 @@
     "verified": 11
    },
    "mcp_verified": 11,
-   "mean_kin_score": 52.6,
+   "mean_kin_score": 56.0,
    "name": "Pet Care",
    "observed": 18,
    "queued": 4,
@@ -1890,7 +1890,7 @@
    "top": [
     "Shepherd Veterinary Software",
     "ezyVet",
-    "DaySmart Vet"
+    "Provet Cloud"
    ]
   },
   {
@@ -1906,7 +1906,7 @@
     "verified": 15
    },
    "mcp_verified": 15,
-   "mean_kin_score": 59.8,
+   "mean_kin_score": 60.5,
    "name": "Pharmacy & Prescriptions",
    "observed": 35,
    "queued": 2,
@@ -1930,15 +1930,15 @@
     "verified": 12
    },
    "mcp_verified": 12,
-   "mean_kin_score": 47.2,
+   "mean_kin_score": 50.9,
    "name": "Photo & Video Library Management",
    "observed": 28,
    "queued": 0,
    "reference_apps": 11,
    "top": [
-    "mapbox",
     "tomtom",
-    "nominatim"
+    "mapbox",
+    "maptiler"
    ]
   },
   {
@@ -1954,7 +1954,7 @@
     "verified": 9
    },
    "mcp_verified": 9,
-   "mean_kin_score": 43.2,
+   "mean_kin_score": 47.8,
    "name": "Podcasts & Audiobooks",
    "observed": 26,
    "queued": 0,
@@ -1978,7 +1978,7 @@
     "verified": 32
    },
    "mcp_verified": 32,
-   "mean_kin_score": 42.6,
+   "mean_kin_score": 45.8,
    "name": "Point of Sale & In-Person Payments",
    "observed": 27,
    "queued": 3,
@@ -2002,7 +2002,7 @@
     "verified": 45
    },
    "mcp_verified": 45,
-   "mean_kin_score": 51.6,
+   "mean_kin_score": 54.9,
    "name": "Procurement & Spend Management",
    "observed": 6,
    "queued": 2,
@@ -2026,7 +2026,7 @@
     "verified": 42
    },
    "mcp_verified": 42,
-   "mean_kin_score": 60.7,
+   "mean_kin_score": 64.8,
    "name": "Project & Work Management",
    "observed": 46,
    "queued": 0,
@@ -2038,11 +2038,11 @@
    ]
   },
   {
-   "coverage_pct": 82.6,
+   "coverage_pct": 91.3,
    "declared_only": 51,
    "distinct_providers": 69,
    "id": "property-management",
-   "in_catalog": 57,
+   "in_catalog": 63,
    "mcp": {
     "documented": 4,
     "none": 21,
@@ -2050,10 +2050,10 @@
     "verified": 14
    },
    "mcp_verified": 14,
-   "mean_kin_score": 42.4,
+   "mean_kin_score": 42.6,
    "name": "Property & Rental Management",
    "observed": 18,
-   "queued": 12,
+   "queued": 6,
    "reference_apps": 6,
    "top": [
     "Zillow",
@@ -2074,7 +2074,7 @@
     "verified": 11
    },
    "mcp_verified": 11,
-   "mean_kin_score": 38.9,
+   "mean_kin_score": 40.7,
    "name": "Public Transit",
    "observed": 32,
    "queued": 2,
@@ -2086,11 +2086,11 @@
    ]
   },
   {
-   "coverage_pct": 95.8,
+   "coverage_pct": 97.9,
    "declared_only": 14,
    "distinct_providers": 48,
    "id": "real-estate-home-search",
-   "in_catalog": 46,
+   "in_catalog": 47,
    "mcp": {
     "documented": 2,
     "none": 17,
@@ -2098,15 +2098,15 @@
     "verified": 15
    },
    "mcp_verified": 15,
-   "mean_kin_score": 44.0,
+   "mean_kin_score": 45.6,
    "name": "Real Estate & Home Search",
    "observed": 34,
-   "queued": 2,
+   "queued": 1,
    "reference_apps": 7,
    "top": [
     "ImmobilienScout24",
-    "Kleinanzeigen",
-    "Immowelt"
+    "Immowelt",
+    "Kleinanzeigen"
    ]
   },
   {
@@ -2122,7 +2122,7 @@
     "verified": 7
    },
    "mcp_verified": 7,
-   "mean_kin_score": 56.0,
+   "mean_kin_score": 63.0,
    "name": "Recipes & Meal Planning",
    "observed": 10,
    "queued": 1,
@@ -2133,11 +2133,11 @@
    ]
   },
   {
-   "coverage_pct": 94.3,
+   "coverage_pct": 97.1,
    "declared_only": 67,
    "distinct_providers": 70,
    "id": "recruiting-ats",
-   "in_catalog": 66,
+   "in_catalog": 68,
    "mcp": {
     "documented": 2,
     "none": 47,
@@ -2145,10 +2145,10 @@
     "verified": 11
    },
    "mcp_verified": 11,
-   "mean_kin_score": 38.4,
+   "mean_kin_score": 41.4,
    "name": "Recruiting & Applicant Tracking",
    "observed": 3,
-   "queued": 4,
+   "queued": 2,
    "reference_apps": 7,
    "top": [
     "BambooHR",
@@ -2169,7 +2169,7 @@
     "verified": 19
    },
    "mcp_verified": 19,
-   "mean_kin_score": 52.1,
+   "mean_kin_score": 53.3,
    "name": "Resale & Second-hand Marketplaces",
    "observed": 42,
    "queued": 4,
@@ -2181,11 +2181,11 @@
    ]
   },
   {
-   "coverage_pct": 91.5,
+   "coverage_pct": 94.9,
    "declared_only": 1,
    "distinct_providers": 59,
    "id": "ride-hailing-mobility",
-   "in_catalog": 54,
+   "in_catalog": 56,
    "mcp": {
     "documented": 3,
     "none": 20,
@@ -2193,15 +2193,15 @@
     "verified": 22
    },
    "mcp_verified": 22,
-   "mean_kin_score": 49.9,
+   "mean_kin_score": 50.8,
    "name": "Ride-Hailing & Micromobility",
    "observed": 58,
-   "queued": 5,
+   "queued": 3,
    "reference_apps": 8,
    "top": [
     "Gridline",
     "HyperVerge",
-    "DigiLocker"
+    "IDfy"
    ]
   },
   {
@@ -2217,7 +2217,7 @@
     "verified": 57
    },
    "mcp_verified": 57,
-   "mean_kin_score": 58.4,
+   "mean_kin_score": 60.5,
    "name": "Sales Engagement & Dialers",
    "observed": 2,
    "queued": 1,
@@ -2241,7 +2241,7 @@
     "verified": 32
    },
    "mcp_verified": 32,
-   "mean_kin_score": 44.0,
+   "mean_kin_score": 45.8,
    "name": "Salon & Spa Management",
    "observed": 12,
    "queued": 5,
@@ -2265,7 +2265,7 @@
     "verified": 25
    },
    "mcp_verified": 25,
-   "mean_kin_score": 49.5,
+   "mean_kin_score": 51.1,
    "name": "School Administration & SIS",
    "observed": 11,
    "queued": 0,
@@ -2289,7 +2289,7 @@
     "verified": 41
    },
    "mcp_verified": 41,
-   "mean_kin_score": 47.5,
+   "mean_kin_score": 53.4,
    "name": "Site & App Search",
    "observed": 85,
    "queued": 2,
@@ -2301,11 +2301,11 @@
    ]
   },
   {
-   "coverage_pct": 96.4,
+   "coverage_pct": 97.3,
    "declared_only": 55,
    "distinct_providers": 112,
    "id": "security-scanning",
-   "in_catalog": 108,
+   "in_catalog": 109,
    "mcp": {
     "documented": 10,
     "none": 12,
@@ -2313,10 +2313,10 @@
     "verified": 63
    },
    "mcp_verified": 63,
-   "mean_kin_score": 50.0,
+   "mean_kin_score": 52.5,
    "name": "Security Scanning & Vulnerability Management",
    "observed": 57,
-   "queued": 4,
+   "queued": 3,
    "reference_apps": 7,
    "top": [
     "Google Cloud",
@@ -2337,7 +2337,7 @@
     "verified": 17
    },
    "mcp_verified": 17,
-   "mean_kin_score": 37.2,
+   "mean_kin_score": 38.7,
    "name": "Shipping, Fulfillment & Returns",
    "observed": 26,
    "queued": 1,
@@ -2345,7 +2345,7 @@
    "top": [
     "UPS",
     "FedEx",
-    "DHL"
+    "USPS"
    ]
   },
   {
@@ -2361,7 +2361,7 @@
     "verified": 15
    },
    "mcp_verified": 15,
-   "mean_kin_score": 34.8,
+   "mean_kin_score": 37.3,
    "name": "Smart Home & Home Automation",
    "observed": 65,
    "queued": 2,
@@ -2385,7 +2385,7 @@
     "verified": 58
    },
    "mcp_verified": 58,
-   "mean_kin_score": 49.3,
+   "mean_kin_score": 52.4,
    "name": "Social Media Management & Scheduling",
    "observed": 85,
    "queued": 3,
@@ -2409,7 +2409,7 @@
     "verified": 24
    },
    "mcp_verified": 24,
-   "mean_kin_score": 42.9,
+   "mean_kin_score": 46.6,
    "name": "Social Networking & Microblogging",
    "observed": 44,
    "queued": 0,
@@ -2433,7 +2433,7 @@
     "verified": 9
    },
    "mcp_verified": 9,
-   "mean_kin_score": 24.5,
+   "mean_kin_score": 25.9,
    "name": "Home Energy & Solar Monitoring",
    "observed": 67,
    "queued": 1,
@@ -2445,11 +2445,11 @@
    ]
   },
   {
-   "coverage_pct": 94.0,
+   "coverage_pct": 96.0,
    "declared_only": 0,
    "distinct_providers": 50,
    "id": "sports-fantasy",
-   "in_catalog": 47,
+   "in_catalog": 48,
    "mcp": {
     "documented": 1,
     "none": 26,
@@ -2457,10 +2457,10 @@
     "verified": 15
    },
    "mcp_verified": 15,
-   "mean_kin_score": 40.0,
+   "mean_kin_score": 40.9,
    "name": "Sports Scores & Fantasy",
    "observed": 50,
-   "queued": 3,
+   "queued": 2,
    "reference_apps": 8,
    "top": [
     "ESPN site API scoreboards (site.api.espn.com)",
@@ -2469,11 +2469,11 @@
    ]
   },
   {
-   "coverage_pct": 98.4,
+   "coverage_pct": 99.2,
    "declared_only": 60,
    "distinct_providers": 122,
    "id": "subscription-billing",
-   "in_catalog": 120,
+   "in_catalog": 121,
    "mcp": {
     "documented": 1,
     "none": 59,
@@ -2481,10 +2481,10 @@
     "verified": 56
    },
    "mcp_verified": 56,
-   "mean_kin_score": 51.9,
+   "mean_kin_score": 53.8,
    "name": "Subscription Billing & Payments Ops",
    "observed": 62,
-   "queued": 2,
+   "queued": 1,
    "reference_apps": 7,
    "top": [
     "QuickBooks",
@@ -2505,7 +2505,7 @@
     "verified": 35
    },
    "mcp_verified": 35,
-   "mean_kin_score": 55.4,
+   "mean_kin_score": 60.8,
    "name": "Tasks & To-do Lists",
    "observed": 35,
    "queued": 1,
@@ -2529,7 +2529,7 @@
     "verified": 23
    },
    "mcp_verified": 23,
-   "mean_kin_score": 59.9,
+   "mean_kin_score": 63.1,
    "name": "Telehealth & Patient Apps",
    "observed": 49,
    "queued": 3,
@@ -2541,11 +2541,11 @@
    ]
   },
   {
-   "coverage_pct": 98.3,
+   "coverage_pct": 100.0,
    "declared_only": 38,
    "distinct_providers": 60,
    "id": "time-tracking",
-   "in_catalog": 59,
+   "in_catalog": 60,
    "mcp": {
     "documented": 2,
     "none": 15,
@@ -2553,10 +2553,10 @@
     "verified": 41
    },
    "mcp_verified": 41,
-   "mean_kin_score": 58.0,
+   "mean_kin_score": 63.9,
    "name": "Time Tracking & Timesheets",
    "observed": 22,
-   "queued": 1,
+   "queued": 0,
    "reference_apps": 6,
    "top": [
     "Jira",
@@ -2577,7 +2577,7 @@
     "verified": 51
    },
    "mcp_verified": 51,
-   "mean_kin_score": 55.3,
+   "mean_kin_score": 58.4,
    "name": "Translation & Localization",
    "observed": 46,
    "queued": 1,
@@ -2585,15 +2585,15 @@
    "top": [
     "Google Cloud Translation",
     "Azure AI Translator",
-    "Amazon Translate"
+    "DeepL"
    ]
   },
   {
-   "coverage_pct": 93.3,
+   "coverage_pct": 96.7,
    "declared_only": 3,
    "distinct_providers": 30,
    "id": "travel-booking",
-   "in_catalog": 28,
+   "in_catalog": 29,
    "mcp": {
     "documented": 0,
     "none": 16,
@@ -2601,10 +2601,10 @@
     "verified": 10
    },
    "mcp_verified": 10,
-   "mean_kin_score": 54.2,
+   "mean_kin_score": 55.1,
    "name": "Travel Booking & Trip Planning",
    "observed": 27,
-   "queued": 2,
+   "queued": 1,
    "reference_apps": 6,
    "top": [
     "Google Places (New)",
@@ -2624,7 +2624,7 @@
     "verified": 47
    },
    "mcp_verified": 47,
-   "mean_kin_score": 60.0,
+   "mean_kin_score": 63.0,
    "name": "Link Management & URL Shorteners",
    "observed": 32,
    "queued": 1,
@@ -2648,7 +2648,7 @@
     "verified": 20
    },
    "mcp_verified": 20,
-   "mean_kin_score": 58.1,
+   "mean_kin_score": 61.3,
    "name": "Video Conferencing & Webinars",
    "observed": 25,
    "queued": 2,
@@ -2672,7 +2672,7 @@
     "verified": 24
    },
    "mcp_verified": 24,
-   "mean_kin_score": 49.2,
+   "mean_kin_score": 51.8,
    "name": "Video & Photo Editing / Creator Tools",
    "observed": 27,
    "queued": 1,
@@ -2696,7 +2696,7 @@
     "verified": 5
    },
    "mcp_verified": 5,
-   "mean_kin_score": 34.3,
+   "mean_kin_score": 35.9,
    "name": "Video Streaming & Media Server",
    "observed": 15,
    "queued": 1,
@@ -2720,7 +2720,7 @@
     "verified": 40
    },
    "mcp_verified": 40,
-   "mean_kin_score": 53.6,
+   "mean_kin_score": 59.3,
    "name": "VoIP, Phone & Contact Center",
    "observed": 39,
    "queued": 1,
@@ -2744,7 +2744,7 @@
     "verified": 15
    },
    "mcp_verified": 15,
-   "mean_kin_score": 53.6,
+   "mean_kin_score": 57.7,
    "name": "VPN & Privacy Tools",
    "observed": 3,
    "queued": 0,
@@ -2768,7 +2768,7 @@
     "verified": 6
    },
    "mcp_verified": 6,
-   "mean_kin_score": 18.8,
+   "mean_kin_score": 19.9,
    "name": "Weather & Environmental Alerts",
    "observed": 69,
    "queued": 3,
@@ -2776,7 +2776,7 @@
    "top": [
     "Met Office",
     "OpenWeather",
-    "AccuWeather"
+    "NOAA NCEI"
    ]
   },
   {
@@ -2792,7 +2792,7 @@
     "verified": 52
    },
    "mcp_verified": 52,
-   "mean_kin_score": 61.4,
+   "mean_kin_score": 63.1,
    "name": "Web & Product Analytics",
    "observed": 50,
    "queued": 0,
@@ -2804,11 +2804,11 @@
    ]
   },
   {
-   "coverage_pct": 95.9,
+   "coverage_pct": 96.7,
    "declared_only": 74,
    "distinct_providers": 123,
    "id": "website-builder-cms",
-   "in_catalog": 118,
+   "in_catalog": 119,
    "mcp": {
     "documented": 6,
     "none": 54,
@@ -2816,10 +2816,10 @@
     "verified": 54
    },
    "mcp_verified": 54,
-   "mean_kin_score": 50.7,
+   "mean_kin_score": 54.1,
    "name": "Website Builder, CMS & Blogging",
    "observed": 49,
-   "queued": 5,
+   "queued": 4,
    "reference_apps": 6,
    "top": [
     "X (Twitter)",
@@ -2840,7 +2840,7 @@
     "verified": 47
    },
    "mcp_verified": 47,
-   "mean_kin_score": 59.7,
+   "mean_kin_score": 62.9,
    "name": "Wedding & Event Planning",
    "observed": 23,
    "queued": 1,
@@ -2863,15 +2863,15 @@
     "verified": 81
    },
    "mcp_verified": 81,
-   "mean_kin_score": 53.9,
+   "mean_kin_score": 58.3,
    "name": "Workflow Automation & iPaaS",
    "observed": 136,
    "queued": 2,
    "reference_apps": 7,
    "top": [
     "Jira",
-    "Trello",
-    "ClickUp"
+    "Asana",
+    "Trello"
    ]
   }
  ],

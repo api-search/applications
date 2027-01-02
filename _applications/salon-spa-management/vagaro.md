@@ -44,10 +44,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 15.8
     band: thin
     in_catalog: true
-    kin_score: 37.0
+    kin_score: 38.6
     mcp: &id001
       status: unchecked
     slug: amazon-alexa
@@ -77,7 +77,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.7
+    kin_score: 10.8
     mcp: &id003
       status: unknown
     slug: pnc
@@ -102,10 +102,10 @@ noindex: false
 permalink: /applications/salon-spa-management/vagaro/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 15.8
   band: thin
   in_catalog: true
-  kin_score: 37.0
+  kin_score: 38.6
   mcp: *id001
   name: Amazon Alexa+
   slug: amazon-alexa
@@ -116,7 +116,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.7
+  kin_score: 10.8
   mcp: *id003
   name: PNC Bank
   slug: pnc

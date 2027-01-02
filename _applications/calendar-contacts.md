@@ -1222,15 +1222,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - DAVx5
       - Fantastical
       - Morgen
       - Notion Calendar
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1249,14 +1249,14 @@ stack:
       tier: observed
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - DAVx5
       - Fantastical
       - Morgen
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: iCloud / FaceTime
@@ -1274,13 +1274,13 @@ stack:
       tier: declared
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 32.4
+      agent_readiness: 41.1
       apps:
       - DAVx5
       - Morgen
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 69.5
       mcp:
         source: https://www.zoho.com/mcp/
         status: verified
@@ -1298,13 +1298,36 @@ stack:
       tier: declared
       url: /providers/zoho/
     - agent_band: agent-aware
+      agent_readiness: 27.1
+      apps:
+      - DAVx5
+      - Morgen
+      band: strong
+      in_catalog: true
+      kin_score: 60.5
+      mcp:
+        status: none
+      name: Nextcloud (CalDAV)
+      slug: nextcloud
+      sources:
+      - https://www.davx5.com/tested-with
+      - https://www.morgen.so/integrations
+      status: profiled
+      tags:
+      - Collaboration
+      - File Sharing
+      - File Sync
+      - Self-Hosted
+      tier: declared
+      url: /providers/nextcloud/
+    - agent_band: agent-aware
       agent_readiness: 15.8
       apps:
       - DAVx5
       - Morgen
       band: developing
       in_catalog: true
-      kin_score: 42.6
+      kin_score: 42.5
       mcp:
         status: none
       name: Yahoo (CalDAV)
@@ -1343,29 +1366,6 @@ stack:
       - Security
       tier: declared
       url: /providers/fastmail/
-    - agent_band: agent-aware
-      agent_readiness: 18.6
-      apps:
-      - DAVx5
-      - Morgen
-      band: thin
-      in_catalog: true
-      kin_score: 32.7
-      mcp:
-        status: none
-      name: Nextcloud (CalDAV)
-      slug: nextcloud
-      sources:
-      - https://www.davx5.com/tested-with
-      - https://www.morgen.so/integrations
-      status: profiled
-      tags:
-      - Collaboration
-      - File Sharing
-      - File Sync
-      - Self-Hosted
-      tier: declared
-      url: /providers/nextcloud/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -1373,7 +1373,7 @@ stack:
       - Morgen
       band: thin
       in_catalog: true
-      kin_score: 27.9
+      kin_score: 28.1
       mcp:
         status: none
       name: fruux (CalDAV)
@@ -1390,12 +1390,12 @@ stack:
       tier: declared
       url: /providers/fruux/
     - agent_band: agent-ready
-      agent_readiness: 38.2
+      agent_readiness: 36.2
       apps:
       - DAVx5
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 60.5
       mcp:
         source: https://docs.cloud.google.com/mcp/supported-products
         status: verified
@@ -1412,12 +1412,12 @@ stack:
       tier: observed
       url: /providers/google-people/
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 42.5
       apps:
       - Fantastical
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 75.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1434,12 +1434,12 @@ stack:
       tier: declared
       url: /providers/microsoft-365/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 44.4
       apps:
       - Morgen
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
+      kin_score: 70.2
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1456,12 +1456,12 @@ stack:
       tier: declared
       url: /providers/microsoft-outlook/
     - agent_band: agent-ready
-      agent_readiness: 36.0
+      agent_readiness: 41.0
       apps:
       - Fantastical
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.9
+      kin_score: 66.7
       mcp:
         status: none
       name: Exchange
@@ -1477,12 +1477,12 @@ stack:
       tier: declared
       url: /providers/microsoft-exchange/
     - agent_band: agent-aware
-      agent_readiness: 27.2
+      agent_readiness: 24.8
       apps:
       - DAVx5
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 25.7
       mcp:
         status: unknown
       name: mailbox.org
@@ -1503,7 +1503,7 @@ stack:
       - DAVx5
       band: emerging
       in_catalog: true
-      kin_score: 20.7
+      kin_score: 21.3
       mcp:
         status: none
       name: GMX (mail)
@@ -1518,34 +1518,13 @@ stack:
       - Free
       tier: declared
       url: /providers/gmx-net/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - DAVx5
-      band: emerging
-      in_catalog: true
-      kin_score: 16.4
-      mcp:
-        status: none
-      name: Posteo
-      slug: posteo
-      sources:
-      - https://www.davx5.com/tested-with
-      status: profiled
-      tags:
-      - Email
-      - Privacy
-      - Security
-      - Sustainability
-      tier: declared
-      url: /providers/posteo/
     - agent_band: agent-aware
-      agent_readiness: 13.4
+      agent_readiness: 17.7
       apps:
       - DAVx5
       band: emerging
       in_catalog: true
-      kin_score: 16.0
+      kin_score: 17.6
       mcp:
         source: https://github.com/Infomaniak/mcp-server-kdrive
         status: verified
@@ -1561,6 +1540,27 @@ stack:
       - Hosting
       tier: declared
       url: /providers/infomaniak/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - DAVx5
+      band: emerging
+      in_catalog: true
+      kin_score: 16.9
+      mcp:
+        status: none
+      name: Posteo
+      slug: posteo
+      sources:
+      - https://www.davx5.com/tested-with
+      status: profiled
+      tags:
+      - Email
+      - Privacy
+      - Security
+      - Sustainability
+      tier: declared
+      url: /providers/posteo/
     - agent_band: human-only
       agent_readiness: 2.5
       apps:
@@ -1588,7 +1588,7 @@ stack:
       - DAVx5
       band: minimal
       in_catalog: true
-      kin_score: 6.7
+      kin_score: 6.8
       mcp:
         status: unknown
       name: Radicale
@@ -1612,14 +1612,39 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 61.8
+      agent_readiness: 42.0
+      apps:
+      - Fantastical
+      - Morgen
+      - Notion Calendar
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.4
+      mcp:
+        status: none
+      name: Microsoft Teams
+      slug: microsoft-teams
+      sources:
+      - https://flexibits.com/fantastical
+      - https://www.morgen.so/integrations
+      - https://www.notion.com/help/notion-calendar-integrations
+      status: profiled
+      tags:
+      - Chat
+      - Collaboration
+      - Communications
+      - Microsoft Teams
+      tier: declared
+      url: /providers/microsoft-teams/
+    - agent_band: agent-ready
+      agent_readiness: 46.5
       apps:
       - Fantastical
       - Morgen
       - Notion Calendar
       band: strong
       in_catalog: true
-      kin_score: 66.1
+      kin_score: 65.0
       mcp:
         source: https://github.com/WebexSamples/webex-messaging-mcp-server
         status: verified
@@ -1638,39 +1663,14 @@ stack:
       tier: declared
       url: /providers/webex/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 57.6
       apps:
       - Fantastical
       - Morgen
       - Notion Calendar
       band: strong
       in_catalog: true
-      kin_score: 65.1
-      mcp:
-        status: none
-      name: Microsoft Teams
-      slug: microsoft-teams
-      sources:
-      - https://flexibits.com/fantastical
-      - https://www.morgen.so/integrations
-      - https://www.notion.com/help/notion-calendar-integrations
-      status: profiled
-      tags:
-      - Chat
-      - Collaboration
-      - Communications
-      - Microsoft Teams
-      tier: declared
-      url: /providers/microsoft-teams/
-    - agent_band: agent-ready
-      agent_readiness: 56.8
-      apps:
-      - Fantastical
-      - Morgen
-      - Notion Calendar
-      band: strong
-      in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -1689,14 +1689,14 @@ stack:
       tier: declared
       url: /providers/zoom/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Fantastical
       - Morgen
       - Notion Calendar
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 55.6
       mcp:
         status: none
       name: Google Meet
@@ -1719,7 +1719,7 @@ stack:
       - Notion Calendar
       band: developing
       in_catalog: true
-      kin_score: 52.0
+      kin_score: 53.4
       mcp:
         status: none
       name: Whereby
@@ -1740,7 +1740,7 @@ stack:
       - Notion Calendar
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 27.3
       mcp:
         status: none
       name: Doxy.me
@@ -1801,14 +1801,14 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 22.2
+    - agent_band: agent-ready
+      agent_readiness: 44.8
       apps:
       - Fantastical
       - Morgen
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.8
+      kin_score: 63.2
       mcp:
         source: https://developer.todoist.com/api/v1/#tag/MCP
         status: verified
@@ -1826,12 +1826,12 @@ stack:
       tier: declared
       url: /providers/todoist/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 38.2
       apps:
       - Morgen
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 64.2
       mcp:
         status: none
       name: Google Tasks
@@ -1847,12 +1847,12 @@ stack:
       tier: declared
       url: /providers/google-tasks/
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 27.7
       apps:
       - Morgen
       band: strong
       in_catalog: true
-      kin_score: 58.2
+      kin_score: 56.7
       mcp:
         status: none
       name: Microsoft To Do
@@ -1876,34 +1876,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 65.0
       apps:
       - Morgen
       band: exemplar
       in_catalog: true
-      kin_score: 72.6
-      mcp:
-        source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
-        status: verified
-      name: ClickUp
-      slug: clickup
-      sources:
-      - https://www.morgen.so/integrations
-      status: profiled
-      tags:
-      - Collaboration
-      - Productivity
-      - Project Management
-      - Work Management
-      tier: declared
-      url: /providers/clickup/
-    - agent_band: agent-ready
-      agent_readiness: 56.8
-      apps:
-      - Morgen
-      band: strong
-      in_catalog: true
-      kin_score: 65.3
+      kin_score: 78.8
       mcp: &id001
         source: https://developers.notion.com/docs/mcp
         status: verified
@@ -1920,12 +1898,34 @@ stack:
       tier: declared
       url: /providers/notion/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 58.1
       apps:
       - Morgen
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 39.6
+      kin_score: 72.5
+      mcp:
+        source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
+        status: verified
+      name: ClickUp
+      slug: clickup
+      sources:
+      - https://www.morgen.so/integrations
+      status: profiled
+      tags:
+      - Collaboration
+      - Productivity
+      - Project Management
+      - Work Management
+      tier: declared
+      url: /providers/clickup/
+    - agent_band: agent-ready
+      agent_readiness: 50.7
+      apps:
+      - Morgen
+      band: strong
+      in_catalog: true
+      kin_score: 59.3
       mcp:
         source: https://linear.app/docs/mcp
         status: verified
@@ -1942,12 +1942,12 @@ stack:
       tier: declared
       url: /providers/linear-app/
     - agent_band: agent-ready
-      agent_readiness: 29.6
+      agent_readiness: 30.1
       apps:
       - Morgen
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 50.3
       mcp:
         status: none
       name: Obsidian
@@ -1971,12 +1971,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 65.0
       apps:
       - Notion Calendar
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 78.8
       mcp: *id001
       name: Notion
       slug: notion
@@ -1998,9 +1998,9 @@ stack:
       agent_readiness: 24.9
       apps:
       - Fantastical
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 39.8
+      kin_score: 39.2
       mcp:
         status: none
       name: AccuWeather
@@ -2026,12 +2026,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Monica
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -2048,12 +2048,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Monica
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -2069,12 +2069,12 @@ stack:
       tier: observed
       url: /providers/linkedin/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Monica
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft (Azure)
@@ -2090,12 +2090,12 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Monica
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -2110,13 +2110,13 @@ stack:
       - Multi-Tenancy
       tier: observed
       url: /providers/google-identity-platform/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Monica
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -2132,12 +2132,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-aware
-      agent_readiness: 17.3
+      agent_readiness: 18.0
       apps:
       - Monica
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.3
+      kin_score: 48.4
       mcp:
         status: none
       name: Keycloak
@@ -2158,7 +2158,7 @@ stack:
       - Monica
       band: minimal
       in_catalog: true
-      kin_score: 9.5
+      kin_score: 9.3
       mcp:
         status: none
       name: Kanidm
@@ -2182,12 +2182,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Monica
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2204,12 +2204,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.9
+      agent_readiness: 52.3
       apps:
       - Monica
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.3
       mcp:
         source: https://github.com/laravel/mcp
         status: verified
@@ -2233,13 +2233,13 @@ stack:
       url: /capabilities/knowledge-curation-taxonomy-management/
       via_parent: Knowledge Curation & Taxonomy Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 28.7
       apps:
       - Monica
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.5
+      kin_score: 55.6
       mcp:
         source: https://github.com/meilisearch/meilisearch-mcp
         status: verified
@@ -2256,12 +2256,12 @@ stack:
       tier: observed
       url: /providers/meilisearch/
     - agent_band: agent-ready
-      agent_readiness: 47.3
+      agent_readiness: 58.5
       apps:
       - Monica
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 39.2
+      kin_score: 50.0
       mcp:
         source: https://typesense.org/docs/guide/typesense-cloud/mcp-server.html
         status: verified
@@ -2286,12 +2286,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.2
+      agent_readiness: 47.5
       apps:
       - Monica
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.7
+      kin_score: 61.9
       mcp:
         source: https://github.com/mapbox/mcp-server
         status: verified
@@ -2321,7 +2321,7 @@ stack:
       - Monica
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 4.3
       mcp:
         status: none
       name: LocationIQ
@@ -2349,7 +2349,7 @@ stack:
       - Monica
       band: thin
       in_catalog: true
-      kin_score: 36.7
+      kin_score: 38.6
       mcp:
         status: none
       name: Uploadcare
@@ -2373,12 +2373,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Monica
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -2402,12 +2402,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Morgen
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2435,7 +2435,7 @@ summary:
     unchecked: 1
     verified: 19
   mcp_verified: 19
-  mean_kin_score: 47.4
+  mean_kin_score: 50.9
   observed: 17
   queued: 1
   reference_apps: 7

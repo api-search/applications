@@ -71,7 +71,7 @@ integrations:
     agent_readiness: 26.7
     band: developing
     in_catalog: true
-    kin_score: 39.8
+    kin_score: 40.8
     mcp: &id001
       source: https://docs.business.amazon.com/
       status: documented
@@ -98,11 +98,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 29.7
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 38.7
+    band: strong
     in_catalog: true
-    kin_score: 51.7
+    kin_score: 56.5
     mcp: &id003
       source: https://developer.bill.com/docs/bill-mcp-server
       status: verified
@@ -133,7 +133,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 7.3
+    kin_score: 7.7
     mcp: &id005
       status: unknown
     slug: ww-grainger
@@ -160,16 +160,19 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.2
-    band: emerging
+    agent_readiness: 25.1
+    band: thin
     in_catalog: true
-    kin_score: 25.0
+    kin_score: 29.4
     mcp: &id007
       status: none
     slug: home-depot
     status: profiled
     tags: &id008
+    - DIY
     - Fortune 100
+    - Home Improvement
+    - Retail
     url: /providers/home-depot/
   layer: domain
   name: Home Depot
@@ -187,10 +190,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: strong
+    agent_readiness: 42.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.4
     mcp: &id009
       status: none
     slug: microsoft-teams
@@ -220,7 +223,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 11.8
     mcp: &id011
       status: none
     slug: netsuite
@@ -247,10 +250,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id013
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -278,10 +281,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id015
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -309,10 +312,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_readiness: 18.6
     band: thin
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 32.6
     mcp: &id017
       status: none
     slug: staples
@@ -339,10 +342,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.0
+    agent_readiness: 67.5
     band: exemplar
     in_catalog: true
-    kin_score: 87.1
+    kin_score: 88.1
     mcp: &id019
       source: https://github.com/XeroAPI/xero-mcp-server
       status: verified
@@ -371,18 +374,18 @@ providers:
   agent_readiness: 26.7
   band: developing
   in_catalog: true
-  kin_score: 39.8
+  kin_score: 40.8
   mcp: *id001
   name: Amazon Business
   slug: amazon-business
   status: profiled
   tags: *id002
   url: /providers/amazon-business/
-- agent_band: agent-ready
-  agent_readiness: 29.7
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 38.7
+  band: strong
   in_catalog: true
-  kin_score: 51.7
+  kin_score: 56.5
   mcp: *id003
   name: BILL
   slug: bill
@@ -393,7 +396,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 7.3
+  kin_score: 7.7
   mcp: *id005
   name: Grainger
   slug: ww-grainger
@@ -401,10 +404,10 @@ providers:
   tags: *id006
   url: /providers/ww-grainger/
 - agent_band: agent-aware
-  agent_readiness: 20.2
-  band: emerging
+  agent_readiness: 25.1
+  band: thin
   in_catalog: true
-  kin_score: 25.0
+  kin_score: 29.4
   mcp: *id007
   name: Home Depot
   slug: home-depot
@@ -412,10 +415,10 @@ providers:
   tags: *id008
   url: /providers/home-depot/
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: strong
+  agent_readiness: 42.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   mcp: *id009
   name: Microsoft Teams
   slug: microsoft-teams
@@ -426,7 +429,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 11.8
   mcp: *id011
   name: NetSuite
   slug: netsuite
@@ -434,10 +437,10 @@ providers:
   tags: *id012
   url: /providers/netsuite/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id013
   name: QuickBooks Online
   slug: quickbooks
@@ -445,10 +448,10 @@ providers:
   tags: *id014
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id015
   name: Slack
   slug: slack
@@ -456,10 +459,10 @@ providers:
   tags: *id016
   url: /providers/slack/
 - agent_band: agent-aware
-  agent_readiness: 19.2
+  agent_readiness: 18.6
   band: thin
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 32.6
   mcp: *id017
   name: Staples Advantage
   slug: staples
@@ -467,10 +470,10 @@ providers:
   tags: *id018
   url: /providers/staples/
 - agent_band: agent-native
-  agent_readiness: 60.0
+  agent_readiness: 67.5
   band: exemplar
   in_catalog: true
-  kin_score: 87.1
+  kin_score: 88.1
   mcp: *id019
   name: Xero
   slug: xero

@@ -151,7 +151,7 @@ integrations:
     agent_readiness: 61.6
     band: strong
     in_catalog: true
-    kin_score: 59.5
+    kin_score: 55.8
     mcp: &id001
       status: none
     slug: chariot
@@ -177,11 +177,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 1.1
+    agent_band: agent-aware
+    agent_readiness: 19.4
     band: emerging
     in_catalog: true
-    kin_score: 13.8
+    kin_score: 13.4
     mcp: &id003
       status: none
     slug: clickbid
@@ -208,10 +208,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.4
-    band: exemplar
+    agent_readiness: 33.3
+    band: strong
     in_catalog: true
-    kin_score: 67.7
+    kin_score: 64.4
     mcp: &id005
       status: none
     slug: constant-contact
@@ -241,7 +241,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.8
+    kin_score: 12.9
     mcp: &id007
       status: unknown
     slug: cougar-mountain-software
@@ -271,7 +271,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.5
+    kin_score: 22.7
     mcp: &id009
       status: none
     slug: cuseum
@@ -299,9 +299,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 18.3
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 25.6
+    kin_score: 30.4
     mcp: &id011
       status: unknown
     slug: double-the-donation
@@ -331,7 +331,7 @@ integrations:
     agent_readiness: 18.6
     band: developing
     in_catalog: true
-    kin_score: 41.6
+    kin_score: 45.1
     mcp: &id013
       status: none
     slug: eventbrite
@@ -361,7 +361,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.1
+    kin_score: 10.3
     mcp: &id015
       status: unknown
     slug: givbee
@@ -391,7 +391,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.2
+    kin_score: 6.3
     mcp: &id017
       status: none
     slug: grassroots-unwired
@@ -418,10 +418,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.3
+    agent_readiness: 20.2
     band: emerging
     in_catalog: true
-    kin_score: 14.2
+    kin_score: 15.8
     mcp: &id019
       status: none
     slug: higher-logic
@@ -448,10 +448,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id021
       status: none
     slug: mailchimp
@@ -481,7 +481,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.8
+    kin_score: 14.4
     mcp: &id023
       status: unknown
     slug: nuclavis
@@ -508,10 +508,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id025
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -539,10 +539,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.8
+    agent_readiness: 31.2
     band: developing
     in_catalog: true
-    kin_score: 47.7
+    kin_score: 49.6
     mcp: &id027
       status: none
     slug: taxjar
@@ -572,7 +572,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.2
+    kin_score: 12.5
     mcp: &id029
       status: unknown
     slug: ujoin
@@ -602,7 +602,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 24.1
+    kin_score: 24.6
     mcp: &id031
       status: unknown
     slug: volunteerlocal
@@ -629,10 +629,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.8
-    band: developing
+    agent_readiness: 30.3
+    band: strong
     in_catalog: true
-    kin_score: 53.8
+    kin_score: 56.7
     mcp: &id033
       status: none
     slug: windfall
@@ -659,10 +659,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id035
       source: https://zapier.com/mcp
       status: verified
@@ -691,18 +691,18 @@ providers:
   agent_readiness: 61.6
   band: strong
   in_catalog: true
-  kin_score: 59.5
+  kin_score: 55.8
   mcp: *id001
   name: Chariot
   slug: chariot
   status: profiled
   tags: *id002
   url: /providers/chariot/
-- agent_band: human-only
-  agent_readiness: 1.1
+- agent_band: agent-aware
+  agent_readiness: 19.4
   band: emerging
   in_catalog: true
-  kin_score: 13.8
+  kin_score: 13.4
   mcp: *id003
   name: ClickBid
   slug: clickbid
@@ -710,10 +710,10 @@ providers:
   tags: *id004
   url: /providers/clickbid/
 - agent_band: agent-ready
-  agent_readiness: 31.4
-  band: exemplar
+  agent_readiness: 33.3
+  band: strong
   in_catalog: true
-  kin_score: 67.7
+  kin_score: 64.4
   mcp: *id005
   name: Constant Contact
   slug: constant-contact
@@ -724,7 +724,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.8
+  kin_score: 12.9
   mcp: *id007
   name: Cougar Mountain Software
   slug: cougar-mountain-software
@@ -735,7 +735,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.5
+  kin_score: 22.7
   mcp: *id009
   name: Cuseum
   slug: cuseum
@@ -744,9 +744,9 @@ providers:
   url: /providers/cuseum/
 - agent_band: agent-aware
   agent_readiness: 18.3
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 25.6
+  kin_score: 30.4
   mcp: *id011
   name: Double the Donation
   slug: double-the-donation
@@ -757,7 +757,7 @@ providers:
   agent_readiness: 18.6
   band: developing
   in_catalog: true
-  kin_score: 41.6
+  kin_score: 45.1
   mcp: *id013
   name: Eventbrite
   slug: eventbrite
@@ -768,7 +768,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.1
+  kin_score: 10.3
   mcp: *id015
   name: GivBee
   slug: givbee
@@ -779,7 +779,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.2
+  kin_score: 6.3
   mcp: *id017
   name: Grassroots Unwired
   slug: grassroots-unwired
@@ -787,10 +787,10 @@ providers:
   tags: *id018
   url: /providers/grassroots-unwired/
 - agent_band: agent-aware
-  agent_readiness: 18.3
+  agent_readiness: 20.2
   band: emerging
   in_catalog: true
-  kin_score: 14.2
+  kin_score: 15.8
   mcp: *id019
   name: Higher Logic
   slug: higher-logic
@@ -798,10 +798,10 @@ providers:
   tags: *id020
   url: /providers/higher-logic/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id021
   name: Mailchimp
   slug: mailchimp
@@ -812,7 +812,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.8
+  kin_score: 14.4
   mcp: *id023
   name: Nuclavis
   slug: nuclavis
@@ -820,10 +820,10 @@ providers:
   tags: *id024
   url: /providers/nuclavis/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id025
   name: QuickBooks Online
   slug: quickbooks
@@ -831,10 +831,10 @@ providers:
   tags: *id026
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 28.8
+  agent_readiness: 31.2
   band: developing
   in_catalog: true
-  kin_score: 47.7
+  kin_score: 49.6
   mcp: *id027
   name: TaxJar
   slug: taxjar
@@ -845,7 +845,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.2
+  kin_score: 12.5
   mcp: *id029
   name: Ujoin Advocacy
   slug: ujoin
@@ -856,7 +856,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 24.1
+  kin_score: 24.6
   mcp: *id031
   name: VolunteerLocal
   slug: volunteerlocal
@@ -864,10 +864,10 @@ providers:
   tags: *id032
   url: /providers/volunteerlocal/
 - agent_band: agent-ready
-  agent_readiness: 30.8
-  band: developing
+  agent_readiness: 30.3
+  band: strong
   in_catalog: true
-  kin_score: 53.8
+  kin_score: 56.7
   mcp: *id033
   name: Windfall Data
   slug: windfall
@@ -875,10 +875,10 @@ providers:
   tags: *id034
   url: /providers/windfall/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id035
   name: Zapier
   slug: zapier

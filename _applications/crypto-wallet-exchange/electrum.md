@@ -47,10 +47,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.9
+    agent_readiness: 0.9
     band: minimal
     in_catalog: true
-    kin_score: 6.8
+    kin_score: 7.5
     mcp: &id001
       status: unchecked
     slug: bit2c
@@ -74,10 +74,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 14.8
+    agent_readiness: 16.7
     band: emerging
     in_catalog: true
-    kin_score: 25.4
+    kin_score: 23.4
     mcp: &id003
       source: https://github.com/bitbankinc/bitbank-mcp-server
       status: verified
@@ -108,7 +108,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.3
+    kin_score: 2.8
     mcp: &id005
       status: unknown
     slug: bitcoinaverage
@@ -133,10 +133,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.7
+    agent_readiness: 14.5
     band: emerging
     in_catalog: true
-    kin_score: 17.3
+    kin_score: 17.0
     mcp: &id007
       status: none
     slug: bitfinex
@@ -165,7 +165,7 @@ integrations:
     agent_readiness: 21.7
     band: emerging
     in_catalog: true
-    kin_score: 18.1
+    kin_score: 18.9
     mcp: &id009
       status: unknown
     slug: bitflyer
@@ -192,10 +192,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.9
+    agent_readiness: 33.2
     band: thin
     in_catalog: true
-    kin_score: 33.9
+    kin_score: 34.9
     mcp: &id011
       status: none
     slug: bitpay
@@ -222,10 +222,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.3
+    agent_readiness: 27.4
     band: thin
     in_catalog: true
-    kin_score: 27.3
+    kin_score: 29.3
     mcp: &id013
       status: unknown
     slug: bitso
@@ -252,10 +252,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.4
-    band: thin
+    agent_readiness: 35.3
+    band: strong
     in_catalog: true
-    kin_score: 33.5
+    kin_score: 54.4
     mcp: &id015
       status: none
     slug: bitstamp
@@ -281,11 +281,11 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 6.2
+    agent_band: human-only
+    agent_readiness: 2.3
     band: minimal
     in_catalog: true
-    kin_score: 8.3
+    kin_score: 9.1
     mcp: &id017
       status: unchecked
     slug: cointradermonitor
@@ -312,10 +312,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.5
-    band: strong
+    agent_readiness: 54.3
+    band: exemplar
     in_catalog: true
-    kin_score: 63.1
+    kin_score: 68.8
     mcp: &id019
       source: https://github.com/krakenfx/kraken-cli
       status: verified
@@ -346,7 +346,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.9
+    kin_score: 2.8
     mcp: &id021
       status: none
     slug: mempool
@@ -370,11 +370,11 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_band: agent-ready
+    agent_readiness: 29.4
     band: thin
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 34.4
     mcp: &id023
       status: unchecked
     slug: yadio
@@ -401,7 +401,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.9
+    kin_score: 14.6
     mcp: &id025
       status: unchecked
     slug: zaif
@@ -425,10 +425,10 @@ noindex: false
 permalink: /applications/crypto-wallet-exchange/electrum/
 providers:
 - agent_band: human-only
-  agent_readiness: 3.9
+  agent_readiness: 0.9
   band: minimal
   in_catalog: true
-  kin_score: 6.8
+  kin_score: 7.5
   mcp: *id001
   name: Bit2C
   slug: bit2c
@@ -436,10 +436,10 @@ providers:
   tags: *id002
   url: /providers/bit2c/
 - agent_band: agent-aware
-  agent_readiness: 14.8
+  agent_readiness: 16.7
   band: emerging
   in_catalog: true
-  kin_score: 25.4
+  kin_score: 23.4
   mcp: *id003
   name: Bitbank
   slug: bitbank
@@ -450,7 +450,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.3
+  kin_score: 2.8
   mcp: *id005
   name: BitcoinAverage
   slug: bitcoinaverage
@@ -458,10 +458,10 @@ providers:
   tags: *id006
   url: /providers/bitcoinaverage/
 - agent_band: agent-aware
-  agent_readiness: 13.7
+  agent_readiness: 14.5
   band: emerging
   in_catalog: true
-  kin_score: 17.3
+  kin_score: 17.0
   mcp: *id007
   name: Bitfinex
   slug: bitfinex
@@ -472,7 +472,7 @@ providers:
   agent_readiness: 21.7
   band: emerging
   in_catalog: true
-  kin_score: 18.1
+  kin_score: 18.9
   mcp: *id009
   name: bitFlyer
   slug: bitflyer
@@ -480,10 +480,10 @@ providers:
   tags: *id010
   url: /providers/bitflyer/
 - agent_band: agent-ready
-  agent_readiness: 35.9
+  agent_readiness: 33.2
   band: thin
   in_catalog: true
-  kin_score: 33.9
+  kin_score: 34.9
   mcp: *id011
   name: BitPay
   slug: bitpay
@@ -491,10 +491,10 @@ providers:
   tags: *id012
   url: /providers/bitpay/
 - agent_band: agent-aware
-  agent_readiness: 24.3
+  agent_readiness: 27.4
   band: thin
   in_catalog: true
-  kin_score: 27.3
+  kin_score: 29.3
   mcp: *id013
   name: Bitso
   slug: bitso
@@ -502,21 +502,21 @@ providers:
   tags: *id014
   url: /providers/bitso/
 - agent_band: agent-ready
-  agent_readiness: 29.4
-  band: thin
+  agent_readiness: 35.3
+  band: strong
   in_catalog: true
-  kin_score: 33.5
+  kin_score: 54.4
   mcp: *id015
   name: Bitstamp
   slug: bitstamp
   status: profiled
   tags: *id016
   url: /providers/bitstamp/
-- agent_band: agent-aware
-  agent_readiness: 6.2
+- agent_band: human-only
+  agent_readiness: 2.3
   band: minimal
   in_catalog: true
-  kin_score: 8.3
+  kin_score: 9.1
   mcp: *id017
   name: Cointrader Monitor
   slug: cointradermonitor
@@ -524,10 +524,10 @@ providers:
   tags: *id018
   url: /providers/cointradermonitor/
 - agent_band: agent-ready
-  agent_readiness: 37.5
-  band: strong
+  agent_readiness: 54.3
+  band: exemplar
   in_catalog: true
-  kin_score: 63.1
+  kin_score: 68.8
   mcp: *id019
   name: Kraken
   slug: kraken
@@ -538,18 +538,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.9
+  kin_score: 2.8
   mcp: *id021
   name: mempool.space
   slug: mempool
   status: profiled
   tags: *id022
   url: /providers/mempool/
-- agent_band: agent-aware
-  agent_readiness: 25.7
+- agent_band: agent-ready
+  agent_readiness: 29.4
   band: thin
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 34.4
   mcp: *id023
   name: Yadio
   slug: yadio
@@ -560,7 +560,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.9
+  kin_score: 14.6
   mcp: *id025
   name: Zaif
   slug: zaif

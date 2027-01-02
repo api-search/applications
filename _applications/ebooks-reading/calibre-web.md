@@ -78,7 +78,7 @@ integrations:
     agent_readiness: 53.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 60.2
     mcp: &id001
       source: https://github.com/amzn/selling-partner-agentic-toolkit
       status: verified
@@ -109,7 +109,7 @@ integrations:
     agent_readiness: 1.1
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 4.2
     mcp: &id003
       status: unknown
     slug: comic-vine
@@ -137,7 +137,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.7
+    kin_score: 3.8
     mcp: &id005
       status: none
     slug: douban
@@ -164,10 +164,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id007
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -198,7 +198,7 @@ integrations:
     agent_readiness: 6.3
     band: emerging
     in_catalog: true
-    kin_score: 24.8
+    kin_score: 25.0
     mcp: &id009
       status: none
     slug: goodreads
@@ -225,10 +225,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.6
     band: strong
     in_catalog: true
-    kin_score: 54.5
+    kin_score: 56.7
     mcp: &id011
       status: none
     slug: google-books
@@ -255,10 +255,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 45.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.2
+    kin_score: 76.0
     mcp: &id013
       source: https://github.com/google/mcp
       status: verified
@@ -312,10 +312,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id017
       status: none
     slug: google-identity-platform
@@ -345,7 +345,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.3
+    kin_score: 3.6
     mcp: &id019
       status: unknown
     slug: lubimyczytac
@@ -399,7 +399,7 @@ providers:
   agent_readiness: 53.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 60.2
   mcp: *id001
   name: Amazon
   slug: amazon
@@ -410,7 +410,7 @@ providers:
   agent_readiness: 1.1
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 4.2
   mcp: *id003
   name: Comic Vine
   slug: comic-vine
@@ -421,7 +421,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.7
+  kin_score: 3.8
   mcp: *id005
   name: Douban
   slug: douban
@@ -429,10 +429,10 @@ providers:
   tags: *id006
   url: /providers/douban/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id007
   name: GitHub
   slug: github
@@ -443,7 +443,7 @@ providers:
   agent_readiness: 6.3
   band: emerging
   in_catalog: true
-  kin_score: 24.8
+  kin_score: 25.0
   mcp: *id009
   name: Goodreads
   slug: goodreads
@@ -451,10 +451,10 @@ providers:
   tags: *id010
   url: /providers/goodreads/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.6
   band: strong
   in_catalog: true
-  kin_score: 54.5
+  kin_score: 56.7
   mcp: *id011
   name: Google Books
   slug: google-books
@@ -462,10 +462,10 @@ providers:
   tags: *id012
   url: /providers/google-books/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 45.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.2
+  kin_score: 76.0
   mcp: *id013
   name: Google Drive
   slug: google-drive
@@ -484,10 +484,10 @@ providers:
   tags: *id016
   url: null
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id017
   name: Google sign-in
   slug: google-identity-platform
@@ -498,7 +498,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.3
+  kin_score: 3.6
   mcp: *id019
   name: LubimyCzytac
   slug: lubimyczytac

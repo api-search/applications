@@ -3,9 +3,9 @@ layout: applications-shared
 permalink: /applications/shared-layer/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
+  agent_readiness: 45.0
   apps: 211
-  band: strong
+  band: exemplar
   capabilities:
   - attribution: Turbo EA
     id: BC-610.50
@@ -122,7 +122,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   layers:
   - common
   - domain
@@ -139,7 +139,7 @@ providers:
   - Cloud Messaging
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   apps: 157
   band: exemplar
   capabilities:
@@ -231,7 +231,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   layers:
   - common
   - domain
@@ -248,7 +248,7 @@ providers:
   - Developer Tools
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   apps: 151
   band: exemplar
   capabilities:
@@ -368,8 +368,8 @@ providers:
   - Fintech
   - Payments
   url: /providers/stripe/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   apps: 159
   band: developing
   capabilities:
@@ -471,7 +471,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   layers:
   - common
   - domain
@@ -486,8 +486,8 @@ providers:
   - Facebook
   - Fortune 500
   url: /providers/facebook/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   apps: 117
   band: exemplar
   capabilities:
@@ -574,7 +574,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   layers:
   - common
   - domain
@@ -591,7 +591,7 @@ providers:
   - Cloud Storage
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   apps: 144
   band: exemplar
   capabilities:
@@ -682,7 +682,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   layers:
   - agent
   - common
@@ -700,7 +700,7 @@ providers:
   - Messaging
   url: /providers/slack/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   apps: 104
   band: exemplar
   capabilities:
@@ -790,7 +790,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   layers:
   - agent
   - common
@@ -808,7 +808,7 @@ providers:
   - OpenAI
   url: /providers/openai/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   apps: 95
   band: strong
   capabilities:
@@ -889,7 +889,7 @@ providers:
   - vpn-privacy
   - wedding-event-planning
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   layers:
   - common
   - domain
@@ -905,9 +905,9 @@ providers:
   - Multi-Tenancy
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 36.5
+  agent_readiness: 39.9
   apps: 83
-  band: developing
+  band: strong
   capabilities:
   - attribution: API Evangelist extension
     id: AE-916
@@ -991,7 +991,7 @@ providers:
   - weather
   - wedding-event-planning
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   layers:
   - common
   - domain
@@ -1007,7 +1007,7 @@ providers:
   - macOS
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   apps: 116
   band: exemplar
   capabilities:
@@ -1087,7 +1087,7 @@ providers:
   - web-analytics
   - workflow-automation
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   layers:
   - agent
   - common
@@ -1105,7 +1105,7 @@ providers:
   - Platform
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   apps: 95
   band: exemplar
   capabilities:
@@ -1182,7 +1182,7 @@ providers:
   - website-builder-cms
   - wedding-event-planning
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   layers:
   - agent
   - common
@@ -1200,7 +1200,7 @@ providers:
   - iPaaS
   url: /providers/zapier/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   apps: 96
   band: exemplar
   capabilities:
@@ -1272,7 +1272,7 @@ providers:
   - website-builder-cms
   - wedding-event-planning
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   layers:
   - common
   - domain
@@ -1289,7 +1289,7 @@ providers:
   - Metrics
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   apps: 69
   band: exemplar
   capabilities:
@@ -1351,7 +1351,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   layers:
   - agent
   - common
@@ -1369,7 +1369,7 @@ providers:
   - LLM
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   apps: 62
   band: exemplar
   capabilities:
@@ -1440,7 +1440,7 @@ providers:
   - weather
   - web-analytics
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   layers:
   - common
   - domain
@@ -1457,7 +1457,7 @@ providers:
   - Mobile Measurement
   url: /providers/appsflyer/
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 52.1
   apps: 74
   band: exemplar
   capabilities:
@@ -1532,7 +1532,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 88.0
+  kin_score: 88.6
   layers:
   - common
   - domain
@@ -1549,7 +1549,7 @@ providers:
   - Fortune 500
   url: /providers/salesforce/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 57.2
   apps: 80
   band: exemplar
   capabilities:
@@ -1616,7 +1616,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 91.9
+  kin_score: 94.3
   layers:
   - common
   - domain
@@ -1701,7 +1701,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   layers:
   - common
   - domain
@@ -1717,9 +1717,9 @@ providers:
   - Identity Resolution
   url: /providers/segment/
 - agent_band: agent-ready
-  agent_readiness: 30.5
+  agent_readiness: 42.0
   apps: 64
-  band: strong
+  band: exemplar
   capabilities:
   - *id007
   - &id013
@@ -1784,7 +1784,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   layers:
   - agent
   - common
@@ -1801,7 +1801,7 @@ providers:
   - Microsoft Teams
   url: /providers/microsoft-teams/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   apps: 66
   band: exemplar
   capabilities:
@@ -1871,7 +1871,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   layers:
   - common
   - domain
@@ -1887,7 +1887,7 @@ providers:
   - Newsletters
   url: /providers/mailchimp/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   apps: 56
   band: exemplar
   capabilities:
@@ -1947,7 +1947,7 @@ providers:
   - website-builder-cms
   - workflow-automation
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   layers:
   - common
   - domain
@@ -1963,8 +1963,8 @@ providers:
   - Blob Storage
   - Cloud Storage
   url: /providers/gcp-cloud-storage/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   apps: 74
   band: strong
   capabilities:
@@ -2028,7 +2028,7 @@ providers:
   - website-builder-cms
   - wedding-event-planning
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   layers:
   - common
   - domain
@@ -2045,7 +2045,7 @@ providers:
   - PayPal
   url: /providers/paypal/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   apps: 63
   band: exemplar
   capabilities:
@@ -2096,7 +2096,7 @@ providers:
   - vpn-privacy
   - wedding-event-planning
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   layers:
   - common
   - domain
@@ -2112,7 +2112,7 @@ providers:
   - Identity and Access Management
   url: /providers/microsoft-entra/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   apps: 62
   band: exemplar
   capabilities:
@@ -2179,7 +2179,7 @@ providers:
   - web-analytics
   - workflow-automation
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   layers:
   - common
   - domain
@@ -2196,7 +2196,7 @@ providers:
   - Email
   url: /providers/twilio/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   apps: 77
   band: strong
   capabilities:
@@ -2260,7 +2260,7 @@ providers:
   - time-tracking
   - wedding-event-planning
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   layers:
   - common
   - domain
@@ -2277,9 +2277,9 @@ providers:
   - Small Business
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 44.1
+  agent_readiness: 44.3
   apps: 57
-  band: strong
+  band: exemplar
   capabilities:
   - attribution: API Evangelist extension
     id: AE-150.80
@@ -2336,7 +2336,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   layers:
   - agent
   - common
@@ -2354,9 +2354,9 @@ providers:
   - Google
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 35.0
+  agent_readiness: 43.2
   apps: 48
-  band: strong
+  band: exemplar
   capabilities:
   - *id003
   - *id004
@@ -2407,7 +2407,7 @@ providers:
   - website-builder-cms
   - workflow-automation
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   layers:
   - agent
   - common
@@ -2424,7 +2424,7 @@ providers:
   - Embeddings
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 36.6
   apps: 52
   band: exemplar
   capabilities:
@@ -2480,7 +2480,7 @@ providers:
   - voip-call-center
   - workflow-automation
   in_catalog: true
-  kin_score: 72.4
+  kin_score: 77.2
   layers:
   - common
   - domain
@@ -2496,7 +2496,7 @@ providers:
   - Sell
   url: /providers/zendesk/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   apps: 47
   band: strong
   capabilities:
@@ -2542,7 +2542,7 @@ providers:
   - website-builder-cms
   - workflow-automation
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   layers:
   - common
   - domain
@@ -2559,9 +2559,9 @@ providers:
   - Microsoft Azure
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-ready
-  agent_readiness: 35.8
+  agent_readiness: 35.3
   apps: 43
-  band: strong
+  band: exemplar
   capabilities:
   - attribution: Turbo EA
     id: BC-420.10
@@ -2609,7 +2609,7 @@ providers:
   - web-analytics
   - wedding-event-planning
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   layers:
   - common
   - domain
@@ -2625,7 +2625,7 @@ providers:
   - Tag Management
   url: /providers/google-tag-manager/
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   apps: 51
   band: exemplar
   capabilities:
@@ -2677,7 +2677,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   layers:
   - common
   - domain
@@ -2694,7 +2694,7 @@ providers:
   - X
   url: /providers/x/
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.6
   apps: 50
   band: developing
   capabilities:
@@ -2750,7 +2750,7 @@ providers:
   - website-builder-cms
   - workflow-automation
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 52.7
   layers:
   - common
   - domain
@@ -2766,9 +2766,9 @@ providers:
   - Gaming
   url: /providers/discord/
 - agent_band: agent-ready
-  agent_readiness: 56.9
+  agent_readiness: 60.5
   apps: 48
-  band: strong
+  band: exemplar
   capabilities:
   - *id006
   - *id016
@@ -2805,7 +2805,7 @@ providers:
   - website-builder-cms
   - wedding-event-planning
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   layers:
   - common
   - domain
@@ -2822,9 +2822,9 @@ providers:
   - Feature Flags
   url: /providers/amplitude/
 - agent_band: agent-ready
-  agent_readiness: 44.8
+  agent_readiness: 67.7
   apps: 45
-  band: developing
+  band: exemplar
   capabilities:
   - *id010
   - &id027
@@ -2875,7 +2875,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 45.9
+  kin_score: 71.1
   layers:
   - common
   - domain
@@ -2892,7 +2892,7 @@ providers:
   - Storage
   url: /providers/dropbox/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   apps: 40
   band: exemplar
   capabilities:
@@ -2952,7 +2952,7 @@ providers:
   - task-todo
   - travel-booking
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   layers:
   - common
   - domain
@@ -3014,7 +3014,7 @@ providers:
   - telehealth-patient
   - web-analytics
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 31.0
   layers:
   - common
   - domain
@@ -3027,7 +3027,7 @@ providers:
   - Company
   url: /providers/branch-io/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   apps: 43
   band: exemplar
   capabilities:
@@ -3076,7 +3076,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   layers:
   - agent
   - common
@@ -3094,7 +3094,7 @@ providers:
   - Google
   url: /providers/google-gmail/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   apps: 42
   band: strong
   capabilities:
@@ -3149,7 +3149,7 @@ providers:
   - video-conferencing
   - workflow-automation
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   layers:
   - common
   - domain
@@ -3165,7 +3165,7 @@ providers:
   - Notification
   url: /providers/telegram/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   apps: 36
   band: exemplar
   capabilities:
@@ -3219,7 +3219,7 @@ providers:
   - video-conferencing
   - wedding-event-planning
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   layers:
   - agent
   - common
@@ -3237,7 +3237,7 @@ providers:
   - Google
   url: /providers/google/
 - agent_band: agent-native
-  agent_readiness: 54.5
+  agent_readiness: 67.0
   apps: 57
   band: exemplar
   capabilities:
@@ -3280,7 +3280,7 @@ providers:
   - web-analytics
   - workflow-automation
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 83.7
   layers:
   - common
   - domain
@@ -3297,9 +3297,9 @@ providers:
   - Software Development
   url: /providers/gitlab/
 - agent_band: agent-ready
-  agent_readiness: 35.3
+  agent_readiness: 34.8
   apps: 40
-  band: strong
+  band: exemplar
   capabilities:
   - attribution: Turbo EA
     id: BC-3770.50
@@ -3355,7 +3355,7 @@ providers:
   - video-editing-creation
   - weather
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   layers:
   - common
   mcp:
@@ -3370,9 +3370,9 @@ providers:
   - App Monetization
   url: /providers/google-admob/
 - agent_band: agent-ready
-  agent_readiness: 34.9
+  agent_readiness: 35.8
   apps: 29
-  band: strong
+  band: exemplar
   capabilities:
   - attribution: API Evangelist extension
     id: AE-160.70
@@ -3415,7 +3415,7 @@ providers:
   - social-network
   - translation
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.7
   layers:
   - common
   - domain
@@ -3431,7 +3431,7 @@ providers:
   - Fraud Prevention
   url: /providers/google-recaptcha/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 45.5
   apps: 38
   band: exemplar
   capabilities:
@@ -3465,7 +3465,7 @@ providers:
   - wedding-event-planning
   - workflow-automation
   in_catalog: true
-  kin_score: 73.2
+  kin_score: 76.0
   layers:
   - agent
   - common
@@ -3483,7 +3483,7 @@ providers:
   - Drives
   url: /providers/google-drive/
 - agent_band: agent-ready
-  agent_readiness: 47.1
+  agent_readiness: 46.9
   apps: 36
   band: exemplar
   capabilities:
@@ -3528,7 +3528,7 @@ providers:
   - video-conferencing
   - vpn-privacy
   in_catalog: true
-  kin_score: 81.8
+  kin_score: 79.3
   layers:
   - common
   - domain
@@ -3545,7 +3545,7 @@ providers:
   - Workforce Identity
   url: /providers/okta/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   apps: 35
   band: exemplar
   capabilities:
@@ -3596,7 +3596,7 @@ providers:
   - translation
   - workflow-automation
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   layers:
   - common
   - domain
@@ -3668,7 +3668,7 @@ providers:
   - website-builder-cms
   - wedding-event-planning
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 60.2
   layers:
   - agent
   - common
@@ -3686,9 +3686,9 @@ providers:
   - E-Commerce
   url: /providers/amazon/
 - agent_band: agent-ready
-  agent_readiness: 47.7
+  agent_readiness: 46.9
   apps: 34
-  band: strong
+  band: exemplar
   capabilities:
   - *id006
   - *id030
@@ -3719,7 +3719,7 @@ providers:
   - telehealth-patient
   - workflow-automation
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 67.1
   layers:
   - common
   - domain
@@ -3736,7 +3736,7 @@ providers:
   - Product Analytics
   url: /providers/mixpanel/
 - agent_band: agent-ready
-  agent_readiness: 44.8
+  agent_readiness: 59.7
   apps: 31
   band: exemplar
   capabilities:
@@ -3773,7 +3773,7 @@ providers:
   - translation
   - wedding-event-planning
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 74.9
   layers:
   - common
   - domain
@@ -3790,7 +3790,7 @@ providers:
   - DevOps
   url: /providers/new-relic/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 50.3
   apps: 29
   band: exemplar
   capabilities:
@@ -3830,7 +3830,7 @@ providers:
   - web-analytics
   - workflow-automation
   in_catalog: true
-  kin_score: 72.3
+  kin_score: 73.7
   layers:
   - common
   - domain
@@ -3846,7 +3846,7 @@ providers:
   - WhatsApp
   url: /providers/whatsapp/
 - agent_band: agent-ready
-  agent_readiness: 64.4
+  agent_readiness: 68.0
   apps: 54
   band: exemplar
   capabilities:
@@ -3900,7 +3900,7 @@ providers:
   - translation
   - workflow-automation
   in_catalog: true
-  kin_score: 82.4
+  kin_score: 91.0
   layers:
   - agent
   - common
@@ -3918,7 +3918,7 @@ providers:
   - Project Management
   url: /providers/jira/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   apps: 44
   band: exemplar
   capabilities:
@@ -3972,7 +3972,7 @@ providers:
   - web-analytics
   - website-builder-cms
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   layers:
   - common
   - domain

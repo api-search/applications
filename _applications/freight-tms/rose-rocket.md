@@ -190,10 +190,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.0
-    band: developing
+    agent_readiness: 47.5
+    band: thin
     in_catalog: true
-    kin_score: 39.6
+    kin_score: 38.5
     mcp: &id001
       status: unchecked
     slug: bitfreighter
@@ -220,10 +220,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.7
+    kin_score: 2.6
     mcp: &id003
       status: unchecked
     slug: borderconnect
@@ -250,7 +250,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 34.2
+    kin_score: 35.8
     mcp: &id005
       status: unchecked
     slug: cartoncloud
@@ -306,7 +306,7 @@ integrations:
     agent_readiness: 2.1
     band: minimal
     in_catalog: true
-    kin_score: 6.9
+    kin_score: 7.5
     mcp: &id009
       status: unknown
     slug: corpay
@@ -333,10 +333,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.9
-    band: thin
+    agent_readiness: 26.6
+    band: developing
     in_catalog: true
-    kin_score: 28.1
+    kin_score: 46.3
     mcp: &id011
       source: https://developer.dat.com/mcp
       status: verified
@@ -367,7 +367,7 @@ integrations:
     agent_readiness: 26.8
     band: developing
     in_catalog: true
-    kin_score: 42.2
+    kin_score: 45.0
     mcp: &id013
       status: unknown
     slug: descartes
@@ -394,10 +394,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 18.0
+    kin_score: 18.3
     mcp: &id015
       status: unchecked
     slug: epaymanager
@@ -427,7 +427,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 6.5
+    kin_score: 6.8
     mcp: &id017
       source: https://www.fourkites.ai/engineering-blog/mcp-gateway
       status: documented
@@ -455,10 +455,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.4
+    agent_readiness: 46.9
     band: thin
     in_catalog: true
-    kin_score: 36.9
+    kin_score: 38.5
     mcp: &id019
       source: https://mcp.geotab.com/mygeotab
       status: verified
@@ -486,10 +486,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id021
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -520,7 +520,7 @@ integrations:
     agent_readiness: 40.8
     band: strong
     in_catalog: true
-    kin_score: 57.1
+    kin_score: 60.8
     mcp: &id023
       source: https://cloud.google.com/bigquery/docs/use-bigquery-mcp
       status: verified
@@ -548,10 +548,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id025
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -578,17 +578,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: agent-aware
+    agent_readiness: 10.6
+    band: emerging
+    in_catalog: true
+    kin_score: 19.6
     mcp: &id027
       status: unchecked
     slug: highway
-    status: queued for profiling
-    tags: &id028 []
-    url: null
+    status: profiled
+    tags: &id028
+    - Carrier Identity
+    - Compliance
+    - Freight
+    - Transportation
+    url: /providers/highway/
   layer: domain
   name: Highway
   provider: highway
@@ -605,10 +609,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 57.2
     band: exemplar
     in_catalog: true
-    kin_score: 91.9
+    kin_score: 94.3
     mcp: &id029
       source: https://developers.hubspot.com/mcp
       status: verified
@@ -636,10 +640,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
+    agent_readiness: 43.9
     band: exemplar
     in_catalog: true
-    kin_score: 73.1
+    kin_score: 75.4
     mcp: &id031
       status: none
     slug: microsoft-dynamics-365-business-central
@@ -666,10 +670,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id033
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -697,10 +701,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 41.8
+    agent_readiness: 41.3
     band: strong
     in_catalog: true
-    kin_score: 65.7
+    kin_score: 63.3
     mcp: &id035
       status: unknown
     slug: rainforest
@@ -753,10 +757,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id039
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -784,10 +788,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.8
+    agent_readiness: 16.0
     band: minimal
     in_catalog: true
-    kin_score: 7.7
+    kin_score: 8.2
     mcp: &id041
       status: unchecked
     slug: smc3
@@ -814,10 +818,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 44.9
+    agent_readiness: 49.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.3
+    kin_score: 81.9
     mcp: &id043
       source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
       status: verified
@@ -845,10 +849,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.4
+    agent_readiness: 51.2
     band: strong
     in_catalog: true
-    kin_score: 59.5
+    kin_score: 57.0
     mcp: &id045
       status: none
     slug: sps-commerce
@@ -875,10 +879,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.0
+    agent_readiness: 43.4
     band: developing
     in_catalog: true
-    kin_score: 52.5
+    kin_score: 54.1
     mcp: &id047
       status: unchecked
     slug: terminal-telematics
@@ -905,10 +909,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
+    agent_readiness: 39.5
     band: exemplar
     in_catalog: true
-    kin_score: 66.6
+    kin_score: 76.1
     mcp: &id049
       status: none
     slug: trimble
@@ -935,10 +939,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.8
+    kin_score: 13.2
     mcp: &id051
       status: unchecked
     slug: triumphpay
@@ -965,10 +969,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.7
+    agent_readiness: 38.0
     band: emerging
     in_catalog: true
-    kin_score: 17.1
+    kin_score: 19.1
     mcp: &id053
       status: unchecked
     slug: trucker-tools
@@ -994,11 +998,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 13.3
-    band: emerging
+    agent_band: agent-ready
+    agent_readiness: 30.5
+    band: strong
     in_catalog: true
-    kin_score: 17.7
+    kin_score: 54.8
     mcp: &id055
       source: https://mcp.truckstop.com/mcp
       status: documented
@@ -1024,10 +1028,10 @@ noindex: false
 permalink: /applications/freight-tms/rose-rocket/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 44.0
-  band: developing
+  agent_readiness: 47.5
+  band: thin
   in_catalog: true
-  kin_score: 39.6
+  kin_score: 38.5
   mcp: *id001
   name: Bitfreighter
   slug: bitfreighter
@@ -1035,10 +1039,10 @@ providers:
   tags: *id002
   url: /providers/bitfreighter/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.7
+  kin_score: 2.6
   mcp: *id003
   name: BorderConnect
   slug: borderconnect
@@ -1049,7 +1053,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 34.2
+  kin_score: 35.8
   mcp: *id005
   name: CartonCloud
   slug: cartoncloud
@@ -1071,7 +1075,7 @@ providers:
   agent_readiness: 2.1
   band: minimal
   in_catalog: true
-  kin_score: 6.9
+  kin_score: 7.5
   mcp: *id009
   name: Corpay
   slug: corpay
@@ -1079,10 +1083,10 @@ providers:
   tags: *id010
   url: /providers/corpay/
 - agent_band: agent-aware
-  agent_readiness: 23.9
-  band: thin
+  agent_readiness: 26.6
+  band: developing
   in_catalog: true
-  kin_score: 28.1
+  kin_score: 46.3
   mcp: *id011
   name: DAT Freight & Analytics
   slug: dat-freight
@@ -1093,7 +1097,7 @@ providers:
   agent_readiness: 26.8
   band: developing
   in_catalog: true
-  kin_score: 42.2
+  kin_score: 45.0
   mcp: *id013
   name: Descartes Systems Group
   slug: descartes
@@ -1101,10 +1105,10 @@ providers:
   tags: *id014
   url: /providers/descartes/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 18.0
+  kin_score: 18.3
   mcp: *id015
   name: EpayManager
   slug: epaymanager
@@ -1115,7 +1119,7 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 6.5
+  kin_score: 6.8
   mcp: *id017
   name: FourKites
   slug: fourkites
@@ -1123,10 +1127,10 @@ providers:
   tags: *id018
   url: /providers/fourkites/
 - agent_band: agent-ready
-  agent_readiness: 31.4
+  agent_readiness: 46.9
   band: thin
   in_catalog: true
-  kin_score: 36.9
+  kin_score: 38.5
   mcp: *id019
   name: Geotab
   slug: geotab
@@ -1134,10 +1138,10 @@ providers:
   tags: *id020
   url: /providers/geotab/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id021
   name: GitHub
   slug: github
@@ -1148,7 +1152,7 @@ providers:
   agent_readiness: 40.8
   band: strong
   in_catalog: true
-  kin_score: 57.1
+  kin_score: 60.8
   mcp: *id023
   name: Google BigQuery
   slug: google-bigquery
@@ -1156,32 +1160,32 @@ providers:
   tags: *id024
   url: /providers/google-bigquery/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id025
   name: Google Maps Platform
   slug: google-maps
   status: profiled
   tags: *id026
   url: /providers/google-maps/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: agent-aware
+  agent_readiness: 10.6
+  band: emerging
+  in_catalog: true
+  kin_score: 19.6
   mcp: *id027
   name: Highway
   slug: highway
-  status: queued for profiling
+  status: profiled
   tags: *id028
-  url: null
+  url: /providers/highway/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 57.2
   band: exemplar
   in_catalog: true
-  kin_score: 91.9
+  kin_score: 94.3
   mcp: *id029
   name: HubSpot
   slug: hubspot
@@ -1189,10 +1193,10 @@ providers:
   tags: *id030
   url: /providers/hubspot/
 - agent_band: agent-ready
-  agent_readiness: 39.9
+  agent_readiness: 43.9
   band: exemplar
   in_catalog: true
-  kin_score: 73.1
+  kin_score: 75.4
   mcp: *id031
   name: Microsoft Dynamics 365 Business Central
   slug: microsoft-dynamics-365-business-central
@@ -1200,10 +1204,10 @@ providers:
   tags: *id032
   url: /providers/microsoft-dynamics-365-business-central/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id033
   name: QuickBooks Online
   slug: quickbooks
@@ -1211,10 +1215,10 @@ providers:
   tags: *id034
   url: /providers/quickbooks/
 - agent_band: agent-native
-  agent_readiness: 41.8
+  agent_readiness: 41.3
   band: strong
   in_catalog: true
-  kin_score: 65.7
+  kin_score: 63.3
   mcp: *id035
   name: Rainforest
   slug: rainforest
@@ -1233,10 +1237,10 @@ providers:
   tags: *id038
   url: null
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id039
   name: Slack
   slug: slack
@@ -1244,10 +1248,10 @@ providers:
   tags: *id040
   url: /providers/slack/
 - agent_band: agent-aware
-  agent_readiness: 17.8
+  agent_readiness: 16.0
   band: minimal
   in_catalog: true
-  kin_score: 7.7
+  kin_score: 8.2
   mcp: *id041
   name: SMC3
   slug: smc3
@@ -1255,10 +1259,10 @@ providers:
   tags: *id042
   url: /providers/smc3/
 - agent_band: agent-native
-  agent_readiness: 44.9
+  agent_readiness: 49.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.3
+  kin_score: 81.9
   mcp: *id043
   name: Snowflake
   slug: snowflake
@@ -1266,10 +1270,10 @@ providers:
   tags: *id044
   url: /providers/snowflake/
 - agent_band: agent-ready
-  agent_readiness: 40.4
+  agent_readiness: 51.2
   band: strong
   in_catalog: true
-  kin_score: 59.5
+  kin_score: 57.0
   mcp: *id045
   name: SPS Commerce
   slug: sps-commerce
@@ -1277,10 +1281,10 @@ providers:
   tags: *id046
   url: /providers/sps-commerce/
 - agent_band: agent-ready
-  agent_readiness: 47.0
+  agent_readiness: 43.4
   band: developing
   in_catalog: true
-  kin_score: 52.5
+  kin_score: 54.1
   mcp: *id047
   name: Terminal (withterminal.com)
   slug: terminal-telematics
@@ -1288,10 +1292,10 @@ providers:
   tags: *id048
   url: /providers/terminal-telematics/
 - agent_band: agent-ready
-  agent_readiness: 35.3
+  agent_readiness: 39.5
   band: exemplar
   in_catalog: true
-  kin_score: 66.6
+  kin_score: 76.1
   mcp: *id049
   name: Trimble
   slug: trimble
@@ -1299,10 +1303,10 @@ providers:
   tags: *id050
   url: /providers/trimble/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.8
+  kin_score: 13.2
   mcp: *id051
   name: TriumphPay
   slug: triumphpay
@@ -1310,21 +1314,21 @@ providers:
   tags: *id052
   url: /providers/triumphpay/
 - agent_band: agent-ready
-  agent_readiness: 46.7
+  agent_readiness: 38.0
   band: emerging
   in_catalog: true
-  kin_score: 17.1
+  kin_score: 19.1
   mcp: *id053
   name: Trucker Tools
   slug: trucker-tools
   status: profiled
   tags: *id054
   url: /providers/trucker-tools/
-- agent_band: agent-aware
-  agent_readiness: 13.3
-  band: emerging
+- agent_band: agent-ready
+  agent_readiness: 30.5
+  band: strong
   in_catalog: true
-  kin_score: 17.7
+  kin_score: 54.8
   mcp: *id055
   name: Truckstop
   slug: truckstop

@@ -77,7 +77,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.3
+    kin_score: 19.5
     mcp: &id001
       status: none
     slug: avidxchange
@@ -103,11 +103,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.5
-    band: thin
+    agent_band: agent-native
+    agent_readiness: 39.6
+    band: developing
     in_catalog: true
-    kin_score: 35.7
+    kin_score: 50.1
     mcp: &id003
       status: none
     slug: column
@@ -137,7 +137,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 23.6
+    kin_score: 23.8
     mcp: &id005
       status: unknown
     slug: lula-life
@@ -189,11 +189,11 @@ integrations:
     via_parent: Voice & Telephony
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 31.4
-    band: strong
+    agent_band: agent-aware
+    agent_readiness: 28.0
+    band: developing
     in_catalog: true
-    kin_score: 54.3
+    kin_score: 52.2
     mcp: &id009
       status: unknown
     slug: simplevoip
@@ -223,7 +223,7 @@ integrations:
     agent_readiness: 21.8
     band: developing
     in_catalog: true
-    kin_score: 40.5
+    kin_score: 40.4
     mcp: &id011
       status: none
     slug: zillow-group
@@ -251,18 +251,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.3
+  kin_score: 19.5
   mcp: *id001
   name: AvidXchange
   slug: avidxchange
   status: profiled
   tags: *id002
   url: /providers/avidxchange/
-- agent_band: agent-aware
-  agent_readiness: 25.5
-  band: thin
+- agent_band: agent-native
+  agent_readiness: 39.6
+  band: developing
   in_catalog: true
-  kin_score: 35.7
+  kin_score: 50.1
   mcp: *id003
   name: Column N.A.
   slug: column
@@ -273,7 +273,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 23.6
+  kin_score: 23.8
   mcp: *id005
   name: Lula (maintenance)
   slug: lula-life
@@ -291,11 +291,11 @@ providers:
   status: queued for profiling
   tags: *id008
   url: null
-- agent_band: agent-ready
-  agent_readiness: 31.4
-  band: strong
+- agent_band: agent-aware
+  agent_readiness: 28.0
+  band: developing
   in_catalog: true
-  kin_score: 54.3
+  kin_score: 52.2
   mcp: *id009
   name: SimpleVoIP
   slug: simplevoip
@@ -306,7 +306,7 @@ providers:
   agent_readiness: 21.8
   band: developing
   in_catalog: true
-  kin_score: 40.5
+  kin_score: 40.4
   mcp: *id011
   name: Zillow
   slug: zillow-group

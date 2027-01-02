@@ -39,10 +39,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 27.8
+    agent_readiness: 28.2
     band: developing
     in_catalog: true
-    kin_score: 48.3
+    kin_score: 50.6
     mcp: &id001
       status: none
     slug: anilist
@@ -69,10 +69,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.3
+    agent_readiness: 29.5
     band: thin
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 36.0
     mcp: &id003
       status: none
     slug: hardcover
@@ -102,7 +102,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 4.6
     mcp: &id005
       status: none
     slug: myanimelist
@@ -125,10 +125,10 @@ noindex: false
 permalink: /applications/ebooks-reading/kavita/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 27.8
+  agent_readiness: 28.2
   band: developing
   in_catalog: true
-  kin_score: 48.3
+  kin_score: 50.6
   mcp: *id001
   name: AniList
   slug: anilist
@@ -136,10 +136,10 @@ providers:
   tags: *id002
   url: /providers/anilist/
 - agent_band: agent-ready
-  agent_readiness: 30.3
+  agent_readiness: 29.5
   band: thin
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 36.0
   mcp: *id003
   name: Hardcover
   slug: hardcover
@@ -150,7 +150,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 4.6
   mcp: *id005
   name: MyAnimeList
   slug: myanimelist

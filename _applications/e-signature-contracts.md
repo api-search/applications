@@ -1586,7 +1586,7 @@ stack:
       - Zoho Sign
       band: thin
       in_catalog: true
-      kin_score: 30.9
+      kin_score: 31.1
       mcp:
         source: https://github.com/eideasy/eideasy-mcp
         status: verified
@@ -1598,18 +1598,18 @@ stack:
       status: profiled
       tags:
       - Company
+      - E Sealing
       - E-Signature
       - eID
-      - eSealing
       tier: observed
       url: /providers/eid-easy/
     - agent_band: agent-ready
-      agent_readiness: 35.6
+      agent_readiness: 34.2
       apps:
       - Zoho Sign
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 66.7
       mcp:
         status: none
       name: Signicat
@@ -1625,12 +1625,12 @@ stack:
       tier: declared
       url: /providers/signicat/
     - agent_band: agent-ready
-      agent_readiness: 34.1
+      agent_readiness: 34.9
       apps:
       - Zoho Sign
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 54.7
       mcp:
         status: unknown
       name: InfoCert
@@ -1651,7 +1651,7 @@ stack:
       - Zoho Sign
       band: thin
       in_catalog: true
-      kin_score: 27.0
+      kin_score: 27.3
       mcp:
         status: none
       name: Singpass
@@ -1672,7 +1672,7 @@ stack:
       - Zoho Sign
       band: emerging
       in_catalog: true
-      kin_score: 17.6
+      kin_score: 18.2
       mcp:
         status: none
       name: eMudhra
@@ -1688,12 +1688,12 @@ stack:
       tier: declared
       url: /providers/emudhra/
     - agent_band: agent-aware
-      agent_readiness: 12.2
+      agent_readiness: 10.3
       apps:
       - Zoho Sign
       band: emerging
       in_catalog: true
-      kin_score: 13.5
+      kin_score: 13.8
       mcp:
         status: unknown
       name: Uanataca
@@ -1714,7 +1714,7 @@ stack:
       - Zoho Sign
       band: minimal
       in_catalog: true
-      kin_score: 10.6
+      kin_score: 11.0
       mcp:
         status: unknown
       name: Aadhaar eSign (UIDAI)
@@ -1738,12 +1738,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 44.6
       apps:
       - Dropbox Sign
       band: developing
       in_catalog: true
-      kin_score: 52.3
+      kin_score: 53.2
       mcp:
         status: none
       name: Ironclad
@@ -1754,8 +1754,8 @@ stack:
       tags:
       - Contract Lifecycle Management
       - Contracts
+      - Legal Ops
       - Legal Tech
-      - LegalOps
       tier: declared
       url: /providers/ironclad/
   - capability:
@@ -1767,12 +1767,12 @@ stack:
       via_parent: Security Architecture Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 36.2
       apps:
       - Documenso
       band: exemplar
       in_catalog: true
-      kin_score: 70.9
+      kin_score: 74.9
       mcp:
         status: none
       name: Google Cloud HSM (KMS)
@@ -1796,12 +1796,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.5
+      agent_readiness: 50.5
       apps:
       - Documenso
       band: strong
       in_catalog: true
-      kin_score: 56.4
+      kin_score: 59.2
       mcp:
         source: https://github.com/browserless/browserless-mcp
         status: verified
@@ -1826,12 +1826,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.0
+      agent_readiness: 36.7
       apps:
       - DocuSign
       band: developing
       in_catalog: true
-      kin_score: 54.0
+      kin_score: 53.7
       mcp:
         status: none
       name: CLEAR
@@ -1857,14 +1857,14 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - DocuSign
       - Dropbox Sign
       - Zoho Sign
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -1883,14 +1883,14 @@ stack:
       tier: declared
       url: /providers/google-workspace/
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 28.4
       apps:
       - DocuSign
       - Dropbox Sign
       - Zoho Sign
       band: developing
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 54.1
       mcp:
         status: none
       name: Microsoft OneDrive
@@ -1908,37 +1908,13 @@ stack:
       tier: declared
       url: /providers/microsoft-onedrive/
     - agent_band: agent-ready
-      agent_readiness: 44.4
-      apps:
-      - Dropbox Sign
-      - Zoho Sign
-      band: exemplar
-      in_catalog: true
-      kin_score: 73.2
-      mcp:
-        source: https://github.com/google/mcp
-        status: verified
-      name: Google Drive
-      slug: google-drive
-      sources:
-      - https://sign.dropbox.com/integrations
-      - https://www.zoho.com/sign/integrations.html
-      status: profiled
-      tags:
-      - Cloud Storage
-      - Collaboration
-      - Document Management
-      - Drives
-      tier: declared
-      url: /providers/google-drive/
-    - agent_band: agent-ready
-      agent_readiness: 56.6
+      agent_readiness: 55.6
       apps:
       - DocuSign
       - Zoho Sign
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.0
+      kin_score: 78.7
       mcp:
         source: https://developer.box.com/guides/box-mcp/
         status: verified
@@ -1956,12 +1932,36 @@ stack:
       tier: declared
       url: /providers/box/
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 45.5
+      apps:
+      - Dropbox Sign
+      - Zoho Sign
+      band: exemplar
+      in_catalog: true
+      kin_score: 76.0
+      mcp:
+        source: https://github.com/google/mcp
+        status: verified
+      name: Google Drive
+      slug: google-drive
+      sources:
+      - https://sign.dropbox.com/integrations
+      - https://www.zoho.com/sign/integrations.html
+      status: profiled
+      tags:
+      - Cloud Storage
+      - Collaboration
+      - Document Management
+      - Drives
+      tier: declared
+      url: /providers/google-drive/
+    - agent_band: agent-ready
+      agent_readiness: 54.0
       apps:
       - OpenSign
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1978,12 +1978,12 @@ stack:
       tier: observed
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Zoho Sign
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -2008,14 +2008,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - DocuSign
       - Dropbox Sign
       - Zoho Sign
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2034,13 +2034,13 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - DocuSign
       - Dropbox Sign
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2058,12 +2058,12 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 37.9
       apps:
       - Dropbox Sign
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 68.1
       mcp:
         source: https://github.com/microsoft/Dataverse-MCP
         status: verified
@@ -2080,12 +2080,12 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 30.8
       apps:
       - Zoho Sign
       band: strong
       in_catalog: true
-      kin_score: 55.3
+      kin_score: 61.8
       mcp:
         status: none
       name: Pipedrive
@@ -2101,12 +2101,12 @@ stack:
       tier: declared
       url: /providers/pipedrive/
     - agent_band: agent-aware
-      agent_readiness: 10.6
+      agent_readiness: 14.8
       apps:
       - Zoho Sign
       band: thin
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 34.8
       mcp:
         status: none
       name: Vtiger
@@ -2127,7 +2127,7 @@ stack:
       - Dropbox Sign
       band: minimal
       in_catalog: true
-      kin_score: 9.7
+      kin_score: 10.0
       mcp:
         status: none
       name: QQ Catalyst (Vertafore)
@@ -2151,14 +2151,14 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Dropbox Sign
       - OpenSign
       - Zoho Sign
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2177,13 +2177,13 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 33.6
       apps:
       - DocuSign
       - Zoho Sign
       band: strong
       in_catalog: true
-      kin_score: 62.1
+      kin_score: 62.7
       mcp:
         status: none
       name: Microsoft Power Automate
@@ -2205,7 +2205,7 @@ stack:
       - Zoho Sign
       band: developing
       in_catalog: true
-      kin_score: 45.4
+      kin_score: 45.7
       mcp:
         status: none
       name: Integrately
@@ -2221,12 +2221,12 @@ stack:
       tier: declared
       url: /providers/integrately/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - Zoho Sign
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -2250,15 +2250,15 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - DocuSeal
       - Documenso
       - OpenSign
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2277,13 +2277,13 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - DocuSeal
       - Documenso
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2301,12 +2301,12 @@ stack:
       tier: observed
       url: /providers/microsoft-azure-blob-storage/
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - DocuSeal
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -2331,12 +2331,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 42.5
       apps:
       - Zoho Sign
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 75.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2353,12 +2353,12 @@ stack:
       tier: declared
       url: /providers/microsoft-365/
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 45.5
       apps:
       - Dropbox Sign
       band: exemplar
       in_catalog: true
-      kin_score: 67.2
+      kin_score: 73.3
       mcp:
         source: https://docs.cloud.google.com/mcp/supported-products
         status: verified
@@ -2375,12 +2375,12 @@ stack:
       tier: declared
       url: /providers/google-docs/
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 43.2
       apps:
       - Dropbox Sign
       band: strong
       in_catalog: true
-      kin_score: 65.9
+      kin_score: 65.4
       mcp:
         source: https://learn.microsoft.com/en-us/microsoft-agent-365/mcp-server-reference/word
         status: verified
@@ -2397,12 +2397,12 @@ stack:
       tier: declared
       url: /providers/microsoft-word/
     - agent_band: agent-ready
-      agent_readiness: 33.2
+      agent_readiness: 35.5
       apps:
       - Zoho Sign
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 24.4
+      kin_score: 37.5
       mcp:
         status: none
       name: Formstack
@@ -2425,14 +2425,14 @@ stack:
       url: /capabilities/product-usage-analytics/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 56.2
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - Documenso
       - OpenSign
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -2450,34 +2450,12 @@ stack:
       tier: observed
       url: /providers/posthog/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 46.9
       apps:
       - DocuSign
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
-      mcp: &id001
-        source: https://firebase.google.com/docs/ai-assistance/mcp-server
-        status: verified
-      name: Google Firebase Analytics
-      slug: google-firebase
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.docusign.ink/latest/
-      status: profiled
-      tags: &id002
-      - Analytics
-      - Authentication
-      - Backend-as-a-Service
-      - Cloud Messaging
-      tier: observed
-      url: /providers/google-firebase/
-    - agent_band: agent-ready
-      agent_readiness: 47.7
-      apps:
-      - DocuSign
-      band: strong
-      in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -2493,6 +2471,28 @@ stack:
       - Product Analytics
       tier: observed
       url: /providers/mixpanel/
+    - agent_band: agent-ready
+      agent_readiness: 45.0
+      apps:
+      - DocuSign
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.9
+      mcp: &id001
+        source: https://firebase.google.com/docs/ai-assistance/mcp-server
+        status: verified
+      name: Google Firebase Analytics
+      slug: google-firebase
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.docusign.ink/latest/
+      status: profiled
+      tags: &id002
+      - Analytics
+      - Authentication
+      - Backend-as-a-Service
+      - Cloud Messaging
+      tier: observed
+      url: /providers/google-firebase/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.10.10
@@ -2502,12 +2502,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - Documenso
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -2522,13 +2522,13 @@ stack:
       - Email Service
       tier: observed
       url: /providers/amazon-ses/
-    - agent_band: agent-ready
-      agent_readiness: 49.8
+    - agent_band: agent-native
+      agent_readiness: 69.7
       apps:
       - Documenso
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 69.7
       mcp:
         source: https://resend.com/docs/mcp-server
         status: verified
@@ -2545,12 +2545,12 @@ stack:
       tier: observed
       url: /providers/resend/
     - agent_band: agent-aware
-      agent_readiness: 5.6
+      agent_readiness: 10.5
       apps:
       - Documenso
       band: developing
       in_catalog: true
-      kin_score: 44.7
+      kin_score: 45.4
       mcp:
         status: none
       name: MailChannels
@@ -2566,12 +2566,12 @@ stack:
       tier: observed
       url: /providers/mailchannels/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - OpenSign
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -2596,12 +2596,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 60.3
+      agent_readiness: 58.3
       apps:
       - Dropbox Sign
       band: exemplar
       in_catalog: true
-      kin_score: 77.9
+      kin_score: 71.6
       mcp:
         status: none
       name: Greenhouse
@@ -2617,12 +2617,12 @@ stack:
       tier: declared
       url: /providers/greenhouse/
     - agent_band: agent-aware
-      agent_readiness: 22.1
+      agent_readiness: 22.8
       apps:
       - Dropbox Sign
       band: strong
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 57.5
       mcp:
         status: none
       name: Recruitee
@@ -2663,12 +2663,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 52.6
       apps:
       - Documenso
       band: strong
       in_catalog: true
-      kin_score: 61.8
+      kin_score: 62.3
       mcp:
         source: https://github.com/team-plain/cursor-plugin-mcp
         status: verified
@@ -2685,12 +2685,12 @@ stack:
       tier: observed
       url: /providers/plain/
     - agent_band: agent-ready
-      agent_readiness: 42.3
+      agent_readiness: 42.4
       apps:
       - DocuSign
       band: strong
       in_catalog: true
-      kin_score: 61.9
+      kin_score: 62.8
       mcp:
         status: none
       name: ServiceNow
@@ -2714,12 +2714,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Dropbox Sign
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2736,12 +2736,12 @@ stack:
       tier: declared
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Zoho Sign
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -2765,34 +2765,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 43.4
       apps:
       - Zoho Sign
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Outlook
-      slug: microsoft-outlook
-      sources:
-      - https://www.zoho.com/sign/integrations.html
-      status: profiled
-      tags:
-      - Calendar
-      - Contacts
-      - Email
-      - Enterprise
-      tier: declared
-      url: /providers/microsoft-outlook/
-    - agent_band: agent-ready
-      agent_readiness: 43.2
-      apps:
-      - Zoho Sign
-      band: exemplar
-      in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -2808,6 +2786,28 @@ stack:
       - Google
       tier: declared
       url: /providers/google-gmail/
+    - agent_band: agent-ready
+      agent_readiness: 44.4
+      apps:
+      - Zoho Sign
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.2
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Outlook
+      slug: microsoft-outlook
+      sources:
+      - https://www.zoho.com/sign/integrations.html
+      status: profiled
+      tags:
+      - Calendar
+      - Contacts
+      - Email
+      - Enterprise
+      tier: declared
+      url: /providers/microsoft-outlook/
   - capability:
       attribution: Turbo EA
       id: BC-900.30
@@ -2817,12 +2817,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.1
+      agent_readiness: 38.0
       apps:
       - Dropbox Sign
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 68.1
       mcp:
         status: none
       name: Procore
@@ -2838,12 +2838,12 @@ stack:
       tier: declared
       url: /providers/procore/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 54.1
       apps:
       - DocuSign
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -2868,12 +2868,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Documenso
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft sign-in
@@ -2889,12 +2889,12 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Documenso
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -2923,7 +2923,7 @@ stack:
       - Documenso
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 27.9
       mcp:
         source: https://github.com/cloudflare/mcp
         status: verified
@@ -2948,12 +2948,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 39.2
+      agent_readiness: 39.8
       apps:
       - DocuSeal
       band: exemplar
       in_catalog: true
-      kin_score: 77.5
+      kin_score: 79.5
       mcp:
         status: none
       name: AWS Secrets Manager
@@ -2982,7 +2982,7 @@ stack:
       - DocuSign
       band: thin
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 31.1
       mcp:
         status: none
       name: Wootric
@@ -3011,7 +3011,7 @@ stack:
       - Dropbox Sign
       band: exemplar
       in_catalog: true
-      kin_score: 81.1
+      kin_score: 80.8
       mcp:
         source: https://developers.activecampaign.com/page/mcp
         status: documented
@@ -3036,12 +3036,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.2
+      agent_readiness: 43.6
       apps:
       - Documenso
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.2
+      kin_score: 74.2
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -3066,12 +3066,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 36.8
       apps:
       - DocuSign
       band: strong
       in_catalog: true
-      kin_score: 54.7
+      kin_score: 62.0
       mcp:
         status: none
       name: Workday
@@ -3094,13 +3094,13 @@ stack:
       url: /capabilities/it-operations-management/
       via_parent: IT Operations Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 37.6
+    - agent_band: agent-native
+      agent_readiness: 58.7
       apps:
       - Documenso
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 73.5
       mcp:
         source: https://www.inngest.com/docs/ai-dev-tools/mcp
         status: verified
@@ -3111,7 +3111,7 @@ stack:
       status: profiled
       tags:
       - AI Agents
-      - AgentKit
+      - Agent Kit
       - Background Jobs
       - Connect
       tier: observed
@@ -3125,12 +3125,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 44.5
       apps:
       - Dropbox Sign
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 46.3
       mcp:
         status: none
       name: Coda
@@ -3154,12 +3154,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - DocuSign
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -3184,12 +3184,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - DocuSign
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase Crashlytics
       slug: google-firebase
@@ -3208,7 +3208,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Documenso
       band: exemplar
@@ -3238,12 +3238,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 61.6
+      agent_readiness: 62.8
       apps:
       - DocuSign
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.6
       mcp:
         source: https://support.optimizely.com/hc/en-us/articles/45320607594893
         status: documented
@@ -3268,12 +3268,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - OpenSign
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -3300,7 +3300,7 @@ summary:
     unchecked: 1
     verified: 33
   mcp_verified: 33
-  mean_kin_score: 57.8
+  mean_kin_score: 60.8
   observed: 26
   queued: 1
   reference_apps: 6

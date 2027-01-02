@@ -141,10 +141,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id002
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -172,10 +172,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id008
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -218,10 +218,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.7
-    band: strong
+    agent_readiness: 46.9
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 67.1
     mcp: &id018
       source: https://docs.mixpanel.com/docs/features/mcp
       status: verified
@@ -249,10 +249,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.6
+    agent_readiness: 62.8
     band: exemplar
     in_catalog: true
-    kin_score: 78.1
+    kin_score: 78.6
     mcp: &id022
       source: https://support.optimizely.com/hc/en-us/articles/45320607594893
       status: documented
@@ -283,7 +283,7 @@ integrations:
     agent_readiness: 25.6
     band: thin
     in_catalog: true
-    kin_score: 32.4
+    kin_score: 31.1
     mcp: &id028
       status: none
     slug: wootric
@@ -310,10 +310,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.6
-    band: strong
+    agent_readiness: 55.6
+    band: exemplar
     in_catalog: true
-    kin_score: 63.0
+    kin_score: 78.7
     mcp: &id004
       source: https://developer.box.com/guides/box-mcp/
       status: verified
@@ -341,10 +341,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.0
+    agent_readiness: 36.7
     band: developing
     in_catalog: true
-    kin_score: 54.0
+    kin_score: 53.7
     mcp: &id006
       status: none
     slug: clear
@@ -371,10 +371,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 46.6
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 74.7
     mcp: &id010
       source: https://github.com/gemini-cli-extensions/workspace
       status: verified
@@ -402,10 +402,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 57.2
     band: exemplar
     in_catalog: true
-    kin_score: 91.9
+    kin_score: 94.3
     mcp: &id012
       source: https://developers.hubspot.com/mcp
       status: verified
@@ -433,10 +433,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.9
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 50.9
+    kin_score: 54.1
     mcp: &id014
       status: none
     slug: microsoft-onedrive
@@ -463,10 +463,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.1
+    agent_readiness: 33.6
     band: strong
     in_catalog: true
-    kin_score: 62.1
+    kin_score: 62.7
     mcp: &id016
       status: none
     slug: microsoft-power-automate
@@ -493,10 +493,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.3
+    agent_readiness: 54.1
     band: thin
     in_catalog: true
-    kin_score: 32.2
+    kin_score: 34.1
     mcp: &id020
       source: https://github.com/mondaycom/mcp
       status: verified
@@ -524,10 +524,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.6
+    agent_readiness: 52.1
     band: exemplar
     in_catalog: true
-    kin_score: 88.0
+    kin_score: 88.6
     mcp: &id024
       source: https://github.com/salesforcecli/mcp
       status: verified
@@ -555,10 +555,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.3
+    agent_readiness: 42.4
     band: strong
     in_catalog: true
-    kin_score: 61.9
+    kin_score: 62.8
     mcp: &id026
       status: none
     slug: servicenow
@@ -585,10 +585,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 36.8
     band: strong
     in_catalog: true
-    kin_score: 54.7
+    kin_score: 62.0
     mcp: &id030
       status: none
     slug: workday
@@ -613,10 +613,10 @@ noindex: false
 permalink: /applications/e-signature-contracts/docusign/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id002
   name: AppsFlyer
   slug: appsflyer
@@ -624,10 +624,10 @@ providers:
   tags: *id003
   url: /providers/appsflyer/
 - agent_band: agent-ready
-  agent_readiness: 56.6
-  band: strong
+  agent_readiness: 55.6
+  band: exemplar
   in_catalog: true
-  kin_score: 63.0
+  kin_score: 78.7
   mcp: *id004
   name: Box
   slug: box
@@ -635,10 +635,10 @@ providers:
   tags: *id005
   url: /providers/box/
 - agent_band: agent-ready
-  agent_readiness: 34.0
+  agent_readiness: 36.7
   band: developing
   in_catalog: true
-  kin_score: 54.0
+  kin_score: 53.7
   mcp: *id006
   name: CLEAR
   slug: clear
@@ -646,10 +646,10 @@ providers:
   tags: *id007
   url: /providers/clear/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id008
   name: Firebase Crashlytics
   slug: google-firebase
@@ -657,10 +657,10 @@ providers:
   tags: *id009
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 46.6
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 74.7
   mcp: *id010
   name: Google Workspace
   slug: google-workspace
@@ -668,10 +668,10 @@ providers:
   tags: *id011
   url: /providers/google-workspace/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 57.2
   band: exemplar
   in_catalog: true
-  kin_score: 91.9
+  kin_score: 94.3
   mcp: *id012
   name: HubSpot
   slug: hubspot
@@ -679,10 +679,10 @@ providers:
   tags: *id013
   url: /providers/hubspot/
 - agent_band: agent-aware
-  agent_readiness: 25.9
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 50.9
+  kin_score: 54.1
   mcp: *id014
   name: Microsoft OneDrive
   slug: microsoft-onedrive
@@ -690,10 +690,10 @@ providers:
   tags: *id015
   url: /providers/microsoft-onedrive/
 - agent_band: agent-ready
-  agent_readiness: 29.1
+  agent_readiness: 33.6
   band: strong
   in_catalog: true
-  kin_score: 62.1
+  kin_score: 62.7
   mcp: *id016
   name: Microsoft Power Automate
   slug: microsoft-power-automate
@@ -701,10 +701,10 @@ providers:
   tags: *id017
   url: /providers/microsoft-power-automate/
 - agent_band: agent-ready
-  agent_readiness: 47.7
-  band: strong
+  agent_readiness: 46.9
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 67.1
   mcp: *id018
   name: Mixpanel
   slug: mixpanel
@@ -712,10 +712,10 @@ providers:
   tags: *id019
   url: /providers/mixpanel/
 - agent_band: agent-ready
-  agent_readiness: 50.3
+  agent_readiness: 54.1
   band: thin
   in_catalog: true
-  kin_score: 32.2
+  kin_score: 34.1
   mcp: *id020
   name: monday.com
   slug: monday-com
@@ -723,10 +723,10 @@ providers:
   tags: *id021
   url: /providers/monday-com/
 - agent_band: agent-ready
-  agent_readiness: 61.6
+  agent_readiness: 62.8
   band: exemplar
   in_catalog: true
-  kin_score: 78.1
+  kin_score: 78.6
   mcp: *id022
   name: Optimizely
   slug: optimizely
@@ -734,10 +734,10 @@ providers:
   tags: *id023
   url: /providers/optimizely/
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 52.1
   band: exemplar
   in_catalog: true
-  kin_score: 88.0
+  kin_score: 88.6
   mcp: *id024
   name: Salesforce
   slug: salesforce
@@ -745,10 +745,10 @@ providers:
   tags: *id025
   url: /providers/salesforce/
 - agent_band: agent-ready
-  agent_readiness: 42.3
+  agent_readiness: 42.4
   band: strong
   in_catalog: true
-  kin_score: 61.9
+  kin_score: 62.8
   mcp: *id026
   name: ServiceNow
   slug: servicenow
@@ -759,7 +759,7 @@ providers:
   agent_readiness: 25.6
   band: thin
   in_catalog: true
-  kin_score: 32.4
+  kin_score: 31.1
   mcp: *id028
   name: Wootric
   slug: wootric
@@ -767,10 +767,10 @@ providers:
   tags: *id029
   url: /providers/wootric/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 36.8
   band: strong
   in_catalog: true
-  kin_score: 54.7
+  kin_score: 62.0
   mcp: *id030
   name: Workday
   slug: workday

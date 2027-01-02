@@ -82,10 +82,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id004
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -143,10 +143,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id006
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -174,10 +174,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.7
+    agent_readiness: 43.5
     band: developing
     in_catalog: true
-    kin_score: 51.3
+    kin_score: 54.1
     mcp: &id008
       status: none
     slug: google-play
@@ -207,7 +207,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.1
+    kin_score: 15.4
     mcp: &id002
       status: none
     slug: apache-fineract
@@ -235,7 +235,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.1
+  kin_score: 15.4
   mcp: *id002
   name: Apache Fineract (Mifos platform)
   slug: apache-fineract
@@ -243,10 +243,10 @@ providers:
   tags: *id003
   url: /providers/apache-fineract/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id004
   name: Firebase Analytics
   slug: google-firebase
@@ -254,10 +254,10 @@ providers:
   tags: *id005
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id006
   name: Google Maps
   slug: google-maps
@@ -265,10 +265,10 @@ providers:
   tags: *id007
   url: /providers/google-maps/
 - agent_band: agent-ready
-  agent_readiness: 38.7
+  agent_readiness: 43.5
   band: developing
   in_catalog: true
-  kin_score: 51.3
+  kin_score: 54.1
   mcp: *id008
   name: Google Play (Integrity, In-App Review, In-App Update)
   slug: google-play

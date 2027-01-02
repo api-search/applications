@@ -94,10 +94,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id003
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -125,10 +125,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id005
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -171,10 +171,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.7
-    band: strong
+    agent_readiness: 46.9
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 67.1
     mcp: &id009
       source: https://docs.mixpanel.com/docs/features/mcp
       status: verified
@@ -202,10 +202,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id002
     agent_band: agent-ready
-    agent_readiness: 53.6
+    agent_readiness: 52.1
     band: exemplar
     in_catalog: true
-    kin_score: 88.0
+    kin_score: 88.6
     mcp: &id011
       source: https://github.com/salesforcecli/mcp
       status: verified
@@ -233,10 +233,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.3
+    agent_readiness: 54.1
     band: exemplar
     in_catalog: true
-    kin_score: 77.6
+    kin_score: 76.8
     mcp: &id013
       status: none
     slug: salesforce-marketing-cloud
@@ -262,11 +262,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.3
+    agent_band: agent-ready
+    agent_readiness: 32.2
     band: exemplar
     in_catalog: true
-    kin_score: 76.0
+    kin_score: 77.1
     mcp: &id007
       source: https://github.com/microsoft/powerbi-modeling-mcp
       status: verified
@@ -309,10 +309,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 55.0
-    band: developing
+    agent_readiness: 54.4
+    band: strong
     in_catalog: true
-    kin_score: 49.9
+    kin_score: 56.0
     mcp: &id015
       source: https://github.com/tableau/tableau-mcp
       status: verified
@@ -338,10 +338,10 @@ noindex: false
 permalink: /applications/forms-surveys/surveymonkey/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id003
   name: AppsFlyer
   slug: appsflyer
@@ -349,21 +349,21 @@ providers:
   tags: *id004
   url: /providers/appsflyer/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id005
   name: Google CrashLytics
   slug: google-firebase
   status: profiled
   tags: *id006
   url: /providers/google-firebase/
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.2
   band: exemplar
   in_catalog: true
-  kin_score: 76.0
+  kin_score: 77.1
   mcp: *id007
   name: Microsoft Power BI
   slug: power-bi
@@ -371,10 +371,10 @@ providers:
   tags: *id008
   url: /providers/power-bi/
 - agent_band: agent-ready
-  agent_readiness: 47.7
-  band: strong
+  agent_readiness: 46.9
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 67.1
   mcp: *id009
   name: Mixpanel
   slug: mixpanel
@@ -382,10 +382,10 @@ providers:
   tags: *id010
   url: /providers/mixpanel/
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 52.1
   band: exemplar
   in_catalog: true
-  kin_score: 88.0
+  kin_score: 88.6
   mcp: *id011
   name: Salesforce Audience Studio (Krux)
   slug: salesforce
@@ -393,10 +393,10 @@ providers:
   tags: *id012
   url: /providers/salesforce/
 - agent_band: agent-ready
-  agent_readiness: 52.3
+  agent_readiness: 54.1
   band: exemplar
   in_catalog: true
-  kin_score: 77.6
+  kin_score: 76.8
   mcp: *id013
   name: Salesforce Marketing Cloud
   slug: salesforce-marketing-cloud
@@ -404,10 +404,10 @@ providers:
   tags: *id014
   url: /providers/salesforce-marketing-cloud/
 - agent_band: agent-ready
-  agent_readiness: 55.0
-  band: developing
+  agent_readiness: 54.4
+  band: strong
   in_catalog: true
-  kin_score: 49.9
+  kin_score: 56.0
   mcp: *id015
   name: tableau
   slug: tableau

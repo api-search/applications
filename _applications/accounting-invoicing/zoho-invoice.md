@@ -91,10 +91,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id017
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -122,10 +122,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.4
-    band: thin
+    agent_readiness: 28.4
+    band: developing
     in_catalog: true
-    kin_score: 35.5
+    kin_score: 45.8
     mcp: &id001
       source: https://github.com/AuthorizeNet/authorize-net-mcp
       status: verified
@@ -153,10 +153,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.6
+    agent_readiness: 56.0
     band: developing
     in_catalog: true
-    kin_score: 44.7
+    kin_score: 45.6
     mcp: &id003
       status: none
     slug: braintree
@@ -186,7 +186,7 @@ integrations:
     agent_readiness: 27.2
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 47.1
     mcp: &id005
       status: none
     slug: csg
@@ -213,10 +213,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id007
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -244,10 +244,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 46.6
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 74.7
     mcp: &id009
       source: https://github.com/gemini-cli-extensions/workspace
       status: verified
@@ -275,10 +275,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_readiness: 42.5
     band: exemplar
     in_catalog: true
-    kin_score: 76.1
+    kin_score: 75.5
     mcp: &id011
       source: https://github.com/microsoft/mcp
       status: verified
@@ -305,11 +305,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id013
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -337,10 +337,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id015
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -368,10 +368,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 61.5
+    agent_readiness: 65.3
     band: exemplar
     in_catalog: true
-    kin_score: 78.2
+    kin_score: 75.7
     mcp: &id019
       source: https://developer.squareup.com/docs/mcp
       status: verified
@@ -399,7 +399,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -433,7 +433,7 @@ integrations:
     agent_readiness: 37.3
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 35.0
     mcp: &id023
       status: none
     slug: verifone
@@ -460,10 +460,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id025
       source: https://zapier.com/mcp
       status: verified
@@ -491,10 +491,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 10.6
+    agent_readiness: 11.8
     band: emerging
     in_catalog: true
-    kin_score: 25.9
+    kin_score: 26.1
     mcp: &id027
       source: https://www.zoho.com/us/payments/developerdocs/mcp
       status: verified
@@ -520,10 +520,10 @@ noindex: false
 permalink: /applications/accounting-invoicing/zoho-invoice/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 25.4
-  band: thin
+  agent_readiness: 28.4
+  band: developing
   in_catalog: true
-  kin_score: 35.5
+  kin_score: 45.8
   mcp: *id001
   name: Authorize.net
   slug: authorizenet
@@ -531,10 +531,10 @@ providers:
   tags: *id002
   url: /providers/authorizenet/
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 56.0
   band: developing
   in_catalog: true
-  kin_score: 44.7
+  kin_score: 45.6
   mcp: *id003
   name: Braintree
   slug: braintree
@@ -545,7 +545,7 @@ providers:
   agent_readiness: 27.2
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 47.1
   mcp: *id005
   name: CSG Forte
   slug: csg
@@ -553,10 +553,10 @@ providers:
   tags: *id006
   url: /providers/csg/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id007
   name: Gmail
   slug: google-gmail
@@ -564,10 +564,10 @@ providers:
   tags: *id008
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 46.6
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 74.7
   mcp: *id009
   name: Google Workspace
   slug: google-workspace
@@ -575,21 +575,21 @@ providers:
   tags: *id010
   url: /providers/google-workspace/
 - agent_band: agent-ready
-  agent_readiness: 36.3
+  agent_readiness: 42.5
   band: exemplar
   in_catalog: true
-  kin_score: 76.1
+  kin_score: 75.5
   mcp: *id011
   name: Microsoft 365
   slug: microsoft-365
   status: profiled
   tags: *id012
   url: /providers/microsoft-365/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id013
   name: PayPal
   slug: paypal
@@ -597,10 +597,10 @@ providers:
   tags: *id014
   url: /providers/paypal/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id015
   name: QuickBooks Online
   slug: quickbooks
@@ -608,10 +608,10 @@ providers:
   tags: *id016
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id017
   name: Sentry
   slug: sentry-system
@@ -619,10 +619,10 @@ providers:
   tags: *id018
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 61.5
+  agent_readiness: 65.3
   band: exemplar
   in_catalog: true
-  kin_score: 78.2
+  kin_score: 75.7
   mcp: *id019
   name: Square
   slug: square
@@ -630,7 +630,7 @@ providers:
   tags: *id020
   url: /providers/square/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -644,7 +644,7 @@ providers:
   agent_readiness: 37.3
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 35.0
   mcp: *id023
   name: Verifone (2Checkout)
   slug: verifone
@@ -652,10 +652,10 @@ providers:
   tags: *id024
   url: /providers/verifone/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id025
   name: Zapier
   slug: zapier
@@ -663,10 +663,10 @@ providers:
   tags: *id026
   url: /providers/zapier/
 - agent_band: agent-aware
-  agent_readiness: 10.6
+  agent_readiness: 11.8
   band: emerging
   in_catalog: true
-  kin_score: 25.9
+  kin_score: 26.1
   mcp: *id027
   name: Zoho Payments
   slug: zoho-payments

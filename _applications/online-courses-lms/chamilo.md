@@ -95,10 +95,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 84.3
     mcp: &id001
       status: none
     slug: amazon-ses
@@ -125,10 +125,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id003
       source: https://github.com/microsoft/mcp
       status: verified
@@ -159,7 +159,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.5
+    kin_score: 11.7
     mcp: &id005
       status: none
     slug: bigbluebutton
@@ -186,10 +186,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.4
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 81.3
+    kin_score: 81.0
     mcp: &id007
       source: https://developers.brevo.com/docs/mcp-protocol
       status: verified
@@ -216,11 +216,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id009
       status: none
     slug: facebook
@@ -247,10 +247,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id011
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -278,10 +278,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id013
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -309,10 +309,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.3
-    band: thin
+    agent_readiness: 18.0
+    band: developing
     in_catalog: true
-    kin_score: 35.3
+    kin_score: 48.4
     mcp: &id015
       status: none
     slug: keycloak
@@ -339,10 +339,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.9
+    agent_readiness: 23.9
     band: developing
     in_catalog: true
-    kin_score: 50.5
+    kin_score: 52.2
     mcp: &id017
       source: https://github.com/mailgun/mailjet-mcp-server
       status: verified
@@ -370,10 +370,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id019
       status: none
     slug: microsoft-entra
@@ -400,10 +400,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.0
+    agent_readiness: 42.6
     band: exemplar
     in_catalog: true
-    kin_score: 69.7
+    kin_score: 70.1
     mcp: &id021
       source: https://github.com/microsoft/mcp
       status: verified
@@ -457,7 +457,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -486,10 +486,10 @@ noindex: false
 permalink: /applications/online-courses-lms/chamilo/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 84.3
   mcp: *id001
   name: Amazon SES
   slug: amazon-ses
@@ -497,10 +497,10 @@ providers:
   tags: *id002
   url: /providers/amazon-ses/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id003
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -511,7 +511,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.5
+  kin_score: 11.7
   mcp: *id005
   name: BigBlueButton
   slug: bigbluebutton
@@ -519,21 +519,21 @@ providers:
   tags: *id006
   url: /providers/bigbluebutton/
 - agent_band: agent-ready
-  agent_readiness: 56.4
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 81.3
+  kin_score: 81.0
   mcp: *id007
   name: Brevo
   slug: brevo
   status: profiled
   tags: *id008
   url: /providers/brevo/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id009
   name: Facebook
   slug: facebook
@@ -541,10 +541,10 @@ providers:
   tags: *id010
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id011
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -552,10 +552,10 @@ providers:
   tags: *id012
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id013
   name: Google Maps
   slug: google-maps
@@ -563,10 +563,10 @@ providers:
   tags: *id014
   url: /providers/google-maps/
 - agent_band: agent-aware
-  agent_readiness: 17.3
-  band: thin
+  agent_readiness: 18.0
+  band: developing
   in_catalog: true
-  kin_score: 35.3
+  kin_score: 48.4
   mcp: *id015
   name: Keycloak
   slug: keycloak
@@ -574,10 +574,10 @@ providers:
   tags: *id016
   url: /providers/keycloak/
 - agent_band: agent-aware
-  agent_readiness: 22.9
+  agent_readiness: 23.9
   band: developing
   in_catalog: true
-  kin_score: 50.5
+  kin_score: 52.2
   mcp: *id017
   name: Mailjet
   slug: mailjet
@@ -585,10 +585,10 @@ providers:
   tags: *id018
   url: /providers/mailjet/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id019
   name: Microsoft
   slug: microsoft-entra
@@ -596,10 +596,10 @@ providers:
   tags: *id020
   url: /providers/microsoft-entra/
 - agent_band: agent-ready
-  agent_readiness: 39.0
+  agent_readiness: 42.6
   band: exemplar
   in_catalog: true
-  kin_score: 69.7
+  kin_score: 70.1
   mcp: *id021
   name: Microsoft Graph
   slug: microsoft-graph
@@ -618,7 +618,7 @@ providers:
   tags: *id024
   url: null
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

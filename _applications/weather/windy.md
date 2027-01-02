@@ -59,10 +59,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id001
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -89,11 +89,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id007
       status: none
     slug: facebook
@@ -123,7 +123,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.4
+    kin_score: 3.9
     mcp: &id003
       status: none
     slug: deutscher-wetterdienst
@@ -150,10 +150,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
+    agent_readiness: 35.1
     band: developing
     in_catalog: true
-    kin_score: 50.2
+    kin_score: 50.8
     mcp: &id005
       status: none
     slug: ecmwf
@@ -183,7 +183,7 @@ integrations:
     agent_readiness: 15.9
     band: emerging
     in_catalog: true
-    kin_score: 24.6
+    kin_score: 25.4
     mcp: &id009
       status: none
     slug: meteoblue
@@ -210,10 +210,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.1
-    band: thin
+    agent_readiness: 38.2
+    band: developing
     in_catalog: true
-    kin_score: 38.9
+    kin_score: 47.8
     mcp: &id011
       status: unknown
     slug: noaa-gov
@@ -238,10 +238,10 @@ noindex: false
 permalink: /applications/weather/windy/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id001
   name: AppsFlyer
   slug: appsflyer
@@ -252,7 +252,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.4
+  kin_score: 3.9
   mcp: *id003
   name: DWD (ICON-EU)
   slug: deutscher-wetterdienst
@@ -260,21 +260,21 @@ providers:
   tags: *id004
   url: /providers/deutscher-wetterdienst/
 - agent_band: agent-ready
-  agent_readiness: 34.9
+  agent_readiness: 35.1
   band: developing
   in_catalog: true
-  kin_score: 50.2
+  kin_score: 50.8
   mcp: *id005
   name: ECMWF
   slug: ecmwf
   status: profiled
   tags: *id006
   url: /providers/ecmwf/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id007
   name: Facebook Analytics / Login / Share
   slug: facebook
@@ -285,7 +285,7 @@ providers:
   agent_readiness: 15.9
   band: emerging
   in_catalog: true
-  kin_score: 24.6
+  kin_score: 25.4
   mcp: *id009
   name: Meteoblue (NEMS)
   slug: meteoblue
@@ -293,10 +293,10 @@ providers:
   tags: *id010
   url: /providers/meteoblue/
 - agent_band: agent-ready
-  agent_readiness: 32.1
-  band: thin
+  agent_readiness: 38.2
+  band: developing
   in_catalog: true
-  kin_score: 38.9
+  kin_score: 47.8
   mcp: *id011
   name: NOAA (GFS)
   slug: noaa-gov

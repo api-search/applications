@@ -2689,13 +2689,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 61.8
+      agent_readiness: 46.5
       apps:
       - Canvas LMS
       - LearnWorlds
       band: strong
       in_catalog: true
-      kin_score: 66.1
+      kin_score: 65.0
       mcp:
         source: https://github.com/WebexSamples/webex-messaging-mcp-server
         status: verified
@@ -2719,7 +2719,7 @@ stack:
       - Moodle
       band: emerging
       in_catalog: true
-      kin_score: 11.5
+      kin_score: 11.7
       mcp:
         status: none
       name: BigBlueButton
@@ -2736,13 +2736,13 @@ stack:
       tier: observed
       url: /providers/bigbluebutton/
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - LearnWorlds
       - Thinkific
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -2777,12 +2777,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - LearnWorlds
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -2798,12 +2798,12 @@ stack:
       tier: declared
       url: /providers/microsoft-teams/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - LearnWorlds
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 55.6
       mcp:
         status: none
       name: Google Meet
@@ -2827,13 +2827,13 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 45.5
       apps:
       - Canvas LMS
       - Moodle
       band: exemplar
       in_catalog: true
-      kin_score: 73.2
+      kin_score: 76.0
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2850,34 +2850,13 @@ stack:
       - Drives
       tier: observed
       url: /providers/google-drive/
-    - agent_band: agent-aware
-      agent_readiness: 25.9
-      apps:
-      - Moodle
-      band: developing
-      in_catalog: true
-      kin_score: 50.9
-      mcp:
-        status: none
-      name: OneDrive
-      slug: microsoft-onedrive
-      sources:
-      - https://github.com/moodle/moodle/tree/main/public/repository
-      status: profiled
-      tags:
-      - Cloud Storage
-      - File
-      - File Storage
-      - Microsoft
-      tier: observed
-      url: /providers/microsoft-onedrive/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Moodle
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -2894,12 +2873,12 @@ stack:
       tier: observed
       url: /providers/dropbox/
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 27.1
       apps:
       - Moodle
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.7
+      kin_score: 60.5
       mcp:
         status: none
       name: Nextcloud
@@ -2914,6 +2893,27 @@ stack:
       - Self-Hosted
       tier: observed
       url: /providers/nextcloud/
+    - agent_band: agent-aware
+      agent_readiness: 28.4
+      apps:
+      - Moodle
+      band: developing
+      in_catalog: true
+      kin_score: 54.1
+      mcp:
+        status: none
+      name: OneDrive
+      slug: microsoft-onedrive
+      sources:
+      - https://github.com/moodle/moodle/tree/main/public/repository
+      status: profiled
+      tags:
+      - Cloud Storage
+      - File
+      - File Storage
+      - Microsoft
+      tier: observed
+      url: /providers/microsoft-onedrive/
   - capability:
       attribution: API Evangelist extension
       id: AE-170.10.10
@@ -2929,7 +2929,7 @@ stack:
       - Moodle
       band: thin
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 38.1
       mcp:
         source: https://developer.vimeo.com/api/mcp-server
         status: documented
@@ -2947,12 +2947,12 @@ stack:
       tier: observed
       url: /providers/vimeo/
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Moodle
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp: &id001
         status: none
       name: YouTube
@@ -2968,12 +2968,12 @@ stack:
       tier: observed
       url: /providers/youtube/
     - agent_band: agent-aware
-      agent_readiness: 20.9
+      agent_readiness: 28.2
       apps:
       - Canvas LMS
       band: developing
       in_catalog: true
-      kin_score: 41.6
+      kin_score: 52.2
       mcp:
         source: https://github.com/kaltura/mcp-events
         status: verified
@@ -2990,12 +2990,12 @@ stack:
       tier: observed
       url: /providers/kaltura/
     - agent_band: agent-ready
-      agent_readiness: 40.6
+      agent_readiness: 57.2
       apps:
       - LearnWorlds
       band: exemplar
       in_catalog: true
-      kin_score: 75.5
+      kin_score: 76.2
       mcp:
         source: https://docs.wistia.com/docs/mcp-server-guide
         status: documented
@@ -3020,12 +3020,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Moodle
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp: *id001
       name: YouTube
       slug: youtube
@@ -3035,13 +3035,13 @@ stack:
       tags: *id002
       tier: observed
       url: /providers/youtube/
-    - agent_band: agent-aware
-      agent_readiness: 25.1
+    - agent_band: agent-ready
+      agent_readiness: 29.9
       apps:
       - Moodle
       band: developing
       in_catalog: true
-      kin_score: 49.1
+      kin_score: 47.4
       mcp:
         status: none
       name: Flickr
@@ -3062,7 +3062,7 @@ stack:
       - Thinkific
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 23.2
       mcp:
         status: none
       name: iorad
@@ -3083,7 +3083,7 @@ stack:
       - Thinkific
       band: emerging
       in_catalog: true
-      kin_score: 19.0
+      kin_score: 19.4
       mcp:
         status: none
       name: ThingLink
@@ -3106,34 +3106,13 @@ stack:
       url: /capabilities/graduation-credentialing/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 30.4
-      apps:
-      - LearnWorlds
-      band: thin
-      in_catalog: true
-      kin_score: 28.5
-      mcp:
-        status: none
-      name: Credly
-      slug: credly
-      sources:
-      - https://www.learnworlds.com/integrations/
-      status: profiled
-      tags:
-      - Badging
-      - Certification
-      - Digital Credentials
-      - Open Badges
-      tier: declared
-      url: /providers/credly/
     - agent_band: agent-aware
-      agent_readiness: 26.8
+      agent_readiness: 27.8
       apps:
       - LearnWorlds
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 51.5
       mcp:
         status: none
       name: Accredible
@@ -3148,6 +3127,27 @@ stack:
       - Open Badges
       tier: declared
       url: /providers/accredible/
+    - agent_band: agent-ready
+      agent_readiness: 35.3
+      apps:
+      - LearnWorlds
+      band: thin
+      in_catalog: true
+      kin_score: 29.9
+      mcp:
+        status: none
+      name: Credly
+      slug: credly
+      sources:
+      - https://www.learnworlds.com/integrations/
+      status: profiled
+      tags:
+      - Badging
+      - Certification
+      - Digital Credentials
+      - Open Badges
+      tier: declared
+      url: /providers/credly/
   - capability:
       attribution: Turbo EA
       id: BC-4790.30
@@ -3157,12 +3157,12 @@ stack:
       via_parent: Educational Content & Learning Resource Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.0
+      agent_readiness: 28.7
       apps:
       - Moodle
       band: developing
       in_catalog: true
-      kin_score: 49.8
+      kin_score: 50.5
       mcp:
         status: none
       name: Wikimedia Commons
@@ -3183,7 +3183,7 @@ stack:
       - Moodle
       band: minimal
       in_catalog: true
-      kin_score: 4.1
+      kin_score: 3.3
       mcp:
         status: unknown
       name: MERLOT
@@ -3212,7 +3212,7 @@ stack:
       - Canvas LMS
       band: thin
       in_catalog: true
-      kin_score: 38.5
+      kin_score: 33.6
       mcp:
         status: none
       name: Turnitin
@@ -3256,9 +3256,9 @@ stack:
       agent_readiness: 3.5
       apps:
       - Canvas LMS
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 17.5
+      kin_score: 10.7
       mcp:
         status: unknown
       name: Diigo
@@ -3330,8 +3330,8 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Canvas LMS
       - Chamilo
@@ -3340,7 +3340,7 @@ stack:
       - Udemy
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id003
         status: none
       name: Facebook
@@ -3358,14 +3358,14 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Canvas LMS
       - Chamilo
       - Moodle
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft
@@ -3383,13 +3383,13 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Canvas LMS
       - Moodle
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -3406,13 +3406,13 @@ stack:
       tier: observed
       url: /providers/linkedin/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Canvas LMS
       - Moodle
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -3429,13 +3429,13 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 34.4
       apps:
       - Canvas LMS
       - Moodle
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 42.6
       mcp:
         status: none
       name: Clever
@@ -3452,12 +3452,12 @@ stack:
       tier: observed
       url: /providers/clever/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Canvas LMS
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -3474,12 +3474,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Canvas LMS
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Sign in with Apple
@@ -3495,12 +3495,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-aware
-      agent_readiness: 17.3
+      agent_readiness: 18.0
       apps:
       - Chamilo
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.3
+      kin_score: 48.4
       mcp:
         status: none
       name: Keycloak
@@ -3524,13 +3524,13 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - LearnWorlds
       - Open edX
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -3547,13 +3547,13 @@ stack:
       tier: observed
       url: /providers/mailchimp/
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 64.0
       apps:
       - LearnWorlds
       - Thinkific
       band: exemplar
       in_catalog: true
-      kin_score: 80.4
+      kin_score: 80.1
       mcp:
         status: none
       name: Kit
@@ -3570,12 +3570,12 @@ stack:
       tier: declared
       url: /providers/convertkit/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 32.9
       apps:
       - Open edX
       band: developing
       in_catalog: true
-      kin_score: 50.4
+      kin_score: 49.7
       mcp:
         status: none
       name: Sailthru
@@ -3596,7 +3596,7 @@ stack:
       - LearnWorlds
       band: exemplar
       in_catalog: true
-      kin_score: 81.1
+      kin_score: 80.8
       mcp:
         source: https://developers.activecampaign.com/page/mcp
         status: documented
@@ -3613,55 +3613,12 @@ stack:
       tier: declared
       url: /providers/activecampaign/
     - agent_band: agent-ready
-      agent_readiness: 48.9
+      agent_readiness: 54.5
       apps:
       - LearnWorlds
       band: exemplar
       in_catalog: true
-      kin_score: 74.7
-      mcp:
-        status: none
-      name: GetResponse
-      slug: getresponse
-      sources:
-      - https://www.learnworlds.com/integrations/
-      status: profiled
-      tags:
-      - Email Marketing
-      - Landing Pages
-      - Marketing Automation
-      - Webinars
-      tier: declared
-      url: /providers/getresponse/
-    - agent_band: agent-ready
-      agent_readiness: 41.8
-      apps:
-      - LearnWorlds
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.7
-      mcp:
-        source: https://github.com/aweber/aweber-mcp
-        status: verified
-      name: AWeber
-      slug: aweber
-      sources:
-      - https://www.learnworlds.com/integrations/
-      status: profiled
-      tags:
-      - Email
-      - Email Marketing
-      - Marketing Automation
-      - Newsletters
-      tier: declared
-      url: /providers/aweber/
-    - agent_band: agent-ready
-      agent_readiness: 53.4
-      apps:
-      - LearnWorlds
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.4
+      kin_score: 72.3
       mcp:
         source: https://developers.mailerlite.com/
         status: documented
@@ -3678,12 +3635,55 @@ stack:
       tier: declared
       url: /providers/mailerlite/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 41.3
       apps:
       - LearnWorlds
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 71.1
+      mcp:
+        source: https://github.com/aweber/aweber-mcp
+        status: verified
+      name: AWeber
+      slug: aweber
+      sources:
+      - https://www.learnworlds.com/integrations/
+      status: profiled
+      tags:
+      - Email
+      - Email Marketing
+      - Marketing Automation
+      - Newsletters
+      tier: declared
+      url: /providers/aweber/
+    - agent_band: agent-ready
+      agent_readiness: 53.3
+      apps:
+      - LearnWorlds
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.3
+      mcp:
+        status: none
+      name: GetResponse
+      slug: getresponse
+      sources:
+      - https://www.learnworlds.com/integrations/
+      status: profiled
+      tags:
+      - Email Marketing
+      - Landing Pages
+      - Marketing Automation
+      - Webinars
+      tier: declared
+      url: /providers/getresponse/
+    - agent_band: agent-ready
+      agent_readiness: 33.3
+      apps:
+      - LearnWorlds
+      band: strong
+      in_catalog: true
+      kin_score: 64.4
       mcp:
         status: none
       name: Constant Contact
@@ -3698,13 +3698,13 @@ stack:
       - Event
       tier: declared
       url: /providers/constant-contact/
-    - agent_band: agent-ready
-      agent_readiness: 33.6
+    - agent_band: agent-aware
+      agent_readiness: 25.2
       apps:
       - LearnWorlds
       band: strong
       in_catalog: true
-      kin_score: 60.3
+      kin_score: 60.7
       mcp:
         status: none
       name: Moosend
@@ -3727,8 +3727,8 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Coursera
       - LearnWorlds
@@ -3736,7 +3736,7 @@ stack:
       - Udemy
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook Analytics
       slug: facebook
@@ -3749,12 +3749,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 30.7
+      agent_readiness: 33.7
       apps:
       - LearnWorlds
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 71.2
       mcp:
         status: none
       name: Google Search
@@ -3770,12 +3770,12 @@ stack:
       tier: declared
       url: /providers/google-search-console/
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 37.5
       apps:
       - LearnWorlds
       band: strong
       in_catalog: true
-      kin_score: 61.4
+      kin_score: 61.5
       mcp:
         status: none
       name: Refersion
@@ -3796,7 +3796,7 @@ stack:
       - LearnWorlds
       band: developing
       in_catalog: true
-      kin_score: 53.1
+      kin_score: 52.9
       mcp:
         status: none
       name: OptinMonster
@@ -3817,7 +3817,7 @@ stack:
       - LearnWorlds
       band: thin
       in_catalog: true
-      kin_score: 36.5
+      kin_score: 37.1
       mcp:
         status: none
       name: ReferralCandy
@@ -3838,7 +3838,7 @@ stack:
       - LearnWorlds
       band: emerging
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 18.3
       mcp:
         status: unknown
       name: BDOW!
@@ -3859,13 +3859,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - LearnWorlds
       - Thinkific
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -3883,12 +3883,12 @@ stack:
       tier: declared
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Udemy
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -3905,12 +3905,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 34.3
       apps:
       - Canvas LMS
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 58.1
       mcp:
         source: https://support.pendo.io/hc/en-us/articles/41102236924955
         status: verified
@@ -3927,12 +3927,12 @@ stack:
       tier: observed
       url: /providers/pendoio/
     - agent_band: agent-ready
-      agent_readiness: 47.7
+      agent_readiness: 46.9
       apps:
       - LearnWorlds
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -3949,12 +3949,12 @@ stack:
       tier: declared
       url: /providers/mixpanel/
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.9
       apps:
       - LearnWorlds
       band: thin
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 39.0
       mcp:
         source: https://developer.fullstory.com/mcp/introduction/
         status: documented
@@ -3974,9 +3974,9 @@ stack:
       agent_readiness: 27.3
       apps:
       - LearnWorlds
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 27.7
       mcp:
         status: none
       name: Hotjar
@@ -3997,7 +3997,7 @@ stack:
       - LearnWorlds
       band: emerging
       in_catalog: true
-      kin_score: 24.2
+      kin_score: 24.4
       mcp:
         source: https://mouseflow.com/platform/ai/mcp-server/
         status: verified
@@ -4016,7 +4016,7 @@ stack:
       - LearnWorlds
       band: emerging
       in_catalog: true
-      kin_score: 22.9
+      kin_score: 23.0
       mcp:
         source: https://docs.fullsession.io/mcp-server
         status: verified
@@ -4041,7 +4041,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Chamilo
       - LearnWorlds
@@ -4064,14 +4064,14 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - LearnWorlds
       - Moodle
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -4089,12 +4089,12 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-native
-      agent_readiness: 49.8
+      agent_readiness: 54.7
       apps:
       - LearnWorlds
       band: strong
       in_catalog: true
-      kin_score: 62.1
+      kin_score: 63.0
       mcp:
         status: none
       name: Bancontact
@@ -4109,13 +4109,13 @@ stack:
       - E-Commerce
       tier: declared
       url: /providers/bancontact/
-    - agent_band: agent-aware
-      agent_readiness: 26.3
+    - agent_band: agent-ready
+      agent_readiness: 32.1
       apps:
       - LearnWorlds
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.9
+      kin_score: 48.5
       mcp:
         status: none
       name: Przelewy24
@@ -4136,7 +4136,7 @@ stack:
       - LearnWorlds
       band: minimal
       in_catalog: true
-      kin_score: 5.8
+      kin_score: 6.2
       mcp:
         status: unknown
       name: iDEAL
@@ -4160,12 +4160,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - LearnWorlds
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -4181,12 +4181,12 @@ stack:
       tier: declared
       url: /providers/zendesk/
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - LearnWorlds
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -4203,33 +4203,12 @@ stack:
       tier: declared
       url: /providers/intercom/
     - agent_band: agent-aware
-      agent_readiness: 16.9
+      agent_readiness: 20.6
       apps:
       - LearnWorlds
       band: thin
       in_catalog: true
-      kin_score: 36.3
-      mcp:
-        status: none
-      name: Tawk.to
-      slug: tawk-to
-      sources:
-      - https://www.learnworlds.com/integrations/
-      status: profiled
-      tags:
-      - Company
-      - Customer Service
-      - FreeSoftware
-      - Live Chat
-      tier: declared
-      url: /providers/tawk-to/
-    - agent_band: agent-aware
-      agent_readiness: 23.4
-      apps:
-      - LearnWorlds
-      band: thin
-      in_catalog: true
-      kin_score: 36.2
+      kin_score: 36.6
       mcp:
         status: none
       name: Freshchat
@@ -4244,13 +4223,34 @@ stack:
       - Live Chat
       tier: declared
       url: /providers/freshchat/
-    - agent_band: agent-ready
-      agent_readiness: 42.4
+    - agent_band: agent-aware
+      agent_readiness: 16.9
       apps:
       - LearnWorlds
       band: thin
       in_catalog: true
-      kin_score: 31.3
+      kin_score: 35.1
+      mcp:
+        status: none
+      name: Tawk.to
+      slug: tawk-to
+      sources:
+      - https://www.learnworlds.com/integrations/
+      status: profiled
+      tags:
+      - Company
+      - Customer Service
+      - Free Software
+      - Live Chat
+      tier: declared
+      url: /providers/tawk-to/
+    - agent_band: agent-ready
+      agent_readiness: 43.2
+      apps:
+      - LearnWorlds
+      band: thin
+      in_catalog: true
+      kin_score: 32.8
       mcp:
         status: none
       name: Olark
@@ -4271,7 +4271,7 @@ stack:
       - Thinkific
       band: emerging
       in_catalog: true
-      kin_score: 22.4
+      kin_score: 22.6
       mcp:
         status: none
       name: JivoChat
@@ -4295,14 +4295,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Canvas LMS
       - Coursera
       - Udemy
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id007
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -4321,12 +4321,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Canvas LMS
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -4343,12 +4343,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - Canvas LMS
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -4373,13 +4373,13 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - Chamilo
       - Open edX
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -4396,12 +4396,12 @@ stack:
       tier: observed
       url: /providers/amazon-ses/
     - agent_band: agent-ready
-      agent_readiness: 56.4
+      agent_readiness: 58.9
       apps:
       - Chamilo
       band: exemplar
       in_catalog: true
-      kin_score: 81.3
+      kin_score: 81.0
       mcp:
         source: https://developers.brevo.com/docs/mcp-protocol
         status: verified
@@ -4418,12 +4418,12 @@ stack:
       tier: observed
       url: /providers/brevo/
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - Chamilo
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 70.1
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -4440,12 +4440,12 @@ stack:
       tier: observed
       url: /providers/microsoft-graph/
     - agent_band: agent-aware
-      agent_readiness: 22.9
+      agent_readiness: 23.9
       apps:
       - Chamilo
       band: developing
       in_catalog: true
-      kin_score: 50.5
+      kin_score: 52.2
       mcp:
         source: https://github.com/mailgun/mailjet-mcp-server
         status: verified
@@ -4470,13 +4470,13 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - LearnWorlds
       - Thinkific
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -4493,13 +4493,13 @@ stack:
       - iPaaS
       tier: declared
       url: /providers/zapier/
-    - agent_band: agent-ready
-      agent_readiness: 28.9
+    - agent_band: agent-aware
+      agent_readiness: 28.4
       apps:
       - LearnWorlds
       band: developing
       in_catalog: true
-      kin_score: 53.6
+      kin_score: 53.0
       mcp:
         status: none
       name: Pabbly
@@ -4520,7 +4520,7 @@ stack:
       - LearnWorlds
       band: developing
       in_catalog: true
-      kin_score: 45.4
+      kin_score: 45.7
       mcp:
         status: none
       name: Integrately
@@ -4536,12 +4536,12 @@ stack:
       tier: declared
       url: /providers/integrately/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - LearnWorlds
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -4565,14 +4565,14 @@ stack:
       url: /capabilities/asset-storage-tiering/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Canvas LMS
       - Moodle
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4590,12 +4590,12 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Chamilo
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -4612,12 +4612,12 @@ stack:
       tier: observed
       url: /providers/gcp-cloud-storage/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Chamilo
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -4668,7 +4668,7 @@ stack:
       - Thinkific
       band: minimal
       in_catalog: true
-      kin_score: 2.4
+      kin_score: 2.7
       mcp:
         source: https://api-v2.smartarget.online/api/mcp/message
         status: verified
@@ -4710,12 +4710,12 @@ stack:
       via_parent: Consumer Payment Options
     providers:
     - agent_band: agent-native
-      agent_readiness: 45.1
+      agent_readiness: 46.9
       apps:
       - LearnWorlds
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 68.8
       mcp:
         status: none
       name: Klarna
@@ -4736,7 +4736,7 @@ stack:
       - LearnWorlds
       band: minimal
       in_catalog: true
-      kin_score: 9.2
+      kin_score: 9.4
       mcp:
         status: none
       name: Afterpay
@@ -4760,13 +4760,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - LearnWorlds
       - Thinkific
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -4792,12 +4792,12 @@ stack:
       via_parent: Consumer Payment Options
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 40.0
       apps:
       - LearnWorlds
       band: strong
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 66.2
       mcp:
         status: none
       name: Google Pay
@@ -4813,12 +4813,12 @@ stack:
       tier: declared
       url: /providers/google-pay/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 31.6
       apps:
       - LearnWorlds
       band: developing
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 44.9
       mcp:
         status: none
       name: Apple Pay
@@ -4842,13 +4842,13 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - LearnWorlds
       - Thinkific
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -4874,7 +4874,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - LearnWorlds
       band: exemplar
@@ -4890,12 +4890,12 @@ stack:
       tier: declared
       url: /providers/stripe/
     - agent_band: agent-aware
-      agent_readiness: 25.6
+      agent_readiness: 26.6
       apps:
       - LearnWorlds
       band: thin
       in_catalog: true
-      kin_score: 28.5
+      kin_score: 29.9
       mcp:
         status: none
       name: Quaderno
@@ -4919,12 +4919,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.6
+      agent_readiness: 34.7
       apps:
       - Canvas LMS
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 73.7
       mcp:
         status: none
       name: Amazon Kinesis
@@ -4940,12 +4940,12 @@ stack:
       tier: observed
       url: /providers/kinesis/
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 36.9
       apps:
       - Canvas LMS
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 73.3
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4975,7 +4975,7 @@ stack:
       - Udemy
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -4987,23 +4987,27 @@ stack:
       - Company
       tier: observed
       url: /providers/branch-io/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 1.3
       apps:
       - Coursera
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: emerging
+      in_catalog: true
+      kin_score: 24.0
       mcp:
         status: unchecked
       name: Kochava
       slug: kochava
       sources:
       - https://reports.exodus-privacy.eu.org/en/reports/org.coursera.android/latest/
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Advertising
+      - Analytics
+      - Attribution
+      - Marketing
       tier: observed
-      url: null
+      url: /providers/kochava/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.30
@@ -5013,12 +5017,28 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.7
+      agent_readiness: 45.0
+      apps:
+      - Open edX
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.9
+      mcp: *id007
+      name: Firebase
+      slug: google-firebase
+      sources:
+      - https://github.com/openedx/edx-platform/blob/master/requirements/edx/base.txt
+      status: profiled
+      tags: *id008
+      tier: observed
+      url: /providers/google-firebase/
+    - agent_band: agent-ready
+      agent_readiness: 33.0
       apps:
       - Canvas LMS
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 66.4
       mcp: &id009
         source: https://github.com/awslabs/mcp
         status: verified
@@ -5034,22 +5054,6 @@ stack:
       - Notification
       tier: observed
       url: /providers/amazon-sns/
-    - agent_band: agent-ready
-      agent_readiness: 39.9
-      apps:
-      - Open edX
-      band: strong
-      in_catalog: true
-      kin_score: 62.0
-      mcp: *id007
-      name: Firebase
-      slug: google-firebase
-      sources:
-      - https://github.com/openedx/edx-platform/blob/master/requirements/edx/base.txt
-      status: profiled
-      tags: *id008
-      tier: observed
-      url: /providers/google-firebase/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.20.10
@@ -5059,12 +5063,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.7
+      agent_readiness: 33.0
       apps:
       - Moodle
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 66.4
       mcp: *id009
       name: Amazon SNS
       slug: amazon-sns
@@ -5080,7 +5084,7 @@ stack:
       - Moodle
       band: emerging
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 13.8
       mcp:
         status: unknown
       name: Modica
@@ -5104,12 +5108,12 @@ stack:
       via_parent: Content Compliance & Standards Management
     providers:
     - agent_band: agent-native
-      agent_readiness: 44.3
+      agent_readiness: 43.8
       apps:
       - LearnWorlds
       band: strong
       in_catalog: true
-      kin_score: 55.4
+      kin_score: 56.6
       mcp:
         source: https://www.npmjs.com/package/accessflow-mcp-server
         status: verified
@@ -5134,12 +5138,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 44.9
+      agent_readiness: 49.0
       apps:
       - Open edX
       band: exemplar
       in_catalog: true
-      kin_score: 82.3
+      kin_score: 81.9
       mcp:
         source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
         status: verified
@@ -5164,12 +5168,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Chamilo
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -5199,7 +5203,7 @@ stack:
       - Open edX
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -5223,12 +5227,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Thinkific
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -5252,13 +5256,13 @@ stack:
       url: /capabilities/device-ip-location/
       via_parent: Device & IP Location
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.7
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - Open edX
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 33.9
       mcp:
         status: none
       name: MaxMind
@@ -5282,12 +5286,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Udemy
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -5311,12 +5315,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.9
+      agent_readiness: 54.6
       apps:
       - LearnWorlds
       band: thin
       in_catalog: true
-      kin_score: 33.3
+      kin_score: 36.4
       mcp:
         status: none
       name: Weglot
@@ -5340,12 +5344,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-native
-      agent_readiness: 41.0
+      agent_readiness: 43.7
       apps:
       - Canvas LMS
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 84.3
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -5370,12 +5374,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 61.6
+      agent_readiness: 62.8
       apps:
       - Open edX
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.6
       mcp:
         source: https://support.optimizely.com/hc/en-us/articles/45320607594893
         status: documented
@@ -5400,12 +5404,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.4
+      agent_readiness: 50.9
       apps:
       - LearnWorlds
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.5
+      kin_score: 63.4
       mcp:
         source: https://developer.calendly.com/calendly-mcp-server
         status: documented
@@ -5430,12 +5434,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - LearnWorlds
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -5461,13 +5465,13 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 48.3
+      agent_readiness: 40.3
       apps:
       - Canvas LMS
       - Moodle
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.3
+      kin_score: 67.0
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -5484,35 +5488,13 @@ stack:
       - Generative AI
       tier: observed
       url: /providers/amazon-bedrock/
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Moodle
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Anthropic
-      slug: anthropic
-      sources:
-      - https://github.com/moodle/moodle/tree/main/public/ai/provider
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: observed
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Moodle
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -5529,12 +5511,55 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 37.8
+      agent_readiness: 52.5
+      apps:
+      - Moodle
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Anthropic
+      slug: anthropic
+      sources:
+      - https://github.com/moodle/moodle/tree/main/public/ai/provider
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: observed
+      url: /providers/anthropic/
+    - agent_band: agent-ready
+      agent_readiness: 43.2
+      apps:
+      - Moodle
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.3
+      mcp:
+        status: none
+      name: Gemini
+      slug: google-gemini
+      sources:
+      - https://github.com/moodle/moodle/tree/main/public/ai/provider
+      status: profiled
+      tags:
+      - AI Agents
+      - Artificial Intelligence
+      - Code Generation
+      - Embeddings
+      tier: observed
+      url: /providers/google-gemini/
+    - agent_band: agent-ready
+      agent_readiness: 38.8
       apps:
       - Moodle
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.2
       mcp:
         source: https://github.com/microsoft-foundry/mcp-foundry
         status: verified
@@ -5550,34 +5575,13 @@ stack:
       - Generative AI
       tier: observed
       url: /providers/azure-ai-foundry/
-    - agent_band: agent-ready
-      agent_readiness: 35.0
-      apps:
-      - Moodle
-      band: strong
-      in_catalog: true
-      kin_score: 61.7
-      mcp:
-        status: none
-      name: Gemini
-      slug: google-gemini
-      sources:
-      - https://github.com/moodle/moodle/tree/main/public/ai/provider
-      status: profiled
-      tags:
-      - AI Agents
-      - Artificial Intelligence
-      - Code Generation
-      - Embeddings
-      tier: observed
-      url: /providers/google-gemini/
     - agent_band: agent-aware
-      agent_readiness: 22.4
+      agent_readiness: 25.5
       apps:
       - Moodle
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 47.1
       mcp:
         status: none
       name: DeepSeek
@@ -5600,13 +5604,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 41.3
       apps:
       - Moodle
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 50.8
       mcp:
         status: none
       name: Ollama
@@ -5623,19 +5627,19 @@ stack:
       url: /providers/ollama/
   layer: agent
 summary:
-  coverage_pct: 94.8
+  coverage_pct: 95.7
   declared_only: 55
   distinct_providers: 116
-  in_catalog: 110
+  in_catalog: 111
   mcp:
     documented: 7
     none: 57
     unchecked: 6
     verified: 41
   mcp_verified: 41
-  mean_kin_score: 53.7
+  mean_kin_score: 55.8
   observed: 61
-  queued: 6
+  queued: 5
   reference_apps: 8
 title: 'Online Courses & Learning Management: application blueprint'
 ---

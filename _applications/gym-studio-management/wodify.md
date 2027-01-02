@@ -176,7 +176,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 38.3
+    kin_score: 38.9
     mcp: &id001
       status: unchecked
     slug: amcards
@@ -228,11 +228,11 @@ integrations:
     via_parent: Activity & Fitness Tracking
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
+    agent_band: agent-aware
+    agent_readiness: 6.3
     band: emerging
     in_catalog: true
-    kin_score: 11.0
+    kin_score: 19.0
     mcp: &id005
       status: none
     slug: classpass
@@ -259,10 +259,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id007
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -290,10 +290,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id009
       source: https://github.com/google/mcp
       status: verified
@@ -321,10 +321,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id011
       status: none
     slug: mailchimp
@@ -350,11 +350,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id013
       status: none
     slug: facebook
@@ -381,10 +381,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
+    agent_readiness: 39.8
     band: developing
     in_catalog: true
-    kin_score: 48.8
+    kin_score: 48.9
     mcp: &id015
       status: unchecked
     slug: myzone
@@ -392,7 +392,7 @@ integrations:
     tags: &id016
     - Fitness
     - Gym Management
-    - MotivationTechnology
+    - Motivation Technology
     - Wearables
     url: /providers/myzone/
   layer: domain
@@ -411,10 +411,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id017
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -442,10 +442,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 85.0
     mcp: &id019
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
@@ -473,10 +473,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id021
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -504,7 +504,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -535,10 +535,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.9
+    agent_readiness: 48.7
     band: thin
     in_catalog: true
-    kin_score: 34.9
+    kin_score: 36.5
     mcp: &id025
       source: https://www.surveymonkey.com/apps/
       status: documented
@@ -566,10 +566,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.2
+    agent_readiness: 21.1
     band: thin
     in_catalog: true
-    kin_score: 27.0
+    kin_score: 27.5
     mcp: &id027
       status: unchecked
     slug: thankster
@@ -596,10 +596,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 55.0
-    band: developing
+    agent_readiness: 55.6
+    band: strong
     in_catalog: true
-    kin_score: 52.3
+    kin_score: 54.9
     mcp: &id029
       status: unchecked
     slug: truemed
@@ -629,7 +629,7 @@ integrations:
     agent_readiness: 42.6
     band: thin
     in_catalog: true
-    kin_score: 36.0
+    kin_score: 36.6
     mcp: &id031
       source: https://www.typeform.com/developers/mcp
       status: verified
@@ -657,10 +657,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.5
+    agent_readiness: 34.0
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 46.6
     mcp: &id033
       status: unknown
     slug: wellhub
@@ -687,10 +687,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.9
+    agent_readiness: 31.6
     band: developing
     in_catalog: true
-    kin_score: 46.6
+    kin_score: 46.9
     mcp: &id035
       source: https://github.com/WordPress/mcp-adapter
       status: verified
@@ -718,10 +718,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id037
       source: https://zapier.com/mcp
       status: verified
@@ -750,7 +750,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 38.3
+  kin_score: 38.9
   mcp: *id001
   name: AMcards
   slug: amcards
@@ -768,11 +768,11 @@ providers:
   status: queued for profiling
   tags: *id004
   url: null
-- agent_band: human-only
-  agent_readiness: 0.0
+- agent_band: agent-aware
+  agent_readiness: 6.3
   band: emerging
   in_catalog: true
-  kin_score: 11.0
+  kin_score: 19.0
   mcp: *id005
   name: ClassPass
   slug: classpass
@@ -780,10 +780,10 @@ providers:
   tags: *id006
   url: /providers/classpass/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id007
   name: Google Analytics
   slug: google-analytics
@@ -791,10 +791,10 @@ providers:
   tags: *id008
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id009
   name: Google Calendar
   slug: google-calendar
@@ -802,21 +802,21 @@ providers:
   tags: *id010
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id011
   name: Mailchimp
   slug: mailchimp
   status: profiled
   tags: *id012
   url: /providers/mailchimp/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id013
   name: Meta (Pixel, Leads)
   slug: facebook
@@ -824,10 +824,10 @@ providers:
   tags: *id014
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 35.8
+  agent_readiness: 39.8
   band: developing
   in_catalog: true
-  kin_score: 48.8
+  kin_score: 48.9
   mcp: *id015
   name: Myzone
   slug: myzone
@@ -835,10 +835,10 @@ providers:
   tags: *id016
   url: /providers/myzone/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id017
   name: QuickBooks
   slug: quickbooks
@@ -846,10 +846,10 @@ providers:
   tags: *id018
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   mcp: *id019
   name: Shopify
   slug: shopify
@@ -857,10 +857,10 @@ providers:
   tags: *id020
   url: /providers/shopify/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id021
   name: Slack
   slug: slack
@@ -868,7 +868,7 @@ providers:
   tags: *id022
   url: /providers/slack/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -879,10 +879,10 @@ providers:
   tags: *id024
   url: /providers/stripe/
 - agent_band: agent-ready
-  agent_readiness: 46.9
+  agent_readiness: 48.7
   band: thin
   in_catalog: true
-  kin_score: 34.9
+  kin_score: 36.5
   mcp: *id025
   name: SurveyMonkey
   slug: surveymonkey
@@ -890,10 +890,10 @@ providers:
   tags: *id026
   url: /providers/surveymonkey/
 - agent_band: agent-aware
-  agent_readiness: 24.2
+  agent_readiness: 21.1
   band: thin
   in_catalog: true
-  kin_score: 27.0
+  kin_score: 27.5
   mcp: *id027
   name: Thankster
   slug: thankster
@@ -901,10 +901,10 @@ providers:
   tags: *id028
   url: /providers/thankster/
 - agent_band: agent-native
-  agent_readiness: 55.0
-  band: developing
+  agent_readiness: 55.6
+  band: strong
   in_catalog: true
-  kin_score: 52.3
+  kin_score: 54.9
   mcp: *id029
   name: Truemed
   slug: truemed
@@ -915,7 +915,7 @@ providers:
   agent_readiness: 42.6
   band: thin
   in_catalog: true
-  kin_score: 36.0
+  kin_score: 36.6
   mcp: *id031
   name: Typeform
   slug: typeform
@@ -923,10 +923,10 @@ providers:
   tags: *id032
   url: /providers/typeform/
 - agent_band: agent-ready
-  agent_readiness: 34.5
+  agent_readiness: 34.0
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 46.6
   mcp: *id033
   name: Wellhub
   slug: wellhub
@@ -934,10 +934,10 @@ providers:
   tags: *id034
   url: /providers/wellhub/
 - agent_band: agent-ready
-  agent_readiness: 31.9
+  agent_readiness: 31.6
   band: developing
   in_catalog: true
-  kin_score: 46.6
+  kin_score: 46.9
   mcp: *id035
   name: WordPress
   slug: wordpress
@@ -945,10 +945,10 @@ providers:
   tags: *id036
   url: /providers/wordpress/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id037
   name: Zapier
   slug: zapier

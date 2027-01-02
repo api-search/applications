@@ -454,13 +454,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.7
+      agent_readiness: 32.9
       apps:
       - Lute
       - VocabSieve
       band: developing
       in_catalog: true
-      kin_score: 48.9
+      kin_score: 54.0
       mcp:
         status: none
       name: Wiktionary
@@ -471,7 +471,7 @@ stack:
       status: profiled
       tags:
       - Dictionaries
-      - MediaWiki
+      - Media Wiki
       - Open Source
       - Wikimedia
       tier: observed
@@ -482,7 +482,7 @@ stack:
       - Lute
       band: minimal
       in_catalog: true
-      kin_score: 7.0
+      kin_score: 7.6
       mcp:
         status: none
       name: Glosbe
@@ -503,7 +503,7 @@ stack:
       - Yomitan
       band: minimal
       in_catalog: true
-      kin_score: 5.3
+      kin_score: 5.7
       mcp:
         status: none
       name: Jisho.org
@@ -524,7 +524,7 @@ stack:
       - Lute
       band: minimal
       in_catalog: true
-      kin_score: 4.9
+      kin_score: 5.1
       mcp:
         status: unknown
       name: MDBG Chinese Dictionary
@@ -569,13 +569,13 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.1
+      agent_readiness: 44.5
       apps:
       - LinguaCafe
       - Lute
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.4
+      kin_score: 76.1
       mcp:
         source: https://github.com/DeepL/deepl-mcp-server
         status: verified
@@ -593,12 +593,33 @@ stack:
       tier: observed
       url: /providers/deepl/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 36.4
+      apps:
+      - VocabSieve
+      band: exemplar
+      in_catalog: true
+      kin_score: 72.8
+      mcp:
+        status: none
+      name: Google Translate
+      slug: google-translate
+      sources:
+      - https://github.com/FreeLanguageTools/vocabsieve/blob/master/vocabsieve/sources/google_translate_source.py
+      status: profiled
+      tags:
+      - Google Cloud
+      - Internationalization
+      - Language Detection
+      - Localization
+      tier: observed
+      url: /providers/google-translate/
+    - agent_band: agent-ready
+      agent_readiness: 33.6
       apps:
       - Lute
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 72.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -614,34 +635,13 @@ stack:
       - Software
       tier: observed
       url: /providers/microsoft/
-    - agent_band: agent-ready
-      agent_readiness: 33.9
-      apps:
-      - VocabSieve
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.0
-      mcp:
-        status: none
-      name: Google Translate
-      slug: google-translate
-      sources:
-      - https://github.com/FreeLanguageTools/vocabsieve/blob/master/vocabsieve/sources/google_translate_source.py
-      status: profiled
-      tags:
-      - Google Cloud
-      - Internationalization
-      - Language Detection
-      - Localization
-      tier: observed
-      url: /providers/google-translate/
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 25.7
       apps:
       - LinguaCafe
       band: emerging
       in_catalog: true
-      kin_score: 24.3
+      kin_score: 24.1
       mcp:
         source: https://github.com/LibreTranslate/LibreTranslate-MCP
         status: verified
@@ -663,7 +663,7 @@ stack:
       - LinguaCafe
       band: minimal
       in_catalog: true
-      kin_score: 10.9
+      kin_score: 11.1
       mcp:
         status: none
       name: MyMemory (Translated)
@@ -687,7 +687,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 0.7
+      agent_readiness: 3.8
       apps:
       - Anki
       - AnkiDroid
@@ -695,7 +695,7 @@ stack:
       - VocabSieve
       band: minimal
       in_catalog: true
-      kin_score: 7.3
+      kin_score: 8.9
       mcp:
         status: unknown
       name: AnkiWeb (Ankitects)
@@ -718,12 +718,12 @@ stack:
       via_parent: Dictionaries & Lexical Reference
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.0
+      agent_readiness: 28.7
       apps:
       - Yomitan
       band: developing
       in_catalog: true
-      kin_score: 49.8
+      kin_score: 50.5
       mcp:
         status: none
       name: Wikimedia Commons
@@ -744,7 +744,7 @@ stack:
       - VocabSieve
       band: minimal
       in_catalog: true
-      kin_score: 6.9
+      kin_score: 7.2
       mcp:
         status: unknown
       name: Forvo
@@ -762,7 +762,7 @@ stack:
       - Yomitan
       band: minimal
       in_catalog: true
-      kin_score: 3.6
+      kin_score: 3.7
       mcp:
         status: unknown
       name: LanguagePod101 (Innovative Language)
@@ -788,12 +788,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - AnkiDroid
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -821,7 +821,7 @@ summary:
     unchecked: 0
     verified: 4
   mcp_verified: 4
-  mean_kin_score: 30.1
+  mean_kin_score: 31.9
   observed: 15
   queued: 0
   reference_apps: 6

@@ -57,11 +57,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 41.3
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 50.8
     mcp: &id001
       status: none
     slug: ollama
@@ -88,10 +88,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id003
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -118,11 +118,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 45.0
+    band: strong
     in_catalog: true
-    kin_score: 27.4
+    kin_score: 57.8
     mcp: &id005
       source: https://www.revenuecat.com/docs/tools/mcp
       status: verified
@@ -150,10 +150,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id007
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -178,11 +178,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/news-feed-reader/karakeep/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 41.3
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 50.8
   mcp: *id001
   name: Ollama
   slug: ollama
@@ -190,21 +190,21 @@ providers:
   tags: *id002
   url: /providers/ollama/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id003
   name: OpenAI
   slug: openai
   status: profiled
   tags: *id004
   url: /providers/openai/
-- agent_band: agent-aware
-  agent_readiness: 23.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 45.0
+  band: strong
   in_catalog: true
-  kin_score: 27.4
+  kin_score: 57.8
   mcp: *id005
   name: RevenueCat
   slug: revenuecat
@@ -212,10 +212,10 @@ providers:
   tags: *id006
   url: /providers/revenuecat/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id007
   name: Sentry
   slug: sentry-system

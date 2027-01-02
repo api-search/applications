@@ -105,10 +105,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.9
+    agent_readiness: 66.8
     band: exemplar
     in_catalog: true
-    kin_score: 81.1
+    kin_score: 83.3
     mcp: &id001
       status: none
     slug: algolia
@@ -134,11 +134,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -166,10 +166,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.7
+    agent_readiness: 46.0
     band: exemplar
     in_catalog: true
-    kin_score: 69.3
+    kin_score: 73.4
     mcp: &id005
       source: https://github.com/avadev/mcp
       status: verified
@@ -179,6 +179,7 @@ integrations:
     - Accounting
     - Avalara
     - Tax
+    - Tax Compliance
     url: /providers/avalara/
   layer: domain
   name: Avalara (AvaTax)
@@ -196,10 +197,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id007
       source: https://github.com/microsoft/mcp
       status: verified
@@ -227,10 +228,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
-    band: strong
+    agent_readiness: 42.5
+    band: exemplar
     in_catalog: true
-    kin_score: 64.1
+    kin_score: 73.7
     mcp: &id009
       source: https://docs.cloud.google.com/pubsub/docs/use-pubsub-mcp
       status: verified
@@ -258,10 +259,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id011
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -289,10 +290,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 58.7
+    agent_readiness: 63.6
     band: exemplar
     in_catalog: true
-    kin_score: 78.1
+    kin_score: 78.0
     mcp: &id013
       source: https://developers.klaviyo.com/en/docs/klaviyo_mcp_server
       status: verified
@@ -323,7 +324,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.7
+    kin_score: 9.6
     mcp: &id015
       status: unknown
     slug: np-atobarai
@@ -353,7 +354,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id017
       status: none
     slug: segment
@@ -380,10 +381,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id019
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -411,7 +412,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -440,21 +441,21 @@ noindex: false
 permalink: /applications/ecommerce-storefront/saleor/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 61.9
+  agent_readiness: 66.8
   band: exemplar
   in_catalog: true
-  kin_score: 81.1
+  kin_score: 83.3
   mcp: *id001
   name: Algolia
   slug: algolia
   status: profiled
   tags: *id002
   url: /providers/algolia/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id003
   name: Amazon S3
   slug: amazon-s3
@@ -462,10 +463,10 @@ providers:
   tags: *id004
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 44.7
+  agent_readiness: 46.0
   band: exemplar
   in_catalog: true
-  kin_score: 69.3
+  kin_score: 73.4
   mcp: *id005
   name: Avalara (AvaTax)
   slug: avalara
@@ -473,10 +474,10 @@ providers:
   tags: *id006
   url: /providers/avalara/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id007
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -484,10 +485,10 @@ providers:
   tags: *id008
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-ready
-  agent_readiness: 38.0
-  band: strong
+  agent_readiness: 42.5
+  band: exemplar
   in_catalog: true
-  kin_score: 64.1
+  kin_score: 73.7
   mcp: *id009
   name: Google Cloud Pub/Sub
   slug: google-cloud-pubsub
@@ -495,10 +496,10 @@ providers:
   tags: *id010
   url: /providers/google-cloud-pubsub/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id011
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -506,10 +507,10 @@ providers:
   tags: *id012
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-native
-  agent_readiness: 58.7
+  agent_readiness: 63.6
   band: exemplar
   in_catalog: true
-  kin_score: 78.1
+  kin_score: 78.0
   mcp: *id013
   name: Klaviyo
   slug: klaviyo
@@ -520,7 +521,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.7
+  kin_score: 9.6
   mcp: *id015
   name: NP Atobarai (Net Protections)
   slug: np-atobarai
@@ -531,7 +532,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id017
   name: Segment
   slug: segment
@@ -539,10 +540,10 @@ providers:
   tags: *id018
   url: /providers/segment/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id019
   name: Sentry
   slug: sentry-system
@@ -550,7 +551,7 @@ providers:
   tags: *id020
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

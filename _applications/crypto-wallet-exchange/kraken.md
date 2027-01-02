@@ -67,10 +67,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id001
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -98,10 +98,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id003
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -129,10 +129,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.0
+    agent_readiness: 31.9
     band: thin
     in_catalog: true
-    kin_score: 37.4
+    kin_score: 39.0
     mcp: &id005
       source: https://developer.fullstory.com/mcp/introduction/
       status: documented
@@ -160,10 +160,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id009
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -191,10 +191,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id007
       status: none
     slug: google-identity-platform
@@ -221,10 +221,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id011
       status: none
     slug: apple
@@ -249,10 +249,10 @@ noindex: false
 permalink: /applications/crypto-wallet-exchange/kraken/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id001
   name: AppsFlyer
   slug: appsflyer
@@ -260,10 +260,10 @@ providers:
   tags: *id002
   url: /providers/appsflyer/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id003
   name: Firebase
   slug: google-firebase
@@ -271,10 +271,10 @@ providers:
   tags: *id004
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 30.0
+  agent_readiness: 31.9
   band: thin
   in_catalog: true
-  kin_score: 37.4
+  kin_score: 39.0
   mcp: *id005
   name: FullStory
   slug: fullstory
@@ -282,10 +282,10 @@ providers:
   tags: *id006
   url: /providers/fullstory/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id007
   name: Google sign-in
   slug: google-identity-platform
@@ -293,10 +293,10 @@ providers:
   tags: *id008
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id009
   name: Sentry
   slug: sentry-system
@@ -304,10 +304,10 @@ providers:
   tags: *id010
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id011
   name: Sign in with Apple
   slug: apple

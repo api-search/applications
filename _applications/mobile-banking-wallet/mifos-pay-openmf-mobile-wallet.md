@@ -73,10 +73,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id004
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -119,10 +119,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.7
+    agent_readiness: 43.5
     band: developing
     in_catalog: true
-    kin_score: 51.3
+    kin_score: 54.1
     mcp: &id006
       status: none
     slug: google-play
@@ -149,10 +149,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id008
       status: none
     slug: google-identity-platform
@@ -182,7 +182,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.1
+    kin_score: 15.4
     mcp: &id002
       status: none
     slug: apache-fineract
@@ -210,7 +210,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.1
+  kin_score: 15.4
   mcp: *id002
   name: Apache Fineract (Mifos platform)
   slug: apache-fineract
@@ -218,10 +218,10 @@ providers:
   tags: *id003
   url: /providers/apache-fineract/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id004
   name: Firebase Analytics
   slug: google-firebase
@@ -229,10 +229,10 @@ providers:
   tags: *id005
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 38.7
+  agent_readiness: 43.5
   band: developing
   in_catalog: true
-  kin_score: 51.3
+  kin_score: 54.1
   mcp: *id006
   name: Google Play (Integrity, In-App Review, In-App Update)
   slug: google-play
@@ -240,10 +240,10 @@ providers:
   tags: *id007
   url: /providers/google-play/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id008
   name: Google sign-in
   slug: google-identity-platform

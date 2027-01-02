@@ -50,10 +50,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.7
+    kin_score: 6.9
     mcp: &id001
       status: unchecked
     slug: bahmni
@@ -80,10 +80,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.5
+    agent_readiness: 22.1
     band: developing
     in_catalog: true
-    kin_score: 44.2
+    kin_score: 45.6
     mcp: &id003
       status: unchecked
     slug: openconceptlab
@@ -108,10 +108,10 @@ noindex: false
 permalink: /applications/ehr-clinical/openmrs-o3-reference-application/
 providers:
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.7
+  kin_score: 6.9
   mcp: *id001
   name: Bahmni
   slug: bahmni
@@ -119,10 +119,10 @@ providers:
   tags: *id002
   url: /providers/bahmni/
 - agent_band: agent-aware
-  agent_readiness: 20.5
+  agent_readiness: 22.1
   band: developing
   in_catalog: true
-  kin_score: 44.2
+  kin_score: 45.6
   mcp: *id003
   name: Open Concept Lab (OCL)
   slug: openconceptlab

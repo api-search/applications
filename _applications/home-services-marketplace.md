@@ -1112,12 +1112,12 @@ stack:
       via_parent: Home Services
     providers:
     - agent_band: agent-native
-      agent_readiness: 46.7
+      agent_readiness: 47.7
       apps:
       - Housecall Pro
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 66.4
       mcp:
         source: https://github.com/Yelp/yelp-mcp
         status: verified
@@ -1139,7 +1139,7 @@ stack:
       - Housecall Pro
       band: thin
       in_catalog: true
-      kin_score: 29.8
+      kin_score: 30.7
       mcp:
         status: none
       name: Thumbtack
@@ -1154,13 +1154,13 @@ stack:
       - Marketplace
       tier: declared
       url: /providers/thumbtack/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 7.3
       apps:
       - Housecall Pro
       band: emerging
       in_catalog: true
-      kin_score: 11.1
+      kin_score: 26.1
       mcp:
         status: none
       name: Angi
@@ -1201,12 +1201,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 40.1
+      agent_readiness: 39.6
       apps:
       - Housecall Pro
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 56.5
       mcp:
         status: none
       name: Podium
@@ -1227,7 +1227,7 @@ stack:
       - Housecall Pro
       band: emerging
       in_catalog: true
-      kin_score: 19.2
+      kin_score: 19.6
       mcp:
         status: none
       name: Broadly
@@ -1243,12 +1243,12 @@ stack:
       tier: declared
       url: /providers/broadly/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Housecall Pro
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 10.7
       mcp:
         status: none
       name: NiceJob
@@ -1277,7 +1277,7 @@ stack:
       - Housecall Pro
       band: thin
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 35.0
       mcp:
         status: none
       name: Wisetack
@@ -1298,7 +1298,7 @@ stack:
       - Housecall Pro
       band: minimal
       in_catalog: true
-      kin_score: 10.1
+      kin_score: 10.5
       mcp:
         status: none
       name: Fundbox
@@ -1322,12 +1322,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.2
+      agent_readiness: 47.5
       apps:
       - Sharetribe Web Template
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.7
+      kin_score: 61.9
       mcp:
         source: https://github.com/mapbox/mcp-server
         status: verified
@@ -1352,7 +1352,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.1
+      agent_readiness: 39.6
       apps:
       - Housecall Pro
       band: exemplar
@@ -1381,12 +1381,12 @@ stack:
       via_parent: Places & Points of Interest
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 45.1
       apps:
       - Cocorico
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.4
+      kin_score: 72.9
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -1411,12 +1411,12 @@ stack:
       via_parent: Home Services
     providers:
     - agent_band: agent-aware
-      agent_readiness: 26.0
+      agent_readiness: 27.7
       apps:
       - Taskrabbit
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.3
+      kin_score: 40.5
       mcp:
         status: none
       name: IKEA
@@ -1439,13 +1439,13 @@ stack:
       url: /capabilities/social-networks-community/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Thumbtack
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id001
         status: none
       name: Facebook
@@ -1470,8 +1470,8 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Cocorico
       - Sharetribe Go
@@ -1479,7 +1479,7 @@ stack:
       - Thumbtack
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook
       slug: facebook
@@ -1492,13 +1492,13 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Sharetribe Go
       - Sharetribe Web Template
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -1523,12 +1523,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Sharetribe Web Template
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -1545,12 +1545,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Taskrabbit
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -1567,12 +1567,12 @@ stack:
       tier: observed
       url: /providers/bugsnag/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Sharetribe Go
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -1589,12 +1589,12 @@ stack:
       tier: observed
       url: /providers/new-relic/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Thumbtack
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1614,9 +1614,9 @@ stack:
       agent_readiness: 18.6
       apps:
       - Sharetribe Go
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.8
+      kin_score: 27.6
       mcp:
         status: none
       name: Airbrake
@@ -1640,13 +1640,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Cocorico
       - Thumbtack
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -1664,13 +1664,13 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Taskrabbit
       - Thumbtack
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase
       slug: google-firebase
@@ -1681,13 +1681,13 @@ stack:
       tags: *id004
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Thumbtack
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook
       slug: facebook
@@ -1706,7 +1706,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Sharetribe Go
       - Sharetribe Web Template
@@ -1729,13 +1729,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Sharetribe Go
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -1752,12 +1752,12 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 35.3
       apps:
       - Cocorico
       band: thin
       in_catalog: true
-      kin_score: 37.3
+      kin_score: 38.0
       mcp:
         status: none
       name: Mangopay
@@ -1786,7 +1786,7 @@ stack:
       - Sharetribe Go
       band: thin
       in_catalog: true
-      kin_score: 28.0
+      kin_score: 28.8
       mcp:
         status: unchecked
       name: Flying Sphinx
@@ -1802,12 +1802,12 @@ stack:
       tier: observed
       url: /providers/flying-sphinx/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Sharetribe Go
       band: emerging
       in_catalog: true
-      kin_score: 11.7
+      kin_score: 11.8
       mcp:
         status: unchecked
       name: Sphinx Search
@@ -1831,12 +1831,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Sharetribe Go
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -1860,12 +1860,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Sharetribe Go
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -1890,12 +1890,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Housecall Pro
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -1919,12 +1919,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Housecall Pro
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -1949,12 +1949,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.7
+      agent_readiness: 51.0
       apps:
       - Housecall Pro
       band: developing
       in_catalog: true
-      kin_score: 44.9
+      kin_score: 50.6
       mcp:
         status: none
       name: Gusto
@@ -1983,7 +1983,7 @@ stack:
       - Cocorico
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 3.9
       mcp:
         status: none
       name: IPInfoDB
@@ -2030,12 +2030,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.5
+      agent_readiness: 41.2
       apps:
       - Sharetribe Go
       band: developing
       in_catalog: true
-      kin_score: 46.5
+      kin_score: 49.5
       mcp:
         source: https://github.com/redis/mcp-redis
         status: verified
@@ -2060,12 +2060,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Taskrabbit
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -2093,9 +2093,9 @@ stack:
       agent_readiness: 34.9
       apps:
       - Housecall Pro
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.1
+      kin_score: 54.5
       mcp:
         status: none
       name: CallRail
@@ -2118,13 +2118,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Sharetribe Go
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2149,12 +2149,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Cocorico
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -2178,12 +2178,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - Sharetribe Go
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -2207,12 +2207,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Housecall Pro
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2240,7 +2240,7 @@ summary:
     unchecked: 4
     verified: 16
   mcp_verified: 16
-  mean_kin_score: 51.5
+  mean_kin_score: 53.6
   observed: 24
   queued: 2
   reference_apps: 7

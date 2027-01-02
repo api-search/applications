@@ -87,10 +87,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id001
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -121,7 +121,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 31.0
     mcp: &id003
       status: none
     slug: branch-io
@@ -145,10 +145,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.4
+    agent_readiness: 57.9
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 71.6
     mcp: &id005
       source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
       status: verified
@@ -176,10 +176,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id007
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -207,10 +207,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
-    band: strong
+    agent_readiness: 34.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 70.8
     mcp: &id009
       status: none
     slug: google-admob
@@ -237,10 +237,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.6
+    agent_readiness: 62.8
     band: exemplar
     in_catalog: true
-    kin_score: 78.1
+    kin_score: 78.6
     mcp: &id011
       source: https://support.optimizely.com/hc/en-us/articles/45320607594893
       status: documented
@@ -268,10 +268,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.3
+    agent_readiness: 54.1
     band: exemplar
     in_catalog: true
-    kin_score: 77.6
+    kin_score: 76.8
     mcp: &id013
       status: none
     slug: salesforce-marketing-cloud
@@ -301,7 +301,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id015
       status: none
     slug: segment
@@ -326,10 +326,10 @@ noindex: false
 permalink: /applications/pharmacy-prescriptions/goodrx/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id001
   name: AppsFlyer
   slug: appsflyer
@@ -340,7 +340,7 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 31.0
   mcp: *id003
   name: Branch
   slug: branch-io
@@ -348,10 +348,10 @@ providers:
   tags: *id004
   url: /providers/branch-io/
 - agent_band: agent-ready
-  agent_readiness: 58.4
+  agent_readiness: 57.9
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 71.6
   mcp: *id005
   name: Braze
   slug: braze
@@ -359,10 +359,10 @@ providers:
   tags: *id006
   url: /providers/braze/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id007
   name: Firebase
   slug: google-firebase
@@ -370,10 +370,10 @@ providers:
   tags: *id008
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 35.3
-  band: strong
+  agent_readiness: 34.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   mcp: *id009
   name: Google AdMob
   slug: google-admob
@@ -381,10 +381,10 @@ providers:
   tags: *id010
   url: /providers/google-admob/
 - agent_band: agent-ready
-  agent_readiness: 61.6
+  agent_readiness: 62.8
   band: exemplar
   in_catalog: true
-  kin_score: 78.1
+  kin_score: 78.6
   mcp: *id011
   name: Optimizely
   slug: optimizely
@@ -392,10 +392,10 @@ providers:
   tags: *id012
   url: /providers/optimizely/
 - agent_band: agent-ready
-  agent_readiness: 52.3
+  agent_readiness: 54.1
   band: exemplar
   in_catalog: true
-  kin_score: 77.6
+  kin_score: 76.8
   mcp: *id013
   name: Salesforce Marketing Cloud
   slug: salesforce-marketing-cloud
@@ -406,7 +406,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id015
   name: Segment
   slug: segment

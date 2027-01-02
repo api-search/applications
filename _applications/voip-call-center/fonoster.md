@@ -100,10 +100,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id003
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -131,10 +131,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id005
       status: none
     slug: google-gemini
@@ -160,11 +160,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 21.2
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.6
+    band: exemplar
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 66.8
     mcp: &id007
       source: https://github.com/groq/groq-mcp-server
       status: verified
@@ -191,11 +191,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 41.3
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 50.8
     mcp: &id009
       status: none
     slug: ollama
@@ -222,10 +222,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id011
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -252,11 +252,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.8
+    agent_band: agent-ready
+    agent_readiness: 31.8
     band: strong
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 59.4
     mcp: &id013
       source: https://github.com/microsoft/mcp
       status: verified
@@ -284,10 +284,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 35.9
-    band: developing
+    agent_readiness: 59.1
+    band: exemplar
     in_catalog: true
-    kin_score: 48.2
+    kin_score: 66.9
     mcp: &id015
       source: https://github.com/deepgram/mcp
       status: verified
@@ -329,11 +329,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 60.4
+    agent_band: agent-native
+    agent_readiness: 71.5
     band: exemplar
     in_catalog: true
-    kin_score: 83.2
+    kin_score: 90.6
     mcp: &id017
       source: https://github.com/elevenlabs/elevenlabs-mcp
       status: verified
@@ -361,10 +361,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.8
+    agent_readiness: 34.2
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 73.3
     mcp: &id019
       status: none
     slug: google-cloud-speech-to-text
@@ -391,10 +391,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
+    agent_readiness: 37.8
     band: exemplar
     in_catalog: true
-    kin_score: 68.6
+    kin_score: 72.7
     mcp: &id021
       status: none
     slug: google-cloud-text-to-speech
@@ -421,7 +421,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -452,10 +452,10 @@ integrations:
   credit: null
   facts: &id002
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id025
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -496,10 +496,10 @@ noindex: false
 permalink: /applications/voip-call-center/fonoster/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id003
   name: '@langchain/anthropic'
   slug: anthropic
@@ -507,32 +507,32 @@ providers:
   tags: *id004
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id005
   name: '@langchain/google-genai'
   slug: google-gemini
   status: profiled
   tags: *id006
   url: /providers/google-gemini/
-- agent_band: agent-aware
-  agent_readiness: 21.2
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.6
+  band: exemplar
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 66.8
   mcp: *id007
   name: '@langchain/groq'
   slug: groq
   status: profiled
   tags: *id008
   url: /providers/groq/
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 41.3
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 50.8
   mcp: *id009
   name: '@langchain/ollama'
   slug: ollama
@@ -540,21 +540,21 @@ providers:
   tags: *id010
   url: /providers/ollama/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id011
   name: '@langchain/openai'
   slug: openai
   status: profiled
   tags: *id012
   url: /providers/openai/
-- agent_band: agent-aware
-  agent_readiness: 25.8
+- agent_band: agent-ready
+  agent_readiness: 31.8
   band: strong
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 59.4
   mcp: *id013
   name: Azure
   slug: azure-ai-speech
@@ -562,21 +562,21 @@ providers:
   tags: *id014
   url: /providers/azure-ai-speech/
 - agent_band: agent-ready
-  agent_readiness: 35.9
-  band: developing
+  agent_readiness: 59.1
+  band: exemplar
   in_catalog: true
-  kin_score: 48.2
+  kin_score: 66.9
   mcp: *id015
   name: Deepgram
   slug: deepgram
   status: profiled
   tags: *id016
   url: /providers/deepgram/
-- agent_band: agent-ready
-  agent_readiness: 60.4
+- agent_band: agent-native
+  agent_readiness: 71.5
   band: exemplar
   in_catalog: true
-  kin_score: 83.2
+  kin_score: 90.6
   mcp: *id017
   name: ElevenLabs
   slug: elevenlabs
@@ -584,10 +584,10 @@ providers:
   tags: *id018
   url: /providers/elevenlabs/
 - agent_band: agent-ready
-  agent_readiness: 33.8
+  agent_readiness: 34.2
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 73.3
   mcp: *id019
   name: Google
   slug: google-cloud-speech-to-text
@@ -595,10 +595,10 @@ providers:
   tags: *id020
   url: /providers/google-cloud-speech-to-text/
 - agent_band: agent-ready
-  agent_readiness: 35.8
+  agent_readiness: 37.8
   band: exemplar
   in_catalog: true
-  kin_score: 68.6
+  kin_score: 72.7
   mcp: *id021
   name: Google
   slug: google-cloud-text-to-speech
@@ -606,7 +606,7 @@ providers:
   tags: *id022
   url: /providers/google-cloud-text-to-speech/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -617,10 +617,10 @@ providers:
   tags: *id024
   url: /providers/stripe/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id025
   name: Twilio
   slug: twilio

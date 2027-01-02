@@ -118,11 +118,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 1.3
-    band: minimal
+    agent_band: agent-aware
+    agent_readiness: 13.1
+    band: emerging
     in_catalog: true
-    kin_score: 10.7
+    kin_score: 20.9
     mcp: &id001
       status: unknown
     slug: applied-systems
@@ -175,10 +175,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.4
-    band: developing
+    agent_readiness: 50.9
+    band: strong
     in_catalog: true
-    kin_score: 47.5
+    kin_score: 63.4
     mcp: &id005
       source: https://developer.calendly.com/calendly-mcp-server
       status: documented
@@ -232,10 +232,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.6
+    agent_readiness: 35.3
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 44.3
     mcp: &id009
       source: https://www.cotality.com/platforms/mcp-server
       status: verified
@@ -263,10 +263,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.6
+    kin_score: 10.0
     mcp: &id011
       status: unchecked
     slug: everquote
@@ -319,10 +319,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id015
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -353,7 +353,7 @@ integrations:
     agent_readiness: 35.7
     band: strong
     in_catalog: true
-    kin_score: 62.6
+    kin_score: 60.1
     mcp: &id017
       status: unknown
     slug: ivans
@@ -383,7 +383,7 @@ integrations:
     agent_readiness: 2.5
     band: thin
     in_catalog: true
-    kin_score: 37.4
+    kin_score: 32.7
     mcp: &id019
       status: unknown
     slug: lexisnexis-risk-solutions
@@ -410,10 +410,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.4
+    agent_readiness: 18.3
     band: minimal
     in_catalog: true
-    kin_score: 9.0
+    kin_score: 9.4
     mcp: &id021
       status: unchecked
     slug: quinstreet
@@ -440,10 +440,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.0
+    agent_readiness: 44.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.8
+    kin_score: 70.0
     mcp: &id023
       source: https://github.com/Vonage/vonage-mcp-server-documentation
       status: verified
@@ -471,10 +471,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id025
       source: https://zapier.com/mcp
       status: verified
@@ -499,11 +499,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/insurance-policy-claims/ezlynx/
 providers:
-- agent_band: human-only
-  agent_readiness: 1.3
-  band: minimal
+- agent_band: agent-aware
+  agent_readiness: 13.1
+  band: emerging
   in_catalog: true
-  kin_score: 10.7
+  kin_score: 20.9
   mcp: *id001
   name: Applied Pay (Applied Systems)
   slug: applied-systems
@@ -522,10 +522,10 @@ providers:
   tags: *id004
   url: null
 - agent_band: agent-ready
-  agent_readiness: 47.4
-  band: developing
+  agent_readiness: 50.9
+  band: strong
   in_catalog: true
-  kin_score: 47.5
+  kin_score: 63.4
   mcp: *id005
   name: Calendly
   slug: calendly
@@ -544,10 +544,10 @@ providers:
   tags: *id008
   url: null
 - agent_band: agent-ready
-  agent_readiness: 28.6
+  agent_readiness: 35.3
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 44.3
   mcp: *id009
   name: CoreLogic
   slug: corelogic
@@ -555,10 +555,10 @@ providers:
   tags: *id010
   url: /providers/corelogic/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.6
+  kin_score: 10.0
   mcp: *id011
   name: EverQuote
   slug: everquote
@@ -577,10 +577,10 @@ providers:
   tags: *id014
   url: null
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id015
   name: Intuit QuickBooks
   slug: quickbooks
@@ -591,7 +591,7 @@ providers:
   agent_readiness: 35.7
   band: strong
   in_catalog: true
-  kin_score: 62.6
+  kin_score: 60.1
   mcp: *id017
   name: IVANS
   slug: ivans
@@ -602,7 +602,7 @@ providers:
   agent_readiness: 2.5
   band: thin
   in_catalog: true
-  kin_score: 37.4
+  kin_score: 32.7
   mcp: *id019
   name: LexisNexis Risk Solutions
   slug: lexisnexis-risk-solutions
@@ -610,10 +610,10 @@ providers:
   tags: *id020
   url: /providers/lexisnexis-risk-solutions/
 - agent_band: agent-aware
-  agent_readiness: 21.4
+  agent_readiness: 18.3
   band: minimal
   in_catalog: true
-  kin_score: 9.0
+  kin_score: 9.4
   mcp: *id021
   name: QuinStreet
   slug: quinstreet
@@ -621,10 +621,10 @@ providers:
   tags: *id022
   url: /providers/quinstreet/
 - agent_band: agent-ready
-  agent_readiness: 40.0
+  agent_readiness: 44.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.8
+  kin_score: 70.0
   mcp: *id023
   name: Vonage
   slug: vonage
@@ -632,10 +632,10 @@ providers:
   tags: *id024
   url: /providers/vonage/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id025
   name: Zapier
   slug: zapier

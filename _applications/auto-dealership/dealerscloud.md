@@ -120,7 +120,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.8
+    kin_score: 7.2
     mcp: &id001
       status: unchecked
     slug: 700credit
@@ -150,7 +150,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.0
+    kin_score: 3.5
     mcp: &id003
       status: unknown
     slug: autotradercom
@@ -180,7 +180,7 @@ integrations:
     agent_readiness: 13.3
     band: emerging
     in_catalog: true
-    kin_score: 18.2
+    kin_score: 20.5
     mcp: &id005
       status: none
     slug: carfax
@@ -210,7 +210,7 @@ integrations:
     agent_readiness: 18.6
     band: thin
     in_catalog: true
-    kin_score: 29.2
+    kin_score: 30.4
     mcp: &id007
       source: https://cargurus.helpscoutdocs.com/article/599-connect-ai-assistants-to-cargurus-with-the-mcp-connector
       status: verified
@@ -237,11 +237,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
+    agent_band: agent-aware
+    agent_readiness: 18.3
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.9
     mcp: &id009
       status: unknown
     slug: carketa
@@ -265,10 +265,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.3
+    kin_score: 1.6
     mcp: &id011
       status: unchecked
     slug: cars-com
@@ -294,10 +294,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.6
+    kin_score: 7.9
     mcp: &id013
       status: unchecked
     slug: credit-acceptance
@@ -324,10 +324,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.4
+    agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 15.5
+    kin_score: 15.8
     mcp: &id015
       status: unchecked
     slug: cudl
@@ -357,7 +357,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 10.8
+    kin_score: 11.0
     mcp: &id017
       status: unknown
     slug: dealertrack
@@ -409,11 +409,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.4
+    agent_band: agent-ready
+    agent_readiness: 30.6
     band: thin
     in_catalog: true
-    kin_score: 33.6
+    kin_score: 34.3
     mcp: &id021
       status: none
     slug: edmunds
@@ -439,11 +439,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id023
       status: none
     slug: facebook
@@ -470,10 +470,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id025
       source: https://github.com/google/mcp
       status: verified
@@ -504,7 +504,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.7
     mcp: &id027
       status: unchecked
     slug: jd-power
@@ -528,10 +528,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.8
+    kin_score: 8.7
     mcp: &id029
       status: unchecked
     slug: ksl
@@ -558,10 +558,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.6
+    kin_score: 2.9
     mcp: &id031
       status: unchecked
     slug: routeone
@@ -591,7 +591,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 12.4
+    kin_score: 12.9
     mcp: &id033
       status: none
     slug: truecar
@@ -621,7 +621,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.1
+    kin_score: 10.3
     mcp: &id035
       status: unknown
     slug: vauto
@@ -659,7 +659,7 @@ integrations:
     tags: &id038
     - Embedded Payments
     - Merchant Solutions
-    - PayFac as a Service
+    - PayFac-as-a-Service
     - Vertical SaaS
     url: /providers/xplor-pay/
   layer: common
@@ -679,7 +679,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.8
+  kin_score: 7.2
   mcp: *id001
   name: 700Credit
   slug: 700credit
@@ -690,7 +690,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.0
+  kin_score: 3.5
   mcp: *id003
   name: Autotrader
   slug: autotradercom
@@ -701,7 +701,7 @@ providers:
   agent_readiness: 13.3
   band: emerging
   in_catalog: true
-  kin_score: 18.2
+  kin_score: 20.5
   mcp: *id005
   name: CARFAX
   slug: carfax
@@ -712,18 +712,18 @@ providers:
   agent_readiness: 18.6
   band: thin
   in_catalog: true
-  kin_score: 29.2
+  kin_score: 30.4
   mcp: *id007
   name: CarGurus
   slug: cargurus-dealer
   status: profiled
   tags: *id008
   url: /providers/cargurus-dealer/
-- agent_band: human-only
-  agent_readiness: 0.0
+- agent_band: agent-aware
+  agent_readiness: 18.3
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.9
   mcp: *id009
   name: Carketa
   slug: carketa
@@ -731,10 +731,10 @@ providers:
   tags: *id010
   url: /providers/carketa/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.3
+  kin_score: 1.6
   mcp: *id011
   name: Cars.com
   slug: cars-com
@@ -742,10 +742,10 @@ providers:
   tags: *id012
   url: /providers/cars-com/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.6
+  kin_score: 7.9
   mcp: *id013
   name: Credit Acceptance
   slug: credit-acceptance
@@ -753,10 +753,10 @@ providers:
   tags: *id014
   url: /providers/credit-acceptance/
 - agent_band: agent-aware
-  agent_readiness: 21.4
+  agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 15.5
+  kin_score: 15.8
   mcp: *id015
   name: CUDL
   slug: cudl
@@ -767,7 +767,7 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 10.8
+  kin_score: 11.0
   mcp: *id017
   name: Dealertrack
   slug: dealertrack
@@ -785,22 +785,22 @@ providers:
   status: queued for profiling
   tags: *id020
   url: null
-- agent_band: agent-aware
-  agent_readiness: 28.4
+- agent_band: agent-ready
+  agent_readiness: 30.6
   band: thin
   in_catalog: true
-  kin_score: 33.6
+  kin_score: 34.3
   mcp: *id021
   name: Edmunds
   slug: edmunds
   status: profiled
   tags: *id022
   url: /providers/edmunds/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id023
   name: Facebook
   slug: facebook
@@ -808,10 +808,10 @@ providers:
   tags: *id024
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id025
   name: Google
   slug: google
@@ -822,7 +822,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.7
   mcp: *id027
   name: J.D. Power
   slug: jd-power
@@ -830,10 +830,10 @@ providers:
   tags: *id028
   url: /providers/jd-power/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.8
+  kin_score: 8.7
   mcp: *id029
   name: KSL Cars
   slug: ksl
@@ -841,10 +841,10 @@ providers:
   tags: *id030
   url: /providers/ksl/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.6
+  kin_score: 2.9
   mcp: *id031
   name: RouteOne
   slug: routeone
@@ -855,7 +855,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 12.4
+  kin_score: 12.9
   mcp: *id033
   name: TrueCar
   slug: truecar
@@ -866,7 +866,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.1
+  kin_score: 10.3
   mcp: *id035
   name: vAuto
   slug: vauto

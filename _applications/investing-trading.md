@@ -2219,14 +2219,14 @@ stack:
       via_parent: Retail Investing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.5
+      agent_readiness: 54.3
       apps:
       - Freqtrade
       - Portfolio Performance
       - rotki
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 68.8
       mcp:
         source: https://github.com/krakenfx/kraken-cli
         status: verified
@@ -2245,14 +2245,14 @@ stack:
       tier: observed
       url: /providers/kraken/
     - agent_band: agent-ready
-      agent_readiness: 29.9
+      agent_readiness: 32.4
       apps:
       - Freqtrade
       - Portfolio Performance
       - rotki
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.9
+      kin_score: 41.6
       mcp:
         status: none
       name: Binance
@@ -2270,13 +2270,13 @@ stack:
       tier: observed
       url: /providers/binance/
     - agent_band: agent-native
-      agent_readiness: 45.3
+      agent_readiness: 45.6
       apps:
       - Freqtrade
       - rotki
       band: strong
       in_catalog: true
-      kin_score: 66.0
+      kin_score: 66.3
       mcp:
         source: https://mcp.crypto.com/docs
         status: verified
@@ -2293,14 +2293,14 @@ stack:
       - Trading
       tier: observed
       url: /providers/crypto-com/
-    - agent_band: agent-aware
-      agent_readiness: 27.7
+    - agent_band: agent-ready
+      agent_readiness: 37.0
       apps:
       - Freqtrade
       - rotki
       band: developing
       in_catalog: true
-      kin_score: 46.0
+      kin_score: 48.9
       mcp:
         source: https://github.com/bitpanda-labs/bitpanda-mcp
         status: verified
@@ -2324,7 +2324,7 @@ stack:
       - rotki
       band: developing
       in_catalog: true
-      kin_score: 44.5
+      kin_score: 44.3
       mcp:
         status: none
       name: HTX
@@ -2340,14 +2340,14 @@ stack:
       - Technology
       tier: observed
       url: /providers/htx/
-    - agent_band: agent-aware
-      agent_readiness: 15.8
+    - agent_band: agent-ready
+      agent_readiness: 30.0
       apps:
       - Freqtrade
       - rotki
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 28.9
+      kin_score: 39.8
       mcp:
         source: https://github.com/okx/agent-trade-kit
         status: verified
@@ -2369,9 +2369,9 @@ stack:
       apps:
       - Freqtrade
       - rotki
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.1
+      kin_score: 27.0
       mcp:
         source: https://github.com/gate/gate-mcp
         status: verified
@@ -2388,6 +2388,30 @@ stack:
       - Trading
       tier: observed
       url: /providers/gate-io/
+    - agent_band: agent-aware
+      agent_readiness: 15.6
+      apps:
+      - Freqtrade
+      - rotki
+      band: emerging
+      in_catalog: true
+      kin_score: 25.2
+      mcp:
+        source: https://github.com/bybit-exchange/trading-mcp
+        status: verified
+      name: Bybit
+      slug: bybit
+      sources:
+      - https://github.com/freqtrade/freqtrade/tree/develop/freqtrade/exchange
+      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/exchanges
+      status: profiled
+      tags:
+      - Cryptocurrency
+      - Public APIs
+      - Real-Time
+      - Trading
+      tier: observed
+      url: /providers/bybit/
     - agent_band: human-only
       agent_readiness: 4.9
       apps:
@@ -2395,7 +2419,7 @@ stack:
       - rotki
       band: emerging
       in_catalog: true
-      kin_score: 24.2
+      kin_score: 24.3
       mcp:
         source: https://github.com/coinexcom/coinex_mcp_server
         status: verified
@@ -2413,13 +2437,13 @@ stack:
       tier: observed
       url: /providers/coinex/
     - agent_band: agent-aware
-      agent_readiness: 13.7
+      agent_readiness: 14.5
       apps:
       - Portfolio Performance
       - rotki
       band: emerging
       in_catalog: true
-      kin_score: 17.3
+      kin_score: 17.0
       mcp:
         status: none
       name: Bitfinex
@@ -2441,30 +2465,7 @@ stack:
       - rotki
       band: emerging
       in_catalog: true
-      kin_score: 15.0
-      mcp:
-        source: https://github.com/bybit-exchange/trading-mcp
-        status: verified
-      name: Bybit
-      slug: bybit
-      sources:
-      - https://github.com/freqtrade/freqtrade/tree/develop/freqtrade/exchange
-      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/exchanges
-      status: profiled
-      tags:
-      - Cryptocurrency
-      - Public APIs
-      - Real-Time
-      tier: observed
-      url: /providers/bybit/
-    - agent_band: agent-aware
-      agent_readiness: 13.7
-      apps:
-      - Freqtrade
-      - rotki
-      band: emerging
-      in_catalog: true
-      kin_score: 14.6
+      kin_score: 14.4
       mcp:
         status: none
       name: KuCoin
@@ -2480,12 +2481,12 @@ stack:
       tier: observed
       url: /providers/kucoin/
     - agent_band: agent-ready
-      agent_readiness: 48.5
+      agent_readiness: 47.9
       apps:
       - rotki
       band: exemplar
       in_catalog: true
-      kin_score: 68.6
+      kin_score: 70.5
       mcp:
         status: none
       name: Gemini
@@ -2501,12 +2502,12 @@ stack:
       tier: observed
       url: /providers/gemini-trust/
     - agent_band: agent-ready
-      agent_readiness: 52.6
+      agent_readiness: 48.2
       apps:
       - rotki
       band: strong
       in_catalog: true
-      kin_score: 61.9
+      kin_score: 61.1
       mcp:
         source: https://api.bit2me.com/docs
         status: documented
@@ -2523,12 +2524,12 @@ stack:
       tier: observed
       url: /providers/bit2me/
     - agent_band: agent-native
-      agent_readiness: 50.8
+      agent_readiness: 60.7
       apps:
       - rotki
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 60.2
       mcp:
         source: https://github.com/coinbase/payments-mcp
         status: verified
@@ -2544,13 +2545,55 @@ stack:
       - Exchange
       tier: observed
       url: /providers/coinbase/
+    - agent_band: agent-ready
+      agent_readiness: 35.3
+      apps:
+      - rotki
+      band: strong
+      in_catalog: true
+      kin_score: 54.4
+      mcp:
+        status: none
+      name: Bitstamp
+      slug: bitstamp
+      sources:
+      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/exchanges
+      status: profiled
+      tags:
+      - Bitcoin
+      - Cryptocurrency
+      - Exchange
+      - Trading
+      tier: observed
+      url: /providers/bitstamp/
+    - agent_band: agent-ready
+      agent_readiness: 40.3
+      apps:
+      - rotki
+      band: developing
+      in_catalog: true
+      kin_score: 51.2
+      mcp:
+        status: none
+      name: WOO X
+      slug: woox
+      sources:
+      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/exchanges
+      status: profiled
+      tags:
+      - Company
+      - Cryptocurrency
+      - Exchange
+      - Trading
+      tier: observed
+      url: /providers/woox/
     - agent_band: agent-aware
-      agent_readiness: 26.3
+      agent_readiness: 27.1
       apps:
       - Freqtrade
       band: developing
       in_catalog: true
-      kin_score: 49.7
+      kin_score: 49.8
       mcp:
         source: https://github.com/luno/luno-mcp
         status: verified
@@ -2567,33 +2610,33 @@ stack:
       tier: observed
       url: /providers/luno/
     - agent_band: agent-ready
-      agent_readiness: 35.7
+      agent_readiness: 33.3
       apps:
-      - rotki
+      - Freqtrade
       band: developing
       in_catalog: true
-      kin_score: 49.0
+      kin_score: 43.1
       mcp:
         status: none
-      name: WOO X
-      slug: woox
+      name: HitBTC
+      slug: hitbtc
       sources:
-      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/exchanges
+      - https://github.com/freqtrade/freqtrade/tree/develop/freqtrade/exchange
       status: profiled
       tags:
       - Company
       - Cryptocurrency
-      - Exchange
+      - Cryptocurrency Exchange
       - Trading
       tier: observed
-      url: /providers/woox/
+      url: /providers/hitbtc/
     - agent_band: agent-aware
       agent_readiness: 24.4
       apps:
       - rotki
       band: developing
       in_catalog: true
-      kin_score: 40.9
+      kin_score: 41.7
       mcp:
         status: none
       name: Independent Reserve
@@ -2609,75 +2652,12 @@ stack:
       tier: observed
       url: /providers/independent-reserve/
     - agent_band: agent-ready
-      agent_readiness: 31.0
-      apps:
-      - Freqtrade
-      band: developing
-      in_catalog: true
-      kin_score: 40.5
-      mcp:
-        status: none
-      name: HitBTC
-      slug: hitbtc
-      sources:
-      - https://github.com/freqtrade/freqtrade/tree/develop/freqtrade/exchange
-      status: profiled
-      tags:
-      - Company
-      - Cryptocurrency
-      - Cryptocurrency Exchange
-      - Trading
-      tier: observed
-      url: /providers/hitbtc/
-    - agent_band: agent-ready
-      agent_readiness: 33.6
-      apps:
-      - Freqtrade
-      band: thin
-      in_catalog: true
-      kin_score: 33.6
-      mcp:
-        status: none
-      name: Bitvavo
-      slug: bitvavo
-      sources:
-      - https://github.com/freqtrade/freqtrade/tree/develop/freqtrade/exchange
-      status: profiled
-      tags:
-      - Company
-      - Cryptocurrency
-      - Exchange
-      - Trading
-      tier: observed
-      url: /providers/bitvavo/
-    - agent_band: agent-ready
-      agent_readiness: 29.4
-      apps:
-      - rotki
-      band: thin
-      in_catalog: true
-      kin_score: 33.5
-      mcp:
-        status: none
-      name: Bitstamp
-      slug: bitstamp
-      sources:
-      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/exchanges
-      status: profiled
-      tags:
-      - Bitcoin
-      - Cryptocurrency
-      - Exchange
-      - Trading
-      tier: observed
-      url: /providers/bitstamp/
-    - agent_band: agent-aware
-      agent_readiness: 20.9
+      agent_readiness: 36.7
       apps:
       - Portfolio Performance
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 32.7
+      kin_score: 41.0
       mcp:
         status: none
       name: MEXC
@@ -2693,12 +2673,12 @@ stack:
       tier: observed
       url: /providers/mexc/
     - agent_band: agent-aware
-      agent_readiness: 22.5
+      agent_readiness: 22.8
       apps:
       - Freqtrade
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 32.5
+      kin_score: 39.8
       mcp:
         status: none
       name: LBank
@@ -2714,12 +2694,12 @@ stack:
       tier: observed
       url: /providers/lbank/
     - agent_band: agent-aware
-      agent_readiness: 16.1
+      agent_readiness: 18.9
       apps:
       - Freqtrade
       band: thin
       in_catalog: true
-      kin_score: 30.8
+      kin_score: 37.0
       mcp:
         status: none
       name: Hyperliquid
@@ -2734,13 +2714,34 @@ stack:
       - Perpetuals
       tier: observed
       url: /providers/hyperliquid/
+    - agent_band: agent-ready
+      agent_readiness: 33.6
+      apps:
+      - Freqtrade
+      band: thin
+      in_catalog: true
+      kin_score: 34.5
+      mcp:
+        status: none
+      name: Bitvavo
+      slug: bitvavo
+      sources:
+      - https://github.com/freqtrade/freqtrade/tree/develop/freqtrade/exchange
+      status: profiled
+      tags:
+      - Company
+      - Cryptocurrency
+      - Exchange
+      - Trading
+      tier: observed
+      url: /providers/bitvavo/
     - agent_band: agent-aware
       agent_readiness: 15.1
       apps:
       - Freqtrade
       band: emerging
       in_catalog: true
-      kin_score: 24.3
+      kin_score: 25.5
       mcp:
         source: https://github.com/Bitget-AI/agent-mcp
         status: verified
@@ -2762,7 +2763,7 @@ stack:
       - rotki
       band: emerging
       in_catalog: true
-      kin_score: 22.4
+      kin_score: 22.7
       mcp:
         status: unknown
       name: ICONOMI
@@ -2783,7 +2784,7 @@ stack:
       - Freqtrade
       band: emerging
       in_catalog: true
-      kin_score: 20.8
+      kin_score: 21.7
       mcp:
         status: none
       name: BingX
@@ -2804,7 +2805,7 @@ stack:
       - rotki
       band: emerging
       in_catalog: true
-      kin_score: 19.7
+      kin_score: 20.0
       mcp:
         status: unknown
       name: Bitcoin.de
@@ -2817,12 +2818,12 @@ stack:
       tier: observed
       url: /providers/bitcoin-de/
     - agent_band: agent-aware
-      agent_readiness: 13.7
+      agent_readiness: 13.0
       apps:
       - rotki
       band: emerging
       in_catalog: true
-      kin_score: 15.4
+      kin_score: 18.5
       mcp:
         status: none
       name: Poloniex
@@ -2862,14 +2863,14 @@ stack:
       via_parent: Market & Financial Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.4
+      agent_readiness: 72.9
       apps:
       - Ghostfolio
       - Portfolio Performance
       - rotki
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.4
+      kin_score: 64.2
       mcp: &id001
         source: https://docs.coingecko.com/reference/mcp-server
         status: verified
@@ -2888,14 +2889,14 @@ stack:
       tier: observed
       url: /providers/coingecko/
     - agent_band: agent-ready
-      agent_readiness: 50.5
+      agent_readiness: 50.9
       apps:
       - Ghostfolio
       - Portfolio Performance
       - Wealthfolio
       band: developing
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 51.8
       mcp:
         source: https://github.com/alphavantage/alpha_vantage_mcp
         status: verified
@@ -2921,7 +2922,7 @@ stack:
       - Wealthfolio
       band: developing
       in_catalog: true
-      kin_score: 42.6
+      kin_score: 42.5
       mcp:
         status: none
       name: Yahoo Finance
@@ -2939,13 +2940,13 @@ stack:
       tier: observed
       url: /providers/yahoo/
     - agent_band: agent-ready
-      agent_readiness: 53.1
+      agent_readiness: 51.6
       apps:
       - Ghostfolio
       - Portfolio Performance
       band: strong
       in_catalog: true
-      kin_score: 60.7
+      kin_score: 64.6
       mcp:
         source: https://github.com/EodHistoricalData/EODHD-MCP-Server
         status: verified
@@ -2962,14 +2963,14 @@ stack:
       - Stocks
       tier: observed
       url: /providers/eodhd/
-    - agent_band: agent-aware
-      agent_readiness: 23.1
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Portfolio Performance
       - Wealthfolio
       band: developing
       in_catalog: true
-      kin_score: 42.5
+      kin_score: 47.4
       mcp:
         source: https://finnhub.io/docs/api
         status: documented
@@ -2986,34 +2987,13 @@ stack:
       - Stocks
       tier: observed
       url: /providers/finnhub/
-    - agent_band: agent-native
-      agent_readiness: 49.6
-      apps:
-      - Ghostfolio
-      band: exemplar
-      in_catalog: true
-      kin_score: 69.0
-      mcp:
-        status: none
-      name: Financial Modeling Prep
-      slug: financial-modeling-prep
-      sources:
-      - https://github.com/ghostfolio/ghostfolio/tree/main/apps/api/src/services/data-provider
-      status: profiled
-      tags:
-      - Financial Data
-      - Market Data
-      - Quotes
-      - Stocks
-      tier: observed
-      url: /providers/financial-modeling-prep/
     - agent_band: agent-ready
-      agent_readiness: 59.5
+      agent_readiness: 60.1
       apps:
       - Portfolio Performance
       band: exemplar
       in_catalog: true
-      kin_score: 66.9
+      kin_score: 71.1
       mcp:
         source: https://github.com/twelvedata/mcp
         status: verified
@@ -3030,12 +3010,12 @@ stack:
       tier: observed
       url: /providers/twelvedata/
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Ghostfolio
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -3050,12 +3030,33 @@ stack:
       tier: observed
       url: /providers/google-sheets/
     - agent_band: agent-ready
-      agent_readiness: 32.2
+      agent_readiness: 57.3
+      apps:
+      - Ghostfolio
+      band: strong
+      in_catalog: true
+      kin_score: 64.2
+      mcp:
+        status: none
+      name: Financial Modeling Prep
+      slug: financial-modeling-prep
+      sources:
+      - https://github.com/ghostfolio/ghostfolio/tree/main/apps/api/src/services/data-provider
+      status: profiled
+      tags:
+      - Financial Data
+      - Market Data
+      - Quotes
+      - Stocks
+      tier: observed
+      url: /providers/financial-modeling-prep/
+    - agent_band: agent-ready
+      agent_readiness: 31.6
       apps:
       - Wealthfolio
       band: strong
       in_catalog: true
-      kin_score: 59.3
+      kin_score: 63.3
       mcp:
         status: none
       name: Market Data (marketdata.app)
@@ -3070,13 +3071,13 @@ stack:
       - Stocks
       tier: observed
       url: /providers/marketdata-app/
-    - agent_band: agent-aware
-      agent_readiness: 27.2
+    - agent_band: agent-ready
+      agent_readiness: 30.7
       apps:
       - Wealthfolio
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 56.5
       mcp:
         status: none
       name: Boerse Frankfurt (Deutsche Boerse)
@@ -3092,12 +3093,12 @@ stack:
       tier: observed
       url: /providers/deutsche-boerse/
     - agent_band: agent-ready
-      agent_readiness: 55.1
+      agent_readiness: 54.5
       apps:
       - rotki
       band: developing
       in_catalog: true
-      kin_score: 44.2
+      kin_score: 46.5
       mcp:
         status: none
       name: CryptoCompare
@@ -3112,13 +3113,13 @@ stack:
       - Reference Rates
       tier: observed
       url: /providers/cryptocompare/
-    - agent_band: agent-aware
-      agent_readiness: 27.0
+    - agent_band: agent-ready
+      agent_readiness: 29.1
       apps:
       - Portfolio Performance
       band: thin
       in_catalog: true
-      kin_score: 36.2
+      kin_score: 33.6
       mcp:
         status: none
       name: Nasdaq Data Link (Quandl)
@@ -3134,12 +3135,12 @@ stack:
       tier: observed
       url: /providers/nasdaq-data-link/
     - agent_band: agent-aware
-      agent_readiness: 26.7
+      agent_readiness: 22.9
       apps:
       - rotki
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 32.6
       mcp:
         status: none
       name: Birdeye (Solana data)
@@ -3160,7 +3161,7 @@ stack:
       - Portfolio Performance
       band: emerging
       in_catalog: true
-      kin_score: 22.5
+      kin_score: 22.7
       mcp:
         status: none
       name: DivvyDiary
@@ -3181,7 +3182,7 @@ stack:
       - Portfolio Performance
       band: emerging
       in_catalog: true
-      kin_score: 11.2
+      kin_score: 11.8
       mcp:
         status: unknown
       name: AMFI India
@@ -3202,7 +3203,7 @@ stack:
       - Ghostfolio
       band: minimal
       in_catalog: true
-      kin_score: 1.1
+      kin_score: 1.6
       mcp:
         status: none
       name: Trackinsight
@@ -3240,34 +3241,33 @@ stack:
       via_parent: On-Chain Data & Indexing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 63.9
       apps:
       - rotki
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 36.5
+      kin_score: 70.3
       mcp:
-        source: https://docs.etherscan.io/mcp
-        status: verified
-      name: Etherscan
-      slug: etherscan
+        status: unchecked
+      name: SoChain
+      slug: sochain
       sources:
       - https://github.com/rotki/rotki/tree/develop/rotkehlchen/externalapis
       status: profiled
       tags:
+      - Bitcoin
       - Blockchain
+      - Company
       - Cryptocurrency
-      - EVM
-      - Ethereum
       tier: observed
-      url: /providers/etherscan/
+      url: /providers/sochain/
     - agent_band: agent-ready
-      agent_readiness: 33.6
+      agent_readiness: 42.4
       apps:
       - rotki
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 34.0
+      kin_score: 61.2
       mcp:
         source: https://www.helius.dev/docs/agents/mcp
         status: verified
@@ -3284,34 +3284,12 @@ stack:
       tier: observed
       url: /providers/helius/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 30.7
       apps:
       - rotki
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 31.9
-      mcp:
-        source: https://github.com/alchemyplatform/alchemy-mcp-server
-        status: verified
-      name: Alchemy
-      slug: alchemy
-      sources:
-      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/externalapis
-      status: profiled
-      tags:
-      - Blockchain
-      - NFT
-      - RPC
-      - Web3
-      tier: observed
-      url: /providers/alchemy/
-    - agent_band: agent-aware
-      agent_readiness: 23.0
-      apps:
-      - rotki
-      band: thin
-      in_catalog: true
-      kin_score: 29.0
+      kin_score: 58.7
       mcp:
         source: https://api.github.com/orgs/MoralisWeb3/repos
         status: verified
@@ -3327,13 +3305,75 @@ stack:
       - Web3
       tier: observed
       url: /providers/moralis/
+    - agent_band: agent-ready
+      agent_readiness: 62.5
+      apps:
+      - rotki
+      band: strong
+      in_catalog: true
+      kin_score: 57.6
+      mcp:
+        source: https://github.com/alchemyplatform/alchemy-mcp-server
+        status: verified
+      name: Alchemy
+      slug: alchemy
+      sources:
+      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/externalapis
+      status: profiled
+      tags:
+      - Blockchain
+      - NFT
+      - RPC
+      - Web3
+      tier: observed
+      url: /providers/alchemy/
+    - agent_band: agent-ready
+      agent_readiness: 40.5
+      apps:
+      - rotki
+      band: developing
+      in_catalog: true
+      kin_score: 39.7
+      mcp:
+        source: https://docs.etherscan.io/mcp
+        status: verified
+      name: Etherscan
+      slug: etherscan
+      sources:
+      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/externalapis
+      status: profiled
+      tags:
+      - Blockchain
+      - Cryptocurrency
+      - EVM
+      - Ethereum
+      tier: observed
+      url: /providers/etherscan/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 22.3
       apps:
       - rotki
       band: thin
       in_catalog: true
-      kin_score: 27.8
+      kin_score: 31.5
+      mcp:
+        status: none
+      name: Routescan
+      slug: routescan
+      sources:
+      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/externalapis
+      status: profiled
+      tags:
+      - Company
+      tier: observed
+      url: /providers/routescan/
+    - agent_band: agent-aware
+      agent_readiness: 21.1
+      apps:
+      - rotki
+      band: thin
+      in_catalog: true
+      kin_score: 31.0
       mcp:
         source: https://github.com/graphprotocol/mcp-monorepo
         status: verified
@@ -3350,12 +3390,12 @@ stack:
       tier: observed
       url: /providers/the-graph/
     - agent_band: agent-ready
-      agent_readiness: 33.4
+      agent_readiness: 32.9
       apps:
       - rotki
       band: thin
       in_catalog: true
-      kin_score: 26.2
+      kin_score: 27.5
       mcp:
         source: https://github.com/blockscout/mcp-server
         status: verified
@@ -3372,30 +3412,12 @@ stack:
       tier: observed
       url: /providers/blockscout/
     - agent_band: human-only
-      agent_readiness: 4.2
-      apps:
-      - rotki
-      band: emerging
-      in_catalog: true
-      kin_score: 20.4
-      mcp:
-        status: none
-      name: Routescan
-      slug: routescan
-      sources:
-      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/externalapis
-      status: profiled
-      tags:
-      - Company
-      tier: observed
-      url: /providers/routescan/
-    - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - rotki
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.9
       mcp:
         status: none
       name: beaconcha.in
@@ -3407,23 +3429,6 @@ stack:
       - Company
       tier: observed
       url: /providers/beaconcha-in/
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - rotki
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: SoChain
-      slug: sochain
-      sources:
-      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/externalapis
-      status: queued for profiling
-      tags: []
-      tier: observed
-      url: null
   - capability:
       attribution: API Evangelist extension
       id: AE-190.50
@@ -3433,13 +3438,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 51.1
+      agent_readiness: 53.1
       apps:
       - Kubera
       - Robinhood
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 82.2
       mcp:
         source: https://plaid.com/docs/resources/mcp/
         status: verified
@@ -3456,13 +3461,13 @@ stack:
       - Open Banking
       tier: declared
       url: /providers/plaid/
-    - agent_band: agent-aware
-      agent_readiness: 26.6
+    - agent_band: agent-ready
+      agent_readiness: 30.2
       apps:
       - Kubera
       band: exemplar
       in_catalog: true
-      kin_score: 66.7
+      kin_score: 67.3
       mcp:
         status: none
       name: MX
@@ -3477,13 +3482,34 @@ stack:
       - Open Banking
       tier: declared
       url: /providers/mx-technologies/
-    - agent_band: agent-native
-      agent_readiness: 43.3
+    - agent_band: agent-aware
+      agent_readiness: 22.0
       apps:
       - Kubera
       band: strong
       in_catalog: true
-      kin_score: 57.3
+      kin_score: 60.9
+      mcp:
+        status: none
+      name: Akoya
+      slug: akoya
+      sources:
+      - https://www.kubera.com/security
+      status: profiled
+      tags:
+      - Aggregator
+      - Fintech
+      - Open Banking
+      - Open Finance
+      tier: declared
+      url: /providers/akoya/
+    - agent_band: agent-native
+      agent_readiness: 49.4
+      apps:
+      - Kubera
+      band: strong
+      in_catalog: true
+      kin_score: 60.1
       mcp:
         source: https://github.com/Mastercard/developers-agent-toolkit
         status: verified
@@ -3500,12 +3526,12 @@ stack:
       tier: declared
       url: /providers/mastercard/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 34.9
       apps:
       - Kubera
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 53.2
       mcp:
         status: none
       name: Akahu
@@ -3520,34 +3546,13 @@ stack:
       - Open Banking
       tier: declared
       url: /providers/akahu/
-    - agent_band: agent-aware
-      agent_readiness: 20.7
-      apps:
-      - Kubera
-      band: strong
-      in_catalog: true
-      kin_score: 55.4
-      mcp:
-        status: none
-      name: Akoya
-      slug: akoya
-      sources:
-      - https://www.kubera.com/security
-      status: profiled
-      tags:
-      - Aggregator
-      - Fintech
-      - Open Banking
-      - Open Finance
-      tier: declared
-      url: /providers/akoya/
     - agent_band: agent-native
-      agent_readiness: 52.0
+      agent_readiness: 51.5
       apps:
       - Kubera
       band: developing
       in_catalog: true
-      kin_score: 51.1
+      kin_score: 51.7
       mcp:
         status: none
       name: Lean Technologies
@@ -3563,33 +3568,12 @@ stack:
       tier: declared
       url: /providers/lean-technologies/
     - agent_band: agent-aware
-      agent_readiness: 20.6
+      agent_readiness: 21.9
       apps:
       - Kubera
       band: thin
       in_catalog: true
-      kin_score: 30.4
-      mcp:
-        status: none
-      name: Yodlee
-      slug: yodlee
-      sources:
-      - https://www.kubera.com/security
-      status: profiled
-      tags:
-      - Banking
-      - Data Aggregation
-      - Financial Data
-      - Fintech
-      tier: declared
-      url: /providers/yodlee/
-    - agent_band: agent-aware
-      agent_readiness: 21.9
-      apps:
-      - Kubera
-      band: emerging
-      in_catalog: true
-      kin_score: 26.1
+      kin_score: 28.0
       mcp:
         status: none
       name: Salt Edge
@@ -3604,6 +3588,27 @@ stack:
       - PSD2
       tier: declared
       url: /providers/salt-edge/
+    - agent_band: agent-aware
+      agent_readiness: 20.6
+      apps:
+      - Kubera
+      band: thin
+      in_catalog: true
+      kin_score: 26.8
+      mcp:
+        status: none
+      name: Yodlee
+      slug: yodlee
+      sources:
+      - https://www.kubera.com/security
+      status: profiled
+      tags:
+      - Banking
+      - Data Aggregation
+      - Financial Data
+      - Fintech
+      tier: declared
+      url: /providers/yodlee/
   - capability:
       attribution: API Evangelist extension
       id: AE-230.20
@@ -3619,7 +3624,7 @@ stack:
       - Wealthfolio
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.7
       mcp:
         status: none
       name: OpenFIGI
@@ -3634,12 +3639,12 @@ stack:
       tier: observed
       url: /providers/openfigi/
     - agent_band: agent-ready
-      agent_readiness: 32.6
+      agent_readiness: 32.1
       apps:
       - Ghostfolio
       band: developing
       in_catalog: true
-      kin_score: 39.5
+      kin_score: 46.4
       mcp:
         status: none
       name: RapidAPI (Fear & Greed Index)
@@ -3660,7 +3665,7 @@ stack:
       - Portfolio Performance
       band: thin
       in_catalog: true
-      kin_score: 31.9
+      kin_score: 39.1
       mcp:
         status: none
       name: Eurostat (HICP)
@@ -3681,7 +3686,7 @@ stack:
       - Wealthfolio
       band: thin
       in_catalog: true
-      kin_score: 29.1
+      kin_score: 30.7
       mcp:
         status: none
       name: US Treasury (treasury.gov / TreasuryDirect)
@@ -3702,7 +3707,7 @@ stack:
       - Wealthfolio
       band: emerging
       in_catalog: true
-      kin_score: 22.4
+      kin_score: 22.1
       mcp:
         status: none
       name: Metal Price API
@@ -3726,12 +3731,12 @@ stack:
       via_parent: Market & Financial Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.4
+      agent_readiness: 72.9
       apps:
       - Freqtrade
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.4
+      kin_score: 64.2
       mcp: *id001
       name: CoinGecko
       slug: coingecko
@@ -3747,7 +3752,7 @@ stack:
       - Portfolio Performance
       band: emerging
       in_catalog: true
-      kin_score: 11.0
+      kin_score: 11.2
       mcp:
         status: none
       name: ECB Data Portal
@@ -3768,7 +3773,7 @@ stack:
       - rotki
       band: minimal
       in_catalog: true
-      kin_score: 8.9
+      kin_score: 9.1
       mcp:
         status: unknown
       name: X-Rates
@@ -3792,13 +3797,13 @@ stack:
       via_parent: Retail Investing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.1
+      agent_readiness: 50.9
       apps:
       - Kubera
       - Wealthfolio
       band: strong
       in_catalog: true
-      kin_score: 59.0
+      kin_score: 61.4
       mcp:
         source: https://docs.snaptrade.com/docs/mcp-server
         status: verified
@@ -3824,33 +3829,12 @@ stack:
       via_parent: DeFi Protocols
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.3
+      agent_readiness: 38.7
       apps:
       - rotki
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 38.3
-      mcp:
-        status: none
-      name: CoW Swap
-      slug: cow-protocol
-      sources:
-      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/externalapis
-      status: profiled
-      tags:
-      - DeFi
-      - Ethereum
-      - Liquidity
-      - Swap
-      tier: observed
-      url: /providers/cow-protocol/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
-      apps:
-      - rotki
-      band: thin
-      in_catalog: true
-      kin_score: 27.1
+      kin_score: 54.4
       mcp:
         source: https://developers.jup.ag/docs/ai/trading-mcp
         status: documented
@@ -3866,6 +3850,27 @@ stack:
       - Swap
       tier: observed
       url: /providers/jupiter-ag/
+    - agent_band: agent-ready
+      agent_readiness: 31.1
+      apps:
+      - rotki
+      band: thin
+      in_catalog: true
+      kin_score: 38.7
+      mcp:
+        status: none
+      name: CoW Swap
+      slug: cow-protocol
+      sources:
+      - https://github.com/rotki/rotki/tree/develop/rotkehlchen/externalapis
+      status: profiled
+      tags:
+      - DeFi
+      - Ethereum
+      - Liquidity
+      - Swap
+      tier: observed
+      url: /providers/cow-protocol/
   - capability:
       attribution: API Evangelist extension
       id: AE-240.30.20
@@ -3875,12 +3880,12 @@ stack:
       via_parent: On-Chain Data & Indexing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.6
+      agent_readiness: 55.5
       apps:
       - rotki
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 29.1
+      kin_score: 42.4
       mcp:
         status: none
       name: DefiLlama
@@ -3904,12 +3909,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - rotki
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3934,12 +3939,12 @@ stack:
       via_parent: Token Issuance & Smart Contracts
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.5
+      agent_readiness: 55.8
       apps:
       - rotki
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 59.7
       mcp:
         source: https://docs.opensea.io/docs/mcp
         status: verified
@@ -3964,12 +3969,12 @@ stack:
       via_parent: Stablecoin Payments
     providers:
     - agent_band: agent-aware
-      agent_readiness: 24.3
+      agent_readiness: 22.4
       apps:
       - rotki
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 42.7
+      kin_score: 38.9
       mcp:
         status: none
       name: Monerium
@@ -3998,7 +4003,7 @@ stack:
       - rotki
       band: developing
       in_catalog: true
-      kin_score: 43.5
+      kin_score: 42.9
       mcp:
         status: none
       name: Gnosis Pay
@@ -4023,35 +4028,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Wealthfolio
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Anthropic
-      slug: anthropic
-      sources:
-      - https://raw.githubusercontent.com/wealthfolio/wealthfolio/main/crates/ai/src/ai_providers.json
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: observed
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Wealthfolio
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -4068,12 +4051,34 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 52.5
       apps:
       - Wealthfolio
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Anthropic
+      slug: anthropic
+      sources:
+      - https://raw.githubusercontent.com/wealthfolio/wealthfolio/main/crates/ai/src/ai_providers.json
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: observed
+      url: /providers/anthropic/
+    - agent_band: agent-ready
+      agent_readiness: 43.2
+      apps:
+      - Wealthfolio
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.3
       mcp:
         status: none
       name: Google AI (Gemini)
@@ -4088,34 +4093,13 @@ stack:
       - Embeddings
       tier: observed
       url: /providers/google-gemini/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 30.6
       apps:
       - Wealthfolio
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 37.7
-      mcp:
-        status: none
-      name: Ollama
-      slug: ollama
-      sources:
-      - https://raw.githubusercontent.com/wealthfolio/wealthfolio/main/crates/ai/src/ai_providers.json
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - LLM
-      - Models
-      - Ollama
-      tier: observed
-      url: /providers/ollama/
-    - agent_band: agent-aware
-      agent_readiness: 21.2
-      apps:
-      - Wealthfolio
-      band: thin
-      in_catalog: true
-      kin_score: 32.3
+      kin_score: 66.8
       mcp:
         source: https://github.com/groq/groq-mcp-server
         status: verified
@@ -4131,6 +4115,27 @@ stack:
       - LPU
       tier: observed
       url: /providers/groq/
+    - agent_band: agent-ready
+      agent_readiness: 41.3
+      apps:
+      - Wealthfolio
+      band: developing
+      in_catalog: true
+      kin_score: 50.8
+      mcp:
+        status: none
+      name: Ollama
+      slug: ollama
+      sources:
+      - https://raw.githubusercontent.com/wealthfolio/wealthfolio/main/crates/ai/src/ai_providers.json
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - LLM
+      - Models
+      - Ollama
+      tier: observed
+      url: /providers/ollama/
   - capability:
       attribution: API Evangelist extension
       id: AE-160.10.30
@@ -4140,14 +4145,14 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Ghostfolio
       - Kubera
       - Robinhood
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -4165,12 +4170,12 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Robinhood
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Sign in with Apple
@@ -4194,12 +4199,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.9
+      agent_readiness: 49.7
       apps:
       - Robinhood
       band: strong
       in_catalog: true
-      kin_score: 65.9
+      kin_score: 65.7
       mcp:
         status: none
       name: Singular
@@ -4215,30 +4220,12 @@ stack:
       tier: observed
       url: /providers/singular/
     - agent_band: agent-aware
-      agent_readiness: 21.9
+      agent_readiness: 18.7
       apps:
       - Robinhood
       band: thin
       in_catalog: true
-      kin_score: 33.8
-      mcp:
-        status: none
-      name: Branch
-      slug: branch-io
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.robinhood.android/latest/
-      status: profiled
-      tags:
-      - Company
-      tier: observed
-      url: /providers/branch-io/
-    - agent_band: agent-aware
-      agent_readiness: 23.3
-      apps:
-      - Robinhood
-      band: thin
-      in_catalog: true
-      kin_score: 30.9
+      kin_score: 31.0
       mcp:
         status: none
       name: Adjust
@@ -4253,6 +4240,24 @@ stack:
       - Measurements
       tier: observed
       url: /providers/adjust/
+    - agent_band: agent-aware
+      agent_readiness: 21.9
+      apps:
+      - Robinhood
+      band: thin
+      in_catalog: true
+      kin_score: 31.0
+      mcp:
+        status: none
+      name: Branch
+      slug: branch-io
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.robinhood.android/latest/
+      status: profiled
+      tags:
+      - Company
+      tier: observed
+      url: /providers/branch-io/
   - capability:
       attribution: API Evangelist extension
       id: AE-110.10.30
@@ -4261,14 +4266,14 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.4
+    - agent_band: agent-native
+      agent_readiness: 68.5
       apps:
       - Ghostfolio
       - Wealthfolio
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 54.8
+      kin_score: 76.6
       mcp:
         source: https://openrouter.ai/docs/guides/overview/mcp-server
         status: verified
@@ -4299,7 +4304,7 @@ stack:
       - Kubera
       band: thin
       in_catalog: true
-      kin_score: 27.1
+      kin_score: 28.5
       mcp:
         status: none
       name: REVIEWS.io
@@ -4323,12 +4328,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.1
+      agent_readiness: 40.8
       apps:
       - Robinhood
       band: exemplar
       in_catalog: true
-      kin_score: 73.4
+      kin_score: 71.9
       mcp:
         source: https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
         status: verified
@@ -4353,12 +4358,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Kubera
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4383,12 +4388,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.6
+      agent_readiness: 54.3
       apps:
       - Robinhood
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 65.1
       mcp:
         status: none
       name: Persona
@@ -4400,6 +4405,7 @@ stack:
       - Fraud Prevention
       - Identity Verification
       - KYC
+      - Verification
       tier: declared
       url: /providers/persona/
   - capability:
@@ -4411,12 +4417,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Freqtrade
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -4440,12 +4446,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Robinhood
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -4470,7 +4476,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Ghostfolio
       band: exemplar
@@ -4500,12 +4506,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Robinhood
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -4530,12 +4536,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Ghostfolio
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -4560,12 +4566,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 31.1
       apps:
       - Wealthfolio
       band: thin
       in_catalog: true
-      kin_score: 35.8
+      kin_score: 37.7
       mcp:
         source: https://raw.githubusercontent.com/cloudflare/mcp/main/README.md
         status: verified
@@ -4590,12 +4596,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Freqtrade
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -4612,19 +4618,19 @@ stack:
       url: /providers/telegram/
   layer: common
 summary:
-  coverage_pct: 97.0
+  coverage_pct: 98.0
   declared_only: 13
   distinct_providers: 100
-  in_catalog: 97
+  in_catalog: 98
   mcp:
     documented: 3
     none: 54
     unchecked: 3
     verified: 36
   mcp_verified: 36
-  mean_kin_score: 42.7
+  mean_kin_score: 47.3
   observed: 87
-  queued: 3
+  queued: 2
   reference_apps: 7
 title: 'Investing & Trading: application blueprint'
 ---

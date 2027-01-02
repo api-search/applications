@@ -111,10 +111,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id008
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -157,10 +157,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.3
-    band: thin
+    agent_readiness: 44.9
+    band: strong
     in_catalog: true
-    kin_score: 33.7
+    kin_score: 56.2
     mcp: &id002
       status: none
     slug: bluebeam
@@ -188,9 +188,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 28.2
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 39.5
     mcp: &id004
       status: unknown
     slug: cmic
@@ -217,10 +217,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 50.1
     band: exemplar
     in_catalog: true
-    kin_score: 71.5
+    kin_score: 79.7
     mcp: &id006
       source: https://www.docusign.com/products/mcp
       status: documented
@@ -247,11 +247,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.5
+    agent_band: agent-ready
+    agent_readiness: 33.1
     band: strong
     in_catalog: true
-    kin_score: 56.3
+    kin_score: 57.5
     mcp: &id010
       status: none
     slug: microsoft-project
@@ -281,7 +281,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 11.8
     mcp: &id012
       status: none
     slug: netsuite
@@ -308,10 +308,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id014
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -339,10 +339,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.6
+    agent_readiness: 33.4
     band: developing
     in_catalog: true
-    kin_score: 41.7
+    kin_score: 50.3
     mcp: &id016
       status: none
     slug: sage
@@ -372,7 +372,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 26.5
+    kin_score: 27.6
     mcp: &id018
       status: none
     slug: sage-intacct
@@ -399,10 +399,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
+    agent_readiness: 39.5
     band: exemplar
     in_catalog: true
-    kin_score: 66.6
+    kin_score: 76.1
     mcp: &id020
       status: none
     slug: trimble
@@ -429,10 +429,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.0
+    agent_readiness: 67.5
     band: exemplar
     in_catalog: true
-    kin_score: 87.1
+    kin_score: 88.1
     mcp: &id022
       source: https://github.com/XeroAPI/xero-mcp-server
       status: verified
@@ -458,10 +458,10 @@ noindex: false
 permalink: /applications/construction-management/procore/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 30.3
-  band: thin
+  agent_readiness: 44.9
+  band: strong
   in_catalog: true
-  kin_score: 33.7
+  kin_score: 56.2
   mcp: *id002
   name: Bluebeam
   slug: bluebeam
@@ -470,9 +470,9 @@ providers:
   url: /providers/bluebeam/
 - agent_band: agent-aware
   agent_readiness: 28.2
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 39.5
   mcp: *id004
   name: CMiC
   slug: cmic
@@ -480,10 +480,10 @@ providers:
   tags: *id005
   url: /providers/cmic/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 50.1
   band: exemplar
   in_catalog: true
-  kin_score: 71.5
+  kin_score: 79.7
   mcp: *id006
   name: DocuSign
   slug: docusign
@@ -491,21 +491,21 @@ providers:
   tags: *id007
   url: /providers/docusign/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id008
   name: Google CrashLytics
   slug: google-firebase
   status: profiled
   tags: *id009
   url: /providers/google-firebase/
-- agent_band: agent-aware
-  agent_readiness: 26.5
+- agent_band: agent-ready
+  agent_readiness: 33.1
   band: strong
   in_catalog: true
-  kin_score: 56.3
+  kin_score: 57.5
   mcp: *id010
   name: Microsoft Project
   slug: microsoft-project
@@ -516,7 +516,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 11.8
   mcp: *id012
   name: Oracle NetSuite
   slug: netsuite
@@ -524,10 +524,10 @@ providers:
   tags: *id013
   url: /providers/netsuite/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id014
   name: QuickBooks Desktop
   slug: quickbooks
@@ -535,10 +535,10 @@ providers:
   tags: *id015
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 30.6
+  agent_readiness: 33.4
   band: developing
   in_catalog: true
-  kin_score: 41.7
+  kin_score: 50.3
   mcp: *id016
   name: Sage 100 Contractor
   slug: sage
@@ -549,7 +549,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 26.5
+  kin_score: 27.6
   mcp: *id018
   name: Sage Intacct
   slug: sage-intacct
@@ -557,10 +557,10 @@ providers:
   tags: *id019
   url: /providers/sage-intacct/
 - agent_band: agent-ready
-  agent_readiness: 35.3
+  agent_readiness: 39.5
   band: exemplar
   in_catalog: true
-  kin_score: 66.6
+  kin_score: 76.1
   mcp: *id020
   name: Viewpoint Spectrum (Trimble)
   slug: trimble
@@ -568,10 +568,10 @@ providers:
   tags: *id021
   url: /providers/trimble/
 - agent_band: agent-native
-  agent_readiness: 60.0
+  agent_readiness: 67.5
   band: exemplar
   in_catalog: true
-  kin_score: 87.1
+  kin_score: 88.1
   mcp: *id022
   name: Xero
   slug: xero

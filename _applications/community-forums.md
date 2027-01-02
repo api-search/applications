@@ -1969,13 +1969,13 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Circle
       - Discourse
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -1993,12 +1993,12 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 41.0
+      agent_readiness: 45.4
       apps:
       - Discourse
       band: exemplar
       in_catalog: true
-      kin_score: 67.1
+      kin_score: 71.1
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2015,12 +2015,33 @@ stack:
       tier: observed
       url: /providers/google-chat/
     - agent_band: agent-ready
-      agent_readiness: 61.8
+      agent_readiness: 42.0
+      apps:
+      - Discourse
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.4
+      mcp:
+        status: none
+      name: Microsoft Teams
+      slug: microsoft-teams
+      sources:
+      - https://github.com/discourse/discourse/tree/main/plugins/discourse-chat-integration/lib/discourse_chat_integration/provider
+      status: profiled
+      tags:
+      - Chat
+      - Collaboration
+      - Communications
+      - Microsoft Teams
+      tier: observed
+      url: /providers/microsoft-teams/
+    - agent_band: agent-ready
+      agent_readiness: 46.5
       apps:
       - Discourse
       band: strong
       in_catalog: true
-      kin_score: 66.1
+      kin_score: 65.0
       mcp:
         source: https://github.com/WebexSamples/webex-messaging-mcp-server
         status: verified
@@ -2036,34 +2057,13 @@ stack:
       - Enterprise
       tier: observed
       url: /providers/webex/
-    - agent_band: agent-ready
-      agent_readiness: 30.5
-      apps:
-      - Discourse
-      band: strong
-      in_catalog: true
-      kin_score: 65.1
-      mcp:
-        status: none
-      name: Microsoft Teams
-      slug: microsoft-teams
-      sources:
-      - https://github.com/discourse/discourse/tree/main/plugins/discourse-chat-integration/lib/discourse_chat_integration/provider
-      status: profiled
-      tags:
-      - Chat
-      - Collaboration
-      - Communications
-      - Microsoft Teams
-      tier: observed
-      url: /providers/microsoft-teams/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Discourse
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -2079,12 +2079,54 @@ stack:
       tier: observed
       url: /providers/telegram/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 22.1
+      apps:
+      - Discourse
+      band: developing
+      in_catalog: true
+      kin_score: 49.3
+      mcp:
+        status: none
+      name: Matrix
+      slug: matrix
+      sources:
+      - https://github.com/discourse/discourse/tree/main/plugins/discourse-chat-integration/lib/discourse_chat_integration/provider
+      status: profiled
+      tags:
+      - Decentralized
+      - Federated
+      - Messaging
+      - Open Standard
+      tier: observed
+      url: /providers/matrix/
+    - agent_band: agent-aware
+      agent_readiness: 26.2
       apps:
       - Discourse
       band: thin
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 39.2
+      mcp:
+        status: none
+      name: GroupMe
+      slug: groupme
+      sources:
+      - https://github.com/discourse/discourse/tree/main/plugins/discourse-chat-integration/lib/discourse_chat_integration/provider
+      status: profiled
+      tags:
+      - Chat
+      - Company
+      - Consumer
+      - Messaging
+      tier: observed
+      url: /providers/groupme/
+    - agent_band: agent-aware
+      agent_readiness: 27.3
+      apps:
+      - Discourse
+      band: thin
+      in_catalog: true
+      kin_score: 38.6
       mcp:
         source: https://github.com/mattermost/mmctl-mcp
         status: verified
@@ -2106,7 +2148,7 @@ stack:
       - Discourse
       band: thin
       in_catalog: true
-      kin_score: 33.1
+      kin_score: 33.5
       mcp:
         source: https://github.com/zulip/zulipmcp
         status: verified
@@ -2122,55 +2164,13 @@ stack:
       - Webhook
       tier: observed
       url: /providers/zulip/
-    - agent_band: agent-aware
-      agent_readiness: 25.4
-      apps:
-      - Discourse
-      band: thin
-      in_catalog: true
-      kin_score: 32.9
-      mcp:
-        status: none
-      name: GroupMe
-      slug: groupme
-      sources:
-      - https://github.com/discourse/discourse/tree/main/plugins/discourse-chat-integration/lib/discourse_chat_integration/provider
-      status: profiled
-      tags:
-      - Chat
-      - Company
-      - Consumer
-      - Messaging
-      tier: observed
-      url: /providers/groupme/
-    - agent_band: agent-aware
-      agent_readiness: 19.7
-      apps:
-      - Discourse
-      band: thin
-      in_catalog: true
-      kin_score: 30.5
-      mcp:
-        status: none
-      name: Matrix
-      slug: matrix
-      sources:
-      - https://github.com/discourse/discourse/tree/main/plugins/discourse-chat-integration/lib/discourse_chat_integration/provider
-      status: profiled
-      tags:
-      - Decentralized
-      - Federated
-      - Messaging
-      - Open Standard
-      tier: observed
-      url: /providers/matrix/
     - agent_band: human-only
-      agent_readiness: 3.2
+      agent_readiness: 1.3
       apps:
       - Discourse
       band: minimal
       in_catalog: true
-      kin_score: 10.2
+      kin_score: 8.8
       mcp:
         status: unknown
       name: Guilded
@@ -2191,7 +2191,7 @@ stack:
       - Discourse
       band: minimal
       in_catalog: true
-      kin_score: 3.8
+      kin_score: 3.5
       mcp:
         status: none
       name: Gitter
@@ -2235,12 +2235,12 @@ stack:
       via_parent: Content Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.6
+      agent_readiness: 57.2
       apps:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 75.5
+      kin_score: 76.2
       mcp:
         source: https://docs.wistia.com/docs/mcp-server-guide
         status: documented
@@ -2257,12 +2257,12 @@ stack:
       tier: declared
       url: /providers/wistia/
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp: &id001
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -2279,12 +2279,12 @@ stack:
       tier: declared
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 38.1
       apps:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 67.8
+      kin_score: 69.0
       mcp:
         status: none
       name: Instagram
@@ -2300,12 +2300,12 @@ stack:
       tier: declared
       url: /providers/instagram/
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Circle
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -2321,12 +2321,12 @@ stack:
       tier: declared
       url: /providers/youtube/
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 42.1
       apps:
       - Circle
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 62.0
       mcp:
         status: none
       name: Spotify
@@ -2347,7 +2347,7 @@ stack:
       - Circle
       band: thin
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 38.1
       mcp:
         source: https://developer.vimeo.com/api/mcp-server
         status: documented
@@ -2369,7 +2369,7 @@ stack:
       - Circle
       band: thin
       in_catalog: true
-      kin_score: 30.9
+      kin_score: 32.5
       mcp:
         status: none
       name: SoundCloud
@@ -2388,9 +2388,9 @@ stack:
       agent_readiness: 24.7
       apps:
       - Circle
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.9
+      kin_score: 27.1
       mcp:
         status: unknown
       name: Simplecast
@@ -2411,7 +2411,7 @@ stack:
       - Circle
       band: emerging
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 18.5
       mcp:
         status: none
       name: Loom
@@ -2435,12 +2435,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Discourse
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -2457,12 +2457,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Discourse
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -2478,12 +2478,12 @@ stack:
       tier: observed
       url: /providers/linkedin/
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Discourse
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp: *id001
       name: Twitter / X
       slug: x
@@ -2494,12 +2494,12 @@ stack:
       tier: observed
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Discourse
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft
@@ -2515,12 +2515,12 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Discourse
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -2541,7 +2541,7 @@ stack:
       - Discourse
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -2558,12 +2558,12 @@ stack:
       tier: observed
       url: /providers/amazon/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Discourse
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Sign in with Apple
@@ -2579,12 +2579,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Discourse
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -2599,13 +2599,13 @@ stack:
       - Gaming
       tier: observed
       url: /providers/discord/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Discourse
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id003
         status: none
       name: Facebook
@@ -2648,12 +2648,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-aware
-      agent_readiness: 7.7
+      agent_readiness: 7.3
       apps:
       - NodeBB
       band: emerging
       in_catalog: true
-      kin_score: 25.3
+      kin_score: 23.8
       mcp:
         status: unknown
       name: Project Honey Pot
@@ -2674,7 +2674,7 @@ stack:
       - NodeBB
       band: emerging
       in_catalog: true
-      kin_score: 15.2
+      kin_score: 15.4
       mcp:
         status: unknown
       name: StopForumSpam
@@ -2697,13 +2697,34 @@ stack:
       url: /capabilities/subscription-entitlement-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.6
+    - agent_band: agent-ready
+      agent_readiness: 48.9
       apps:
       - Circle
       band: developing
       in_catalog: true
-      kin_score: 41.5
+      kin_score: 43.1
+      mcp:
+        status: unchecked
+      name: Outseta
+      slug: outseta
+      sources:
+      - https://circle.so/integrations
+      status: profiled
+      tags:
+      - Billing
+      - Company
+      - Membership
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/outseta/
+    - agent_band: agent-aware
+      agent_readiness: 20.5
+      apps:
+      - Circle
+      band: developing
+      in_catalog: true
+      kin_score: 40.7
       mcp:
         source: https://developers.memberstack.com/mcp-server
         status: verified
@@ -2720,12 +2741,12 @@ stack:
       tier: declared
       url: /providers/memberstack/
     - agent_band: human-only
-      agent_readiness: 2.8
+      agent_readiness: 3.9
       apps:
       - Circle
       band: emerging
       in_catalog: true
-      kin_score: 24.7
+      kin_score: 24.8
       mcp:
         status: none
       name: MemberSpace
@@ -2746,7 +2767,7 @@ stack:
       - Circle
       band: emerging
       in_catalog: true
-      kin_score: 12.6
+      kin_score: 12.7
       mcp:
         status: none
       name: Memberful
@@ -2761,23 +2782,6 @@ stack:
       - Subscription
       tier: declared
       url: /providers/memberful/
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - Circle
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: Outseta
-      slug: outseta
-      sources:
-      - https://circle.so/integrations
-      status: queued for profiling
-      tags: []
-      tier: declared
-      url: null
   - capability:
       attribution: API Evangelist extension
       id: AE-110.40.10
@@ -2787,12 +2791,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.1
+      agent_readiness: 44.5
       apps:
       - Mastodon
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.4
+      kin_score: 76.1
       mcp:
         source: https://github.com/DeepL/deepl-mcp-server
         status: verified
@@ -2809,12 +2813,12 @@ stack:
       tier: observed
       url: /providers/deepl/
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 25.7
       apps:
       - Mastodon
       band: emerging
       in_catalog: true
-      kin_score: 24.3
+      kin_score: 24.1
       mcp:
         source: https://github.com/LibreTranslate/LibreTranslate-MCP
         status: verified
@@ -2839,33 +2843,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.6
+      agent_readiness: 56.8
       apps:
       - Circle
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 51.1
-      mcp:
-        status: none
-      name: Teachable
-      slug: teachable
-      sources:
-      - https://circle.so/integrations
-      status: profiled
-      tags:
-      - Course Management
-      - E-Learning
-      - Education
-      - Online Courses
-      tier: declared
-      url: /providers/teachable/
-    - agent_band: agent-ready
-      agent_readiness: 51.9
-      apps:
-      - Circle
-      band: developing
-      in_catalog: true
-      kin_score: 40.1
+      kin_score: 61.2
       mcp:
         source: https://help.kajabi.com/en/collections/19761100-mcp
         status: documented
@@ -2881,6 +2864,27 @@ stack:
       - Online Courses
       tier: declared
       url: /providers/kajabi/
+    - agent_band: agent-ready
+      agent_readiness: 28.6
+      apps:
+      - Circle
+      band: developing
+      in_catalog: true
+      kin_score: 52.4
+      mcp:
+        status: none
+      name: Teachable
+      slug: teachable
+      sources:
+      - https://circle.so/integrations
+      status: profiled
+      tags:
+      - Course Management
+      - E-Learning
+      - Education
+      - Online Courses
+      tier: declared
+      url: /providers/teachable/
   - capability:
       attribution: API Evangelist extension
       id: AE-170.40
@@ -2890,12 +2894,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 26.4
+      agent_readiness: 27.4
       apps:
       - Discourse
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.1
+      kin_score: 42.4
       mcp:
         status: none
       name: Patreon
@@ -2921,14 +2925,14 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.5
+      agent_readiness: 41.2
       apps:
       - Discourse
       - Mastodon
       - NodeBB
       band: developing
       in_catalog: true
-      kin_score: 46.5
+      kin_score: 49.5
       mcp:
         source: https://github.com/redis/mcp-redis
         status: verified
@@ -2954,7 +2958,7 @@ stack:
       - NodeBB
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.1
       mcp:
         status: none
       name: PostgreSQL
@@ -2972,12 +2976,12 @@ stack:
       tier: observed
       url: /providers/postgresql/
     - agent_band: agent-ready
-      agent_readiness: 59.1
+      agent_readiness: 62.4
       apps:
       - NodeBB
       band: exemplar
       in_catalog: true
-      kin_score: 79.9
+      kin_score: 77.9
       mcp:
         source: https://github.com/mongodb-js/mongodb-mcp-server
         status: verified
@@ -3007,9 +3011,9 @@ stack:
       - Discourse
       - Mastodon
       - NodeBB
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 31.1
+      kin_score: 41.3
       mcp:
         status: none
       name: hCaptcha
@@ -3027,13 +3031,13 @@ stack:
       tier: observed
       url: /providers/hcaptcha/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Discourse
       - NodeBB
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -3055,7 +3059,7 @@ stack:
       - NodeBB
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 27.9
       mcp:
         source: https://github.com/cloudflare/mcp
         status: verified
@@ -3079,14 +3083,14 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Discourse
       - Mastodon
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3104,12 +3108,12 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Mastodon
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3131,7 +3135,7 @@ stack:
       - Mastodon
       band: thin
       in_catalog: true
-      kin_score: 34.5
+      kin_score: 36.0
       mcp:
         status: none
       name: OpenStack Swift
@@ -3160,7 +3164,7 @@ stack:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 81.1
+      kin_score: 80.8
       mcp:
         source: https://developers.activecampaign.com/page/mcp
         status: documented
@@ -3177,12 +3181,12 @@ stack:
       tier: declared
       url: /providers/activecampaign/
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 64.0
       apps:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 80.4
+      kin_score: 80.1
       mcp:
         status: none
       name: ConvertKit (Kit)
@@ -3198,12 +3202,12 @@ stack:
       tier: declared
       url: /providers/convertkit/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -3227,7 +3231,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Circle
       band: exemplar
@@ -3249,12 +3253,12 @@ stack:
       tier: declared
       url: /providers/stripe/
     - agent_band: agent-ready
-      agent_readiness: 37.1
+      agent_readiness: 36.6
       apps:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 69.9
+      kin_score: 69.5
       mcp:
         status: none
       name: ThriveCart
@@ -3269,13 +3273,13 @@ stack:
       - Shopping Cart
       tier: declared
       url: /providers/thrivecart/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Circle
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -3300,12 +3304,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 33.6
       apps:
       - Discourse
       band: strong
       in_catalog: true
-      kin_score: 62.1
+      kin_score: 62.7
       mcp:
         status: none
       name: Microsoft Power Automate
@@ -3321,12 +3325,12 @@ stack:
       tier: observed
       url: /providers/microsoft-power-automate/
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -3343,12 +3347,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - Circle
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -3373,12 +3377,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -3395,12 +3399,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -3425,12 +3429,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 52.9
       apps:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 75.9
       mcp:
         source: https://github.com/Airtable/airtable-mcp-cli
         status: verified
@@ -3447,12 +3451,12 @@ stack:
       tier: declared
       url: /providers/airtable/
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Circle
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -3475,12 +3479,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 43.4
       apps:
       - Flarum
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 70.9
       mcp:
         source: https://github.com/ActiveCampaign/postmark-mcp
         status: verified
@@ -3497,12 +3501,12 @@ stack:
       tier: observed
       url: /providers/postmark/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - Flarum
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -3527,12 +3531,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 31.6
       apps:
       - Circle
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.9
       mcp:
         source: https://github.com/WordPress/mcp-adapter
         status: verified
@@ -3557,12 +3561,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Discourse
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -3585,13 +3589,13 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Circle
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook / Meta Pixel
       slug: facebook
@@ -3609,13 +3613,13 @@ stack:
       url: /capabilities/device-ip-location/
       via_parent: Device & IP Location
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.7
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - Discourse
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 33.9
       mcp:
         status: none
       name: MaxMind
@@ -3639,12 +3643,12 @@ stack:
       via_parent: Photo & Image Libraries
     providers:
     - agent_band: agent-aware
-      agent_readiness: 17.9
+      agent_readiness: 13.0
       apps:
       - Lemmy
       band: emerging
       in_catalog: true
-      kin_score: 25.4
+      kin_score: 11.6
       mcp:
         status: unknown
       name: pict-rs
@@ -3667,13 +3671,13 @@ stack:
       url: /capabilities/engineering-productivity-management/
       via_parent: Engineering Productivity Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 20.4
+    - agent_band: agent-ready
+      agent_readiness: 36.5
       apps:
       - Circle
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.8
+      kin_score: 60.7
       mcp:
         status: none
       name: Bubble
@@ -3700,9 +3704,9 @@ stack:
       agent_readiness: 27.3
       apps:
       - Mastodon
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 39.0
+      kin_score: 39.5
       mcp:
         status: none
       name: OpenTelemetry
@@ -3731,7 +3735,7 @@ stack:
       - Circle
       band: thin
       in_catalog: true
-      kin_score: 36.0
+      kin_score: 36.6
       mcp:
         source: https://www.typeform.com/developers/mcp
         status: verified
@@ -3756,12 +3760,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -3786,12 +3790,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.7
+      agent_readiness: 33.0
       apps:
       - Discourse
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 66.4
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3815,13 +3819,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Flarum
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -3845,12 +3849,12 @@ stack:
       via_parent: Knowledge Curation & Taxonomy Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 26.6
       apps:
       - Mastodon
       band: developing
       in_catalog: true
-      kin_score: 43.6
+      kin_score: 44.7
       mcp:
         source: https://github.com/elastic/mcp-server-elasticsearch
         status: verified
@@ -3875,7 +3879,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Discourse
       band: exemplar
@@ -3899,12 +3903,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.3
+      agent_readiness: 29.2
       apps:
       - Circle
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 66.7
+      kin_score: 66.5
       mcp:
         status: none
       name: Rewardful
@@ -3928,12 +3932,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Circle
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -3957,12 +3961,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.5
+      agent_readiness: 48.9
       apps:
       - Circle
       band: exemplar
       in_catalog: true
-      kin_score: 71.8
+      kin_score: 85.0
       mcp:
         source: https://auth0.com/docs/get-started/auth0-mcp-server
         status: verified
@@ -3986,13 +3990,13 @@ stack:
       url: /capabilities/video-platforms/
       via_parent: Video Platforms
     providers:
-    - agent_band: agent-native
-      agent_readiness: 41.4
+    - agent_band: agent-ready
+      agent_readiness: 32.9
       apps:
       - Discourse
       band: exemplar
       in_catalog: true
-      kin_score: 69.3
+      kin_score: 72.3
       mcp:
         status: none
       name: AWS Elemental MediaConvert
@@ -4017,35 +4021,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Discourse
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Anthropic
-      slug: anthropic
-      sources:
-      - https://github.com/discourse/discourse/tree/main/plugins/discourse-ai/lib/completions/endpoints
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: observed
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Discourse
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -4062,12 +4044,34 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 52.5
       apps:
       - Discourse
       band: exemplar
       in_catalog: true
-      kin_score: 69.1
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Anthropic
+      slug: anthropic
+      sources:
+      - https://github.com/discourse/discourse/tree/main/plugins/discourse-ai/lib/completions/endpoints
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: observed
+      url: /providers/anthropic/
+    - agent_band: agent-ready
+      agent_readiness: 52.4
+      apps:
+      - Discourse
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
       mcp:
         source: https://github.com/huggingface/hf-mcp-server
         status: verified
@@ -4083,13 +4087,56 @@ stack:
       - LLM
       tier: observed
       url: /providers/hugging-face/
-    - agent_band: agent-native
-      agent_readiness: 48.3
+    - agent_band: agent-ready
+      agent_readiness: 43.2
       apps:
       - Discourse
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.3
+      kin_score: 74.3
+      mcp:
+        status: none
+      name: Google Gemini
+      slug: google-gemini
+      sources:
+      - https://github.com/discourse/discourse/tree/main/plugins/discourse-ai/lib/completions/endpoints
+      status: profiled
+      tags:
+      - AI Agents
+      - Artificial Intelligence
+      - Code Generation
+      - Embeddings
+      tier: observed
+      url: /providers/google-gemini/
+    - agent_band: agent-ready
+      agent_readiness: 43.6
+      apps:
+      - Discourse
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.2
+      mcp:
+        source: https://github.com/googleapis/gcloud-mcp
+        status: verified
+      name: Google Vertex AI
+      slug: google-vertex-ai
+      sources:
+      - https://github.com/discourse/discourse/tree/main/plugins/discourse-ai/lib/completions/endpoints
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Generative AI
+      - Google Cloud
+      - Machine Learning
+      tier: observed
+      url: /providers/google-vertex-ai/
+    - agent_band: agent-native
+      agent_readiness: 40.3
+      apps:
+      - Discourse
+      band: exemplar
+      in_catalog: true
+      kin_score: 67.0
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4106,34 +4153,12 @@ stack:
       tier: observed
       url: /providers/amazon-bedrock/
     - agent_band: agent-ready
-      agent_readiness: 42.2
+      agent_readiness: 31.6
       apps:
       - Discourse
       band: strong
       in_catalog: true
-      kin_score: 63.2
-      mcp:
-        source: https://github.com/googleapis/gcloud-mcp
-        status: verified
-      name: Google Vertex AI
-      slug: google-vertex-ai
-      sources:
-      - https://github.com/discourse/discourse/tree/main/plugins/discourse-ai/lib/completions/endpoints
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Generative AI
-      - Google Cloud
-      - Machine Learning
-      tier: observed
-      url: /providers/google-vertex-ai/
-    - agent_band: agent-ready
-      agent_readiness: 28.8
-      apps:
-      - Discourse
-      band: strong
-      in_catalog: true
-      kin_score: 62.0
+      kin_score: 63.9
       mcp:
         status: none
       name: SambaNova
@@ -4149,33 +4174,12 @@ stack:
       tier: observed
       url: /providers/sambanova-systems/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 46.3
       apps:
       - Discourse
       band: strong
       in_catalog: true
-      kin_score: 61.7
-      mcp:
-        status: none
-      name: Google Gemini
-      slug: google-gemini
-      sources:
-      - https://github.com/discourse/discourse/tree/main/plugins/discourse-ai/lib/completions/endpoints
-      status: profiled
-      tags:
-      - AI Agents
-      - Artificial Intelligence
-      - Code Generation
-      - Embeddings
-      tier: observed
-      url: /providers/google-gemini/
-    - agent_band: agent-aware
-      agent_readiness: 28.2
-      apps:
-      - Discourse
-      band: developing
-      in_catalog: true
-      kin_score: 47.3
+      kin_score: 60.2
       mcp:
         status: none
       name: Mistral AI
@@ -4191,12 +4195,12 @@ stack:
       tier: observed
       url: /providers/mistral/
     - agent_band: agent-ready
-      agent_readiness: 40.6
+      agent_readiness: 43.6
       apps:
       - Discourse
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 37.0
       mcp:
         status: none
       name: Cohere
@@ -4219,13 +4223,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.4
+    - agent_band: agent-native
+      agent_readiness: 68.5
       apps:
       - Discourse
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 54.8
+      kin_score: 76.6
       mcp:
         source: https://openrouter.ai/docs/guides/overview/mcp-server
         status: verified
@@ -4249,13 +4253,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 41.3
       apps:
       - Discourse
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 50.8
       mcp:
         status: none
       name: Ollama
@@ -4279,12 +4283,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.8
+      agent_readiness: 22.9
       apps:
       - Discourse
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.2
+      kin_score: 27.7
       mcp:
         status: none
       name: vLLM
@@ -4301,19 +4305,19 @@ stack:
       url: /providers/vllm/
   layer: agent
 summary:
-  coverage_pct: 97.8
+  coverage_pct: 98.9
   declared_only: 33
   distinct_providers: 92
-  in_catalog: 90
+  in_catalog: 91
   mcp:
     documented: 4
     none: 43
     unchecked: 2
     verified: 38
   mcp_verified: 38
-  mean_kin_score: 52.5
+  mean_kin_score: 55.7
   observed: 59
-  queued: 2
+  queued: 1
   reference_apps: 6
 title: 'Community & Forums: application blueprint'
 ---

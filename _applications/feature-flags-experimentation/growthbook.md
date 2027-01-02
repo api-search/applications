@@ -96,10 +96,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.9
+    agent_readiness: 72.5
     band: exemplar
     in_catalog: true
-    kin_score: 76.1
+    kin_score: 84.5
     mcp: &id001
       source: https://github.com/adobe/cq-quickstart-mcp-server
       status: verified
@@ -126,11 +126,11 @@ integrations:
     via_parent: Experimentation Programme Management
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 44.8
-    band: strong
+    agent_band: agent-ready
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.3
+    kin_score: 66.9
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -158,10 +158,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 43.4
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.4
+    kin_score: 79.8
     mcp: &id005
       source: https://github.com/awslabs/mcp
       status: verified
@@ -188,11 +188,11 @@ integrations:
     via_parent: Experimentation Programme Management
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 44.5
+    agent_band: agent-ready
+    agent_readiness: 36.2
     band: exemplar
     in_catalog: true
-    kin_score: 75.1
+    kin_score: 78.1
     mcp: &id007
       source: https://github.com/awslabs/mcp/tree/main/src/redshift-mcp-server
       status: verified
@@ -219,11 +219,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id009
       source: https://github.com/awslabs/mcp
       status: verified
@@ -251,10 +251,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id011
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -282,10 +282,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.5
+    agent_readiness: 59.8
     band: exemplar
     in_catalog: true
-    kin_score: 77.1
+    kin_score: 75.6
     mcp: &id013
       source: https://github.com/ClickHouse/mcp-clickhouse
       status: verified
@@ -313,10 +313,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 65.5
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 58.7
+    kin_score: 60.6
     mcp: &id015
       source: https://docs.databricks.com/aws/en/generative-ai/mcp/
       status: verified
@@ -344,10 +344,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id017
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -378,7 +378,7 @@ integrations:
     agent_readiness: 40.8
     band: strong
     in_catalog: true
-    kin_score: 57.1
+    kin_score: 60.8
     mcp: &id019
       source: https://cloud.google.com/bigquery/docs/use-bigquery-mcp
       status: verified
@@ -406,10 +406,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id021
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -437,10 +437,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id023
       status: none
     slug: google-gemini
@@ -466,11 +466,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.2
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 46.3
+    band: strong
     in_catalog: true
-    kin_score: 47.3
+    kin_score: 60.2
     mcp: &id025
       status: none
     slug: mistral
@@ -497,10 +497,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.7
-    band: strong
+    agent_readiness: 46.9
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 67.1
     mcp: &id027
       source: https://docs.mixpanel.com/docs/features/mcp
       status: verified
@@ -528,10 +528,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id029
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -559,10 +559,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id031
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -590,10 +590,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 44.9
+    agent_readiness: 49.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.3
+    kin_score: 81.9
     mcp: &id033
       source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
       status: verified
@@ -621,7 +621,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -655,7 +655,7 @@ integrations:
     agent_readiness: 26.4
     band: emerging
     in_catalog: true
-    kin_score: 22.9
+    kin_score: 23.6
     mcp: &id037
       status: none
     slug: vertica
@@ -682,10 +682,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.4
-    band: thin
+    agent_readiness: 48.9
+    band: exemplar
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 67.9
     mcp: &id039
       status: none
     slug: xai
@@ -710,21 +710,21 @@ noindex: false
 permalink: /applications/feature-flags-experimentation/growthbook/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 62.9
+  agent_readiness: 72.5
   band: exemplar
   in_catalog: true
-  kin_score: 76.1
+  kin_score: 84.5
   mcp: *id001
   name: Adobe Experience Platform Query Service
   slug: adobe
   status: profiled
   tags: *id002
   url: /providers/adobe/
-- agent_band: agent-native
-  agent_readiness: 44.8
-  band: strong
+- agent_band: agent-ready
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.3
+  kin_score: 66.9
   mcp: *id003
   name: Amazon Athena
   slug: amazon-athena
@@ -732,32 +732,32 @@ providers:
   tags: *id004
   url: /providers/amazon-athena/
 - agent_band: agent-native
-  agent_readiness: 43.4
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.4
+  kin_score: 79.8
   mcp: *id005
   name: Amazon CloudWatch
   slug: amazon-cloudwatch
   status: profiled
   tags: *id006
   url: /providers/amazon-cloudwatch/
-- agent_band: agent-native
-  agent_readiness: 44.5
+- agent_band: agent-ready
+  agent_readiness: 36.2
   band: exemplar
   in_catalog: true
-  kin_score: 75.1
+  kin_score: 78.1
   mcp: *id007
   name: Amazon Redshift
   slug: amazon-redshift
   status: profiled
   tags: *id008
   url: /providers/amazon-redshift/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id009
   name: Amazon S3
   slug: amazon-s3
@@ -765,10 +765,10 @@ providers:
   tags: *id010
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id011
   name: Anthropic
   slug: anthropic
@@ -776,10 +776,10 @@ providers:
   tags: *id012
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 58.5
+  agent_readiness: 59.8
   band: exemplar
   in_catalog: true
-  kin_score: 77.1
+  kin_score: 75.6
   mcp: *id013
   name: ClickHouse
   slug: clickhouse
@@ -787,10 +787,10 @@ providers:
   tags: *id014
   url: /providers/clickhouse/
 - agent_band: agent-native
-  agent_readiness: 65.5
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 58.7
+  kin_score: 60.6
   mcp: *id015
   name: Databricks
   slug: databricks
@@ -798,10 +798,10 @@ providers:
   tags: *id016
   url: /providers/databricks/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id017
   name: Google Analytics
   slug: google-analytics
@@ -812,7 +812,7 @@ providers:
   agent_readiness: 40.8
   band: strong
   in_catalog: true
-  kin_score: 57.1
+  kin_score: 60.8
   mcp: *id019
   name: Google BigQuery
   slug: google-bigquery
@@ -820,10 +820,10 @@ providers:
   tags: *id020
   url: /providers/google-bigquery/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id021
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -831,21 +831,21 @@ providers:
   tags: *id022
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id023
   name: Google Gemini
   slug: google-gemini
   status: profiled
   tags: *id024
   url: /providers/google-gemini/
-- agent_band: agent-aware
-  agent_readiness: 28.2
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 46.3
+  band: strong
   in_catalog: true
-  kin_score: 47.3
+  kin_score: 60.2
   mcp: *id025
   name: Mistral
   slug: mistral
@@ -853,10 +853,10 @@ providers:
   tags: *id026
   url: /providers/mistral/
 - agent_band: agent-ready
-  agent_readiness: 47.7
-  band: strong
+  agent_readiness: 46.9
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 67.1
   mcp: *id027
   name: Mixpanel
   slug: mixpanel
@@ -864,10 +864,10 @@ providers:
   tags: *id028
   url: /providers/mixpanel/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id029
   name: OpenAI
   slug: openai
@@ -875,10 +875,10 @@ providers:
   tags: *id030
   url: /providers/openai/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id031
   name: Sentry
   slug: sentry-system
@@ -886,10 +886,10 @@ providers:
   tags: *id032
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 44.9
+  agent_readiness: 49.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.3
+  kin_score: 81.9
   mcp: *id033
   name: Snowflake
   slug: snowflake
@@ -897,7 +897,7 @@ providers:
   tags: *id034
   url: /providers/snowflake/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -911,7 +911,7 @@ providers:
   agent_readiness: 26.4
   band: emerging
   in_catalog: true
-  kin_score: 22.9
+  kin_score: 23.6
   mcp: *id037
   name: Vertica
   slug: vertica
@@ -919,10 +919,10 @@ providers:
   tags: *id038
   url: /providers/vertica/
 - agent_band: agent-ready
-  agent_readiness: 39.4
-  band: thin
+  agent_readiness: 48.9
+  band: exemplar
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 67.9
   mcp: *id039
   name: xAI
   slug: xai

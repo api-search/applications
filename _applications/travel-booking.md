@@ -921,13 +921,13 @@ stack:
       via_parent: Places & Points of Interest
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 45.1
       apps:
       - AdventureLog
       - TRIP
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.4
+      kin_score: 72.9
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -950,7 +950,7 @@ stack:
       - AdventureLog
       band: emerging
       in_catalog: true
-      kin_score: 15.1
+      kin_score: 15.3
       mcp:
         status: unknown
       name: Overpass API
@@ -974,12 +974,12 @@ stack:
       via_parent: Activity & Fitness Tracking
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.3
+      agent_readiness: 54.7
       apps:
       - AdventureLog
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.0
+      kin_score: 61.8
       mcp:
         status: none
       name: Strava
@@ -1000,7 +1000,7 @@ stack:
       - AdventureLog
       band: thin
       in_catalog: true
-      kin_score: 28.2
+      kin_score: 29.0
       mcp:
         status: none
       name: Endurain
@@ -1021,7 +1021,7 @@ stack:
       - AdventureLog
       band: minimal
       in_catalog: true
-      kin_score: 9.2
+      kin_score: 9.1
       mcp:
         status: unknown
       name: wanderer
@@ -1072,7 +1072,7 @@ stack:
       - AdventureLog
       band: emerging
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 25.7
       mcp:
         status: none
       name: Immich
@@ -1096,12 +1096,12 @@ stack:
       via_parent: Places & Points of Interest
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.3
+      agent_readiness: 30.4
       apps:
       - AdventureLog
       band: developing
       in_catalog: true
-      kin_score: 41.8
+      kin_score: 44.4
       mcp:
         status: none
       name: Wikipedia
@@ -1127,14 +1127,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Airbnb
       - Booking.com
       - Expedia
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1153,12 +1153,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Airbnb
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -1175,12 +1175,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 37.5
       apps:
       - AdventureLog
       band: exemplar
       in_catalog: true
-      kin_score: 72.8
+      kin_score: 75.6
       mcp:
         status: none
       name: Umami
@@ -1203,14 +1203,14 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Airbnb
       - Expedia
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook Login / Share
@@ -1227,12 +1227,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - AdventureLog
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -1249,12 +1249,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 37.2
+      agent_readiness: 37.5
       apps:
       - AdventureLog
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 70.9
       mcp:
         status: none
       name: Authentik
@@ -1275,7 +1275,7 @@ stack:
       - AdventureLog
       band: emerging
       in_catalog: true
-      kin_score: 25.1
+      kin_score: 23.7
       mcp:
         status: none
       name: Pocket ID
@@ -1299,13 +1299,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Booking.com
       - Expedia
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Google CrashLytics
       slug: google-firebase
@@ -1317,12 +1317,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 43.8
+      agent_readiness: 47.3
       apps:
       - TripIt
       band: exemplar
       in_catalog: true
-      kin_score: 85.6
+      kin_score: 85.8
       mcp:
         source: https://github.com/dynatrace-oss/dynatrace-mcp
         status: verified
@@ -1339,12 +1339,12 @@ stack:
       tier: observed
       url: /providers/dynatrace/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Airbnb
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -1369,13 +1369,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.0
+      agent_readiness: 52.2
       apps:
       - Expedia
       - TripIt
       band: strong
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 65.6
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -1393,12 +1393,12 @@ stack:
       tier: observed
       url: /providers/adobe-experience-cloud/
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 54.1
       apps:
       - Expedia
       band: exemplar
       in_catalog: true
-      kin_score: 77.6
+      kin_score: 76.8
       mcp:
         status: none
       name: Salesforce Marketing Cloud
@@ -1421,34 +1421,13 @@ stack:
       url: /capabilities/customer-feedback-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 19.6
-      apps:
-      - Expedia
-      band: developing
-      in_catalog: true
-      kin_score: 45.7
-      mcp:
-        status: none
-      name: Qualtrics
-      slug: qualtrics
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.expedia.bookings/latest/
-      status: profiled
-      tags:
-      - Customer Experience
-      - Employee Experience
-      - Experience Management
-      - Surveys
-      tier: observed
-      url: /providers/qualtrics/
-    - agent_band: agent-aware
-      agent_readiness: 25.5
+    - agent_band: agent-ready
+      agent_readiness: 33.7
       apps:
       - TripIt
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 40.0
+      kin_score: 58.2
       mcp:
         status: none
       name: Apptentive (Alchemer Mobile)
@@ -1463,6 +1442,27 @@ stack:
       - Mobile
       tier: observed
       url: /providers/apptentive/
+    - agent_band: agent-aware
+      agent_readiness: 22.0
+      apps:
+      - Expedia
+      band: developing
+      in_catalog: true
+      kin_score: 46.2
+      mcp:
+        status: none
+      name: Qualtrics
+      slug: qualtrics
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.expedia.bookings/latest/
+      status: profiled
+      tags:
+      - Customer Experience
+      - Employee Experience
+      - Experience Management
+      - Surveys
+      tier: observed
+      url: /providers/qualtrics/
   - capability:
       attribution: API Evangelist extension
       id: AE-120.10.10
@@ -1472,12 +1472,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 28.4
       apps:
       - TRIP
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 44.6
       mcp: &id003
         status: none
       name: Nominatim (OSM)
@@ -1492,23 +1492,27 @@ stack:
       - OpenStreetMap
       tier: observed
       url: /providers/nominatim/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: agent-aware
+      agent_readiness: 6.3
       apps:
       - TRIP
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: emerging
+      in_catalog: true
+      kin_score: 16.5
       mcp:
         status: unchecked
       name: Photon (komoot)
       slug: komoot
       sources:
       - https://github.com/itskovacs/trip/blob/main/backend/trip/config.py
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Company
+      - Mapping
+      - Navigation
+      - Outdoor
       tier: observed
-      url: null
+      url: /providers/komoot/
   - capability:
       attribution: API Evangelist extension
       id: AE-120.10
@@ -1518,13 +1522,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - AdventureLog
       - TRIP
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -1550,13 +1554,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Booking.com
       - Expedia
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -1581,13 +1585,13 @@ stack:
       url: /capabilities/maps-tiles/
       via_parent: Maps & Tiles
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.3
       apps:
       - TRIP
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 53.8
       mcp:
         status: none
       name: OpenStreetMap tiles
@@ -1611,12 +1615,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Booking.com
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -1640,7 +1644,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - AdventureLog
       band: exemplar
@@ -1670,12 +1674,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 28.4
       apps:
       - AdventureLog
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 44.6
       mcp: *id003
       name: Nominatim (OSM)
       slug: nominatim
@@ -1694,12 +1698,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Booking.com
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -1728,7 +1732,7 @@ stack:
       - TRIP
       band: minimal
       in_catalog: true
-      kin_score: 3.0
+      kin_score: 3.3
       mcp:
         status: none
       name: FOSSGIS OSRM routing
@@ -1745,19 +1749,19 @@ stack:
       url: /providers/fossgis/
   layer: common
 summary:
-  coverage_pct: 93.3
+  coverage_pct: 96.7
   declared_only: 3
   distinct_providers: 30
-  in_catalog: 28
+  in_catalog: 29
   mcp:
     documented: 0
     none: 16
     unchecked: 2
     verified: 10
   mcp_verified: 10
-  mean_kin_score: 54.2
+  mean_kin_score: 55.1
   observed: 27
-  queued: 2
+  queued: 1
   reference_apps: 6
 title: 'Travel Booking & Trip Planning: application blueprint'
 ---

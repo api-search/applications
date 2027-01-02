@@ -70,11 +70,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id001
       status: none
     slug: facebook
@@ -101,10 +101,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id003
       status: none
     slug: google-identity-platform
@@ -131,10 +131,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.9
+    agent_readiness: 63.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.1
     mcp: &id013
       source: https://github.com/xdevplatform/xmcp
       status: verified
@@ -162,10 +162,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.4
+    agent_readiness: 64.2
     band: exemplar
     in_catalog: true
-    kin_score: 79.0
+    kin_score: 78.8
     mcp: &id005
       status: none
     slug: here
@@ -192,10 +192,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.3
+    agent_readiness: 25.7
     band: emerging
     in_catalog: true
-    kin_score: 24.3
+    kin_score: 24.1
     mcp: &id007
       source: https://github.com/LibreTranslate/LibreTranslate-MCP
       status: verified
@@ -223,10 +223,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 44.6
     mcp: &id009
       status: none
     slug: nominatim
@@ -252,11 +252,11 @@ integrations:
     via_parent: Maps & Tiles
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.3
+    agent_band: agent-ready
+    agent_readiness: 32.3
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 53.8
     mcp: &id011
       status: none
     slug: openstreetmap
@@ -280,11 +280,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/civic-government-services/decidim/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id001
   name: Facebook
   slug: facebook
@@ -292,10 +292,10 @@ providers:
   tags: *id002
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id003
   name: Google sign-in
   slug: google-identity-platform
@@ -303,10 +303,10 @@ providers:
   tags: *id004
   url: /providers/google-identity-platform/
 - agent_band: agent-native
-  agent_readiness: 54.4
+  agent_readiness: 64.2
   band: exemplar
   in_catalog: true
-  kin_score: 79.0
+  kin_score: 78.8
   mcp: *id005
   name: HERE
   slug: here
@@ -314,10 +314,10 @@ providers:
   tags: *id006
   url: /providers/here/
 - agent_band: agent-aware
-  agent_readiness: 23.3
+  agent_readiness: 25.7
   band: emerging
   in_catalog: true
-  kin_score: 24.3
+  kin_score: 24.1
   mcp: *id007
   name: LibreTranslate
   slug: libre-translate
@@ -325,21 +325,21 @@ providers:
   tags: *id008
   url: /providers/libre-translate/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 44.6
   mcp: *id009
   name: Nominatim
   slug: nominatim
   status: profiled
   tags: *id010
   url: /providers/nominatim/
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.3
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 53.8
   mcp: *id011
   name: OpenStreetMap
   slug: openstreetmap
@@ -347,10 +347,10 @@ providers:
   tags: *id012
   url: /providers/openstreetmap/
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   mcp: *id013
   name: Twitter
   slug: x

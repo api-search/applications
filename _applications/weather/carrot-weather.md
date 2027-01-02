@@ -38,9 +38,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 24.9
-    band: developing
+    band: thin
     in_catalog: true
-    kin_score: 39.8
+    kin_score: 39.2
     mcp: &id001
       status: none
     slug: accuweather
@@ -67,10 +67,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -100,7 +100,7 @@ integrations:
     agent_readiness: 1.1
     band: minimal
     in_catalog: true
-    kin_score: 5.5
+    kin_score: 5.4
     mcp: &id005
       status: unknown
     slug: foreca
@@ -124,9 +124,9 @@ permalink: /applications/weather/carrot-weather/
 providers:
 - agent_band: agent-aware
   agent_readiness: 24.9
-  band: developing
+  band: thin
   in_catalog: true
-  kin_score: 39.8
+  kin_score: 39.2
   mcp: *id001
   name: AccuWeather
   slug: accuweather
@@ -134,10 +134,10 @@ providers:
   tags: *id002
   url: /providers/accuweather/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple Weather (WeatherKit)
   slug: apple
@@ -148,7 +148,7 @@ providers:
   agent_readiness: 1.1
   band: minimal
   in_catalog: true
-  kin_score: 5.5
+  kin_score: 5.4
   mcp: *id005
   name: Foreca
   slug: foreca

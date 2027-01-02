@@ -723,13 +723,13 @@ stack:
       via_parent: Audio & Music
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - AntennaPod
       - Audiobookshelf
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple (iTunes Search API)
@@ -745,14 +745,14 @@ stack:
       - macOS
       tier: observed
       url: /providers/apple/
-    - agent_band: agent-aware
-      agent_readiness: 24.9
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - AntennaPod
       - Podverse
       band: thin
       in_catalog: true
-      kin_score: 28.0
+      kin_score: 38.8
       mcp:
         status: none
       name: PodcastIndex
@@ -774,7 +774,7 @@ stack:
       - AntennaPod
       band: minimal
       in_catalog: true
-      kin_score: 2.9
+      kin_score: 3.4
       mcp:
         status: unknown
       name: fyyd
@@ -797,13 +797,34 @@ stack:
       url: /capabilities/audio-music/
       via_parent: Audio & Music
     providers:
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Audiobookshelf
+      band: emerging
+      in_catalog: true
+      kin_score: 21.9
+      mcp:
+        status: unknown
+      name: Audible
+      slug: audible
+      sources:
+      - https://github.com/advplyr/audiobookshelf/tree/master/server/providers
+      status: profiled
+      tags:
+      - Audiobooks
+      - Company
+      - Consumer
+      - Podcasts
+      tier: observed
+      url: /providers/audible/
     - agent_band: agent-aware
       agent_readiness: 12.7
       apps:
       - Audiobookshelf
       band: emerging
       in_catalog: true
-      kin_score: 15.8
+      kin_score: 17.2
       mcp:
         status: none
       name: Audnexus
@@ -824,27 +845,6 @@ stack:
       - Audiobookshelf
       band: minimal
       in_catalog: true
-      kin_score: 10.2
-      mcp:
-        status: unknown
-      name: Audible
-      slug: audible
-      sources:
-      - https://github.com/advplyr/audiobookshelf/tree/master/server/providers
-      status: profiled
-      tags:
-      - Audiobooks
-      - Company
-      - Consumer
-      - Podcasts
-      tier: observed
-      url: /providers/audible/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Audiobookshelf
-      band: minimal
-      in_catalog: true
       kin_score: 9.6
       mcp:
         status: none
@@ -857,7 +857,7 @@ stack:
       - Audiobooks
       - Community
       - Company
-      - CoverArt
+      - Cover Art
       tier: observed
       url: /providers/audiobookcovers/
   - capability:
@@ -869,12 +869,12 @@ stack:
       via_parent: News & Publishing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.6
       apps:
       - Audiobookshelf
       band: strong
       in_catalog: true
-      kin_score: 54.5
+      kin_score: 56.7
       mcp:
         status: none
       name: Google Books
@@ -889,13 +889,13 @@ stack:
       - Library
       tier: observed
       url: /providers/google-books/
-    - agent_band: agent-aware
-      agent_readiness: 19.3
+    - agent_band: agent-ready
+      agent_readiness: 29.9
       apps:
       - Audiobookshelf
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 22.4
+      kin_score: 39.0
       mcp:
         status: unknown
       name: Open Library
@@ -916,7 +916,7 @@ stack:
       - Audiobookshelf
       band: minimal
       in_catalog: true
-      kin_score: 6.8
+      kin_score: 7.1
       mcp:
         status: none
       name: FantLab
@@ -940,12 +940,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 27.1
       apps:
       - AntennaPod
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.7
+      kin_score: 60.5
       mcp:
         status: none
       name: Nextcloud (gpodder sync app)
@@ -966,7 +966,7 @@ stack:
       - AntennaPod
       band: emerging
       in_catalog: true
-      kin_score: 18.8
+      kin_score: 19.7
       mcp:
         status: none
       name: gpodder.net
@@ -989,13 +989,13 @@ stack:
       url: /capabilities/audio-music/
       via_parent: Audio & Music
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.2
+    - agent_band: agent-ready
+      agent_readiness: 33.4
       apps:
       - Audiobookshelf
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.2
+      kin_score: 45.4
       mcp:
         status: none
       name: MusicBrainz
@@ -1021,12 +1021,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Pocket Casts
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -1043,12 +1043,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Audible
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -1065,12 +1065,12 @@ stack:
       tier: observed
       url: /providers/bugsnag/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Audible
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1095,12 +1095,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Audible
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -1117,12 +1117,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 41.3
+      agent_readiness: 50.9
       apps:
       - Podverse
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 73.3
       mcp:
         source: https://github.com/matomo-org/plugin-McpServer
         status: verified
@@ -1139,12 +1139,12 @@ stack:
       tier: observed
       url: /providers/matomo/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Pocket Casts
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase
       slug: google-firebase
@@ -1163,13 +1163,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - AntennaPod
       - Pocket Casts
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1194,13 +1194,13 @@ stack:
       url: /capabilities/payment-processing-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Podverse
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -1217,12 +1217,12 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-ready
-      agent_readiness: 35.9
+      agent_readiness: 33.2
       apps:
       - Podverse
       band: thin
       in_catalog: true
-      kin_score: 33.9
+      kin_score: 34.9
       mcp:
         status: none
       name: BitPay
@@ -1245,13 +1245,13 @@ stack:
       url: /capabilities/device-ip-location/
       via_parent: Device & IP Location
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.7
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - Castopod
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 33.9
       mcp:
         status: none
       name: MaxMind GeoIP2
@@ -1275,12 +1275,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - Pocket Casts
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp:
         status: none
       name: Google Play Billing
@@ -1304,12 +1304,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Podverse
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase Cloud Messaging
       slug: google-firebase
@@ -1333,7 +1333,7 @@ stack:
       - Podverse
       band: thin
       in_catalog: true
-      kin_score: 28.2
+      kin_score: 30.1
       mcp:
         source: https://github.com/manticoresoftware/mcp-manticore
         status: verified
@@ -1358,12 +1358,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Pocket Casts
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Sign in with Google
@@ -1387,12 +1387,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Podverse
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1417,12 +1417,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Audible
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -1449,7 +1449,7 @@ summary:
     unchecked: 0
     verified: 9
   mcp_verified: 9
-  mean_kin_score: 43.2
+  mean_kin_score: 47.8
   observed: 26
   queued: 0
   reference_apps: 6

@@ -62,7 +62,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.6
+    kin_score: 6.0
     mcp: &id003
       status: unknown
     slug: deutsche-bahn
@@ -89,10 +89,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.3
+    kin_score: 11.5
     mcp: &id001
       status: unchecked
     slug: bixi
@@ -119,7 +119,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.4
+    kin_score: 15.6
     mcp: &id005
       status: unchecked
     slug: mobidata-bw
@@ -149,7 +149,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.6
+    kin_score: 10.8
     mcp: &id007
       status: none
     slug: nextbike
@@ -175,11 +175,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.3
+    agent_band: agent-ready
+    agent_readiness: 32.3
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 53.8
     mcp: &id009
       status: none
     slug: openstreetmap
@@ -235,7 +235,7 @@ integrations:
     agent_readiness: 18.3
     band: minimal
     in_catalog: true
-    kin_score: 5.6
+    kin_score: 5.9
     mcp: &id013
       status: unchecked
     slug: ovapi
@@ -260,10 +260,10 @@ noindex: false
 permalink: /applications/public-transit/motis-transitous/
 providers:
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.3
+  kin_score: 11.5
   mcp: *id001
   name: BIXI Montreal
   slug: bixi
@@ -274,7 +274,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.6
+  kin_score: 6.0
   mcp: *id003
   name: Deutsche Bahn (FaSta)
   slug: deutsche-bahn
@@ -285,7 +285,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.4
+  kin_score: 15.6
   mcp: *id005
   name: MobiData BW
   slug: mobidata-bw
@@ -296,18 +296,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.6
+  kin_score: 10.8
   mcp: *id007
   name: nextbike
   slug: nextbike
   status: profiled
   tags: *id008
   url: /providers/nextbike/
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.3
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 53.8
   mcp: *id009
   name: OpenStreetMap
   slug: openstreetmap
@@ -329,7 +329,7 @@ providers:
   agent_readiness: 18.3
   band: minimal
   in_catalog: true
-  kin_score: 5.6
+  kin_score: 5.9
   mcp: *id013
   name: OVapi
   slug: ovapi

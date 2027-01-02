@@ -1934,14 +1934,14 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.9
+      agent_readiness: 36.4
       apps:
       - Pontoon
       - Tolgee
       - Weblate
       band: exemplar
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 72.8
       mcp:
         status: none
       name: Google Cloud Translation
@@ -1959,14 +1959,14 @@ stack:
       tier: observed
       url: /providers/google-translate/
     - agent_band: agent-ready
-      agent_readiness: 32.2
+      agent_readiness: 31.6
       apps:
       - Pontoon
       - Tolgee
       - Weblate
       band: strong
       in_catalog: true
-      kin_score: 62.4
+      kin_score: 66.4
       mcp:
         source: https://github.com/microsoft/azure-speech-mcp-server
         status: verified
@@ -1985,37 +1985,13 @@ stack:
       tier: observed
       url: /providers/microsoft-cognitive-services/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 44.5
       apps:
       - Tolgee
       - Weblate
       band: exemplar
       in_catalog: true
-      kin_score: 73.7
-      mcp:
-        source: https://api.github.com/repos/awslabs/mcp/contents/src
-        status: verified
-      name: Amazon Translate
-      slug: amazon-translate
-      sources:
-      - https://github.com/WeblateOrg/weblate/tree/main/weblate/machinery
-      - https://github.com/tolgee/tolgee-platform/blob/main/backend/data/src/main/kotlin/io/tolgee/constants/MtServiceType.kt
-      status: profiled
-      tags:
-      - Amazon Web Services
-      - Language Processing
-      - Localization
-      - Machine Translation
-      tier: observed
-      url: /providers/amazon-translate/
-    - agent_band: agent-ready
-      agent_readiness: 36.1
-      apps:
-      - Tolgee
-      - Weblate
-      band: strong
-      in_catalog: true
-      kin_score: 61.4
+      kin_score: 76.1
       mcp:
         source: https://github.com/DeepL/deepl-mcp-server
         status: verified
@@ -2033,13 +2009,37 @@ stack:
       tier: observed
       url: /providers/deepl/
     - agent_band: agent-aware
-      agent_readiness: 5.8
+      agent_readiness: 27.3
+      apps:
+      - Tolgee
+      - Weblate
+      band: exemplar
+      in_catalog: true
+      kin_score: 75.9
+      mcp:
+        source: https://api.github.com/repos/awslabs/mcp/contents/src
+        status: verified
+      name: Amazon Translate
+      slug: amazon-translate
+      sources:
+      - https://github.com/WeblateOrg/weblate/tree/main/weblate/machinery
+      - https://github.com/tolgee/tolgee-platform/blob/main/backend/data/src/main/kotlin/io/tolgee/constants/MtServiceType.kt
+      status: profiled
+      tags:
+      - Amazon Web Services
+      - Language Processing
+      - Localization
+      - Machine Translation
+      tier: observed
+      url: /providers/amazon-translate/
+    - agent_band: agent-aware
+      agent_readiness: 8.3
       apps:
       - Tolgee
       - Weblate
       band: emerging
       in_catalog: true
-      kin_score: 17.4
+      kin_score: 18.7
       mcp:
         source: https://github.com/baidu-maps/mcp
         status: verified
@@ -2057,12 +2057,12 @@ stack:
       tier: observed
       url: /providers/baidu/
     - agent_band: agent-ready
-      agent_readiness: 42.2
+      agent_readiness: 43.6
       apps:
       - Pontoon
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.2
+      kin_score: 74.2
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -2079,33 +2079,33 @@ stack:
       tier: observed
       url: /providers/google-vertex-ai/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 55.2
       apps:
       - Weblate
       band: developing
       in_catalog: true
-      kin_score: 39.3
+      kin_score: 50.1
       mcp:
-        status: unknown
-      name: ModernMT
-      slug: modernmt
+        status: none
+      name: SAP Translation Hub
+      slug: sap-btp
       sources:
       - https://github.com/WeblateOrg/weblate/tree/main/weblate/machinery
       status: profiled
       tags:
       - Artificial Intelligence
-      - Company
-      - Multilingual
-      - Translation
+      - Cloud Platform
+      - Integration
+      - SAP
       tier: observed
-      url: /providers/modernmt/
+      url: /providers/sap-btp/
     - agent_band: agent-ready
       agent_readiness: 29.9
       apps:
       - Weblate
       band: thin
       in_catalog: true
-      kin_score: 36.5
+      kin_score: 37.7
       mcp:
         status: none
       name: Yandex Translate
@@ -2120,13 +2120,34 @@ stack:
       - Translation Dictionary
       tier: observed
       url: /providers/yandex-translate/
+    - agent_band: agent-ready
+      agent_readiness: 39.4
+      apps:
+      - Weblate
+      band: thin
+      in_catalog: true
+      kin_score: 34.9
+      mcp:
+        status: unknown
+      name: ModernMT
+      slug: modernmt
+      sources:
+      - https://github.com/WeblateOrg/weblate/tree/main/weblate/machinery
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Company
+      - Multilingual
+      - Translation
+      tier: observed
+      url: /providers/modernmt/
     - agent_band: agent-aware
       agent_readiness: 20.9
       apps:
       - Weblate
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 26.6
       mcp:
         status: none
       name: SYSTRAN
@@ -2142,12 +2163,12 @@ stack:
       tier: observed
       url: /providers/systran/
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 25.7
       apps:
       - Weblate
       band: emerging
       in_catalog: true
-      kin_score: 24.3
+      kin_score: 24.1
       mcp:
         source: https://github.com/LibreTranslate/LibreTranslate-MCP
         status: verified
@@ -2164,33 +2185,12 @@ stack:
       tier: observed
       url: /providers/libre-translate/
     - agent_band: agent-aware
-      agent_readiness: 13.3
-      apps:
-      - Weblate
-      band: emerging
-      in_catalog: true
-      kin_score: 22.7
-      mcp:
-        status: none
-      name: SAP Translation Hub
-      slug: sap-btp
-      sources:
-      - https://github.com/WeblateOrg/weblate/tree/main/weblate/machinery
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Cloud Platform
-      - Integration
-      - SAP
-      tier: observed
-      url: /providers/sap-btp/
-    - agent_band: agent-aware
       agent_readiness: 10.6
       apps:
       - Weblate
       band: emerging
       in_catalog: true
-      kin_score: 16.2
+      kin_score: 16.4
       mcp:
         status: unknown
       name: European Commission eTranslation
@@ -2211,7 +2211,7 @@ stack:
       - Pontoon
       band: minimal
       in_catalog: true
-      kin_score: 5.0
+      kin_score: 5.1
       mcp:
         status: unknown
       name: Caighdean (cadhan.com)
@@ -2232,7 +2232,7 @@ stack:
       - Weblate
       band: minimal
       in_catalog: true
-      kin_score: 4.7
+      kin_score: 4.8
       mcp:
         status: none
       name: Apertium
@@ -2253,7 +2253,7 @@ stack:
       - Weblate
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 4.4
       mcp:
         status: unknown
       name: NetEase Youdao
@@ -2274,7 +2274,7 @@ stack:
       - Weblate
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         source: https://github.com/aliyun/alibaba-cloud-ops-mcp-server
         status: verified
@@ -2288,12 +2288,12 @@ stack:
       tier: observed
       url: /providers/alibabacloud/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - DeepL
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -2309,12 +2309,12 @@ stack:
       tier: declared
       url: /providers/linkedin/
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - DeepL
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -2331,12 +2331,12 @@ stack:
       tier: declared
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - DeepL
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -2357,7 +2357,7 @@ stack:
       - Crowdin
       band: emerging
       in_catalog: true
-      kin_score: 11.0
+      kin_score: 11.3
       mcp:
         status: none
       name: Opal by Welocalize
@@ -2381,14 +2381,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Crowdin
       - Lokalise
       - Weblate
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: &id005
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -2406,14 +2406,38 @@ stack:
       - Platform
       tier: observed
       url: /providers/github/
-    - agent_band: agent-native
-      agent_readiness: 54.5
+    - agent_band: agent-ready
+      agent_readiness: 55.4
       apps:
       - Lokalise
       - Weblate
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 94.9
+      mcp:
+        source: https://github.com/atlassian/atlassian-mcp-server
+        status: verified
+      name: Bitbucket
+      slug: bitbucket
+      sources:
+      - https://github.com/WeblateOrg/weblate/blob/main/weblate/vcs/git.py
+      - https://lokalise.com/integrations
+      status: profiled
+      tags:
+      - Atlassian
+      - CI/CD
+      - Code Collaboration
+      - Code Review
+      tier: observed
+      url: /providers/bitbucket/
+    - agent_band: agent-native
+      agent_readiness: 67.0
+      apps:
+      - Lokalise
+      - Weblate
+      band: exemplar
+      in_catalog: true
+      kin_score: 83.7
       mcp: &id003
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -2431,13 +2455,13 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 37.7
+      agent_readiness: 44.2
       apps:
       - Lokalise
       - Weblate
       band: exemplar
       in_catalog: true
-      kin_score: 81.9
+      kin_score: 82.4
       mcp:
         source: https://github.com/microsoft/azure-devops-mcp
         status: verified
@@ -2455,36 +2479,12 @@ stack:
       tier: observed
       url: /providers/microsoft-azure-devops/
     - agent_band: agent-ready
-      agent_readiness: 35.3
-      apps:
-      - Lokalise
-      - Weblate
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.9
-      mcp:
-        source: https://github.com/atlassian/atlassian-mcp-server
-        status: verified
-      name: Bitbucket
-      slug: bitbucket
-      sources:
-      - https://github.com/WeblateOrg/weblate/blob/main/weblate/vcs/git.py
-      - https://lokalise.com/integrations
-      status: profiled
-      tags:
-      - Atlassian
-      - CI/CD
-      - Code Collaboration
-      - Code Review
-      tier: observed
-      url: /providers/bitbucket/
-    - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 39.0
       apps:
       - Weblate
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 70.5
       mcp:
         source: https://gitea.com/gitea/gitea-mcp
         status: verified
@@ -2500,6 +2500,28 @@ stack:
       - Version Control
       tier: observed
       url: /providers/gitea/
+    - agent_band: human-only
+      agent_readiness: 3.2
+      apps:
+      - Weblate
+      band: minimal
+      in_catalog: true
+      kin_score: 8.3
+      mcp:
+        source: https://github.com/GerritCodeReview/gerrit-mcp-server
+        status: verified
+      name: Gerrit Code Review
+      slug: gerrit
+      sources:
+      - https://github.com/WeblateOrg/weblate/blob/main/weblate/vcs/git.py
+      status: profiled
+      tags:
+      - Code Review
+      - Company
+      - Open Source
+      - Version Control
+      tier: observed
+      url: /providers/gerrit/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -2521,28 +2543,6 @@ stack:
       - Version Control
       tier: observed
       url: /providers/pagure/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Weblate
-      band: minimal
-      in_catalog: true
-      kin_score: 6.8
-      mcp:
-        source: https://github.com/GerritCodeReview/gerrit-mcp-server
-        status: verified
-      name: Gerrit Code Review
-      slug: gerrit
-      sources:
-      - https://github.com/WeblateOrg/weblate/blob/main/weblate/vcs/git.py
-      status: profiled
-      tags:
-      - Code Review
-      - Company
-      - Open Source
-      - Version Control
-      tier: observed
-      url: /providers/gerrit/
   - capability:
       attribution: API Evangelist extension
       id: AE-110.10.10
@@ -2552,7 +2552,7 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Crowdin
       - Pontoon
@@ -2560,8 +2560,8 @@ stack:
       - Weblate
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
-      mcp: &id011
+      kin_score: 87.7
+      mcp: &id009
         source: https://platform.openai.com/docs/mcp
         status: verified
       name: OpenAI
@@ -2571,7 +2571,7 @@ stack:
       - https://github.com/mozilla/pontoon/blob/main/pontoon/machinery/views.py
       - https://github.com/tolgee/tolgee-platform/blob/main/backend/data/src/main/kotlin/io/tolgee/model/enums/LlmProviderType.kt
       status: profiled
-      tags: &id012
+      tags: &id010
       - Artificial Intelligence
       - Generative AI
       - LLM
@@ -2579,14 +2579,14 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - Tolgee
       - Weblate
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
-      mcp: &id009
+      kin_score: 86.3
+      mcp: &id011
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
       name: Anthropic
@@ -2595,7 +2595,7 @@ stack:
       - https://github.com/WeblateOrg/weblate/tree/main/weblate/machinery
       - https://github.com/tolgee/tolgee-platform/blob/main/backend/data/src/main/kotlin/io/tolgee/model/enums/LlmProviderType.kt
       status: profiled
-      tags: &id010
+      tags: &id012
       - Anthropic
       - Artificial Intelligence
       - Claude
@@ -2603,13 +2603,13 @@ stack:
       tier: observed
       url: /providers/anthropic/
     - agent_band: agent-ready
-      agent_readiness: 29.9
+      agent_readiness: 30.7
       apps:
       - Tolgee
       - Weblate
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.3
+      kin_score: 63.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2627,12 +2627,12 @@ stack:
       tier: observed
       url: /providers/microsoft-azure-openai/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 43.2
       apps:
       - Tolgee
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 74.3
       mcp:
         status: none
       name: Google AI (Gemini)
@@ -2647,13 +2647,13 @@ stack:
       - Embeddings
       tier: observed
       url: /providers/google-gemini/
-    - agent_band: agent-aware
-      agent_readiness: 28.2
+    - agent_band: agent-ready
+      agent_readiness: 46.3
       apps:
       - Weblate
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.3
+      kin_score: 60.2
       mcp:
         status: none
       name: Mistral AI
@@ -2668,13 +2668,13 @@ stack:
       - OCR
       tier: observed
       url: /providers/mistral/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 41.3
       apps:
       - Weblate
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 50.8
       mcp:
         status: none
       name: Ollama
@@ -2698,13 +2698,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.5
+      agent_readiness: 61.2
       apps:
       - Crowdin
       - Lokalise
       band: strong
       in_catalog: true
-      kin_score: 60.5
+      kin_score: 60.7
       mcp:
         source: https://developers.webflow.com/mcp/reference/overview
         status: verified
@@ -2722,13 +2722,13 @@ stack:
       tier: declared
       url: /providers/webflow/
     - agent_band: agent-ready
-      agent_readiness: 55.2
+      agent_readiness: 55.8
       apps:
       - Crowdin
       - Lokalise
       band: developing
       in_catalog: true
-      kin_score: 43.9
+      kin_score: 44.8
       mcp:
         source: https://github.com/contentful/contentful-mcp-server
         status: verified
@@ -2746,12 +2746,12 @@ stack:
       tier: declared
       url: /providers/contentful/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 30.4
       apps:
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.4
       mcp:
         source: https://registry.npmjs.org/@contentstack/mcp
         status: verified
@@ -2768,12 +2768,12 @@ stack:
       tier: declared
       url: /providers/contentstack/
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 42.4
       apps:
       - Lokalise
       band: strong
       in_catalog: true
-      kin_score: 55.1
+      kin_score: 57.6
       mcp:
         source: https://github.com/storyblok/mcp-server
         status: verified
@@ -2790,12 +2790,12 @@ stack:
       tier: declared
       url: /providers/storyblok/
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 31.6
       apps:
       - Lokalise
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.9
       mcp:
         source: https://github.com/WordPress/mcp-adapter
         status: verified
@@ -2817,7 +2817,7 @@ stack:
       - Crowdin
       band: thin
       in_catalog: true
-      kin_score: 28.0
+      kin_score: 29.3
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -2834,12 +2834,12 @@ stack:
       tier: declared
       url: /providers/adobe-experience-manager/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 42.7
       apps:
       - Lokalise
       band: emerging
       in_catalog: true
-      kin_score: 21.7
+      kin_score: 23.3
       mcp:
         status: none
       name: Hygraph
@@ -2863,7 +2863,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 70.1
+      agent_readiness: 71.6
       apps:
       - Lokalise
       band: exemplar
@@ -2885,12 +2885,12 @@ stack:
       tier: declared
       url: /providers/customer-io/
     - agent_band: agent-ready
-      agent_readiness: 58.4
+      agent_readiness: 57.9
       apps:
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 71.6
       mcp:
         source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
         status: verified
@@ -2907,12 +2907,12 @@ stack:
       tier: declared
       url: /providers/braze/
     - agent_band: agent-ready
-      agent_readiness: 33.8
+      agent_readiness: 38.1
       apps:
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 68.3
+      kin_score: 69.0
       mcp:
         source: https://github.com/Iterable/mcp-server
         status: verified
@@ -2929,12 +2929,12 @@ stack:
       tier: declared
       url: /providers/iterable/
     - agent_band: agent-native
-      agent_readiness: 65.1
+      agent_readiness: 65.2
       apps:
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 66.8
       mcp:
         status: none
       name: MoEngage
@@ -2958,13 +2958,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Crowdin
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk Guide
@@ -2981,13 +2981,13 @@ stack:
       tier: declared
       url: /providers/zendesk/
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Crowdin
       - Lokalise
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp: &id007
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -3013,13 +3013,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.2
+      agent_readiness: 61.3
       apps:
       - Crowdin
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 75.1
+      kin_score: 76.7
       mcp:
         source: https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server
         status: verified
@@ -3037,12 +3037,12 @@ stack:
       tier: declared
       url: /providers/figma/
     - agent_band: agent-ready
-      agent_readiness: 41.7
+      agent_readiness: 45.7
       apps:
       - Lokalise
       band: developing
       in_catalog: true
-      kin_score: 52.8
+      kin_score: 53.3
       mcp:
         source: https://developer.dittowords.com/mcp-reference/overview
         status: verified
@@ -3058,13 +3058,13 @@ stack:
       - Localization
       tier: declared
       url: /providers/dittowords/
-    - agent_band: human-only
-      agent_readiness: 3.5
+    - agent_band: agent-aware
+      agent_readiness: 6.7
       apps:
       - Lokalise
       band: emerging
       in_catalog: true
-      kin_score: 18.0
+      kin_score: 19.3
       mcp:
         source: https://github.com/sketch-hq/sketch-mcp-bundle
         status: verified
@@ -3094,7 +3094,7 @@ stack:
       - Weblate
       band: minimal
       in_catalog: true
-      kin_score: 10.9
+      kin_score: 11.1
       mcp:
         status: none
       name: MyMemory (Translated)
@@ -3115,7 +3115,7 @@ stack:
       - Weblate
       band: minimal
       in_catalog: true
-      kin_score: 7.0
+      kin_score: 7.6
       mcp:
         status: none
       name: Glosbe
@@ -3156,12 +3156,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp: &id001
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -3178,12 +3178,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -3208,12 +3208,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 42.5
       apps:
       - DeepL
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 75.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3230,12 +3230,12 @@ stack:
       tier: declared
       url: /providers/microsoft-365/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - DeepL
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -3260,12 +3260,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Crowdin
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp: *id001
       name: HubSpot Marketing Hub
       slug: hubspot
@@ -3284,12 +3284,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -3315,14 +3315,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - DeepL
       - Tolgee
       - Weblate
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -3341,12 +3341,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Pontoon
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -3363,12 +3363,12 @@ stack:
       tier: observed
       url: /providers/new-relic/
     - agent_band: agent-ready
-      agent_readiness: 37.0
+      agent_readiness: 42.6
       apps:
       - Weblate
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 59.9
+      kin_score: 71.9
       mcp:
         status: none
       name: Google Cloud Error Reporting
@@ -3384,12 +3384,12 @@ stack:
       tier: observed
       url: /providers/google-cloud-error-reporting/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 45.7
       apps:
       - Weblate
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.1
+      kin_score: 66.4
       mcp:
         source: https://github.com/rollbar/rollbar-mcp-server
         status: verified
@@ -3406,12 +3406,12 @@ stack:
       tier: observed
       url: /providers/rollbar/
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -3435,15 +3435,15 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Lokalise
       - Tolgee
       - Weblate
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3462,13 +3462,13 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Lokalise
       - Weblate
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -3486,12 +3486,12 @@ stack:
       tier: observed
       url: /providers/gcp-cloud-storage/
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Tolgee
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3516,12 +3516,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -3538,34 +3538,12 @@ stack:
       tier: declared
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 58.8
       apps:
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 74.8
-      mcp:
-        source: https://github.com/atlassian/trello-mcp-server
-        status: verified
-      name: Trello
-      slug: trello
-      sources:
-      - https://lokalise.com/integrations
-      status: profiled
-      tags:
-      - Collaboration
-      - Kanban
-      - Project Management
-      - Task Management
-      tier: declared
-      url: /providers/trello/
-    - agent_band: agent-ready
-      agent_readiness: 55.3
-      apps:
-      - Lokalise
-      band: exemplar
-      in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -3582,12 +3560,34 @@ stack:
       tier: declared
       url: /providers/asana/
     - agent_band: agent-ready
+      agent_readiness: 30.3
+      apps:
+      - Lokalise
+      band: exemplar
+      in_catalog: true
+      kin_score: 76.0
+      mcp:
+        source: https://github.com/atlassian/trello-mcp-server
+        status: verified
+      name: Trello
+      slug: trello
+      sources:
+      - https://lokalise.com/integrations
+      status: profiled
+      tags:
+      - Collaboration
+      - Kanban
+      - Project Management
+      - Task Management
+      tier: declared
+      url: /providers/trello/
+    - agent_band: agent-ready
       agent_readiness: 49.9
       apps:
       - Lokalise
       band: thin
       in_catalog: true
-      kin_score: 31.0
+      kin_score: 32.7
       mcp:
         status: none
       name: TimeCamp
@@ -3611,12 +3611,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Pontoon
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp: *id003
       name: GitLab
       slug: gitlab
@@ -3627,12 +3627,12 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Pontoon
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id005
       name: GitHub
       slug: github
@@ -3643,12 +3643,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Pontoon
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -3669,7 +3669,7 @@ stack:
       - Pontoon
       band: emerging
       in_catalog: true
-      kin_score: 22.9
+      kin_score: 22.1
       mcp:
         status: none
       name: Mozilla accounts
@@ -3693,14 +3693,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Crowdin
       - Lokalise
       - Tolgee
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -3726,35 +3726,13 @@ stack:
       url: /capabilities/product-usage-analytics/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 42.9
-      apps:
-      - Pontoon
-      band: exemplar
-      in_catalog: true
-      kin_score: 79.7
-      mcp:
-        source: https://developers.google.com/analytics/devguides/MCP
-        status: verified
-      name: Google Analytics
-      slug: google-analytics
-      sources:
-      - https://github.com/mozilla/pontoon/blob/main/pontoon/settings/base.py
-      status: profiled
-      tags:
-      - Analytics
-      - Data
-      - Google
-      - Metrics
-      tier: observed
-      url: /providers/google-analytics/
-    - agent_band: agent-ready
-      agent_readiness: 56.2
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - Tolgee
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -3770,6 +3748,28 @@ stack:
       - Open Source
       tier: observed
       url: /providers/posthog/
+    - agent_band: agent-ready
+      agent_readiness: 41.6
+      apps:
+      - Pontoon
+      band: exemplar
+      in_catalog: true
+      kin_score: 77.1
+      mcp:
+        source: https://developers.google.com/analytics/devguides/MCP
+        status: verified
+      name: Google Analytics
+      slug: google-analytics
+      sources:
+      - https://github.com/mozilla/pontoon/blob/main/pontoon/settings/base.py
+      status: profiled
+      tags:
+      - Analytics
+      - Data
+      - Google
+      - Metrics
+      tier: observed
+      url: /providers/google-analytics/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.10.10
@@ -3779,12 +3779,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 40.3
       apps:
       - Pontoon
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
+      kin_score: 84.3
       mcp:
         status: none
       name: SendGrid
@@ -3800,12 +3800,12 @@ stack:
       tier: observed
       url: /providers/sendgrid/
     - agent_band: agent-aware
-      agent_readiness: 22.9
+      agent_readiness: 23.9
       apps:
       - Tolgee
       band: developing
       in_catalog: true
-      kin_score: 50.5
+      kin_score: 52.2
       mcp:
         source: https://github.com/mailgun/mailjet-mcp-server
         status: verified
@@ -3830,12 +3830,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Lokalise
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -3852,12 +3852,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - Lokalise
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -3882,12 +3882,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Tolgee
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -3911,12 +3911,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Tolgee
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp: *id007
       name: Intercom
       slug: intercom
@@ -3935,12 +3935,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - DeepL
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3966,38 +3966,38 @@ stack:
       url: /capabilities/agent-tool-exposure/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - DeepL
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp: *id009
-      name: Claude
-      slug: anthropic
-      sources:
-      - https://www.deepl.com/en/integrations
-      status: profiled
-      tags: *id010
-      tier: declared
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - DeepL
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
-      mcp: *id011
+      kin_score: 87.7
+      mcp: *id009
       name: ChatGPT
       slug: openai
       sources:
       - https://www.deepl.com/en/integrations
       status: profiled
-      tags: *id012
+      tags: *id010
       tier: declared
       url: /providers/openai/
+    - agent_band: agent-ready
+      agent_readiness: 52.5
+      apps:
+      - DeepL
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
+      mcp: *id011
+      name: Claude
+      slug: anthropic
+      sources:
+      - https://www.deepl.com/en/integrations
+      status: profiled
+      tags: *id012
+      tier: declared
+      url: /providers/anthropic/
   layer: agent
 summary:
   coverage_pct: 98.8
@@ -4010,7 +4010,7 @@ summary:
     unchecked: 1
     verified: 51
   mcp_verified: 51
-  mean_kin_score: 55.3
+  mean_kin_score: 58.4
   observed: 46
   queued: 1
   reference_apps: 7

@@ -96,11 +96,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -128,10 +128,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.5
+    agent_readiness: 48.9
     band: exemplar
     in_catalog: true
-    kin_score: 71.8
+    kin_score: 85.0
     mcp: &id003
       source: https://auth0.com/docs/get-started/auth0-mcp-server
       status: verified
@@ -159,10 +159,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.2
+    agent_readiness: 37.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.1
+    kin_score: 70.9
     mcp: &id005
       status: none
     slug: authentik
@@ -190,9 +190,9 @@ integrations:
   facts:
     agent_band: agent-ready
     agent_readiness: 29.4
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 26.1
+    kin_score: 27.2
     mcp: &id007
       status: none
     slug: crisp
@@ -219,10 +219,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
+    agent_readiness: 39.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.1
+    kin_score: 70.5
     mcp: &id009
       source: https://gitea.com/gitea/gitea-mcp
       status: verified
@@ -250,10 +250,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id011
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -281,10 +281,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.5
+    agent_readiness: 67.0
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 83.7
     mcp: &id013
       source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
       status: verified
@@ -312,10 +312,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id015
       status: none
     slug: google-identity-platform
@@ -342,10 +342,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.3
-    band: thin
+    agent_readiness: 18.0
+    band: developing
     in_catalog: true
-    kin_score: 35.3
+    kin_score: 48.4
     mcp: &id017
       status: none
     slug: keycloak
@@ -372,10 +372,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id019
       status: none
     slug: microsoft-entra
@@ -402,10 +402,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.1
+    agent_readiness: 46.9
     band: exemplar
     in_catalog: true
-    kin_score: 81.8
+    kin_score: 79.3
     mcp: &id021
       source: https://developer.okta.com/docs/concepts/mcp-server/
       status: verified
@@ -436,7 +436,7 @@ integrations:
     agent_readiness: 27.2
     band: strong
     in_catalog: true
-    kin_score: 58.7
+    kin_score: 60.5
     mcp: &id023
       status: none
     slug: propelauth
@@ -463,10 +463,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.6
-    band: thin
+    agent_readiness: 34.7
+    band: developing
     in_catalog: true
-    kin_score: 36.6
+    kin_score: 40.4
     mcp: &id025
       source: https://github.com/qdrant/mcp-server-qdrant
       status: verified
@@ -493,10 +493,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id027
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -524,7 +524,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -552,11 +552,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/project-management/leantime/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -564,10 +564,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 39.5
+  agent_readiness: 48.9
   band: exemplar
   in_catalog: true
-  kin_score: 71.8
+  kin_score: 85.0
   mcp: *id003
   name: Auth0
   slug: auth0
@@ -575,10 +575,10 @@ providers:
   tags: *id004
   url: /providers/auth0/
 - agent_band: agent-ready
-  agent_readiness: 37.2
+  agent_readiness: 37.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.1
+  kin_score: 70.9
   mcp: *id005
   name: authentik
   slug: authentik
@@ -587,9 +587,9 @@ providers:
   url: /providers/authentik/
 - agent_band: agent-ready
   agent_readiness: 29.4
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 26.1
+  kin_score: 27.2
   mcp: *id007
   name: Crisp
   slug: crisp
@@ -597,10 +597,10 @@ providers:
   tags: *id008
   url: /providers/crisp/
 - agent_band: agent-ready
-  agent_readiness: 35.0
+  agent_readiness: 39.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.1
+  kin_score: 70.5
   mcp: *id009
   name: Gitea
   slug: gitea
@@ -608,10 +608,10 @@ providers:
   tags: *id010
   url: /providers/gitea/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id011
   name: GitHub
   slug: github
@@ -619,10 +619,10 @@ providers:
   tags: *id012
   url: /providers/github/
 - agent_band: agent-native
-  agent_readiness: 54.5
+  agent_readiness: 67.0
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 83.7
   mcp: *id013
   name: GitLab
   slug: gitlab
@@ -630,10 +630,10 @@ providers:
   tags: *id014
   url: /providers/gitlab/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id015
   name: Google sign-in
   slug: google-identity-platform
@@ -641,10 +641,10 @@ providers:
   tags: *id016
   url: /providers/google-identity-platform/
 - agent_band: agent-aware
-  agent_readiness: 17.3
-  band: thin
+  agent_readiness: 18.0
+  band: developing
   in_catalog: true
-  kin_score: 35.3
+  kin_score: 48.4
   mcp: *id017
   name: Keycloak
   slug: keycloak
@@ -652,10 +652,10 @@ providers:
   tags: *id018
   url: /providers/keycloak/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id019
   name: Microsoft Entra ID
   slug: microsoft-entra
@@ -663,10 +663,10 @@ providers:
   tags: *id020
   url: /providers/microsoft-entra/
 - agent_band: agent-ready
-  agent_readiness: 47.1
+  agent_readiness: 46.9
   band: exemplar
   in_catalog: true
-  kin_score: 81.8
+  kin_score: 79.3
   mcp: *id021
   name: Okta
   slug: okta
@@ -677,7 +677,7 @@ providers:
   agent_readiness: 27.2
   band: strong
   in_catalog: true
-  kin_score: 58.7
+  kin_score: 60.5
   mcp: *id023
   name: PropelAuth
   slug: propelauth
@@ -685,10 +685,10 @@ providers:
   tags: *id024
   url: /providers/propelauth/
 - agent_band: agent-ready
-  agent_readiness: 30.6
-  band: thin
+  agent_readiness: 34.7
+  band: developing
   in_catalog: true
-  kin_score: 36.6
+  kin_score: 40.4
   mcp: *id025
   name: Qdrant
   slug: qdrant
@@ -696,10 +696,10 @@ providers:
   tags: *id026
   url: /providers/qdrant/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id027
   name: Sentry
   slug: sentry-system
@@ -707,7 +707,7 @@ providers:
   tags: *id028
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

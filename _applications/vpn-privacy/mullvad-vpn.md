@@ -38,10 +38,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.7
+    agent_readiness: 43.5
     band: developing
     in_catalog: true
-    kin_score: 51.3
+    kin_score: 54.1
     mcp: &id001
       status: none
     slug: google-play
@@ -66,10 +66,10 @@ noindex: false
 permalink: /applications/vpn-privacy/mullvad-vpn/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 38.7
+  agent_readiness: 43.5
   band: developing
   in_catalog: true
-  kin_score: 51.3
+  kin_score: 54.1
   mcp: *id001
   name: Google Play Billing
   slug: google-play

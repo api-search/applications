@@ -39,10 +39,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.4
+    agent_readiness: 34.6
     band: developing
     in_catalog: true
-    kin_score: 44.1
+    kin_score: 53.3
     mcp: &id001
       status: none
     slug: airbnb
@@ -69,10 +69,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.9
+    agent_readiness: 44.6
     band: exemplar
     in_catalog: true
-    kin_score: 66.6
+    kin_score: 67.4
     mcp: &id003
       status: none
     slug: booking-com
@@ -99,10 +99,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.2
-    band: thin
+    agent_readiness: 32.9
+    band: developing
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 51.7
     mcp: &id005
       source: https://github.com/ExpediaGroup/expedia-travel-recommendations-mcp
       status: verified
@@ -128,10 +128,10 @@ noindex: false
 permalink: /applications/hospitality-restaurant-ops/cloudbeds/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 30.4
+  agent_readiness: 34.6
   band: developing
   in_catalog: true
-  kin_score: 44.1
+  kin_score: 53.3
   mcp: *id001
   name: Airbnb
   slug: airbnb
@@ -139,10 +139,10 @@ providers:
   tags: *id002
   url: /providers/airbnb/
 - agent_band: agent-ready
-  agent_readiness: 44.9
+  agent_readiness: 44.6
   band: exemplar
   in_catalog: true
-  kin_score: 66.6
+  kin_score: 67.4
   mcp: *id003
   name: Booking.com
   slug: booking-com
@@ -150,10 +150,10 @@ providers:
   tags: *id004
   url: /providers/booking-com/
 - agent_band: agent-ready
-  agent_readiness: 30.2
-  band: thin
+  agent_readiness: 32.9
+  band: developing
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 51.7
   mcp: *id005
   name: Expedia
   slug: expedia-group

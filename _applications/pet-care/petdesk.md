@@ -55,7 +55,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 14.6
+    kin_score: 14.5
     mcp: &id001
       status: none
     slug: covetrus
@@ -83,9 +83,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 18.3
-    band: thin
+    band: emerging
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 24.3
     mcp: &id003
       status: none
     slug: daysmart-vet
@@ -111,11 +111,11 @@ integrations:
     via_parent: Pet Health & Care
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.0
+    agent_band: agent-ready
+    agent_readiness: 30.3
     band: thin
     in_catalog: true
-    kin_score: 34.4
+    kin_score: 36.3
     mcp: &id005
       status: unknown
     slug: ezyvet
@@ -142,10 +142,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id007
       source: https://github.com/google/mcp
       status: verified
@@ -228,7 +228,7 @@ integrations:
     agent_readiness: 37.6
     band: thin
     in_catalog: true
-    kin_score: 26.8
+    kin_score: 27.0
     mcp: &id013
       source: https://www.provet.com/mcp-skills-library
       status: documented
@@ -282,10 +282,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 26.5
+    agent_readiness: 25.6
     band: developing
     in_catalog: true
-    kin_score: 46.5
+    kin_score: 46.3
     mcp: &id017
       status: unknown
     slug: shepherd-vet
@@ -315,7 +315,7 @@ integrations:
     agent_readiness: 13.3
     band: emerging
     in_catalog: true
-    kin_score: 21.4
+    kin_score: 22.8
     mcp: &id019
       status: none
     slug: vetspire
@@ -343,7 +343,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 14.6
+  kin_score: 14.5
   mcp: *id001
   name: Covetrus (Pulse, AVImark, ImproMed)
   slug: covetrus
@@ -352,20 +352,20 @@ providers:
   url: /providers/covetrus/
 - agent_band: agent-aware
   agent_readiness: 18.3
-  band: thin
+  band: emerging
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 24.3
   mcp: *id003
   name: DaySmart Vet
   slug: daysmart-vet
   status: profiled
   tags: *id004
   url: /providers/daysmart-vet/
-- agent_band: agent-aware
-  agent_readiness: 28.0
+- agent_band: agent-ready
+  agent_readiness: 30.3
   band: thin
   in_catalog: true
-  kin_score: 34.4
+  kin_score: 36.3
   mcp: *id005
   name: ezyVet
   slug: ezyvet
@@ -373,10 +373,10 @@ providers:
   tags: *id006
   url: /providers/ezyvet/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id007
   name: Google Calendar
   slug: google-calendar
@@ -409,7 +409,7 @@ providers:
   agent_readiness: 37.6
   band: thin
   in_catalog: true
-  kin_score: 26.8
+  kin_score: 27.0
   mcp: *id013
   name: Provet Cloud
   slug: provet-cloud
@@ -428,10 +428,10 @@ providers:
   tags: *id016
   url: null
 - agent_band: agent-aware
-  agent_readiness: 26.5
+  agent_readiness: 25.6
   band: developing
   in_catalog: true
-  kin_score: 46.5
+  kin_score: 46.3
   mcp: *id017
   name: Shepherd Veterinary Software
   slug: shepherd-vet
@@ -442,7 +442,7 @@ providers:
   agent_readiness: 13.3
   band: emerging
   in_catalog: true
-  kin_score: 21.4
+  kin_score: 22.8
   mcp: *id019
   name: Vetspire
   slug: vetspire

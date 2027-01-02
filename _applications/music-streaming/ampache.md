@@ -144,7 +144,7 @@ integrations:
     agent_readiness: 53.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 60.2
     mcp: &id001
       source: https://github.com/amzn/selling-partner-agentic-toolkit
       status: verified
@@ -172,10 +172,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -205,7 +205,7 @@ integrations:
     agent_readiness: 7.7
     band: emerging
     in_catalog: true
-    kin_score: 12.9
+    kin_score: 11.7
     mcp: &id005
       status: unknown
     slug: audiomuse
@@ -232,10 +232,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.2
+    agent_readiness: 60.4
     band: exemplar
     in_catalog: true
-    kin_score: 73.0
+    kin_score: 73.1
     mcp: &id007
       source: https://dev.bitly.com/bitly-mcp/
       status: verified
@@ -262,11 +262,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_band: agent-ready
+    agent_readiness: 38.8
     band: developing
     in_catalog: true
-    kin_score: 46.3
+    kin_score: 51.8
     mcp: &id009
       status: none
     slug: bluesky
@@ -319,10 +319,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.1
-    band: thin
+    agent_readiness: 25.4
+    band: developing
     in_catalog: true
-    kin_score: 30.7
+    kin_score: 40.6
     mcp: &id013
       status: none
     slug: deezer
@@ -348,11 +348,11 @@ integrations:
     via_parent: Audio & Music
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.6
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 33.3
+    band: developing
     in_catalog: true
-    kin_score: 38.1
+    kin_score: 39.7
     mcp: &id015
       status: none
     slug: discogs
@@ -378,11 +378,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id017
       status: none
     slug: facebook
@@ -408,11 +408,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.1
+    agent_band: agent-ready
+    agent_readiness: 29.9
     band: developing
     in_catalog: true
-    kin_score: 49.1
+    kin_score: 47.4
     mcp: &id019
       status: none
     slug: flickr
@@ -439,10 +439,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id021
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -470,10 +470,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id023
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -504,7 +504,7 @@ integrations:
     agent_readiness: 32.7
     band: developing
     in_catalog: true
-    kin_score: 41.2
+    kin_score: 43.5
     mcp: &id025
       source: https://github.com/Automattic/mcp-server-gravatar
       status: verified
@@ -532,10 +532,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: minimal
     in_catalog: true
-    kin_score: 4.5
+    kin_score: 3.0
     mcp: &id027
       status: unknown
     slug: headphones
@@ -560,11 +560,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.9
+    agent_band: agent-ready
+    agent_readiness: 31.8
     band: strong
     in_catalog: true
-    kin_score: 54.4
+    kin_score: 57.3
     mcp: &id029
       status: none
     slug: lastfm
@@ -594,7 +594,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 21.5
+    kin_score: 21.6
     mcp: &id031
       status: none
     slug: libravatar
@@ -624,7 +624,7 @@ integrations:
     agent_readiness: 1.7
     band: emerging
     in_catalog: true
-    kin_score: 25.4
+    kin_score: 22.2
     mcp: &id033
       status: none
     slug: libre-fm
@@ -652,9 +652,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 6.1
     mcp: &id035
       status: none
     slug: listenbrainz
@@ -684,7 +684,7 @@ integrations:
     agent_readiness: 2.8
     band: minimal
     in_catalog: true
-    kin_score: 9.9
+    kin_score: 4.3
     mcp: &id037
       status: unknown
     slug: lrclib
@@ -714,7 +714,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.7
+    kin_score: 7.6
     mcp: &id039
       status: unknown
     slug: lyrist
@@ -744,7 +744,7 @@ integrations:
     agent_readiness: 22.0
     band: emerging
     in_catalog: true
-    kin_score: 25.5
+    kin_score: 26.0
     mcp: &id041
       status: none
     slug: mastodon
@@ -771,10 +771,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.3
+    agent_readiness: 50.9
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 73.3
     mcp: &id043
       source: https://github.com/matomo-org/plugin-McpServer
       status: verified
@@ -801,11 +801,11 @@ integrations:
     via_parent: Audio & Music
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.2
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 33.4
+    band: developing
     in_catalog: true
-    kin_score: 38.2
+    kin_score: 45.4
     mcp: &id045
       status: none
     slug: musicbrainz
@@ -831,11 +831,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id047
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -866,7 +866,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.4
+    kin_score: 1.7
     mcp: &id049
       status: none
     slug: theaudiodb
@@ -891,10 +891,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.9
+    agent_readiness: 63.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.1
     mcp: &id051
       source: https://github.com/xdevplatform/xmcp
       status: verified
@@ -925,7 +925,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 20.4
+    kin_score: 20.5
     mcp: &id053
       status: none
     slug: yourls
@@ -953,7 +953,7 @@ providers:
   agent_readiness: 53.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 60.2
   mcp: *id001
   name: Amazon
   slug: amazon
@@ -961,10 +961,10 @@ providers:
   tags: *id002
   url: /providers/amazon/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple (iTunes)
   slug: apple
@@ -975,7 +975,7 @@ providers:
   agent_readiness: 7.7
   band: emerging
   in_catalog: true
-  kin_score: 12.9
+  kin_score: 11.7
   mcp: *id005
   name: AudioMuse-AI
   slug: audiomuse
@@ -983,21 +983,21 @@ providers:
   tags: *id006
   url: /providers/audiomuse/
 - agent_band: agent-ready
-  agent_readiness: 58.2
+  agent_readiness: 60.4
   band: exemplar
   in_catalog: true
-  kin_score: 73.0
+  kin_score: 73.1
   mcp: *id007
   name: Bitly
   slug: bitly
   status: profiled
   tags: *id008
   url: /providers/bitly/
-- agent_band: agent-aware
-  agent_readiness: 25.7
+- agent_band: agent-ready
+  agent_readiness: 38.8
   band: developing
   in_catalog: true
-  kin_score: 46.3
+  kin_score: 51.8
   mcp: *id009
   name: Bluesky
   slug: bluesky
@@ -1016,43 +1016,43 @@ providers:
   tags: *id012
   url: null
 - agent_band: agent-aware
-  agent_readiness: 24.1
-  band: thin
+  agent_readiness: 25.4
+  band: developing
   in_catalog: true
-  kin_score: 30.7
+  kin_score: 40.6
   mcp: *id013
   name: Deezer
   slug: deezer
   status: profiled
   tags: *id014
   url: /providers/deezer/
-- agent_band: agent-aware
-  agent_readiness: 27.6
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 33.3
+  band: developing
   in_catalog: true
-  kin_score: 38.1
+  kin_score: 39.7
   mcp: *id015
   name: Discogs
   slug: discogs
   status: profiled
   tags: *id016
   url: /providers/discogs/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id017
   name: Facebook
   slug: facebook
   status: profiled
   tags: *id018
   url: /providers/facebook/
-- agent_band: agent-aware
-  agent_readiness: 25.1
+- agent_band: agent-ready
+  agent_readiness: 29.9
   band: developing
   in_catalog: true
-  kin_score: 49.1
+  kin_score: 47.4
   mcp: *id019
   name: Flickr
   slug: flickr
@@ -1060,10 +1060,10 @@ providers:
   tags: *id020
   url: /providers/flickr/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id021
   name: Google Analytics
   slug: google-analytics
@@ -1071,10 +1071,10 @@ providers:
   tags: *id022
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id023
   name: Google Maps
   slug: google-maps
@@ -1085,7 +1085,7 @@ providers:
   agent_readiness: 32.7
   band: developing
   in_catalog: true
-  kin_score: 41.2
+  kin_score: 43.5
   mcp: *id025
   name: Gravatar
   slug: gravatar
@@ -1093,21 +1093,21 @@ providers:
   tags: *id026
   url: /providers/gravatar/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: minimal
   in_catalog: true
-  kin_score: 4.5
+  kin_score: 3.0
   mcp: *id027
   name: Headphones
   slug: headphones
   status: profiled
   tags: *id028
   url: /providers/headphones/
-- agent_band: agent-aware
-  agent_readiness: 25.9
+- agent_band: agent-ready
+  agent_readiness: 31.8
   band: strong
   in_catalog: true
-  kin_score: 54.4
+  kin_score: 57.3
   mcp: *id029
   name: Last.fm
   slug: lastfm
@@ -1118,7 +1118,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 21.5
+  kin_score: 21.6
   mcp: *id031
   name: Libravatar
   slug: libravatar
@@ -1129,7 +1129,7 @@ providers:
   agent_readiness: 1.7
   band: emerging
   in_catalog: true
-  kin_score: 25.4
+  kin_score: 22.2
   mcp: *id033
   name: Libre.fm
   slug: libre-fm
@@ -1138,9 +1138,9 @@ providers:
   url: /providers/libre-fm/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 6.1
   mcp: *id035
   name: ListenBrainz
   slug: listenbrainz
@@ -1151,7 +1151,7 @@ providers:
   agent_readiness: 2.8
   band: minimal
   in_catalog: true
-  kin_score: 9.9
+  kin_score: 4.3
   mcp: *id037
   name: LRCLIB
   slug: lrclib
@@ -1162,7 +1162,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.7
+  kin_score: 7.6
   mcp: *id039
   name: Lyrist
   slug: lyrist
@@ -1173,7 +1173,7 @@ providers:
   agent_readiness: 22.0
   band: emerging
   in_catalog: true
-  kin_score: 25.5
+  kin_score: 26.0
   mcp: *id041
   name: Mastodon
   slug: mastodon
@@ -1181,32 +1181,32 @@ providers:
   tags: *id042
   url: /providers/mastodon/
 - agent_band: agent-ready
-  agent_readiness: 41.3
+  agent_readiness: 50.9
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 73.3
   mcp: *id043
   name: Matomo
   slug: matomo
   status: profiled
   tags: *id044
   url: /providers/matomo/
-- agent_band: agent-aware
-  agent_readiness: 27.2
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 33.4
+  band: developing
   in_catalog: true
-  kin_score: 38.2
+  kin_score: 45.4
   mcp: *id045
   name: MusicBrainz
   slug: musicbrainz
   status: profiled
   tags: *id046
   url: /providers/musicbrainz/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id047
   name: PayPal
   slug: paypal
@@ -1217,7 +1217,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.4
+  kin_score: 1.7
   mcp: *id049
   name: TheAudioDB
   slug: theaudiodb
@@ -1225,10 +1225,10 @@ providers:
   tags: *id050
   url: /providers/theaudiodb/
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   mcp: *id051
   name: X (Twitter)
   slug: x
@@ -1239,7 +1239,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 20.4
+  kin_score: 20.5
   mcp: *id053
   name: YOURLS
   slug: yourls

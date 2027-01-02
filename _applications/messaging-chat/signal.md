@@ -94,10 +94,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id001
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -125,10 +125,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id003
       status: none
     slug: google-identity-platform
@@ -155,10 +155,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id005
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -186,10 +186,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.7
+    agent_readiness: 40.0
     band: strong
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 66.2
     mcp: &id007
       status: none
     slug: google-pay
@@ -216,10 +216,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.7
+    agent_readiness: 43.5
     band: developing
     in_catalog: true
-    kin_score: 51.3
+    kin_score: 54.1
     mcp: &id009
       status: none
     slug: google-play
@@ -246,10 +246,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 6.2
+    agent_readiness: 8.0
     band: thin
     in_catalog: true
-    kin_score: 33.2
+    kin_score: 33.5
     mcp: &id011
       status: none
     slug: mobilecoin
@@ -276,7 +276,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -305,10 +305,10 @@ noindex: false
 permalink: /applications/messaging-chat/signal/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id001
   name: Firebase Cloud Messaging
   slug: google-firebase
@@ -316,10 +316,10 @@ providers:
   tags: *id002
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id003
   name: Google ID / Credential Manager
   slug: google-identity-platform
@@ -327,10 +327,10 @@ providers:
   tags: *id004
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id005
   name: Google Maps
   slug: google-maps
@@ -338,10 +338,10 @@ providers:
   tags: *id006
   url: /providers/google-maps/
 - agent_band: agent-ready
-  agent_readiness: 39.7
+  agent_readiness: 40.0
   band: strong
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 66.2
   mcp: *id007
   name: Google Pay
   slug: google-pay
@@ -349,10 +349,10 @@ providers:
   tags: *id008
   url: /providers/google-pay/
 - agent_band: agent-ready
-  agent_readiness: 38.7
+  agent_readiness: 43.5
   band: developing
   in_catalog: true
-  kin_score: 51.3
+  kin_score: 54.1
   mcp: *id009
   name: Google Play Billing
   slug: google-play
@@ -360,10 +360,10 @@ providers:
   tags: *id010
   url: /providers/google-play/
 - agent_band: agent-aware
-  agent_readiness: 6.2
+  agent_readiness: 8.0
   band: thin
   in_catalog: true
-  kin_score: 33.2
+  kin_score: 33.5
   mcp: *id011
   name: MobileCoin
   slug: mobilecoin
@@ -371,7 +371,7 @@ providers:
   tags: *id012
   url: /providers/mobilecoin/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

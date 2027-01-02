@@ -1062,12 +1062,12 @@ stack:
       via_parent: Pet Health & Care
     providers:
     - agent_band: agent-aware
-      agent_readiness: 26.5
+      agent_readiness: 25.6
       apps:
       - PetDesk
       band: developing
       in_catalog: true
-      kin_score: 46.5
+      kin_score: 46.3
       mcp:
         status: unknown
       name: Shepherd Veterinary Software
@@ -1082,13 +1082,13 @@ stack:
       - Veterinary
       tier: declared
       url: /providers/shepherd-vet/
-    - agent_band: agent-aware
-      agent_readiness: 28.0
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - PetDesk
       band: thin
       in_catalog: true
-      kin_score: 34.4
+      kin_score: 36.3
       mcp:
         status: unknown
       name: ezyVet
@@ -1103,34 +1103,13 @@ stack:
       - Veterinary
       tier: declared
       url: /providers/ezyvet/
-    - agent_band: agent-aware
-      agent_readiness: 18.3
-      apps:
-      - PetDesk
-      band: thin
-      in_catalog: true
-      kin_score: 30.6
-      mcp:
-        status: none
-      name: DaySmart Vet
-      slug: daysmart-vet
-      sources:
-      - https://petdesk.com/compatible-pims
-      status: profiled
-      tags:
-      - Cloud
-      - Company
-      - Software
-      - Veterinary
-      tier: declared
-      url: /providers/daysmart-vet/
     - agent_band: agent-ready
       agent_readiness: 37.6
       apps:
       - PetDesk
       band: thin
       in_catalog: true
-      kin_score: 26.8
+      kin_score: 27.0
       mcp:
         source: https://www.provet.com/mcp-skills-library
         status: documented
@@ -1147,12 +1126,33 @@ stack:
       tier: declared
       url: /providers/provet-cloud/
     - agent_band: agent-aware
+      agent_readiness: 18.3
+      apps:
+      - PetDesk
+      band: emerging
+      in_catalog: true
+      kin_score: 24.3
+      mcp:
+        status: none
+      name: DaySmart Vet
+      slug: daysmart-vet
+      sources:
+      - https://petdesk.com/compatible-pims
+      status: profiled
+      tags:
+      - Cloud
+      - Company
+      - Software
+      - Veterinary
+      tier: declared
+      url: /providers/daysmart-vet/
+    - agent_band: agent-aware
       agent_readiness: 13.3
       apps:
       - PetDesk
       band: emerging
       in_catalog: true
-      kin_score: 21.4
+      kin_score: 22.8
       mcp:
         status: none
       name: Vetspire
@@ -1173,7 +1173,7 @@ stack:
       - PetDesk
       band: emerging
       in_catalog: true
-      kin_score: 14.6
+      kin_score: 14.5
       mcp:
         status: none
       name: Covetrus (Pulse, AVImark, ImproMed)
@@ -1248,12 +1248,12 @@ stack:
       via_parent: Activity & Fitness Tracking
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.3
+      agent_readiness: 54.7
       apps:
       - Fi Smart Collar
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.0
+      kin_score: 61.8
       mcp:
         status: none
       name: Strava
@@ -1302,12 +1302,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Fi Smart Collar
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Watch
@@ -1333,16 +1333,16 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Chewy
       - Fi Smart Collar
       - PETLIBRO
       - Rover
       - Tractive
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1361,13 +1361,13 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - PETLIBRO
       - Rover
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -1385,12 +1385,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Rover
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -1415,13 +1415,13 @@ stack:
       via_parent: Consumer Payment Options
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 40.0
       apps:
       - PETLIBRO
       - Tractive
       band: strong
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 66.2
       mcp:
         status: none
       name: Google Pay
@@ -1438,13 +1438,13 @@ stack:
       tier: declared
       url: /providers/google-pay/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 31.6
       apps:
       - PETLIBRO
       - Tractive
       band: developing
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 44.9
       mcp:
         status: none
       name: Apple Pay
@@ -1461,12 +1461,12 @@ stack:
       tier: declared
       url: /providers/apple-pay/
     - agent_band: human-only
-      agent_readiness: 3.8
+      agent_readiness: 1.0
       apps:
       - PETLIBRO
       band: thin
       in_catalog: true
-      kin_score: 29.8
+      kin_score: 30.8
       mcp:
         status: none
       name: Venmo
@@ -1496,7 +1496,7 @@ stack:
       - Fi Smart Collar
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -1542,13 +1542,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Chewy
       - PETLIBRO
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -1571,7 +1571,7 @@ stack:
       - Rover
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -1592,12 +1592,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Rover
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -1614,12 +1614,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Chewy
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -1636,12 +1636,12 @@ stack:
       tier: observed
       url: /providers/bugsnag/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 53.6
       apps:
       - Rover
       band: strong
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 66.1
       mcp:
         status: none
       name: Splunk MINT
@@ -1664,14 +1664,14 @@ stack:
       url: /capabilities/payment-processing-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - PETLIBRO
       - Tractive
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -1697,13 +1697,13 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Rover
       - Tractive
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -1728,12 +1728,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - oh-my-petcare
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -1748,13 +1748,13 @@ stack:
       - Notification
       tier: declared
       url: /providers/telegram/
-    - agent_band: agent-aware
-      agent_readiness: 23.6
+    - agent_band: agent-ready
+      agent_readiness: 36.0
       apps:
       - oh-my-petcare
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 45.1
+      kin_score: 55.3
       mcp:
         status: none
       name: WeChat
@@ -1783,7 +1783,7 @@ stack:
       - Tractive
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 34.5
       mcp:
         status: none
       name: Affirm
@@ -1807,12 +1807,12 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - PETLIBRO
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -1837,12 +1837,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Rover
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -1866,12 +1866,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - PetDesk
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1896,12 +1896,12 @@ stack:
       via_parent: Post-Purchase
     providers:
     - agent_band: agent-ready
-      agent_readiness: 61.9
+      agent_readiness: 60.9
       apps:
       - PETLIBRO
       band: exemplar
       in_catalog: true
-      kin_score: 83.3
+      kin_score: 82.6
       mcp:
         source: https://github.com/AfterShip/tracking-and-returns-mcp
         status: verified
@@ -1926,12 +1926,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 25.1
       apps:
       - PETLIBRO
-      band: emerging
+      band: developing
       in_catalog: true
-      kin_score: 26.0
+      kin_score: 46.9
       mcp:
         status: none
       name: Judge.me
@@ -1954,13 +1954,13 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Rover
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook Analytics / Login / Share
@@ -1986,12 +1986,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 43.2
       apps:
       - PawSome AI
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 74.3
       mcp:
         status: none
       name: Google Gemini
@@ -2015,12 +2015,12 @@ stack:
       via_parent: Retrieval & Embeddings
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 43.9
       apps:
       - PawSome AI
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 59.2
+      kin_score: 73.0
       mcp:
         source: https://github.com/chroma-core/chroma-mcp
         status: verified
@@ -2048,7 +2048,7 @@ summary:
     unchecked: 4
     verified: 11
   mcp_verified: 11
-  mean_kin_score: 52.6
+  mean_kin_score: 56.0
   observed: 18
   queued: 4
   reference_apps: 8

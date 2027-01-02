@@ -199,7 +199,7 @@ integrations:
     agent_readiness: 53.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 60.2
     mcp: &id001
       source: https://github.com/amzn/selling-partner-agentic-toolkit
       status: verified
@@ -226,11 +226,11 @@ integrations:
     via_parent: Home Services
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
+    agent_band: agent-aware
+    agent_readiness: 7.3
     band: emerging
     in_catalog: true
-    kin_score: 11.1
+    kin_score: 26.1
     mcp: &id003
       status: none
     slug: angi
@@ -260,7 +260,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.2
+    kin_score: 19.6
     mcp: &id005
       status: none
     slug: broadly
@@ -288,9 +288,9 @@ integrations:
   facts:
     agent_band: agent-ready
     agent_readiness: 34.9
-    band: developing
+    band: strong
     in_catalog: true
-    kin_score: 54.1
+    kin_score: 54.5
     mcp: &id007
       status: none
     slug: callrail
@@ -320,7 +320,7 @@ integrations:
     agent_readiness: 18.3
     band: minimal
     in_catalog: true
-    kin_score: 4.1
+    kin_score: 4.7
     mcp: &id009
       status: unknown
     slug: chiirp
@@ -347,7 +347,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.1
+    agent_readiness: 39.6
     band: exemplar
     in_catalog: true
     kin_score: 70.3
@@ -380,7 +380,7 @@ integrations:
     agent_readiness: 16.2
     band: thin
     in_catalog: true
-    kin_score: 26.3
+    kin_score: 27.3
     mcp: &id013
       status: unknown
     slug: emitrr
@@ -408,9 +408,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 11.1
+    kin_score: 8.7
     mcp: &id015
       status: none
     slug: mojio
@@ -440,7 +440,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 10.1
+    kin_score: 10.5
     mcp: &id017
       status: none
     slug: fundbox
@@ -470,7 +470,7 @@ integrations:
     agent_readiness: 16.9
     band: thin
     in_catalog: true
-    kin_score: 28.4
+    kin_score: 28.8
     mcp: &id019
       status: unknown
     slug: gift-up
@@ -497,10 +497,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.1
+    agent_readiness: 40.8
     band: exemplar
     in_catalog: true
-    kin_score: 73.4
+    kin_score: 71.9
     mcp: &id021
       source: https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
       status: verified
@@ -528,10 +528,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.7
+    agent_readiness: 51.0
     band: developing
     in_catalog: true
-    kin_score: 44.9
+    kin_score: 50.6
     mcp: &id023
       status: none
     slug: gusto
@@ -558,10 +558,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id025
       status: none
     slug: mailchimp
@@ -591,7 +591,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.6
+    kin_score: 19.8
     mcp: &id027
       status: unknown
     slug: measurequick
@@ -618,10 +618,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
-    band: emerging
+    agent_readiness: 2.3
+    band: minimal
     in_catalog: true
-    kin_score: 18.4
+    kin_score: 10.7
     mcp: &id029
       status: none
     slug: nicejob
@@ -648,10 +648,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 40.1
+    agent_readiness: 39.6
     band: strong
     in_catalog: true
-    kin_score: 59.1
+    kin_score: 56.5
     mcp: &id031
       status: none
     slug: podium
@@ -678,10 +678,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.8
+    agent_readiness: 40.9
     band: developing
     in_catalog: true
-    kin_score: 50.0
+    kin_score: 49.7
     mcp: &id033
       status: unknown
     slug: profit-rhino
@@ -708,10 +708,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id035
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -742,7 +742,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 20.0
+    kin_score: 20.1
     mcp: &id037
       status: unknown
     slug: responsibid
@@ -772,7 +772,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 25.3
+    kin_score: 25.4
     mcp: &id039
       status: none
     slug: signpost
@@ -802,7 +802,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.7
+    kin_score: 19.9
     mcp: &id041
       status: unknown
     slug: swellcx
@@ -832,7 +832,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.9
+    kin_score: 20.2
     mcp: &id043
       status: none
     slug: the-new-flat-rate
@@ -862,7 +862,7 @@ integrations:
     agent_readiness: 24.9
     band: thin
     in_catalog: true
-    kin_score: 29.8
+    kin_score: 30.7
     mcp: &id045
       status: none
     slug: thumbtack
@@ -892,7 +892,7 @@ integrations:
     agent_readiness: 16.9
     band: thin
     in_catalog: true
-    kin_score: 34.9
+    kin_score: 35.0
     mcp: &id047
       status: none
     slug: wisetack
@@ -919,10 +919,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 46.7
-    band: exemplar
+    agent_readiness: 47.7
+    band: strong
     in_catalog: true
-    kin_score: 68.2
+    kin_score: 66.4
     mcp: &id049
       source: https://github.com/Yelp/yelp-mcp
       status: verified
@@ -950,10 +950,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id051
       source: https://zapier.com/mcp
       status: verified
@@ -982,18 +982,18 @@ providers:
   agent_readiness: 53.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 60.2
   mcp: *id001
   name: Amazon Alexa
   slug: amazon
   status: profiled
   tags: *id002
   url: /providers/amazon/
-- agent_band: human-only
-  agent_readiness: 0.0
+- agent_band: agent-aware
+  agent_readiness: 7.3
   band: emerging
   in_catalog: true
-  kin_score: 11.1
+  kin_score: 26.1
   mcp: *id003
   name: Angi
   slug: angi
@@ -1004,7 +1004,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.2
+  kin_score: 19.6
   mcp: *id005
   name: Broadly
   slug: broadly
@@ -1013,9 +1013,9 @@ providers:
   url: /providers/broadly/
 - agent_band: agent-ready
   agent_readiness: 34.9
-  band: developing
+  band: strong
   in_catalog: true
-  kin_score: 54.1
+  kin_score: 54.5
   mcp: *id007
   name: CallRail
   slug: callrail
@@ -1026,7 +1026,7 @@ providers:
   agent_readiness: 18.3
   band: minimal
   in_catalog: true
-  kin_score: 4.1
+  kin_score: 4.7
   mcp: *id009
   name: CHIIRP
   slug: chiirp
@@ -1034,7 +1034,7 @@ providers:
   tags: *id010
   url: /providers/chiirp/
 - agent_band: agent-ready
-  agent_readiness: 40.1
+  agent_readiness: 39.6
   band: exemplar
   in_catalog: true
   kin_score: 70.3
@@ -1048,7 +1048,7 @@ providers:
   agent_readiness: 16.2
   band: thin
   in_catalog: true
-  kin_score: 26.3
+  kin_score: 27.3
   mcp: *id013
   name: Emitrr
   slug: emitrr
@@ -1057,9 +1057,9 @@ providers:
   url: /providers/emitrr/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 11.1
+  kin_score: 8.7
   mcp: *id015
   name: Force by Mojio
   slug: mojio
@@ -1070,7 +1070,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 10.1
+  kin_score: 10.5
   mcp: *id017
   name: Fundbox
   slug: fundbox
@@ -1081,7 +1081,7 @@ providers:
   agent_readiness: 16.9
   band: thin
   in_catalog: true
-  kin_score: 28.4
+  kin_score: 28.8
   mcp: *id019
   name: Gift Up
   slug: gift-up
@@ -1089,10 +1089,10 @@ providers:
   tags: *id020
   url: /providers/gift-up/
 - agent_band: agent-ready
-  agent_readiness: 42.1
+  agent_readiness: 40.8
   band: exemplar
   in_catalog: true
-  kin_score: 73.4
+  kin_score: 71.9
   mcp: *id021
   name: Google Local Services
   slug: google-ads
@@ -1100,10 +1100,10 @@ providers:
   tags: *id022
   url: /providers/google-ads/
 - agent_band: agent-ready
-  agent_readiness: 31.7
+  agent_readiness: 51.0
   band: developing
   in_catalog: true
-  kin_score: 44.9
+  kin_score: 50.6
   mcp: *id023
   name: Gusto
   slug: gusto
@@ -1111,10 +1111,10 @@ providers:
   tags: *id024
   url: /providers/gusto/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id025
   name: Mailchimp
   slug: mailchimp
@@ -1125,7 +1125,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.6
+  kin_score: 19.8
   mcp: *id027
   name: measureQuick
   slug: measurequick
@@ -1133,10 +1133,10 @@ providers:
   tags: *id028
   url: /providers/measurequick/
 - agent_band: human-only
-  agent_readiness: 2.5
-  band: emerging
+  agent_readiness: 2.3
+  band: minimal
   in_catalog: true
-  kin_score: 18.4
+  kin_score: 10.7
   mcp: *id029
   name: NiceJob
   slug: nicejob
@@ -1144,10 +1144,10 @@ providers:
   tags: *id030
   url: /providers/nicejob/
 - agent_band: agent-native
-  agent_readiness: 40.1
+  agent_readiness: 39.6
   band: strong
   in_catalog: true
-  kin_score: 59.1
+  kin_score: 56.5
   mcp: *id031
   name: Podium
   slug: podium
@@ -1155,10 +1155,10 @@ providers:
   tags: *id032
   url: /providers/podium/
 - agent_band: agent-ready
-  agent_readiness: 42.8
+  agent_readiness: 40.9
   band: developing
   in_catalog: true
-  kin_score: 50.0
+  kin_score: 49.7
   mcp: *id033
   name: Profit Rhino
   slug: profit-rhino
@@ -1166,10 +1166,10 @@ providers:
   tags: *id034
   url: /providers/profit-rhino/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id035
   name: QuickBooks
   slug: quickbooks
@@ -1180,7 +1180,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 20.0
+  kin_score: 20.1
   mcp: *id037
   name: ResponsiBid
   slug: responsibid
@@ -1191,7 +1191,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 25.3
+  kin_score: 25.4
   mcp: *id039
   name: Signpost
   slug: signpost
@@ -1202,7 +1202,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.7
+  kin_score: 19.9
   mcp: *id041
   name: Swell
   slug: swellcx
@@ -1213,7 +1213,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.9
+  kin_score: 20.2
   mcp: *id043
   name: The New Flat Rate
   slug: the-new-flat-rate
@@ -1224,7 +1224,7 @@ providers:
   agent_readiness: 24.9
   band: thin
   in_catalog: true
-  kin_score: 29.8
+  kin_score: 30.7
   mcp: *id045
   name: Thumbtack
   slug: thumbtack
@@ -1235,7 +1235,7 @@ providers:
   agent_readiness: 16.9
   band: thin
   in_catalog: true
-  kin_score: 34.9
+  kin_score: 35.0
   mcp: *id047
   name: Wisetack
   slug: wisetack
@@ -1243,10 +1243,10 @@ providers:
   tags: *id048
   url: /providers/wisetack/
 - agent_band: agent-native
-  agent_readiness: 46.7
-  band: exemplar
+  agent_readiness: 47.7
+  band: strong
   in_catalog: true
-  kin_score: 68.2
+  kin_score: 66.4
   mcp: *id049
   name: Yelp
   slug: yelp
@@ -1254,10 +1254,10 @@ providers:
   tags: *id050
   url: /providers/yelp/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id051
   name: Zapier
   slug: zapier

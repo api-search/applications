@@ -1578,12 +1578,12 @@ stack:
       via_parent: Identity Verification
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.0
+      agent_readiness: 34.6
       apps:
       - Namma Yatri
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 51.7
       mcp:
         status: unknown
       name: Gridline
@@ -1598,13 +1598,13 @@ stack:
       - Onboarding
       tier: observed
       url: /providers/gridline/
-    - agent_band: agent-aware
-      agent_readiness: 27.2
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - Namma Yatri
       band: thin
       in_catalog: true
-      kin_score: 32.9
+      kin_score: 34.5
       mcp:
         status: none
       name: HyperVerge
@@ -1625,7 +1625,28 @@ stack:
       - Namma Yatri
       band: emerging
       in_catalog: true
-      kin_score: 16.2
+      kin_score: 18.8
+      mcp:
+        status: unchecked
+      name: IDfy
+      slug: idfy
+      sources:
+      - https://github.com/nammayatri/shared-kernel/tree/main/lib/mobility-core/src/Kernel/External/Verification/Idfy
+      status: profiled
+      tags:
+      - Compliance
+      - Fraud Prevention
+      - Identity Verification
+      - Trust Stack
+      tier: observed
+      url: /providers/idfy/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Namma Yatri
+      band: emerging
+      in_catalog: true
+      kin_score: 16.8
       mcp:
         status: unknown
       name: DigiLocker
@@ -1637,23 +1658,6 @@ stack:
       - Company
       tier: observed
       url: /providers/digilocker/
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - Namma Yatri
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: IDfy
-      slug: idfy
-      sources:
-      - https://github.com/nammayatri/shared-kernel/tree/main/lib/mobility-core/src/Kernel/External/Verification/Idfy
-      status: queued for profiling
-      tags: []
-      tier: observed
-      url: null
   - capability:
       attribution: API Evangelist extension
       id: AE-120.30.10
@@ -1663,12 +1667,12 @@ stack:
       via_parent: Routing & Navigation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Namma Yatri
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp: &id001
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -1690,7 +1694,7 @@ stack:
       - Namma Yatri
       band: thin
       in_catalog: true
-      kin_score: 35.4
+      kin_score: 36.5
       mcp:
         source: https://github.com/nextbillion-ai/nextbillion-mcp
         status: verified
@@ -1712,7 +1716,7 @@ stack:
       - Namma Yatri
       band: minimal
       in_catalog: true
-      kin_score: 7.7
+      kin_score: 7.0
       mcp:
         status: none
       name: MapmyIndia (Mappls)
@@ -1733,7 +1737,7 @@ stack:
       - Namma Yatri
       band: minimal
       in_catalog: true
-      kin_score: 4.5
+      kin_score: 4.7
       mcp:
         status: none
       name: OSRM (Project OSRM, self-hosted)
@@ -1757,12 +1761,12 @@ stack:
       via_parent: Personal Insurance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.8
+      agent_readiness: 38.1
       apps:
       - Namma Yatri
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.5
+      kin_score: 46.9
       mcp:
         status: unknown
       name: Acko
@@ -1783,7 +1787,7 @@ stack:
       - Namma Yatri
       band: emerging
       in_catalog: true
-      kin_score: 15.8
+      kin_score: 14.0
       mcp:
         status: unknown
       name: IFFCO-Tokio General Insurance
@@ -1807,12 +1811,12 @@ stack:
       via_parent: Talent Acquisition Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.8
+      agent_readiness: 57.8
       apps:
       - Namma Yatri
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 57.5
       mcp:
         status: none
       name: Checkr
@@ -1836,12 +1840,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 45.1
       apps:
       - Fleetbase (Fleet-Ops)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.4
+      kin_score: 72.9
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -1865,13 +1869,13 @@ stack:
       url: /capabilities/ground-transport/
       via_parent: Ground Transport
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 16.7
+    - agent_band: agent-ready
+      agent_readiness: 29.7
       apps:
       - Uber
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.3
+      kin_score: 42.2
       mcp:
         status: none
       name: Lime
@@ -1900,7 +1904,7 @@ stack:
       - Namma Yatri
       band: minimal
       in_catalog: true
-      kin_score: 5.2
+      kin_score: 5.3
       mcp:
         status: none
       name: OpenTripPlanner (self-hosted)
@@ -1924,12 +1928,12 @@ stack:
       via_parent: Ground Transport
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Namma Yatri
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp: *id001
       name: Google Maps Platform (Fleet Engine)
       slug: google-maps
@@ -1948,12 +1952,12 @@ stack:
       via_parent: Connected Vehicles
     providers:
     - agent_band: agent-aware
-      agent_readiness: 21.3
+      agent_readiness: 24.9
       apps:
       - Namma Yatri
       band: strong
       in_catalog: true
-      kin_score: 56.5
+      kin_score: 62.9
       mcp:
         status: none
       name: Signzy
@@ -1979,16 +1983,16 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Bolt
       - Grab
       - Lime
       - Lyft
       - Uber
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2006,14 +2010,14 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Bolt
       - Grab
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id009
         status: none
       name: Facebook
@@ -2030,12 +2034,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Open Source Bike Share
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -2052,12 +2056,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Lime
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -2074,12 +2078,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 47.7
+      agent_readiness: 46.9
       apps:
       - Bolt
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -2121,7 +2125,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Bolt
       - Fleetbase (Fleet-Ops)
@@ -2130,7 +2134,7 @@ stack:
       - Open Source Bike Share
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2149,15 +2153,15 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Bolt
       - Grab
       - Lime
       - Uber
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase
       slug: google-firebase
@@ -2175,7 +2179,7 @@ stack:
       - Lime
       band: developing
       in_catalog: true
-      kin_score: 45.8
+      kin_score: 46.3
       mcp:
         source: https://docs.luciq.ai/product-guides-and-integrations/product-guides/ai-features.md
         status: documented
@@ -2200,13 +2204,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Fleetbase (Fleet-Ops)
       - Namma Yatri
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp: &id005
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -2224,12 +2228,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-ready
-      agent_readiness: 61.3
+      agent_readiness: 64.9
       apps:
       - Namma Yatri
       band: exemplar
       in_catalog: true
-      kin_score: 86.9
+      kin_score: 85.6
       mcp:
         source: https://www.infobip.com/docs/mcp
         status: verified
@@ -2246,12 +2250,12 @@ stack:
       tier: observed
       url: /providers/infobip/
     - agent_band: agent-ready
-      agent_readiness: 40.0
+      agent_readiness: 44.9
       apps:
       - Namma Yatri
       band: exemplar
       in_catalog: true
-      kin_score: 68.8
+      kin_score: 70.0
       mcp:
         source: https://github.com/Vonage/vonage-mcp-server-documentation
         status: verified
@@ -2268,12 +2272,12 @@ stack:
       tier: observed
       url: /providers/vonage/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 30.6
       apps:
       - Namma Yatri
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.3
+      kin_score: 55.8
       mcp:
         status: none
       name: Kaleyra
@@ -2288,35 +2292,13 @@ stack:
       - WhatsApp
       tier: observed
       url: /providers/kaleyra/
-    - agent_band: agent-aware
-      agent_readiness: 25.8
-      apps:
-      - Namma Yatri
-      band: thin
-      in_catalog: true
-      kin_score: 27.7
-      mcp: &id007
-        source: https://github.com/exotel/ExotelMCP
-        status: verified
-      name: Exotel
-      slug: exotel
-      sources:
-      - https://github.com/nammayatri/shared-kernel/tree/main/lib/mobility-core/src/Kernel/External/SMS/ExotelSms
-      status: profiled
-      tags: &id008
-      - Cloud Telephony
-      - India
-      - SMS
-      - Voice
-      tier: observed
-      url: /providers/exotel/
     - agent_band: agent-ready
       agent_readiness: 52.6
       apps:
       - Open Source Bike Share
       band: thin
       in_catalog: true
-      kin_score: 27.5
+      kin_score: 28.9
       mcp:
         source: https://www.textmagic.com/mcp/
         status: documented
@@ -2332,13 +2314,35 @@ stack:
       - Text Messaging
       tier: observed
       url: /providers/textmagic/
+    - agent_band: agent-aware
+      agent_readiness: 25.8
+      apps:
+      - Namma Yatri
+      band: thin
+      in_catalog: true
+      kin_score: 27.9
+      mcp: &id007
+        source: https://github.com/exotel/ExotelMCP
+        status: verified
+      name: Exotel
+      slug: exotel
+      sources:
+      - https://github.com/nammayatri/shared-kernel/tree/main/lib/mobility-core/src/Kernel/External/SMS/ExotelSms
+      status: profiled
+      tags: &id008
+      - Cloud Telephony
+      - India
+      - SMS
+      - Voice
+      tier: observed
+      url: /providers/exotel/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Open Source Bike Share
       band: minimal
       in_catalog: true
-      kin_score: 0.5
+      kin_score: 0.9
       mcp:
         status: unknown
       name: EuroSms
@@ -2353,6 +2357,24 @@ stack:
       - Slovakia
       tier: observed
       url: /providers/eurosms/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Namma Yatri
+      band: minimal
+      in_catalog: true
+      kin_score: 0.4
+      mcp:
+        status: unchecked
+      name: ValueFirst
+      slug: valuefirst
+      sources:
+      - https://github.com/nammayatri/shared-kernel/tree/main/lib/mobility-core/src/Kernel/External/SMS/MyValueFirst
+      status: profiled
+      tags:
+      - Company
+      tier: observed
+      url: /providers/valuefirst/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -2370,23 +2392,6 @@ stack:
       tags: []
       tier: observed
       url: null
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - Namma Yatri
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: ValueFirst
-      slug: valuefirst
-      sources:
-      - https://github.com/nammayatri/shared-kernel/tree/main/lib/mobility-core/src/Kernel/External/SMS/MyValueFirst
-      status: queued for profiling
-      tags: []
-      tier: observed
-      url: null
   - capability:
       attribution: Turbo EA
       id: BC-1340.20
@@ -2396,7 +2401,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Fleetbase (Fleet-Ops)
       - Namma Yatri
@@ -2425,7 +2430,7 @@ stack:
       - Namma Yatri
       band: thin
       in_catalog: true
-      kin_score: 35.3
+      kin_score: 35.5
       mcp:
         status: unknown
       name: BillDesk
@@ -2440,13 +2445,13 @@ stack:
       - UPI
       tier: observed
       url: /providers/billdesk/
-    - agent_band: agent-aware
-      agent_readiness: 26.4
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Namma Yatri
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.2
+      kin_score: 27.6
       mcp:
         source: https://github.com/juspay/juspay-mcp
         status: verified
@@ -2468,7 +2473,7 @@ stack:
       - Namma Yatri
       band: emerging
       in_catalog: true
-      kin_score: 24.4
+      kin_score: 26.3
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=paytm
         status: verified
@@ -2510,13 +2515,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.9
+      agent_readiness: 49.7
       apps:
       - Bolt
       - Lyft
       band: strong
       in_catalog: true
-      kin_score: 65.9
+      kin_score: 65.7
       mcp:
         status: none
       name: Singular
@@ -2533,12 +2538,12 @@ stack:
       tier: observed
       url: /providers/singular/
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Grab
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -2560,7 +2565,7 @@ stack:
       - Lime
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -2581,13 +2586,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Fleetbase (Fleet-Ops)
       - Namma Yatri
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase
       slug: google-firebase
@@ -2598,13 +2603,13 @@ stack:
       tags: *id004
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-ready
-      agent_readiness: 31.2
+    - agent_band: agent-aware
+      agent_readiness: 28.3
       apps:
       - Grab
       band: strong
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 63.5
       mcp:
         status: none
       name: Leanplum
@@ -2620,12 +2625,12 @@ stack:
       tier: observed
       url: /providers/leanplum/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Fleetbase (Fleet-Ops)
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple (APNs)
@@ -2649,12 +2654,12 @@ stack:
       via_parent: Voice & Telephony
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Namma Yatri
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp: *id005
       name: Twilio
       slug: twilio
@@ -2665,12 +2670,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-aware
-      agent_readiness: 26.9
+      agent_readiness: 27.7
       apps:
       - Namma Yatri
       band: thin
       in_catalog: true
-      kin_score: 35.0
+      kin_score: 36.2
       mcp:
         status: unknown
       name: Ozonetel
@@ -2691,7 +2696,7 @@ stack:
       - Namma Yatri
       band: thin
       in_catalog: true
-      kin_score: 27.7
+      kin_score: 27.9
       mcp: *id007
       name: Exotel
       slug: exotel
@@ -2709,14 +2714,14 @@ stack:
       url: /capabilities/programmatic-sales-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Lyft
       - Uber
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 54.8
       mcp:
         source: https://github.com/IABTechLab/agentic-real-time-framework
         status: verified
@@ -2734,12 +2739,12 @@ stack:
       tier: observed
       url: /providers/iab-tech-lab/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Grab
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -2763,12 +2768,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Namma Yatri
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp Business Platform (Meta)
@@ -2784,12 +2789,12 @@ stack:
       tier: observed
       url: /providers/whatsapp/
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 33.3
       apps:
       - Namma Yatri
       band: strong
       in_catalog: true
-      kin_score: 57.4
+      kin_score: 56.6
       mcp:
         status: unknown
       name: Tata Communications
@@ -2804,13 +2809,13 @@ stack:
       - Wholesale Carrier
       tier: observed
       url: /providers/tata-communications/
-    - agent_band: agent-aware
-      agent_readiness: 24.7
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - Namma Yatri
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 24.9
+      kin_score: 26.8
       mcp:
         status: none
       name: Gupshup
@@ -2834,12 +2839,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 65.1
+      agent_readiness: 65.2
       apps:
       - Namma Yatri
       band: exemplar
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 66.8
       mcp:
         status: none
       name: MoEngage
@@ -2855,12 +2860,12 @@ stack:
       tier: observed
       url: /providers/moengage/
     - agent_band: agent-ready
-      agent_readiness: 47.6
+      agent_readiness: 47.3
       apps:
       - Namma Yatri
       band: strong
       in_catalog: true
-      kin_score: 61.4
+      kin_score: 61.8
       mcp:
         source: https://docs.clevertap.com/docs/clevertap-mcp
         status: documented
@@ -2885,12 +2890,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Namma Yatri
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -2906,12 +2911,12 @@ stack:
       tier: observed
       url: /providers/zendesk/
     - agent_band: agent-aware
-      agent_readiness: 27.2
+      agent_readiness: 24.8
       apps:
       - Namma Yatri
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 39.4
+      kin_score: 38.7
       mcp:
         status: none
       name: Kapture CX
@@ -2934,14 +2939,14 @@ stack:
       url: /capabilities/identity-access-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Bolt
       - Grab
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id009
       name: Facebook
       slug: facebook
@@ -2961,12 +2966,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Fleetbase (Fleet-Ops)
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2991,12 +2996,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.7
+      agent_readiness: 52.0
       apps:
       - Namma Yatri
       band: strong
       in_catalog: true
-      kin_score: 58.3
+      kin_score: 59.6
       mcp:
         source: https://github.com/SAP/mdk-mcp-server
         status: verified
@@ -3021,12 +3026,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.9
+      agent_readiness: 36.4
       apps:
       - Namma Yatri
       band: exemplar
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 72.8
       mcp:
         status: none
       name: Google Cloud Translation
@@ -3079,12 +3084,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Fleetbase (Fleet-Ops)
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -3109,12 +3114,12 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Namma Yatri
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -3139,12 +3144,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - Fleetbase (Fleet-Ops)
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 70.1
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3162,19 +3167,19 @@ stack:
       url: /providers/microsoft-graph/
   layer: common
 summary:
-  coverage_pct: 91.5
+  coverage_pct: 94.9
   declared_only: 1
   distinct_providers: 59
-  in_catalog: 54
+  in_catalog: 56
   mcp:
     documented: 3
     none: 20
     unchecked: 5
     verified: 22
   mcp_verified: 22
-  mean_kin_score: 49.9
+  mean_kin_score: 50.8
   observed: 58
-  queued: 5
+  queued: 3
   reference_apps: 8
 title: 'Ride-Hailing & Micromobility: application blueprint'
 ---

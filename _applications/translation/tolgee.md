@@ -124,11 +124,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -155,11 +155,11 @@ integrations:
     via_parent: Language & Document Understanding
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 35.3
+    agent_band: agent-aware
+    agent_readiness: 27.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.7
+    kin_score: 75.9
     mcp: &id003
       source: https://api.github.com/repos/awslabs/mcp/contents/src
       status: verified
@@ -187,10 +187,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id005
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -218,10 +218,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.2
+    agent_readiness: 31.6
     band: strong
     in_catalog: true
-    kin_score: 62.4
+    kin_score: 66.4
     mcp: &id007
       source: https://github.com/microsoft/azure-speech-mcp-server
       status: verified
@@ -249,10 +249,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id009
       source: https://github.com/microsoft/mcp
       status: verified
@@ -280,10 +280,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.9
-    band: exemplar
+    agent_readiness: 30.7
+    band: strong
     in_catalog: true
-    kin_score: 68.3
+    kin_score: 63.5
     mcp: &id011
       source: https://github.com/microsoft/mcp
       status: verified
@@ -311,10 +311,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 5.8
+    agent_readiness: 8.3
     band: emerging
     in_catalog: true
-    kin_score: 17.4
+    kin_score: 18.7
     mcp: &id013
       source: https://github.com/baidu-maps/mcp
       status: verified
@@ -342,10 +342,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.1
-    band: strong
+    agent_readiness: 44.5
+    band: exemplar
     in_catalog: true
-    kin_score: 61.4
+    kin_score: 76.1
     mcp: &id015
       source: https://github.com/DeepL/deepl-mcp-server
       status: verified
@@ -373,10 +373,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id017
       status: none
     slug: google-gemini
@@ -403,10 +403,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.9
+    agent_readiness: 36.4
     band: exemplar
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 72.8
     mcp: &id019
       status: none
     slug: google-translate
@@ -433,10 +433,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: strong
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.7
     mcp: &id021
       status: none
     slug: google-recaptcha
@@ -463,10 +463,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.5
+    agent_readiness: 36.2
     band: developing
     in_catalog: true
-    kin_score: 51.0
+    kin_score: 49.9
     mcp: &id023
       source: https://developers.intercom.com/docs/guides/mcp
       status: verified
@@ -494,10 +494,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.9
+    agent_readiness: 23.9
     band: developing
     in_catalog: true
-    kin_score: 50.5
+    kin_score: 52.2
     mcp: &id025
       source: https://github.com/mailgun/mailjet-mcp-server
       status: verified
@@ -525,10 +525,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id027
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -555,11 +555,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 65.5
+    band: exemplar
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 81.8
     mcp: &id029
       source: https://github.com/PostHog/mcp
       status: verified
@@ -587,10 +587,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id031
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -618,10 +618,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id033
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -646,22 +646,22 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/translation/tolgee/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
   status: profiled
   tags: *id002
   url: /providers/amazon-s3/
-- agent_band: agent-ready
-  agent_readiness: 35.3
+- agent_band: agent-aware
+  agent_readiness: 27.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.7
+  kin_score: 75.9
   mcp: *id003
   name: Amazon Translate
   slug: amazon-translate
@@ -669,10 +669,10 @@ providers:
   tags: *id004
   url: /providers/amazon-translate/
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id005
   name: Anthropic
   slug: anthropic
@@ -680,10 +680,10 @@ providers:
   tags: *id006
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 32.2
+  agent_readiness: 31.6
   band: strong
   in_catalog: true
-  kin_score: 62.4
+  kin_score: 66.4
   mcp: *id007
   name: Azure AI Translator
   slug: microsoft-cognitive-services
@@ -691,10 +691,10 @@ providers:
   tags: *id008
   url: /providers/microsoft-cognitive-services/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id009
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -702,10 +702,10 @@ providers:
   tags: *id010
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-ready
-  agent_readiness: 29.9
-  band: exemplar
+  agent_readiness: 30.7
+  band: strong
   in_catalog: true
-  kin_score: 68.3
+  kin_score: 63.5
   mcp: *id011
   name: Azure OpenAI
   slug: microsoft-azure-openai
@@ -713,10 +713,10 @@ providers:
   tags: *id012
   url: /providers/microsoft-azure-openai/
 - agent_band: agent-aware
-  agent_readiness: 5.8
+  agent_readiness: 8.3
   band: emerging
   in_catalog: true
-  kin_score: 17.4
+  kin_score: 18.7
   mcp: *id013
   name: Baidu Translate
   slug: baidu
@@ -724,10 +724,10 @@ providers:
   tags: *id014
   url: /providers/baidu/
 - agent_band: agent-ready
-  agent_readiness: 36.1
-  band: strong
+  agent_readiness: 44.5
+  band: exemplar
   in_catalog: true
-  kin_score: 61.4
+  kin_score: 76.1
   mcp: *id015
   name: DeepL
   slug: deepl
@@ -735,10 +735,10 @@ providers:
   tags: *id016
   url: /providers/deepl/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id017
   name: Google AI (Gemini)
   slug: google-gemini
@@ -746,10 +746,10 @@ providers:
   tags: *id018
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 33.9
+  agent_readiness: 36.4
   band: exemplar
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 72.8
   mcp: *id019
   name: Google Cloud Translation
   slug: google-translate
@@ -757,10 +757,10 @@ providers:
   tags: *id020
   url: /providers/google-translate/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: strong
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.7
   mcp: *id021
   name: Google reCAPTCHA
   slug: google-recaptcha
@@ -768,10 +768,10 @@ providers:
   tags: *id022
   url: /providers/google-recaptcha/
 - agent_band: agent-ready
-  agent_readiness: 32.5
+  agent_readiness: 36.2
   band: developing
   in_catalog: true
-  kin_score: 51.0
+  kin_score: 49.9
   mcp: *id023
   name: Intercom
   slug: intercom
@@ -779,10 +779,10 @@ providers:
   tags: *id024
   url: /providers/intercom/
 - agent_band: agent-aware
-  agent_readiness: 22.9
+  agent_readiness: 23.9
   band: developing
   in_catalog: true
-  kin_score: 50.5
+  kin_score: 52.2
   mcp: *id025
   name: Mailjet
   slug: mailjet
@@ -790,21 +790,21 @@ providers:
   tags: *id026
   url: /providers/mailjet/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id027
   name: OpenAI
   slug: openai
   status: profiled
   tags: *id028
   url: /providers/openai/
-- agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 65.5
+  band: exemplar
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 81.8
   mcp: *id029
   name: PostHog
   slug: posthog
@@ -812,10 +812,10 @@ providers:
   tags: *id030
   url: /providers/posthog/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id031
   name: Sentry
   slug: sentry-system
@@ -823,10 +823,10 @@ providers:
   tags: *id032
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id033
   name: Slack
   slug: slack

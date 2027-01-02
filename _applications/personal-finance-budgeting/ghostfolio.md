@@ -85,10 +85,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.5
+    agent_readiness: 50.9
     band: developing
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 51.8
     mcp: &id001
       source: https://github.com/alphavantage/alpha_vantage_mcp
       status: verified
@@ -116,10 +116,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.4
-    band: developing
+    agent_readiness: 72.9
+    band: strong
     in_catalog: true
-    kin_score: 52.4
+    kin_score: 64.2
     mcp: &id003
       source: https://docs.coingecko.com/reference/mcp-server
       status: verified
@@ -147,10 +147,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.1
+    agent_readiness: 51.6
     band: strong
     in_catalog: true
-    kin_score: 60.7
+    kin_score: 64.6
     mcp: &id005
       source: https://github.com/EodHistoricalData/EODHD-MCP-Server
       status: verified
@@ -177,11 +177,11 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 49.6
-    band: exemplar
+    agent_band: agent-ready
+    agent_readiness: 57.3
+    band: strong
     in_catalog: true
-    kin_score: 69.0
+    kin_score: 64.2
     mcp: &id007
       status: none
     slug: financial-modeling-prep
@@ -208,10 +208,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.1
-    band: strong
+    agent_readiness: 32.8
+    band: exemplar
     in_catalog: true
-    kin_score: 63.8
+    kin_score: 67.4
     mcp: &id009
       status: none
     slug: google-sheets
@@ -237,10 +237,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id011
       status: none
     slug: google-identity-platform
@@ -270,7 +270,7 @@ integrations:
     agent_readiness: 25.9
     band: thin
     in_catalog: true
-    kin_score: 32.2
+    kin_score: 34.7
     mcp: &id013
       status: none
     slug: openfigi
@@ -294,11 +294,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 46.4
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 68.5
+    band: exemplar
     in_catalog: true
-    kin_score: 54.8
+    kin_score: 76.6
     mcp: &id015
       source: https://openrouter.ai/docs/guides/overview/mcp-server
       status: verified
@@ -326,10 +326,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.6
+    agent_readiness: 32.1
     band: developing
     in_catalog: true
-    kin_score: 39.5
+    kin_score: 46.4
     mcp: &id017
       status: none
     slug: rapidapi
@@ -356,7 +356,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -390,7 +390,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.1
+    kin_score: 1.6
     mcp: &id021
       status: none
     slug: trackinsight
@@ -414,10 +414,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.9
+    agent_readiness: 63.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.1
     mcp: &id023
       source: https://github.com/xdevplatform/xmcp
       status: verified
@@ -448,7 +448,7 @@ integrations:
     agent_readiness: 15.8
     band: developing
     in_catalog: true
-    kin_score: 42.6
+    kin_score: 42.5
     mcp: &id025
       status: none
     slug: yahoo
@@ -473,10 +473,10 @@ noindex: false
 permalink: /applications/personal-finance-budgeting/ghostfolio/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 50.5
+  agent_readiness: 50.9
   band: developing
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 51.8
   mcp: *id001
   name: Alpha Vantage
   slug: alpha-vantage
@@ -484,10 +484,10 @@ providers:
   tags: *id002
   url: /providers/alpha-vantage/
 - agent_band: agent-ready
-  agent_readiness: 47.4
-  band: developing
+  agent_readiness: 72.9
+  band: strong
   in_catalog: true
-  kin_score: 52.4
+  kin_score: 64.2
   mcp: *id003
   name: CoinGecko
   slug: coingecko
@@ -495,21 +495,21 @@ providers:
   tags: *id004
   url: /providers/coingecko/
 - agent_band: agent-ready
-  agent_readiness: 53.1
+  agent_readiness: 51.6
   band: strong
   in_catalog: true
-  kin_score: 60.7
+  kin_score: 64.6
   mcp: *id005
   name: EODHD
   slug: eodhd
   status: profiled
   tags: *id006
   url: /providers/eodhd/
-- agent_band: agent-native
-  agent_readiness: 49.6
-  band: exemplar
+- agent_band: agent-ready
+  agent_readiness: 57.3
+  band: strong
   in_catalog: true
-  kin_score: 69.0
+  kin_score: 64.2
   mcp: *id007
   name: Financial Modeling Prep
   slug: financial-modeling-prep
@@ -517,10 +517,10 @@ providers:
   tags: *id008
   url: /providers/financial-modeling-prep/
 - agent_band: agent-ready
-  agent_readiness: 30.1
-  band: strong
+  agent_readiness: 32.8
+  band: exemplar
   in_catalog: true
-  kin_score: 63.8
+  kin_score: 67.4
   mcp: *id009
   name: Google Sheets
   slug: google-sheets
@@ -528,10 +528,10 @@ providers:
   tags: *id010
   url: /providers/google-sheets/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id011
   name: Google sign-in
   slug: google-identity-platform
@@ -542,18 +542,18 @@ providers:
   agent_readiness: 25.9
   band: thin
   in_catalog: true
-  kin_score: 32.2
+  kin_score: 34.7
   mcp: *id013
   name: OpenFIGI
   slug: openfigi
   status: profiled
   tags: *id014
   url: /providers/openfigi/
-- agent_band: agent-ready
-  agent_readiness: 46.4
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 68.5
+  band: exemplar
   in_catalog: true
-  kin_score: 54.8
+  kin_score: 76.6
   mcp: *id015
   name: OpenRouter
   slug: openrouter
@@ -561,10 +561,10 @@ providers:
   tags: *id016
   url: /providers/openrouter/
 - agent_band: agent-ready
-  agent_readiness: 32.6
+  agent_readiness: 32.1
   band: developing
   in_catalog: true
-  kin_score: 39.5
+  kin_score: 46.4
   mcp: *id017
   name: RapidAPI
   slug: rapidapi
@@ -572,7 +572,7 @@ providers:
   tags: *id018
   url: /providers/rapidapi/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -586,7 +586,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.1
+  kin_score: 1.6
   mcp: *id021
   name: Trackinsight
   slug: trackinsight
@@ -594,10 +594,10 @@ providers:
   tags: *id022
   url: /providers/trackinsight/
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   mcp: *id023
   name: X (Twitter)
   slug: x
@@ -608,7 +608,7 @@ providers:
   agent_readiness: 15.8
   band: developing
   in_catalog: true
-  kin_score: 42.6
+  kin_score: 42.5
   mcp: *id025
   name: Yahoo Finance
   slug: yahoo

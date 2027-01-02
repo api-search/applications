@@ -129,7 +129,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 29.7
+    kin_score: 29.8
     mcp: &id001
       status: none
     slug: aplos
@@ -156,10 +156,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 37.6
     band: developing
     in_catalog: true
-    kin_score: 42.4
+    kin_score: 43.8
     mcp: &id003
       status: unchecked
     slug: bombbomb
@@ -186,10 +186,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.8
-    band: thin
+    agent_readiness: 57.8
+    band: strong
     in_catalog: true
-    kin_score: 32.4
+    kin_score: 57.5
     mcp: &id005
       status: none
     slug: checkr
@@ -219,7 +219,7 @@ integrations:
     agent_readiness: 12.7
     band: thin
     in_catalog: true
-    kin_score: 37.5
+    kin_score: 39.1
     mcp: &id007
       status: unchecked
     slug: clearstream-io
@@ -249,15 +249,15 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.6
+    kin_score: 19.7
     mcp: &id009
       status: unchecked
     slug: engiven
     status: profiled
     tags: &id010
-    - CryptoDonations
+    - Crypto Donations
     - Enterprise Software
-    - NonprofitTech
+    - Nonprofit Tech
     - Stock Donations
     url: /providers/engiven/
   layer: domain
@@ -279,7 +279,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.6
+    kin_score: 15.5
     mcp: &id011
       status: unchecked
     slug: fellowshipone
@@ -306,10 +306,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.7
+    agent_readiness: 51.0
     band: developing
     in_catalog: true
-    kin_score: 44.9
+    kin_score: 50.6
     mcp: &id013
       status: none
     slug: gusto
@@ -336,10 +336,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id015
       status: none
     slug: mailchimp
@@ -369,7 +369,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.1
+    kin_score: 9.2
     mcp: &id017
       status: unchecked
     slug: ministryplatform
@@ -378,7 +378,7 @@ integrations:
     - Church
     - Company
     - Integration
-    - ManagementSoftware
+    - Management Software
     url: /providers/ministryplatform/
   layer: common
   name: MinistryPlatform
@@ -396,10 +396,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 2.4
     mcp: &id019
       status: unchecked
     slug: ministrysafe
@@ -426,10 +426,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.6
-    band: thin
+    agent_readiness: 41.7
+    band: strong
     in_catalog: true
-    kin_score: 33.9
+    kin_score: 57.8
     mcp: &id021
       source: https://mcp.planningcenteronline.com/mcp
       status: verified
@@ -457,10 +457,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.6
+    kin_score: 16.1
     mcp: &id023
       status: unchecked
     slug: pray-com
@@ -487,10 +487,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.0
+    kin_score: 8.3
     mcp: &id025
       status: unchecked
     slug: protect-my-ministry
@@ -517,10 +517,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id027
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -574,10 +574,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.0
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 25.6
+    kin_score: 26.0
     mcp: &id031
       status: unchecked
     slug: rock-rms
@@ -607,7 +607,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 26.5
+    kin_score: 27.6
     mcp: &id033
       status: none
     slug: sage-intacct
@@ -634,10 +634,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.5
+    kin_score: 5.8
     mcp: &id035
       status: unchecked
     slug: shelby-systems
@@ -667,7 +667,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.1
+    kin_score: 13.5
     mcp: &id037
       status: none
     slug: subsplash
@@ -697,7 +697,7 @@ integrations:
     agent_readiness: 16.9
     band: thin
     in_catalog: true
-    kin_score: 35.8
+    kin_score: 36.3
     mcp: &id039
       status: unchecked
     slug: text-em-all
@@ -725,7 +725,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 29.7
+  kin_score: 29.8
   mcp: *id001
   name: Aplos
   slug: aplos
@@ -733,10 +733,10 @@ providers:
   tags: *id002
   url: /providers/aplos/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 37.6
   band: developing
   in_catalog: true
-  kin_score: 42.4
+  kin_score: 43.8
   mcp: *id003
   name: BombBomb
   slug: bombbomb
@@ -744,10 +744,10 @@ providers:
   tags: *id004
   url: /providers/bombbomb/
 - agent_band: agent-ready
-  agent_readiness: 52.8
-  band: thin
+  agent_readiness: 57.8
+  band: strong
   in_catalog: true
-  kin_score: 32.4
+  kin_score: 57.5
   mcp: *id005
   name: Checkr
   slug: checkr
@@ -758,7 +758,7 @@ providers:
   agent_readiness: 12.7
   band: thin
   in_catalog: true
-  kin_score: 37.5
+  kin_score: 39.1
   mcp: *id007
   name: Clearstream (church texting)
   slug: clearstream-io
@@ -769,7 +769,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.6
+  kin_score: 19.7
   mcp: *id009
   name: Engiven
   slug: engiven
@@ -780,7 +780,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.6
+  kin_score: 15.5
   mcp: *id011
   name: FellowshipOne
   slug: fellowshipone
@@ -788,10 +788,10 @@ providers:
   tags: *id012
   url: /providers/fellowshipone/
 - agent_band: agent-ready
-  agent_readiness: 31.7
+  agent_readiness: 51.0
   band: developing
   in_catalog: true
-  kin_score: 44.9
+  kin_score: 50.6
   mcp: *id013
   name: Gusto
   slug: gusto
@@ -799,10 +799,10 @@ providers:
   tags: *id014
   url: /providers/gusto/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id015
   name: Mailchimp
   slug: mailchimp
@@ -813,7 +813,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.1
+  kin_score: 9.2
   mcp: *id017
   name: MinistryPlatform
   slug: ministryplatform
@@ -821,10 +821,10 @@ providers:
   tags: *id018
   url: /providers/ministryplatform/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 2.4
   mcp: *id019
   name: MinistrySafe
   slug: ministrysafe
@@ -832,10 +832,10 @@ providers:
   tags: *id020
   url: /providers/ministrysafe/
 - agent_band: agent-ready
-  agent_readiness: 37.6
-  band: thin
+  agent_readiness: 41.7
+  band: strong
   in_catalog: true
-  kin_score: 33.9
+  kin_score: 57.8
   mcp: *id021
   name: Planning Center
   slug: planning-center
@@ -843,10 +843,10 @@ providers:
   tags: *id022
   url: /providers/planning-center/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.6
+  kin_score: 16.1
   mcp: *id023
   name: PRAY.COM
   slug: pray-com
@@ -854,10 +854,10 @@ providers:
   tags: *id024
   url: /providers/pray-com/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.0
+  kin_score: 8.3
   mcp: *id025
   name: Protect My Ministry
   slug: protect-my-ministry
@@ -865,10 +865,10 @@ providers:
   tags: *id026
   url: /providers/protect-my-ministry/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id027
   name: QuickBooks
   slug: quickbooks
@@ -887,10 +887,10 @@ providers:
   tags: *id030
   url: null
 - agent_band: agent-aware
-  agent_readiness: 18.0
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 25.6
+  kin_score: 26.0
   mcp: *id031
   name: Rock RMS
   slug: rock-rms
@@ -901,7 +901,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 26.5
+  kin_score: 27.6
   mcp: *id033
   name: Sage Intacct
   slug: sage-intacct
@@ -909,10 +909,10 @@ providers:
   tags: *id034
   url: /providers/sage-intacct/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.5
+  kin_score: 5.8
   mcp: *id035
   name: Shelby Systems
   slug: shelby-systems
@@ -923,7 +923,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.1
+  kin_score: 13.5
   mcp: *id037
   name: Subsplash
   slug: subsplash
@@ -934,7 +934,7 @@ providers:
   agent_readiness: 16.9
   band: thin
   in_catalog: true
-  kin_score: 35.8
+  kin_score: 36.3
   mcp: *id039
   name: Text-Em-All
   slug: text-em-all

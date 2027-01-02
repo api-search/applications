@@ -88,7 +88,7 @@ integrations:
     agent_readiness: 53.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 60.2
     mcp: &id001
       source: https://github.com/amzn/selling-partner-agentic-toolkit
       status: verified
@@ -119,7 +119,7 @@ integrations:
     agent_readiness: 12.7
     band: emerging
     in_catalog: true
-    kin_score: 12.4
+    kin_score: 13.9
     mcp: &id003
       status: unknown
     slug: aramex
@@ -146,10 +146,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.8
+    agent_readiness: 30.3
     band: strong
     in_catalog: true
-    kin_score: 62.7
+    kin_score: 62.6
     mcp: &id005
       status: none
     slug: australia-post
@@ -176,10 +176,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.3
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 84.3
+    kin_score: 83.1
     mcp: &id007
       source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
       status: verified
@@ -210,7 +210,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 17.1
+    kin_score: 17.4
     mcp: &id009
       status: none
     slug: canada-post
@@ -240,7 +240,7 @@ integrations:
     agent_readiness: 12.7
     band: thin
     in_catalog: true
-    kin_score: 27.8
+    kin_score: 29.0
     mcp: &id011
       status: none
     slug: chronopost
@@ -267,10 +267,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.8
+    agent_readiness: 17.2
     band: thin
     in_catalog: true
-    kin_score: 34.7
+    kin_score: 35.9
     mcp: &id013
       status: none
     slug: colissimo
@@ -296,11 +296,11 @@ integrations:
     via_parent: Logistics Operations Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 14.8
+    agent_band: human-only
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.9
+    kin_score: 17.2
     mcp: &id015
       status: none
     slug: correos
@@ -330,7 +330,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.1
+    kin_score: 7.8
     mcp: &id017
       source: https://developer.dhl.com/dhl-api-assistant-mcp-server-integration-visual-studio-code
       status: verified
@@ -357,11 +357,11 @@ integrations:
     via_parent: Logistics Operations Management
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 39.5
+    agent_band: agent-ready
+    agent_readiness: 40.3
     band: developing
     in_catalog: true
-    kin_score: 52.3
+    kin_score: 46.2
     mcp: &id019
       status: none
     slug: dhl
@@ -391,7 +391,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.0
+    kin_score: 4.3
     mcp: &id021
       status: none
     slug: dpd
@@ -418,10 +418,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.3
-    band: developing
+    agent_readiness: 39.7
+    band: strong
     in_catalog: true
-    kin_score: 48.7
+    kin_score: 61.3
     mcp: &id023
       source: https://github.com/eBay/npm-public-api-mcp
       status: verified
@@ -449,10 +449,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
-    band: developing
+    agent_readiness: 37.7
+    band: strong
     in_catalog: true
-    kin_score: 53.2
+    kin_score: 61.0
     mcp: &id025
       source: https://developers.etsy.com/documentation/mcp_server/devmcpserver
       status: verified
@@ -481,9 +481,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: minimal
+    band: emerging
     in_catalog: true
-    kin_score: 5.8
+    kin_score: 17.9
     mcp: &id027
       status: unknown
     slug: evri
@@ -510,10 +510,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.2
+    agent_readiness: 36.3
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 71.7
     mcp: &id029
       status: none
     slug: fedex
@@ -540,10 +540,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.6
-    band: emerging
+    agent_readiness: 28.7
+    band: thin
     in_catalog: true
-    kin_score: 25.8
+    kin_score: 36.7
     mcp: &id031
       status: none
     slug: gls-group
@@ -570,10 +570,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.9
+    agent_readiness: 31.9
     band: thin
     in_catalog: true
-    kin_score: 30.3
+    kin_score: 32.1
     mcp: &id033
       status: none
     slug: magento
@@ -603,7 +603,7 @@ integrations:
     agent_readiness: 12.7
     band: emerging
     in_catalog: true
-    kin_score: 16.0
+    kin_score: 16.7
     mcp: &id035
       status: none
     slug: mondial-relay
@@ -633,7 +633,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.1
+    kin_score: 14.4
     mcp: &id037
       status: none
     slug: ontrac
@@ -663,7 +663,7 @@ integrations:
     agent_readiness: 24.2
     band: emerging
     in_catalog: true
-    kin_score: 24.2
+    kin_score: 25.3
     mcp: &id039
       status: none
     slug: pitney-bowes
@@ -722,7 +722,7 @@ integrations:
     agent_readiness: 3.5
     band: emerging
     in_catalog: true
-    kin_score: 19.8
+    kin_score: 21.2
     mcp: &id043
       status: none
     slug: purolator
@@ -752,7 +752,7 @@ integrations:
     agent_readiness: 25.7
     band: thin
     in_catalog: true
-    kin_score: 31.8
+    kin_score: 32.7
     mcp: &id045
       status: none
     slug: royal-mail
@@ -779,10 +779,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 85.0
     mcp: &id047
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
@@ -810,10 +810,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 61.5
+    agent_readiness: 65.3
     band: exemplar
     in_catalog: true
-    kin_score: 78.2
+    kin_score: 75.7
     mcp: &id049
       source: https://developer.squareup.com/docs/mcp
       status: verified
@@ -844,7 +844,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.7
+    kin_score: 11.9
     mcp: &id051
       status: none
     slug: tiktok-shop
@@ -871,18 +871,18 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.2
-    band: thin
+    agent_readiness: 31.9
+    band: developing
     in_catalog: true
-    kin_score: 27.9
+    kin_score: 40.6
     mcp: &id053
       source: https://github.com/UPS-API/ups-mcp
       status: verified
     slug: ups
     status: profiled
     tags: &id054
-    - Fortune 500
     - Logistics
+    - Package Delivery
     - Shipping
     - Supply Chain
     url: /providers/ups/
@@ -902,10 +902,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 51.8
+    agent_readiness: 44.0
     band: developing
     in_catalog: true
-    kin_score: 52.0
+    kin_score: 50.9
     mcp: &id055
       status: none
     slug: usps
@@ -932,10 +932,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.1
+    agent_readiness: 31.6
     band: strong
     in_catalog: true
-    kin_score: 57.8
+    kin_score: 55.2
     mcp: &id057
       status: none
     slug: veho
@@ -962,10 +962,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.2
-    band: strong
+    agent_readiness: 59.0
+    band: exemplar
     in_catalog: true
-    kin_score: 63.7
+    kin_score: 69.4
     mcp: &id059
       status: none
     slug: walmart
@@ -992,10 +992,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.5
+    agent_readiness: 61.2
     band: strong
     in_catalog: true
-    kin_score: 60.5
+    kin_score: 60.7
     mcp: &id061
       source: https://developers.webflow.com/mcp/reference/overview
       status: verified
@@ -1023,10 +1023,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.2
+    agent_readiness: 46.0
     band: thin
     in_catalog: true
-    kin_score: 35.5
+    kin_score: 35.8
     mcp: &id063
       source: https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp
       status: verified
@@ -1054,10 +1054,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 37.7
     band: strong
     in_catalog: true
-    kin_score: 54.6
+    kin_score: 55.9
     mcp: &id065
       source: https://developer.woocommerce.com/docs/features/mcp/
       status: verified
@@ -1086,7 +1086,7 @@ providers:
   agent_readiness: 53.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 60.2
   mcp: *id001
   name: Amazon
   slug: amazon
@@ -1097,7 +1097,7 @@ providers:
   agent_readiness: 12.7
   band: emerging
   in_catalog: true
-  kin_score: 12.4
+  kin_score: 13.9
   mcp: *id003
   name: Aramex
   slug: aramex
@@ -1105,10 +1105,10 @@ providers:
   tags: *id004
   url: /providers/aramex/
 - agent_band: agent-ready
-  agent_readiness: 30.8
+  agent_readiness: 30.3
   band: strong
   in_catalog: true
-  kin_score: 62.7
+  kin_score: 62.6
   mcp: *id005
   name: Australia Post
   slug: australia-post
@@ -1116,10 +1116,10 @@ providers:
   tags: *id006
   url: /providers/australia-post/
 - agent_band: agent-ready
-  agent_readiness: 56.3
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 84.3
+  kin_score: 83.1
   mcp: *id007
   name: BigCommerce
   slug: bigcommerce
@@ -1130,7 +1130,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 17.1
+  kin_score: 17.4
   mcp: *id009
   name: Canada Post
   slug: canada-post
@@ -1141,7 +1141,7 @@ providers:
   agent_readiness: 12.7
   band: thin
   in_catalog: true
-  kin_score: 27.8
+  kin_score: 29.0
   mcp: *id011
   name: Chronopost
   slug: chronopost
@@ -1149,21 +1149,21 @@ providers:
   tags: *id012
   url: /providers/chronopost/
 - agent_band: agent-aware
-  agent_readiness: 17.8
+  agent_readiness: 17.2
   band: thin
   in_catalog: true
-  kin_score: 34.7
+  kin_score: 35.9
   mcp: *id013
   name: Colissimo
   slug: colissimo
   status: profiled
   tags: *id014
   url: /providers/colissimo/
-- agent_band: agent-aware
-  agent_readiness: 14.8
+- agent_band: human-only
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.9
+  kin_score: 17.2
   mcp: *id015
   name: Correos
   slug: correos
@@ -1174,18 +1174,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.1
+  kin_score: 7.8
   mcp: *id017
   name: Deutsche Post
   slug: deutsche-post
   status: profiled
   tags: *id018
   url: /providers/deutsche-post/
-- agent_band: agent-native
-  agent_readiness: 39.5
+- agent_band: agent-ready
+  agent_readiness: 40.3
   band: developing
   in_catalog: true
-  kin_score: 52.3
+  kin_score: 46.2
   mcp: *id019
   name: DHL
   slug: dhl
@@ -1196,7 +1196,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.0
+  kin_score: 4.3
   mcp: *id021
   name: DPD
   slug: dpd
@@ -1204,10 +1204,10 @@ providers:
   tags: *id022
   url: /providers/dpd/
 - agent_band: agent-ready
-  agent_readiness: 31.3
-  band: developing
+  agent_readiness: 39.7
+  band: strong
   in_catalog: true
-  kin_score: 48.7
+  kin_score: 61.3
   mcp: *id023
   name: eBay
   slug: ebay
@@ -1215,10 +1215,10 @@ providers:
   tags: *id024
   url: /providers/ebay/
 - agent_band: agent-ready
-  agent_readiness: 28.7
-  band: developing
+  agent_readiness: 37.7
+  band: strong
   in_catalog: true
-  kin_score: 53.2
+  kin_score: 61.0
   mcp: *id025
   name: Etsy
   slug: etsy
@@ -1227,9 +1227,9 @@ providers:
   url: /providers/etsy/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: minimal
+  band: emerging
   in_catalog: true
-  kin_score: 5.8
+  kin_score: 17.9
   mcp: *id027
   name: Evri
   slug: evri
@@ -1237,10 +1237,10 @@ providers:
   tags: *id028
   url: /providers/evri/
 - agent_band: agent-ready
-  agent_readiness: 35.2
+  agent_readiness: 36.3
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 71.7
   mcp: *id029
   name: FedEx
   slug: fedex
@@ -1248,10 +1248,10 @@ providers:
   tags: *id030
   url: /providers/fedex/
 - agent_band: agent-ready
-  agent_readiness: 28.6
-  band: emerging
+  agent_readiness: 28.7
+  band: thin
   in_catalog: true
-  kin_score: 25.8
+  kin_score: 36.7
   mcp: *id031
   name: GLS
   slug: gls-group
@@ -1259,10 +1259,10 @@ providers:
   tags: *id032
   url: /providers/gls-group/
 - agent_band: agent-ready
-  agent_readiness: 28.9
+  agent_readiness: 31.9
   band: thin
   in_catalog: true
-  kin_score: 30.3
+  kin_score: 32.1
   mcp: *id033
   name: Magento 2
   slug: magento
@@ -1273,7 +1273,7 @@ providers:
   agent_readiness: 12.7
   band: emerging
   in_catalog: true
-  kin_score: 16.0
+  kin_score: 16.7
   mcp: *id035
   name: Mondial Relay
   slug: mondial-relay
@@ -1284,7 +1284,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.1
+  kin_score: 14.4
   mcp: *id037
   name: OnTrac
   slug: ontrac
@@ -1295,7 +1295,7 @@ providers:
   agent_readiness: 24.2
   band: emerging
   in_catalog: true
-  kin_score: 24.2
+  kin_score: 25.3
   mcp: *id039
   name: Pitney Bowes
   slug: pitney-bowes
@@ -1317,7 +1317,7 @@ providers:
   agent_readiness: 3.5
   band: emerging
   in_catalog: true
-  kin_score: 19.8
+  kin_score: 21.2
   mcp: *id043
   name: Purolator
   slug: purolator
@@ -1328,7 +1328,7 @@ providers:
   agent_readiness: 25.7
   band: thin
   in_catalog: true
-  kin_score: 31.8
+  kin_score: 32.7
   mcp: *id045
   name: Royal Mail
   slug: royal-mail
@@ -1336,10 +1336,10 @@ providers:
   tags: *id046
   url: /providers/royal-mail/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   mcp: *id047
   name: Shopify
   slug: shopify
@@ -1347,10 +1347,10 @@ providers:
   tags: *id048
   url: /providers/shopify/
 - agent_band: agent-native
-  agent_readiness: 61.5
+  agent_readiness: 65.3
   band: exemplar
   in_catalog: true
-  kin_score: 78.2
+  kin_score: 75.7
   mcp: *id049
   name: Square
   slug: square
@@ -1361,7 +1361,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.7
+  kin_score: 11.9
   mcp: *id051
   name: TikTok Shop
   slug: tiktok-shop
@@ -1369,10 +1369,10 @@ providers:
   tags: *id052
   url: /providers/tiktok-shop/
 - agent_band: agent-ready
-  agent_readiness: 29.2
-  band: thin
+  agent_readiness: 31.9
+  band: developing
   in_catalog: true
-  kin_score: 27.9
+  kin_score: 40.6
   mcp: *id053
   name: UPS
   slug: ups
@@ -1380,10 +1380,10 @@ providers:
   tags: *id054
   url: /providers/ups/
 - agent_band: agent-native
-  agent_readiness: 51.8
+  agent_readiness: 44.0
   band: developing
   in_catalog: true
-  kin_score: 52.0
+  kin_score: 50.9
   mcp: *id055
   name: USPS
   slug: usps
@@ -1391,10 +1391,10 @@ providers:
   tags: *id056
   url: /providers/usps/
 - agent_band: agent-ready
-  agent_readiness: 32.1
+  agent_readiness: 31.6
   band: strong
   in_catalog: true
-  kin_score: 57.8
+  kin_score: 55.2
   mcp: *id057
   name: Veho
   slug: veho
@@ -1402,10 +1402,10 @@ providers:
   tags: *id058
   url: /providers/veho/
 - agent_band: agent-ready
-  agent_readiness: 56.2
-  band: strong
+  agent_readiness: 59.0
+  band: exemplar
   in_catalog: true
-  kin_score: 63.7
+  kin_score: 69.4
   mcp: *id059
   name: Walmart
   slug: walmart
@@ -1413,10 +1413,10 @@ providers:
   tags: *id060
   url: /providers/walmart/
 - agent_band: agent-ready
-  agent_readiness: 62.5
+  agent_readiness: 61.2
   band: strong
   in_catalog: true
-  kin_score: 60.5
+  kin_score: 60.7
   mcp: *id061
   name: Webflow
   slug: webflow
@@ -1424,10 +1424,10 @@ providers:
   tags: *id062
   url: /providers/webflow/
 - agent_band: agent-ready
-  agent_readiness: 47.2
+  agent_readiness: 46.0
   band: thin
   in_catalog: true
-  kin_score: 35.5
+  kin_score: 35.8
   mcp: *id063
   name: Wix
   slug: wix
@@ -1435,10 +1435,10 @@ providers:
   tags: *id064
   url: /providers/wix/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 37.7
   band: strong
   in_catalog: true
-  kin_score: 54.6
+  kin_score: 55.9
   mcp: *id065
   name: WooCommerce
   slug: woocommerce

@@ -2103,16 +2103,16 @@ stack:
       via_parent: Logistics Operations Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.2
+      agent_readiness: 31.9
       apps:
       - Karrio
       - Loop Returns
       - Odoo Inventory (delivery connectors)
       - Sendcloud
       - Shippo
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 27.9
+      kin_score: 40.6
       mcp:
         source: https://github.com/UPS-API/ups-mcp
         status: verified
@@ -2124,14 +2124,14 @@ stack:
       - https://www.loopreturns.com/integrations/
       status: profiled
       tags:
-      - Fortune 500
       - Logistics
+      - Package Delivery
       - Shipping
       - Supply Chain
       tier: observed
       url: /providers/ups/
     - agent_band: agent-ready
-      agent_readiness: 35.2
+      agent_readiness: 36.3
       apps:
       - Karrio
       - Odoo Inventory (delivery connectors)
@@ -2139,7 +2139,7 @@ stack:
       - Shippo
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 71.7
       mcp:
         status: none
       name: FedEx
@@ -2157,33 +2157,7 @@ stack:
       tier: observed
       url: /providers/fedex/
     - agent_band: agent-native
-      agent_readiness: 39.5
-      apps:
-      - Karrio
-      - Odoo Inventory (delivery connectors)
-      - Sendcloud
-      - Shippo
-      band: developing
-      in_catalog: true
-      kin_score: 52.3
-      mcp:
-        status: none
-      name: DHL
-      slug: dhl
-      sources:
-      - https://github.com/karrioapi/karrio/tree/main/modules/connectors
-      - https://goshippo.com/carriers
-      - https://www.odoo.com/documentation/18.0/applications/inventory_and_mrp/inventory/shipping_receiving/setup_configuration/third_party_shipper.html
-      status: profiled
-      tags:
-      - E-Commerce
-      - Freight
-      - Logistics
-      - Shipping
-      tier: observed
-      url: /providers/dhl/
-    - agent_band: agent-native
-      agent_readiness: 51.8
+      agent_readiness: 44.0
       apps:
       - Karrio
       - Loop Returns
@@ -2191,7 +2165,7 @@ stack:
       - Shippo
       band: developing
       in_catalog: true
-      kin_score: 52.0
+      kin_score: 50.9
       mcp:
         status: none
       name: USPS
@@ -2208,40 +2182,41 @@ stack:
       - Shipping
       tier: observed
       url: /providers/usps/
-    - agent_band: agent-aware
-      agent_readiness: 12.7
+    - agent_band: agent-ready
+      agent_readiness: 40.3
+      apps:
+      - Karrio
+      - Odoo Inventory (delivery connectors)
+      - Sendcloud
+      - Shippo
+      band: developing
+      in_catalog: true
+      kin_score: 46.2
+      mcp:
+        status: none
+      name: DHL
+      slug: dhl
+      sources:
+      - https://github.com/karrioapi/karrio/tree/main/modules/connectors
+      - https://goshippo.com/carriers
+      - https://www.odoo.com/documentation/18.0/applications/inventory_and_mrp/inventory/shipping_receiving/setup_configuration/third_party_shipper.html
+      status: profiled
+      tags:
+      - E-Commerce
+      - Freight
+      - Logistics
+      - Shipping
+      tier: observed
+      url: /providers/dhl/
+    - agent_band: agent-ready
+      agent_readiness: 28.7
       apps:
       - Karrio
       - Sendcloud
       - Shippo
       band: thin
       in_catalog: true
-      kin_score: 27.8
-      mcp:
-        status: none
-      name: Chronopost
-      slug: chronopost
-      sources:
-      - https://github.com/karrioapi/karrio/tree/main/modules/connectors
-      - https://goshippo.com/carriers
-      - https://www.sendcloud.com/carriers/
-      status: profiled
-      tags:
-      - Company
-      - Logistics
-      - Parcel Delivery
-      - Shipping
-      tier: observed
-      url: /providers/chronopost/
-    - agent_band: agent-ready
-      agent_readiness: 28.6
-      apps:
-      - Karrio
-      - Sendcloud
-      - Shippo
-      band: emerging
-      in_catalog: true
-      kin_score: 25.8
+      kin_score: 36.7
       mcp:
         status: none
       name: GLS
@@ -2261,12 +2236,37 @@ stack:
     - agent_band: agent-aware
       agent_readiness: 12.7
       apps:
+      - Karrio
+      - Sendcloud
+      - Shippo
+      band: thin
+      in_catalog: true
+      kin_score: 29.0
+      mcp:
+        status: none
+      name: Chronopost
+      slug: chronopost
+      sources:
+      - https://github.com/karrioapi/karrio/tree/main/modules/connectors
+      - https://goshippo.com/carriers
+      - https://www.sendcloud.com/carriers/
+      status: profiled
+      tags:
+      - Company
+      - Logistics
+      - Parcel Delivery
+      - Shipping
+      tier: observed
+      url: /providers/chronopost/
+    - agent_band: agent-aware
+      agent_readiness: 12.7
+      apps:
       - Odoo Inventory (delivery connectors)
       - Sendcloud
       - Shippo
       band: emerging
       in_catalog: true
-      kin_score: 16.0
+      kin_score: 16.7
       mcp:
         status: none
       name: Mondial Relay
@@ -2291,7 +2291,7 @@ stack:
       - Shippo
       band: minimal
       in_catalog: true
-      kin_score: 4.0
+      kin_score: 4.3
       mcp:
         status: none
       name: DPD
@@ -2309,13 +2309,13 @@ stack:
       tier: observed
       url: /providers/dpd/
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 30.3
       apps:
       - Karrio
       - Shippo
       band: strong
       in_catalog: true
-      kin_score: 62.7
+      kin_score: 62.6
       mcp:
         status: none
       name: Australia Post
@@ -2338,7 +2338,7 @@ stack:
       - Shippo
       band: emerging
       in_catalog: true
-      kin_score: 19.8
+      kin_score: 21.2
       mcp:
         status: none
       name: Purolator
@@ -2361,7 +2361,7 @@ stack:
       - Shippo
       band: emerging
       in_catalog: true
-      kin_score: 17.1
+      kin_score: 17.4
       mcp: &id001
         status: none
       name: Canada Post
@@ -2384,7 +2384,7 @@ stack:
       - Sendcloud
       band: emerging
       in_catalog: true
-      kin_score: 16.8
+      kin_score: 17.2
       mcp:
         status: none
       name: Landmark Global
@@ -2407,7 +2407,7 @@ stack:
       - Sendcloud
       band: emerging
       in_catalog: true
-      kin_score: 15.4
+      kin_score: 15.7
       mcp:
         status: unknown
       name: Austrian Post (Post AG)
@@ -2430,7 +2430,7 @@ stack:
       - Sendcloud
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 9.1
       mcp:
         status: unknown
       name: Spring GDS
@@ -2453,7 +2453,7 @@ stack:
       - Odoo Inventory (delivery connectors)
       band: minimal
       in_catalog: true
-      kin_score: 7.9
+      kin_score: 8.4
       mcp:
         status: unknown
       name: bpost
@@ -2470,13 +2470,13 @@ stack:
       tier: observed
       url: /providers/bpost/
     - agent_band: agent-aware
-      agent_readiness: 17.8
+      agent_readiness: 17.2
       apps:
       - Sendcloud
       - Shippo
       band: thin
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 35.9
       mcp:
         status: none
       name: Colissimo
@@ -2492,14 +2492,14 @@ stack:
       - Shipping
       tier: declared
       url: /providers/colissimo/
-    - agent_band: agent-aware
-      agent_readiness: 14.8
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Sendcloud
       - Shippo
       band: emerging
       in_catalog: true
-      kin_score: 16.9
+      kin_score: 17.2
       mcp:
         status: none
       name: Correos
@@ -2545,7 +2545,7 @@ stack:
       - Shippo
       band: minimal
       in_catalog: true
-      kin_score: 8.1
+      kin_score: 7.8
       mcp:
         source: https://developer.dhl.com/dhl-api-assistant-mcp-server-integration-visual-studio-code
         status: verified
@@ -2562,13 +2562,13 @@ stack:
       - Shipping
       tier: declared
       url: /providers/deutsche-post/
-    - agent_band: agent-ready
-      agent_readiness: 36.6
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Karrio
       band: developing
       in_catalog: true
-      kin_score: 40.4
+      kin_score: 54.0
       mcp:
         status: none
       name: Sendle
@@ -2584,7 +2584,7 @@ stack:
       tier: observed
       url: /providers/sendle/
     - agent_band: agent-ready
-      agent_readiness: 33.9
+      agent_readiness: 32.3
       apps:
       - Karrio
       band: developing
@@ -2605,12 +2605,12 @@ stack:
       tier: observed
       url: /providers/parcelone/
     - agent_band: agent-aware
-      agent_readiness: 21.0
+      agent_readiness: 21.2
       apps:
       - Karrio
       band: thin
       in_catalog: true
-      kin_score: 33.0
+      kin_score: 34.7
       mcp:
         status: unknown
       name: La Poste
@@ -2626,12 +2626,12 @@ stack:
       tier: observed
       url: /providers/la-poste/
     - agent_band: agent-aware
-      agent_readiness: 19.9
+      agent_readiness: 21.8
       apps:
       - Karrio
       band: thin
       in_catalog: true
-      kin_score: 31.4
+      kin_score: 31.8
       mcp:
         status: none
       name: Teleship
@@ -2647,12 +2647,12 @@ stack:
       tier: observed
       url: /providers/teleship/
     - agent_band: agent-aware
-      agent_readiness: 16.8
+      agent_readiness: 19.2
       apps:
       - Karrio
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 29.6
       mcp:
         status: none
       name: Asendia
@@ -2673,7 +2673,7 @@ stack:
       - Karrio
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.0
       mcp:
         status: none
       name: SEKO Logistics
@@ -2694,7 +2694,7 @@ stack:
       - Karrio
       band: minimal
       in_catalog: true
-      kin_score: 9.8
+      kin_score: 10.1
       mcp:
         status: unknown
       name: SmartKargo
@@ -2710,12 +2710,12 @@ stack:
       tier: observed
       url: /providers/smartkargo/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Karrio
       band: minimal
       in_catalog: true
-      kin_score: 3.7
+      kin_score: 2.5
       mcp:
         status: unknown
       name: Hermes Germany
@@ -2731,12 +2731,12 @@ stack:
       tier: observed
       url: /providers/hermes-germany/
     - agent_band: agent-ready
-      agent_readiness: 32.1
+      agent_readiness: 31.6
       apps:
       - Shippo
       band: strong
       in_catalog: true
-      kin_score: 57.8
+      kin_score: 55.2
       mcp:
         status: none
       name: Veho
@@ -2752,7 +2752,7 @@ stack:
       tier: declared
       url: /providers/veho/
     - agent_band: agent-ready
-      agent_readiness: 41.8
+      agent_readiness: 29.7
       apps:
       - Sendcloud
       band: developing
@@ -2773,12 +2773,12 @@ stack:
       tier: declared
       url: /providers/postnl/
     - agent_band: agent-aware
-      agent_readiness: 21.3
+      agent_readiness: 23.5
       apps:
       - Sendcloud
       band: developing
       in_catalog: true
-      kin_score: 44.9
+      kin_score: 51.3
       mcp:
         status: none
       name: Maersk
@@ -2799,7 +2799,7 @@ stack:
       - Shippo
       band: thin
       in_catalog: true
-      kin_score: 31.8
+      kin_score: 32.7
       mcp:
         status: none
       name: Royal Mail
@@ -2815,12 +2815,12 @@ stack:
       tier: declared
       url: /providers/royal-mail/
     - agent_band: agent-aware
-      agent_readiness: 16.8
+      agent_readiness: 15.1
       apps:
       - Sendcloud
       band: thin
       in_catalog: true
-      kin_score: 30.6
+      kin_score: 31.5
       mcp:
         status: none
       name: Bring
@@ -2841,7 +2841,7 @@ stack:
       - Sendcloud
       band: thin
       in_catalog: true
-      kin_score: 28.5
+      kin_score: 29.5
       mcp:
         status: none
       name: Swiss Post
@@ -2862,7 +2862,7 @@ stack:
       - Shippo
       band: emerging
       in_catalog: true
-      kin_score: 24.2
+      kin_score: 25.3
       mcp:
         status: none
       name: Pitney Bowes
@@ -2882,7 +2882,7 @@ stack:
       - Sendcloud
       band: emerging
       in_catalog: true
-      kin_score: 23.5
+      kin_score: 24.8
       mcp:
         status: unknown
       name: DB Schenker
@@ -2903,7 +2903,28 @@ stack:
       - Shippo
       band: emerging
       in_catalog: true
-      kin_score: 14.1
+      kin_score: 17.9
+      mcp:
+        status: unknown
+      name: Evri
+      slug: evri
+      sources:
+      - https://goshippo.com/carriers
+      status: profiled
+      tags:
+      - Logistics
+      - Parcel
+      - Supply Chain
+      - United Kingdom
+      tier: declared
+      url: /providers/evri/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Shippo
+      band: emerging
+      in_catalog: true
+      kin_score: 14.4
       mcp:
         status: none
       name: OnTrac
@@ -2924,7 +2945,7 @@ stack:
       - Shippo
       band: emerging
       in_catalog: true
-      kin_score: 12.4
+      kin_score: 13.9
       mcp:
         status: unknown
       name: Aramex
@@ -2945,7 +2966,7 @@ stack:
       - Sendcloud
       band: minimal
       in_catalog: true
-      kin_score: 6.3
+      kin_score: 6.0
       mcp:
         status: none
       name: PostNord
@@ -2963,31 +2984,10 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
-      - Shippo
-      band: minimal
-      in_catalog: true
-      kin_score: 5.8
-      mcp:
-        status: unknown
-      name: Evri
-      slug: evri
-      sources:
-      - https://goshippo.com/carriers
-      status: profiled
-      tags:
-      - Logistics
-      - Parcel
-      - Supply Chain
-      - United Kingdom
-      tier: declared
-      url: /providers/evri/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
       - Sendcloud
       band: minimal
       in_catalog: true
-      kin_score: 3.4
+      kin_score: 3.8
       mcp:
         status: none
       name: InPost
@@ -3008,37 +3008,13 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.3
+      agent_readiness: 50.4
       apps:
       - Sendcloud
       - Shippo
       band: exemplar
       in_catalog: true
-      kin_score: 84.3
-      mcp:
-        source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
-        status: verified
-      name: BigCommerce
-      slug: bigcommerce
-      sources:
-      - https://goshippo.com/integrations
-      - https://www.sendcloud.com/integrations/
-      status: profiled
-      tags:
-      - Catalog
-      - E-Commerce
-      - Order
-      - Retail
-      tier: declared
-      url: /providers/bigcommerce/
-    - agent_band: agent-ready
-      agent_readiness: 51.8
-      apps:
-      - Sendcloud
-      - Shippo
-      band: exemplar
-      in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -3056,13 +3032,37 @@ stack:
       tier: declared
       url: /providers/shopify/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 45.2
+      apps:
+      - Sendcloud
+      - Shippo
+      band: exemplar
+      in_catalog: true
+      kin_score: 83.1
+      mcp:
+        source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
+        status: verified
+      name: BigCommerce
+      slug: bigcommerce
+      sources:
+      - https://goshippo.com/integrations
+      - https://www.sendcloud.com/integrations/
+      status: profiled
+      tags:
+      - Catalog
+      - E-Commerce
+      - Order
+      - Retail
+      tier: declared
+      url: /providers/bigcommerce/
+    - agent_band: agent-ready
+      agent_readiness: 37.7
       apps:
       - Sendcloud
       - Shippo
       band: strong
       in_catalog: true
-      kin_score: 54.6
+      kin_score: 55.9
       mcp:
         source: https://developer.woocommerce.com/docs/features/mcp/
         status: verified
@@ -3080,13 +3080,13 @@ stack:
       tier: declared
       url: /providers/woocommerce/
     - agent_band: agent-ready
-      agent_readiness: 47.2
+      agent_readiness: 46.0
       apps:
       - Sendcloud
       - Shippo
       band: thin
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 35.8
       mcp:
         source: https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp
         status: verified
@@ -3104,13 +3104,13 @@ stack:
       tier: declared
       url: /providers/wix/
     - agent_band: agent-ready
-      agent_readiness: 28.9
+      agent_readiness: 31.9
       apps:
       - Sendcloud
       - Shippo
       band: thin
       in_catalog: true
-      kin_score: 30.3
+      kin_score: 32.1
       mcp:
         status: none
       name: Magento 2
@@ -3127,12 +3127,12 @@ stack:
       tier: declared
       url: /providers/magento/
     - agent_band: agent-ready
-      agent_readiness: 42.1
+      agent_readiness: 44.8
       apps:
       - Sendcloud
       band: exemplar
       in_catalog: true
-      kin_score: 84.5
+      kin_score: 84.7
       mcp:
         status: none
       name: Lightspeed
@@ -3148,12 +3148,12 @@ stack:
       tier: declared
       url: /providers/lightspeed/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - Shippo
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp:
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -3170,12 +3170,12 @@ stack:
       tier: declared
       url: /providers/square/
     - agent_band: agent-native
-      agent_readiness: 48.5
+      agent_readiness: 48.0
       apps:
       - Sendcloud
       band: exemplar
       in_catalog: true
-      kin_score: 68.7
+      kin_score: 68.4
       mcp:
         status: none
       name: Squarespace
@@ -3191,12 +3191,12 @@ stack:
       tier: declared
       url: /providers/squarespace/
     - agent_band: agent-ready
-      agent_readiness: 62.5
+      agent_readiness: 61.2
       apps:
       - Shippo
       band: strong
       in_catalog: true
-      kin_score: 60.5
+      kin_score: 60.7
       mcp:
         source: https://developers.webflow.com/mcp/reference/overview
         status: verified
@@ -3212,13 +3212,13 @@ stack:
       - Web Development
       tier: declared
       url: /providers/webflow/
-    - agent_band: human-only
-      agent_readiness: 3.1
+    - agent_band: agent-aware
+      agent_readiness: 6.3
       apps:
       - Sendcloud
       band: emerging
       in_catalog: true
-      kin_score: 19.7
+      kin_score: 21.0
       mcp:
         status: none
       name: PrestaShop
@@ -3258,62 +3258,14 @@ stack:
       url: /capabilities/channel-sales-management/
       via_parent: null
     providers:
-    - agent_band: agent-native
-      agent_readiness: 53.6
+    - agent_band: agent-ready
+      agent_readiness: 39.7
       apps:
       - Sendcloud
       - Shippo
       band: strong
       in_catalog: true
-      kin_score: 58.4
-      mcp:
-        source: https://github.com/amzn/selling-partner-agentic-toolkit
-        status: verified
-      name: Amazon
-      slug: amazon
-      sources:
-      - https://goshippo.com/integrations
-      - https://www.sendcloud.com/integrations/
-      status: profiled
-      tags:
-      - Advertising
-      - Alexa
-      - Amazon
-      - E-Commerce
-      tier: declared
-      url: /providers/amazon/
-    - agent_band: agent-ready
-      agent_readiness: 28.7
-      apps:
-      - Sendcloud
-      - Shippo
-      band: developing
-      in_catalog: true
-      kin_score: 53.2
-      mcp:
-        source: https://developers.etsy.com/documentation/mcp_server/devmcpserver
-        status: verified
-      name: Etsy
-      slug: etsy
-      sources:
-      - https://goshippo.com/integrations
-      - https://www.sendcloud.com/integrations/
-      status: profiled
-      tags:
-      - E-Commerce
-      - Handmade
-      - Listings
-      - Marketplace
-      tier: declared
-      url: /providers/etsy/
-    - agent_band: agent-ready
-      agent_readiness: 31.3
-      apps:
-      - Sendcloud
-      - Shippo
-      band: developing
-      in_catalog: true
-      kin_score: 48.7
+      kin_score: 61.3
       mcp:
         source: https://github.com/eBay/npm-public-api-mcp
         status: verified
@@ -3330,6 +3282,54 @@ stack:
       - Product
       tier: declared
       url: /providers/ebay/
+    - agent_band: agent-ready
+      agent_readiness: 37.7
+      apps:
+      - Sendcloud
+      - Shippo
+      band: strong
+      in_catalog: true
+      kin_score: 61.0
+      mcp:
+        source: https://developers.etsy.com/documentation/mcp_server/devmcpserver
+        status: verified
+      name: Etsy
+      slug: etsy
+      sources:
+      - https://goshippo.com/integrations
+      - https://www.sendcloud.com/integrations/
+      status: profiled
+      tags:
+      - E-Commerce
+      - Handmade
+      - Listings
+      - Marketplace
+      tier: declared
+      url: /providers/etsy/
+    - agent_band: agent-native
+      agent_readiness: 53.6
+      apps:
+      - Sendcloud
+      - Shippo
+      band: strong
+      in_catalog: true
+      kin_score: 60.2
+      mcp:
+        source: https://github.com/amzn/selling-partner-agentic-toolkit
+        status: verified
+      name: Amazon
+      slug: amazon
+      sources:
+      - https://goshippo.com/integrations
+      - https://www.sendcloud.com/integrations/
+      status: profiled
+      tags:
+      - Advertising
+      - Alexa
+      - Amazon
+      - E-Commerce
+      tier: declared
+      url: /providers/amazon/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -3337,7 +3337,7 @@ stack:
       - Shippo
       band: emerging
       in_catalog: true
-      kin_score: 11.7
+      kin_score: 11.9
       mcp:
         status: none
       name: TikTok Shop
@@ -3359,7 +3359,7 @@ stack:
       - Sendcloud
       band: exemplar
       in_catalog: true
-      kin_score: 74.9
+      kin_score: 73.5
       mcp:
         status: none
       name: Mirakl
@@ -3375,12 +3375,12 @@ stack:
       tier: declared
       url: /providers/mirakl/
     - agent_band: agent-ready
-      agent_readiness: 56.2
+      agent_readiness: 59.0
       apps:
       - Shippo
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.7
+      kin_score: 69.4
       mcp:
         status: none
       name: Walmart
@@ -3396,12 +3396,12 @@ stack:
       tier: declared
       url: /providers/walmart/
     - agent_band: agent-ready
-      agent_readiness: 36.8
+      agent_readiness: 36.3
       apps:
       - Sendcloud
       band: strong
       in_catalog: true
-      kin_score: 57.5
+      kin_score: 55.8
       mcp:
         status: none
       name: ChannelEngine
@@ -3417,12 +3417,12 @@ stack:
       tier: declared
       url: /providers/channelengine/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 32.5
       apps:
       - Sendcloud
       band: thin
       in_catalog: true
-      kin_score: 37.4
+      kin_score: 38.0
       mcp:
         status: none
       name: Bol
@@ -3443,7 +3443,7 @@ stack:
       - Sendcloud
       band: minimal
       in_catalog: true
-      kin_score: 3.7
+      kin_score: 2.5
       mcp:
         status: unknown
       name: Kaufland
@@ -3467,13 +3467,13 @@ stack:
       via_parent: Logistics Operations Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.2
+      agent_readiness: 63.9
       apps:
       - ERPNext Shipping
       - Odoo Inventory (delivery connectors)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.6
+      kin_score: 81.8
       mcp:
         status: none
       name: Sendcloud
@@ -3496,7 +3496,7 @@ stack:
       - Odoo Inventory (delivery connectors)
       band: thin
       in_catalog: true
-      kin_score: 32.0
+      kin_score: 33.3
       mcp:
         status: none
       name: EasyPost
@@ -3518,7 +3518,7 @@ stack:
       - ERPNext Shipping
       band: emerging
       in_catalog: true
-      kin_score: 20.6
+      kin_score: 20.8
       mcp:
         status: none
       name: LetMeShip
@@ -3534,12 +3534,12 @@ stack:
       tier: observed
       url: /providers/letmeship/
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 48.1
       apps:
       - Odoo Inventory (delivery connectors)
       band: strong
       in_catalog: true
-      kin_score: 55.5
+      kin_score: 56.1
       mcp:
         status: none
       name: Shiprocket
@@ -3555,12 +3555,12 @@ stack:
       tier: declared
       url: /providers/shiprocket/
     - agent_band: agent-ready
-      agent_readiness: 44.5
+      agent_readiness: 43.8
       apps:
       - Odoo Inventory (delivery connectors)
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 37.0
       mcp:
         source: https://docs.envia.com/docs/mcp-overview
         status: verified
@@ -3582,7 +3582,7 @@ stack:
       - Odoo Inventory (delivery connectors)
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 24.9
       mcp:
         status: unknown
       name: Starshipit
@@ -3606,12 +3606,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 43.9
       apps:
       - Sendcloud
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 75.4
       mcp:
         status: none
       name: Microsoft Dynamics 365 Business Central
@@ -3627,12 +3627,12 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365-business-central/
     - agent_band: agent-ready
-      agent_readiness: 45.8
+      agent_readiness: 45.1
       apps:
       - Sendcloud
       band: strong
       in_catalog: true
-      kin_score: 60.6
+      kin_score: 60.3
       mcp:
         source: https://github.com/xentral/shiplabel-mcp
         status: verified
@@ -3648,34 +3648,13 @@ stack:
       - Fulfillment
       tier: declared
       url: /providers/xentral/
-    - agent_band: agent-aware
-      agent_readiness: 23.4
+    - agent_band: agent-ready
+      agent_readiness: 43.6
       apps:
       - Sendcloud
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 32.6
-      mcp:
-        status: none
-      name: Exact Online
-      slug: exact-online
-      sources:
-      - https://www.sendcloud.com/integrations/
-      status: profiled
-      tags:
-      - Accounting
-      - Business Software
-      - ERP
-      - Invoicing
-      tier: declared
-      url: /providers/exact-online/
-    - agent_band: agent-aware
-      agent_readiness: 18.6
-      apps:
-      - Sendcloud
-      band: thin
-      in_catalog: true
-      kin_score: 32.1
+      kin_score: 41.8
       mcp:
         status: none
       name: SAP Business One
@@ -3691,12 +3670,33 @@ stack:
       tier: declared
       url: /providers/sap-business-one/
     - agent_band: agent-aware
+      agent_readiness: 23.4
+      apps:
+      - Sendcloud
+      band: thin
+      in_catalog: true
+      kin_score: 34.1
+      mcp:
+        status: none
+      name: Exact Online
+      slug: exact-online
+      sources:
+      - https://www.sendcloud.com/integrations/
+      status: profiled
+      tags:
+      - Accounting
+      - Business Software
+      - ERP
+      - Invoicing
+      tier: declared
+      url: /providers/exact-online/
+    - agent_band: agent-aware
       agent_readiness: 17.5
       apps:
       - Sendcloud
       band: thin
       in_catalog: true
-      kin_score: 27.6
+      kin_score: 29.6
       mcp:
         status: none
       name: Odoo
@@ -3712,33 +3712,12 @@ stack:
       tier: declared
       url: /providers/odoo/
     - agent_band: agent-aware
-      agent_readiness: 20.8
+      agent_readiness: 20.2
       apps:
       - Sendcloud
       band: emerging
       in_catalog: true
-      kin_score: 21.7
-      mcp:
-        status: none
-      name: Brightpearl
-      slug: brightpearl
-      sources:
-      - https://www.sendcloud.com/integrations/
-      status: profiled
-      tags:
-      - Company
-      - E-Commerce
-      - Retail
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/brightpearl/
-    - agent_band: agent-aware
-      agent_readiness: 18.3
-      apps:
-      - Sendcloud
-      band: emerging
-      in_catalog: true
-      kin_score: 21.0
+      kin_score: 22.7
       mcp:
         status: none
       name: Linnworks
@@ -3753,6 +3732,27 @@ stack:
       - Software-as-a-Service
       tier: declared
       url: /providers/linnworks/
+    - agent_band: agent-aware
+      agent_readiness: 20.8
+      apps:
+      - Sendcloud
+      band: emerging
+      in_catalog: true
+      kin_score: 20.3
+      mcp:
+        status: none
+      name: Brightpearl
+      slug: brightpearl
+      sources:
+      - https://www.sendcloud.com/integrations/
+      status: profiled
+      tags:
+      - Company
+      - E-Commerce
+      - Retail
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/brightpearl/
   - capability:
       attribution: Turbo EA
       id: BC-2460.60
@@ -3762,13 +3762,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 41.8
       apps:
       - Loop Returns
       - Sendcloud
       band: thin
       in_catalog: true
-      kin_score: 30.6
+      kin_score: 31.0
       mcp:
         status: none
       name: ShipHero
@@ -3790,7 +3790,7 @@ stack:
       - Loop Returns
       band: thin
       in_catalog: true
-      kin_score: 34.3
+      kin_score: 36.2
       mcp:
         status: none
       name: Ryder
@@ -3814,12 +3814,12 @@ stack:
       via_parent: Post-Purchase
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.1
+      agent_readiness: 34.4
       apps:
       - Sendcloud
       band: developing
       in_catalog: true
-      kin_score: 48.9
+      kin_score: 51.2
       mcp:
         status: none
       name: Loop Returns
@@ -3840,7 +3840,7 @@ stack:
       - Sendcloud
       band: emerging
       in_catalog: true
-      kin_score: 24.2
+      kin_score: 24.7
       mcp:
         status: unknown
       name: ReturnGO
@@ -3869,7 +3869,7 @@ stack:
       - Loop Returns
       band: emerging
       in_catalog: true
-      kin_score: 17.4
+      kin_score: 18.3
       mcp:
         status: unknown
       name: Rise.ai
@@ -3892,13 +3892,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 28.3
       apps:
       - Loop Returns
       - Sendcloud
       band: developing
       in_catalog: true
-      kin_score: 42.5
+      kin_score: 41.4
       mcp:
         source: https://github.com/gorgias/mcp-cookbook
         status: verified
@@ -3916,12 +3916,12 @@ stack:
       tier: declared
       url: /providers/gorgias/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Sendcloud
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -3942,7 +3942,7 @@ stack:
       - Sendcloud
       band: thin
       in_catalog: true
-      kin_score: 29.7
+      kin_score: 30.4
       mcp:
         status: none
       name: Freshdesk
@@ -3966,13 +3966,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 58.7
+      agent_readiness: 63.6
       apps:
       - Loop Returns
       - Sendcloud
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.0
       mcp:
         source: https://developers.klaviyo.com/en/docs/klaviyo_mcp_server
         status: verified
@@ -3990,12 +3990,12 @@ stack:
       tier: declared
       url: /providers/klaviyo/
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 37.7
       apps:
       - Loop Returns
       band: exemplar
       in_catalog: true
-      kin_score: 75.7
+      kin_score: 74.7
       mcp:
         status: none
       name: Attentive
@@ -4024,7 +4024,7 @@ stack:
       - Karrio
       band: emerging
       in_catalog: true
-      kin_score: 17.1
+      kin_score: 17.4
       mcp: *id001
       name: Canada Post
       slug: canada-post
@@ -4043,12 +4043,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Karrio
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -4073,12 +4073,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - Sendcloud
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -4106,7 +4106,7 @@ summary:
     unchecked: 2
     verified: 17
   mcp_verified: 17
-  mean_kin_score: 37.2
+  mean_kin_score: 38.7
   observed: 26
   queued: 1
   reference_apps: 6

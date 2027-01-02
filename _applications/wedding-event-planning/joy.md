@@ -81,10 +81,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
-    band: strong
+    agent_readiness: 60.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 73.1
     mcp: &id004
       source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
       status: verified
@@ -112,10 +112,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id008
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -158,10 +158,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id010
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -189,10 +189,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id012
       status: none
     slug: google-tag-manager
@@ -219,10 +219,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
+    agent_readiness: 59.7
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 74.9
     mcp: &id014
       source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
       status: verified
@@ -253,7 +253,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id018
       status: none
     slug: segment
@@ -280,10 +280,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id020
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -314,7 +314,7 @@ integrations:
     agent_readiness: 53.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 60.2
     mcp: &id002
       source: https://github.com/amzn/selling-partner-agentic-toolkit
       status: verified
@@ -341,11 +341,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 40.8
-    band: exemplar
+    agent_band: agent-ready
+    agent_readiness: 38.0
+    band: strong
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 65.3
     mcp: &id006
       status: none
     slug: cash-app
@@ -371,11 +371,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id016
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -403,10 +403,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.8
+    agent_readiness: 1.0
     band: thin
     in_catalog: true
-    kin_score: 29.8
+    kin_score: 30.8
     mcp: &id022
       status: none
     slug: venmo
@@ -434,7 +434,7 @@ providers:
   agent_readiness: 53.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 60.2
   mcp: *id002
   name: Amazon
   slug: amazon
@@ -442,21 +442,21 @@ providers:
   tags: *id003
   url: /providers/amazon/
 - agent_band: agent-ready
-  agent_readiness: 56.9
-  band: strong
+  agent_readiness: 60.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   mcp: *id004
   name: Amplitude
   slug: amplitude
   status: profiled
   tags: *id005
   url: /providers/amplitude/
-- agent_band: agent-native
-  agent_readiness: 40.8
-  band: exemplar
+- agent_band: agent-ready
+  agent_readiness: 38.0
+  band: strong
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 65.3
   mcp: *id006
   name: Cash App
   slug: cash-app
@@ -464,10 +464,10 @@ providers:
   tags: *id007
   url: /providers/cash-app/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id008
   name: Firebase
   slug: google-firebase
@@ -475,10 +475,10 @@ providers:
   tags: *id009
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id010
   name: Google Analytics
   slug: google-analytics
@@ -486,10 +486,10 @@ providers:
   tags: *id011
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id012
   name: Google Tag Manager
   slug: google-tag-manager
@@ -497,21 +497,21 @@ providers:
   tags: *id013
   url: /providers/google-tag-manager/
 - agent_band: agent-ready
-  agent_readiness: 44.8
+  agent_readiness: 59.7
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 74.9
   mcp: *id014
   name: New Relic
   slug: new-relic
   status: profiled
   tags: *id015
   url: /providers/new-relic/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id016
   name: PayPal
   slug: paypal
@@ -522,7 +522,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id018
   name: Segment
   slug: segment
@@ -530,10 +530,10 @@ providers:
   tags: *id019
   url: /providers/segment/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id020
   name: Sentry
   slug: sentry-system
@@ -541,10 +541,10 @@ providers:
   tags: *id021
   url: /providers/sentry-system/
 - agent_band: human-only
-  agent_readiness: 3.8
+  agent_readiness: 1.0
   band: thin
   in_catalog: true
-  kin_score: 29.8
+  kin_score: 30.8
   mcp: *id022
   name: Venmo
   slug: venmo

@@ -109,7 +109,7 @@ integrations:
     agent_readiness: 2.8
     band: minimal
     in_catalog: true
-    kin_score: 10.6
+    kin_score: 11.0
     mcp: &id001
       status: unknown
     slug: uidai
@@ -136,10 +136,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.6
-    band: strong
+    agent_readiness: 55.6
+    band: exemplar
     in_catalog: true
-    kin_score: 63.0
+    kin_score: 78.7
     mcp: &id003
       source: https://developer.box.com/guides/box-mcp/
       status: verified
@@ -167,10 +167,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
-    band: developing
+    agent_readiness: 67.7
+    band: exemplar
     in_catalog: true
-    kin_score: 45.9
+    kin_score: 71.1
     mcp: &id005
       source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
       status: verified
@@ -201,7 +201,7 @@ integrations:
     agent_readiness: 6.3
     band: thin
     in_catalog: true
-    kin_score: 30.9
+    kin_score: 31.1
     mcp: &id007
       source: https://github.com/eideasy/eideasy-mcp
       status: verified
@@ -209,9 +209,9 @@ integrations:
     status: profiled
     tags: &id008
     - Company
+    - E Sealing
     - E-Signature
     - eID
-    - eSealing
     url: /providers/eid-easy/
   layer: domain
   name: eID Easy
@@ -232,7 +232,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 17.6
+    kin_score: 18.2
     mcp: &id009
       status: none
     slug: emudhra
@@ -259,10 +259,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.2
-    band: emerging
+    agent_readiness: 35.5
+    band: thin
     in_catalog: true
-    kin_score: 24.4
+    kin_score: 37.5
     mcp: &id011
       status: none
     slug: formstack
@@ -289,10 +289,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id013
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -320,10 +320,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 45.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.2
+    kin_score: 76.0
     mcp: &id015
       source: https://github.com/google/mcp
       status: verified
@@ -351,10 +351,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 46.6
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 74.7
     mcp: &id017
       source: https://github.com/gemini-cli-extensions/workspace
       status: verified
@@ -382,10 +382,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 57.2
     band: exemplar
     in_catalog: true
-    kin_score: 91.9
+    kin_score: 94.3
     mcp: &id019
       source: https://developers.hubspot.com/mcp
       status: verified
@@ -413,10 +413,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.1
-    band: developing
+    agent_readiness: 34.9
+    band: strong
     in_catalog: true
-    kin_score: 52.2
+    kin_score: 54.7
     mcp: &id021
       status: unknown
     slug: infocert
@@ -446,7 +446,7 @@ integrations:
     agent_readiness: 19.4
     band: developing
     in_catalog: true
-    kin_score: 45.4
+    kin_score: 45.7
     mcp: &id023
       status: none
     slug: integrately
@@ -473,10 +473,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 44.5
     band: developing
     in_catalog: true
-    kin_score: 43.4
+    kin_score: 45.1
     mcp: &id025
       source: https://github.com/integromat/make-mcp-server
       status: verified
@@ -504,10 +504,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_readiness: 42.5
     band: exemplar
     in_catalog: true
-    kin_score: 76.1
+    kin_score: 75.5
     mcp: &id027
       source: https://github.com/microsoft/mcp
       status: verified
@@ -535,10 +535,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: strong
+    agent_readiness: 42.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.4
     mcp: &id029
       status: none
     slug: microsoft-teams
@@ -565,10 +565,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.9
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 50.9
+    kin_score: 54.1
     mcp: &id031
       status: none
     slug: microsoft-onedrive
@@ -595,10 +595,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.8
+    kin_score: 70.2
     mcp: &id033
       source: https://github.com/microsoft/mcp
       status: verified
@@ -626,10 +626,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 30.8
     band: strong
     in_catalog: true
-    kin_score: 55.3
+    kin_score: 61.8
     mcp: &id035
       status: none
     slug: pipedrive
@@ -656,10 +656,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.1
+    agent_readiness: 33.6
     band: strong
     in_catalog: true
-    kin_score: 62.1
+    kin_score: 62.7
     mcp: &id037
       status: none
     slug: microsoft-power-automate
@@ -686,10 +686,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.6
+    agent_readiness: 34.2
     band: exemplar
     in_catalog: true
-    kin_score: 68.1
+    kin_score: 66.7
     mcp: &id039
       status: none
     slug: signicat
@@ -719,7 +719,7 @@ integrations:
     agent_readiness: 5.3
     band: thin
     in_catalog: true
-    kin_score: 27.0
+    kin_score: 27.3
     mcp: &id041
       status: none
     slug: singpass
@@ -746,10 +746,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 12.2
+    agent_readiness: 10.3
     band: emerging
     in_catalog: true
-    kin_score: 13.5
+    kin_score: 13.8
     mcp: &id043
       status: unknown
     slug: uanataca
@@ -776,10 +776,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 10.6
+    agent_readiness: 14.8
     band: thin
     in_catalog: true
-    kin_score: 34.7
+    kin_score: 34.8
     mcp: &id045
       status: none
     slug: vtiger
@@ -806,10 +806,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id047
       source: https://zapier.com/mcp
       status: verified
@@ -838,7 +838,7 @@ providers:
   agent_readiness: 2.8
   band: minimal
   in_catalog: true
-  kin_score: 10.6
+  kin_score: 11.0
   mcp: *id001
   name: Aadhaar eSign (UIDAI)
   slug: uidai
@@ -846,10 +846,10 @@ providers:
   tags: *id002
   url: /providers/uidai/
 - agent_band: agent-ready
-  agent_readiness: 56.6
-  band: strong
+  agent_readiness: 55.6
+  band: exemplar
   in_catalog: true
-  kin_score: 63.0
+  kin_score: 78.7
   mcp: *id003
   name: Box
   slug: box
@@ -857,10 +857,10 @@ providers:
   tags: *id004
   url: /providers/box/
 - agent_band: agent-ready
-  agent_readiness: 44.8
-  band: developing
+  agent_readiness: 67.7
+  band: exemplar
   in_catalog: true
-  kin_score: 45.9
+  kin_score: 71.1
   mcp: *id005
   name: Dropbox
   slug: dropbox
@@ -871,7 +871,7 @@ providers:
   agent_readiness: 6.3
   band: thin
   in_catalog: true
-  kin_score: 30.9
+  kin_score: 31.1
   mcp: *id007
   name: eID Easy
   slug: eid-easy
@@ -882,7 +882,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 17.6
+  kin_score: 18.2
   mcp: *id009
   name: eMudhra
   slug: emudhra
@@ -890,10 +890,10 @@ providers:
   tags: *id010
   url: /providers/emudhra/
 - agent_band: agent-ready
-  agent_readiness: 33.2
-  band: emerging
+  agent_readiness: 35.5
+  band: thin
   in_catalog: true
-  kin_score: 24.4
+  kin_score: 37.5
   mcp: *id011
   name: Formstack
   slug: formstack
@@ -901,10 +901,10 @@ providers:
   tags: *id012
   url: /providers/formstack/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id013
   name: Gmail
   slug: google-gmail
@@ -912,10 +912,10 @@ providers:
   tags: *id014
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 45.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.2
+  kin_score: 76.0
   mcp: *id015
   name: Google Drive
   slug: google-drive
@@ -923,10 +923,10 @@ providers:
   tags: *id016
   url: /providers/google-drive/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 46.6
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 74.7
   mcp: *id017
   name: Google Workspace
   slug: google-workspace
@@ -934,10 +934,10 @@ providers:
   tags: *id018
   url: /providers/google-workspace/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 57.2
   band: exemplar
   in_catalog: true
-  kin_score: 91.9
+  kin_score: 94.3
   mcp: *id019
   name: HubSpot
   slug: hubspot
@@ -945,10 +945,10 @@ providers:
   tags: *id020
   url: /providers/hubspot/
 - agent_band: agent-ready
-  agent_readiness: 34.1
-  band: developing
+  agent_readiness: 34.9
+  band: strong
   in_catalog: true
-  kin_score: 52.2
+  kin_score: 54.7
   mcp: *id021
   name: InfoCert
   slug: infocert
@@ -959,7 +959,7 @@ providers:
   agent_readiness: 19.4
   band: developing
   in_catalog: true
-  kin_score: 45.4
+  kin_score: 45.7
   mcp: *id023
   name: Integrately
   slug: integrately
@@ -967,10 +967,10 @@ providers:
   tags: *id024
   url: /providers/integrately/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 44.5
   band: developing
   in_catalog: true
-  kin_score: 43.4
+  kin_score: 45.1
   mcp: *id025
   name: Make
   slug: make
@@ -978,10 +978,10 @@ providers:
   tags: *id026
   url: /providers/make/
 - agent_band: agent-ready
-  agent_readiness: 36.3
+  agent_readiness: 42.5
   band: exemplar
   in_catalog: true
-  kin_score: 76.1
+  kin_score: 75.5
   mcp: *id027
   name: Microsoft 365
   slug: microsoft-365
@@ -989,10 +989,10 @@ providers:
   tags: *id028
   url: /providers/microsoft-365/
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: strong
+  agent_readiness: 42.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   mcp: *id029
   name: Microsoft Teams
   slug: microsoft-teams
@@ -1000,10 +1000,10 @@ providers:
   tags: *id030
   url: /providers/microsoft-teams/
 - agent_band: agent-aware
-  agent_readiness: 25.9
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 50.9
+  kin_score: 54.1
   mcp: *id031
   name: OneDrive
   slug: microsoft-onedrive
@@ -1011,10 +1011,10 @@ providers:
   tags: *id032
   url: /providers/microsoft-onedrive/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.8
+  kin_score: 70.2
   mcp: *id033
   name: Outlook
   slug: microsoft-outlook
@@ -1022,10 +1022,10 @@ providers:
   tags: *id034
   url: /providers/microsoft-outlook/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 30.8
   band: strong
   in_catalog: true
-  kin_score: 55.3
+  kin_score: 61.8
   mcp: *id035
   name: Pipedrive
   slug: pipedrive
@@ -1033,10 +1033,10 @@ providers:
   tags: *id036
   url: /providers/pipedrive/
 - agent_band: agent-ready
-  agent_readiness: 29.1
+  agent_readiness: 33.6
   band: strong
   in_catalog: true
-  kin_score: 62.1
+  kin_score: 62.7
   mcp: *id037
   name: Power Automate
   slug: microsoft-power-automate
@@ -1044,10 +1044,10 @@ providers:
   tags: *id038
   url: /providers/microsoft-power-automate/
 - agent_band: agent-ready
-  agent_readiness: 35.6
+  agent_readiness: 34.2
   band: exemplar
   in_catalog: true
-  kin_score: 68.1
+  kin_score: 66.7
   mcp: *id039
   name: Signicat
   slug: signicat
@@ -1058,7 +1058,7 @@ providers:
   agent_readiness: 5.3
   band: thin
   in_catalog: true
-  kin_score: 27.0
+  kin_score: 27.3
   mcp: *id041
   name: Singpass
   slug: singpass
@@ -1066,10 +1066,10 @@ providers:
   tags: *id042
   url: /providers/singpass/
 - agent_band: agent-aware
-  agent_readiness: 12.2
+  agent_readiness: 10.3
   band: emerging
   in_catalog: true
-  kin_score: 13.5
+  kin_score: 13.8
   mcp: *id043
   name: Uanataca
   slug: uanataca
@@ -1077,10 +1077,10 @@ providers:
   tags: *id044
   url: /providers/uanataca/
 - agent_band: agent-aware
-  agent_readiness: 10.6
+  agent_readiness: 14.8
   band: thin
   in_catalog: true
-  kin_score: 34.7
+  kin_score: 34.8
   mcp: *id045
   name: Vtiger
   slug: vtiger
@@ -1088,10 +1088,10 @@ providers:
   tags: *id046
   url: /providers/vtiger/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id047
   name: Zapier
   slug: zapier

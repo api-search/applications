@@ -88,11 +88,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -120,10 +120,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id003
       source: https://github.com/google/mcp
       status: verified
@@ -151,10 +151,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id005
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -182,10 +182,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: developing
+    agent_readiness: 35.8
+    band: strong
     in_catalog: true
-    kin_score: 52.2
+    kin_score: 55.6
     mcp: &id007
       status: none
     slug: google-meet
@@ -212,10 +212,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id009
       status: none
     slug: microsoft-entra
@@ -242,10 +242,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.0
+    agent_readiness: 42.6
     band: exemplar
     in_catalog: true
-    kin_score: 69.7
+    kin_score: 70.1
     mcp: &id011
       source: https://github.com/microsoft/mcp
       status: verified
@@ -273,10 +273,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 50.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.3
+    kin_score: 73.7
     mcp: &id013
       status: none
     slug: whatsapp
@@ -300,11 +300,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/payroll-hr/horilla/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -312,10 +312,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id003
   name: Google Calendar
   slug: google-calendar
@@ -323,10 +323,10 @@ providers:
   tags: *id004
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id005
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -334,10 +334,10 @@ providers:
   tags: *id006
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: developing
+  agent_readiness: 35.8
+  band: strong
   in_catalog: true
-  kin_score: 52.2
+  kin_score: 55.6
   mcp: *id007
   name: Google Meet
   slug: google-meet
@@ -345,10 +345,10 @@ providers:
   tags: *id008
   url: /providers/google-meet/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id009
   name: Microsoft Entra ID sign-in
   slug: microsoft-entra
@@ -356,10 +356,10 @@ providers:
   tags: *id010
   url: /providers/microsoft-entra/
 - agent_band: agent-ready
-  agent_readiness: 39.0
+  agent_readiness: 42.6
   band: exemplar
   in_catalog: true
-  kin_score: 69.7
+  kin_score: 70.1
   mcp: *id011
   name: Microsoft Graph (Outlook mail)
   slug: microsoft-graph
@@ -367,10 +367,10 @@ providers:
   tags: *id012
   url: /providers/microsoft-graph/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 50.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.3
+  kin_score: 73.7
   mcp: *id013
   name: WhatsApp Cloud API
   slug: whatsapp

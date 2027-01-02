@@ -79,10 +79,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 84.3
     mcp: &id003
       status: none
     slug: amazon-ses
@@ -109,10 +109,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 42.2
     band: exemplar
     in_catalog: true
-    kin_score: 73.7
+    kin_score: 73.5
     mcp: &id005
       status: none
     slug: microsoft-azure-communication-services
@@ -139,10 +139,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.2
+    agent_readiness: 40.7
     band: strong
     in_catalog: true
-    kin_score: 61.3
+    kin_score: 62.9
     mcp: &id009
       source: https://github.com/forwardemail/mcp-server
       status: verified
@@ -171,9 +171,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 17.5
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 31.1
+    kin_score: 41.3
     mcp: &id011
       status: none
     slug: hcaptcha
@@ -201,9 +201,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 24.1
-    band: developing
+    band: strong
     in_catalog: true
-    kin_score: 53.7
+    kin_score: 54.7
     mcp: &id013
       source: https://lettermint.co/docs/mcp
       status: verified
@@ -231,10 +231,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.5
+    kin_score: 70.9
     mcp: &id019
       source: https://github.com/ActiveCampaign/postmark-mcp
       status: verified
@@ -262,10 +262,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
+    agent_readiness: 40.3
     band: exemplar
     in_catalog: true
-    kin_score: 84.0
+    kin_score: 84.3
     mcp: &id023
       status: none
     slug: sendgrid
@@ -292,10 +292,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -323,10 +323,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id007
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -354,10 +354,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.5
+    agent_readiness: 57.9
     band: strong
     in_catalog: true
-    kin_score: 57.5
+    kin_score: 57.3
     mcp: &id015
       source: https://developers.mailersend.com/mcp-server.html
       status: verified
@@ -385,10 +385,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.2
+    agent_readiness: 68.8
     band: exemplar
     in_catalog: true
-    kin_score: 71.7
+    kin_score: 80.3
     mcp: &id017
       source: https://github.com/novuhq/novu-mcp-server
       status: verified
@@ -415,11 +415,11 @@ integrations:
     via_parent: Email
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 49.8
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 69.7
+    band: exemplar
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 69.7
     mcp: &id021
       source: https://resend.com/docs/mcp-server
       status: verified
@@ -447,10 +447,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.2
+    agent_readiness: 28.4
     band: minimal
     in_catalog: true
-    kin_score: 8.9
+    kin_score: 9.4
     mcp: &id025
       status: none
     slug: verimor
@@ -473,10 +473,10 @@ noindex: false
 permalink: /applications/email-marketing-newsletter/listmonk/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id001
   name: Amazon Pinpoint (SMS)
   slug: amazon-web-services
@@ -484,10 +484,10 @@ providers:
   tags: *id002
   url: /providers/amazon-web-services/
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 84.3
   mcp: *id003
   name: Amazon SES
   slug: amazon-ses
@@ -495,10 +495,10 @@ providers:
   tags: *id004
   url: /providers/amazon-ses/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 42.2
   band: exemplar
   in_catalog: true
-  kin_score: 73.7
+  kin_score: 73.5
   mcp: *id005
   name: Azure Communication Services
   slug: microsoft-azure-communication-services
@@ -506,10 +506,10 @@ providers:
   tags: *id006
   url: /providers/microsoft-azure-communication-services/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id007
   name: Firebase Cloud Messaging
   slug: google-firebase
@@ -517,10 +517,10 @@ providers:
   tags: *id008
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 38.2
+  agent_readiness: 40.7
   band: strong
   in_catalog: true
-  kin_score: 61.3
+  kin_score: 62.9
   mcp: *id009
   name: Forward Email (forwardemail.net)
   slug: forward-email
@@ -529,9 +529,9 @@ providers:
   url: /providers/forward-email/
 - agent_band: agent-aware
   agent_readiness: 17.5
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 31.1
+  kin_score: 41.3
   mcp: *id011
   name: hCaptcha
   slug: hcaptcha
@@ -540,9 +540,9 @@ providers:
   url: /providers/hcaptcha/
 - agent_band: agent-aware
   agent_readiness: 24.1
-  band: developing
+  band: strong
   in_catalog: true
-  kin_score: 53.7
+  kin_score: 54.7
   mcp: *id013
   name: Lettermint
   slug: lettermint
@@ -550,10 +550,10 @@ providers:
   tags: *id014
   url: /providers/lettermint/
 - agent_band: agent-ready
-  agent_readiness: 56.5
+  agent_readiness: 57.9
   band: strong
   in_catalog: true
-  kin_score: 57.5
+  kin_score: 57.3
   mcp: *id015
   name: MailerSend
   slug: mailersend
@@ -561,10 +561,10 @@ providers:
   tags: *id016
   url: /providers/mailersend/
 - agent_band: agent-ready
-  agent_readiness: 61.2
+  agent_readiness: 68.8
   band: exemplar
   in_catalog: true
-  kin_score: 71.7
+  kin_score: 80.3
   mcp: *id017
   name: Novu
   slug: novu
@@ -572,21 +572,21 @@ providers:
   tags: *id018
   url: /providers/novu/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.5
+  kin_score: 70.9
   mcp: *id019
   name: Postmark
   slug: postmark
   status: profiled
   tags: *id020
   url: /providers/postmark/
-- agent_band: agent-ready
-  agent_readiness: 49.8
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 69.7
+  band: exemplar
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 69.7
   mcp: *id021
   name: Resend
   slug: resend
@@ -594,10 +594,10 @@ providers:
   tags: *id022
   url: /providers/resend/
 - agent_band: agent-ready
-  agent_readiness: 40.7
+  agent_readiness: 40.3
   band: exemplar
   in_catalog: true
-  kin_score: 84.0
+  kin_score: 84.3
   mcp: *id023
   name: SendGrid
   slug: sendgrid
@@ -605,10 +605,10 @@ providers:
   tags: *id024
   url: /providers/sendgrid/
 - agent_band: agent-aware
-  agent_readiness: 25.2
+  agent_readiness: 28.4
   band: minimal
   in_catalog: true
-  kin_score: 8.9
+  kin_score: 9.4
   mcp: *id025
   name: Verimor (SMS, Turkey)
   slug: verimor

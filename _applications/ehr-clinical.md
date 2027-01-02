@@ -2033,13 +2033,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 31.9
       apps:
       - Healthie
       - Medplum
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 58.5
       mcp:
         status: none
       name: DoseSpot
@@ -2049,10 +2049,10 @@ stack:
       - https://www.medplum.com/docs/integration
       status: profiled
       tags:
+      - E RX
       - Electronic Health Records
       - Healthcare
       - e-Prescribing
-      - eRx
       tier: declared
       url: /providers/dosespot/
     - agent_band: agent-aware
@@ -2062,7 +2062,7 @@ stack:
       - Healthie
       band: emerging
       in_catalog: true
-      kin_score: 25.4
+      kin_score: 25.5
       mcp:
         status: unchecked
       name: Fullscript
@@ -2084,7 +2084,7 @@ stack:
       - OpenEMR
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 15.7
       mcp:
         status: none
       name: Weno Exchange
@@ -2100,12 +2100,12 @@ stack:
       tier: observed
       url: /providers/weno/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 33.5
       apps:
       - Elation Health
       band: thin
       in_catalog: true
-      kin_score: 36.5
+      kin_score: 36.8
       mcp:
         status: unchecked
       name: VaxCare
@@ -2120,13 +2120,13 @@ stack:
       - Vaccines
       tier: declared
       url: /providers/vaxcare/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 19.4
       apps:
       - Tebra (Kareo + PatientPop)
       band: minimal
       in_catalog: true
-      kin_score: 3.4
+      kin_score: 3.6
       mcp:
         status: unchecked
       name: GoodRx
@@ -2144,7 +2144,7 @@ stack:
       - Medplum
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.6
       mcp:
         status: unknown
       name: ScriptSure
@@ -2165,14 +2165,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 32.3
       apps:
       - Elation Health
       - Healthie
       - Medplum
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 57.3
       mcp:
         status: none
       name: Zus Health
@@ -2196,7 +2196,7 @@ stack:
       - Healthie
       band: strong
       in_catalog: true
-      kin_score: 65.7
+      kin_score: 62.0
       mcp:
         source: https://mcp.metriport.com/.well-known/oauth-protected-resource
         status: verified
@@ -2214,12 +2214,12 @@ stack:
       tier: declared
       url: /providers/metriport/
     - agent_band: agent-ready
-      agent_readiness: 42.5
+      agent_readiness: 46.7
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 75.7
+      kin_score: 75.2
       mcp:
         status: none
       name: Health Gorilla
@@ -2235,12 +2235,12 @@ stack:
       tier: declared
       url: /providers/health-gorilla/
     - agent_band: agent-ready
-      agent_readiness: 36.8
+      agent_readiness: 36.3
       apps:
       - Medplum
       band: strong
       in_catalog: true
-      kin_score: 60.5
+      kin_score: 61.2
       mcp:
         status: none
       name: Epic
@@ -2264,14 +2264,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.6
+      agent_readiness: 34.9
       apps:
       - Elation Health
       - Healthie
       - Medplum
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 66.2
       mcp:
         status: none
       name: Candid Health
@@ -2293,9 +2293,9 @@ stack:
       apps:
       - Healthie
       - OpenEMR
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 41.4
+      kin_score: 36.9
       mcp:
         status: none
       name: Claim.Revolution
@@ -2315,9 +2315,9 @@ stack:
       agent_readiness: 19.2
       apps:
       - Healthie
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 26.8
       mcp:
         status: unknown
       name: Claim.MD
@@ -2362,7 +2362,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 38.0
       apps:
       - Healthie
       - OpenEMR
@@ -2385,13 +2385,13 @@ stack:
       tier: observed
       url: /providers/etherfax/
     - agent_band: agent-ready
-      agent_readiness: 44.0
+      agent_readiness: 43.4
       apps:
       - Elation Health
       - Tebra (Kareo + PatientPop)
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 55.0
+      kin_score: 53.5
       mcp:
         status: unchecked
       name: Medsender
@@ -2408,12 +2408,12 @@ stack:
       tier: declared
       url: /providers/medsender/
     - agent_band: agent-ready
-      agent_readiness: 32.8
+      agent_readiness: 30.3
       apps:
       - Medplum
       band: thin
       in_catalog: true
-      kin_score: 33.7
+      kin_score: 34.3
       mcp:
         status: unchecked
       name: eFax
@@ -2434,7 +2434,7 @@ stack:
       - Healthie
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         status: unchecked
       name: Sfax
@@ -2454,14 +2454,14 @@ stack:
       url: /capabilities/laboratory-services-management/
       via_parent: null
     providers:
-    - agent_band: human-only
-      agent_readiness: 0.6
+    - agent_band: agent-aware
+      agent_readiness: 15.4
       apps:
       - Healthie
       - Medplum
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 12.2
+      kin_score: 30.8
       mcp:
         status: none
       name: Labcorp
@@ -2484,7 +2484,7 @@ stack:
       - Medplum
       band: minimal
       in_catalog: true
-      kin_score: 5.9
+      kin_score: 6.4
       mcp:
         status: none
       name: Quest Diagnostics
@@ -2526,12 +2526,12 @@ stack:
       via_parent: Wearable & Health Data Sync
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.7
+      agent_readiness: 29.9
       apps:
       - Healthie
       band: strong
       in_catalog: true
-      kin_score: 61.5
+      kin_score: 61.1
       mcp:
         status: none
       name: Fitbit
@@ -2547,12 +2547,33 @@ stack:
       tier: declared
       url: /providers/fitbit/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.2
       apps:
       - Healthie
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.7
+      mcp:
+        status: none
+      name: Oura
+      slug: oura-ring
+      sources:
+      - https://www.gethealthie.com/healthie-harbor
+      status: profiled
+      tags:
+      - Activity
+      - Biometrics
+      - Cardiovascular
+      - Fitness
+      tier: declared
+      url: /providers/oura-ring/
+    - agent_band: agent-ready
+      agent_readiness: 39.9
+      apps:
+      - Healthie
+      band: strong
+      in_catalog: true
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Health
@@ -2568,12 +2589,12 @@ stack:
       tier: declared
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 34.0
       apps:
       - Healthie
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 51.4
+      kin_score: 55.0
       mcp:
         status: none
       name: Google Fit
@@ -2588,34 +2609,13 @@ stack:
       - Health
       tier: declared
       url: /providers/google-fitness/
-    - agent_band: agent-aware
-      agent_readiness: 27.5
-      apps:
-      - Healthie
-      band: developing
-      in_catalog: true
-      kin_score: 50.4
-      mcp:
-        status: none
-      name: Oura
-      slug: oura-ring
-      sources:
-      - https://www.gethealthie.com/healthie-harbor
-      status: profiled
-      tags:
-      - Activity
-      - Biometrics
-      - Cardiovascular
-      - Fitness
-      tier: declared
-      url: /providers/oura-ring/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Elation Health
       band: emerging
       in_catalog: true
-      kin_score: 26.0
+      kin_score: 26.1
       mcp:
         status: unchecked
       name: Heads Up Health
@@ -2644,7 +2644,7 @@ stack:
       - Elation Health
       band: strong
       in_catalog: true
-      kin_score: 58.1
+      kin_score: 58.3
       mcp:
         status: none
       name: Weave
@@ -2660,33 +2660,12 @@ stack:
       tier: declared
       url: /providers/weave/
     - agent_band: agent-aware
-      agent_readiness: 12.7
-      apps:
-      - Healthie
-      band: thin
-      in_catalog: true
-      kin_score: 26.7
-      mcp:
-        status: unchecked
-      name: Tellescope
-      slug: tellescope
-      sources:
-      - https://www.gethealthie.com/healthie-harbor
-      status: profiled
-      tags:
-      - Digital Health
-      - EHR Integration
-      - Patient Intake
-      - Telehealth
-      tier: declared
-      url: /providers/tellescope/
-    - agent_band: agent-aware
-      agent_readiness: 16.8
+      agent_readiness: 19.2
       apps:
       - Elation Health
       band: emerging
       in_catalog: true
-      kin_score: 23.8
+      kin_score: 25.1
       mcp:
         status: unknown
       name: Updox
@@ -2701,13 +2680,34 @@ stack:
       - Secure Messaging
       tier: declared
       url: /providers/updox/
-    - agent_band: human-only
-      agent_readiness: 3.7
+    - agent_band: agent-aware
+      agent_readiness: 12.7
       apps:
       - Healthie
       band: emerging
       in_catalog: true
-      kin_score: 20.4
+      kin_score: 22.3
+      mcp:
+        status: unchecked
+      name: Tellescope
+      slug: tellescope
+      sources:
+      - https://www.gethealthie.com/healthie-harbor
+      status: profiled
+      tags:
+      - Digital Health
+      - EHR Integration
+      - Patient Intake
+      - Telehealth
+      tier: declared
+      url: /providers/tellescope/
+    - agent_band: human-only
+      agent_readiness: 0.7
+      apps:
+      - Healthie
+      band: emerging
+      in_catalog: true
+      kin_score: 21.4
       mcp:
         status: unchecked
       name: OhMD
@@ -2736,7 +2736,7 @@ stack:
       - Elation Health
       band: emerging
       in_catalog: true
-      kin_score: 12.7
+      kin_score: 13.1
       mcp:
         status: unchecked
       name: Nsight Health
@@ -2757,7 +2757,7 @@ stack:
       - Elation Health
       band: emerging
       in_catalog: true
-      kin_score: 11.5
+      kin_score: 11.7
       mcp:
         status: unchecked
       name: Prevounce
@@ -2814,14 +2814,14 @@ stack:
       url: /capabilities/process-automation-governance/
       via_parent: Process Automation Governance
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.5
+    - agent_band: agent-ready
+      agent_readiness: 31.7
       apps:
       - Elation Health
       - Healthie
       band: developing
       in_catalog: true
-      kin_score: 47.0
+      kin_score: 46.3
       mcp:
         status: none
       name: Morf Health
@@ -2838,13 +2838,13 @@ stack:
       tier: declared
       url: /providers/morf/
     - agent_band: agent-aware
-      agent_readiness: 20.4
+      agent_readiness: 22.0
       apps:
       - Elation Health
       - Healthie
       band: developing
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 41.8
       mcp:
         status: unchecked
       name: Keragon
@@ -2868,14 +2868,14 @@ stack:
       url: /capabilities/clinical-documentation-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 7.4
+    - agent_band: human-only
+      agent_readiness: 4.4
       apps:
       - Elation Health
       - Tebra (Kareo + PatientPop)
       band: emerging
       in_catalog: true
-      kin_score: 16.7
+      kin_score: 14.0
       mcp:
         status: unchecked
       name: FlexScanMD
@@ -2892,12 +2892,12 @@ stack:
       tier: declared
       url: /providers/flexscanmd/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Tebra (Kareo + PatientPop)
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 12.0
+      kin_score: 8.7
       mcp:
         status: unchecked
       name: WoundZoom
@@ -2921,12 +2921,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 21.4
+      agent_readiness: 18.3
       apps:
       - Elation Health
       band: thin
       in_catalog: true
-      kin_score: 31.8
+      kin_score: 31.7
       mcp:
         status: unchecked
       name: FormDr
@@ -2947,7 +2947,7 @@ stack:
       - Elation Health
       band: thin
       in_catalog: true
-      kin_score: 26.7
+      kin_score: 27.8
       mcp:
         status: unknown
       name: IntakeQ
@@ -2963,12 +2963,12 @@ stack:
       tier: declared
       url: /providers/intakeq/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Elation Health
       band: minimal
       in_catalog: true
-      kin_score: 9.0
+      kin_score: 8.9
       mcp:
         status: unchecked
       name: Yosi Health
@@ -2992,13 +2992,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 49.4
+      agent_readiness: 52.9
       apps:
       - Elation Health
       - Healthie
       band: strong
       in_catalog: true
-      kin_score: 55.0
+      kin_score: 55.2
       mcp:
         source: https://api-docs.zocdoc.com/guides
         status: documented
@@ -3016,12 +3016,12 @@ stack:
       tier: declared
       url: /providers/zocdoc/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - OpenMRS (O3 Reference Application)
       band: minimal
       in_catalog: true
-      kin_score: 6.7
+      kin_score: 6.9
       mcp:
         status: unchecked
       name: Bahmni
@@ -3050,7 +3050,7 @@ stack:
       - Elation Health
       band: developing
       in_catalog: true
-      kin_score: 43.6
+      kin_score: 43.3
       mcp:
         status: unchecked
       name: Awell
@@ -3060,18 +3060,18 @@ stack:
       status: profiled
       tags:
       - Artificial Intelligence
-      - CareOps
+      - Care Ops
       - Healthcare
       - Platform
       tier: declared
       url: /providers/awell/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Elation Health
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.6
       mcp:
         status: unchecked
       name: ThoroughCare
@@ -3097,7 +3097,7 @@ stack:
       - Elation Health
       band: emerging
       in_catalog: true
-      kin_score: 14.9
+      kin_score: 15.2
       mcp:
         status: unknown
       name: Aledade
@@ -3118,7 +3118,7 @@ stack:
       - Elation Health
       band: minimal
       in_catalog: true
-      kin_score: 9.7
+      kin_score: 10.1
       mcp:
         status: unchecked
       name: Cozeva
@@ -3141,13 +3141,13 @@ stack:
       url: /capabilities/healthcare-interoperability-operations/
       via_parent: Healthcare Interoperability Operations
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.0
+    - agent_band: agent-ready
+      agent_readiness: 32.1
       apps:
       - Healthie
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.6
+      kin_score: 40.4
       mcp:
         status: none
       name: Orderly Health
@@ -3190,12 +3190,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.5
+      agent_readiness: 43.9
       apps:
       - Tebra (Kareo + PatientPop)
       band: thin
       in_catalog: true
-      kin_score: 31.2
+      kin_score: 32.1
       mcp:
         status: unchecked
       name: Rethink Behavioral Health
@@ -3219,12 +3219,12 @@ stack:
       via_parent: Medical Coding Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 20.5
+      agent_readiness: 22.1
       apps:
       - OpenMRS (O3 Reference Application)
       band: developing
       in_catalog: true
-      kin_score: 44.2
+      kin_score: 45.6
       mcp:
         status: unchecked
       name: Open Concept Lab (OCL)
@@ -3253,7 +3253,7 @@ stack:
       - Healthie
       band: minimal
       in_catalog: true
-      kin_score: 9.1
+      kin_score: 8.7
       mcp:
         status: unknown
       name: Alvee Health
@@ -3282,7 +3282,7 @@ stack:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 77.0
       mcp:
         source: https://www.stedi.com/docs/healthcare/mcp-server
         status: verified
@@ -3307,7 +3307,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Healthie
       band: emerging
@@ -3336,12 +3336,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 13.6
+      agent_readiness: 10.6
       apps:
       - Elation Health
       band: minimal
       in_catalog: true
-      kin_score: 4.4
+      kin_score: 4.8
       mcp:
         status: unchecked
       name: rater8
@@ -3390,12 +3390,12 @@ stack:
       via_parent: Voice & Telephony
     providers:
     - agent_band: agent-aware
-      agent_readiness: 22.7
+      agent_readiness: 24.3
       apps:
       - Elation Health
       band: developing
       in_catalog: true
-      kin_score: 40.7
+      kin_score: 41.5
       mcp:
         status: unchecked
       name: Talkie.ai
@@ -3407,7 +3407,7 @@ stack:
       - Artificial Intelligence
       - Company
       - Healthcare
-      - MedicalReceptionist
+      - Medical Receptionist
       tier: declared
       url: /providers/talkie-ai/
   layer: domain
@@ -3421,12 +3421,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 40.4
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 79.6
+      kin_score: 82.0
       mcp:
         status: none
       name: Amazon CloudFront
@@ -3442,12 +3442,34 @@ stack:
       tier: observed
       url: /providers/cloudfront/
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 51.0
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.6
+      mcp:
+        source: https://github.com/googleapis/gcloud-mcp
+        status: verified
+      name: Google Cloud Storage
+      slug: gcp-cloud-storage
+      sources:
+      - https://raw.githubusercontent.com/medplum/medplum/main/packages/server/package.json
+      status: profiled
+      tags:
+      - Archival
+      - Backup
+      - Blob Storage
+      - Cloud Storage
+      tier: observed
+      url: /providers/gcp-cloud-storage/
+    - agent_band: agent-native
+      agent_readiness: 43.3
+      apps:
+      - Medplum
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3464,34 +3486,12 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
-      apps:
-      - Medplum
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.1
-      mcp:
-        source: https://github.com/googleapis/gcloud-mcp
-        status: verified
-      name: Google Cloud Storage
-      slug: gcp-cloud-storage
-      sources:
-      - https://raw.githubusercontent.com/medplum/medplum/main/packages/server/package.json
-      status: profiled
-      tags:
-      - Archival
-      - Backup
-      - Blob Storage
-      - Cloud Storage
-      tier: observed
-      url: /providers/gcp-cloud-storage/
-    - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - Medplum
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3516,13 +3516,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Medplum
       - OpenEMR
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -3540,12 +3540,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 44.4
       apps:
       - OpenEMR
       band: exemplar
       in_catalog: true
-      kin_score: 74.2
+      kin_score: 74.8
       mcp:
         status: none
       name: SignalWire
@@ -3560,13 +3560,13 @@ stack:
       - Voice
       tier: observed
       url: /providers/signalwire/
-    - agent_band: agent-ready
-      agent_readiness: 28.9
+    - agent_band: agent-aware
+      agent_readiness: 26.5
       apps:
       - OpenEMR
       band: thin
       in_catalog: true
-      kin_score: 38.8
+      kin_score: 38.9
       mcp:
         status: none
       name: Clickatell
@@ -3590,12 +3590,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 39.2
+      agent_readiness: 39.8
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 77.5
+      kin_score: 79.5
       mcp:
         status: none
       name: AWS Secrets Manager
@@ -3616,7 +3616,7 @@ stack:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 70.1
+      kin_score: 74.3
       mcp:
         status: none
       name: Google Cloud Secret Manager
@@ -3632,12 +3632,12 @@ stack:
       tier: observed
       url: /providers/google-cloud-secret-manager/
     - agent_band: agent-ready
-      agent_readiness: 36.6
+      agent_readiness: 35.7
       apps:
       - Medplum
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 71.6
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3662,7 +3662,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Medplum
       - OpenEMR
@@ -3686,12 +3686,12 @@ stack:
       tier: observed
       url: /providers/stripe/
     - agent_band: agent-aware
-      agent_readiness: 25.4
+      agent_readiness: 28.4
       apps:
       - OpenEMR
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 45.8
       mcp:
         source: https://github.com/AuthorizeNet/authorize-net-mcp
         status: verified
@@ -3716,12 +3716,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - OpenEMR
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3738,12 +3738,12 @@ stack:
       tier: observed
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft Entra
@@ -3759,12 +3759,12 @@ stack:
       tier: declared
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Medplum
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -3788,34 +3788,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 48.9
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
-      mcp:
-        source: https://developer.okta.com/docs/concepts/mcp-server/
-        status: verified
-      name: Okta
-      slug: okta
-      sources:
-      - https://www.medplum.com/docs/integration
-      status: profiled
-      tags:
-      - Identity
-      - Okta
-      - SSO
-      - Workforce Identity
-      tier: declared
-      url: /providers/okta/
-    - agent_band: agent-ready
-      agent_readiness: 39.5
-      apps:
-      - Medplum
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.8
+      kin_score: 85.0
       mcp:
         source: https://auth0.com/docs/get-started/auth0-mcp-server
         status: verified
@@ -3831,6 +3809,28 @@ stack:
       - Authorization
       tier: declared
       url: /providers/auth0/
+    - agent_band: agent-ready
+      agent_readiness: 46.9
+      apps:
+      - Medplum
+      band: exemplar
+      in_catalog: true
+      kin_score: 79.3
+      mcp:
+        source: https://developer.okta.com/docs/concepts/mcp-server/
+        status: verified
+      name: Okta
+      slug: okta
+      sources:
+      - https://www.medplum.com/docs/integration
+      status: profiled
+      tags:
+      - Identity
+      - Okta
+      - SSO
+      - Workforce Identity
+      tier: declared
+      url: /providers/okta/
   - capability:
       attribution: Turbo EA
       id: BC-2800.10
@@ -3840,12 +3840,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.2
+      agent_readiness: 74.2
       apps:
       - Medplum
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 38.4
+      kin_score: 65.6
       mcp:
         source: https://github.com/calcom/cal-mcp
         status: verified
@@ -3861,13 +3861,13 @@ stack:
       - Scheduling
       tier: declared
       url: /providers/cal-com/
-    - agent_band: agent-aware
-      agent_readiness: 24.0
+    - agent_band: agent-ready
+      agent_readiness: 29.4
       apps:
       - Medplum
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 29.6
+      kin_score: 46.8
       mcp:
         status: none
       name: Acuity Scheduling
@@ -3891,12 +3891,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 44.9
+      agent_readiness: 49.0
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 82.3
+      kin_score: 81.9
       mcp:
         source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
         status: verified
@@ -3921,12 +3921,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Medplum
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: reCAPTCHA
@@ -3950,12 +3950,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.8
+      agent_readiness: 55.4
       apps:
       - Medplum
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 49.5
+      kin_score: 60.8
       mcp:
         status: none
       name: Have I Been Pwned
@@ -3979,12 +3979,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.6
+      agent_readiness: 47.5
       apps:
       - OpenEMR
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 59.4
+      kin_score: 67.7
       mcp:
         source: https://developers.ringcentral.com/mcp
         status: documented
@@ -4009,12 +4009,12 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -4039,12 +4039,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.8
+      agent_readiness: 32.4
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 76.0
       mcp:
         status: none
       name: Amazon Comprehend Medical
@@ -4068,12 +4068,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.0
+      agent_readiness: 25.6
       apps:
       - OpenEMR
       band: strong
       in_catalog: true
-      kin_score: 58.0
+      kin_score: 60.1
       mcp:
         status: none
       name: Yubico
@@ -4096,13 +4096,13 @@ stack:
       url: /capabilities/language-document-understanding/
       via_parent: Language & Document Understanding
     providers:
-    - agent_band: agent-native
-      agent_readiness: 41.6
+    - agent_band: agent-ready
+      agent_readiness: 33.1
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 69.2
+      kin_score: 73.7
       mcp:
         status: none
       name: Amazon Textract
@@ -4126,12 +4126,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -4156,12 +4156,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 45.6
+      agent_readiness: 47.9
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 74.9
+      kin_score: 76.4
       mcp:
         source: https://github.com/awslabs/mcp/tree/main/src/lambda-tool-mcp-server
         status: verified
@@ -4185,13 +4185,13 @@ stack:
       url: /capabilities/threat-detection-response-management/
       via_parent: null
     providers:
-    - agent_band: agent-native
-      agent_readiness: 42.2
+    - agent_band: agent-ready
+      agent_readiness: 31.0
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 73.8
+      kin_score: 77.1
       mcp:
         source: https://docs.aws.amazon.com/agent-toolkit/latest/userguide/mcp-server.html
         status: documented
@@ -4216,12 +4216,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - Medplum
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -4248,7 +4248,7 @@ summary:
     unchecked: 28
     verified: 17
   mcp_verified: 17
-  mean_kin_score: 45.0
+  mean_kin_score: 46.9
   observed: 28
   queued: 4
   reference_apps: 6

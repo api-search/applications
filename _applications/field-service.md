@@ -1772,7 +1772,7 @@ stack:
       - Workiz
       band: thin
       in_catalog: true
-      kin_score: 29.8
+      kin_score: 30.7
       mcp:
         status: none
       name: Thumbtack
@@ -1789,15 +1789,15 @@ stack:
       - Marketplace
       tier: declared
       url: /providers/thumbtack/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 7.3
       apps:
       - Housecall Pro
       - Jobber
       - Workiz
       band: emerging
       in_catalog: true
-      kin_score: 11.1
+      kin_score: 26.1
       mcp:
         status: none
       name: Angi
@@ -1815,13 +1815,13 @@ stack:
       tier: declared
       url: /providers/angi/
     - agent_band: agent-ready
-      agent_readiness: 42.1
+      agent_readiness: 40.8
       apps:
       - Housecall Pro
       - Jobber
       band: exemplar
       in_catalog: true
-      kin_score: 73.4
+      kin_score: 71.9
       mcp:
         source: https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
         status: verified
@@ -1839,13 +1839,13 @@ stack:
       tier: declared
       url: /providers/google-ads/
     - agent_band: agent-native
-      agent_readiness: 46.7
+      agent_readiness: 47.7
       apps:
       - Jobber
       - Workiz
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 66.4
       mcp: &id001
         source: https://github.com/Yelp/yelp-mcp
         status: verified
@@ -1875,9 +1875,9 @@ stack:
       apps:
       - Housecall Pro
       - Jobber
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 11.1
+      kin_score: 8.7
       mcp:
         status: none
       name: Force Fleet Tracking (Mojio)
@@ -1894,12 +1894,12 @@ stack:
       tier: declared
       url: /providers/mojio/
     - agent_band: agent-aware
-      agent_readiness: 23.4
+      agent_readiness: 21.8
       apps:
       - Jobber
       band: developing
       in_catalog: true
-      kin_score: 47.2
+      kin_score: 43.7
       mcp:
         status: none
       name: Azuga Fleet
@@ -1920,7 +1920,7 @@ stack:
       - Jobber
       band: emerging
       in_catalog: true
-      kin_score: 20.7
+      kin_score: 19.5
       mcp:
         status: unknown
       name: FleetSharp
@@ -1941,7 +1941,7 @@ stack:
       - Workiz
       band: emerging
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 18.5
       mcp:
         status: none
       name: Linxup
@@ -1972,7 +1972,7 @@ stack:
       - Workiz
       band: thin
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 35.0
       mcp:
         status: none
       name: Wisetack
@@ -1990,12 +1990,12 @@ stack:
       tier: declared
       url: /providers/wisetack/
     - agent_band: agent-aware
-      agent_readiness: 23.1
+      agent_readiness: 22.5
       apps:
       - Workiz
       band: developing
       in_catalog: true
-      kin_score: 44.8
+      kin_score: 44.7
       mcp:
         status: none
       name: Sunbit
@@ -2019,7 +2019,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.1
+      agent_readiness: 39.6
       apps:
       - Housecall Pro
       - Jobber
@@ -2052,12 +2052,12 @@ stack:
       via_parent: Price List Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.8
+      agent_readiness: 40.9
       apps:
       - Housecall Pro
       band: developing
       in_catalog: true
-      kin_score: 50.0
+      kin_score: 49.7
       mcp:
         status: unknown
       name: Profit Rhino
@@ -2078,7 +2078,7 @@ stack:
       - Housecall Pro
       band: emerging
       in_catalog: true
-      kin_score: 19.9
+      kin_score: 20.2
       mcp:
         status: none
       name: The New Flat Rate
@@ -2108,7 +2108,7 @@ stack:
       - Jobber
       band: emerging
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 20.1
       mcp:
         status: unknown
       name: ResponsiBid
@@ -2133,12 +2133,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Workiz
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2193,7 +2193,7 @@ stack:
       - Housecall Pro
       band: emerging
       in_catalog: true
-      kin_score: 19.6
+      kin_score: 19.8
       mcp:
         status: unknown
       name: measureQuick
@@ -2217,12 +2217,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 20.2
+      agent_readiness: 25.1
       apps:
       - Jobber
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.0
+      kin_score: 29.4
       mcp:
         status: none
       name: The Home Depot
@@ -2231,7 +2231,10 @@ stack:
       - https://help.getjobber.com/hc/en-us/categories/115001334127-App-Marketplace
       status: profiled
       tags:
+      - DIY
       - Fortune 100
+      - Home Improvement
+      - Retail
       tier: declared
       url: /providers/home-depot/
   - capability:
@@ -2243,12 +2246,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.6
+      agent_readiness: 36.9
       apps:
       - Jobber
       band: developing
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 47.7
       mcp:
         status: none
       name: EagleView
@@ -2274,7 +2277,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Housecall Pro
       - Jobber
@@ -2284,7 +2287,7 @@ stack:
       - Workiz
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2303,7 +2306,7 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Jobber
       - ServiceM8
@@ -2311,7 +2314,7 @@ stack:
       - Tradify
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2335,7 +2338,7 @@ stack:
       - ServiceTitan
       band: thin
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 27.6
       mcp:
         status: none
       name: Sage Intacct
@@ -2351,12 +2354,12 @@ stack:
       tier: declared
       url: /providers/sage-intacct/
     - agent_band: agent-aware
-      agent_readiness: 15.1
+      agent_readiness: 28.4
       apps:
       - ServiceM8
       band: emerging
       in_catalog: true
-      kin_score: 22.5
+      kin_score: 22.6
       mcp:
         status: none
       name: MYOB
@@ -2380,14 +2383,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Housecall Pro
       - Jobber
       - Workiz
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 10.7
       mcp:
         status: none
       name: NiceJob
@@ -2411,7 +2414,7 @@ stack:
       - Jobber
       band: emerging
       in_catalog: true
-      kin_score: 19.2
+      kin_score: 19.6
       mcp:
         status: none
       name: Broadly
@@ -2428,12 +2431,12 @@ stack:
       tier: declared
       url: /providers/broadly/
     - agent_band: agent-native
-      agent_readiness: 46.7
+      agent_readiness: 47.7
       apps:
       - Housecall Pro
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 66.4
       mcp: *id001
       name: Yelp
       slug: yelp
@@ -2444,12 +2447,12 @@ stack:
       tier: declared
       url: /providers/yelp/
     - agent_band: agent-native
-      agent_readiness: 40.1
+      agent_readiness: 39.6
       apps:
       - Housecall Pro
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 56.5
       mcp:
         status: none
       name: Podium
@@ -2470,7 +2473,7 @@ stack:
       - Housecall Pro
       band: emerging
       in_catalog: true
-      kin_score: 19.7
+      kin_score: 19.9
       mcp:
         status: unknown
       name: Swell
@@ -2494,7 +2497,7 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Housecall Pro
       - Jobber
@@ -2502,7 +2505,7 @@ stack:
       - Workiz
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -2525,7 +2528,7 @@ stack:
       - Housecall Pro
       band: minimal
       in_catalog: true
-      kin_score: 4.1
+      kin_score: 4.7
       mcp:
         status: unknown
       name: CHIIRP
@@ -2549,7 +2552,7 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Housecall Pro
       - Jobber
@@ -2557,7 +2560,7 @@ stack:
       - Workiz
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2584,13 +2587,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Tradify
       - Workiz
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2608,12 +2611,12 @@ stack:
       tier: declared
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 42.5
       apps:
       - ServiceM8
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 75.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2638,12 +2641,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Jobber
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -2660,12 +2663,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Jobber
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -2682,12 +2685,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Jobber
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2718,7 +2721,7 @@ stack:
       - Jobber
       band: minimal
       in_catalog: true
-      kin_score: 10.1
+      kin_score: 10.5
       mcp:
         status: none
       name: Fundbox
@@ -2743,13 +2746,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.7
+      agent_readiness: 51.0
       apps:
       - Housecall Pro
       - Jobber
       band: developing
       in_catalog: true
-      kin_score: 44.9
+      kin_score: 50.6
       mcp:
         status: none
       name: Gusto
@@ -2774,12 +2777,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Jobber
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2796,12 +2799,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Jobber
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Google CrashLytics
       slug: google-firebase
@@ -2820,7 +2823,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - ServiceM8
       - Tradify
@@ -2856,9 +2859,9 @@ stack:
       apps:
       - Housecall Pro
       - Jobber
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.1
+      kin_score: 54.5
       mcp:
         status: none
       name: CallRail
@@ -2883,12 +2886,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 30.1
       apps:
       - Jobber
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 55.5
+      kin_score: 53.2
       mcp:
         source: https://www.quo.com/docs/mdx/mcp
         status: verified
@@ -2910,7 +2913,7 @@ stack:
       - Housecall Pro
       band: thin
       in_catalog: true
-      kin_score: 26.3
+      kin_score: 27.3
       mcp:
         status: unknown
       name: Emitrr
@@ -2933,13 +2936,13 @@ stack:
       url: /capabilities/contact-centre-operations-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.5
       apps:
       - Jobber
       band: strong
       in_catalog: true
-      kin_score: 58.9
+      kin_score: 59.4
       mcp:
         status: none
       name: Hatch
@@ -2963,12 +2966,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.2
+      agent_readiness: 46.0
       apps:
       - Jobber
       band: thin
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 35.8
       mcp:
         source: https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp
         status: verified
@@ -2993,12 +2996,12 @@ stack:
       via_parent: Contract Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 50.1
       apps:
       - Jobber
       band: exemplar
       in_catalog: true
-      kin_score: 71.5
+      kin_score: 79.7
       mcp:
         source: https://www.docusign.com/products/mcp
         status: documented
@@ -3057,7 +3060,7 @@ stack:
       - Jobber
       band: emerging
       in_catalog: true
-      kin_score: 21.6
+      kin_score: 21.8
       mcp:
         status: none
       name: SendJim
@@ -3086,7 +3089,7 @@ stack:
       - Housecall Pro
       band: thin
       in_catalog: true
-      kin_score: 28.4
+      kin_score: 28.8
       mcp:
         status: unknown
       name: Gift Up
@@ -3110,12 +3113,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - OCA Field Service (Odoo)
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -3140,12 +3143,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Jobber
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -3195,12 +3198,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 35.2
       apps:
       - ServiceM8
       band: exemplar
       in_catalog: true
-      kin_score: 67.1
+      kin_score: 69.9
       mcp:
         status: none
       name: Deputy
@@ -3224,12 +3227,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Jobber
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -3253,12 +3256,12 @@ stack:
       via_parent: Voice & Telephony
     providers:
     - agent_band: human-only
-      agent_readiness: 3.8
+      agent_readiness: 1.0
       apps:
       - Workiz
       band: emerging
       in_catalog: true
-      kin_score: 14.0
+      kin_score: 14.4
       mcp:
         status: unknown
       name: AnswerConnect
@@ -3287,7 +3290,7 @@ stack:
       - Housecall Pro
       band: emerging
       in_catalog: true
-      kin_score: 25.3
+      kin_score: 25.4
       mcp:
         status: none
       name: Signpost
@@ -3318,7 +3321,7 @@ stack:
       - Housecall Pro
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -3346,7 +3349,7 @@ summary:
     unchecked: 2
     verified: 18
   mcp_verified: 18
-  mean_kin_score: 45.5
+  mean_kin_score: 46.2
   observed: 8
   queued: 2
   reference_apps: 7

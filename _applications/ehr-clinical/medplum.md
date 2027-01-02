@@ -265,10 +265,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.6
+    agent_readiness: 40.4
     band: exemplar
     in_catalog: true
-    kin_score: 79.6
+    kin_score: 82.0
     mcp: &id003
       status: none
     slug: cloudfront
@@ -295,10 +295,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.8
+    agent_readiness: 32.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 76.0
     mcp: &id005
       status: none
     slug: amazon-comprehend
@@ -324,11 +324,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 42.2
+    agent_band: agent-ready
+    agent_readiness: 31.0
     band: exemplar
     in_catalog: true
-    kin_score: 73.8
+    kin_score: 77.1
     mcp: &id007
       source: https://docs.aws.amazon.com/agent-toolkit/latest/userguide/mcp-server.html
       status: documented
@@ -355,11 +355,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id009
       source: https://github.com/awslabs/mcp
       status: verified
@@ -387,10 +387,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 84.3
     mcp: &id011
       status: none
     slug: amazon-ses
@@ -416,11 +416,11 @@ integrations:
     via_parent: Language & Document Understanding
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 41.6
+    agent_band: agent-ready
+    agent_readiness: 33.1
     band: exemplar
     in_catalog: true
-    kin_score: 69.2
+    kin_score: 73.7
     mcp: &id013
       status: none
     slug: amazon-textract
@@ -447,10 +447,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 45.6
+    agent_readiness: 47.9
     band: exemplar
     in_catalog: true
-    kin_score: 74.9
+    kin_score: 76.4
     mcp: &id019
       source: https://github.com/awslabs/mcp/tree/main/src/lambda-tool-mcp-server
       status: verified
@@ -478,10 +478,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 39.2
+    agent_readiness: 39.8
     band: exemplar
     in_catalog: true
-    kin_score: 77.5
+    kin_score: 79.5
     mcp: &id021
       status: none
     slug: amazon-secrets-manager
@@ -508,10 +508,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id023
       source: https://github.com/microsoft/mcp
       status: verified
@@ -539,10 +539,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.6
-    band: strong
+    agent_readiness: 35.7
+    band: exemplar
     in_catalog: true
-    kin_score: 63.8
+    kin_score: 71.6
     mcp: &id025
       source: https://github.com/microsoft/mcp
       status: verified
@@ -573,7 +573,7 @@ integrations:
     agent_readiness: 33.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.1
+    kin_score: 74.3
     mcp: &id039
       status: none
     slug: google-cloud-secret-manager
@@ -600,10 +600,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id041
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -631,10 +631,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.8
-    band: developing
+    agent_readiness: 55.4
+    band: strong
     in_catalog: true
-    kin_score: 49.5
+    kin_score: 60.8
     mcp: &id045
       status: none
     slug: have-i-been-pwned
@@ -660,11 +660,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.0
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 29.4
+    band: developing
     in_catalog: true
-    kin_score: 29.6
+    kin_score: 46.8
     mcp: &id001
       status: none
     slug: acuity-scheduling
@@ -717,10 +717,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.5
+    agent_readiness: 48.9
     band: exemplar
     in_catalog: true
-    kin_score: 71.8
+    kin_score: 85.0
     mcp: &id017
       source: https://auth0.com/docs/get-started/auth0-mcp-server
       status: verified
@@ -748,10 +748,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.2
-    band: thin
+    agent_readiness: 74.2
+    band: strong
     in_catalog: true
-    kin_score: 38.4
+    kin_score: 65.6
     mcp: &id027
       source: https://github.com/calcom/cal-mcp
       status: verified
@@ -779,10 +779,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.6
-    band: exemplar
+    agent_readiness: 34.9
+    band: strong
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 66.2
     mcp: &id029
       status: none
     slug: candid-health
@@ -809,10 +809,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.6
+    agent_readiness: 53.7
     band: exemplar
     in_catalog: true
-    kin_score: 80.0
+    kin_score: 80.5
     mcp: &id031
       source: https://github.com/datadog-labs/mcp-server
       status: verified
@@ -840,19 +840,19 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.1
+    agent_readiness: 31.9
     band: strong
     in_catalog: true
-    kin_score: 59.1
+    kin_score: 58.5
     mcp: &id033
       status: none
     slug: dosespot
     status: profiled
     tags: &id034
+    - E RX
     - Electronic Health Records
     - Healthcare
     - e-Prescribing
-    - eRx
     url: /providers/dosespot/
   layer: domain
   name: DoseSpot
@@ -870,10 +870,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.8
+    agent_readiness: 30.3
     band: thin
     in_catalog: true
-    kin_score: 33.7
+    kin_score: 34.3
     mcp: &id035
       status: unchecked
     slug: efax
@@ -900,10 +900,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.8
+    agent_readiness: 36.3
     band: strong
     in_catalog: true
-    kin_score: 60.5
+    kin_score: 61.2
     mcp: &id037
       status: none
     slug: epic-systems
@@ -930,10 +930,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id043
       status: none
     slug: google-identity-platform
@@ -960,10 +960,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.5
+    agent_readiness: 46.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.7
+    kin_score: 75.2
     mcp: &id047
       status: none
     slug: health-gorilla
@@ -989,11 +989,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.6
-    band: emerging
+    agent_band: agent-aware
+    agent_readiness: 15.4
+    band: thin
     in_catalog: true
-    kin_score: 12.2
+    kin_score: 30.8
     mcp: &id049
       status: none
     slug: labcorp
@@ -1020,10 +1020,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id051
       status: none
     slug: microsoft-entra
@@ -1078,10 +1078,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.1
+    agent_readiness: 46.9
     band: exemplar
     in_catalog: true
-    kin_score: 81.8
+    kin_score: 79.3
     mcp: &id055
       source: https://developer.okta.com/docs/concepts/mcp-server/
       status: verified
@@ -1109,10 +1109,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id057
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -1143,7 +1143,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 5.9
+    kin_score: 6.4
     mcp: &id059
       status: none
     slug: quest-diagnostics
@@ -1170,10 +1170,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: strong
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.7
     mcp: &id061
       status: none
     slug: google-recaptcha
@@ -1203,7 +1203,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.6
     mcp: &id063
       status: unknown
     slug: scriptsure
@@ -1227,10 +1227,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 44.9
+    agent_readiness: 49.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.3
+    kin_score: 81.9
     mcp: &id065
       source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
       status: verified
@@ -1261,7 +1261,7 @@ integrations:
     agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 78.2
+    kin_score: 77.0
     mcp: &id067
       source: https://www.stedi.com/docs/healthcare/mcp-server
       status: verified
@@ -1289,7 +1289,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -1320,10 +1320,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id071
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -1351,10 +1351,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.4
+    agent_readiness: 32.3
     band: strong
     in_catalog: true
-    kin_score: 57.2
+    kin_score: 57.3
     mcp: &id073
       status: none
     slug: zus
@@ -1378,11 +1378,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/ehr-clinical/medplum/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 24.0
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 29.4
+  band: developing
   in_catalog: true
-  kin_score: 29.6
+  kin_score: 46.8
   mcp: *id001
   name: Acuity Scheduling
   slug: acuity-scheduling
@@ -1390,10 +1390,10 @@ providers:
   tags: *id002
   url: /providers/acuity-scheduling/
 - agent_band: agent-ready
-  agent_readiness: 37.6
+  agent_readiness: 40.4
   band: exemplar
   in_catalog: true
-  kin_score: 79.6
+  kin_score: 82.0
   mcp: *id003
   name: Amazon CloudFront
   slug: cloudfront
@@ -1401,32 +1401,32 @@ providers:
   tags: *id004
   url: /providers/cloudfront/
 - agent_band: agent-ready
-  agent_readiness: 32.8
+  agent_readiness: 32.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 76.0
   mcp: *id005
   name: Amazon Comprehend Medical
   slug: amazon-comprehend
   status: profiled
   tags: *id006
   url: /providers/amazon-comprehend/
-- agent_band: agent-native
-  agent_readiness: 42.2
+- agent_band: agent-ready
+  agent_readiness: 31.0
   band: exemplar
   in_catalog: true
-  kin_score: 73.8
+  kin_score: 77.1
   mcp: *id007
   name: Amazon GuardDuty
   slug: amazon-guardduty
   status: profiled
   tags: *id008
   url: /providers/amazon-guardduty/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id009
   name: Amazon S3
   slug: amazon-s3
@@ -1434,21 +1434,21 @@ providers:
   tags: *id010
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 84.3
   mcp: *id011
   name: Amazon SES
   slug: amazon-ses
   status: profiled
   tags: *id012
   url: /providers/amazon-ses/
-- agent_band: agent-native
-  agent_readiness: 41.6
+- agent_band: agent-ready
+  agent_readiness: 33.1
   band: exemplar
   in_catalog: true
-  kin_score: 69.2
+  kin_score: 73.7
   mcp: *id013
   name: Amazon Textract
   slug: amazon-textract
@@ -1467,10 +1467,10 @@ providers:
   tags: *id016
   url: null
 - agent_band: agent-ready
-  agent_readiness: 39.5
+  agent_readiness: 48.9
   band: exemplar
   in_catalog: true
-  kin_score: 71.8
+  kin_score: 85.0
   mcp: *id017
   name: Auth0
   slug: auth0
@@ -1478,10 +1478,10 @@ providers:
   tags: *id018
   url: /providers/auth0/
 - agent_band: agent-native
-  agent_readiness: 45.6
+  agent_readiness: 47.9
   band: exemplar
   in_catalog: true
-  kin_score: 74.9
+  kin_score: 76.4
   mcp: *id019
   name: AWS Lambda
   slug: aws-lambda
@@ -1489,10 +1489,10 @@ providers:
   tags: *id020
   url: /providers/aws-lambda/
 - agent_band: agent-native
-  agent_readiness: 39.2
+  agent_readiness: 39.8
   band: exemplar
   in_catalog: true
-  kin_score: 77.5
+  kin_score: 79.5
   mcp: *id021
   name: AWS Secrets Manager
   slug: amazon-secrets-manager
@@ -1500,10 +1500,10 @@ providers:
   tags: *id022
   url: /providers/amazon-secrets-manager/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id023
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -1511,10 +1511,10 @@ providers:
   tags: *id024
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-ready
-  agent_readiness: 36.6
-  band: strong
+  agent_readiness: 35.7
+  band: exemplar
   in_catalog: true
-  kin_score: 63.8
+  kin_score: 71.6
   mcp: *id025
   name: Azure Key Vault
   slug: microsoft-azure-key-vault
@@ -1522,10 +1522,10 @@ providers:
   tags: *id026
   url: /providers/microsoft-azure-key-vault/
 - agent_band: agent-ready
-  agent_readiness: 52.2
-  band: thin
+  agent_readiness: 74.2
+  band: strong
   in_catalog: true
-  kin_score: 38.4
+  kin_score: 65.6
   mcp: *id027
   name: Cal.com
   slug: cal-com
@@ -1533,10 +1533,10 @@ providers:
   tags: *id028
   url: /providers/cal-com/
 - agent_band: agent-ready
-  agent_readiness: 36.6
-  band: exemplar
+  agent_readiness: 34.9
+  band: strong
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 66.2
   mcp: *id029
   name: Candid Health
   slug: candid-health
@@ -1544,10 +1544,10 @@ providers:
   tags: *id030
   url: /providers/candid-health/
 - agent_band: agent-ready
-  agent_readiness: 48.6
+  agent_readiness: 53.7
   band: exemplar
   in_catalog: true
-  kin_score: 80.0
+  kin_score: 80.5
   mcp: *id031
   name: Datadog
   slug: datadog
@@ -1555,10 +1555,10 @@ providers:
   tags: *id032
   url: /providers/datadog/
 - agent_band: agent-ready
-  agent_readiness: 30.1
+  agent_readiness: 31.9
   band: strong
   in_catalog: true
-  kin_score: 59.1
+  kin_score: 58.5
   mcp: *id033
   name: DoseSpot
   slug: dosespot
@@ -1566,10 +1566,10 @@ providers:
   tags: *id034
   url: /providers/dosespot/
 - agent_band: agent-ready
-  agent_readiness: 32.8
+  agent_readiness: 30.3
   band: thin
   in_catalog: true
-  kin_score: 33.7
+  kin_score: 34.3
   mcp: *id035
   name: eFax
   slug: efax
@@ -1577,10 +1577,10 @@ providers:
   tags: *id036
   url: /providers/efax/
 - agent_band: agent-ready
-  agent_readiness: 36.8
+  agent_readiness: 36.3
   band: strong
   in_catalog: true
-  kin_score: 60.5
+  kin_score: 61.2
   mcp: *id037
   name: Epic
   slug: epic-systems
@@ -1591,7 +1591,7 @@ providers:
   agent_readiness: 33.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.1
+  kin_score: 74.3
   mcp: *id039
   name: Google Cloud Secret Manager
   slug: google-cloud-secret-manager
@@ -1599,10 +1599,10 @@ providers:
   tags: *id040
   url: /providers/google-cloud-secret-manager/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id041
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -1610,10 +1610,10 @@ providers:
   tags: *id042
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id043
   name: Google sign-in
   slug: google-identity-platform
@@ -1621,10 +1621,10 @@ providers:
   tags: *id044
   url: /providers/google-identity-platform/
 - agent_band: agent-ready
-  agent_readiness: 31.8
-  band: developing
+  agent_readiness: 55.4
+  band: strong
   in_catalog: true
-  kin_score: 49.5
+  kin_score: 60.8
   mcp: *id045
   name: Have I Been Pwned
   slug: have-i-been-pwned
@@ -1632,21 +1632,21 @@ providers:
   tags: *id046
   url: /providers/have-i-been-pwned/
 - agent_band: agent-ready
-  agent_readiness: 42.5
+  agent_readiness: 46.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.7
+  kin_score: 75.2
   mcp: *id047
   name: Health Gorilla
   slug: health-gorilla
   status: profiled
   tags: *id048
   url: /providers/health-gorilla/
-- agent_band: human-only
-  agent_readiness: 0.6
-  band: emerging
+- agent_band: agent-aware
+  agent_readiness: 15.4
+  band: thin
   in_catalog: true
-  kin_score: 12.2
+  kin_score: 30.8
   mcp: *id049
   name: Labcorp
   slug: labcorp
@@ -1654,10 +1654,10 @@ providers:
   tags: *id050
   url: /providers/labcorp/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id051
   name: Microsoft Entra
   slug: microsoft-entra
@@ -1676,10 +1676,10 @@ providers:
   tags: *id054
   url: /providers/nppes/
 - agent_band: agent-ready
-  agent_readiness: 47.1
+  agent_readiness: 46.9
   band: exemplar
   in_catalog: true
-  kin_score: 81.8
+  kin_score: 79.3
   mcp: *id055
   name: Okta
   slug: okta
@@ -1687,10 +1687,10 @@ providers:
   tags: *id056
   url: /providers/okta/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id057
   name: OpenAI
   slug: openai
@@ -1701,7 +1701,7 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 5.9
+  kin_score: 6.4
   mcp: *id059
   name: Quest Diagnostics
   slug: quest-diagnostics
@@ -1709,10 +1709,10 @@ providers:
   tags: *id060
   url: /providers/quest-diagnostics/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: strong
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.7
   mcp: *id061
   name: reCAPTCHA
   slug: google-recaptcha
@@ -1723,7 +1723,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.6
   mcp: *id063
   name: ScriptSure
   slug: scriptsure
@@ -1731,10 +1731,10 @@ providers:
   tags: *id064
   url: /providers/scriptsure/
 - agent_band: agent-native
-  agent_readiness: 44.9
+  agent_readiness: 49.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.3
+  kin_score: 81.9
   mcp: *id065
   name: Snowflake
   slug: snowflake
@@ -1745,7 +1745,7 @@ providers:
   agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 78.2
+  kin_score: 77.0
   mcp: *id067
   name: Stedi
   slug: stedi
@@ -1753,7 +1753,7 @@ providers:
   tags: *id068
   url: /providers/stedi/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -1764,10 +1764,10 @@ providers:
   tags: *id070
   url: /providers/stripe/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id071
   name: Twilio
   slug: twilio
@@ -1775,10 +1775,10 @@ providers:
   tags: *id072
   url: /providers/twilio/
 - agent_band: agent-ready
-  agent_readiness: 30.4
+  agent_readiness: 32.3
   band: strong
   in_catalog: true
-  kin_score: 57.2
+  kin_score: 57.3
   mcp: *id073
   name: Zus Health
   slug: zus

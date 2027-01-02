@@ -79,7 +79,7 @@ integrations:
     agent_readiness: 53.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 60.2
     mcp: &id001
       source: https://github.com/amzn/selling-partner-agentic-toolkit
       status: verified
@@ -107,10 +107,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 28.0
+    agent_readiness: 28.3
     band: developing
     in_catalog: true
-    kin_score: 53.0
+    kin_score: 52.7
     mcp: &id003
       source: https://dev.evernote.com/
       status: documented
@@ -138,10 +138,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 8.5
-    band: thin
+    agent_readiness: 19.5
+    band: emerging
     in_catalog: true
-    kin_score: 30.7
+    kin_score: 24.8
     mcp: &id005
       status: none
     slug: instapaper
@@ -149,7 +149,7 @@ integrations:
     tags: &id006
     - Company
     - Productivity
-    - Read-it-later
+    - Read-it-Later
     - Web Service
     url: /providers/instapaper/
   layer: domain
@@ -168,10 +168,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 0.0
+    agent_readiness: 3.2
     band: emerging
     in_catalog: true
-    kin_score: 20.0
+    kin_score: 21.0
     mcp: &id007
       status: none
     slug: logseq
@@ -198,10 +198,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.8
-    band: strong
+    agent_readiness: 65.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.3
+    kin_score: 78.8
     mcp: &id009
       source: https://developers.notion.com/docs/mcp
       status: verified
@@ -229,10 +229,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.6
-    band: thin
+    agent_readiness: 30.1
+    band: developing
     in_catalog: true
-    kin_score: 34.9
+    kin_score: 50.3
     mcp: &id011
       status: none
     slug: obsidian
@@ -262,7 +262,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.3
+    kin_score: 2.9
     mcp: &id013
       status: none
     slug: pocket
@@ -314,10 +314,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.9
+    agent_readiness: 63.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.1
     mcp: &id017
       source: https://github.com/xdevplatform/xmcp
       status: verified
@@ -345,10 +345,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.4
+    agent_readiness: 40.9
     band: strong
     in_catalog: true
-    kin_score: 65.4
+    kin_score: 66.0
     mcp: &id019
       status: none
     slug: youtube
@@ -376,7 +376,7 @@ providers:
   agent_readiness: 53.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 60.2
   mcp: *id001
   name: Amazon Kindle
   slug: amazon
@@ -384,10 +384,10 @@ providers:
   tags: *id002
   url: /providers/amazon/
 - agent_band: agent-aware
-  agent_readiness: 28.0
+  agent_readiness: 28.3
   band: developing
   in_catalog: true
-  kin_score: 53.0
+  kin_score: 52.7
   mcp: *id003
   name: Evernote
   slug: evernote
@@ -395,10 +395,10 @@ providers:
   tags: *id004
   url: /providers/evernote/
 - agent_band: agent-aware
-  agent_readiness: 8.5
-  band: thin
+  agent_readiness: 19.5
+  band: emerging
   in_catalog: true
-  kin_score: 30.7
+  kin_score: 24.8
   mcp: *id005
   name: Instapaper
   slug: instapaper
@@ -406,10 +406,10 @@ providers:
   tags: *id006
   url: /providers/instapaper/
 - agent_band: human-only
-  agent_readiness: 0.0
+  agent_readiness: 3.2
   band: emerging
   in_catalog: true
-  kin_score: 20.0
+  kin_score: 21.0
   mcp: *id007
   name: Logseq
   slug: logseq
@@ -417,10 +417,10 @@ providers:
   tags: *id008
   url: /providers/logseq/
 - agent_band: agent-ready
-  agent_readiness: 56.8
-  band: strong
+  agent_readiness: 65.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.3
+  kin_score: 78.8
   mcp: *id009
   name: Notion
   slug: notion
@@ -428,10 +428,10 @@ providers:
   tags: *id010
   url: /providers/notion/
 - agent_band: agent-ready
-  agent_readiness: 29.6
-  band: thin
+  agent_readiness: 30.1
+  band: developing
   in_catalog: true
-  kin_score: 34.9
+  kin_score: 50.3
   mcp: *id011
   name: Obsidian
   slug: obsidian
@@ -442,7 +442,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.3
+  kin_score: 2.9
   mcp: *id013
   name: Pocket
   slug: pocket
@@ -461,10 +461,10 @@ providers:
   tags: *id016
   url: null
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   mcp: *id017
   name: X (Twitter)
   slug: x
@@ -472,10 +472,10 @@ providers:
   tags: *id018
   url: /providers/x/
 - agent_band: agent-ready
-  agent_readiness: 41.4
+  agent_readiness: 40.9
   band: strong
   in_catalog: true
-  kin_score: 65.4
+  kin_score: 66.0
   mcp: *id019
   name: YouTube
   slug: youtube

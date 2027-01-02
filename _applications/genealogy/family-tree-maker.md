@@ -39,7 +39,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.0
+    kin_score: 6.4
     mcp: &id001
       status: none
     slug: ancestry
@@ -69,7 +69,7 @@ integrations:
     agent_readiness: 2.8
     band: minimal
     in_catalog: true
-    kin_score: 9.0
+    kin_score: 7.4
     mcp: &id003
       status: none
     slug: familysearch
@@ -97,7 +97,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.0
+  kin_score: 6.4
   mcp: *id001
   name: Ancestry tree sync + hints
   slug: ancestry
@@ -108,7 +108,7 @@ providers:
   agent_readiness: 2.8
   band: minimal
   in_catalog: true
-  kin_score: 9.0
+  kin_score: 7.4
   mcp: *id003
   name: FamilySearch hints
   slug: familysearch

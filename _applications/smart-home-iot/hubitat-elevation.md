@@ -70,7 +70,7 @@ integrations:
     agent_readiness: 53.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 60.2
     mcp: &id001
       source: https://github.com/amzn/selling-partner-agentic-toolkit
       status: verified
@@ -98,10 +98,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -131,7 +131,7 @@ integrations:
     agent_readiness: 12.7
     band: thin
     in_catalog: true
-    kin_score: 33.2
+    kin_score: 34.0
     mcp: &id005
       status: none
     slug: bond-home
@@ -157,11 +157,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 35.6
+    band: developing
     in_catalog: true
-    kin_score: 27.5
+    kin_score: 46.3
     mcp: &id007
       status: none
     slug: ecobee
@@ -188,10 +188,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.5
+    agent_readiness: 30.7
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 48.4
     mcp: &id009
       status: unknown
     slug: google-assistant
@@ -217,11 +217,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.9
+    agent_band: agent-ready
+    agent_readiness: 33.8
     band: thin
     in_catalog: true
-    kin_score: 28.0
+    kin_score: 37.6
     mcp: &id011
       status: unknown
     slug: govee
@@ -248,10 +248,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.7
+    agent_readiness: 41.8
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 47.9
     mcp: &id013
       status: none
     slug: lifx
@@ -281,7 +281,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.5
+    kin_score: 2.8
     mcp: &id015
       status: unknown
     slug: lutron
@@ -308,10 +308,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.2
+    agent_readiness: 29.7
     band: strong
     in_catalog: true
-    kin_score: 58.5
+    kin_score: 55.5
     mcp: &id017
       status: unknown
     slug: rachio
@@ -341,7 +341,7 @@ integrations:
     agent_readiness: 33.4
     band: developing
     in_catalog: true
-    kin_score: 45.1
+    kin_score: 44.9
     mcp: &id019
       status: none
     slug: ring
@@ -371,7 +371,7 @@ integrations:
     agent_readiness: 16.9
     band: thin
     in_catalog: true
-    kin_score: 32.1
+    kin_score: 32.6
     mcp: &id021
       status: none
     slug: sharptools
@@ -397,11 +397,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.4
+    agent_band: agent-aware
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.0
     mcp: &id023
       source: https://shelly-api-docs.shelly.cloud/mcp
       status: verified
@@ -432,7 +432,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 18.3
+    kin_score: 18.7
     mcp: &id025
       status: unknown
     slug: signify
@@ -459,10 +459,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.1
+    agent_readiness: 22.5
     band: thin
     in_catalog: true
-    kin_score: 33.0
+    kin_score: 33.1
     mcp: &id027
       status: none
     slug: sonos
@@ -492,7 +492,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.4
+    kin_score: 10.0
     mcp: &id029
       status: unknown
     slug: tp-link
@@ -519,10 +519,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 20.4
     band: thin
     in_catalog: true
-    kin_score: 30.5
+    kin_score: 37.1
     mcp: &id031
       source: https://github.com/tuya/tuya-mcp-sdk
       status: verified
@@ -549,11 +549,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 33.3
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 45.8
+    band: strong
     in_catalog: true
-    kin_score: 47.3
+    kin_score: 61.1
     mcp: &id033
       status: none
     slug: ubiquiti
@@ -581,7 +581,7 @@ providers:
   agent_readiness: 53.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 60.2
   mcp: *id001
   name: Amazon Alexa
   slug: amazon
@@ -589,10 +589,10 @@ providers:
   tags: *id002
   url: /providers/amazon/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple HomeKit
   slug: apple
@@ -603,18 +603,18 @@ providers:
   agent_readiness: 12.7
   band: thin
   in_catalog: true
-  kin_score: 33.2
+  kin_score: 34.0
   mcp: *id005
   name: Bond (fan / shade bridge)
   slug: bond-home
   status: profiled
   tags: *id006
   url: /providers/bond-home/
-- agent_band: agent-aware
-  agent_readiness: 26.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 35.6
+  band: developing
   in_catalog: true
-  kin_score: 27.5
+  kin_score: 46.3
   mcp: *id007
   name: ecobee
   slug: ecobee
@@ -622,21 +622,21 @@ providers:
   tags: *id008
   url: /providers/ecobee/
 - agent_band: agent-ready
-  agent_readiness: 29.5
+  agent_readiness: 30.7
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 48.4
   mcp: *id009
   name: Google Assistant / Google Home
   slug: google-assistant
   status: profiled
   tags: *id010
   url: /providers/google-assistant/
-- agent_band: agent-aware
-  agent_readiness: 23.9
+- agent_band: agent-ready
+  agent_readiness: 33.8
   band: thin
   in_catalog: true
-  kin_score: 28.0
+  kin_score: 37.6
   mcp: *id011
   name: Govee
   slug: govee
@@ -644,10 +644,10 @@ providers:
   tags: *id012
   url: /providers/govee/
 - agent_band: agent-ready
-  agent_readiness: 30.7
+  agent_readiness: 41.8
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 47.9
   mcp: *id013
   name: LIFX
   slug: lifx
@@ -658,7 +658,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.5
+  kin_score: 2.8
   mcp: *id015
   name: Lutron (Caseta)
   slug: lutron
@@ -666,10 +666,10 @@ providers:
   tags: *id016
   url: /providers/lutron/
 - agent_band: agent-ready
-  agent_readiness: 30.2
+  agent_readiness: 29.7
   band: strong
   in_catalog: true
-  kin_score: 58.5
+  kin_score: 55.5
   mcp: *id017
   name: Rachio
   slug: rachio
@@ -680,7 +680,7 @@ providers:
   agent_readiness: 33.4
   band: developing
   in_catalog: true
-  kin_score: 45.1
+  kin_score: 44.9
   mcp: *id019
   name: Ring
   slug: ring
@@ -691,18 +691,18 @@ providers:
   agent_readiness: 16.9
   band: thin
   in_catalog: true
-  kin_score: 32.1
+  kin_score: 32.6
   mcp: *id021
   name: SharpTools
   slug: sharptools
   status: profiled
   tags: *id022
   url: /providers/sharptools/
-- agent_band: human-only
-  agent_readiness: 4.4
+- agent_band: agent-aware
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.0
   mcp: *id023
   name: Shelly
   slug: shelly
@@ -713,7 +713,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 18.3
+  kin_score: 18.7
   mcp: *id025
   name: Signify (Philips Hue, WiZ)
   slug: signify
@@ -721,10 +721,10 @@ providers:
   tags: *id026
   url: /providers/signify/
 - agent_band: agent-aware
-  agent_readiness: 23.1
+  agent_readiness: 22.5
   band: thin
   in_catalog: true
-  kin_score: 33.0
+  kin_score: 33.1
   mcp: *id027
   name: Sonos
   slug: sonos
@@ -735,7 +735,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.4
+  kin_score: 10.0
   mcp: *id029
   name: TP-Link (Kasa / Tapo)
   slug: tp-link
@@ -743,21 +743,21 @@ providers:
   tags: *id030
   url: /providers/tp-link/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 20.4
   band: thin
   in_catalog: true
-  kin_score: 30.5
+  kin_score: 37.1
   mcp: *id031
   name: Tuya
   slug: tuya
   status: profiled
   tags: *id032
   url: /providers/tuya/
-- agent_band: agent-ready
-  agent_readiness: 33.3
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 45.8
+  band: strong
   in_catalog: true
-  kin_score: 47.3
+  kin_score: 61.1
   mcp: *id033
   name: Ubiquiti UniFi
   slug: ubiquiti

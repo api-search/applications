@@ -2021,12 +2021,12 @@ stack:
       via_parent: Digital Marketing Management
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Clash of Clans
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -2043,12 +2043,12 @@ stack:
       tier: declared
       url: /providers/x/
     - agent_band: agent-native
-      agent_readiness: 57.8
+      agent_readiness: 58.0
       apps:
       - Clash of Clans
       band: exemplar
       in_catalog: true
-      kin_score: 71.5
+      kin_score: 71.8
       mcp: &id001
         source: https://developer.moloco.cloud/docs/mcp-getting-started
         status: verified
@@ -2065,12 +2065,12 @@ stack:
       tier: declared
       url: /providers/moloco/
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 49.0
       apps:
       - Clash of Clans
       band: strong
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 66.0
       mcp:
         status: none
       name: Snap
@@ -2086,12 +2086,12 @@ stack:
       tier: declared
       url: /providers/snapchat/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.3
       apps:
       - Clash of Clans
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 65.5
       mcp:
         source: https://github.com/reddit/devvit-mcp
         status: verified
@@ -2107,13 +2107,34 @@ stack:
       - Reddit
       tier: declared
       url: /providers/reddit/
+    - agent_band: agent-ready
+      agent_readiness: 42.1
+      apps:
+      - Clash of Clans
+      band: strong
+      in_catalog: true
+      kin_score: 62.0
+      mcp:
+        status: none
+      name: Spotify (ads)
+      slug: spotify
+      sources:
+      - https://supercell.com/en/partner-opt-out/
+      status: profiled
+      tags:
+      - Audio
+      - Music
+      - Podcasts
+      - Streaming
+      tier: declared
+      url: /providers/spotify/
     - agent_band: agent-native
       agent_readiness: 53.6
       apps:
       - Clash of Clans
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp: &id013
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -2130,33 +2151,12 @@ stack:
       tier: declared
       url: /providers/amazon/
     - agent_band: agent-ready
-      agent_readiness: 31.2
+      agent_readiness: 39.9
       apps:
       - Clash of Clans
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.2
-      mcp:
-        status: none
-      name: SmartNews (ads)
-      slug: smartnews
-      sources:
-      - https://supercell.com/en/partner-opt-out/
-      status: profiled
-      tags:
-      - Advertising
-      - Company
-      - Consumer
-      - News
-      tier: declared
-      url: /providers/smartnews/
-    - agent_band: agent-ready
-      agent_readiness: 36.5
-      apps:
-      - Clash of Clans
-      band: developing
-      in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: &id005
         status: none
       name: Apple Search Ads
@@ -2172,54 +2172,33 @@ stack:
       tier: declared
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 30.7
       apps:
       - Clash of Clans
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 55.3
       mcp:
         status: none
-      name: Spotify (ads)
-      slug: spotify
+      name: SmartNews (ads)
+      slug: smartnews
       sources:
       - https://supercell.com/en/partner-opt-out/
       status: profiled
       tags:
-      - Audio
-      - Music
-      - Podcasts
-      - Streaming
-      tier: declared
-      url: /providers/spotify/
-    - agent_band: agent-aware
-      agent_readiness: 24.6
-      apps:
-      - Clash of Clans
-      band: developing
-      in_catalog: true
-      kin_score: 47.6
-      mcp:
-        status: none
-      name: remerge (retargeting DSP)
-      slug: remerge
-      sources:
-      - https://supercell.com/en/partner-opt-out/
-      status: profiled
-      tags:
-      - AdTech
       - Advertising
       - Company
-      - Mobile
+      - Consumer
+      - News
       tier: declared
-      url: /providers/remerge/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+      url: /providers/smartnews/
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Clash of Clans
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id003
         status: none
       name: Facebook (ads / pixel)
@@ -2235,12 +2214,33 @@ stack:
       tier: declared
       url: /providers/facebook/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 24.6
       apps:
       - Clash of Clans
       band: developing
       in_catalog: true
-      kin_score: 40.5
+      kin_score: 47.8
+      mcp:
+        status: none
+      name: remerge (retargeting DSP)
+      slug: remerge
+      sources:
+      - https://supercell.com/en/partner-opt-out/
+      status: profiled
+      tags:
+      - AdTech
+      - Advertising
+      - Company
+      - Mobile
+      tier: declared
+      url: /providers/remerge/
+    - agent_band: agent-ready
+      agent_readiness: 37.0
+      apps:
+      - Clash of Clans
+      band: developing
+      in_catalog: true
+      kin_score: 45.5
       mcp:
         status: none
       name: TikTok
@@ -2255,13 +2255,34 @@ stack:
       - TikTok
       tier: declared
       url: /providers/tiktok/
+    - agent_band: agent-ready
+      agent_readiness: 30.4
+      apps:
+      - Clash of Clans
+      band: thin
+      in_catalog: true
+      kin_score: 31.2
+      mcp:
+        status: none
+      name: Naver (ads)
+      slug: naver
+      sources:
+      - https://supercell.com/en/partner-opt-out/
+      status: profiled
+      tags:
+      - Cloud Platform
+      - Maps
+      - Search
+      - Translation
+      tier: declared
+      url: /providers/naver/
     - agent_band: agent-aware
       agent_readiness: 5.3
       apps:
       - Clash of Clans
       band: emerging
       in_catalog: true
-      kin_score: 24.9
+      kin_score: 25.1
       mcp:
         status: none
       name: tvScientific (CTV)
@@ -2282,7 +2303,7 @@ stack:
       - Clash of Clans
       band: emerging
       in_catalog: true
-      kin_score: 17.6
+      kin_score: 16.5
       mcp:
         status: unknown
       name: Influence Mobile
@@ -2324,7 +2345,28 @@ stack:
       - Clash of Clans
       band: emerging
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 12.2
+      mcp:
+        status: none
+      name: Adikteev (retargeting)
+      slug: adikteev
+      sources:
+      - https://supercell.com/en/partner-opt-out/
+      status: profiled
+      tags:
+      - Advertising
+      - Company
+      - Mobile
+      - Retargeting
+      tier: declared
+      url: /providers/adikteev/
+    - agent_band: human-only
+      agent_readiness: 3.2
+      apps:
+      - Clash of Clans
+      band: emerging
+      in_catalog: true
+      kin_score: 12.1
       mcp:
         status: none
       name: adjoe (playtime rewards)
@@ -2348,27 +2390,6 @@ stack:
       kin_score: 11.8
       mcp:
         status: none
-      name: Adikteev (retargeting)
-      slug: adikteev
-      sources:
-      - https://supercell.com/en/partner-opt-out/
-      status: profiled
-      tags:
-      - Advertising
-      - Company
-      - Mobile
-      - Retargeting
-      tier: declared
-      url: /providers/adikteev/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Clash of Clans
-      band: emerging
-      in_catalog: true
-      kin_score: 11.4
-      mcp:
-        status: none
       name: Mistplay (rewarded play UA)
       slug: mistplay
       sources:
@@ -2382,33 +2403,12 @@ stack:
       tier: declared
       url: /providers/mistplay/
     - agent_band: human-only
-      agent_readiness: 0.6
-      apps:
-      - Clash of Clans
-      band: minimal
-      in_catalog: true
-      kin_score: 10.6
-      mcp:
-        status: none
-      name: Naver (ads)
-      slug: naver
-      sources:
-      - https://supercell.com/en/partner-opt-out/
-      status: profiled
-      tags:
-      - Cloud Platform
-      - Maps
-      - Search
-      - Translation
-      tier: declared
-      url: /providers/naver/
-    - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Clash of Clans
       band: minimal
       in_catalog: true
-      kin_score: 7.7
+      kin_score: 7.8
       mcp:
         status: none
       name: AdAction
@@ -2423,6 +2423,27 @@ stack:
       - Monetization
       tier: declared
       url: /providers/adaction/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Clash of Clans
+      band: minimal
+      in_catalog: true
+      kin_score: 7.4
+      mcp:
+        status: unchecked
+      name: Skyflag (offerwall)
+      slug: skyflag
+      sources:
+      - https://supercell.com/en/partner-opt-out/
+      status: profiled
+      tags:
+      - Advertising
+      - Company
+      - Offerwall
+      - Reward Marketing
+      tier: declared
+      url: /providers/skyflag/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
@@ -2468,7 +2489,7 @@ stack:
       - Clash of Clans
       band: minimal
       in_catalog: true
-      kin_score: 3.3
+      kin_score: 3.6
       mcp:
         status: none
       name: DirecTV (advertising)
@@ -2489,7 +2510,7 @@ stack:
       - Clash of Clans
       band: minimal
       in_catalog: true
-      kin_score: 2.5
+      kin_score: 2.6
       mcp:
         status: none
       name: AMoAd (CyberAgent)
@@ -2501,23 +2522,6 @@ stack:
       - Company
       tier: declared
       url: /providers/amoad/
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - Clash of Clans
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: Skyflag (offerwall)
-      slug: skyflag
-      sources:
-      - https://supercell.com/en/partner-opt-out/
-      status: queued for profiling
-      tags: []
-      tier: declared
-      url: null
     - agent_band: null
       agent_readiness: null
       apps:
@@ -2573,7 +2577,7 @@ stack:
       - Subway Surfers
       band: minimal
       in_catalog: true
-      kin_score: 10.2
+      kin_score: 10.4
       mcp: &id017
         status: none
       name: ironSource
@@ -2652,9 +2656,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - Subway Surfers
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 14.1
+      kin_score: 4.5
       mcp:
         status: none
       name: Pangle (ByteDance)
@@ -2669,51 +2673,13 @@ stack:
       - TikTok
       tier: observed
       url: /providers/pangle/
-    - agent_band: agent-native
-      agent_readiness: 57.8
-      apps:
-      - Subway Surfers
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.5
-      mcp: *id001
-      name: Moloco
-      slug: moloco
-      sources:
-      - https://sybogames.com/privacy-policy/
-      status: profiled
-      tags: *id002
-      tier: declared
-      url: /providers/moloco/
-    - agent_band: agent-ready
-      agent_readiness: 47.8
-      apps:
-      - Clash of Clans
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.9
-      mcp:
-        source: https://github.com/google/mcp
-        status: verified
-      name: Google (ads partner, product unnamed)
-      slug: google
-      sources:
-      - https://supercell.com/en/partner-opt-out/
-      status: profiled
-      tags:
-      - Advertising
-      - Cloud
-      - Developers
-      - Google
-      tier: declared
-      url: /providers/google/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 27.4
       apps:
       - Clash of Clans
       band: exemplar
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 76.6
       mcp: &id011
         source: https://github.com/Unity-Technologies/industry-ai-workflows
         status: verified
@@ -2729,13 +2695,51 @@ stack:
       - Real-Time 3D
       tier: declared
       url: /providers/unity/
+    - agent_band: agent-native
+      agent_readiness: 58.0
+      apps:
+      - Subway Surfers
+      band: exemplar
+      in_catalog: true
+      kin_score: 71.8
+      mcp: *id001
+      name: Moloco
+      slug: moloco
+      sources:
+      - https://sybogames.com/privacy-policy/
+      status: profiled
+      tags: *id002
+      tier: declared
+      url: /providers/moloco/
     - agent_band: agent-ready
-      agent_readiness: 36.1
+      agent_readiness: 54.0
+      apps:
+      - Clash of Clans
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.6
+      mcp:
+        source: https://github.com/google/mcp
+        status: verified
+      name: Google (ads partner, product unnamed)
+      slug: google
+      sources:
+      - https://supercell.com/en/partner-opt-out/
+      status: profiled
+      tags:
+      - Advertising
+      - Cloud
+      - Developers
+      - Google
+      tier: declared
+      url: /providers/google/
+    - agent_band: agent-ready
+      agent_readiness: 38.5
       apps:
       - Subway Surfers
       band: strong
       in_catalog: true
-      kin_score: 56.4
+      kin_score: 59.2
       mcp:
         source: https://developers.google.com/ad-manager/api/beta/mcp-server
         status: verified
@@ -2751,13 +2755,13 @@ stack:
       - Creative
       tier: declared
       url: /providers/google-ad-manager/
-    - agent_band: agent-native
-      agent_readiness: 40.5
+    - agent_band: agent-ready
+      agent_readiness: 37.3
       apps:
       - Clash of Clans
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.7
+      kin_score: 55.7
       mcp:
         status: none
       name: Google AdSense
@@ -2766,40 +2770,40 @@ stack:
       - https://supercell.com/en/partner-opt-out/
       status: profiled
       tags:
+      - AD Sense
       - Ad Units
-      - AdSense
       - Advertising
       - Monetization
       tier: declared
       url: /providers/google-adsense/
     - agent_band: agent-aware
-      agent_readiness: 24.6
+      agent_readiness: 22.4
+      apps:
+      - Subway Surfers
+      band: developing
+      in_catalog: true
+      kin_score: 44.7
+      mcp:
+        status: unchecked
+      name: Smaato
+      slug: smaato
+      sources:
+      - https://sybogames.com/privacy-policy/
+      status: profiled
+      tags:
+      - AdTech
+      - Advertising
+      - Company
+      - Mobile Advertising
+      tier: declared
+      url: /providers/smaato/
+    - agent_band: agent-ready
+      agent_readiness: 36.7
       apps:
       - Clash of Clans
       band: developing
       in_catalog: true
-      kin_score: 41.0
-      mcp:
-        status: none
-      name: Vungle
-      slug: vungle
-      sources:
-      - https://supercell.com/en/partner-opt-out/
-      status: profiled
-      tags:
-      - Advertising
-      - Company
-      - Mobile
-      - Monetization
-      tier: declared
-      url: /providers/vungle/
-    - agent_band: agent-ready
-      agent_readiness: 35.5
-      apps:
-      - Clash of Clans
-      band: thin
-      in_catalog: true
-      kin_score: 37.6
+      kin_score: 39.9
       mcp: &id015
         status: none
       name: AppLovin
@@ -2814,13 +2818,34 @@ stack:
       - Mobile
       tier: declared
       url: /providers/applovin/
+    - agent_band: agent-aware
+      agent_readiness: 24.6
+      apps:
+      - Clash of Clans
+      band: thin
+      in_catalog: true
+      kin_score: 39.0
+      mcp:
+        status: none
+      name: Vungle
+      slug: vungle
+      sources:
+      - https://supercell.com/en/partner-opt-out/
+      status: profiled
+      tags:
+      - Advertising
+      - Company
+      - Mobile
+      - Monetization
+      tier: declared
+      url: /providers/vungle/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Subway Surfers
       band: emerging
       in_catalog: true
-      kin_score: 13.2
+      kin_score: 13.4
       mcp:
         status: none
       name: Yandex Ads
@@ -2870,23 +2895,6 @@ stack:
       tags: []
       tier: declared
       url: null
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - Subway Surfers
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: Smaato
-      slug: smaato
-      sources:
-      - https://sybogames.com/privacy-policy/
-      status: queued for profiling
-      tags: []
-      tier: declared
-      url: null
   - capability:
       attribution: API Evangelist extension
       id: AE-160.10.30
@@ -2895,15 +2903,15 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Candy Crush Saga
       - Nakama
       - Subway Surfers
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook Login / Graph friends / Limited Login
       slug: facebook
@@ -2916,13 +2924,13 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Candy Crush Saga
       - Nakama
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: *id005
       name: Sign in with Apple + Game Center identity
       slug: apple
@@ -2934,12 +2942,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Nakama
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in (ID token check)
@@ -2958,9 +2966,9 @@ stack:
       agent_readiness: 22.1
       apps:
       - Nakama
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.5
+      kin_score: 40.3
       mcp: &id007
         status: none
       name: 'Steam (Steamworks partner API: AuthenticateUserTicket, GetFriendList)'
@@ -2976,12 +2984,12 @@ stack:
       tier: observed
       url: /providers/steam/
     - agent_band: agent-native
-      agent_readiness: 47.0
+      agent_readiness: 46.8
       apps:
       - Clash of Clans
       band: exemplar
       in_catalog: true
-      kin_score: 71.3
+      kin_score: 71.5
       mcp:
         source: https://github.com/line/line-bot-mcp-server
         status: verified
@@ -2998,12 +3006,12 @@ stack:
       tier: declared
       url: /providers/line/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 23.9
       apps:
       - Clash of Clans
       band: thin
       in_catalog: true
-      kin_score: 26.2
+      kin_score: 33.5
       mcp:
         status: none
       name: Kakao (account linking + partner)
@@ -3018,23 +3026,28 @@ stack:
       - Payments
       tier: declared
       url: /providers/kakao/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 1.9
       apps:
       - Clash of Clans
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: minimal
+      in_catalog: true
+      kin_score: 7.3
       mcp:
-        status: unchecked
+        source: https://github.com/Tencent/cos-mcp
+        status: verified
       name: QQ (Tencent)
-      slug: tencent
+      slug: tencent-com
       sources:
       - https://supercell.com/en/partner-opt-out/
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Cloud
+      - Company
+      - Gaming
+      - Technology
       tier: declared
-      url: null
+      url: /providers/tencent-com/
   - capability:
       attribution: API Evangelist extension
       id: AE-904
@@ -3044,12 +3057,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Nakama
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: *id005
       name: App Store receipt validation (verifyReceipt)
       slug: apple
@@ -3060,12 +3073,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - Nakama
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp:
         status: none
       name: Google Play purchases/subscriptions validation (androidpublisher v3)
@@ -3080,13 +3093,13 @@ stack:
       - In-App Purchases
       tier: observed
       url: /providers/google-play/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Nakama
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook Instant Games purchases
       slug: facebook
@@ -3097,12 +3110,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 36.6
+      agent_readiness: 41.4
       apps:
       - Nakama
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.2
+      kin_score: 39.7
       mcp:
         status: none
       name: Samsung IAP server API
@@ -3162,12 +3175,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Talo
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: *id005
       name: Game Center
       slug: apple
@@ -3181,9 +3194,9 @@ stack:
       agent_readiness: 22.1
       apps:
       - Talo
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.5
+      kin_score: 40.3
       mcp: *id007
       name: Steamworks (leaderboards, stats, players)
       slug: steam
@@ -3205,9 +3218,9 @@ stack:
       agent_readiness: 22.1
       apps:
       - Mindustry
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 34.5
+      kin_score: 40.3
       mcp: *id007
       name: Steamworks (steamworks4j; Steam build)
       slug: steam
@@ -3243,13 +3256,13 @@ stack:
       via_parent: Game Publishing & Distribution
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Mindustry
       - Unciv
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -3275,13 +3288,13 @@ stack:
       via_parent: Player Engagement
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Mindustry
       - Unciv
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp: &id009
         status: none
       name: Discord Rich Presence (java-discord-rpc)
@@ -3306,12 +3319,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Unciv
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -3336,12 +3349,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Clash of Clans
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -3366,12 +3379,12 @@ stack:
       via_parent: Social Networks & Community
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Clash of Clans
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp: *id009
       name: Discord
       slug: discord
@@ -3395,7 +3408,7 @@ stack:
       - Clash of Clans
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 45.9
       mcp:
         status: none
       name: StreamElements (creator sponsorships)
@@ -3421,13 +3434,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 27.4
       apps:
       - Candy Crush Saga
       - Subway Surfers
       band: exemplar
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 76.6
       mcp: *id011
       name: Unity3d Ads
       slug: unity
@@ -3439,13 +3452,13 @@ stack:
       tier: observed
       url: /providers/unity/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Candy Crush Saga
       - Subway Surfers
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -3468,7 +3481,7 @@ stack:
       - Subway Surfers
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp: *id013
       name: Amazon Advertisement
       slug: amazon
@@ -3479,14 +3492,14 @@ stack:
       tags: *id014
       tier: observed
       url: /providers/amazon/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Candy Crush Saga
       - Subway Surfers
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook Ads
       slug: facebook
@@ -3498,13 +3511,13 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 35.5
+      agent_readiness: 36.7
       apps:
       - Candy Crush Saga
       - Subway Surfers
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 39.9
       mcp: *id015
       name: AppLovin (MAX and SparkLabs)
       slug: applovin
@@ -3516,13 +3529,13 @@ stack:
       tier: observed
       url: /providers/applovin/
     - agent_band: agent-aware
-      agent_readiness: 14.8
+      agent_readiness: 12.4
       apps:
       - Candy Crush Saga
       - Subway Surfers
       band: thin
       in_catalog: true
-      kin_score: 32.1
+      kin_score: 28.8
       mcp:
         status: unknown
       name: PubNative
@@ -3545,7 +3558,7 @@ stack:
       - Subway Surfers
       band: minimal
       in_catalog: true
-      kin_score: 2.0
+      kin_score: 2.2
       mcp:
         status: none
       name: Chartboost
@@ -3564,7 +3577,7 @@ stack:
       - Subway Surfers
       band: strong
       in_catalog: true
-      kin_score: 60.3
+      kin_score: 61.3
       mcp:
         status: none
       name: BidMachine
@@ -3579,13 +3592,13 @@ stack:
       - Mobile Advertising
       tier: observed
       url: /providers/bidmachine-io/
-    - agent_band: agent-aware
-      agent_readiness: 28.5
+    - agent_band: agent-ready
+      agent_readiness: 29.2
       apps:
       - Subway Surfers
       band: thin
       in_catalog: true
-      kin_score: 34.0
+      kin_score: 37.0
       mcp:
         status: none
       name: Appodeal Stack
@@ -3606,7 +3619,7 @@ stack:
       - Candy Crush Saga
       band: minimal
       in_catalog: true
-      kin_score: 10.2
+      kin_score: 10.4
       mcp: *id017
       name: ironSource
       slug: ironsource
@@ -3642,14 +3655,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Candy Crush Saga
       - Clash of Clans
       - Subway Surfers
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id019
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -3667,14 +3680,14 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Candy Crush Saga
       - Subway Surfers
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook Analytics
       slug: facebook
@@ -3686,13 +3699,13 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Candy Crush Saga
       - Clash of Clans
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -3710,12 +3723,12 @@ stack:
       tier: declared
       url: /providers/google-analytics/
     - agent_band: agent-aware
-      agent_readiness: 20.1
+      agent_readiness: 24.4
       apps:
       - Clash of Clans
       band: developing
       in_catalog: true
-      kin_score: 42.3
+      kin_score: 46.7
       mcp:
         source: https://github.com/snowplow/snowplow-cli
         status: verified
@@ -3740,13 +3753,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Clash of Clans
       - Talo
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -3764,13 +3777,13 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Lichess mobile
       - Subway Surfers
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id019
       name: Firebase Crashlytics
       slug: google-firebase
@@ -3782,12 +3795,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 37.0
+      agent_readiness: 38.4
       apps:
       - Talo
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 68.7
       mcp:
         status: none
       name: HyperDX (@hyperdx/node-opentelemetry)
@@ -3830,12 +3843,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Candy Crush Saga
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk (King Care help centre, kingcare.zendesk.com)
@@ -3862,9 +3875,9 @@ stack:
       agent_readiness: 17.5
       apps:
       - Talo
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 31.1
+      kin_score: 41.3
       mcp:
         status: none
       name: hCaptcha
@@ -3880,12 +3893,12 @@ stack:
       tier: observed
       url: /providers/hcaptcha/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Clash of Clans
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -3908,14 +3921,14 @@ stack:
       url: /capabilities/programmatic-sales-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Candy Crush Saga
       - Subway Surfers
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 54.8
       mcp:
         source: https://github.com/IABTechLab/agentic-real-time-framework
         status: verified
@@ -3946,7 +3959,7 @@ stack:
       - Clash of Clans
       band: thin
       in_catalog: true
-      kin_score: 37.1
+      kin_score: 38.8
       mcp:
         status: none
       name: Usercentrics (CMP)
@@ -3970,12 +3983,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 1.9
       apps:
       - Mindustry
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 6.0
       mcp:
         status: none
       name: jsDelivr (mod index, server lists)
@@ -3997,12 +4010,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.9
+      agent_readiness: 49.7
       apps:
       - Subway Surfers
       band: strong
       in_catalog: true
-      kin_score: 65.9
+      kin_score: 65.7
       mcp:
         status: none
       name: Singular
@@ -4026,7 +4039,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Talo
       band: exemplar
@@ -4056,12 +4069,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Lichess mobile
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id019
       name: Firebase Cloud Messaging
       slug: google-firebase
@@ -4080,12 +4093,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Clash of Clans
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -4102,19 +4115,19 @@ stack:
       url: /providers/google-tag-manager/
   layer: common
 summary:
-  coverage_pct: 84.4
+  coverage_pct: 88.3
   declared_only: 42
   distinct_providers: 77
-  in_catalog: 65
+  in_catalog: 68
   mcp:
     documented: 0
     none: 45
-    unchecked: 12
-    verified: 17
-  mcp_verified: 17
-  mean_kin_score: 42.4
+    unchecked: 11
+    verified: 18
+  mcp_verified: 18
+  mean_kin_score: 43.6
   observed: 35
-  queued: 12
+  queued: 9
   reference_apps: 8
 title: 'Mobile & Casual Games (live-ops backend): application blueprint'
 ---

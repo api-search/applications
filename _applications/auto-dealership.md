@@ -2347,7 +2347,7 @@ stack:
       - GetMyAuto
       band: minimal
       in_catalog: true
-      kin_score: 10.8
+      kin_score: 11.0
       mcp: &id003
         status: unknown
       name: Dealertrack
@@ -2365,7 +2365,7 @@ stack:
       tier: declared
       url: /providers/dealertrack/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - AutoRaptor
       - Cox Automotive Deal Central
@@ -2373,7 +2373,7 @@ stack:
       - GetMyAuto
       band: minimal
       in_catalog: true
-      kin_score: 2.6
+      kin_score: 2.9
       mcp:
         status: unchecked
       name: RouteOne
@@ -2391,14 +2391,14 @@ stack:
       tier: declared
       url: /providers/routeone/
     - agent_band: agent-aware
-      agent_readiness: 21.4
+      agent_readiness: 18.3
       apps:
       - Autosoft DMS
       - DealersCloud
       - GetMyAuto
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 15.8
       mcp:
         status: unchecked
       name: CUDL
@@ -2416,13 +2416,13 @@ stack:
       tier: declared
       url: /providers/cudl/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - DealersCloud
       - GetMyAuto
       band: minimal
       in_catalog: true
-      kin_score: 7.6
+      kin_score: 7.9
       mcp:
         status: unchecked
       name: Credit Acceptance
@@ -2439,12 +2439,33 @@ stack:
       tier: declared
       url: /providers/credit-acceptance/
     - agent_band: agent-aware
-      agent_readiness: 28.1
+      agent_readiness: 26.1
       apps:
       - GetMyAuto
       band: developing
       in_catalog: true
-      kin_score: 47.5
+      kin_score: 45.4
+      mcp:
+        status: none
+      name: Chase
+      slug: chase
+      sources:
+      - https://dealers.getmyauto.com/integrations-for-auto-dealers
+      status: profiled
+      tags:
+      - Account Aggregation
+      - Banking
+      - Consent
+      - Credit Cards
+      tier: declared
+      url: /providers/chase/
+    - agent_band: agent-ready
+      agent_readiness: 30.0
+      apps:
+      - GetMyAuto
+      band: developing
+      in_catalog: true
+      kin_score: 45.4
       mcp:
         status: unknown
       name: Upgrade
@@ -2460,33 +2481,12 @@ stack:
       tier: declared
       url: /providers/upgrade/
     - agent_band: agent-aware
-      agent_readiness: 25.7
+      agent_readiness: 17.7
       apps:
       - GetMyAuto
       band: thin
       in_catalog: true
-      kin_score: 34.9
-      mcp:
-        status: none
-      name: Chase
-      slug: chase
-      sources:
-      - https://dealers.getmyauto.com/integrations-for-auto-dealers
-      status: profiled
-      tags:
-      - Account Aggregation
-      - Banking
-      - Consent
-      - Credit Cards
-      tier: declared
-      url: /providers/chase/
-    - agent_band: human-only
-      agent_readiness: 3.1
-      apps:
-      - GetMyAuto
-      band: thin
-      in_catalog: true
-      kin_score: 34.0
+      kin_score: 35.6
       mcp:
         status: none
       name: Capital One
@@ -2502,12 +2502,12 @@ stack:
       tier: declared
       url: /providers/capital-one/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 1.9
       apps:
       - GetMyAuto
       band: emerging
       in_catalog: true
-      kin_score: 18.3
+      kin_score: 19.9
       mcp:
         status: none
       name: Upstart
@@ -2523,12 +2523,12 @@ stack:
       tier: declared
       url: /providers/upstart/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - GetMyAuto
       band: emerging
       in_catalog: true
-      kin_score: 13.5
+      kin_score: 14.1
       mcp:
         status: unchecked
       name: United Auto Credit (UACC)
@@ -2559,7 +2559,7 @@ stack:
       - GetMyAuto
       band: emerging
       in_catalog: true
-      kin_score: 12.4
+      kin_score: 12.9
       mcp:
         status: none
       name: TrueCar
@@ -2583,7 +2583,7 @@ stack:
       - GetMyAuto
       band: thin
       in_catalog: true
-      kin_score: 29.2
+      kin_score: 30.4
       mcp:
         source: https://cargurus.helpscoutdocs.com/article/599-connect-ai-assistants-to-cargurus-with-the-mcp-connector
         status: verified
@@ -2607,7 +2607,7 @@ stack:
       - GetMyAuto
       band: emerging
       in_catalog: true
-      kin_score: 18.5
+      kin_score: 17.4
       mcp:
         status: unchecked
       name: HomeNet (Cox Automotive)
@@ -2630,7 +2630,7 @@ stack:
       - GetMyAuto
       band: minimal
       in_catalog: true
-      kin_score: 3.0
+      kin_score: 3.5
       mcp:
         status: unknown
       name: Autotrader
@@ -2647,13 +2647,13 @@ stack:
       tier: declared
       url: /providers/autotradercom/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - DealersCloud
       - GetMyAuto
       band: minimal
       in_catalog: true
-      kin_score: 1.3
+      kin_score: 1.6
       mcp:
         status: unchecked
       name: Cars.com
@@ -2669,12 +2669,12 @@ stack:
       tier: declared
       url: /providers/cars-com/
     - agent_band: agent-ready
-      agent_readiness: 31.3
+      agent_readiness: 39.7
       apps:
       - GetMyAuto
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.7
+      kin_score: 61.3
       mcp:
         source: https://github.com/eBay/npm-public-api-mcp
         status: verified
@@ -2690,13 +2690,13 @@ stack:
       - Product
       tier: declared
       url: /providers/ebay/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - GetMyAuto
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id007
         status: none
       name: Facebook Marketplace
@@ -2711,13 +2711,13 @@ stack:
       - Fortune 500
       tier: declared
       url: /providers/facebook/
-    - agent_band: agent-aware
-      agent_readiness: 28.4
+    - agent_band: agent-ready
+      agent_readiness: 30.6
       apps:
       - DealersCloud
       band: thin
       in_catalog: true
-      kin_score: 33.6
+      kin_score: 34.3
       mcp: &id001
         status: none
       name: Edmunds
@@ -2738,7 +2738,7 @@ stack:
       - GetMyAuto
       band: emerging
       in_catalog: true
-      kin_score: 23.2
+      kin_score: 23.6
       mcp:
         status: none
       name: Craigslist
@@ -2754,12 +2754,12 @@ stack:
       tier: declared
       url: /providers/craigslist/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - GetMyAuto
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 8.8
       mcp:
         status: unchecked
       name: DealerCarSearch
@@ -2775,12 +2775,12 @@ stack:
       tier: declared
       url: /providers/dealercarsearch/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - DealersCloud
       band: minimal
       in_catalog: true
-      kin_score: 7.8
+      kin_score: 8.7
       mcp:
         status: unchecked
       name: KSL Cars
@@ -2796,12 +2796,12 @@ stack:
       tier: declared
       url: /providers/ksl/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - GetMyAuto
       band: minimal
       in_catalog: true
-      kin_score: 6.4
+      kin_score: 7.5
       mcp:
         status: unchecked
       name: Carsforsale.com
@@ -2851,7 +2851,7 @@ stack:
       - GetMyAuto
       band: minimal
       in_catalog: true
-      kin_score: 10.1
+      kin_score: 10.3
       mcp:
         status: unknown
       name: vAuto
@@ -2868,14 +2868,37 @@ stack:
       - Inventory
       tier: declared
       url: /providers/vauto/
+    - agent_band: human-only
+      agent_readiness: 3.1
+      apps:
+      - AutoHub
+      - GetMyAuto
+      band: emerging
+      in_catalog: true
+      kin_score: 22.8
+      mcp:
+        status: unknown
+      name: Kelley Blue Book
+      slug: kbb
+      sources:
+      - https://dealers.getmyauto.com/integrations-for-auto-dealers
+      - https://www.autohub.io/integrations/
+      status: profiled
+      tags:
+      - Automotive
+      - Car Pricing
+      - Trade-In
+      - Vehicle Valuation
+      tier: declared
+      url: /providers/kbb/
     - agent_band: agent-aware
-      agent_readiness: 21.4
+      agent_readiness: 18.3
       apps:
       - DealerBuilt (LightYear DMS)
       - GetMyAuto
       band: emerging
       in_catalog: true
-      kin_score: 15.5
+      kin_score: 16.4
       mcp:
         status: unchecked
       name: Black Book
@@ -2892,36 +2915,13 @@ stack:
       tier: declared
       url: /providers/black-book/
     - agent_band: human-only
-      agent_readiness: 3.1
-      apps:
-      - AutoHub
-      - GetMyAuto
-      band: emerging
-      in_catalog: true
-      kin_score: 13.3
-      mcp:
-        status: unknown
-      name: Kelley Blue Book
-      slug: kbb
-      sources:
-      - https://dealers.getmyauto.com/integrations-for-auto-dealers
-      - https://www.autohub.io/integrations/
-      status: profiled
-      tags:
-      - Automotive
-      - Car Pricing
-      - Trade-In
-      - Vehicle Valuation
-      tier: declared
-      url: /providers/kbb/
-    - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - AutoHub
       - GetMyAuto
       band: minimal
       in_catalog: true
-      kin_score: 6.0
+      kin_score: 6.1
       mcp:
         status: unchecked
       name: VinCue
@@ -2944,7 +2944,7 @@ stack:
       - GetMyAuto
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp: &id009
         status: unchecked
       name: J.D. Power
@@ -2957,13 +2957,13 @@ stack:
       - Company
       tier: declared
       url: /providers/jd-power/
-    - agent_band: agent-aware
-      agent_readiness: 28.4
+    - agent_band: agent-ready
+      agent_readiness: 30.6
       apps:
       - GetMyAuto
       band: thin
       in_catalog: true
-      kin_score: 33.6
+      kin_score: 34.3
       mcp: *id001
       name: Edmunds
       slug: edmunds
@@ -2974,12 +2974,12 @@ stack:
       tier: declared
       url: /providers/edmunds/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - AutoHub
       band: emerging
       in_catalog: true
-      kin_score: 12.9
+      kin_score: 13.4
       mcp: &id011
         status: unchecked
       name: Manheim Market Report
@@ -3000,7 +3000,7 @@ stack:
       - AutoHub
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.6
       mcp:
         status: unchecked
       name: FirstLook
@@ -3020,14 +3020,14 @@ stack:
       url: /capabilities/dealer-management-system-data-access/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.5
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - AutoHub
       - Cox Automotive Deal Central
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 39.0
+      kin_score: 40.1
       mcp: &id013
         source: https://www.cdkglobal.com/
         status: documented
@@ -3051,7 +3051,7 @@ stack:
       - Cox Automotive Deal Central
       band: thin
       in_catalog: true
-      kin_score: 30.3
+      kin_score: 29.2
       mcp:
         status: unknown
       name: Tekion
@@ -3072,9 +3072,9 @@ stack:
       apps:
       - AutoHub
       - Cox Automotive Deal Central
-      band: minimal
+      band: emerging
       in_catalog: true
-      kin_score: 9.3
+      kin_score: 15.5
       mcp:
         status: unknown
       name: Reynolds & Reynolds
@@ -3091,12 +3091,12 @@ stack:
       tier: declared
       url: /providers/reynolds-reynolds/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - AutoHub
       band: emerging
       in_catalog: true
-      kin_score: 22.9
+      kin_score: 23.4
       mcp:
         status: unchecked
       name: Dominion DMS
@@ -3117,7 +3117,7 @@ stack:
       - AutoHub
       band: emerging
       in_catalog: true
-      kin_score: 11.1
+      kin_score: 12.2
       mcp:
         status: unchecked
       name: Autosoft
@@ -3129,7 +3129,7 @@ stack:
       - Automotive
       - Company
       - Dealership
-      - ManagementSoftware
+      - Management Software
       tier: declared
       url: /providers/autosoft/
     - agent_band: human-only
@@ -3138,7 +3138,7 @@ stack:
       - AutoHub
       band: minimal
       in_catalog: true
-      kin_score: 10.8
+      kin_score: 11.0
       mcp: *id003
       name: Dealertrack DMS
       slug: dealertrack
@@ -3149,12 +3149,12 @@ stack:
       tier: declared
       url: /providers/dealertrack/
     - agent_band: human-only
-      agent_readiness: 3.9
+      agent_readiness: 1.9
       apps:
       - AutoHub
       band: minimal
       in_catalog: true
-      kin_score: 9.6
+      kin_score: 10.7
       mcp:
         status: unchecked
       name: PBS Systems
@@ -3175,7 +3175,7 @@ stack:
       - AutoHub
       band: minimal
       in_catalog: true
-      kin_score: 5.7
+      kin_score: 5.8
       mcp:
         status: none
       name: Auto/Mate
@@ -3208,7 +3208,7 @@ stack:
       - GetMyAuto
       band: emerging
       in_catalog: true
-      kin_score: 18.2
+      kin_score: 20.5
       mcp:
         status: none
       name: CARFAX
@@ -3226,13 +3226,13 @@ stack:
       tier: declared
       url: /providers/carfax/
     - agent_band: agent-ready
-      agent_readiness: 39.4
+      agent_readiness: 38.9
       apps:
       - AutoHub
       - GetMyAuto
       band: strong
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 61.9
       mcp: &id005
         status: none
       name: AutoCheck (Experian)
@@ -3254,7 +3254,7 @@ stack:
       - GetMyAuto
       band: minimal
       in_catalog: true
-      kin_score: 7.6
+      kin_score: 8.1
       mcp:
         status: unchecked
       name: NMVTIS
@@ -3286,7 +3286,7 @@ stack:
       - GetMyAuto
       band: minimal
       in_catalog: true
-      kin_score: 6.8
+      kin_score: 7.2
       mcp:
         status: unchecked
       name: 700Credit
@@ -3304,12 +3304,12 @@ stack:
       tier: declared
       url: /providers/700credit/
     - agent_band: agent-ready
-      agent_readiness: 39.4
+      agent_readiness: 38.9
       apps:
       - GetMyAuto
       band: strong
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 61.9
       mcp: *id005
       name: Experian
       slug: experian
@@ -3325,7 +3325,7 @@ stack:
       - GetMyAuto
       band: developing
       in_catalog: true
-      kin_score: 47.1
+      kin_score: 46.8
       mcp:
         status: none
       name: Equifax
@@ -3341,12 +3341,12 @@ stack:
       tier: declared
       url: /providers/equifax/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 30.0
       apps:
       - GetMyAuto
       band: thin
       in_catalog: true
-      kin_score: 28.0
+      kin_score: 28.9
       mcp:
         status: unknown
       name: TransUnion
@@ -3376,7 +3376,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: emerging
       in_catalog: true
-      kin_score: 15.3
+      kin_score: 15.6
       mcp:
         status: unknown
       name: Xtime
@@ -3399,7 +3399,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: minimal
       in_catalog: true
-      kin_score: 6.1
+      kin_score: 7.2
       mcp:
         status: unchecked
       name: Dynatron (KEEPS)
@@ -3416,10 +3416,10 @@ stack:
       tier: declared
       url: /providers/dynatron/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Autosoft DMS
-      band: emerging
+      band: minimal
       in_catalog: true
       kin_score: 11.1
       mcp:
@@ -3431,9 +3431,9 @@ stack:
       status: profiled
       tags:
       - Automotive
-      - DealerTech
+      - Dealer Tech
       - Software-as-a-Service
-      - VehicleReconditioning
+      - Vehicle Reconditioning
       tier: declared
       url: /providers/recon-advisor/
     - agent_band: agent-aware
@@ -3442,7 +3442,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: minimal
       in_catalog: true
-      kin_score: 7.3
+      kin_score: 7.6
       mcp:
         status: unchecked
       name: AutoLoop
@@ -3457,13 +3457,13 @@ stack:
       - Marketing
       tier: declared
       url: /providers/autoloop/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 18.3
       apps:
       - DealersCloud
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.9
       mcp:
         status: unknown
       name: Carketa
@@ -3483,14 +3483,14 @@ stack:
       url: /capabilities/ancillary-add-on-product-management/
       via_parent: null
     providers:
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 19.4
       apps:
       - Autosoft DMS
       - DealerBuilt (LightYear DMS)
       band: minimal
       in_catalog: true
-      kin_score: 7.6
+      kin_score: 8.0
       mcp:
         status: unknown
       name: StoneEagle F&I
@@ -3513,7 +3513,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.6
       mcp:
         status: unchecked
       name: Darwin Automotive
@@ -3527,12 +3527,12 @@ stack:
       tier: declared
       url: /providers/darwin-automotive/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Autosoft DMS
       band: minimal
       in_catalog: true
-      kin_score: 7.9
+      kin_score: 8.2
       mcp:
         status: unchecked
       name: Vision Menu
@@ -3544,7 +3544,7 @@ stack:
       - Automotive
       - Company
       - Dealership
-      - DigitalMenu
+      - Digital Menu
       tier: declared
       url: /providers/vision-menu/
   - capability:
@@ -3561,7 +3561,7 @@ stack:
       - Cox Automotive Deal Central
       band: developing
       in_catalog: true
-      kin_score: 49.5
+      kin_score: 49.0
       mcp:
         status: none
       name: Hyundai
@@ -3582,7 +3582,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: emerging
       in_catalog: true
-      kin_score: 13.6
+      kin_score: 14.0
       mcp:
         status: unknown
       name: JLR
@@ -3603,7 +3603,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: minimal
       in_catalog: true
-      kin_score: 7.1
+      kin_score: 7.6
       mcp:
         status: none
       name: Subaru of America
@@ -3624,7 +3624,7 @@ stack:
       - Cox Automotive Deal Central
       band: minimal
       in_catalog: true
-      kin_score: 4.1
+      kin_score: 4.6
       mcp:
         status: unknown
       name: Mazda
@@ -3645,13 +3645,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - DealersCloud
       - GetMyAuto
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3668,13 +3668,13 @@ stack:
       - Google
       tier: declared
       url: /providers/google/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - DealersCloud
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id007
       name: Facebook
       slug: facebook
@@ -3685,12 +3685,12 @@ stack:
       tier: declared
       url: /providers/facebook/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Autosoft DMS
       band: minimal
       in_catalog: true
-      kin_score: 9.1
+      kin_score: 9.5
       mcp:
         status: unchecked
       name: Auction123
@@ -3714,13 +3714,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Autosoft DMS
       - DealerBuilt (LightYear DMS)
       band: minimal
       in_catalog: true
-      kin_score: 8.7
+      kin_score: 9.8
       mcp:
         status: unchecked
       name: OEConnection
@@ -3736,13 +3736,13 @@ stack:
       - Software
       tier: declared
       url: /providers/oeconnection/
-    - agent_band: agent-aware
-      agent_readiness: 17.8
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - DealerBuilt (LightYear DMS)
       band: emerging
       in_catalog: true
-      kin_score: 19.1
+      kin_score: 20.0
       mcp:
         status: unchecked
       name: Revolution Parts
@@ -3789,7 +3789,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp: *id009
       name: J.D. Power
       slug: jd-power
@@ -3806,7 +3806,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: minimal
       in_catalog: true
-      kin_score: 7.8
+      kin_score: 8.2
       mcp:
         status: unchecked
       name: Urban Science
@@ -3836,7 +3836,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: emerging
       in_catalog: true
-      kin_score: 21.4
+      kin_score: 22.1
       mcp:
         status: unknown
       name: SiriusXM
@@ -3860,13 +3860,13 @@ stack:
       url: /capabilities/market-data-comparable-curation/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 5.6
+    - agent_band: human-only
+      agent_readiness: 3.7
       apps:
       - AutoHub
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 26.4
+      kin_score: 24.3
       mcp:
         status: none
       name: ACV MAX
@@ -3882,12 +3882,12 @@ stack:
       tier: declared
       url: /providers/acv-auctions/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - AutoHub
       band: minimal
       in_catalog: true
-      kin_score: 6.4
+      kin_score: 6.7
       mcp:
         status: unchecked
       name: DealersLink
@@ -3911,12 +3911,12 @@ stack:
       via_parent: Marketplaces
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - GetMyAuto
       band: emerging
       in_catalog: true
-      kin_score: 12.9
+      kin_score: 13.4
       mcp: *id011
       name: Manheim
       slug: manheim
@@ -3935,12 +3935,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.8
+      agent_readiness: 31.6
       apps:
       - DealerBuilt (LightYear DMS)
       band: developing
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 50.3
       mcp:
         status: none
       name: Deal Central (Cox Automotive)
@@ -3998,7 +3998,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: emerging
       in_catalog: true
-      kin_score: 12.2
+      kin_score: 12.5
       mcp:
         status: unchecked
       name: VinSolutions
@@ -4022,7 +4022,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: thin
       in_catalog: true
-      kin_score: 28.4
+      kin_score: 28.7
       mcp:
         status: unknown
       name: DealerSocket
@@ -4038,13 +4038,13 @@ stack:
       - Dealership
       tier: declared
       url: /providers/dealersocket/
-    - agent_band: agent-aware
-      agent_readiness: 26.5
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - DealerBuilt (LightYear DMS)
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 39.0
+      kin_score: 40.1
       mcp: *id013
       name: Elead (CDK)
       slug: cdk-global
@@ -4060,7 +4060,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: emerging
       in_catalog: true
-      kin_score: 20.2
+      kin_score: 21.1
       mcp:
         status: unchecked
       name: DriveCentric
@@ -4076,12 +4076,12 @@ stack:
       tier: declared
       url: /providers/drivecentric/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Autosoft DMS
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 4.6
       mcp:
         status: unchecked
       name: DealerMine
@@ -4105,12 +4105,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 54.3
+      agent_readiness: 56.2
       apps:
       - DealerBuilt (LightYear DMS)
       band: developing
       in_catalog: true
-      kin_score: 53.9
+      kin_score: 54.2
       mcp:
         status: none
       name: AutoFi
@@ -4131,7 +4131,7 @@ stack:
       - Cox Automotive Deal Central
       band: developing
       in_catalog: true
-      kin_score: 46.8
+      kin_score: 46.6
       mcp:
         status: none
       name: Dealer.com
@@ -4152,7 +4152,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: emerging
       in_catalog: true
-      kin_score: 18.6
+      kin_score: 17.6
       mcp:
         status: unchecked
       name: LotLinx
@@ -4167,13 +4167,13 @@ stack:
       - VIN Performance Platform
       tier: declared
       url: /providers/lotlinx/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 18.3
       apps:
       - DealerBuilt (LightYear DMS)
       band: emerging
       in_catalog: true
-      kin_score: 13.9
+      kin_score: 14.1
       mcp:
         status: unknown
       name: CarNow
@@ -4213,17 +4213,17 @@ stack:
       tags:
       - Embedded Payments
       - Merchant Solutions
-      - PayFac as a Service
+      - PayFac-as-a-Service
       - Vertical SaaS
       tier: declared
       url: /providers/xplor-pay/
     - agent_band: agent-aware
-      agent_readiness: 22.0
+      agent_readiness: 25.1
       apps:
       - DealerBuilt (LightYear DMS)
       band: thin
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 29.3
       mcp:
         source: https://github.com/globalpayments/mcp-server
         status: verified
@@ -4240,12 +4240,12 @@ stack:
       tier: declared
       url: /providers/global-payments/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - DealerBuilt (LightYear DMS)
       band: emerging
       in_catalog: true
-      kin_score: 17.7
+      kin_score: 18.0
       mcp:
         status: unchecked
       name: REPAY
@@ -4269,12 +4269,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.5
+      agent_readiness: 20.7
       apps:
       - DealerBuilt (LightYear DMS)
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.8
+      kin_score: 40.0
       mcp:
         status: none
       name: TruVideo
@@ -4295,7 +4295,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: emerging
       in_catalog: true
-      kin_score: 23.6
+      kin_score: 14.8
       mcp:
         status: unknown
       name: Kenect
@@ -4316,7 +4316,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         status: unchecked
       name: CallRevu
@@ -4336,13 +4336,13 @@ stack:
       url: /capabilities/dealer-management-system-data-access/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.5
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - DealerBuilt (LightYear DMS)
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 39.0
+      kin_score: 40.1
       mcp: *id013
       name: Digital Motorworks (CDK)
       slug: cdk-global
@@ -4352,13 +4352,13 @@ stack:
       tags: *id014
       tier: declared
       url: /providers/cdk-global/
-    - agent_band: agent-aware
-      agent_readiness: 17.8
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - DealerBuilt (LightYear DMS)
       band: emerging
       in_catalog: true
-      kin_score: 13.5
+      kin_score: 13.8
       mcp:
         status: unchecked
       name: Authenticom (DealerVault)
@@ -4387,7 +4387,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: thin
       in_catalog: true
-      kin_score: 35.7
+      kin_score: 34.3
       mcp:
         status: unchecked
       name: Widewail
@@ -4408,7 +4408,7 @@ stack:
       - DealerBuilt (LightYear DMS)
       band: emerging
       in_catalog: true
-      kin_score: 19.2
+      kin_score: 19.6
       mcp:
         status: none
       name: Broadly
@@ -4432,12 +4432,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - GetMyAuto
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -4462,12 +4462,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - AutoRaptor
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -4491,13 +4491,13 @@ stack:
       url: /capabilities/qualified-electronic-signatures-trust-services/
       via_parent: null
     providers:
-    - agent_band: human-only
-      agent_readiness: 4.3
+    - agent_band: agent-aware
+      agent_readiness: 5.3
       apps:
       - DealerSocket
       band: minimal
       in_catalog: true
-      kin_score: 8.9
+      kin_score: 10.2
       mcp:
         status: unchecked
       name: Vision Dealer Solutions (vSignature)
@@ -4524,7 +4524,7 @@ summary:
     unchecked: 42
     verified: 6
   mcp_verified: 6
-  mean_kin_score: 20.3
+  mean_kin_score: 21.2
   observed: 0
   queued: 3
   reference_apps: 8

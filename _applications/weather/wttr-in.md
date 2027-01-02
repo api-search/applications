@@ -60,7 +60,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 4.3
     mcp: &id001
       status: none
     slug: locationiq
@@ -85,11 +85,11 @@ integrations:
     via_parent: Device & IP Location
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.7
+    agent_band: agent-ready
+    agent_readiness: 28.6
     band: thin
     in_catalog: true
-    kin_score: 31.5
+    kin_score: 33.9
     mcp: &id003
       status: none
     slug: maxmind
@@ -116,10 +116,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 44.6
     mcp: &id005
       status: none
     slug: nominatim
@@ -149,7 +149,7 @@ integrations:
     agent_readiness: 1.7
     band: minimal
     in_catalog: true
-    kin_score: 8.5
+    kin_score: 9.0
     mcp: &id007
       source: https://github.com/OpenCageData/opencage-geocoding-mcp
       status: verified
@@ -203,18 +203,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 4.3
   mcp: *id001
   name: LocationIQ
   slug: locationiq
   status: profiled
   tags: *id002
   url: /providers/locationiq/
-- agent_band: agent-aware
-  agent_readiness: 23.7
+- agent_band: agent-ready
+  agent_readiness: 28.6
   band: thin
   in_catalog: true
-  kin_score: 31.5
+  kin_score: 33.9
   mcp: *id003
   name: MaxMind GeoLite2
   slug: maxmind
@@ -222,10 +222,10 @@ providers:
   tags: *id004
   url: /providers/maxmind/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 44.6
   mcp: *id005
   name: Nominatim
   slug: nominatim
@@ -236,7 +236,7 @@ providers:
   agent_readiness: 1.7
   band: minimal
   in_catalog: true
-  kin_score: 8.5
+  kin_score: 9.0
   mcp: *id007
   name: OpenCage
   slug: opencage

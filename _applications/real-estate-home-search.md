@@ -1392,12 +1392,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 21.3
+      agent_readiness: 20.8
       apps:
       - Flathunter
       band: strong
       in_catalog: true
-      kin_score: 57.8
+      kin_score: 56.1
       mcp:
         status: none
       name: ImmobilienScout24
@@ -1412,34 +1412,13 @@ stack:
       - Real Estate
       tier: observed
       url: /providers/immobilienscout24/
-    - agent_band: agent-aware
-      agent_readiness: 20.4
+    - agent_band: agent-ready
+      agent_readiness: 38.0
       apps:
       - Flathunter
       band: thin
       in_catalog: true
-      kin_score: 29.7
-      mcp:
-        status: none
-      name: Kleinanzeigen
-      slug: kleinanzeigen
-      sources:
-      - https://api.github.com/repos/flathunters/flathunter/contents/flathunter/crawler
-      status: profiled
-      tags:
-      - Classifieds
-      - FreeAds
-      - Germany
-      - Marketplace
-      tier: observed
-      url: /providers/kleinanzeigen/
-    - agent_band: agent-aware
-      agent_readiness: 15.7
-      apps:
-      - Flathunter
-      band: emerging
-      in_catalog: true
-      kin_score: 23.9
+      kin_score: 34.1
       mcp:
         status: unknown
       name: Immowelt
@@ -1455,12 +1434,54 @@ stack:
       tier: observed
       url: /providers/immowelt/
     - agent_band: agent-aware
+      agent_readiness: 20.4
+      apps:
+      - Flathunter
+      band: thin
+      in_catalog: true
+      kin_score: 28.6
+      mcp:
+        status: none
+      name: Kleinanzeigen
+      slug: kleinanzeigen
+      sources:
+      - https://api.github.com/repos/flathunters/flathunter/contents/flathunter/crawler
+      status: profiled
+      tags:
+      - Classifieds
+      - Free Ads
+      - Germany
+      - Marketplace
+      tier: observed
+      url: /providers/kleinanzeigen/
+    - agent_band: agent-aware
+      agent_readiness: 14.8
+      apps:
+      - HomeHarvest
+      band: emerging
+      in_catalog: true
+      kin_score: 17.4
+      mcp:
+        status: unknown
+      name: Realtor.com
+      slug: realtor-com
+      sources:
+      - https://raw.githubusercontent.com/Bunsly/HomeHarvest/master/README.md
+      status: profiled
+      tags:
+      - Housing
+      - MLS
+      - Property Listings
+      - Real Estate
+      tier: observed
+      url: /providers/realtor-com/
+    - agent_band: agent-aware
       agent_readiness: 7.7
       apps:
       - Flathunter
       band: emerging
       in_catalog: true
-      kin_score: 15.6
+      kin_score: 15.7
       mcp:
         status: none
       name: Immobiliare.it
@@ -1481,7 +1502,7 @@ stack:
       - Flathunter
       band: emerging
       in_catalog: true
-      kin_score: 13.2
+      kin_score: 12.1
       mcp:
         status: unknown
       name: Subito.it
@@ -1502,7 +1523,7 @@ stack:
       - Flathunter
       band: minimal
       in_catalog: true
-      kin_score: 5.2
+      kin_score: 5.5
       mcp:
         status: unknown
       name: VRM Immo
@@ -1520,31 +1541,31 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
-      - HomeHarvest
+      - Flathunter
       band: minimal
       in_catalog: true
-      kin_score: 3.0
+      kin_score: 4.5
       mcp:
-        status: unknown
-      name: Realtor.com
-      slug: realtor-com
+        status: unchecked
+      name: idealista
+      slug: idealista
       sources:
-      - https://raw.githubusercontent.com/Bunsly/HomeHarvest/master/README.md
+      - https://api.github.com/repos/flathunters/flathunter/contents/flathunter/crawler
       status: profiled
       tags:
-      - Housing
-      - MLS
-      - Property Listings
+      - Company
+      - Europe
+      - Marketplace
       - Real Estate
       tier: observed
-      url: /providers/realtor-com/
+      url: /providers/idealista/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Flathunter
       band: minimal
       in_catalog: true
-      kin_score: 2.6
+      kin_score: 2.9
       mcp:
         status: unknown
       name: WG-Gesucht
@@ -1559,30 +1580,13 @@ stack:
       - Rentals
       tier: observed
       url: /providers/wg-gesucht/
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - Flathunter
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: idealista
-      slug: idealista
-      sources:
-      - https://api.github.com/repos/flathunters/flathunter/contents/flathunter/crawler
-      status: queued for profiling
-      tags: []
-      tier: observed
-      url: null
-    - agent_band: human-only
-      agent_readiness: 4.4
+    - agent_band: agent-aware
+      agent_readiness: 19.2
       apps:
       - Redfin
       band: emerging
       in_catalog: true
-      kin_score: 18.5
+      kin_score: 18.7
       mcp:
         status: unknown
       name: FSBO.com
@@ -1603,7 +1607,7 @@ stack:
       - Redfin
       band: minimal
       in_catalog: true
-      kin_score: 4.5
+      kin_score: 4.6
       mcp:
         status: unknown
       name: Fizber.com
@@ -1626,34 +1630,13 @@ stack:
       url: /capabilities/customer-relationship-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 18.0
-      apps:
-      - Real Geeks
-      band: thin
-      in_catalog: true
-      kin_score: 38.9
-      mcp:
-        status: unknown
-      name: kvCORE (BoldTrail)
-      slug: kvcore
-      sources:
-      - https://www.realgeeks.com/integrations/
-      status: profiled
-      tags:
-      - CRM
-      - Company
-      - Real Estate
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/kvcore/
     - agent_band: agent-ready
-      agent_readiness: 37.0
+      agent_readiness: 40.8
       apps:
       - Real Geeks
       band: thin
       in_catalog: true
-      kin_score: 36.8
+      kin_score: 37.2
       mcp:
         status: unknown
       name: KW Command
@@ -1668,6 +1651,27 @@ stack:
       - United States
       tier: declared
       url: /providers/keller-williams/
+    - agent_band: agent-aware
+      agent_readiness: 18.0
+      apps:
+      - Real Geeks
+      band: thin
+      in_catalog: true
+      kin_score: 35.9
+      mcp:
+        status: unknown
+      name: kvCORE (BoldTrail)
+      slug: kvcore
+      sources:
+      - https://www.realgeeks.com/integrations/
+      status: profiled
+      tags:
+      - CRM
+      - Company
+      - Real Estate
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/kvcore/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -1699,7 +1703,7 @@ stack:
       - Redfin
       band: minimal
       in_catalog: true
-      kin_score: 1.7
+      kin_score: 1.8
       mcp:
         status: unknown
       name: Rocket Mortgage (Rocket Companies)
@@ -1725,15 +1729,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Realtor.com
       - Redfin
       - Rightmove
       - Zillow
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1752,7 +1756,7 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-aware
-      agent_readiness: 12.0
+      agent_readiness: 26.8
       apps:
       - Realtor.com
       - Redfin
@@ -1760,7 +1764,7 @@ stack:
       - Zillow
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 21.6
       mcp:
         status: none
       name: Comscore
@@ -1778,14 +1782,14 @@ stack:
       tier: observed
       url: /providers/comscore/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Redfin
       - Rightmove
       - Zillow
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -1803,15 +1807,15 @@ stack:
       - Metrics
       tier: observed
       url: /providers/google-analytics/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Realtor.com
       - Redfin
       - Zillow
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id003
         status: none
       name: Facebook Analytics
@@ -1834,7 +1838,7 @@ stack:
       - Realtor.com
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -1858,14 +1862,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Realtor.com
       - Redfin
       - Rightmove
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase (Crashlytics)
       slug: google-firebase
@@ -1878,12 +1882,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Zillow
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -1900,12 +1904,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Realtor.com
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -1927,7 +1931,7 @@ stack:
       - Rightmove
       band: developing
       in_catalog: true
-      kin_score: 45.8
+      kin_score: 46.3
       mcp:
         source: https://docs.luciq.ai/product-guides-and-integrations/product-guides/ai-features.md
         status: documented
@@ -1952,13 +1956,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Realtor.com
       - Redfin
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -1976,30 +1980,12 @@ stack:
       tier: observed
       url: /providers/appsflyer/
     - agent_band: agent-aware
-      agent_readiness: 21.9
-      apps:
-      - Redfin
-      band: thin
-      in_catalog: true
-      kin_score: 33.8
-      mcp:
-        status: none
-      name: Branch
-      slug: branch-io
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.redfin.android/latest/
-      status: profiled
-      tags:
-      - Company
-      tier: observed
-      url: /providers/branch-io/
-    - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 18.7
       apps:
       - Zillow
       band: thin
       in_catalog: true
-      kin_score: 30.9
+      kin_score: 31.0
       mcp:
         status: none
       name: Adjust
@@ -2014,6 +2000,24 @@ stack:
       - Measurements
       tier: observed
       url: /providers/adjust/
+    - agent_band: agent-aware
+      agent_readiness: 21.9
+      apps:
+      - Redfin
+      band: thin
+      in_catalog: true
+      kin_score: 31.0
+      mcp:
+        status: none
+      name: Branch
+      slug: branch-io
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.redfin.android/latest/
+      status: profiled
+      tags:
+      - Company
+      tier: observed
+      url: /providers/branch-io/
   - capability:
       attribution: Turbo EA
       id: BC-400.60
@@ -2022,15 +2026,15 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Realtor.com
       - Redfin
       - Zillow
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook Share
       slug: facebook
@@ -2051,13 +2055,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Realtor.com
       - Zillow
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -2079,7 +2083,7 @@ stack:
       - Realtor.com
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -2103,15 +2107,15 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Realtor.com
       - Redfin
       - Zillow
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook Login
       slug: facebook
@@ -2132,14 +2136,14 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Redfin
       - Rightmove
       - Zillow
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -2165,12 +2169,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Real Geeks
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -2186,12 +2190,12 @@ stack:
       tier: declared
       url: /providers/mailchimp/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 33.3
       apps:
       - Real Geeks
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 64.4
       mcp:
         status: none
       name: Constant Contact
@@ -2215,12 +2219,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.2
+      agent_readiness: 36.2
       apps:
       - Real Geeks
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 60.5
       mcp:
         source: https://docs.cloud.google.com/mcp/supported-products
         status: verified
@@ -2237,12 +2241,12 @@ stack:
       tier: declared
       url: /providers/google-people/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Real Geeks
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Contacts
@@ -2266,12 +2270,12 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Flathunter
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2288,12 +2292,12 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 27.3
       apps:
       - Flathunter
       band: thin
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 38.6
       mcp:
         source: https://github.com/mattermost/mmctl-mcp
         status: verified
@@ -2323,7 +2327,7 @@ stack:
       - Real Geeks
       band: emerging
       in_catalog: true
-      kin_score: 22.5
+      kin_score: 22.8
       mcp:
         status: unknown
       name: Dubb
@@ -2343,13 +2347,13 @@ stack:
       url: /capabilities/customer-feedback-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.5
+    - agent_band: agent-ready
+      agent_readiness: 33.7
       apps:
       - Zillow
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 40.0
+      kin_score: 58.2
       mcp:
         status: none
       name: Apptentive (Alchemer Mobile)
@@ -2373,12 +2377,12 @@ stack:
       via_parent: Digital Marketing Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 61.0
+      agent_readiness: 64.3
       apps:
       - Real Geeks
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.6
+      kin_score: 67.5
       mcp:
         source: https://docs.thanks.io/thanks-io-mcp-server
         status: verified
@@ -2402,13 +2406,13 @@ stack:
       url: /capabilities/feature-flag-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.9
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - Zillow
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 44.4
       mcp:
         status: none
       name: Split (Harness FME)
@@ -2431,13 +2435,13 @@ stack:
       url: /capabilities/location-mapping/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.8
+    - agent_band: agent-ready
+      agent_readiness: 48.8
       apps:
       - Zillow
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 56.5
       mcp:
         source: https://mcp.radar.com/mcp
         status: verified
@@ -2462,12 +2466,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.4
+      agent_readiness: 39.1
       apps:
       - Flathunter
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 69.3
       mcp:
         source: https://firebase.google.com/docs/cli/mcp-server
         status: verified
@@ -2492,12 +2496,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 61.6
+      agent_readiness: 62.8
       apps:
       - Realtor.com
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.6
       mcp:
         source: https://support.optimizely.com/hc/en-us/articles/45320607594893
         status: documented
@@ -2521,13 +2525,13 @@ stack:
       url: /capabilities/programmatic-sales-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Realtor.com
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 54.8
       mcp:
         source: https://github.com/IABTechLab/agentic-real-time-framework
         status: verified
@@ -2557,7 +2561,7 @@ stack:
       - Zillow
       band: thin
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 30.2
       mcp:
         source: https://github.com/urbanairship/agent-tools
         status: verified
@@ -2582,12 +2586,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Flathunter
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -2612,12 +2616,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Real Geeks
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -2645,7 +2649,7 @@ stack:
       - Flathunter
       band: emerging
       in_catalog: true
-      kin_score: 13.6
+      kin_score: 13.4
       mcp:
         status: unknown
       name: ImageTyperz
@@ -2669,12 +2673,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Flathunter
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram Bot API
@@ -2691,19 +2695,19 @@ stack:
       url: /providers/telegram/
   layer: common
 summary:
-  coverage_pct: 95.8
+  coverage_pct: 97.9
   declared_only: 14
   distinct_providers: 48
-  in_catalog: 46
+  in_catalog: 47
   mcp:
     documented: 2
     none: 17
     unchecked: 2
     verified: 15
   mcp_verified: 15
-  mean_kin_score: 44.0
+  mean_kin_score: 45.6
   observed: 34
-  queued: 2
+  queued: 1
   reference_apps: 7
 title: 'Real Estate & Home Search: application blueprint'
 ---

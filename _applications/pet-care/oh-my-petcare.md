@@ -36,10 +36,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id001
       status: none
     slug: telegram
@@ -65,11 +65,11 @@ integrations:
     via_parent: SMS & Messaging Apps
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.6
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 36.0
+    band: strong
     in_catalog: true
-    kin_score: 45.1
+    kin_score: 55.3
     mcp: &id003
       status: none
     slug: wechat
@@ -94,21 +94,21 @@ noindex: false
 permalink: /applications/pet-care/oh-my-petcare/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id001
   name: Telegram
   slug: telegram
   status: profiled
   tags: *id002
   url: /providers/telegram/
-- agent_band: agent-aware
-  agent_readiness: 23.6
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 36.0
+  band: strong
   in_catalog: true
-  kin_score: 45.1
+  kin_score: 55.3
   mcp: *id003
   name: WeChat
   slug: wechat

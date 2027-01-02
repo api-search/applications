@@ -56,9 +56,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 18.6
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 25.8
+    kin_score: 27.6
     mcp: &id001
       status: none
     slug: airbrake
@@ -84,11 +84,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id003
       status: none
     slug: facebook
@@ -115,10 +115,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id005
       status: none
     slug: google-identity-platform
@@ -171,10 +171,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.9
+    agent_readiness: 63.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.1
     mcp: &id009
       source: https://github.com/xdevplatform/xmcp
       status: verified
@@ -201,20 +201,20 @@ permalink: /applications/civic-government-services/consul-democracy/
 providers:
 - agent_band: agent-aware
   agent_readiness: 18.6
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 25.8
+  kin_score: 27.6
   mcp: *id001
   name: Airbrake
   slug: airbrake
   status: profiled
   tags: *id002
   url: /providers/airbrake/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id003
   name: Facebook
   slug: facebook
@@ -222,10 +222,10 @@ providers:
   tags: *id004
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id005
   name: Google sign-in
   slug: google-identity-platform
@@ -244,10 +244,10 @@ providers:
   tags: *id008
   url: null
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   mcp: *id009
   name: Twitter
   slug: x

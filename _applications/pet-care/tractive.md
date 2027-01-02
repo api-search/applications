@@ -86,10 +86,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id005
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -117,10 +117,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id009
       status: none
     slug: google-tag-manager
@@ -150,7 +150,7 @@ integrations:
     agent_readiness: 34.5
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 34.5
     mcp: &id001
       status: none
     slug: affirm
@@ -177,10 +177,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.4
+    agent_readiness: 31.6
     band: developing
     in_catalog: true
-    kin_score: 43.0
+    kin_score: 44.9
     mcp: &id003
       status: none
     slug: apple-pay
@@ -207,10 +207,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.7
+    agent_readiness: 40.0
     band: strong
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 66.2
     mcp: &id007
       status: none
     slug: google-pay
@@ -262,11 +262,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id013
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -295,7 +295,7 @@ providers:
   agent_readiness: 34.5
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 34.5
   mcp: *id001
   name: Affirm
   slug: affirm
@@ -303,10 +303,10 @@ providers:
   tags: *id002
   url: /providers/affirm/
 - agent_band: agent-ready
-  agent_readiness: 30.4
+  agent_readiness: 31.6
   band: developing
   in_catalog: true
-  kin_score: 43.0
+  kin_score: 44.9
   mcp: *id003
   name: Apple Pay
   slug: apple-pay
@@ -314,10 +314,10 @@ providers:
   tags: *id004
   url: /providers/apple-pay/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id005
   name: Google Firebase Analytics / Crashlytics
   slug: google-firebase
@@ -325,10 +325,10 @@ providers:
   tags: *id006
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 39.7
+  agent_readiness: 40.0
   band: strong
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 66.2
   mcp: *id007
   name: Google Pay
   slug: google-pay
@@ -336,10 +336,10 @@ providers:
   tags: *id008
   url: /providers/google-pay/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id009
   name: Google Tag Manager
   slug: google-tag-manager
@@ -357,11 +357,11 @@ providers:
   status: queued for profiling
   tags: *id012
   url: null
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id013
   name: PayPal
   slug: paypal

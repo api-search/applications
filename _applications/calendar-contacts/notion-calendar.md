@@ -119,7 +119,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 28.8
+    kin_score: 27.3
     mcp: &id005
       status: none
     slug: doxy-me
@@ -146,10 +146,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id007
       source: https://github.com/google/mcp
       status: verified
@@ -177,10 +177,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: developing
+    agent_readiness: 35.8
+    band: strong
     in_catalog: true
-    kin_score: 52.2
+    kin_score: 55.6
     mcp: &id009
       status: none
     slug: google-meet
@@ -207,10 +207,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: strong
+    agent_readiness: 42.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.4
     mcp: &id011
       status: none
     slug: microsoft-teams
@@ -237,10 +237,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.8
-    band: strong
+    agent_readiness: 65.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.3
+    kin_score: 78.8
     mcp: &id013
       source: https://developers.notion.com/docs/mcp
       status: verified
@@ -268,10 +268,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.8
+    agent_readiness: 46.5
     band: strong
     in_catalog: true
-    kin_score: 66.1
+    kin_score: 65.0
     mcp: &id015
       source: https://github.com/WebexSamples/webex-messaging-mcp-server
       status: verified
@@ -302,7 +302,7 @@ integrations:
     agent_readiness: 20.3
     band: developing
     in_catalog: true
-    kin_score: 52.0
+    kin_score: 53.4
     mcp: &id017
       status: none
     slug: whereby
@@ -329,10 +329,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.8
+    agent_readiness: 57.6
     band: strong
     in_catalog: true
-    kin_score: 57.1
+    kin_score: 63.4
     mcp: &id019
       source: https://developers.zoom.us/docs/mcp/
       status: verified
@@ -383,7 +383,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 28.8
+  kin_score: 27.3
   mcp: *id005
   name: Doxy.me
   slug: doxy-me
@@ -391,10 +391,10 @@ providers:
   tags: *id006
   url: /providers/doxy-me/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id007
   name: Google Calendar
   slug: google-calendar
@@ -402,10 +402,10 @@ providers:
   tags: *id008
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: developing
+  agent_readiness: 35.8
+  band: strong
   in_catalog: true
-  kin_score: 52.2
+  kin_score: 55.6
   mcp: *id009
   name: Google Meet
   slug: google-meet
@@ -413,10 +413,10 @@ providers:
   tags: *id010
   url: /providers/google-meet/
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: strong
+  agent_readiness: 42.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   mcp: *id011
   name: Microsoft Teams
   slug: microsoft-teams
@@ -424,10 +424,10 @@ providers:
   tags: *id012
   url: /providers/microsoft-teams/
 - agent_band: agent-ready
-  agent_readiness: 56.8
-  band: strong
+  agent_readiness: 65.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.3
+  kin_score: 78.8
   mcp: *id013
   name: Notion
   slug: notion
@@ -435,10 +435,10 @@ providers:
   tags: *id014
   url: /providers/notion/
 - agent_band: agent-ready
-  agent_readiness: 61.8
+  agent_readiness: 46.5
   band: strong
   in_catalog: true
-  kin_score: 66.1
+  kin_score: 65.0
   mcp: *id015
   name: Webex
   slug: webex
@@ -449,7 +449,7 @@ providers:
   agent_readiness: 20.3
   band: developing
   in_catalog: true
-  kin_score: 52.0
+  kin_score: 53.4
   mcp: *id017
   name: Whereby
   slug: whereby
@@ -457,10 +457,10 @@ providers:
   tags: *id018
   url: /providers/whereby/
 - agent_band: agent-ready
-  agent_readiness: 56.8
+  agent_readiness: 57.6
   band: strong
   in_catalog: true
-  kin_score: 57.1
+  kin_score: 63.4
   mcp: *id019
   name: Zoom
   slug: zoom

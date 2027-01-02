@@ -58,11 +58,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.2
+    agent_band: agent-ready
+    agent_readiness: 28.8
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 58.6
     mcp: &id001
       source: https://docs.bitdrift.io/ai/mcp.md
       status: verified
@@ -89,11 +89,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 20.5
+    agent_band: agent-ready
+    agent_readiness: 32.6
     band: thin
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 32.6
     mcp: &id003
       source: https://github.com/expo/expo-mcp
       status: verified
@@ -121,10 +121,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.6
-    band: thin
+    agent_readiness: 56.4
+    band: strong
     in_catalog: true
-    kin_score: 34.7
+    kin_score: 60.2
     mcp: &id005
       source: https://github.com/growthbook/growthbook-mcp
       status: verified
@@ -152,10 +152,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id007
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -180,22 +180,22 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/social-network/bluesky/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 26.2
+- agent_band: agent-ready
+  agent_readiness: 28.8
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 58.6
   mcp: *id001
   name: bitdrift
   slug: bitdrift
   status: profiled
   tags: *id002
   url: /providers/bitdrift/
-- agent_band: agent-aware
-  agent_readiness: 20.5
+- agent_band: agent-ready
+  agent_readiness: 32.6
   band: thin
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 32.6
   mcp: *id003
   name: Expo
   slug: expo
@@ -203,10 +203,10 @@ providers:
   tags: *id004
   url: /providers/expo/
 - agent_band: agent-ready
-  agent_readiness: 52.6
-  band: thin
+  agent_readiness: 56.4
+  band: strong
   in_catalog: true
-  kin_score: 34.7
+  kin_score: 60.2
   mcp: *id005
   name: GrowthBook
   slug: growthbook
@@ -214,10 +214,10 @@ providers:
   tags: *id006
   url: /providers/growthbook/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id007
   name: Sentry
   slug: sentry-system

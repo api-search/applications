@@ -204,10 +204,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.4
+    agent_readiness: 56.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.1
+    kin_score: 71.6
     mcp: &id005
       source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
       status: verified
@@ -234,11 +234,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id009
       status: none
     slug: facebook
@@ -295,10 +295,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id011
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -326,10 +326,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
-    band: strong
+    agent_readiness: 34.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 70.8
     mcp: &id013
       status: none
     slug: google-admob
@@ -356,10 +356,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id029
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -387,10 +387,10 @@ integrations:
   credit: null
   facts: &id002
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -435,7 +435,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.3
+    kin_score: 3.7
     mcp: &id007
       status: unknown
     slug: cinder
@@ -462,10 +462,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 52.8
     band: exemplar
     in_catalog: true
-    kin_score: 67.5
+    kin_score: 69.0
     mcp: &id015
       source: https://github.com/googleapis/mcp-toolbox
       status: verified
@@ -493,10 +493,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.7
+    agent_readiness: 43.5
     band: developing
     in_catalog: true
-    kin_score: 51.3
+    kin_score: 54.1
     mcp: &id017
       status: none
     slug: google-play
@@ -523,10 +523,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.6
+    agent_readiness: 38.1
     band: exemplar
     in_catalog: true
-    kin_score: 67.8
+    kin_score: 69.0
     mcp: &id019
       status: none
     slug: instagram
@@ -583,10 +583,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id023
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -613,11 +613,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id025
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -645,10 +645,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.4
+    agent_readiness: 50.2
     band: developing
     in_catalog: true
-    kin_score: 54.0
+    kin_score: 53.9
     mcp: &id027
       status: none
     slug: prove
@@ -678,7 +678,7 @@ integrations:
     agent_readiness: 9.1
     band: emerging
     in_catalog: true
-    kin_score: 17.9
+    kin_score: 21.2
     mcp: &id031
       status: none
     slug: sierra
@@ -705,10 +705,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.7
-    band: developing
+    agent_readiness: 42.1
+    band: strong
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 62.0
     mcp: &id033
       status: none
     slug: spotify
@@ -735,10 +735,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id035
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -769,7 +769,7 @@ integrations:
     agent_readiness: 42.6
     band: thin
     in_catalog: true
-    kin_score: 36.0
+    kin_score: 36.6
     mcp: &id037
       source: https://www.typeform.com/developers/mcp
       status: verified
@@ -800,7 +800,7 @@ integrations:
     agent_readiness: 19.2
     band: thin
     in_catalog: true
-    kin_score: 28.2
+    kin_score: 30.9
     mcp: &id039
       status: none
     slug: veriff
@@ -827,10 +827,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 36.6
     band: exemplar
     in_catalog: true
-    kin_score: 72.4
+    kin_score: 77.2
     mcp: &id041
       status: none
     slug: zendesk
@@ -855,10 +855,10 @@ noindex: false
 permalink: /applications/dating/bumble/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple
   slug: apple
@@ -866,10 +866,10 @@ providers:
   tags: *id004
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 53.4
+  agent_readiness: 56.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.1
+  kin_score: 71.6
   mcp: *id005
   name: AppsFlyer
   slug: appsflyer
@@ -880,18 +880,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.3
+  kin_score: 3.7
   mcp: *id007
   name: Cinder
   slug: cinder
   status: profiled
   tags: *id008
   url: /providers/cinder/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id009
   name: Facebook
   slug: facebook
@@ -899,10 +899,10 @@ providers:
   tags: *id010
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id011
   name: Firebase
   slug: google-firebase
@@ -910,10 +910,10 @@ providers:
   tags: *id012
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 35.3
-  band: strong
+  agent_readiness: 34.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 70.8
   mcp: *id013
   name: Google AdMob
   slug: google-admob
@@ -921,10 +921,10 @@ providers:
   tags: *id014
   url: /providers/google-admob/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 52.8
   band: exemplar
   in_catalog: true
-  kin_score: 67.5
+  kin_score: 69.0
   mcp: *id015
   name: Google Cloud
   slug: google-cloud-platform
@@ -932,10 +932,10 @@ providers:
   tags: *id016
   url: /providers/google-cloud-platform/
 - agent_band: agent-ready
-  agent_readiness: 38.7
+  agent_readiness: 43.5
   band: developing
   in_catalog: true
-  kin_score: 51.3
+  kin_score: 54.1
   mcp: *id017
   name: Google Play
   slug: google-play
@@ -943,10 +943,10 @@ providers:
   tags: *id018
   url: /providers/google-play/
 - agent_band: agent-ready
-  agent_readiness: 38.6
+  agent_readiness: 38.1
   band: exemplar
   in_catalog: true
-  kin_score: 67.8
+  kin_score: 69.0
   mcp: *id019
   name: Instagram
   slug: instagram
@@ -965,21 +965,21 @@ providers:
   tags: *id022
   url: /providers/kantar/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id023
   name: OpenAI
   slug: openai
   status: profiled
   tags: *id024
   url: /providers/openai/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id025
   name: PayPal
   slug: paypal
@@ -987,10 +987,10 @@ providers:
   tags: *id026
   url: /providers/paypal/
 - agent_band: agent-ready
-  agent_readiness: 48.4
+  agent_readiness: 50.2
   band: developing
   in_catalog: true
-  kin_score: 54.0
+  kin_score: 53.9
   mcp: *id027
   name: Prove
   slug: prove
@@ -998,10 +998,10 @@ providers:
   tags: *id028
   url: /providers/prove/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id029
   name: Sentry
   slug: sentry-system
@@ -1012,7 +1012,7 @@ providers:
   agent_readiness: 9.1
   band: emerging
   in_catalog: true
-  kin_score: 17.9
+  kin_score: 21.2
   mcp: *id031
   name: Sierra
   slug: sierra
@@ -1020,10 +1020,10 @@ providers:
   tags: *id032
   url: /providers/sierra/
 - agent_band: agent-ready
-  agent_readiness: 32.7
-  band: developing
+  agent_readiness: 42.1
+  band: strong
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 62.0
   mcp: *id033
   name: Spotify
   slug: spotify
@@ -1031,10 +1031,10 @@ providers:
   tags: *id034
   url: /providers/spotify/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id035
   name: Twilio
   slug: twilio
@@ -1045,7 +1045,7 @@ providers:
   agent_readiness: 42.6
   band: thin
   in_catalog: true
-  kin_score: 36.0
+  kin_score: 36.6
   mcp: *id037
   name: Typeform
   slug: typeform
@@ -1056,7 +1056,7 @@ providers:
   agent_readiness: 19.2
   band: thin
   in_catalog: true
-  kin_score: 28.2
+  kin_score: 30.9
   mcp: *id039
   name: Veriff
   slug: veriff
@@ -1064,10 +1064,10 @@ providers:
   tags: *id040
   url: /providers/veriff/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 36.6
   band: exemplar
   in_catalog: true
-  kin_score: 72.4
+  kin_score: 77.2
   mcp: *id041
   name: Zendesk
   slug: zendesk

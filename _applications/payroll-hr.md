@@ -1485,33 +1485,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.1
+      agent_readiness: 50.4
       apps:
       - Homebase
       band: exemplar
       in_catalog: true
-      kin_score: 84.5
-      mcp:
-        status: none
-      name: Lightspeed
-      slug: lightspeed
-      sources:
-      - https://www.joinhomebase.com/integrations
-      status: profiled
-      tags:
-      - Commerce
-      - Point-of-Sale
-      - Restaurant
-      - Retail
-      tier: declared
-      url: /providers/lightspeed/
-    - agent_band: agent-ready
-      agent_readiness: 51.8
-      apps:
-      - Homebase
-      band: exemplar
-      in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -1527,13 +1506,34 @@ stack:
       - Retail
       tier: declared
       url: /providers/shopify/
-    - agent_band: agent-native
-      agent_readiness: 61.5
+    - agent_band: agent-ready
+      agent_readiness: 44.8
       apps:
       - Homebase
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 84.7
+      mcp:
+        status: none
+      name: Lightspeed
+      slug: lightspeed
+      sources:
+      - https://www.joinhomebase.com/integrations
+      status: profiled
+      tags:
+      - Commerce
+      - Point-of-Sale
+      - Restaurant
+      - Retail
+      tier: declared
+      url: /providers/lightspeed/
+    - agent_band: agent-native
+      agent_readiness: 65.3
+      apps:
+      - Homebase
+      band: exemplar
+      in_catalog: true
+      kin_score: 75.7
       mcp:
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -1550,12 +1550,12 @@ stack:
       tier: declared
       url: /providers/square/
     - agent_band: agent-ready
-      agent_readiness: 38.8
+      agent_readiness: 38.3
       apps:
       - Homebase
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.3
+      kin_score: 65.1
       mcp:
         status: none
       name: Toast
@@ -1571,12 +1571,12 @@ stack:
       tier: declared
       url: /providers/toast/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.1
       apps:
       - Homebase
       band: developing
       in_catalog: true
-      kin_score: 41.3
+      kin_score: 47.7
       mcp:
         status: none
       name: Clover
@@ -1592,12 +1592,12 @@ stack:
       tier: declared
       url: /providers/clover/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 35.2
       apps:
       - Homebase
       band: thin
       in_catalog: true
-      kin_score: 38.6
+      kin_score: 38.8
       mcp:
         status: none
       name: PAR
@@ -1612,13 +1612,13 @@ stack:
       - Point-of-Sale
       tier: declared
       url: /providers/par-technology/
-    - agent_band: agent-ready
-      agent_readiness: 36.4
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Homebase
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 30.7
       mcp:
         source: https://developer.godaddy.com/mcp
         status: verified
@@ -1640,7 +1640,7 @@ stack:
       - Homebase
       band: emerging
       in_catalog: true
-      kin_score: 15.0
+      kin_score: 15.1
       mcp:
         source: https://github.com/globalpayments/mcp-server
         status: verified
@@ -1665,12 +1665,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Homebase
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp: &id001
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -1687,16 +1687,16 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-ready
-      agent_readiness: 39.8
+      agent_readiness: 36.3
       apps:
       - Homebase
       band: developing
       in_catalog: true
-      kin_score: 45.6
+      kin_score: 53.1
       mcp:
         status: none
-      name: ADP
-      slug: adp
+      name: Paychex
+      slug: paychex-developer
       sources:
       - https://www.joinhomebase.com/integrations
       status: profiled
@@ -1704,16 +1704,16 @@ stack:
       - Benefits
       - HCM
       - Human Resources
-      - Payroll
+      - Paychex Flex
       tier: declared
-      url: /providers/adp/
+      url: /providers/paychex-developer/
     - agent_band: agent-ready
-      agent_readiness: 31.7
+      agent_readiness: 51.0
       apps:
       - Homebase
       band: developing
       in_catalog: true
-      kin_score: 44.9
+      kin_score: 50.6
       mcp:
         status: none
       name: Gusto
@@ -1729,16 +1729,16 @@ stack:
       tier: declared
       url: /providers/gusto/
     - agent_band: agent-ready
-      agent_readiness: 29.3
+      agent_readiness: 43.4
       apps:
       - Homebase
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.8
+      kin_score: 48.6
       mcp:
         status: none
-      name: Paychex
-      slug: paychex-developer
+      name: ADP
+      slug: adp
       sources:
       - https://www.joinhomebase.com/integrations
       status: profiled
@@ -1746,16 +1746,16 @@ stack:
       - Benefits
       - HCM
       - Human Resources
-      - Paychex Flex
+      - Payroll
       tier: declared
-      url: /providers/paychex-developer/
-    - agent_band: agent-aware
-      agent_readiness: 14.8
+      url: /providers/adp/
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Homebase
       band: emerging
       in_catalog: true
-      kin_score: 19.9
+      kin_score: 20.1
       mcp:
         status: none
       name: SurePayroll
@@ -1813,12 +1813,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 36.8
       apps:
       - Deel
       band: strong
       in_catalog: true
-      kin_score: 54.7
+      kin_score: 62.0
       mcp:
         status: none
       name: Workday
@@ -1833,56 +1833,13 @@ stack:
       - HCM
       tier: declared
       url: /providers/workday/
-    - agent_band: agent-aware
-      agent_readiness: 26.3
+    - agent_band: agent-ready
+      agent_readiness: 47.1
       apps:
       - Deel
       band: developing
       in_catalog: true
-      kin_score: 40.7
-      mcp:
-        source: https://documentation.bamboohr.com/docs/mcp-server
-        status: verified
-      name: BambooHR
-      slug: bamboohr
-      sources:
-      - https://www.deel.com/integrations/
-      status: profiled
-      tags:
-      - HRIS
-      - Human Resources
-      - Payroll
-      - Time Tracking
-      tier: declared
-      url: /providers/bamboohr/
-    - agent_band: agent-ready
-      agent_readiness: 41.0
-      apps:
-      - Deel
-      band: thin
-      in_catalog: true
-      kin_score: 29.8
-      mcp:
-        status: none
-      name: Personio
-      slug: personio
-      sources:
-      - https://www.deel.com/integrations/
-      status: profiled
-      tags:
-      - Applicant Tracking
-      - HRIS
-      - Human Resources
-      - Recruiting
-      tier: declared
-      url: /providers/personio/
-    - agent_band: agent-aware
-      agent_readiness: 19.3
-      apps:
-      - Deel
-      band: thin
-      in_catalog: true
-      kin_score: 29.3
+      kin_score: 51.5
       mcp:
         source: https://apidocs.hibob.com/docs/hibob-mcp-server
         status: verified
@@ -1898,13 +1855,56 @@ stack:
       - Time Off
       tier: declared
       url: /providers/bob/
+    - agent_band: agent-ready
+      agent_readiness: 53.7
+      apps:
+      - Deel
+      band: developing
+      in_catalog: true
+      kin_score: 48.0
+      mcp:
+        status: none
+      name: Personio
+      slug: personio
+      sources:
+      - https://www.deel.com/integrations/
+      status: profiled
+      tags:
+      - Applicant Tracking
+      - HRIS
+      - Human Resources
+      - Recruiting
+      tier: declared
+      url: /providers/personio/
     - agent_band: agent-aware
-      agent_readiness: 23.8
+      agent_readiness: 26.3
+      apps:
+      - Deel
+      band: developing
+      in_catalog: true
+      kin_score: 41.1
+      mcp:
+        source: https://documentation.bamboohr.com/docs/mcp-server
+        status: verified
+      name: BambooHR
+      slug: bamboohr
+      sources:
+      - https://www.deel.com/integrations/
+      status: profiled
+      tags:
+      - HRIS
+      - Human Resources
+      - Payroll
+      - Time Tracking
+      tier: declared
+      url: /providers/bamboohr/
+    - agent_band: agent-aware
+      agent_readiness: 26.2
       apps:
       - Deel
       band: thin
       in_catalog: true
-      kin_score: 26.2
+      kin_score: 37.9
       mcp:
         status: none
       name: SAP SuccessFactors
@@ -1928,12 +1928,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 60.3
+      agent_readiness: 58.3
       apps:
       - Deel
       band: exemplar
       in_catalog: true
-      kin_score: 77.9
+      kin_score: 71.6
       mcp:
         status: none
       name: Greenhouse
@@ -1949,12 +1949,12 @@ stack:
       tier: declared
       url: /providers/greenhouse/
     - agent_band: agent-ready
-      agent_readiness: 31.2
+      agent_readiness: 54.6
       apps:
       - Deel
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.4
+      kin_score: 66.2
       mcp:
         status: none
       name: Ashby
@@ -1975,7 +1975,7 @@ stack:
       - Deel
       band: thin
       in_catalog: true
-      kin_score: 33.3
+      kin_score: 33.6
       mcp:
         status: none
       name: JobzMall
@@ -1996,7 +1996,7 @@ stack:
       - Deel
       band: emerging
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 20.2
       mcp:
         status: unknown
       name: FloCareer
@@ -2044,9 +2044,9 @@ stack:
       agent_readiness: 2.5
       apps:
       - Deel
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 26.7
+      kin_score: 25.8
       mcp:
         status: none
       name: Employee Navigator
@@ -2067,7 +2067,7 @@ stack:
       - Deel
       band: emerging
       in_catalog: true
-      kin_score: 20.9
+      kin_score: 21.0
       mcp:
         status: none
       name: Pave
@@ -2096,7 +2096,7 @@ stack:
       - Deel
       band: emerging
       in_catalog: true
-      kin_score: 19.0
+      kin_score: 16.5
       mcp:
         status: unknown
       name: Pangea (contract-to-hire)
@@ -2112,12 +2112,12 @@ stack:
       tier: declared
       url: /providers/pangea-io/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Deel
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 11.1
+      kin_score: 9.8
       mcp:
         status: none
       name: Webstarted
@@ -2163,7 +2163,7 @@ stack:
       - Deel
       band: thin
       in_catalog: true
-      kin_score: 33.0
+      kin_score: 34.5
       mcp:
         status: none
       name: Hubstaff
@@ -2179,12 +2179,12 @@ stack:
       tier: declared
       url: /providers/hubstaff/
     - agent_band: agent-ready
-      agent_readiness: 38.2
+      agent_readiness: 41.0
       apps:
       - Deel
       band: thin
       in_catalog: true
-      kin_score: 29.9
+      kin_score: 32.5
       mcp:
         source: https://www.timedoctor.com/mcp
         status: verified
@@ -2214,7 +2214,7 @@ stack:
       - Deel
       band: emerging
       in_catalog: true
-      kin_score: 14.2
+      kin_score: 13.6
       mcp:
         status: none
       name: Snappy Gifts
@@ -2238,12 +2238,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Horilla
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2268,12 +2268,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Horilla
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.2
+      kin_score: 55.6
       mcp:
         status: none
       name: Google Meet
@@ -2299,7 +2299,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - ADP Mobile Solutions
       - Connecteam
@@ -2307,9 +2307,9 @@ stack:
       - Homebase
       - Paylocity
       - Workday
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2328,13 +2328,13 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Deel
       - Homebase
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -2352,13 +2352,13 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 34.3
       apps:
       - ADP Mobile Solutions
       - Paylocity
       band: strong
       in_catalog: true
-      kin_score: 57.0
+      kin_score: 58.1
       mcp:
         source: https://support.pendo.io/hc/en-us/articles/41102236924955
         status: verified
@@ -2376,12 +2376,12 @@ stack:
       tier: observed
       url: /providers/pendoio/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - ADP Mobile Solutions
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -2406,12 +2406,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Deel
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2428,12 +2428,12 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Deel
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp: *id001
       name: QuickBooks
       slug: quickbooks
@@ -2444,12 +2444,12 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-ready
-      agent_readiness: 34.1
+      agent_readiness: 33.8
       apps:
       - Deel
       band: developing
       in_catalog: true
-      kin_score: 49.3
+      kin_score: 51.3
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=io.puzzle/puzzle
         status: verified
@@ -2466,12 +2466,12 @@ stack:
       tier: declared
       url: /providers/puzzle/
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 33.4
       apps:
       - Deel
       band: developing
       in_catalog: true
-      kin_score: 41.7
+      kin_score: 50.3
       mcp:
         status: none
       name: Sage
@@ -2492,7 +2492,7 @@ stack:
       - Deel
       band: emerging
       in_catalog: true
-      kin_score: 13.6
+      kin_score: 14.1
       mcp:
         status: unknown
       name: Fizard
@@ -2513,7 +2513,7 @@ stack:
       - Deel
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 11.8
       mcp:
         status: none
       name: NetSuite
@@ -2534,7 +2534,7 @@ stack:
       - Deel
       band: minimal
       in_catalog: true
-      kin_score: 10.1
+      kin_score: 8.7
       mcp:
         status: none
       name: DATEV
@@ -2558,13 +2558,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Connecteam
       - Deel
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2582,12 +2582,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Connecteam
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -2612,12 +2612,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 47.9
+      agent_readiness: 55.4
       apps:
       - Deel
       band: exemplar
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 73.6
       mcp:
         status: none
       name: Spendesk
@@ -2636,9 +2636,9 @@ stack:
       agent_readiness: 14.8
       apps:
       - Deel
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 26.9
+      kin_score: 25.2
       mcp:
         source: https://www.getmoss.com
         status: documented
@@ -2663,12 +2663,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 24.8
+      agent_readiness: 27.1
       apps:
       - Homebase
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 51.6
       mcp:
         status: none
       name: Wells Fargo
@@ -2679,16 +2679,17 @@ stack:
       tags:
       - Banking
       - Consumer Banking
+      - Finance
       - Fortune 100
       tier: declared
       url: /providers/wells-fargo/
     - agent_band: agent-ready
-      agent_readiness: 29.2
+      agent_readiness: 29.5
       apps:
       - Homebase
       band: thin
       in_catalog: true
-      kin_score: 36.3
+      kin_score: 38.6
       mcp:
         status: none
       name: Bank of America
@@ -2712,12 +2713,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - Deel
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -2734,12 +2735,12 @@ stack:
       tier: declared
       url: /providers/google-workspace/
     - agent_band: agent-ready
-      agent_readiness: 31.3
+      agent_readiness: 48.2
       apps:
       - Deel
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 33.6
+      kin_score: 66.0
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=jumpcloud
         status: verified
@@ -2764,34 +2765,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 51.0
       apps:
       - Horilla
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
-      mcp:
-        source: https://github.com/awslabs/mcp
-        status: verified
-      name: Amazon S3
-      slug: amazon-s3
-      sources:
-      - https://raw.githubusercontent.com/horilla/horilla-hr/master/horilla/horilla_settings.py
-      status: profiled
-      tags:
-      - Amazon Web Services
-      - Archives
-      - Backup
-      - Cloud Storage
-      tier: observed
-      url: /providers/amazon-s3/
-    - agent_band: agent-ready
-      agent_readiness: 45.1
-      apps:
-      - Horilla
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -2807,6 +2786,28 @@ stack:
       - Cloud Storage
       tier: observed
       url: /providers/gcp-cloud-storage/
+    - agent_band: agent-native
+      agent_readiness: 43.3
+      apps:
+      - Horilla
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.2
+      mcp:
+        source: https://github.com/awslabs/mcp
+        status: verified
+      name: Amazon S3
+      slug: amazon-s3
+      sources:
+      - https://raw.githubusercontent.com/horilla/horilla-hr/master/horilla/horilla_settings.py
+      status: profiled
+      tags:
+      - Amazon Web Services
+      - Archives
+      - Backup
+      - Cloud Storage
+      tier: observed
+      url: /providers/amazon-s3/
   - capability:
       attribution: API Evangelist extension
       id: AE-170.30.30
@@ -2815,13 +2816,13 @@ stack:
       url: /capabilities/photo-image-libraries/
       via_parent: Photo & Image Libraries
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.8
+    - agent_band: agent-ready
+      agent_readiness: 32.2
       apps:
       - Paylocity
       band: strong
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 63.8
       mcp:
         status: none
       name: GIPHY
@@ -2845,12 +2846,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.6
+      agent_readiness: 22.0
       apps:
       - Workday
       band: developing
       in_catalog: true
-      kin_score: 45.7
+      kin_score: 46.2
       mcp:
         status: none
       name: Qualtrics
@@ -2873,13 +2874,13 @@ stack:
       url: /capabilities/feature-flag-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.9
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - ADP Mobile Solutions
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 44.4
       mcp:
         status: none
       name: Split (Harness FME)
@@ -2903,12 +2904,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Deel
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2933,12 +2934,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Homebase
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -2962,13 +2963,13 @@ stack:
       url: /capabilities/programmatic-sales-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Paylocity
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 54.8
       mcp:
         source: https://github.com/IABTechLab/agentic-real-time-framework
         status: verified
@@ -2993,12 +2994,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Frappe HR
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase Cloud Messaging
       slug: google-firebase
@@ -3017,12 +3018,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - ADP Mobile Solutions
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -3046,12 +3047,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Horilla
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft Entra ID sign-in
@@ -3075,12 +3076,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 36.7
       apps:
       - Deel
       band: exemplar
       in_catalog: true
-      kin_score: 67.2
+      kin_score: 67.3
       mcp:
         source: https://github.com/CrowdStrike/falcon-mcp
         status: verified
@@ -3105,12 +3106,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - Horilla
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 70.1
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3135,12 +3136,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Horilla
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp Cloud API
@@ -3167,7 +3168,7 @@ summary:
     unchecked: 3
     verified: 26
   mcp_verified: 26
-  mean_kin_score: 48.8
+  mean_kin_score: 52.2
   observed: 19
   queued: 3
   reference_apps: 9

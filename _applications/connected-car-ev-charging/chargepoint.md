@@ -70,7 +70,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 31.0
     mcp: &id002
       status: none
     slug: branch-io
@@ -94,10 +94,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id006
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -140,10 +140,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.7
-    band: strong
+    agent_readiness: 46.9
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 67.1
     mcp: &id010
       source: https://docs.mixpanel.com/docs/features/mcp
       status: verified
@@ -172,9 +172,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 18.3
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 12.0
+    kin_score: 10.6
     mcp: &id004
       status: none
     slug: evbox
@@ -201,10 +201,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.9
+    agent_readiness: 19.4
     band: thin
     in_catalog: true
-    kin_score: 29.8
+    kin_score: 29.1
     mcp: &id008
       status: unknown
     slug: flo-ev
@@ -232,7 +232,7 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 31.0
   mcp: *id002
   name: Branch
   slug: branch-io
@@ -241,9 +241,9 @@ providers:
   url: /providers/branch-io/
 - agent_band: agent-aware
   agent_readiness: 18.3
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 12.0
+  kin_score: 10.6
   mcp: *id004
   name: EVBox
   slug: evbox
@@ -251,10 +251,10 @@ providers:
   tags: *id005
   url: /providers/evbox/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id006
   name: Firebase (Crashlytics)
   slug: google-firebase
@@ -262,10 +262,10 @@ providers:
   tags: *id007
   url: /providers/google-firebase/
 - agent_band: agent-aware
-  agent_readiness: 19.9
+  agent_readiness: 19.4
   band: thin
   in_catalog: true
-  kin_score: 29.8
+  kin_score: 29.1
   mcp: *id008
   name: FLO
   slug: flo-ev
@@ -273,10 +273,10 @@ providers:
   tags: *id009
   url: /providers/flo-ev/
 - agent_band: agent-ready
-  agent_readiness: 47.7
-  band: strong
+  agent_readiness: 46.9
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 67.1
   mcp: *id010
   name: Mixpanel
   slug: mixpanel

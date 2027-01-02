@@ -50,10 +50,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.2
-    band: developing
+    agent_readiness: 47.5
+    band: strong
     in_catalog: true
-    kin_score: 50.7
+    kin_score: 61.9
     mcp: &id001
       source: https://github.com/mapbox/mcp-server
       status: verified
@@ -81,10 +81,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.5
+    agent_readiness: 35.5
     band: developing
     in_catalog: true
-    kin_score: 41.0
+    kin_score: 44.6
     mcp: &id003
       status: none
     slug: maptiler
@@ -111,10 +111,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.6
-    band: thin
+    agent_readiness: 27.1
+    band: strong
     in_catalog: true
-    kin_score: 32.7
+    kin_score: 60.5
     mcp: &id005
       status: none
     slug: nextcloud
@@ -141,10 +141,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 44.6
     mcp: &id007
       status: none
     slug: nominatim
@@ -174,7 +174,7 @@ integrations:
     agent_readiness: 1.7
     band: minimal
     in_catalog: true
-    kin_score: 8.5
+    kin_score: 9.0
     mcp: &id009
       source: https://github.com/OpenCageData/opencage-geocoding-mcp
       status: verified
@@ -201,10 +201,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.9
-    band: developing
+    agent_readiness: 54.7
+    band: strong
     in_catalog: true
-    kin_score: 48.8
+    kin_score: 64.0
     mcp: &id011
       source: https://github.com/tomtom-international/tomtom-mcp
       status: verified
@@ -230,10 +230,10 @@ noindex: false
 permalink: /applications/photo-management/librephotos/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 45.2
-  band: developing
+  agent_readiness: 47.5
+  band: strong
   in_catalog: true
-  kin_score: 50.7
+  kin_score: 61.9
   mcp: *id001
   name: mapbox
   slug: mapbox
@@ -241,10 +241,10 @@ providers:
   tags: *id002
   url: /providers/mapbox/
 - agent_band: agent-ready
-  agent_readiness: 32.5
+  agent_readiness: 35.5
   band: developing
   in_catalog: true
-  kin_score: 41.0
+  kin_score: 44.6
   mcp: *id003
   name: maptiler
   slug: maptiler
@@ -252,10 +252,10 @@ providers:
   tags: *id004
   url: /providers/maptiler/
 - agent_band: agent-aware
-  agent_readiness: 18.6
-  band: thin
+  agent_readiness: 27.1
+  band: strong
   in_catalog: true
-  kin_score: 32.7
+  kin_score: 60.5
   mcp: *id005
   name: nextcloud
   slug: nextcloud
@@ -263,10 +263,10 @@ providers:
   tags: *id006
   url: /providers/nextcloud/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 44.6
   mcp: *id007
   name: nominatim
   slug: nominatim
@@ -277,7 +277,7 @@ providers:
   agent_readiness: 1.7
   band: minimal
   in_catalog: true
-  kin_score: 8.5
+  kin_score: 9.0
   mcp: *id009
   name: opencage
   slug: opencage
@@ -285,10 +285,10 @@ providers:
   tags: *id010
   url: /providers/opencage/
 - agent_band: agent-ready
-  agent_readiness: 40.9
-  band: developing
+  agent_readiness: 54.7
+  band: strong
   in_catalog: true
-  kin_score: 48.8
+  kin_score: 64.0
   mcp: *id011
   name: tomtom
   slug: tomtom

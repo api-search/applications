@@ -60,11 +60,11 @@ integrations:
     via_parent: Connected Vehicles
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.7
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 29.3
+    band: developing
     in_catalog: true
-    kin_score: 28.9
+    kin_score: 45.0
     mcp: &id001
       source: https://api.bmw.com/mcp
       status: documented
@@ -92,10 +92,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.1
+    kin_score: 5.4
     mcp: &id003
       status: unchecked
     slug: eastron
@@ -125,7 +125,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.5
+    kin_score: 2.6
     mcp: &id005
       status: unchecked
     slug: goodwe
@@ -152,10 +152,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.4
+    agent_readiness: 37.9
     band: strong
     in_catalog: true
-    kin_score: 63.3
+    kin_score: 64.8
     mcp: &id007
       source: https://github.com/influxdata/influxdb3_mcp_server
       status: verified
@@ -186,7 +186,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.6
+    kin_score: 14.0
     mcp: &id009
       status: unknown
     slug: jlr
@@ -213,10 +213,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 7.4
+    agent_readiness: 19.2
     band: minimal
     in_catalog: true
-    kin_score: 4.3
+    kin_score: 4.7
     mcp: &id011
       status: unchecked
     slug: renogy
@@ -242,11 +242,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 4.4
+    agent_band: agent-aware
+    agent_readiness: 19.2
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.0
     mcp: &id013
       source: https://shelly-api-docs.shelly.cloud/mcp
       status: verified
@@ -277,7 +277,7 @@ integrations:
     agent_readiness: 14.5
     band: thin
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 32.9
     mcp: &id015
       status: unknown
     slug: sma-solar
@@ -304,10 +304,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.9
+    kin_score: 8.0
     mcp: &id017
       status: unchecked
     slug: sunamp
@@ -337,7 +337,7 @@ integrations:
     agent_readiness: 31.2
     band: developing
     in_catalog: true
-    kin_score: 46.9
+    kin_score: 47.8
     mcp: &id019
       status: unknown
     slug: tesla-energy
@@ -367,7 +367,7 @@ integrations:
     agent_readiness: 27.5
     band: thin
     in_catalog: true
-    kin_score: 33.9
+    kin_score: 35.6
     mcp: &id021
       status: none
     slug: victron-energy
@@ -391,11 +391,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/solar-energy-monitoring/openenergymonitor-emonhub/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 26.7
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 29.3
+  band: developing
   in_catalog: true
-  kin_score: 28.9
+  kin_score: 45.0
   mcp: *id001
   name: BMW ConnectedDrive
   slug: bmw-connecteddrive
@@ -403,10 +403,10 @@ providers:
   tags: *id002
   url: /providers/bmw-connecteddrive/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.1
+  kin_score: 5.4
   mcp: *id003
   name: Eastron (SDM120 meter)
   slug: eastron
@@ -417,7 +417,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.5
+  kin_score: 2.6
   mcp: *id005
   name: GoodWe
   slug: goodwe
@@ -425,10 +425,10 @@ providers:
   tags: *id006
   url: /providers/goodwe/
 - agent_band: agent-ready
-  agent_readiness: 34.4
+  agent_readiness: 37.9
   band: strong
   in_catalog: true
-  kin_score: 63.3
+  kin_score: 64.8
   mcp: *id007
   name: InfluxDB
   slug: influxdata
@@ -439,7 +439,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.6
+  kin_score: 14.0
   mcp: *id009
   name: Jaguar Land Rover
   slug: jlr
@@ -447,21 +447,21 @@ providers:
   tags: *id010
   url: /providers/jlr/
 - agent_band: agent-aware
-  agent_readiness: 7.4
+  agent_readiness: 19.2
   band: minimal
   in_catalog: true
-  kin_score: 4.3
+  kin_score: 4.7
   mcp: *id011
   name: Renogy
   slug: renogy
   status: profiled
   tags: *id012
   url: /providers/renogy/
-- agent_band: human-only
-  agent_readiness: 4.4
+- agent_band: agent-aware
+  agent_readiness: 19.2
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.0
   mcp: *id013
   name: Shelly
   slug: shelly
@@ -472,7 +472,7 @@ providers:
   agent_readiness: 14.5
   band: thin
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 32.9
   mcp: *id015
   name: SMA Solar Technology
   slug: sma-solar
@@ -480,10 +480,10 @@ providers:
   tags: *id016
   url: /providers/sma-solar/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.9
+  kin_score: 8.0
   mcp: *id017
   name: Sunamp
   slug: sunamp
@@ -494,7 +494,7 @@ providers:
   agent_readiness: 31.2
   band: developing
   in_catalog: true
-  kin_score: 46.9
+  kin_score: 47.8
   mcp: *id019
   name: Tesla Powerwall
   slug: tesla-energy
@@ -505,7 +505,7 @@ providers:
   agent_readiness: 27.5
   band: thin
   in_catalog: true
-  kin_score: 33.9
+  kin_score: 35.6
   mcp: *id021
   name: Victron Energy (VE.Direct)
   slug: victron-energy

@@ -74,10 +74,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 42.8
+    agent_readiness: 45.4
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 73.2
     mcp: &id001
       source: https://github.com/Adyen/adyen-mcp
       status: verified
@@ -105,10 +105,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 49.8
+    agent_readiness: 54.7
     band: strong
     in_catalog: true
-    kin_score: 62.1
+    kin_score: 63.0
     mcp: &id003
       status: none
     slug: bancontact
@@ -138,7 +138,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.7
+    kin_score: 5.7
     mcp: &id005
       status: unknown
     slug: cashdro
@@ -168,7 +168,7 @@ integrations:
     agent_readiness: 18.3
     band: minimal
     in_catalog: true
-    kin_score: 3.4
+    kin_score: 3.7
     mcp: &id007
       status: unknown
     slug: cashmatic
@@ -198,7 +198,7 @@ integrations:
     agent_readiness: 5.6
     band: emerging
     in_catalog: true
-    kin_score: 22.6
+    kin_score: 22.0
     mcp: &id009
       status: none
     slug: dpo-pay
@@ -228,13 +228,13 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.7
+    kin_score: 13.3
     mcp: &id011
       status: unknown
     slug: glory-global-solutions
     status: profiled
     tags: &id012
-    - CashAutomation
+    - Cash Automation
     - Company
     - Financial Services
     - Retail Tech
@@ -258,7 +258,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.3
+    kin_score: 1.8
     mcp: &id013
       status: unknown
     slug: imin
@@ -282,10 +282,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.6
+    agent_readiness: 30.5
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 48.2
     mcp: &id015
       status: none
     slug: mpesa
@@ -311,11 +311,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.9
+    agent_band: agent-ready
+    agent_readiness: 50.8
     band: developing
     in_catalog: true
-    kin_score: 40.4
+    kin_score: 51.5
     mcp: &id017
       source: https://www.mercadopago.com.br/developers/en/docs/mcp-server/overview
       status: verified
@@ -343,10 +343,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 71.7
+    agent_readiness: 71.8
     band: exemplar
     in_catalog: true
-    kin_score: 68.1
+    kin_score: 68.7
     mcp: &id019
       source: https://docs.mollie.com/docs/mcp-server
       status: verified
@@ -403,7 +403,7 @@ integrations:
     agent_readiness: 3.4
     band: minimal
     in_catalog: true
-    kin_score: 9.9
+    kin_score: 10.1
     mcp: &id023
       status: none
     slug: qfpay
@@ -428,11 +428,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.7
+    agent_band: agent-ready
+    agent_readiness: 45.2
     band: developing
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 52.1
     mcp: &id025
       source: https://github.com/razorpay/razorpay-mcp-server
       status: verified
@@ -460,7 +460,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -491,10 +491,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.2
+    agent_readiness: 61.7
     band: developing
     in_catalog: true
-    kin_score: 44.0
+    kin_score: 48.3
     mcp: &id029
       source: https://github.com/sumup/sumup-mcp
       status: verified
@@ -523,9 +523,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 11.8
+    kin_score: 8.4
     mcp: &id031
       status: none
     slug: viva-com
@@ -550,10 +550,10 @@ noindex: false
 permalink: /applications/point-of-sale/odoo-point-of-sale/
 providers:
 - agent_band: agent-native
-  agent_readiness: 42.8
+  agent_readiness: 45.4
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 73.2
   mcp: *id001
   name: Adyen
   slug: adyen
@@ -561,10 +561,10 @@ providers:
   tags: *id002
   url: /providers/adyen/
 - agent_band: agent-native
-  agent_readiness: 49.8
+  agent_readiness: 54.7
   band: strong
   in_catalog: true
-  kin_score: 62.1
+  kin_score: 63.0
   mcp: *id003
   name: Bancontact Payconiq
   slug: bancontact
@@ -575,7 +575,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.7
+  kin_score: 5.7
   mcp: *id005
   name: CashDro
   slug: cashdro
@@ -586,7 +586,7 @@ providers:
   agent_readiness: 18.3
   band: minimal
   in_catalog: true
-  kin_score: 3.4
+  kin_score: 3.7
   mcp: *id007
   name: Cashmatic
   slug: cashmatic
@@ -597,7 +597,7 @@ providers:
   agent_readiness: 5.6
   band: emerging
   in_catalog: true
-  kin_score: 22.6
+  kin_score: 22.0
   mcp: *id009
   name: DPO Pay
   slug: dpo-pay
@@ -608,7 +608,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.7
+  kin_score: 13.3
   mcp: *id011
   name: Glory (cash recyclers)
   slug: glory-global-solutions
@@ -619,7 +619,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.3
+  kin_score: 1.8
   mcp: *id013
   name: iMin
   slug: imin
@@ -627,21 +627,21 @@ providers:
   tags: *id014
   url: /providers/imin/
 - agent_band: agent-ready
-  agent_readiness: 28.6
+  agent_readiness: 30.5
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 48.2
   mcp: *id015
   name: M-Pesa (Safaricom)
   slug: mpesa
   status: profiled
   tags: *id016
   url: /providers/mpesa/
-- agent_band: agent-aware
-  agent_readiness: 24.9
+- agent_band: agent-ready
+  agent_readiness: 50.8
   band: developing
   in_catalog: true
-  kin_score: 40.4
+  kin_score: 51.5
   mcp: *id017
   name: Mercado Pago
   slug: mercado-pago
@@ -649,10 +649,10 @@ providers:
   tags: *id018
   url: /providers/mercado-pago/
 - agent_band: agent-native
-  agent_readiness: 71.7
+  agent_readiness: 71.8
   band: exemplar
   in_catalog: true
-  kin_score: 68.1
+  kin_score: 68.7
   mcp: *id019
   name: Mollie
   slug: mollie
@@ -674,18 +674,18 @@ providers:
   agent_readiness: 3.4
   band: minimal
   in_catalog: true
-  kin_score: 9.9
+  kin_score: 10.1
   mcp: *id023
   name: QFPay
   slug: qfpay
   status: profiled
   tags: *id024
   url: /providers/qfpay/
-- agent_band: agent-aware
-  agent_readiness: 27.7
+- agent_band: agent-ready
+  agent_readiness: 45.2
   band: developing
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 52.1
   mcp: *id025
   name: Razorpay
   slug: razorpay
@@ -693,7 +693,7 @@ providers:
   tags: *id026
   url: /providers/razorpay/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -704,10 +704,10 @@ providers:
   tags: *id028
   url: /providers/stripe/
 - agent_band: agent-ready
-  agent_readiness: 53.2
+  agent_readiness: 61.7
   band: developing
   in_catalog: true
-  kin_score: 44.0
+  kin_score: 48.3
   mcp: *id029
   name: SumUp
   slug: sumup
@@ -716,9 +716,9 @@ providers:
   url: /providers/sumup/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 11.8
+  kin_score: 8.4
   mcp: *id031
   name: Viva.com (Viva Wallet)
   slug: viva-com

@@ -155,10 +155,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.7
+    agent_readiness: 33.0
     band: strong
     in_catalog: true
-    kin_score: 64.4
+    kin_score: 66.4
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -185,11 +185,11 @@ integrations:
     via_parent: IT Application Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.8
+    agent_band: agent-ready
+    agent_readiness: 28.9
     band: developing
     in_catalog: true
-    kin_score: 51.4
+    kin_score: 52.3
     mcp: &id005
       status: none
     slug: apache-kafka
@@ -216,10 +216,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.0
+    kin_score: 14.8
     mcp: &id007
       status: unchecked
     slug: autonavi
@@ -246,10 +246,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 5.8
+    agent_readiness: 8.3
     band: emerging
     in_catalog: true
-    kin_score: 17.4
+    kin_score: 18.7
     mcp: &id009
       source: https://github.com/baidu-maps/mcp
       status: verified
@@ -280,7 +280,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.8
+    kin_score: 12.6
     mcp: &id011
       status: none
     slug: adresse-data-gouv-fr
@@ -308,7 +308,7 @@ integrations:
     agent_readiness: 3.5
     band: thin
     in_catalog: true
-    kin_score: 28.9
+    kin_score: 29.0
     mcp: &id013
       status: none
     slug: bing-maps
@@ -338,7 +338,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.6
+    kin_score: 5.1
     mcp: &id015
       status: none
     slug: factual
@@ -365,10 +365,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id017
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -411,10 +411,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.8
+    agent_readiness: 40.3
     band: strong
     in_catalog: true
-    kin_score: 62.6
+    kin_score: 63.5
     mcp: &id019
       status: none
     slug: geoapify
@@ -441,10 +441,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 26.1
+    agent_readiness: 20.9
     band: developing
     in_catalog: true
-    kin_score: 45.3
+    kin_score: 44.4
     mcp: &id021
       status: unknown
     slug: geocode-farm
@@ -472,15 +472,17 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: minimal
+    band: emerging
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 15.0
     mcp: &id023
       status: unknown
     slug: geocode-xyz
     status: profiled
     tags: &id024
     - Geocoding
+    - Location Data
+    - Mapping
     - Public APIs
     url: /providers/geocode-xyz/
   layer: domain
@@ -502,7 +504,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 32.5
+    kin_score: 31.3
     mcp: &id025
       status: none
     slug: gisgraphy
@@ -529,10 +531,10 @@ integrations:
   credit: null
   facts: &id002
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id027
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -575,10 +577,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.4
+    agent_readiness: 64.2
     band: exemplar
     in_catalog: true
-    kin_score: 79.0
+    kin_score: 78.8
     mcp: &id029
       status: none
     slug: here
@@ -608,7 +610,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 4.3
     mcp: &id031
       status: none
     slug: locationiq
@@ -634,10 +636,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.2
-    band: developing
+    agent_readiness: 47.5
+    band: strong
     in_catalog: true
-    kin_score: 50.7
+    kin_score: 61.9
     mcp: &id033
       source: https://github.com/mapbox/mcp-server
       status: verified
@@ -668,7 +670,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.7
+    kin_score: 7.0
     mcp: &id035
       status: none
     slug: mappls
@@ -695,10 +697,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 14.7
+    agent_readiness: 15.8
     band: thin
     in_catalog: true
-    kin_score: 35.2
+    kin_score: 34.3
     mcp: &id037
       status: none
     slug: mapquest
@@ -725,10 +727,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.5
+    agent_readiness: 35.5
     band: developing
     in_catalog: true
-    kin_score: 41.0
+    kin_score: 44.6
     mcp: &id039
       status: none
     slug: maptiler
@@ -758,7 +760,7 @@ integrations:
     agent_readiness: 16.5
     band: emerging
     in_catalog: true
-    kin_score: 15.4
+    kin_score: 12.6
     mcp: &id041
       status: none
     slug: mqtt
@@ -785,10 +787,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.0
+    agent_readiness: 19.7
     band: developing
     in_catalog: true
-    kin_score: 40.6
+    kin_score: 42.0
     mcp: &id043
       status: unchecked
     slug: mygeocode
@@ -815,10 +817,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_readiness: 28.4
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 44.6
     mcp: &id045
       status: none
     slug: nominatim
@@ -848,7 +850,7 @@ integrations:
     agent_readiness: 1.7
     band: minimal
     in_catalog: true
-    kin_score: 8.5
+    kin_score: 9.0
     mcp: &id047
       source: https://github.com/OpenCageData/opencage-geocoding-mcp
       status: verified
@@ -878,7 +880,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 15.1
+    kin_score: 15.3
     mcp: &id049
       status: unknown
     slug: overpass-api
@@ -905,10 +907,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.1
+    agent_readiness: 36.5
     band: strong
     in_catalog: true
-    kin_score: 57.6
+    kin_score: 59.0
     mcp: &id051
       status: none
     slug: positionstack
@@ -938,7 +940,7 @@ integrations:
     agent_readiness: 21.6
     band: thin
     in_catalog: true
-    kin_score: 28.1
+    kin_score: 27.9
     mcp: &id053
       status: none
     slug: pushover
@@ -968,7 +970,7 @@ integrations:
     agent_readiness: 19.6
     band: thin
     in_catalog: true
-    kin_score: 28.8
+    kin_score: 29.4
     mcp: &id055
       status: none
     slug: rabbitmq
@@ -995,10 +997,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.5
+    agent_readiness: 41.2
     band: developing
     in_catalog: true
-    kin_score: 46.5
+    kin_score: 49.5
     mcp: &id057
       source: https://github.com/redis/mcp-redis
       status: verified
@@ -1026,10 +1028,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id059
       status: none
     slug: telegram
@@ -1056,17 +1058,20 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 0.0
+    agent_readiness: 1.9
     band: minimal
     in_catalog: true
-    kin_score: 4.4
+    kin_score: 7.3
     mcp: &id061
       source: https://github.com/Tencent/cos-mcp
       status: verified
     slug: tencent-com
     status: profiled
     tags: &id062
+    - Cloud
     - Company
+    - Gaming
+    - Technology
     url: /providers/tencent-com/
   layer: domain
   name: Tencent Maps
@@ -1084,10 +1089,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.9
-    band: developing
+    agent_readiness: 54.7
+    band: strong
     in_catalog: true
-    kin_score: 48.8
+    kin_score: 64.0
     mcp: &id063
       source: https://github.com/tomtom-international/tomtom-mcp
       status: verified
@@ -1118,7 +1123,7 @@ integrations:
     agent_readiness: 21.8
     band: developing
     in_catalog: true
-    kin_score: 46.0
+    kin_score: 47.3
     mcp: &id065
       status: none
     slug: unwired-labs
@@ -1145,10 +1150,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 50.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.3
+    kin_score: 73.7
     mcp: &id067
       status: none
     slug: whatsapp
@@ -1203,21 +1208,21 @@ noindex: false
 permalink: /applications/fleet-telematics/traccar/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 41.7
+  agent_readiness: 33.0
   band: strong
   in_catalog: true
-  kin_score: 64.4
+  kin_score: 66.4
   mcp: *id003
   name: Amazon SNS
   slug: amazon-sns
   status: profiled
   tags: *id004
   url: /providers/amazon-sns/
-- agent_band: agent-aware
-  agent_readiness: 27.8
+- agent_band: agent-ready
+  agent_readiness: 28.9
   band: developing
   in_catalog: true
-  kin_score: 51.4
+  kin_score: 52.3
   mcp: *id005
   name: Apache Kafka
   slug: apache-kafka
@@ -1225,10 +1230,10 @@ providers:
   tags: *id006
   url: /providers/apache-kafka/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.0
+  kin_score: 14.8
   mcp: *id007
   name: AutoNavi (Amap)
   slug: autonavi
@@ -1236,10 +1241,10 @@ providers:
   tags: *id008
   url: /providers/autonavi/
 - agent_band: agent-aware
-  agent_readiness: 5.8
+  agent_readiness: 8.3
   band: emerging
   in_catalog: true
-  kin_score: 17.4
+  kin_score: 18.7
   mcp: *id009
   name: Baidu Maps
   slug: baidu
@@ -1250,7 +1255,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.8
+  kin_score: 12.6
   mcp: *id011
   name: Base Adresse Nationale (adresse.data.gouv.fr)
   slug: adresse-data-gouv-fr
@@ -1261,7 +1266,7 @@ providers:
   agent_readiness: 3.5
   band: thin
   in_catalog: true
-  kin_score: 28.9
+  kin_score: 29.0
   mcp: *id013
   name: Bing Maps
   slug: bing-maps
@@ -1272,7 +1277,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.6
+  kin_score: 5.1
   mcp: *id015
   name: Factual
   slug: factual
@@ -1280,10 +1285,10 @@ providers:
   tags: *id016
   url: /providers/factual/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id017
   name: Firebase Analytics / Crashlytics
   slug: google-firebase
@@ -1291,10 +1296,10 @@ providers:
   tags: *id018
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 40.8
+  agent_readiness: 40.3
   band: strong
   in_catalog: true
-  kin_score: 62.6
+  kin_score: 63.5
   mcp: *id019
   name: Geoapify
   slug: geoapify
@@ -1302,10 +1307,10 @@ providers:
   tags: *id020
   url: /providers/geoapify/
 - agent_band: agent-aware
-  agent_readiness: 26.1
+  agent_readiness: 20.9
   band: developing
   in_catalog: true
-  kin_score: 45.3
+  kin_score: 44.4
   mcp: *id021
   name: Geocode.Farm
   slug: geocode-farm
@@ -1314,9 +1319,9 @@ providers:
   url: /providers/geocode-farm/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: minimal
+  band: emerging
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 15.0
   mcp: *id023
   name: Geocode.xyz
   slug: geocode-xyz
@@ -1327,7 +1332,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 32.5
+  kin_score: 31.3
   mcp: *id025
   name: Gisgraphy
   slug: gisgraphy
@@ -1335,10 +1340,10 @@ providers:
   tags: *id026
   url: /providers/gisgraphy/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id027
   name: Google Maps
   slug: google-maps
@@ -1346,10 +1351,10 @@ providers:
   tags: *id028
   url: /providers/google-maps/
 - agent_band: agent-native
-  agent_readiness: 54.4
+  agent_readiness: 64.2
   band: exemplar
   in_catalog: true
-  kin_score: 79.0
+  kin_score: 78.8
   mcp: *id029
   name: HERE
   slug: here
@@ -1360,7 +1365,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 4.3
   mcp: *id031
   name: LocationIQ
   slug: locationiq
@@ -1368,10 +1373,10 @@ providers:
   tags: *id032
   url: /providers/locationiq/
 - agent_band: agent-ready
-  agent_readiness: 45.2
-  band: developing
+  agent_readiness: 47.5
+  band: strong
   in_catalog: true
-  kin_score: 50.7
+  kin_score: 61.9
   mcp: *id033
   name: Mapbox
   slug: mapbox
@@ -1382,7 +1387,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.7
+  kin_score: 7.0
   mcp: *id035
   name: MapmyIndia (Mappls)
   slug: mappls
@@ -1390,10 +1395,10 @@ providers:
   tags: *id036
   url: /providers/mappls/
 - agent_band: agent-aware
-  agent_readiness: 14.7
+  agent_readiness: 15.8
   band: thin
   in_catalog: true
-  kin_score: 35.2
+  kin_score: 34.3
   mcp: *id037
   name: MapQuest
   slug: mapquest
@@ -1401,10 +1406,10 @@ providers:
   tags: *id038
   url: /providers/mapquest/
 - agent_band: agent-ready
-  agent_readiness: 32.5
+  agent_readiness: 35.5
   band: developing
   in_catalog: true
-  kin_score: 41.0
+  kin_score: 44.6
   mcp: *id039
   name: MapTiler
   slug: maptiler
@@ -1415,7 +1420,7 @@ providers:
   agent_readiness: 16.5
   band: emerging
   in_catalog: true
-  kin_score: 15.4
+  kin_score: 12.6
   mcp: *id041
   name: MQTT
   slug: mqtt
@@ -1423,10 +1428,10 @@ providers:
   tags: *id042
   url: /providers/mqtt/
 - agent_band: agent-aware
-  agent_readiness: 21.0
+  agent_readiness: 19.7
   band: developing
   in_catalog: true
-  kin_score: 40.6
+  kin_score: 42.0
   mcp: *id043
   name: MyGeocode
   slug: mygeocode
@@ -1434,10 +1439,10 @@ providers:
   tags: *id044
   url: /providers/mygeocode/
 - agent_band: agent-aware
-  agent_readiness: 25.7
+  agent_readiness: 28.4
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 44.6
   mcp: *id045
   name: Nominatim
   slug: nominatim
@@ -1448,7 +1453,7 @@ providers:
   agent_readiness: 1.7
   band: minimal
   in_catalog: true
-  kin_score: 8.5
+  kin_score: 9.0
   mcp: *id047
   name: OpenCage
   slug: opencage
@@ -1459,7 +1464,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 15.1
+  kin_score: 15.3
   mcp: *id049
   name: Overpass API
   slug: overpass-api
@@ -1467,10 +1472,10 @@ providers:
   tags: *id050
   url: /providers/overpass-api/
 - agent_band: agent-ready
-  agent_readiness: 35.1
+  agent_readiness: 36.5
   band: strong
   in_catalog: true
-  kin_score: 57.6
+  kin_score: 59.0
   mcp: *id051
   name: positionstack
   slug: positionstack
@@ -1481,7 +1486,7 @@ providers:
   agent_readiness: 21.6
   band: thin
   in_catalog: true
-  kin_score: 28.1
+  kin_score: 27.9
   mcp: *id053
   name: Pushover
   slug: pushover
@@ -1492,7 +1497,7 @@ providers:
   agent_readiness: 19.6
   band: thin
   in_catalog: true
-  kin_score: 28.8
+  kin_score: 29.4
   mcp: *id055
   name: RabbitMQ (AMQP)
   slug: rabbitmq
@@ -1500,10 +1505,10 @@ providers:
   tags: *id056
   url: /providers/rabbitmq/
 - agent_band: agent-ready
-  agent_readiness: 41.5
+  agent_readiness: 41.2
   band: developing
   in_catalog: true
-  kin_score: 46.5
+  kin_score: 49.5
   mcp: *id057
   name: Redis
   slug: redis
@@ -1511,10 +1516,10 @@ providers:
   tags: *id058
   url: /providers/redis/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id059
   name: Telegram
   slug: telegram
@@ -1522,10 +1527,10 @@ providers:
   tags: *id060
   url: /providers/telegram/
 - agent_band: human-only
-  agent_readiness: 0.0
+  agent_readiness: 1.9
   band: minimal
   in_catalog: true
-  kin_score: 4.4
+  kin_score: 7.3
   mcp: *id061
   name: Tencent Maps
   slug: tencent-com
@@ -1533,10 +1538,10 @@ providers:
   tags: *id062
   url: /providers/tencent-com/
 - agent_band: agent-ready
-  agent_readiness: 40.9
-  band: developing
+  agent_readiness: 54.7
+  band: strong
   in_catalog: true
-  kin_score: 48.8
+  kin_score: 64.0
   mcp: *id063
   name: TomTom
   slug: tomtom
@@ -1547,7 +1552,7 @@ providers:
   agent_readiness: 21.8
   band: developing
   in_catalog: true
-  kin_score: 46.0
+  kin_score: 47.3
   mcp: *id065
   name: Unwired Labs (incl. OpenCelliD)
   slug: unwired-labs
@@ -1555,10 +1560,10 @@ providers:
   tags: *id066
   url: /providers/unwired-labs/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 50.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.3
+  kin_score: 73.7
   mcp: *id067
   name: WhatsApp
   slug: whatsapp

@@ -1340,14 +1340,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.8
+      agent_readiness: 38.2
       apps:
       - Alma
       - Classe365
       - Gradelink
       band: exemplar
       in_catalog: true
-      kin_score: 72.6
+      kin_score: 73.9
       mcp:
         source: https://developers.google.com/workspace/classroom/guides/mcp/configure-mcp-server
         status: verified
@@ -1372,7 +1372,7 @@ stack:
       - RosarioSIS
       band: minimal
       in_catalog: true
-      kin_score: 10.6
+      kin_score: 11.0
       mcp:
         status: none
       name: Moodle
@@ -1389,13 +1389,13 @@ stack:
       tier: observed
       url: /providers/moodle/
     - agent_band: agent-ready
-      agent_readiness: 34.2
+      agent_readiness: 38.0
       apps:
       - Classe365
       - Gradelink
       band: exemplar
       in_catalog: true
-      kin_score: 70.0
+      kin_score: 70.4
       mcp:
         source: https://www.instructure.com/resources/infographic/context-king-mcp-explained
         status: documented
@@ -1418,7 +1418,7 @@ stack:
       - Classe365
       band: thin
       in_catalog: true
-      kin_score: 29.0
+      kin_score: 31.1
       mcp:
         status: none
       name: Brightspace
@@ -1439,7 +1439,7 @@ stack:
       - Gradelink
       band: emerging
       in_catalog: true
-      kin_score: 23.8
+      kin_score: 25.2
       mcp:
         status: unknown
       name: Schoology
@@ -1459,7 +1459,7 @@ stack:
       - Classe365
       band: emerging
       in_catalog: true
-      kin_score: 12.3
+      kin_score: 12.8
       mcp:
         status: unknown
       name: Blackboard
@@ -1472,13 +1472,13 @@ stack:
       - LMS
       tier: declared
       url: /providers/blackboard/
-    - agent_band: agent-aware
-      agent_readiness: 17.8
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Veracross
       band: minimal
       in_catalog: true
-      kin_score: 7.9
+      kin_score: 8.1
       mcp:
         status: unchecked
       name: Firefly
@@ -1502,13 +1502,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 34.4
       apps:
       - Classe365
       - Gradelink
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 42.6
       mcp:
         status: none
       name: Clever
@@ -1525,12 +1525,12 @@ stack:
       tier: declared
       url: /providers/clever/
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 42.5
       apps:
       - Gradelink
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 75.5
       mcp: &id001
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1547,12 +1547,12 @@ stack:
       tier: declared
       url: /providers/microsoft-365/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Gradelink
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple School Manager
@@ -1573,7 +1573,7 @@ stack:
       - Gradelink
       band: emerging
       in_catalog: true
-      kin_score: 25.8
+      kin_score: 26.3
       mcp:
         status: unknown
       name: ClassLink
@@ -1600,9 +1600,9 @@ stack:
       agent_readiness: 18.3
       apps:
       - Veracross
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.6
+      kin_score: 30.4
       mcp:
         status: unknown
       name: Double the Donation
@@ -1626,12 +1626,12 @@ stack:
       via_parent: Examination Operations
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Classe365
       band: emerging
       in_catalog: true
-      kin_score: 16.0
+      kin_score: 14.4
       mcp:
         status: unchecked
       name: SMOWL
@@ -1654,13 +1654,13 @@ stack:
       url: /capabilities/student-recruitment-admissions-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 14.8
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Veracross
       band: emerging
       in_catalog: true
-      kin_score: 17.3
+      kin_score: 17.7
       mcp:
         status: unchecked
       name: Digistorm Websites
@@ -1671,7 +1671,7 @@ stack:
       tags:
       - Education
       - K-12
-      - SchoolSoftware
+      - School Software
       - Software-as-a-Service
       tier: declared
       url: /providers/digistorm/
@@ -1684,12 +1684,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Veracross
       band: minimal
       in_catalog: true
-      kin_score: 9.8
+      kin_score: 10.0
       mcp:
         status: unchecked
       name: Epraise
@@ -1701,7 +1701,7 @@ stack:
       - Education
       - Engagement
       - Rewards
-      - SchoolTech
+      - School Tech
       tier: declared
       url: /providers/epraise/
   - capability:
@@ -1713,12 +1713,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.6
+      agent_readiness: 38.8
       apps:
       - Gradelink
       band: developing
       in_catalog: true
-      kin_score: 47.5
+      kin_score: 50.1
       mcp:
         status: none
       name: Renaissance (RDI)
@@ -1744,7 +1744,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Classe365
       - Gibbon
@@ -1767,14 +1767,14 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Classe365
       - Gibbon
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -1791,13 +1791,13 @@ stack:
       - PayPal
       tier: observed
       url: /providers/paypal/
-    - agent_band: agent-aware
-      agent_readiness: 27.7
+    - agent_band: agent-ready
+      agent_readiness: 45.2
       apps:
       - Frappe Education
       band: developing
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 52.1
       mcp:
         source: https://github.com/razorpay/razorpay-mcp-server
         status: verified
@@ -1813,34 +1813,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/razorpay/
-    - agent_band: agent-ready
-      agent_readiness: 35.7
+    - agent_band: agent-aware
+      agent_readiness: 28.4
       apps:
-      - Gradelink
+      - Classe365
       band: developing
       in_catalog: true
       kin_score: 45.8
-      mcp:
-        status: unchecked
-      name: PaySimple
-      slug: paysimple
-      sources:
-      - https://www.gradelink.com/integrations/
-      status: profiled
-      tags:
-      - Billing
-      - Company
-      - Payments
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/paysimple/
-    - agent_band: agent-aware
-      agent_readiness: 25.4
-      apps:
-      - Classe365
-      band: thin
-      in_catalog: true
-      kin_score: 35.5
       mcp:
         source: https://github.com/AuthorizeNet/authorize-net-mcp
         status: verified
@@ -1856,13 +1835,34 @@ stack:
       - Payments
       tier: declared
       url: /providers/authorizenet/
+    - agent_band: agent-ready
+      agent_readiness: 35.7
+      apps:
+      - Gradelink
+      band: developing
+      in_catalog: true
+      kin_score: 43.6
+      mcp:
+        status: unchecked
+      name: PaySimple
+      slug: paysimple
+      sources:
+      - https://www.gradelink.com/integrations/
+      status: profiled
+      tags:
+      - Billing
+      - Company
+      - Payments
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/paysimple/
     - agent_band: agent-aware
       agent_readiness: 18.3
       apps:
       - Gradelink
       band: emerging
       in_catalog: true
-      kin_score: 15.7
+      kin_score: 16.8
       mcp:
         status: unchecked
       name: FACTS Tuition Management
@@ -1883,7 +1883,7 @@ stack:
       - Gradelink
       band: emerging
       in_catalog: true
-      kin_score: 13.5
+      kin_score: 14.0
       mcp:
         status: unknown
       name: ClassWallet
@@ -1907,13 +1907,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Classe365
       - Gibbon
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -1936,7 +1936,7 @@ stack:
       - Gibbon
       band: emerging
       in_catalog: true
-      kin_score: 13.1
+      kin_score: 13.2
       mcp:
         status: unchecked
       name: OneWaySMS
@@ -1952,12 +1952,12 @@ stack:
       tier: observed
       url: /providers/onewaysms/
     - agent_band: agent-ready
-      agent_readiness: 40.0
+      agent_readiness: 44.9
       apps:
       - Gibbon
       band: exemplar
       in_catalog: true
-      kin_score: 68.8
+      kin_score: 70.0
       mcp:
         source: https://github.com/Vonage/vonage-mcp-server-documentation
         status: verified
@@ -1979,7 +1979,7 @@ stack:
       - Gibbon
       band: thin
       in_catalog: true
-      kin_score: 37.8
+      kin_score: 38.4
       mcp:
         status: unchecked
       name: Clockwork SMS
@@ -2020,13 +2020,13 @@ stack:
       url: /capabilities/general-ledger-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.7
+    - agent_band: agent-ready
+      agent_readiness: 29.4
       apps:
       - Frappe Education
       band: thin
       in_catalog: true
-      kin_score: 33.4
+      kin_score: 34.5
       mcp:
         source: https://github.com/frappe/mcp
         status: verified
@@ -2043,12 +2043,12 @@ stack:
       tier: observed
       url: /providers/erpnext/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Classe365
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2065,12 +2065,12 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Classe365
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2087,12 +2087,12 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-aware
-      agent_readiness: 15.1
+      agent_readiness: 28.4
       apps:
       - Classe365
       band: emerging
       in_catalog: true
-      kin_score: 22.5
+      kin_score: 22.6
       mcp:
         status: none
       name: MYOB
@@ -2116,12 +2116,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Gibbon
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft sign-in
@@ -2137,12 +2137,12 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Gibbon
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -2158,12 +2158,12 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 42.5
       apps:
       - Classe365
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 75.5
       mcp: *id001
       name: Microsoft 365
       slug: microsoft-365
@@ -2174,12 +2174,12 @@ stack:
       tier: declared
       url: /providers/microsoft-365/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - Classe365
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -2204,12 +2204,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Classe365
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2226,12 +2226,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 33.6
       apps:
       - Classe365
       band: strong
       in_catalog: true
-      kin_score: 62.1
+      kin_score: 62.7
       mcp:
         status: none
       name: Power Automate
@@ -2247,12 +2247,12 @@ stack:
       tier: declared
       url: /providers/microsoft-power-automate/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - Classe365
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -2277,13 +2277,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Infinite Campus
       - PowerSchool SIS
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2301,12 +2301,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Classe365
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -2330,13 +2330,13 @@ stack:
       url: /capabilities/analytics-bi-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.2
       apps:
       - Classe365
       band: exemplar
       in_catalog: true
-      kin_score: 76.0
+      kin_score: 77.1
       mcp:
         source: https://github.com/microsoft/powerbi-modeling-mcp
         status: verified
@@ -2353,12 +2353,12 @@ stack:
       tier: declared
       url: /providers/power-bi/
     - agent_band: agent-aware
-      agent_readiness: 16.9
+      agent_readiness: 18.7
       apps:
       - Veracross
       band: developing
       in_catalog: true
-      kin_score: 43.1
+      kin_score: 43.7
       mcp:
         status: unchecked
       name: Intellischool
@@ -2382,12 +2382,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.3
+      agent_readiness: 36.5
       apps:
       - Classe365
       band: strong
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 63.7
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -2404,12 +2404,12 @@ stack:
       tier: declared
       url: /providers/sharepoint/
     - agent_band: agent-aware
-      agent_readiness: 25.9
+      agent_readiness: 28.4
       apps:
       - Classe365
       band: developing
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 54.1
       mcp:
         status: none
       name: OneDrive
@@ -2433,12 +2433,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Classe365
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2455,12 +2455,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Classe365
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2485,34 +2485,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 54.0
       apps:
       - Gibbon
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Microsoft Graph
-      slug: microsoft-graph
-      sources:
-      - https://github.com/GibbonEdu/core/blob/v31.0.00/composer.json
-      status: profiled
-      tags:
-      - Azure AD
-      - Collaboration
-      - Contacts
-      - Microsoft Graph
-      tier: observed
-      url: /providers/microsoft-graph/
-    - agent_band: agent-ready
-      agent_readiness: 47.8
-      apps:
-      - Gibbon
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2528,6 +2506,28 @@ stack:
       - Google
       tier: observed
       url: /providers/google/
+    - agent_band: agent-ready
+      agent_readiness: 42.6
+      apps:
+      - Gibbon
+      band: exemplar
+      in_catalog: true
+      kin_score: 70.1
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Microsoft Graph
+      slug: microsoft-graph
+      sources:
+      - https://github.com/GibbonEdu/core/blob/v31.0.00/composer.json
+      status: profiled
+      tags:
+      - Azure AD
+      - Collaboration
+      - Contacts
+      - Microsoft Graph
+      tier: observed
+      url: /providers/microsoft-graph/
   - capability:
       attribution: Turbo EA
       id: BC-4220.20
@@ -2537,13 +2537,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Infinite Campus
       - PowerSchool SIS
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase
       slug: google-firebase
@@ -2563,12 +2563,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Classe365
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -2584,12 +2584,12 @@ stack:
       tier: declared
       url: /providers/microsoft-teams/
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Classe365
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -2619,7 +2619,7 @@ stack:
       - Classe365
       band: thin
       in_catalog: true
-      kin_score: 35.3
+      kin_score: 36.5
       mcp:
         status: unchecked
       name: EqualWeb
@@ -2643,12 +2643,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 43.0
       apps:
       - Classe365
       band: developing
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 44.9
       mcp:
         source: https://github.com/pandadoc/pandadoc-mcpb
         status: verified
@@ -2673,12 +2673,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Classe365
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -2702,12 +2702,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Classe365
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -2732,12 +2732,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Classe365
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -2764,7 +2764,7 @@ summary:
     unchecked: 10
     verified: 25
   mcp_verified: 25
-  mean_kin_score: 49.5
+  mean_kin_score: 51.1
   observed: 11
   queued: 0
   reference_apps: 9

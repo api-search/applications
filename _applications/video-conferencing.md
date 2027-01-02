@@ -786,12 +786,12 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Nextcloud Talk
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -808,12 +808,12 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Nextcloud Talk
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -829,12 +829,12 @@ stack:
       tier: observed
       url: /providers/microsoft-teams/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Nextcloud Talk
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -850,12 +850,12 @@ stack:
       tier: observed
       url: /providers/telegram/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Nextcloud Talk
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -871,12 +871,33 @@ stack:
       tier: observed
       url: /providers/discord/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 22.1
+      apps:
+      - Nextcloud Talk
+      band: developing
+      in_catalog: true
+      kin_score: 40.3
+      mcp:
+        status: none
+      name: Steam chat
+      slug: steam
+      sources:
+      - https://raw.githubusercontent.com/nextcloud/spreed/main/src/components/ConversationSettings/Matterbridge/matterbridgeTypes.ts
+      status: profiled
+      tags:
+      - Distribution
+      - Gaming
+      - Steamworks
+      - Valve
+      tier: observed
+      url: /providers/steam/
+    - agent_band: agent-aware
+      agent_readiness: 27.3
       apps:
       - Nextcloud Talk
       band: thin
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 38.6
       mcp:
         source: https://github.com/mattermost/mmctl-mcp
         status: verified
@@ -893,33 +914,12 @@ stack:
       tier: observed
       url: /providers/mattermost/
     - agent_band: agent-aware
-      agent_readiness: 22.1
-      apps:
-      - Nextcloud Talk
-      band: thin
-      in_catalog: true
-      kin_score: 34.5
-      mcp:
-        status: none
-      name: Steam chat
-      slug: steam
-      sources:
-      - https://raw.githubusercontent.com/nextcloud/spreed/main/src/components/ConversationSettings/Matterbridge/matterbridgeTypes.ts
-      status: profiled
-      tags:
-      - Distribution
-      - Gaming
-      - Steamworks
-      - Valve
-      tier: observed
-      url: /providers/steam/
-    - agent_band: agent-aware
       agent_readiness: 25.1
       apps:
       - Nextcloud Talk
       band: thin
       in_catalog: true
-      kin_score: 33.1
+      kin_score: 33.5
       mcp:
         source: https://github.com/zulip/zulipmcp
         status: verified
@@ -966,12 +966,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Zoom
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -988,12 +988,12 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 41.8
+      agent_readiness: 47.8
       apps:
       - Zoom
       band: exemplar
       in_catalog: true
-      kin_score: 79.8
+      kin_score: 80.9
       mcp:
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
@@ -1010,12 +1010,12 @@ stack:
       tier: declared
       url: /providers/atlassian/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 33.6
       apps:
       - Zoom
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 72.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1032,34 +1032,12 @@ stack:
       tier: declared
       url: /providers/microsoft/
     - agent_band: agent-ready
-      agent_readiness: 59.8
+      agent_readiness: 54.0
       apps:
       - Zoom
       band: exemplar
       in_catalog: true
-      kin_score: 70.4
-      mcp:
-        source: https://github.com/oracle/mcp
-        status: verified
-      name: Oracle
-      slug: oracle
-      sources:
-      - https://www.zoom.com/en/products/collaboration-tools/
-      status: profiled
-      tags:
-      - Cloud
-      - Database
-      - Enterprise
-      - Oracle
-      tier: declared
-      url: /providers/oracle/
-    - agent_band: agent-ready
-      agent_readiness: 47.8
-      apps:
-      - Zoom
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1076,12 +1054,34 @@ stack:
       tier: declared
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 42.3
+      agent_readiness: 42.4
       apps:
       - Zoom
       band: strong
       in_catalog: true
-      kin_score: 61.9
+      kin_score: 64.4
+      mcp:
+        source: https://github.com/oracle/mcp
+        status: verified
+      name: Oracle
+      slug: oracle
+      sources:
+      - https://www.zoom.com/en/products/collaboration-tools/
+      status: profiled
+      tags:
+      - Cloud
+      - Database
+      - Enterprise
+      - Oracle
+      tier: declared
+      url: /providers/oracle/
+    - agent_band: agent-ready
+      agent_readiness: 42.4
+      apps:
+      - Zoom
+      band: strong
+      in_catalog: true
+      kin_score: 62.8
       mcp:
         status: none
       name: ServiceNow
@@ -1105,12 +1105,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - Jitsi Meet
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 70.1
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -1127,12 +1127,12 @@ stack:
       tier: observed
       url: /providers/microsoft-graph/
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Jitsi Meet
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1157,12 +1157,12 @@ stack:
       via_parent: OTT & Streaming Delivery
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Jitsi Meet
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -1186,12 +1186,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.2
+      agent_readiness: 33.6
       apps:
       - LiveKit Meet
       band: developing
       in_catalog: true
-      kin_score: 54.0
+      kin_score: 53.9
       mcp:
         status: none
       name: Krisp
@@ -1215,12 +1215,12 @@ stack:
       via_parent: Speech & Voice
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.6
+      agent_readiness: 39.9
       apps:
       - BigBlueButton
       band: developing
       in_catalog: true
-      kin_score: 49.4
+      kin_score: 51.5
       mcp:
         source: https://github.com/gladiaio/gladia-mcp
         status: verified
@@ -1245,12 +1245,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 24.4
+      agent_readiness: 26.2
       apps:
       - LiveKit Meet
       band: thin
       in_catalog: true
-      kin_score: 34.3
+      kin_score: 35.8
       mcp:
         status: none
       name: LiveKit (Cloud or self-hosted SFU)
@@ -1276,12 +1276,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 53.7
       apps:
       - LiveKit Meet
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -1298,12 +1298,12 @@ stack:
       tier: observed
       url: /providers/datadog/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Jitsi Meet
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1362,13 +1362,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Jitsi Meet
       - Webex Meetings
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -1386,12 +1386,12 @@ stack:
       tier: observed
       url: /providers/amplitude/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Webex Meetings
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase Analytics
       slug: google-firebase
@@ -1409,13 +1409,13 @@ stack:
       url: /capabilities/photo-image-libraries/
       via_parent: Photo & Image Libraries
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.8
+    - agent_band: agent-ready
+      agent_readiness: 32.2
       apps:
       - Jitsi Meet
       band: strong
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 63.8
       mcp:
         status: none
       name: GIPHY
@@ -1436,7 +1436,7 @@ stack:
       - Jitsi Meet
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 43.5
       mcp:
         source: https://github.com/Automattic/mcp-server-gravatar
         status: verified
@@ -1461,34 +1461,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 51.0
       apps:
       - BigBlueButton
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
-      mcp:
-        source: https://github.com/awslabs/mcp
-        status: verified
-      name: Amazon S3
-      slug: amazon-s3
-      sources:
-      - https://raw.githubusercontent.com/bigbluebutton/greenlight/master/Gemfile
-      status: profiled
-      tags:
-      - Amazon Web Services
-      - Archives
-      - Backup
-      - Cloud Storage
-      tier: observed
-      url: /providers/amazon-s3/
-    - agent_band: agent-ready
-      agent_readiness: 45.1
-      apps:
-      - BigBlueButton
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -1504,6 +1482,28 @@ stack:
       - Cloud Storage
       tier: observed
       url: /providers/gcp-cloud-storage/
+    - agent_band: agent-native
+      agent_readiness: 43.3
+      apps:
+      - BigBlueButton
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.2
+      mcp:
+        source: https://github.com/awslabs/mcp
+        status: verified
+      name: Amazon S3
+      slug: amazon-s3
+      sources:
+      - https://raw.githubusercontent.com/bigbluebutton/greenlight/master/Gemfile
+      status: profiled
+      tags:
+      - Amazon Web Services
+      - Archives
+      - Backup
+      - Cloud Storage
+      tier: observed
+      url: /providers/amazon-s3/
   - capability:
       attribution: API Evangelist extension
       id: AE-160.70
@@ -1516,9 +1516,9 @@ stack:
       agent_readiness: 17.5
       apps:
       - BigBlueButton
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 31.1
+      kin_score: 41.3
       mcp:
         status: none
       name: hCaptcha
@@ -1542,12 +1542,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 67.7
       apps:
       - Jitsi Meet
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 45.9
+      kin_score: 71.1
       mcp:
         source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
         status: verified
@@ -1572,12 +1572,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Jitsi Meet
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -1601,12 +1601,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Zoom
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -1634,7 +1634,7 @@ summary:
     unchecked: 2
     verified: 20
   mcp_verified: 20
-  mean_kin_score: 58.1
+  mean_kin_score: 61.3
   observed: 25
   queued: 2
   reference_apps: 7

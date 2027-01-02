@@ -162,10 +162,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-native
-    agent_readiness: 42.8
+    agent_readiness: 45.4
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 73.2
     mcp: &id007
       source: https://github.com/Adyen/adyen-mcp
       status: verified
@@ -208,10 +208,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.7
+    agent_readiness: 16.9
     band: developing
     in_catalog: true
-    kin_score: 40.1
+    kin_score: 40.6
     mcp: &id009
       status: none
     slug: amazon-payment-services
@@ -241,7 +241,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.9
+    kin_score: 5.3
     mcp: &id011
       status: unknown
     slug: asiapay
@@ -268,10 +268,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.4
-    band: thin
+    agent_readiness: 28.4
+    band: developing
     in_catalog: true
-    kin_score: 35.5
+    kin_score: 45.8
     mcp: &id013
       source: https://github.com/AuthorizeNet/authorize-net-mcp
       status: verified
@@ -299,10 +299,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id015
       source: https://github.com/microsoft/mcp
       status: verified
@@ -333,7 +333,7 @@ integrations:
     agent_readiness: 14.8
     band: thin
     in_catalog: true
-    kin_score: 34.6
+    kin_score: 31.1
     mcp: &id017
       status: none
     slug: buckaroo
@@ -363,7 +363,7 @@ integrations:
     agent_readiness: 69.4
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 89.9
     mcp: &id019
       source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
       status: verified
@@ -417,10 +417,10 @@ integrations:
   credit: null
   facts: &id002
     agent_band: human-only
-    agent_readiness: 0.0
+    agent_readiness: 1.9
     band: emerging
     in_catalog: true
-    kin_score: 13.7
+    kin_score: 14.9
     mcp: &id023
       status: none
     slug: ecpay
@@ -462,10 +462,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.4
-    band: developing
+    agent_readiness: 36.9
+    band: strong
     in_catalog: true
-    kin_score: 53.3
+    kin_score: 58.2
     mcp: &id025
       status: none
     slug: flutterwave
@@ -492,10 +492,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.2
-    band: thin
+    agent_readiness: 22.2
+    band: developing
     in_catalog: true
-    kin_score: 29.6
+    kin_score: 52.4
     mcp: &id027
       status: none
     slug: gelato
@@ -522,10 +522,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id029
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -553,10 +553,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id031
       source: https://github.com/google/mcp
       status: verified
@@ -584,10 +584,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id033
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -615,10 +615,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id035
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -646,10 +646,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.3
-    band: strong
+    agent_readiness: 45.1
+    band: exemplar
     in_catalog: true
-    kin_score: 62.4
+    kin_score: 72.9
     mcp: &id037
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -677,10 +677,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: strong
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.7
     mcp: &id039
       status: none
     slug: google-recaptcha
@@ -707,10 +707,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.6
+    agent_readiness: 25.7
     band: developing
     in_catalog: true
-    kin_score: 48.3
+    kin_score: 48.1
     mcp: &id041
       status: none
     slug: iyzico
@@ -737,10 +737,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.6
+    agent_readiness: 30.5
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 48.2
     mcp: &id043
       status: none
     slug: mpesa
@@ -766,11 +766,11 @@ integrations:
     via_parent: null
   credit: null
   facts: &id003
-    agent_band: agent-aware
-    agent_readiness: 24.9
+    agent_band: agent-ready
+    agent_readiness: 50.8
     band: developing
     in_catalog: true
-    kin_score: 40.4
+    kin_score: 51.5
     mcp: &id045
       source: https://www.mercadopago.com.br/developers/en/docs/mcp-server/overview
       status: verified
@@ -813,10 +813,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.8
+    kin_score: 70.2
     mcp: &id047
       source: https://github.com/microsoft/mcp
       status: verified
@@ -844,10 +844,10 @@ integrations:
   credit: null
   facts: &id004
     agent_band: agent-native
-    agent_readiness: 71.7
+    agent_readiness: 71.8
     band: exemplar
     in_catalog: true
-    kin_score: 68.1
+    kin_score: 68.7
     mcp: &id049
       source: https://docs.mollie.com/docs/mcp-server
       status: verified
@@ -893,7 +893,7 @@ integrations:
     agent_readiness: 19.5
     band: thin
     in_catalog: true
-    kin_score: 26.2
+    kin_score: 26.4
     mcp: &id051
       status: none
     slug: nuvei
@@ -920,10 +920,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.9
-    band: developing
+    agent_readiness: 46.4
+    band: strong
     in_catalog: true
-    kin_score: 50.9
+    kin_score: 56.3
     mcp: &id053
       source: https://github.com/PaymobAccept/Paymob-AI-Integration-Skill
       status: documented
@@ -950,11 +950,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id055
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -985,7 +985,7 @@ integrations:
     agent_readiness: 30.2
     band: thin
     in_catalog: true
-    kin_score: 38.9
+    kin_score: 36.3
     mcp: &id057
       source: https://github.com/payu-intrepos/payu-developer-mcp
       status: verified
@@ -1042,7 +1042,7 @@ integrations:
     agent_readiness: 3.4
     band: minimal
     in_catalog: true
-    kin_score: 9.9
+    kin_score: 10.1
     mcp: &id061
       status: none
     slug: qfpay
@@ -1067,11 +1067,11 @@ integrations:
     via_parent: null
   credit: null
   facts: &id005
-    agent_band: agent-aware
-    agent_readiness: 27.7
+    agent_band: agent-ready
+    agent_readiness: 45.2
     band: developing
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 52.1
     mcp: &id063
       source: https://github.com/razorpay/razorpay-mcp-server
       status: verified
@@ -1144,7 +1144,7 @@ integrations:
   credit: null
   facts: &id006
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -1190,10 +1190,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.2
+    agent_readiness: 61.7
     band: developing
     in_catalog: true
-    kin_score: 44.0
+    kin_score: 48.3
     mcp: &id069
       source: https://github.com/sumup/sumup-mcp
       status: verified
@@ -1224,7 +1224,7 @@ integrations:
     agent_readiness: 34.8
     band: thin
     in_catalog: true
-    kin_score: 27.5
+    kin_score: 28.6
     mcp: &id071
       status: none
     slug: toss-payments
@@ -1251,10 +1251,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id073
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -1282,10 +1282,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.6
+    agent_readiness: 56.1
     band: developing
     in_catalog: true
-    kin_score: 39.4
+    kin_score: 45.2
     mcp: &id075
       status: none
     slug: unsplash
@@ -1311,17 +1311,18 @@ integrations:
     via_parent: Indirect Tax Management
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: minimal
+    in_catalog: true
+    kin_score: 0.6
     mcp: &id077
       status: unchecked
     slug: viettel
-    status: queued for profiling
-    tags: &id078 []
-    url: null
+    status: profiled
+    tags: &id078
+    - Company
+    url: /providers/viettel/
   layer: domain
   name: Viettel S-Invoice
   provider: viettel
@@ -1339,9 +1340,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 11.8
+    kin_score: 8.4
     mcp: &id079
       status: none
     slug: viva-com
@@ -1368,20 +1369,20 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.5
+    agent_readiness: 41.6
     band: developing
     in_catalog: true
-    kin_score: 54.0
+    kin_score: 52.9
     mcp: &id081
       status: none
-    slug: wordline
+    slug: worldline
     status: profiled
     tags: &id082
     - Acquiring
-    - Issuing
-    - Payment Processing
+    - Financial Services
+    - Partners
     - Payments
-    url: /providers/wordline/
+    url: /providers/worldline/
   layer: domain
   name: Worldline
   provider: wordline
@@ -1398,10 +1399,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.2
+    agent_readiness: 36.2
     band: thin
     in_catalog: true
-    kin_score: 29.4
+    kin_score: 29.1
     mcp: &id083
       status: none
     slug: xendit
@@ -1426,10 +1427,10 @@ noindex: false
 permalink: /applications/erp-operations/odoo/
 providers:
 - agent_band: agent-native
-  agent_readiness: 42.8
+  agent_readiness: 45.4
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 73.2
   mcp: *id007
   name: Adyen
   slug: adyen
@@ -1437,10 +1438,10 @@ providers:
   tags: *id008
   url: /providers/adyen/
 - agent_band: agent-aware
-  agent_readiness: 21.7
+  agent_readiness: 16.9
   band: developing
   in_catalog: true
-  kin_score: 40.1
+  kin_score: 40.6
   mcp: *id009
   name: Amazon Payment Services
   slug: amazon-payment-services
@@ -1451,7 +1452,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.9
+  kin_score: 5.3
   mcp: *id011
   name: AsiaPay
   slug: asiapay
@@ -1459,10 +1460,10 @@ providers:
   tags: *id012
   url: /providers/asiapay/
 - agent_band: agent-aware
-  agent_readiness: 25.4
-  band: thin
+  agent_readiness: 28.4
+  band: developing
   in_catalog: true
-  kin_score: 35.5
+  kin_score: 45.8
   mcp: *id013
   name: Authorize.Net
   slug: authorizenet
@@ -1470,10 +1471,10 @@ providers:
   tags: *id014
   url: /providers/authorizenet/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id015
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -1484,7 +1485,7 @@ providers:
   agent_readiness: 14.8
   band: thin
   in_catalog: true
-  kin_score: 34.6
+  kin_score: 31.1
   mcp: *id017
   name: Buckaroo
   slug: buckaroo
@@ -1495,7 +1496,7 @@ providers:
   agent_readiness: 69.4
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 89.9
   mcp: *id019
   name: Cloudflare Turnstile
   slug: cloudflare
@@ -1514,10 +1515,10 @@ providers:
   tags: *id022
   url: null
 - agent_band: human-only
-  agent_readiness: 0.0
+  agent_readiness: 1.9
   band: emerging
   in_catalog: true
-  kin_score: 13.7
+  kin_score: 14.9
   mcp: *id023
   name: ECPay
   slug: ecpay
@@ -1525,10 +1526,10 @@ providers:
   tags: *id024
   url: /providers/ecpay/
 - agent_band: agent-ready
-  agent_readiness: 35.4
-  band: developing
+  agent_readiness: 36.9
+  band: strong
   in_catalog: true
-  kin_score: 53.3
+  kin_score: 58.2
   mcp: *id025
   name: Flutterwave
   slug: flutterwave
@@ -1536,10 +1537,10 @@ providers:
   tags: *id026
   url: /providers/flutterwave/
 - agent_band: agent-aware
-  agent_readiness: 20.2
-  band: thin
+  agent_readiness: 22.2
+  band: developing
   in_catalog: true
-  kin_score: 29.6
+  kin_score: 52.4
   mcp: *id027
   name: Gelato
   slug: gelato
@@ -1547,10 +1548,10 @@ providers:
   tags: *id028
   url: /providers/gelato/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id029
   name: Gmail
   slug: google-gmail
@@ -1558,10 +1559,10 @@ providers:
   tags: *id030
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id031
   name: Google Calendar
   slug: google-calendar
@@ -1569,10 +1570,10 @@ providers:
   tags: *id032
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id033
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -1580,10 +1581,10 @@ providers:
   tags: *id034
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id035
   name: Google Maps
   slug: google-maps
@@ -1591,10 +1592,10 @@ providers:
   tags: *id036
   url: /providers/google-maps/
 - agent_band: agent-ready
-  agent_readiness: 40.3
-  band: strong
+  agent_readiness: 45.1
+  band: exemplar
   in_catalog: true
-  kin_score: 62.4
+  kin_score: 72.9
   mcp: *id037
   name: Google Places autocomplete
   slug: google-places
@@ -1602,10 +1603,10 @@ providers:
   tags: *id038
   url: /providers/google-places/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: strong
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.7
   mcp: *id039
   name: Google reCAPTCHA
   slug: google-recaptcha
@@ -1613,10 +1614,10 @@ providers:
   tags: *id040
   url: /providers/google-recaptcha/
 - agent_band: agent-aware
-  agent_readiness: 24.6
+  agent_readiness: 25.7
   band: developing
   in_catalog: true
-  kin_score: 48.3
+  kin_score: 48.1
   mcp: *id041
   name: iyzico
   slug: iyzico
@@ -1624,21 +1625,21 @@ providers:
   tags: *id042
   url: /providers/iyzico/
 - agent_band: agent-ready
-  agent_readiness: 28.6
+  agent_readiness: 30.5
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 48.2
   mcp: *id043
   name: M-Pesa (Safaricom)
   slug: mpesa
   status: profiled
   tags: *id044
   url: /providers/mpesa/
-- agent_band: agent-aware
-  agent_readiness: 24.9
+- agent_band: agent-ready
+  agent_readiness: 50.8
   band: developing
   in_catalog: true
-  kin_score: 40.4
+  kin_score: 51.5
   mcp: *id045
   name: Mercado Pago
   slug: mercado-pago
@@ -1646,10 +1647,10 @@ providers:
   tags: *id046
   url: /providers/mercado-pago/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.8
+  kin_score: 70.2
   mcp: *id047
   name: Microsoft Outlook
   slug: microsoft-outlook
@@ -1657,10 +1658,10 @@ providers:
   tags: *id048
   url: /providers/microsoft-outlook/
 - agent_band: agent-native
-  agent_readiness: 71.7
+  agent_readiness: 71.8
   band: exemplar
   in_catalog: true
-  kin_score: 68.1
+  kin_score: 68.7
   mcp: *id049
   name: Mollie
   slug: mollie
@@ -1671,7 +1672,7 @@ providers:
   agent_readiness: 19.5
   band: thin
   in_catalog: true
-  kin_score: 26.2
+  kin_score: 26.4
   mcp: *id051
   name: Nuvei
   slug: nuvei
@@ -1679,21 +1680,21 @@ providers:
   tags: *id052
   url: /providers/nuvei/
 - agent_band: agent-ready
-  agent_readiness: 45.9
-  band: developing
+  agent_readiness: 46.4
+  band: strong
   in_catalog: true
-  kin_score: 50.9
+  kin_score: 56.3
   mcp: *id053
   name: Paymob
   slug: paymob
   status: profiled
   tags: *id054
   url: /providers/paymob/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id055
   name: PayPal
   slug: paypal
@@ -1704,7 +1705,7 @@ providers:
   agent_readiness: 30.2
   band: thin
   in_catalog: true
-  kin_score: 38.9
+  kin_score: 36.3
   mcp: *id057
   name: PayU
   slug: payu
@@ -1726,18 +1727,18 @@ providers:
   agent_readiness: 3.4
   band: minimal
   in_catalog: true
-  kin_score: 9.9
+  kin_score: 10.1
   mcp: *id061
   name: QFPay
   slug: qfpay
   status: profiled
   tags: *id062
   url: /providers/qfpay/
-- agent_band: agent-aware
-  agent_readiness: 27.7
+- agent_band: agent-ready
+  agent_readiness: 45.2
   band: developing
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 52.1
   mcp: *id063
   name: Razorpay
   slug: razorpay
@@ -1756,7 +1757,7 @@ providers:
   tags: *id066
   url: /providers/redsys/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -1767,10 +1768,10 @@ providers:
   tags: *id068
   url: /providers/stripe/
 - agent_band: agent-ready
-  agent_readiness: 53.2
+  agent_readiness: 61.7
   band: developing
   in_catalog: true
-  kin_score: 44.0
+  kin_score: 48.3
   mcp: *id069
   name: SumUp
   slug: sumup
@@ -1781,7 +1782,7 @@ providers:
   agent_readiness: 34.8
   band: thin
   in_catalog: true
-  kin_score: 27.5
+  kin_score: 28.6
   mcp: *id071
   name: Toss Payments
   slug: toss-payments
@@ -1789,10 +1790,10 @@ providers:
   tags: *id072
   url: /providers/toss-payments/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id073
   name: Twilio
   slug: twilio
@@ -1800,32 +1801,32 @@ providers:
   tags: *id074
   url: /providers/twilio/
 - agent_band: agent-ready
-  agent_readiness: 52.6
+  agent_readiness: 56.1
   band: developing
   in_catalog: true
-  kin_score: 39.4
+  kin_score: 45.2
   mcp: *id075
   name: Unsplash
   slug: unsplash
   status: profiled
   tags: *id076
   url: /providers/unsplash/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: minimal
+  in_catalog: true
+  kin_score: 0.6
   mcp: *id077
   name: Viettel S-Invoice
   slug: viettel
-  status: queued for profiling
+  status: profiled
   tags: *id078
-  url: null
+  url: /providers/viettel/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 11.8
+  kin_score: 8.4
   mcp: *id079
   name: Viva.com
   slug: viva-com
@@ -1833,21 +1834,21 @@ providers:
   tags: *id080
   url: /providers/viva-com/
 - agent_band: agent-ready
-  agent_readiness: 41.5
+  agent_readiness: 41.6
   band: developing
   in_catalog: true
-  kin_score: 54.0
+  kin_score: 52.9
   mcp: *id081
   name: Worldline
-  slug: wordline
+  slug: worldline
   status: profiled
   tags: *id082
-  url: /providers/wordline/
+  url: /providers/worldline/
 - agent_band: agent-ready
-  agent_readiness: 33.2
+  agent_readiness: 36.2
   band: thin
   in_catalog: true
-  kin_score: 29.4
+  kin_score: 29.1
   mcp: *id083
   name: Xendit
   slug: xendit

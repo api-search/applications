@@ -107,10 +107,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 52.7
     band: exemplar
     in_catalog: true
-    kin_score: 76.3
+    kin_score: 76.8
     mcp: &id002
       source: https://github.com/SmartBear/smartbear-mcp
       status: verified
@@ -137,11 +137,11 @@ integrations:
     via_parent: null
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id006
       status: none
     slug: facebook
@@ -198,10 +198,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id008
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -229,10 +229,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id010
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -260,10 +260,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id014
       status: none
     slug: google-tag-manager
@@ -290,10 +290,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.0
-    band: strong
+    agent_readiness: 41.0
+    band: exemplar
     in_catalog: true
-    kin_score: 64.9
+    kin_score: 66.7
     mcp: &id004
       status: none
     slug: microsoft-exchange
@@ -320,10 +320,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id012
       source: https://github.com/google/mcp
       status: verified
@@ -351,10 +351,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id016
       status: none
     slug: apple
@@ -381,10 +381,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.8
-    band: strong
+    agent_readiness: 65.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.3
+    kin_score: 78.8
     mcp: &id018
       source: https://developers.notion.com/docs/mcp
       status: verified
@@ -412,10 +412,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.8
+    kin_score: 70.2
     mcp: &id020
       source: https://github.com/microsoft/mcp
       status: verified
@@ -446,7 +446,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 27.1
+    kin_score: 27.5
     mcp: &id022
       status: none
     slug: readdle-spark
@@ -473,10 +473,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id024
       status: none
     slug: telegram
@@ -501,10 +501,10 @@ noindex: false
 permalink: /applications/task-todo/ticktick/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 52.7
   band: exemplar
   in_catalog: true
-  kin_score: 76.3
+  kin_score: 76.8
   mcp: *id002
   name: Bugsnag
   slug: bugsnag
@@ -512,21 +512,21 @@ providers:
   tags: *id003
   url: /providers/bugsnag/
 - agent_band: agent-ready
-  agent_readiness: 36.0
-  band: strong
+  agent_readiness: 41.0
+  band: exemplar
   in_catalog: true
-  kin_score: 64.9
+  kin_score: 66.7
   mcp: *id004
   name: Exchange Calendar
   slug: microsoft-exchange
   status: profiled
   tags: *id005
   url: /providers/microsoft-exchange/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id006
   name: Facebook
   slug: facebook
@@ -534,10 +534,10 @@ providers:
   tags: *id007
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id008
   name: Firebase
   slug: google-firebase
@@ -545,10 +545,10 @@ providers:
   tags: *id009
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id010
   name: Google Analytics
   slug: google-analytics
@@ -556,10 +556,10 @@ providers:
   tags: *id011
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id012
   name: Google Calendar
   slug: google-calendar
@@ -567,10 +567,10 @@ providers:
   tags: *id013
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id014
   name: Google Tag Manager
   slug: google-tag-manager
@@ -578,10 +578,10 @@ providers:
   tags: *id015
   url: /providers/google-tag-manager/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id016
   name: iCloud Calendar / Apple Health
   slug: apple
@@ -589,10 +589,10 @@ providers:
   tags: *id017
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 56.8
-  band: strong
+  agent_readiness: 65.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.3
+  kin_score: 78.8
   mcp: *id018
   name: Notion
   slug: notion
@@ -600,10 +600,10 @@ providers:
   tags: *id019
   url: /providers/notion/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.8
+  kin_score: 70.2
   mcp: *id020
   name: Outlook Calendar
   slug: microsoft-outlook
@@ -614,7 +614,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 27.1
+  kin_score: 27.5
   mcp: *id022
   name: Spark (Readdle)
   slug: readdle-spark
@@ -622,10 +622,10 @@ providers:
   tags: *id023
   url: /providers/readdle-spark/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id024
   name: Telegram
   slug: telegram

@@ -110,11 +110,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 7.4
+    agent_band: human-only
+    agent_readiness: 4.4
     band: emerging
     in_catalog: true
-    kin_score: 16.7
+    kin_score: 14.0
     mcp: &id003
       status: unchecked
     slug: flexscanmd
@@ -140,11 +140,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
+    agent_band: agent-aware
+    agent_readiness: 19.4
     band: minimal
     in_catalog: true
-    kin_score: 3.4
+    kin_score: 3.6
     mcp: &id005
       status: unchecked
     slug: goodrx
@@ -168,10 +168,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.0
-    band: strong
+    agent_readiness: 43.4
+    band: developing
     in_catalog: true
-    kin_score: 55.0
+    kin_score: 53.5
     mcp: &id007
       status: unchecked
     slug: medsender
@@ -224,10 +224,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.5
+    agent_readiness: 43.9
     band: thin
     in_catalog: true
-    kin_score: 31.2
+    kin_score: 32.1
     mcp: &id011
       status: unchecked
     slug: rethink-behavioral-health
@@ -254,10 +254,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
-    band: emerging
+    agent_readiness: 0.0
+    band: minimal
     in_catalog: true
-    kin_score: 12.0
+    kin_score: 8.7
     mcp: &id013
       status: unchecked
     slug: woundzoom
@@ -292,22 +292,22 @@ providers:
   status: profiled
   tags: *id002
   url: /providers/advantum-health/
-- agent_band: agent-aware
-  agent_readiness: 7.4
+- agent_band: human-only
+  agent_readiness: 4.4
   band: emerging
   in_catalog: true
-  kin_score: 16.7
+  kin_score: 14.0
   mcp: *id003
   name: FlexScanMD
   slug: flexscanmd
   status: profiled
   tags: *id004
   url: /providers/flexscanmd/
-- agent_band: human-only
-  agent_readiness: 0.0
+- agent_band: agent-aware
+  agent_readiness: 19.4
   band: minimal
   in_catalog: true
-  kin_score: 3.4
+  kin_score: 3.6
   mcp: *id005
   name: GoodRx
   slug: goodrx
@@ -315,10 +315,10 @@ providers:
   tags: *id006
   url: /providers/goodrx/
 - agent_band: agent-ready
-  agent_readiness: 44.0
-  band: strong
+  agent_readiness: 43.4
+  band: developing
   in_catalog: true
-  kin_score: 55.0
+  kin_score: 53.5
   mcp: *id007
   name: Medsender
   slug: medsender
@@ -337,10 +337,10 @@ providers:
   tags: *id010
   url: null
 - agent_band: agent-ready
-  agent_readiness: 40.5
+  agent_readiness: 43.9
   band: thin
   in_catalog: true
-  kin_score: 31.2
+  kin_score: 32.1
   mcp: *id011
   name: Rethink Behavioral Health
   slug: rethink-behavioral-health
@@ -348,10 +348,10 @@ providers:
   tags: *id012
   url: /providers/rethink-behavioral-health/
 - agent_band: human-only
-  agent_readiness: 3.0
-  band: emerging
+  agent_readiness: 0.0
+  band: minimal
   in_catalog: true
-  kin_score: 12.0
+  kin_score: 8.7
   mcp: *id013
   name: WoundZoom
   slug: woundzoom

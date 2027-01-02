@@ -78,11 +78,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_band: agent-ready
+    agent_readiness: 38.8
     band: developing
     in_catalog: true
-    kin_score: 46.3
+    kin_score: 51.8
     mcp: &id001
       status: none
     slug: bluesky
@@ -109,10 +109,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
-    band: strong
+    agent_readiness: 46.2
+    band: exemplar
     in_catalog: true
-    kin_score: 65.9
+    kin_score: 67.4
     mcp: &id003
       status: none
     slug: buffer
@@ -138,11 +138,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 32.4
     band: developing
     in_catalog: true
-    kin_score: 44.2
+    kin_score: 47.3
     mcp: &id005
       status: none
     slug: diaspora
@@ -168,11 +168,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id007
       status: none
     slug: facebook
@@ -199,10 +199,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.4
+    agent_readiness: 24.4
     band: thin
     in_catalog: true
-    kin_score: 33.9
+    kin_score: 38.9
     mcp: &id009
       status: none
     slug: lemmy
@@ -229,10 +229,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.1
+    agent_readiness: 31.6
     band: thin
     in_catalog: true
-    kin_score: 32.8
+    kin_score: 32.3
     mcp: &id011
       status: none
     slug: linkace
@@ -262,7 +262,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.5
+    kin_score: 6.6
     mcp: &id013
       status: none
     slug: linkding
@@ -289,10 +289,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.5
+    agent_readiness: 46.0
     band: exemplar
     in_catalog: true
-    kin_score: 77.8
+    kin_score: 78.0
     mcp: &id015
       status: none
     slug: linkedin
@@ -322,7 +322,7 @@ integrations:
     agent_readiness: 22.0
     band: emerging
     in_catalog: true
-    kin_score: 25.5
+    kin_score: 26.0
     mcp: &id017
       status: none
     slug: mastodon
@@ -349,10 +349,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.6
-    band: thin
+    agent_readiness: 27.1
+    band: strong
     in_catalog: true
-    kin_score: 32.7
+    kin_score: 60.5
     mcp: &id019
       status: none
     slug: nextcloud
@@ -408,7 +408,7 @@ integrations:
     agent_readiness: 5.3
     band: thin
     in_catalog: true
-    kin_score: 30.5
+    kin_score: 28.7
     mcp: &id023
       status: unknown
     slug: pinboard
@@ -435,10 +435,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.6
-    band: developing
+    agent_readiness: 42.3
+    band: strong
     in_catalog: true
-    kin_score: 47.7
+    kin_score: 59.5
     mcp: &id025
       source: https://developers.pinterest.com/about-pinterest-mcp/
       status: verified
@@ -466,10 +466,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.1
+    agent_readiness: 24.3
     band: thin
     in_catalog: true
-    kin_score: 29.1
+    kin_score: 30.5
     mcp: &id027
       source: https://help.raindrop.io/integrations/mcp
       status: verified
@@ -497,10 +497,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 46.3
     band: strong
     in_catalog: true
-    kin_score: 64.4
+    kin_score: 65.5
     mcp: &id029
       source: https://github.com/reddit/devvit-mcp
       status: verified
@@ -529,9 +529,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 20.2
-    band: thin
+    band: emerging
     in_catalog: true
-    kin_score: 26.8
+    kin_score: 25.5
     mcp: &id031
       status: none
     slug: shaarli
@@ -558,10 +558,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id033
       status: none
     slug: telegram
@@ -591,7 +591,7 @@ integrations:
     agent_readiness: 16.9
     band: emerging
     in_catalog: true
-    kin_score: 20.1
+    kin_score: 19.8
     mcp: &id035
       status: none
     slug: wallabag
@@ -599,7 +599,7 @@ integrations:
     tags: &id036
     - Open Source
     - Privacy
-    - Read-it-later
+    - Read-it-Later
     - Self-Hosted
     url: /providers/wallabag/
   layer: domain
@@ -618,10 +618,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 50.3
     band: exemplar
     in_catalog: true
-    kin_score: 72.3
+    kin_score: 73.7
     mcp: &id037
       status: none
     slug: whatsapp
@@ -648,10 +648,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.9
+    agent_readiness: 63.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.1
     mcp: &id039
       source: https://github.com/xdevplatform/xmcp
       status: verified
@@ -679,10 +679,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_readiness: 32.4
     band: developing
     in_catalog: true
-    kin_score: 40.3
+    kin_score: 39.5
     mcp: &id041
       status: none
     slug: xing
@@ -706,11 +706,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/news-feed-reader/freshrss/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 25.7
+- agent_band: agent-ready
+  agent_readiness: 38.8
   band: developing
   in_catalog: true
-  kin_score: 46.3
+  kin_score: 51.8
   mcp: *id001
   name: Bluesky
   slug: bluesky
@@ -718,32 +718,32 @@ providers:
   tags: *id002
   url: /providers/bluesky/
 - agent_band: agent-ready
-  agent_readiness: 43.2
-  band: strong
+  agent_readiness: 46.2
+  band: exemplar
   in_catalog: true
-  kin_score: 65.9
+  kin_score: 67.4
   mcp: *id003
   name: Buffer
   slug: buffer
   status: profiled
   tags: *id004
   url: /providers/buffer/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 32.4
   band: developing
   in_catalog: true
-  kin_score: 44.2
+  kin_score: 47.3
   mcp: *id005
   name: diaspora*
   slug: diaspora
   status: profiled
   tags: *id006
   url: /providers/diaspora/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id007
   name: Facebook
   slug: facebook
@@ -751,10 +751,10 @@ providers:
   tags: *id008
   url: /providers/facebook/
 - agent_band: agent-aware
-  agent_readiness: 20.4
+  agent_readiness: 24.4
   band: thin
   in_catalog: true
-  kin_score: 33.9
+  kin_score: 38.9
   mcp: *id009
   name: Lemmy
   slug: lemmy
@@ -762,10 +762,10 @@ providers:
   tags: *id010
   url: /providers/lemmy/
 - agent_band: agent-ready
-  agent_readiness: 32.1
+  agent_readiness: 31.6
   band: thin
   in_catalog: true
-  kin_score: 32.8
+  kin_score: 32.3
   mcp: *id011
   name: LinkAce
   slug: linkace
@@ -776,7 +776,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.5
+  kin_score: 6.6
   mcp: *id013
   name: linkding
   slug: linkding
@@ -784,10 +784,10 @@ providers:
   tags: *id014
   url: /providers/linkding/
 - agent_band: agent-ready
-  agent_readiness: 46.5
+  agent_readiness: 46.0
   band: exemplar
   in_catalog: true
-  kin_score: 77.8
+  kin_score: 78.0
   mcp: *id015
   name: LinkedIn
   slug: linkedin
@@ -798,7 +798,7 @@ providers:
   agent_readiness: 22.0
   band: emerging
   in_catalog: true
-  kin_score: 25.5
+  kin_score: 26.0
   mcp: *id017
   name: Mastodon
   slug: mastodon
@@ -806,10 +806,10 @@ providers:
   tags: *id018
   url: /providers/mastodon/
 - agent_band: agent-aware
-  agent_readiness: 18.6
-  band: thin
+  agent_readiness: 27.1
+  band: strong
   in_catalog: true
-  kin_score: 32.7
+  kin_score: 60.5
   mcp: *id019
   name: Nextcloud Bookmarks
   slug: nextcloud
@@ -831,7 +831,7 @@ providers:
   agent_readiness: 5.3
   band: thin
   in_catalog: true
-  kin_score: 30.5
+  kin_score: 28.7
   mcp: *id023
   name: Pinboard
   slug: pinboard
@@ -839,10 +839,10 @@ providers:
   tags: *id024
   url: /providers/pinboard/
 - agent_band: agent-ready
-  agent_readiness: 37.6
-  band: developing
+  agent_readiness: 42.3
+  band: strong
   in_catalog: true
-  kin_score: 47.7
+  kin_score: 59.5
   mcp: *id025
   name: Pinterest
   slug: pinterest
@@ -850,10 +850,10 @@ providers:
   tags: *id026
   url: /providers/pinterest/
 - agent_band: agent-aware
-  agent_readiness: 21.1
+  agent_readiness: 24.3
   band: thin
   in_catalog: true
-  kin_score: 29.1
+  kin_score: 30.5
   mcp: *id027
   name: Raindrop.io
   slug: raindrop-io
@@ -861,10 +861,10 @@ providers:
   tags: *id028
   url: /providers/raindrop-io/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 46.3
   band: strong
   in_catalog: true
-  kin_score: 64.4
+  kin_score: 65.5
   mcp: *id029
   name: Reddit
   slug: reddit
@@ -873,9 +873,9 @@ providers:
   url: /providers/reddit/
 - agent_band: agent-aware
   agent_readiness: 20.2
-  band: thin
+  band: emerging
   in_catalog: true
-  kin_score: 26.8
+  kin_score: 25.5
   mcp: *id031
   name: Shaarli
   slug: shaarli
@@ -883,10 +883,10 @@ providers:
   tags: *id032
   url: /providers/shaarli/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id033
   name: Telegram
   slug: telegram
@@ -897,7 +897,7 @@ providers:
   agent_readiness: 16.9
   band: emerging
   in_catalog: true
-  kin_score: 20.1
+  kin_score: 19.8
   mcp: *id035
   name: Wallabag
   slug: wallabag
@@ -905,10 +905,10 @@ providers:
   tags: *id036
   url: /providers/wallabag/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 50.3
   band: exemplar
   in_catalog: true
-  kin_score: 72.3
+  kin_score: 73.7
   mcp: *id037
   name: WhatsApp
   slug: whatsapp
@@ -916,10 +916,10 @@ providers:
   tags: *id038
   url: /providers/whatsapp/
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   mcp: *id039
   name: X (Twitter)
   slug: x
@@ -927,10 +927,10 @@ providers:
   tags: *id040
   url: /providers/x/
 - agent_band: agent-ready
-  agent_readiness: 34.8
+  agent_readiness: 32.4
   band: developing
   in_catalog: true
-  kin_score: 40.3
+  kin_score: 39.5
   mcp: *id041
   name: XING
   slug: xing

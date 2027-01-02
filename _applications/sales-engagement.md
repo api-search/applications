@@ -2685,7 +2685,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Aircall
       - Apollo.io
@@ -2693,7 +2693,7 @@ stack:
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2712,7 +2712,7 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Aircall
       - Apollo.io
@@ -2720,7 +2720,7 @@ stack:
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -2739,13 +2739,13 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 43.3
+      agent_readiness: 40.2
       apps:
       - Aircall
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 85.4
+      kin_score: 86.0
       mcp:
         status: none
       name: Zoho CRM
@@ -2762,36 +2762,13 @@ stack:
       tier: declared
       url: /providers/zoho-crm/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 48.8
       apps:
       - Aircall
       - lemlist
       band: strong
       in_catalog: true
-      kin_score: 55.3
-      mcp:
-        status: none
-      name: Pipedrive
-      slug: pipedrive
-      sources:
-      - https://aircall.io/integrations/
-      - https://www.lemlist.com/integrations
-      status: profiled
-      tags:
-      - CRM
-      - Pipeline Management
-      - Sales
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/pipedrive/
-    - agent_band: agent-ready
-      agent_readiness: 44.8
-      apps:
-      - Aircall
-      - lemlist
-      band: emerging
-      in_catalog: true
-      kin_score: 20.0
+      kin_score: 64.2
       mcp:
         source: https://docs.attio.com/mcp/overview
         status: verified
@@ -2809,12 +2786,35 @@ stack:
       tier: declared
       url: /providers/attio/
     - agent_band: agent-ready
-      agent_readiness: 58.1
+      agent_readiness: 30.8
+      apps:
+      - Aircall
+      - lemlist
+      band: strong
+      in_catalog: true
+      kin_score: 61.8
+      mcp:
+        status: none
+      name: Pipedrive
+      slug: pipedrive
+      sources:
+      - https://aircall.io/integrations/
+      - https://www.lemlist.com/integrations
+      status: profiled
+      tags:
+      - CRM
+      - Pipeline Management
+      - Sales
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/pipedrive/
+    - agent_band: agent-ready
+      agent_readiness: 58.7
       apps:
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 77.2
+      kin_score: 76.7
       mcp:
         source: https://developer.close.com/mcp
         status: verified
@@ -2831,12 +2831,12 @@ stack:
       tier: declared
       url: /providers/close/
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 29.2
       apps:
       - Aircall
       band: exemplar
       in_catalog: true
-      kin_score: 72.8
+      kin_score: 74.5
       mcp:
         status: none
       name: Zendesk Sell
@@ -2852,12 +2852,12 @@ stack:
       tier: declared
       url: /providers/zendesk-sell/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 37.9
       apps:
       - Aircall
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 68.1
       mcp:
         source: https://github.com/microsoft/Dataverse-MCP
         status: verified
@@ -2874,12 +2874,12 @@ stack:
       tier: declared
       url: /providers/microsoft-dynamics-365/
     - agent_band: agent-ready
-      agent_readiness: 37.5
+      agent_readiness: 39.9
       apps:
       - Aircall
       band: exemplar
       in_catalog: true
-      kin_score: 66.9
+      kin_score: 67.9
       mcp:
         source: https://marketplace.gohighlevel.com/docs/other/mcp/index.html
         status: verified
@@ -2896,12 +2896,12 @@ stack:
       tier: declared
       url: /providers/highlevel/
     - agent_band: agent-ready
-      agent_readiness: 31.0
+      agent_readiness: 32.7
       apps:
       - Aircall
       band: developing
       in_catalog: true
-      kin_score: 47.9
+      kin_score: 41.7
       mcp:
         status: unchecked
       name: Kommo
@@ -2917,33 +2917,12 @@ stack:
       tier: declared
       url: /providers/kommo/
     - agent_band: agent-aware
-      agent_readiness: 5.3
-      apps:
-      - Aircall
-      band: thin
-      in_catalog: true
-      kin_score: 36.9
-      mcp:
-        status: none
-      name: Bullhorn
-      slug: bullhorn
-      sources:
-      - https://aircall.io/integrations/
-      status: profiled
-      tags:
-      - Applicant Tracking
-      - Company
-      - Recruiting
-      - Staffing
-      tier: declared
-      url: /providers/bullhorn/
-    - agent_band: agent-aware
       agent_readiness: 19.7
       apps:
       - Aircall
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.2
+      kin_score: 39.4
       mcp:
         status: none
       name: Freshsales
@@ -2959,12 +2938,33 @@ stack:
       tier: declared
       url: /providers/freshsales/
     - agent_band: agent-aware
+      agent_readiness: 6.3
+      apps:
+      - Aircall
+      band: thin
+      in_catalog: true
+      kin_score: 37.0
+      mcp:
+        status: none
+      name: Bullhorn
+      slug: bullhorn
+      sources:
+      - https://aircall.io/integrations/
+      status: profiled
+      tags:
+      - Applicant Tracking
+      - Company
+      - Recruiting
+      - Staffing
+      tier: declared
+      url: /providers/bullhorn/
+    - agent_band: agent-aware
       agent_readiness: 17.5
       apps:
       - Aircall
       band: thin
       in_catalog: true
-      kin_score: 27.6
+      kin_score: 29.6
       mcp:
         status: none
       name: Odoo
@@ -2988,14 +2988,14 @@ stack:
       via_parent: Company & Contact Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.6
+      agent_readiness: 58.2
       apps:
       - Apollo.io
       - Close
       - lemlist
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.0
+      kin_score: 67.2
       mcp:
         source: https://clay.com/mcp
         status: verified
@@ -3014,13 +3014,13 @@ stack:
       tier: declared
       url: /providers/clay-com/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 30.9
       apps:
       - Close
       - lemlist
       band: strong
       in_catalog: true
-      kin_score: 54.7
+      kin_score: 55.9
       mcp:
         status: unknown
       name: UpLead
@@ -3037,13 +3037,13 @@ stack:
       tier: declared
       url: /providers/uplead/
     - agent_band: agent-ready
-      agent_readiness: 37.5
+      agent_readiness: 38.6
       apps:
       - Apollo.io
       - Close
       band: thin
       in_catalog: true
-      kin_score: 32.1
+      kin_score: 33.8
       mcp:
         status: unchecked
       name: Findymail
@@ -3059,35 +3059,13 @@ stack:
       - Lead Generation
       tier: declared
       url: /providers/findymail/
-    - agent_band: agent-ready
-      agent_readiness: 60.8
-      apps:
-      - lemlist
-      band: exemplar
-      in_catalog: true
-      kin_score: 73.9
-      mcp:
-        source: https://github.com/lusha-oss/lusha-public-api-mcp
-        status: verified
-      name: Lusha
-      slug: lusha
-      sources:
-      - https://www.lemlist.com/integrations
-      status: profiled
-      tags:
-      - B2B
-      - Contact Data
-      - Data Enrichment
-      - Sales Intelligence
-      tier: declared
-      url: /providers/lusha/
     - agent_band: agent-native
-      agent_readiness: 59.2
+      agent_readiness: 66.4
       apps:
       - Apollo.io
       band: exemplar
       in_catalog: true
-      kin_score: 73.8
+      kin_score: 76.6
       mcp:
         source: https://mcp.hunter.io/mcp
         status: verified
@@ -3104,12 +3082,34 @@ stack:
       tier: declared
       url: /providers/hunter/
     - agent_band: agent-ready
-      agent_readiness: 58.0
+      agent_readiness: 61.0
       apps:
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 68.6
+      kin_score: 73.8
+      mcp:
+        source: https://github.com/lusha-oss/lusha-public-api-mcp
+        status: verified
+      name: Lusha
+      slug: lusha
+      sources:
+      - https://www.lemlist.com/integrations
+      status: profiled
+      tags:
+      - B2B
+      - Contact Data
+      - Data Enrichment
+      - Sales Intelligence
+      tier: declared
+      url: /providers/lusha/
+    - agent_band: agent-ready
+      agent_readiness: 58.1
+      apps:
+      - lemlist
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.5
       mcp:
         source: https://docs.apollo.io/docs/apollo-mcp
         status: verified
@@ -3126,12 +3126,12 @@ stack:
       tier: declared
       url: /providers/apollo-io/
     - agent_band: agent-ready
-      agent_readiness: 36.7
+      agent_readiness: 39.5
       apps:
       - Apollo.io
       band: strong
       in_catalog: true
-      kin_score: 61.8
+      kin_score: 61.7
       mcp:
         status: unchecked
       name: Dropcontact
@@ -3147,12 +3147,12 @@ stack:
       tier: declared
       url: /providers/dropcontact/
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 37.5
       apps:
       - Apollo.io
       band: developing
       in_catalog: true
-      kin_score: 53.2
+      kin_score: 53.6
       mcp:
         source: https://contactout.com/mcp-integration
         status: verified
@@ -3169,12 +3169,12 @@ stack:
       tier: declared
       url: /providers/contactout/
     - agent_band: agent-native
-      agent_readiness: 39.8
+      agent_readiness: 45.7
       apps:
       - lemlist
       band: developing
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 53.6
       mcp:
         status: unchecked
       name: LeadFuze
@@ -3195,7 +3195,7 @@ stack:
       - Close
       band: thin
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 33.0
       mcp:
         status: unchecked
       name: Voila Norbert
@@ -3218,14 +3218,14 @@ stack:
       url: /capabilities/customer-service-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.8
+    - agent_band: agent-ready
+      agent_readiness: 32.1
       apps:
       - Aircall
       - Close
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 51.5
+      kin_score: 63.4
       mcp:
         status: none
       name: Help Scout
@@ -3248,7 +3248,7 @@ stack:
       - Close
       band: developing
       in_catalog: true
-      kin_score: 47.6
+      kin_score: 46.2
       mcp:
         source: https://mcp.missiveapp.com/.well-known/oauth-protected-resource
         status: verified
@@ -3266,12 +3266,12 @@ stack:
       tier: declared
       url: /providers/missive/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Aircall
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -3286,13 +3286,35 @@ stack:
       - Sell
       tier: declared
       url: /providers/zendesk/
+    - agent_band: agent-ready
+      agent_readiness: 45.2
+      apps:
+      - Aircall
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.9
+      mcp:
+        source: https://www.zoho.com/mcp/
+        status: verified
+      name: Zoho Desk
+      slug: zoho-desk
+      sources:
+      - https://aircall.io/integrations/
+      status: profiled
+      tags:
+      - Customer Service
+      - Help Desk
+      - Knowledge Base
+      - Ticketing
+      tier: declared
+      url: /providers/zoho-desk/
     - agent_band: agent-aware
-      agent_readiness: 26.4
+      agent_readiness: 28.4
       apps:
       - Aircall
       band: developing
       in_catalog: true
-      kin_score: 53.6
+      kin_score: 54.2
       mcp:
         source: https://dev.frontapp.com/docs/mcp
         status: documented
@@ -3309,12 +3331,12 @@ stack:
       tier: declared
       url: /providers/front/
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Aircall
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -3331,12 +3353,12 @@ stack:
       tier: declared
       url: /providers/intercom/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 28.3
       apps:
       - Aircall
       band: developing
       in_catalog: true
-      kin_score: 42.5
+      kin_score: 41.4
       mcp:
         source: https://github.com/gorgias/mcp-cookbook
         status: verified
@@ -3356,9 +3378,9 @@ stack:
       agent_readiness: 30.1
       apps:
       - Aircall
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.2
+      kin_score: 39.6
       mcp:
         source: https://mcp.trengo.com/.well-known/oauth-protected-resource/mcp
         status: verified
@@ -3374,34 +3396,13 @@ stack:
       - Shared Inbox
       tier: declared
       url: /providers/trengo/
-    - agent_band: agent-aware
-      agent_readiness: 12.7
-      apps:
-      - Aircall
-      band: thin
-      in_catalog: true
-      kin_score: 36.5
-      mcp:
-        status: none
-      name: Re:amaze
-      slug: reamaze
-      sources:
-      - https://aircall.io/integrations/
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Customer Service
-      - Help Desk
-      - Live Chat
-      tier: declared
-      url: /providers/reamaze/
     - agent_band: agent-ready
       agent_readiness: 35.0
       apps:
       - Aircall
       band: thin
       in_catalog: true
-      kin_score: 29.7
+      kin_score: 30.4
       mcp:
         status: none
       name: Freshdesk
@@ -3417,34 +3418,33 @@ stack:
       tier: declared
       url: /providers/freshdesk/
     - agent_band: agent-aware
-      agent_readiness: 16.9
+      agent_readiness: 12.7
       apps:
       - Aircall
       band: thin
       in_catalog: true
-      kin_score: 28.2
+      kin_score: 28.3
       mcp:
-        source: https://www.zoho.com/mcp/
-        status: verified
-      name: Zoho Desk
-      slug: zoho-desk
+        status: none
+      name: Re:amaze
+      slug: reamaze
       sources:
       - https://aircall.io/integrations/
       status: profiled
       tags:
+      - Artificial Intelligence
       - Customer Service
       - Help Desk
-      - Knowledge Base
-      - Ticketing
+      - Live Chat
       tier: declared
-      url: /providers/zoho-desk/
+      url: /providers/reamaze/
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 26.7
       apps:
       - Aircall
       band: thin
       in_catalog: true
-      kin_score: 26.4
+      kin_score: 26.6
       mcp:
         status: none
       name: Kustomer
@@ -3468,13 +3468,13 @@ stack:
       via_parent: Speech & Voice
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.4
+      agent_readiness: 57.9
       apps:
       - Aircall
       - Close
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 72.8
       mcp:
         source: https://docs.fireflies.ai/mcp-tools/overview
         status: verified
@@ -3492,13 +3492,13 @@ stack:
       tier: declared
       url: /providers/fireflies/
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 53.9
       apps:
       - Aircall
       - Close
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 63.3
       mcp:
         status: none
       name: Gong
@@ -3515,13 +3515,13 @@ stack:
       tier: declared
       url: /providers/gong/
     - agent_band: agent-aware
-      agent_readiness: 24.2
+      agent_readiness: 22.2
       apps:
       - Aircall
       - Close
       band: thin
       in_catalog: true
-      kin_score: 31.9
+      kin_score: 30.1
       mcp:
         status: unchecked
       name: Jiminny
@@ -3538,12 +3538,12 @@ stack:
       tier: declared
       url: /providers/jiminny/
     - agent_band: agent-ready
-      agent_readiness: 43.7
+      agent_readiness: 42.9
       apps:
       - Aircall
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 61.4
       mcp:
         source: https://www.avoma.com/agentic-platform/mcp
         status: documented
@@ -3559,13 +3559,13 @@ stack:
       - Sales Enablement
       tier: declared
       url: /providers/avoma/
-    - agent_band: agent-aware
-      agent_readiness: 27.2
+    - agent_band: agent-ready
+      agent_readiness: 29.0
       apps:
       - Aircall
       band: developing
       in_catalog: true
-      kin_score: 53.8
+      kin_score: 53.5
       mcp:
         status: none
       name: Chorus.ai
@@ -3589,7 +3589,7 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 70.1
+      agent_readiness: 71.6
       apps:
       - Close
       band: exemplar
@@ -3616,7 +3616,7 @@ stack:
       - Aircall
       band: exemplar
       in_catalog: true
-      kin_score: 81.1
+      kin_score: 80.8
       mcp:
         source: https://developers.activecampaign.com/page/mcp
         status: documented
@@ -3633,12 +3633,12 @@ stack:
       tier: declared
       url: /providers/activecampaign/
     - agent_band: agent-native
-      agent_readiness: 58.7
+      agent_readiness: 63.6
       apps:
       - Aircall
       band: exemplar
       in_catalog: true
-      kin_score: 78.1
+      kin_score: 78.0
       mcp:
         source: https://developers.klaviyo.com/en/docs/klaviyo_mcp_server
         status: verified
@@ -3655,12 +3655,12 @@ stack:
       tier: declared
       url: /providers/klaviyo/
     - agent_band: agent-ready
-      agent_readiness: 47.6
+      agent_readiness: 47.1
       apps:
       - Close
       band: strong
       in_catalog: true
-      kin_score: 63.9
+      kin_score: 64.1
       mcp:
         status: none
       name: Drip
@@ -3676,12 +3676,12 @@ stack:
       tier: declared
       url: /providers/drip/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 29.9
       apps:
       - Apollo.io
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 57.8
       mcp:
         status: none
       name: Adobe Marketo
@@ -3705,13 +3705,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - Close
       - Salesloft
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -3729,12 +3729,12 @@ stack:
       tier: declared
       url: /providers/google-gmail/
     - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 42.5
       apps:
       - Close
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 75.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3751,12 +3751,12 @@ stack:
       tier: declared
       url: /providers/microsoft-365/
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 44.4
       apps:
       - Salesloft
       band: exemplar
       in_catalog: true
-      kin_score: 70.8
+      kin_score: 70.2
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3773,12 +3773,12 @@ stack:
       tier: declared
       url: /providers/microsoft-outlook/
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Close
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3803,13 +3803,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.3
+      agent_readiness: 42.5
       apps:
       - Close
       - lemlist
       band: strong
       in_catalog: true
-      kin_score: 64.5
+      kin_score: 62.5
       mcp:
         status: none
       name: Ringover
@@ -3826,12 +3826,12 @@ stack:
       tier: declared
       url: /providers/ringover/
     - agent_band: agent-ready
-      agent_readiness: 32.4
+      agent_readiness: 34.3
       apps:
       - Close
       band: thin
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 37.9
       mcp:
         source: https://developer.justcall.io/docs/mcp
         status: verified
@@ -3853,7 +3853,7 @@ stack:
       - lemlist
       band: thin
       in_catalog: true
-      kin_score: 30.0
+      kin_score: 30.7
       mcp:
         status: none
       name: Aircall
@@ -3894,34 +3894,12 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.3
+      agent_readiness: 50.4
       apps:
       - Aircall
       band: exemplar
       in_catalog: true
-      kin_score: 84.3
-      mcp:
-        source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
-        status: verified
-      name: BigCommerce
-      slug: bigcommerce
-      sources:
-      - https://aircall.io/integrations/
-      status: profiled
-      tags:
-      - Catalog
-      - E-Commerce
-      - Order
-      - Retail
-      tier: declared
-      url: /providers/bigcommerce/
-    - agent_band: agent-ready
-      agent_readiness: 51.8
-      apps:
-      - Aircall
-      band: exemplar
-      in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -3938,12 +3916,34 @@ stack:
       tier: declared
       url: /providers/shopify/
     - agent_band: agent-ready
-      agent_readiness: 49.3
+      agent_readiness: 45.2
+      apps:
+      - Aircall
+      band: exemplar
+      in_catalog: true
+      kin_score: 83.1
+      mcp:
+        source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
+        status: verified
+      name: BigCommerce
+      slug: bigcommerce
+      sources:
+      - https://aircall.io/integrations/
+      status: profiled
+      tags:
+      - Catalog
+      - E-Commerce
+      - Order
+      - Retail
+      tier: declared
+      url: /providers/bigcommerce/
+    - agent_band: agent-ready
+      agent_readiness: 59.8
       apps:
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 71.3
       mcp:
         status: none
       name: ClickFunnels
@@ -3959,12 +3959,12 @@ stack:
       tier: declared
       url: /providers/clickfunnels/
     - agent_band: agent-ready
-      agent_readiness: 62.5
+      agent_readiness: 61.2
       apps:
       - lemlist
       band: strong
       in_catalog: true
-      kin_score: 60.5
+      kin_score: 60.7
       mcp:
         source: https://developers.webflow.com/mcp/reference/overview
         status: verified
@@ -3989,12 +3989,12 @@ stack:
       via_parent: Company & Contact Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Salesloft
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn Sales Navigator
@@ -4010,12 +4010,12 @@ stack:
       tier: declared
       url: /providers/linkedin/
     - agent_band: agent-ready
-      agent_readiness: 48.5
+      agent_readiness: 44.3
       apps:
       - lemlist
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 58.3
       mcp:
         status: unchecked
       name: Snitcher
@@ -4031,12 +4031,12 @@ stack:
       tier: declared
       url: /providers/snitcher/
     - agent_band: agent-ready
-      agent_readiness: 40.6
+      agent_readiness: 40.8
       apps:
       - lemlist
       band: developing
       in_catalog: true
-      kin_score: 47.1
+      kin_score: 50.1
       mcp:
         status: unchecked
       name: Leadfeeder
@@ -4052,12 +4052,12 @@ stack:
       tier: declared
       url: /providers/leadfeeder/
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 34.1
       apps:
       - lemlist
       band: developing
       in_catalog: true
-      kin_score: 46.7
+      kin_score: 49.5
       mcp:
         source: https://mcp.albacross.com/.well-known/oauth-protected-resource/mcp
         status: verified
@@ -4082,13 +4082,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.2
+      agent_readiness: 58.8
       apps:
       - Aircall
       - Apollo.io
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 68.8
       mcp:
         source: https://www.chilipiper.com/products/mcp
         status: verified
@@ -4106,13 +4106,13 @@ stack:
       tier: declared
       url: /providers/chili-piper/
     - agent_band: agent-ready
-      agent_readiness: 47.4
+      agent_readiness: 50.9
       apps:
       - Close
       - lemlist
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.5
+      kin_score: 63.4
       mcp:
         source: https://developer.calendly.com/calendly-mcp-server
         status: documented
@@ -4138,14 +4138,14 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.4
+      agent_readiness: 44.2
       apps:
       - Aircall
       - Close
       - lemlist
       band: strong
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 60.3
       mcp:
         status: unchecked
       name: Salesmsg
@@ -4171,33 +4171,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 63.0
       apps:
       - Aircall
       band: exemplar
       in_catalog: true
-      kin_score: 78.7
-      mcp:
-        status: none
-      name: Outreach
-      slug: outreach
-      sources:
-      - https://aircall.io/integrations/
-      status: profiled
-      tags:
-      - CRM
-      - Sales
-      - Sales Engagement
-      - Sequences
-      tier: declared
-      url: /providers/outreach/
-    - agent_band: agent-ready
-      agent_readiness: 63.9
-      apps:
-      - Aircall
-      band: exemplar
-      in_catalog: true
-      kin_score: 76.0
+      kin_score: 76.6
       mcp:
         source: https://api.lemlist.com/mcp
         status: verified
@@ -4213,13 +4192,34 @@ stack:
       - Sales Engagement
       tier: declared
       url: /providers/lemlist/
+    - agent_band: agent-ready
+      agent_readiness: 51.5
+      apps:
+      - Aircall
+      band: exemplar
+      in_catalog: true
+      kin_score: 73.8
+      mcp:
+        status: none
+      name: Outreach
+      slug: outreach
+      sources:
+      - https://aircall.io/integrations/
+      status: profiled
+      tags:
+      - CRM
+      - Sales
+      - Sales Engagement
+      - Sequences
+      tier: declared
+      url: /providers/outreach/
     - agent_band: agent-native
-      agent_readiness: 44.4
+      agent_readiness: 52.2
       apps:
       - Aircall
       band: strong
       in_catalog: true
-      kin_score: 62.7
+      kin_score: 62.6
       mcp:
         status: none
       name: Salesloft
@@ -4243,14 +4243,14 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Aircall
       - Close
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -4276,12 +4276,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.9
+      agent_readiness: 35.8
       apps:
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 66.9
+      kin_score: 66.7
       mcp:
         status: none
       name: LinkedIn Ads
@@ -4296,13 +4296,13 @@ stack:
       - Marketing
       tier: declared
       url: /providers/linkedin-ads/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - lemlist
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook Ads
@@ -4326,12 +4326,12 @@ stack:
       via_parent: Video Calling
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 62.1
       apps:
       - lemlist
       band: strong
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 64.3
       mcp:
         source: https://apiv2.sendspark.com/api/mcp
         status: verified
@@ -4356,12 +4356,12 @@ stack:
       via_parent: Gift Cards, Gifting & Cashback
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.6
+      agent_readiness: 36.3
       apps:
       - lemlist
       band: strong
       in_catalog: true
-      kin_score: 59.0
+      kin_score: 54.5
       mcp:
         status: none
       name: Sendoso
@@ -4390,7 +4390,7 @@ stack:
       - Aircall
       band: strong
       in_catalog: true
-      kin_score: 56.3
+      kin_score: 54.6
       mcp:
         source: https://help.planhat.com/en/articles/15644693-how-to-connect-chatgpt-to-planhat-using-oauth-and-planhat-s-mcp-server
         status: verified
@@ -4420,7 +4420,7 @@ stack:
       - lemlist
       band: developing
       in_catalog: true
-      kin_score: 41.6
+      kin_score: 45.1
       mcp:
         status: none
       name: Eventbrite
@@ -4444,12 +4444,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 36.4
       apps:
       - Aircall
       band: strong
       in_catalog: true
-      kin_score: 56.6
+      kin_score: 57.8
       mcp:
         status: none
       name: Mindtickle
@@ -4473,12 +4473,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Close
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -4503,12 +4503,12 @@ stack:
       via_parent: Web Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 30.0
       apps:
       - lemlist
       band: developing
       in_catalog: true
-      kin_score: 50.3
+      kin_score: 48.9
       mcp:
         status: unchecked
       name: Phantombuster
@@ -4534,14 +4534,14 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Aircall
       - Close
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -4560,14 +4560,14 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - Aircall
       - Close
       - lemlist
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -4586,13 +4586,13 @@ stack:
       tier: declared
       url: /providers/make/
     - agent_band: agent-ready
-      agent_readiness: 31.1
+      agent_readiness: 39.3
       apps:
       - Aircall
       - lemlist
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.5
+      kin_score: 71.6
       mcp:
         source: https://pipedream.com/docs/connect/mcp
         status: verified
@@ -4610,12 +4610,12 @@ stack:
       tier: declared
       url: /providers/pipedream/
     - agent_band: agent-ready
-      agent_readiness: 60.3
+      agent_readiness: 60.6
       apps:
       - Aircall
       band: exemplar
       in_catalog: true
-      kin_score: 89.5
+      kin_score: 86.9
       mcp:
         source: https://docs.tray.ai/
         status: documented
@@ -4632,12 +4632,12 @@ stack:
       tier: declared
       url: /providers/tray-ai/
     - agent_band: agent-ready
-      agent_readiness: 35.7
+      agent_readiness: 38.6
       apps:
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 69.3
       mcp:
         source: https://docs.n8n.io/advanced-ai/accessing-n8n-mcp-server/
         status: verified
@@ -4654,12 +4654,12 @@ stack:
       tier: declared
       url: /providers/n8n/
     - agent_band: agent-ready
-      agent_readiness: 48.8
+      agent_readiness: 56.2
       apps:
       - Apollo.io
       band: strong
       in_catalog: true
-      kin_score: 65.6
+      kin_score: 58.4
       mcp:
         source: https://docs.gumloop.com/mcp-server/overview
         status: verified
@@ -4675,13 +4675,13 @@ stack:
       - Company
       tier: declared
       url: /providers/gumloop/
-    - agent_band: agent-ready
-      agent_readiness: 28.9
+    - agent_band: agent-aware
+      agent_readiness: 28.4
       apps:
       - lemlist
       band: developing
       in_catalog: true
-      kin_score: 53.6
+      kin_score: 53.0
       mcp:
         status: none
       name: Pabbly
@@ -4702,7 +4702,7 @@ stack:
       - lemlist
       band: thin
       in_catalog: true
-      kin_score: 30.8
+      kin_score: 29.2
       mcp:
         status: unknown
       name: Relay.app
@@ -4732,7 +4732,7 @@ stack:
       - Close
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -4749,13 +4749,13 @@ stack:
       tier: declared
       url: /providers/segment/
     - agent_band: agent-ready
-      agent_readiness: 32.2
+      agent_readiness: 33.1
       apps:
       - Aircall
       - Close
       band: thin
       in_catalog: true
-      kin_score: 34.2
+      kin_score: 35.9
       mcp:
         source: https://github.com/fivetran/fivetran-mcp
         status: verified
@@ -4773,12 +4773,12 @@ stack:
       tier: declared
       url: /providers/fivetran/
     - agent_band: agent-ready
-      agent_readiness: 44.2
+      agent_readiness: 58.1
       apps:
       - Close
       band: exemplar
       in_catalog: true
-      kin_score: 77.5
+      kin_score: 83.3
       mcp:
         status: none
       name: Airbyte
@@ -4794,12 +4794,12 @@ stack:
       tier: declared
       url: /providers/airbyte/
     - agent_band: agent-ready
-      agent_readiness: 62.8
+      agent_readiness: 62.2
       apps:
       - Close
       band: exemplar
       in_catalog: true
-      kin_score: 66.9
+      kin_score: 69.3
       mcp:
         source: https://hightouch.com/docs/ai-integrations/mcp
         status: documented
@@ -4821,7 +4821,7 @@ stack:
       - Apollo.io
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 61.0
       mcp:
         status: none
       name: Census
@@ -4837,12 +4837,12 @@ stack:
       tier: declared
       url: /providers/getcensus/
     - agent_band: agent-ready
-      agent_readiness: 36.7
+      agent_readiness: 36.2
       apps:
       - Close
       band: strong
       in_catalog: true
-      kin_score: 56.9
+      kin_score: 59.6
       mcp:
         source: https://mcp.skyvia.com/mcp
         status: verified
@@ -4859,12 +4859,12 @@ stack:
       tier: declared
       url: /providers/skyvia/
     - agent_band: human-only
-      agent_readiness: 3.8
+      agent_readiness: 1.0
       apps:
       - Close
       band: thin
       in_catalog: true
-      kin_score: 36.8
+      kin_score: 37.0
       mcp:
         status: none
       name: Stitch
@@ -4888,37 +4888,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.8
+      agent_readiness: 58.8
       apps:
       - Apollo.io
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 72.6
-      mcp:
-        source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
-        status: verified
-      name: ClickUp
-      slug: clickup
-      sources:
-      - https://www.apollo.io/product/integrations
-      - https://www.lemlist.com/integrations
-      status: profiled
-      tags:
-      - Collaboration
-      - Productivity
-      - Project Management
-      - Work Management
-      tier: declared
-      url: /providers/clickup/
-    - agent_band: agent-ready
-      agent_readiness: 55.3
-      apps:
-      - Apollo.io
-      - lemlist
-      band: exemplar
-      in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -4936,13 +4912,37 @@ stack:
       tier: declared
       url: /providers/asana/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 58.1
+      apps:
+      - Apollo.io
+      - lemlist
+      band: exemplar
+      in_catalog: true
+      kin_score: 72.5
+      mcp:
+        source: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
+        status: verified
+      name: ClickUp
+      slug: clickup
+      sources:
+      - https://www.apollo.io/product/integrations
+      - https://www.lemlist.com/integrations
+      status: profiled
+      tags:
+      - Collaboration
+      - Productivity
+      - Project Management
+      - Work Management
+      tier: declared
+      url: /providers/clickup/
+    - agent_band: agent-ready
+      agent_readiness: 54.1
       apps:
       - Aircall
       - lemlist
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -4960,12 +4960,12 @@ stack:
       tier: declared
       url: /providers/monday-com/
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 30.3
       apps:
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 74.8
+      kin_score: 76.0
       mcp:
         source: https://github.com/atlassian/trello-mcp-server
         status: verified
@@ -4990,14 +4990,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Aircall
       - Apollo.io
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -5016,12 +5016,12 @@ stack:
       tier: declared
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 42.0
       apps:
       - Aircall
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.4
       mcp:
         status: none
       name: Microsoft Teams
@@ -5045,13 +5045,13 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 52.9
       apps:
       - Apollo.io
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 75.9
       mcp:
         source: https://github.com/Airtable/airtable-mcp-cli
         status: verified
@@ -5069,13 +5069,13 @@ stack:
       tier: declared
       url: /providers/airtable/
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Apollo.io
       - lemlist
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -5099,34 +5099,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.3
-      apps:
-      - Apollo.io
-      band: exemplar
-      in_catalog: true
-      kin_score: 67.2
-      mcp:
-        source: https://docs.cloud.google.com/mcp/supported-products
-        status: verified
-      name: Google Docs
-      slug: google-docs
-      sources:
-      - https://www.apollo.io/product/integrations
-      status: profiled
-      tags:
-      - Collaboration
-      - Documents
-      - Google Workspace
-      - Productivity
-      tier: declared
-      url: /providers/google-docs/
-    - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 65.0
       apps:
       - lemlist
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 78.8
       mcp:
         source: https://developers.notion.com/docs/mcp
         status: verified
@@ -5143,12 +5121,34 @@ stack:
       tier: declared
       url: /providers/notion/
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 45.5
+      apps:
+      - Apollo.io
+      band: exemplar
+      in_catalog: true
+      kin_score: 73.3
+      mcp:
+        source: https://docs.cloud.google.com/mcp/supported-products
+        status: verified
+      name: Google Docs
+      slug: google-docs
+      sources:
+      - https://www.apollo.io/product/integrations
+      status: profiled
+      tags:
+      - Collaboration
+      - Documents
+      - Google Workspace
+      - Productivity
+      tier: declared
+      url: /providers/google-docs/
+    - agent_band: agent-ready
+      agent_readiness: 44.5
       apps:
       - Apollo.io
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 46.3
       mcp:
         status: none
       name: Coda
@@ -5172,13 +5172,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 24.1
+      agent_readiness: 27.2
       apps:
       - Aircall
       - Close
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 38.2
       mcp:
         source: https://www.geckoboard.com/product/metrics-mcp/
         status: verified
@@ -5204,12 +5204,12 @@ stack:
       via_parent: Customer Feedback Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.6
+      agent_readiness: 49.0
       apps:
       - lemlist
       band: exemplar
       in_catalog: true
-      kin_score: 70.2
+      kin_score: 70.7
       mcp:
         source: https://github.com/jotform/mcp-server
         status: verified
@@ -5231,7 +5231,7 @@ stack:
       - Aircall
       band: thin
       in_catalog: true
-      kin_score: 36.0
+      kin_score: 36.6
       mcp:
         source: https://www.typeform.com/developers/mcp
         status: verified
@@ -5256,12 +5256,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Aircall
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id001
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -5278,12 +5278,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 56.9
+      agent_readiness: 60.5
       apps:
       - Apollo.io
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 73.1
       mcp:
         source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
         status: verified
@@ -5308,12 +5308,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 42.4
       apps:
       - lemlist
       band: thin
       in_catalog: true
-      kin_score: 38.1
+      kin_score: 31.2
       mcp:
         status: unchecked
       name: Clearout
@@ -5337,12 +5337,12 @@ stack:
       via_parent: Engineering Productivity Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 48.4
       apps:
       - Close
       band: developing
       in_catalog: true
-      kin_score: 48.9
+      kin_score: 49.7
       mcp:
         source: https://mcp.retool.com/mcp
         status: verified
@@ -5367,12 +5367,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Aircall
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id001
       name: Firebase Crashlytics
       slug: google-firebase
@@ -5391,12 +5391,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.3
+      agent_readiness: 46.9
       apps:
       - Close
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.9
+      kin_score: 42.0
       mcp:
         source: https://www.signwell.com/resources/set-up-signwell-mcp/
         status: verified
@@ -5420,13 +5420,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Aircall
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -5451,38 +5451,14 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Apollo.io
-      - Close
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Claude
-      slug: anthropic
-      sources:
-      - https://www.apollo.io/product/integrations
-      - https://www.close.com/integrations
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: declared
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Apollo.io
       - Close
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -5499,6 +5475,30 @@ stack:
       - OpenAI
       tier: declared
       url: /providers/openai/
+    - agent_band: agent-ready
+      agent_readiness: 52.5
+      apps:
+      - Apollo.io
+      - Close
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Claude
+      slug: anthropic
+      sources:
+      - https://www.apollo.io/product/integrations
+      - https://www.close.com/integrations
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: declared
+      url: /providers/anthropic/
   layer: agent
 summary:
   coverage_pct: 99.1
@@ -5511,7 +5511,7 @@ summary:
     unchecked: 12
     verified: 57
   mcp_verified: 57
-  mean_kin_score: 58.4
+  mean_kin_score: 60.5
   observed: 2
   queued: 1
   reference_apps: 6

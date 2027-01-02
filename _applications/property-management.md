@@ -1562,7 +1562,7 @@ stack:
       - DoorLoop
       band: developing
       in_catalog: true
-      kin_score: 40.5
+      kin_score: 40.4
       mcp:
         status: none
       name: Zillow
@@ -1586,7 +1586,7 @@ stack:
       - DoorLoop
       band: emerging
       in_catalog: true
-      kin_score: 14.7
+      kin_score: 14.0
       mcp:
         status: none
       name: Trulia
@@ -1621,13 +1621,13 @@ stack:
       tags: []
       tier: declared
       url: null
-    - agent_band: agent-aware
-      agent_readiness: 25.7
+    - agent_band: agent-ready
+      agent_readiness: 34.4
       apps:
       - Buildium
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 23.6
+      kin_score: 31.4
       mcp:
         status: none
       name: Dwellsy
@@ -1645,7 +1645,7 @@ stack:
       - Buildium
       band: emerging
       in_catalog: true
-      kin_score: 15.7
+      kin_score: 16.9
       mcp:
         status: unknown
       name: Apartments.com
@@ -1666,7 +1666,7 @@ stack:
       - Buildium
       band: emerging
       in_catalog: true
-      kin_score: 14.7
+      kin_score: 15.2
       mcp:
         status: unknown
       name: Zumper
@@ -1687,7 +1687,7 @@ stack:
       - Buildium
       band: emerging
       in_catalog: true
-      kin_score: 11.5
+      kin_score: 11.8
       mcp:
         status: none
       name: Apartment List
@@ -1745,13 +1745,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.9
+      agent_readiness: 44.6
       apps:
       - Guesty
       - Hostaway
       band: exemplar
       in_catalog: true
-      kin_score: 66.6
+      kin_score: 67.4
       mcp:
         status: none
       name: Booking.com
@@ -1768,13 +1768,13 @@ stack:
       tier: declared
       url: /providers/booking-com/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 34.6
       apps:
       - Guesty
       - Hostaway
       band: developing
       in_catalog: true
-      kin_score: 44.1
+      kin_score: 53.3
       mcp:
         status: none
       name: Airbnb
@@ -1791,13 +1791,13 @@ stack:
       tier: declared
       url: /providers/airbnb/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Guesty
       - Hostaway
       band: minimal
       in_catalog: true
-      kin_score: 5.1
+      kin_score: 5.3
       mcp:
         status: unchecked
       name: Vrbo
@@ -1811,12 +1811,12 @@ stack:
       tier: declared
       url: /providers/vrbo/
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Hostaway
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1833,12 +1833,12 @@ stack:
       tier: declared
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 32.9
       apps:
       - Hostaway
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 51.7
       mcp:
         source: https://github.com/ExpediaGroup/expedia-travel-recommendations-mcp
         status: verified
@@ -1863,7 +1863,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Hostaway
       band: exemplar
@@ -1890,7 +1890,7 @@ stack:
       - Buildium
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 47.1
       mcp:
         status: none
       name: Forte (CSG Forte)
@@ -1906,12 +1906,12 @@ stack:
       tier: declared
       url: /providers/csg/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 56.0
       apps:
       - Hostaway
       band: developing
       in_catalog: true
-      kin_score: 44.7
+      kin_score: 45.6
       mcp:
         status: none
       name: Braintree
@@ -1927,12 +1927,12 @@ stack:
       tier: declared
       url: /providers/braintree/
     - agent_band: agent-aware
-      agent_readiness: 7.7
+      agent_readiness: 7.3
       apps:
       - Hostaway
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 39.4
+      kin_score: 36.0
       mcp:
         status: unknown
       name: ChargeAutomation
@@ -1953,7 +1953,7 @@ stack:
       - Buildium
       band: thin
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 32.6
       mcp:
         status: unknown
       name: PayNearMe
@@ -1968,23 +1968,27 @@ stack:
       - Payments
       tier: declared
       url: /providers/paynearme/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Buildium
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: minimal
+      in_catalog: true
+      kin_score: 2.6
       mcp:
         status: unchecked
       name: RevSpring
       slug: revspring
       sources:
       - https://www.buildium.com/integrations/
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Company
+      - Fintech
+      - Healthcare
+      - Payments
       tier: declared
-      url: null
+      url: /providers/revspring/
   - capability:
       attribution: Turbo EA
       id: BC-440
@@ -1994,13 +1998,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.2
+      agent_readiness: 49.5
       apps:
       - Guesty
       - Hostaway
       band: strong
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 64.8
       mcp:
         status: none
       name: Beyond
@@ -2016,14 +2020,14 @@ stack:
       - Vacation Rentals
       tier: declared
       url: /providers/beyond-pricing/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: agent-ready
+      agent_readiness: 49.3
       apps:
       - Guesty
       - Hostaway
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: strong
+      in_catalog: true
+      kin_score: 63.7
       mcp:
         status: unchecked
       name: PriceLabs
@@ -2031,10 +2035,14 @@ stack:
       sources:
       - https://www.guesty.com/marketplace/
       - https://www.hostaway.com/marketplace/
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Company
+      - Dynamic Pricing
+      - Revenue Management
+      - Vacation Rentals
       tier: declared
-      url: null
+      url: /providers/pricelabs/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -2063,13 +2071,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.5
+      agent_readiness: 30.0
       apps:
       - Buildium
       - DoorLoop
       band: thin
       in_catalog: true
-      kin_score: 28.0
+      kin_score: 28.9
       mcp:
         status: unknown
       name: TransUnion
@@ -2086,12 +2094,12 @@ stack:
       tier: declared
       url: /providers/transunion/
     - agent_band: agent-ready
-      agent_readiness: 33.3
+      agent_readiness: 29.9
       apps:
       - Guesty
       band: developing
       in_catalog: true
-      kin_score: 42.0
+      kin_score: 40.2
       mcp:
         source: https://docs.autohost.ai/docs/remote-mcp-server
         status: verified
@@ -2113,7 +2121,7 @@ stack:
       - Buildium
       band: thin
       in_catalog: true
-      kin_score: 33.5
+      kin_score: 30.1
       mcp:
         status: unknown
       name: Tenant Turner
@@ -2141,9 +2149,9 @@ stack:
       apps:
       - Guesty
       - Hostaway
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 24.1
+      kin_score: 5.4
       mcp:
         status: unknown
       name: Ximplifi
@@ -2160,12 +2168,12 @@ stack:
       tier: declared
       url: /providers/ximplifi/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - DoorLoop
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2196,7 +2204,7 @@ stack:
       - Hostaway
       band: developing
       in_catalog: true
-      kin_score: 43.3
+      kin_score: 39.8
       mcp:
         status: unknown
       name: Breezeway
@@ -2212,23 +2220,27 @@ stack:
       - Software-as-a-Service
       tier: declared
       url: /providers/breezeway/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: agent-aware
+      agent_readiness: 19.9
       apps:
       - Hostaway
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: thin
+      in_catalog: true
+      kin_score: 27.0
       mcp:
         status: unchecked
       name: Turno
       slug: turno
       sources:
       - https://www.hostaway.com/marketplace/
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Cleaning
+      - Company
+      - Short-Term Rental
+      - Vacation Rentals
       tier: declared
-      url: null
+      url: /providers/turno/
   - capability:
       attribution: API Evangelist extension
       id: AE-230.60
@@ -2237,34 +2249,13 @@ stack:
       url: /capabilities/property-data/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 17.6
-      apps:
-      - Guesty
-      band: thin
-      in_catalog: true
-      kin_score: 30.7
-      mcp:
-        status: unknown
-      name: Key Data
-      slug: key-data
-      sources:
-      - https://www.guesty.com/marketplace/
-      status: profiled
-      tags:
-      - Analytics
-      - Property Management
-      - Real-Time Data
-      - Short-Term Rental
-      tier: declared
-      url: /providers/key-data/
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Guesty
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 28.7
+      kin_score: 49.8
       mcp:
         status: none
       name: AirDNA
@@ -2279,6 +2270,27 @@ stack:
       - Vacation Rentals
       tier: declared
       url: /providers/airdna/
+    - agent_band: agent-aware
+      agent_readiness: 17.6
+      apps:
+      - Guesty
+      band: thin
+      in_catalog: true
+      kin_score: 31.1
+      mcp:
+        status: unknown
+      name: Key Data
+      slug: key-data
+      sources:
+      - https://www.guesty.com/marketplace/
+      status: profiled
+      tags:
+      - Analytics
+      - Property Management
+      - Real-Time Data
+      - Short-Term Rental
+      tier: declared
+      url: /providers/key-data/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -2305,12 +2317,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.2
+      agent_readiness: 30.7
       apps:
       - DoorLoop
       band: developing
       in_catalog: true
-      kin_score: 45.2
+      kin_score: 48.9
       mcp:
         status: unknown
       name: Handy
@@ -2325,23 +2337,27 @@ stack:
       - Marketplace
       tier: declared
       url: /providers/handy/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - DoorLoop
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: emerging
+      in_catalog: true
+      kin_score: 11.4
       mcp:
         status: unchecked
       name: TaskEasy
       slug: taskeasy
       sources:
       - https://www.doorloop.com/integrations
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Company
+      - Home Services
+      - Lawn Care
+      - Scheduling
       tier: declared
-      url: null
+      url: /providers/taskeasy/
   - capability:
       attribution: Turbo EA
       id: BC-2110
@@ -2356,7 +2372,7 @@ stack:
       - DoorLoop
       band: emerging
       in_catalog: true
-      kin_score: 18.2
+      kin_score: 18.1
       mcp:
         source: https://www.sureapp.com/llms.txt
         status: documented
@@ -2378,7 +2394,7 @@ stack:
       - Hostaway
       band: emerging
       in_catalog: true
-      kin_score: 14.0
+      kin_score: 14.3
       mcp:
         status: unknown
       name: Safely
@@ -2407,7 +2423,7 @@ stack:
       - AppFolio
       band: emerging
       in_catalog: true
-      kin_score: 23.6
+      kin_score: 23.8
       mcp:
         status: unknown
       name: Lula (maintenance)
@@ -2448,12 +2464,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.0
+      agent_readiness: 20.8
       apps:
       - Hostaway
       band: emerging
       in_catalog: true
-      kin_score: 23.5
+      kin_score: 22.8
       mcp:
         status: none
       name: RemoteLock
@@ -2465,16 +2481,16 @@ stack:
       - Access Control
       - IoT
       - Property Management
-      - smart-locks
+      - Smart Locks
       tier: declared
       url: /providers/remotelock/
-    - agent_band: agent-aware
-      agent_readiness: 17.3
+    - agent_band: human-only
+      agent_readiness: 2.3
       apps:
       - Hostaway
       band: emerging
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 18.5
       mcp:
         status: none
       name: Operto
@@ -2503,7 +2519,7 @@ stack:
       - AppFolio
       band: emerging
       in_catalog: true
-      kin_score: 19.3
+      kin_score: 19.5
       mcp:
         status: none
       name: AvidXchange
@@ -2526,13 +2542,13 @@ stack:
       url: /capabilities/deposit-account-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.5
+    - agent_band: agent-native
+      agent_readiness: 39.6
       apps:
       - AppFolio
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.7
+      kin_score: 50.1
       mcp:
         status: none
       name: Column N.A.
@@ -2556,12 +2572,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 20.2
+      agent_readiness: 19.7
       apps:
       - Buildium
       band: developing
       in_catalog: true
-      kin_score: 46.7
+      kin_score: 46.6
       mcp:
         status: unknown
       name: HappyCo
@@ -2585,12 +2601,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 3.1
+      agent_readiness: 3.0
       apps:
       - Buildium
       band: emerging
       in_catalog: true
-      kin_score: 13.4
+      kin_score: 12.4
       mcp:
         status: unknown
       name: Nelco
@@ -2616,12 +2632,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 70.1
+      agent_readiness: 69.1
       apps:
       - Open Condo
       band: exemplar
       in_catalog: true
-      kin_score: 76.8
+      kin_score: 77.3
       mcp:
         source: https://github.com/OneSignal/onesignal-ai-skills
         status: documented
@@ -2638,12 +2654,12 @@ stack:
       tier: observed
       url: /providers/onesignal/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Open Condo
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2660,12 +2676,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Open Condo
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Push / Sign in with Apple
@@ -2680,40 +2696,48 @@ stack:
       - macOS
       tier: observed
       url: /providers/apple/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: agent-aware
+      agent_readiness: 25.0
       apps:
       - Open Condo
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: Huawei Push Kit (HCM)
-      slug: huawei
-      sources:
-      - https://github.com/open-condo-software/condo/tree/main/apps/condo/domains/notification/adapters/hcmAdapter.js
-      status: queued for profiling
-      tags: []
-      tier: observed
-      url: null
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - Open Condo
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: developing
+      in_catalog: true
+      kin_score: 42.7
       mcp:
         status: unchecked
       name: RuStore push
       slug: rustore
       sources:
       - https://github.com/open-condo-software/condo/tree/main/apps/condo/domains/notification/adapters/redStoreAdapter.js
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Android
+      - Company
+      - Mobile
+      - Push Notifications
       tier: observed
-      url: null
+      url: /providers/rustore/
+    - agent_band: human-only
+      agent_readiness: 1.3
+      apps:
+      - Open Condo
+      band: emerging
+      in_catalog: true
+      kin_score: 18.6
+      mcp:
+        status: unchecked
+      name: Huawei Push Kit (HCM)
+      slug: huawei
+      sources:
+      - https://github.com/open-condo-software/condo/tree/main/apps/condo/domains/notification/adapters/hcmAdapter.js
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Cloud
+      - Company
+      - Telecommunications
+      tier: observed
+      url: /providers/huawei/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.20.10
@@ -2723,13 +2747,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - DoorLoop
       - Open Condo
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -2747,12 +2771,12 @@ stack:
       tier: observed
       url: /providers/twilio/
     - agent_band: agent-ready
-      agent_readiness: 46.1
+      agent_readiness: 74.1
       apps:
       - Open Condo
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.6
+      kin_score: 70.1
       mcp:
         source: https://docs.instasent.com/a2p-messaging-api/http/reference/
         status: documented
@@ -2774,7 +2798,7 @@ stack:
       - Open Condo
       band: emerging
       in_catalog: true
-      kin_score: 24.0
+      kin_score: 24.2
       mcp:
         status: unknown
       name: SMS.ru
@@ -2795,7 +2819,7 @@ stack:
       - Open Condo
       band: minimal
       in_catalog: true
-      kin_score: 6.0
+      kin_score: 4.1
       mcp:
         status: none
       name: SMSC.ru
@@ -2819,12 +2843,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.7
+      agent_readiness: 38.6
       apps:
       - Open Condo
       band: exemplar
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 69.3
       mcp:
         source: https://docs.n8n.io/advanced-ai/accessing-n8n-mcp-server/
         status: verified
@@ -2841,12 +2865,12 @@ stack:
       tier: observed
       url: /providers/n8n/
     - agent_band: agent-aware
-      agent_readiness: 20.9
+      agent_readiness: 23.3
       apps:
       - Open Condo
       band: thin
       in_catalog: true
-      kin_score: 36.2
+      kin_score: 37.9
       mcp:
         status: none
       name: Flowise
@@ -2862,12 +2886,12 @@ stack:
       tier: observed
       url: /providers/flowise/
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - DoorLoop
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2892,12 +2916,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 45.1
       apps:
       - Open Condo
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.4
+      kin_score: 72.9
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -2919,7 +2943,7 @@ stack:
       - Open Condo
       band: thin
       in_catalog: true
-      kin_score: 38.1
+      kin_score: 37.3
       mcp:
         source: https://dadata.ru/mcp/
         status: verified
@@ -2929,7 +2953,7 @@ stack:
       - https://github.com/open-condo-software/condo/tree/main/apps/address-service/domains/common/utils/services/suggest/providers/DadataSuggestionProvider.js
       status: profiled
       tags:
-      - AddressStandardization
+      - Address Standardization
       - Data
       - Data Enrichment
       - Russian
@@ -2944,12 +2968,12 @@ stack:
       via_parent: Contract Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 50.1
       apps:
       - DoorLoop
       band: exemplar
       in_catalog: true
-      kin_score: 71.5
+      kin_score: 79.7
       mcp:
         source: https://www.docusign.com/products/mcp
         status: documented
@@ -2966,12 +2990,12 @@ stack:
       tier: declared
       url: /providers/docusign/
     - agent_band: agent-ready
-      agent_readiness: 48.1
+      agent_readiness: 47.6
       apps:
       - DoorLoop
       band: exemplar
       in_catalog: true
-      kin_score: 71.1
+      kin_score: 70.7
       mcp:
         status: none
       name: Dropbox Sign
@@ -2995,12 +3019,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - DoorLoop
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -3017,12 +3041,12 @@ stack:
       tier: declared
       url: /providers/google-gmail/
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - DoorLoop
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3046,13 +3070,13 @@ stack:
       url: /capabilities/asset-storage-tiering/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Open Condo
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3082,7 +3106,7 @@ stack:
       - Open Condo
       band: emerging
       in_catalog: true
-      kin_score: 14.8
+      kin_score: 14.9
       mcp:
         status: none
       name: Yandex Metrica
@@ -3105,13 +3129,13 @@ stack:
       url: /capabilities/voice-telephony/
       via_parent: Voice & Telephony
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 31.4
+    - agent_band: agent-aware
+      agent_readiness: 28.0
       apps:
       - AppFolio
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 54.3
+      kin_score: 52.2
       mcp:
         status: unknown
       name: SimpleVoIP
@@ -3135,12 +3159,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.7
+      agent_readiness: 18.7
       apps:
       - Open Condo
       band: thin
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 33.7
       mcp:
         status: unknown
       name: Sber ID / SberCloud
@@ -3164,12 +3188,12 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Open Condo
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -3193,12 +3217,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Open Condo
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -3215,19 +3239,19 @@ stack:
       url: /providers/telegram/
   layer: common
 summary:
-  coverage_pct: 82.6
+  coverage_pct: 91.3
   declared_only: 51
   distinct_providers: 69
-  in_catalog: 57
+  in_catalog: 63
   mcp:
     documented: 4
     none: 21
     unchecked: 13
     verified: 14
   mcp_verified: 14
-  mean_kin_score: 42.4
+  mean_kin_score: 42.6
   observed: 18
-  queued: 12
+  queued: 6
   reference_apps: 6
 title: 'Property & Rental Management: application blueprint'
 ---

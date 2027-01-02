@@ -50,11 +50,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id001
       status: none
     slug: facebook
@@ -84,7 +84,7 @@ integrations:
     agent_readiness: 22.0
     band: emerging
     in_catalog: true
-    kin_score: 25.5
+    kin_score: 26.0
     mcp: &id003
       status: none
     slug: mastodon
@@ -114,7 +114,7 @@ integrations:
     agent_readiness: 27.1
     band: developing
     in_catalog: true
-    kin_score: 49.2
+    kin_score: 50.3
     mcp: &id005
       status: none
     slug: tenor
@@ -141,10 +141,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.6
+    agent_readiness: 56.1
     band: developing
     in_catalog: true
-    kin_score: 39.4
+    kin_score: 45.2
     mcp: &id007
       status: none
     slug: unsplash
@@ -171,10 +171,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.9
+    agent_readiness: 63.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.1
     mcp: &id009
       source: https://github.com/xdevplatform/xmcp
       status: verified
@@ -199,11 +199,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/social-media-management/mixpost/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id001
   name: Facebook
   slug: facebook
@@ -214,7 +214,7 @@ providers:
   agent_readiness: 22.0
   band: emerging
   in_catalog: true
-  kin_score: 25.5
+  kin_score: 26.0
   mcp: *id003
   name: Mastodon
   slug: mastodon
@@ -225,7 +225,7 @@ providers:
   agent_readiness: 27.1
   band: developing
   in_catalog: true
-  kin_score: 49.2
+  kin_score: 50.3
   mcp: *id005
   name: Tenor
   slug: tenor
@@ -233,10 +233,10 @@ providers:
   tags: *id006
   url: /providers/tenor/
 - agent_band: agent-ready
-  agent_readiness: 52.6
+  agent_readiness: 56.1
   band: developing
   in_catalog: true
-  kin_score: 39.4
+  kin_score: 45.2
   mcp: *id007
   name: Unsplash
   slug: unsplash
@@ -244,10 +244,10 @@ providers:
   tags: *id008
   url: /providers/unsplash/
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   mcp: *id009
   name: X (Twitter)
   slug: x

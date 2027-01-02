@@ -1472,7 +1472,7 @@ stack:
       - Teamtailor
       band: developing
       in_catalog: true
-      kin_score: 40.7
+      kin_score: 41.1
       mcp:
         source: https://documentation.bamboohr.com/docs/mcp-server
         status: verified
@@ -1491,13 +1491,13 @@ stack:
       tier: declared
       url: /providers/bamboohr/
     - agent_band: agent-native
-      agent_readiness: 52.0
+      agent_readiness: 66.7
       apps:
       - Greenhouse
       - Teamtailor
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 77.8
       mcp:
         source: https://developer.deel.com/docs/mcp
         status: documented
@@ -1515,13 +1515,13 @@ stack:
       tier: declared
       url: /providers/deel-com/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 36.8
       apps:
       - Ashby
       - Recruitee
       band: strong
       in_catalog: true
-      kin_score: 54.7
+      kin_score: 62.0
       mcp:
         status: none
       name: Workday
@@ -1538,36 +1538,13 @@ stack:
       tier: declared
       url: /providers/workday/
     - agent_band: agent-ready
-      agent_readiness: 39.8
+      agent_readiness: 47.1
       apps:
       - Lever
       - Teamtailor
       band: developing
       in_catalog: true
-      kin_score: 45.6
-      mcp:
-        status: none
-      name: ADP
-      slug: adp
-      sources:
-      - https://marketplace.lever.co/
-      - https://www.teamtailor.com/en/integrations/
-      status: profiled
-      tags:
-      - Benefits
-      - HCM
-      - Human Resources
-      - Payroll
-      tier: declared
-      url: /providers/adp/
-    - agent_band: agent-aware
-      agent_readiness: 19.3
-      apps:
-      - Lever
-      - Teamtailor
-      band: thin
-      in_catalog: true
-      kin_score: 29.3
+      kin_score: 51.5
       mcp:
         source: https://apidocs.hibob.com/docs/hibob-mcp-server
         status: verified
@@ -1584,14 +1561,37 @@ stack:
       - Time Off
       tier: declared
       url: /providers/bob/
+    - agent_band: agent-ready
+      agent_readiness: 43.4
+      apps:
+      - Lever
+      - Teamtailor
+      band: developing
+      in_catalog: true
+      kin_score: 48.6
+      mcp:
+        status: none
+      name: ADP
+      slug: adp
+      sources:
+      - https://marketplace.lever.co/
+      - https://www.teamtailor.com/en/integrations/
+      status: profiled
+      tags:
+      - Benefits
+      - HCM
+      - Human Resources
+      - Payroll
+      tier: declared
+      url: /providers/adp/
     - agent_band: agent-aware
-      agent_readiness: 23.8
+      agent_readiness: 26.2
       apps:
       - Recruitee
       - Teamtailor
       band: thin
       in_catalog: true
-      kin_score: 26.2
+      kin_score: 37.9
       mcp:
         status: none
       name: SAP SuccessFactors
@@ -1614,7 +1614,7 @@ stack:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.3
       mcp:
         status: unknown
       name: AFAS
@@ -1631,12 +1631,12 @@ stack:
       tier: declared
       url: /providers/afas/
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 35.2
       apps:
       - Teamtailor
       band: exemplar
       in_catalog: true
-      kin_score: 67.1
+      kin_score: 69.9
       mcp:
         status: none
       name: Deputy
@@ -1652,33 +1652,12 @@ stack:
       tier: declared
       url: /providers/deputy/
     - agent_band: agent-ready
-      agent_readiness: 47.6
-      apps:
-      - Greenhouse
-      band: strong
-      in_catalog: true
-      kin_score: 59.9
-      mcp:
-        status: none
-      name: ChartHop
-      slug: charthop
-      sources:
-      - https://integrations.greenhouse.com/
-      status: profiled
-      tags:
-      - Company
-      - HRIS
-      - Human Resources
-      - People Analytics
-      tier: declared
-      url: /providers/charthop/
-    - agent_band: agent-ready
-      agent_readiness: 47.5
+      agent_readiness: 48.9
       apps:
       - Teamtailor
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.9
+      kin_score: 63.8
       mcp:
         status: none
       name: Factorial
@@ -1694,33 +1673,12 @@ stack:
       tier: declared
       url: /providers/factorial-hr/
     - agent_band: agent-ready
-      agent_readiness: 44.3
-      apps:
-      - Teamtailor
-      band: developing
-      in_catalog: true
-      kin_score: 52.0
-      mcp:
-        status: none
-      name: Humaans
-      slug: humaans-io
-      sources:
-      - https://www.teamtailor.com/en/integrations/
-      status: profiled
-      tags:
-      - HRIS
-      - Human Resources
-      - People Analytics
-      - People Operations
-      tier: declared
-      url: /providers/humaans-io/
-    - agent_band: agent-ready
-      agent_readiness: 44.9
+      agent_readiness: 50.0
       apps:
       - Lever
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 45.7
+      kin_score: 60.5
       mcp:
         status: none
       name: Justworks
@@ -1736,33 +1694,54 @@ stack:
       tier: declared
       url: /providers/justworks/
     - agent_band: agent-ready
-      agent_readiness: 31.7
+      agent_readiness: 49.4
+      apps:
+      - Greenhouse
+      band: strong
+      in_catalog: true
+      kin_score: 57.4
+      mcp:
+        status: none
+      name: ChartHop
+      slug: charthop
+      sources:
+      - https://integrations.greenhouse.com/
+      status: profiled
+      tags:
+      - Company
+      - HRIS
+      - Human Resources
+      - People Analytics
+      tier: declared
+      url: /providers/charthop/
+    - agent_band: agent-ready
+      agent_readiness: 44.3
       apps:
       - Teamtailor
       band: developing
       in_catalog: true
-      kin_score: 44.9
+      kin_score: 51.8
       mcp:
         status: none
-      name: Gusto
-      slug: gusto
+      name: Humaans
+      slug: humaans-io
       sources:
       - https://www.teamtailor.com/en/integrations/
       status: profiled
       tags:
-      - Benefits
-      - Enterprise Software
+      - HRIS
       - Human Resources
-      - Payroll
+      - People Analytics
+      - People Operations
       tier: declared
-      url: /providers/gusto/
-    - agent_band: agent-aware
-      agent_readiness: 28.5
+      url: /providers/humaans-io/
+    - agent_band: agent-ready
+      agent_readiness: 41.6
       apps:
       - Teamtailor
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 32.8
+      kin_score: 51.5
       mcp:
         status: none
       name: Rippling
@@ -1777,55 +1756,34 @@ stack:
       - Payroll
       tier: declared
       url: /providers/rippling/
-    - agent_band: agent-aware
-      agent_readiness: 23.4
-      apps:
-      - Teamtailor
-      band: thin
-      in_catalog: true
-      kin_score: 32.4
-      mcp: &id001
-        status: none
-      name: Paylocity
-      slug: paylocity
-      sources:
-      - https://www.teamtailor.com/en/integrations/
-      status: profiled
-      tags: &id002
-      - Benefits
-      - HCM
-      - Human Resources
-      - Payroll
-      tier: declared
-      url: /providers/paylocity/
     - agent_band: agent-ready
-      agent_readiness: 34.3
+      agent_readiness: 51.0
       apps:
       - Teamtailor
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 30.5
+      kin_score: 50.6
       mcp:
         status: none
-      name: Charlie HR
-      slug: charliehr
+      name: Gusto
+      slug: gusto
       sources:
       - https://www.teamtailor.com/en/integrations/
       status: profiled
       tags:
-      - HRIS
+      - Benefits
+      - Enterprise Software
       - Human Resources
-      - Leave
-      - People
+      - Payroll
       tier: declared
-      url: /providers/charliehr/
+      url: /providers/gusto/
     - agent_band: agent-ready
-      agent_readiness: 41.0
+      agent_readiness: 53.7
       apps:
       - Teamtailor
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 29.8
+      kin_score: 48.0
       mcp:
         status: none
       name: Personio
@@ -1841,12 +1799,12 @@ stack:
       tier: declared
       url: /providers/personio/
     - agent_band: agent-ready
-      agent_readiness: 28.6
+      agent_readiness: 43.6
       apps:
       - Teamtailor
       band: thin
       in_catalog: true
-      kin_score: 29.3
+      kin_score: 38.7
       mcp:
         status: none
       name: Nmbrs
@@ -1862,12 +1820,54 @@ stack:
       tier: declared
       url: /providers/nmbrs/
     - agent_band: agent-aware
-      agent_readiness: 22.3
+      agent_readiness: 23.4
       apps:
       - Teamtailor
       band: thin
       in_catalog: true
-      kin_score: 28.7
+      kin_score: 34.9
+      mcp: &id001
+        status: none
+      name: Paylocity
+      slug: paylocity
+      sources:
+      - https://www.teamtailor.com/en/integrations/
+      status: profiled
+      tags: &id002
+      - Benefits
+      - HCM
+      - Human Resources
+      - Payroll
+      tier: declared
+      url: /providers/paylocity/
+    - agent_band: agent-native
+      agent_readiness: 39.6
+      apps:
+      - Teamtailor
+      band: thin
+      in_catalog: true
+      kin_score: 32.4
+      mcp:
+        status: none
+      name: Charlie HR
+      slug: charliehr
+      sources:
+      - https://www.teamtailor.com/en/integrations/
+      status: profiled
+      tags:
+      - HRIS
+      - Human Resources
+      - Leave
+      - People
+      tier: declared
+      url: /providers/charliehr/
+    - agent_band: agent-aware
+      agent_readiness: 19.6
+      apps:
+      - Teamtailor
+      band: thin
+      in_catalog: true
+      kin_score: 29.3
       mcp:
         status: none
       name: PayFit
@@ -1888,7 +1888,7 @@ stack:
       - Teamtailor
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 29.3
       mcp:
         status: none
       name: Sesame HR
@@ -1903,13 +1903,13 @@ stack:
       - Workforce Management
       tier: declared
       url: /providers/sesame-hr/
-    - agent_band: agent-aware
-      agent_readiness: 14.8
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 20.1
+      kin_score: 20.4
       mcp:
         status: none
       name: Dayforce
@@ -1925,33 +1925,12 @@ stack:
       tier: declared
       url: /providers/dayforce/
     - agent_band: human-only
-      agent_readiness: 3.1
-      apps:
-      - Teamtailor
-      band: emerging
-      in_catalog: true
-      kin_score: 18.0
-      mcp:
-        status: none
-      name: TriNet
-      slug: trinet-group
-      sources:
-      - https://www.teamtailor.com/en/integrations/
-      status: profiled
-      tags:
-      - Benefits
-      - Compliance
-      - Human Resources
-      - Payroll
-      tier: declared
-      url: /providers/trinet-group/
-    - agent_band: human-only
       agent_readiness: 2.8
       apps:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 17.7
+      kin_score: 18.2
       mcp:
         status: none
       name: SD Worx
@@ -1966,13 +1945,34 @@ stack:
       - Workforce Management
       tier: declared
       url: /providers/sd-worx/
-    - agent_band: agent-aware
-      agent_readiness: 12.6
+    - agent_band: human-only
+      agent_readiness: 3.1
       apps:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 13.1
+      kin_score: 18.1
+      mcp:
+        status: none
+      name: TriNet
+      slug: trinet-group
+      sources:
+      - https://www.teamtailor.com/en/integrations/
+      status: profiled
+      tags:
+      - Benefits
+      - Compliance
+      - Human Resources
+      - Payroll
+      tier: declared
+      url: /providers/trinet-group/
+    - agent_band: agent-aware
+      agent_readiness: 23.2
+      apps:
+      - Teamtailor
+      band: emerging
+      in_catalog: true
+      kin_score: 11.8
       mcp:
         source: https://github.com/darwinbox/darwinbox-mcp
         status: verified
@@ -2014,7 +2014,7 @@ stack:
       via_parent: Talent Acquisition Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Horilla (Recruitment)
       - Lever
@@ -2022,7 +2022,7 @@ stack:
       - Teamtailor
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -2040,14 +2040,14 @@ stack:
       tier: observed
       url: /providers/linkedin/
     - agent_band: agent-ready
-      agent_readiness: 29.0
+      agent_readiness: 33.8
       apps:
       - Lever
       - OpenCATS
       - Teamtailor
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 44.6
+      kin_score: 55.7
       mcp:
         status: none
       name: Indeed
@@ -2064,51 +2064,55 @@ stack:
       - Job Search
       tier: observed
       url: /providers/indeed/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - OpenCATS
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: emerging
+      in_catalog: true
+      kin_score: 12.1
       mcp:
         status: unchecked
       name: SimplyHired
       slug: simplyhired
       sources:
       - https://github.com/opencats/OpenCATS/tree/master/modules/xml/xml_templates
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Company
+      - Job
+      - Job Search
+      - Recruiting
       tier: observed
-      url: null
-    - agent_band: human-only
-      agent_readiness: 0.0
+      url: /providers/simplyhired/
+    - agent_band: agent-aware
+      agent_readiness: 14.8
       apps:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 14.7
+      kin_score: 22.5
       mcp:
-        status: unknown
-      name: Talent.com
-      slug: talent-com
+        status: unchecked
+      name: hireEZ
+      slug: hireez
       sources:
       - https://www.teamtailor.com/en/integrations/
       status: profiled
       tags:
-      - Company
-      - Employment
-      - Job Search
+      - Artificial Intelligence
+      - Automation
+      - Enterprise
       - Recruiting
       tier: declared
-      url: /providers/talent-com/
+      url: /providers/hireez/
     - agent_band: human-only
       agent_readiness: 0.6
       apps:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 12.0
       mcp:
         status: none
       name: Glassdoor
@@ -2127,49 +2131,30 @@ stack:
       agent_readiness: 0.0
       apps:
       - Teamtailor
-      band: minimal
+      band: emerging
       in_catalog: true
-      kin_score: 5.0
+      kin_score: 11.8
       mcp:
-        status: none
-      name: Jooble
-      slug: jooble
+        status: unknown
+      name: Talent.com
+      slug: talent-com
       sources:
       - https://www.teamtailor.com/en/integrations/
       status: profiled
       tags:
-      - Job
-      - Job Board
-      - Public APIs
+      - Company
+      - Employment
+      - Job Search
+      - Recruiting
       tier: declared
-      url: /providers/jooble/
+      url: /providers/talent-com/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Teamtailor
       band: minimal
       in_catalog: true
-      kin_score: 5.0
-      mcp:
-        status: none
-      name: Reed
-      slug: reed
-      sources:
-      - https://www.teamtailor.com/en/integrations/
-      status: profiled
-      tags:
-      - Job
-      - Job Board
-      - Public APIs
-      tier: declared
-      url: /providers/reed/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Teamtailor
-      band: minimal
-      in_catalog: true
-      kin_score: 4.9
+      kin_score: 5.6
       mcp:
         status: unknown
       name: Naukri
@@ -2190,7 +2175,47 @@ stack:
       - Teamtailor
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 4.6
+      mcp:
+        status: none
+      name: Jooble
+      slug: jooble
+      sources:
+      - https://www.teamtailor.com/en/integrations/
+      status: profiled
+      tags:
+      - Job
+      - Job Board
+      - Public APIs
+      tier: declared
+      url: /providers/jooble/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Teamtailor
+      band: minimal
+      in_catalog: true
+      kin_score: 4.6
+      mcp:
+        status: none
+      name: Reed
+      slug: reed
+      sources:
+      - https://www.teamtailor.com/en/integrations/
+      status: profiled
+      tags:
+      - Job
+      - Job Board
+      - Public APIs
+      tier: declared
+      url: /providers/reed/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Teamtailor
+      band: minimal
+      in_catalog: true
+      kin_score: 4.0
       mcp:
         status: none
       name: Adzuna
@@ -2210,7 +2235,7 @@ stack:
       - Teamtailor
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 4.0
       mcp:
         status: none
       name: Careerjet
@@ -2230,7 +2255,7 @@ stack:
       - Teamtailor
       band: minimal
       in_catalog: true
-      kin_score: 2.4
+      kin_score: 2.7
       mcp:
         status: unknown
       name: Monster
@@ -2245,23 +2270,6 @@ stack:
       - Technology
       tier: declared
       url: /providers/monster/
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - Teamtailor
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: hireEZ
-      slug: hireez
-      sources:
-      - https://www.teamtailor.com/en/integrations/
-      status: queued for profiling
-      tags: []
-      tier: declared
-      url: null
     - agent_band: null
       agent_readiness: null
       apps:
@@ -2288,13 +2296,13 @@ stack:
       via_parent: Talent Acquisition Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.8
+      agent_readiness: 57.8
       apps:
       - Greenhouse
       - Teamtailor
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 57.5
       mcp:
         status: none
       name: Checkr
@@ -2317,7 +2325,7 @@ stack:
       - Teamtailor
       band: thin
       in_catalog: true
-      kin_score: 27.0
+      kin_score: 27.3
       mcp:
         status: unknown
       name: Criteria Corp
@@ -2340,7 +2348,7 @@ stack:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 24.7
+      kin_score: 25.0
       mcp:
         status: none
       name: Verified First
@@ -2357,12 +2365,12 @@ stack:
       tier: declared
       url: /providers/verified-first/
     - agent_band: agent-ready
-      agent_readiness: 29.6
+      agent_readiness: 32.4
       apps:
       - Teamtailor
       band: exemplar
       in_catalog: true
-      kin_score: 68.4
+      kin_score: 70.3
       mcp:
         status: none
       name: CoderPad
@@ -2378,12 +2386,12 @@ stack:
       tier: declared
       url: /providers/coderpad/
     - agent_band: agent-ready
-      agent_readiness: 39.4
+      agent_readiness: 38.9
       apps:
       - Teamtailor
       band: strong
       in_catalog: true
-      kin_score: 60.9
+      kin_score: 61.9
       mcp:
         status: none
       name: Experian
@@ -2398,13 +2406,13 @@ stack:
       - Identity Verification
       tier: declared
       url: /providers/experian/
-    - agent_band: agent-aware
-      agent_readiness: 27.4
+    - agent_band: agent-ready
+      agent_readiness: 42.4
       apps:
       - Teamtailor
       band: developing
       in_catalog: true
-      kin_score: 52.4
+      kin_score: 52.2
       mcp:
         status: none
       name: The Predictive Index
@@ -2425,7 +2433,7 @@ stack:
       - Teamtailor
       band: thin
       in_catalog: true
-      kin_score: 26.2
+      kin_score: 26.6
       mcp:
         status: none
       name: Certn
@@ -2446,7 +2454,7 @@ stack:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 25.9
+      kin_score: 26.2
       mcp:
         status: none
       name: HackerRank
@@ -2461,13 +2469,13 @@ stack:
       - Technical Hiring
       tier: declared
       url: /providers/hackerrank/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 18.3
       apps:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 25.3
+      kin_score: 25.7
       mcp:
         status: none
       name: Codility
@@ -2483,12 +2491,12 @@ stack:
       tier: declared
       url: /providers/codility/
     - agent_band: agent-aware
-      agent_readiness: 23.9
+      agent_readiness: 26.3
       apps:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 23.2
+      kin_score: 25.1
       mcp:
         status: none
       name: Spark Hire
@@ -2509,7 +2517,7 @@ stack:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 20.5
+      kin_score: 21.0
       mcp:
         status: none
       name: TestGorilla
@@ -2530,7 +2538,7 @@ stack:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 15.3
+      kin_score: 15.7
       mcp:
         status: unknown
       name: SHL
@@ -2551,7 +2559,7 @@ stack:
       - Teamtailor
       band: minimal
       in_catalog: true
-      kin_score: 10.6
+      kin_score: 10.8
       mcp:
         status: none
       name: Crosschq
@@ -2575,12 +2583,12 @@ stack:
       via_parent: Contract Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.9
+      agent_readiness: 72.5
       apps:
       - Teamtailor
       band: exemplar
       in_catalog: true
-      kin_score: 76.1
+      kin_score: 84.5
       mcp:
         source: https://github.com/adobe/cq-quickstart-mcp-server
         status: verified
@@ -2597,12 +2605,12 @@ stack:
       tier: declared
       url: /providers/adobe/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 50.1
       apps:
       - Teamtailor
       band: exemplar
       in_catalog: true
-      kin_score: 71.5
+      kin_score: 79.7
       mcp:
         source: https://www.docusign.com/products/mcp
         status: documented
@@ -2619,12 +2627,12 @@ stack:
       tier: declared
       url: /providers/docusign/
     - agent_band: agent-ready
-      agent_readiness: 48.1
+      agent_readiness: 47.6
       apps:
       - Teamtailor
       band: exemplar
       in_catalog: true
-      kin_score: 71.1
+      kin_score: 70.7
       mcp:
         status: none
       name: Dropbox Sign
@@ -2640,12 +2648,12 @@ stack:
       tier: declared
       url: /providers/hellosign/
     - agent_band: agent-ready
-      agent_readiness: 40.8
+      agent_readiness: 40.3
       apps:
       - Teamtailor
       band: strong
       in_catalog: true
-      kin_score: 65.6
+      kin_score: 65.7
       mcp:
         status: none
       name: Penneo
@@ -2661,12 +2669,33 @@ stack:
       tier: declared
       url: /providers/penneo/
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 32.6
       apps:
       - Teamtailor
       band: developing
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 45.0
+      mcp:
+        status: none
+      name: Signeasy
+      slug: signeasy
+      sources:
+      - https://www.teamtailor.com/en/integrations/
+      status: profiled
+      tags:
+      - Contract Management
+      - Documents
+      - E-Signature
+      - Embedded Signing
+      tier: declared
+      url: /providers/signeasy/
+    - agent_band: agent-ready
+      agent_readiness: 43.0
+      apps:
+      - Teamtailor
+      band: developing
+      in_catalog: true
+      kin_score: 44.9
       mcp:
         source: https://github.com/pandadoc/pandadoc-mcpb
         status: verified
@@ -2688,7 +2717,7 @@ stack:
       - Teamtailor
       band: thin
       in_catalog: true
-      kin_score: 31.1
+      kin_score: 32.4
       mcp:
         status: none
       name: Oneflow
@@ -2704,12 +2733,12 @@ stack:
       tier: declared
       url: /providers/oneflow/
     - agent_band: agent-ready
-      agent_readiness: 44.7
+      agent_readiness: 45.4
       apps:
       - Teamtailor
       band: thin
       in_catalog: true
-      kin_score: 28.6
+      kin_score: 29.8
       mcp:
         source: https://github.com/scrive/mcp
         status: verified
@@ -2725,27 +2754,6 @@ stack:
       - eID
       tier: declared
       url: /providers/scrive/
-    - agent_band: agent-aware
-      agent_readiness: 20.9
-      apps:
-      - Teamtailor
-      band: emerging
-      in_catalog: true
-      kin_score: 26.1
-      mcp:
-        status: none
-      name: Signeasy
-      slug: signeasy
-      sources:
-      - https://www.teamtailor.com/en/integrations/
-      status: profiled
-      tags:
-      - Contract Management
-      - Documents
-      - E-Signature
-      - Embedded Signing
-      tier: declared
-      url: /providers/signeasy/
   layer: domain
 - capabilities:
   - capability:
@@ -2757,12 +2765,12 @@ stack:
       via_parent: Digital Marketing Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.1
+      agent_readiness: 40.8
       apps:
       - Teamtailor
       band: exemplar
       in_catalog: true
-      kin_score: 73.4
+      kin_score: 71.9
       mcp:
         source: https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
         status: verified
@@ -2779,12 +2787,12 @@ stack:
       tier: declared
       url: /providers/google-ads/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 38.1
       apps:
       - Teamtailor
       band: exemplar
       in_catalog: true
-      kin_score: 67.8
+      kin_score: 69.0
       mcp:
         status: none
       name: Instagram
@@ -2800,12 +2808,12 @@ stack:
       tier: declared
       url: /providers/instagram/
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 49.0
       apps:
       - Teamtailor
       band: strong
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 66.0
       mcp:
         status: none
       name: Snapchat
@@ -2820,13 +2828,13 @@ stack:
       - Messaging
       tier: declared
       url: /providers/snapchat/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Teamtailor
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -2841,13 +2849,13 @@ stack:
       - Fortune 500
       tier: declared
       url: /providers/facebook/
-    - agent_band: agent-aware
-      agent_readiness: 19.2
+    - agent_band: agent-ready
+      agent_readiness: 37.0
       apps:
       - Teamtailor
       band: developing
       in_catalog: true
-      kin_score: 40.5
+      kin_score: 45.5
       mcp:
         status: none
       name: TikTok
@@ -2871,13 +2879,13 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Ashby
       - Recruitee
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -2895,12 +2903,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 44.5
       apps:
       - Recruitee
       band: developing
       in_catalog: true
-      kin_score: 43.4
+      kin_score: 45.1
       mcp:
         source: https://github.com/integromat/make-mcp-server
         status: verified
@@ -2925,12 +2933,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Teamtailor
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2952,7 +2960,7 @@ stack:
       - Teamtailor
       band: emerging
       in_catalog: true
-      kin_score: 23.2
+      kin_score: 23.4
       mcp:
         status: none
       name: Upsales
@@ -2976,12 +2984,12 @@ stack:
       via_parent: Voice & Telephony
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.3
+      agent_readiness: 42.5
       apps:
       - Teamtailor
       band: strong
       in_catalog: true
-      kin_score: 64.5
+      kin_score: 62.5
       mcp:
         status: none
       name: Ringover
@@ -3010,7 +3018,7 @@ stack:
       - Greenhouse
       band: thin
       in_catalog: true
-      kin_score: 32.4
+      kin_score: 34.9
       mcp: *id001
       name: Paylocity (Texting)
       slug: paylocity
@@ -3029,12 +3037,12 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Ashby
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -3052,19 +3060,19 @@ stack:
       url: /providers/slack/
   layer: common
 summary:
-  coverage_pct: 94.3
+  coverage_pct: 97.1
   declared_only: 67
   distinct_providers: 70
-  in_catalog: 66
+  in_catalog: 68
   mcp:
     documented: 2
     none: 47
     unchecked: 4
     verified: 11
   mcp_verified: 11
-  mean_kin_score: 38.4
+  mean_kin_score: 41.4
   observed: 3
-  queued: 4
+  queued: 2
   reference_apps: 7
 title: 'Recruiting & Applicant Tracking: application blueprint'
 ---

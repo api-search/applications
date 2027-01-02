@@ -49,7 +49,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 4.3
     mcp: &id001
       status: none
     slug: freesound
@@ -77,7 +77,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.0
+    kin_score: 4.5
     mcp: &id003
       status: none
     slug: internet-archive
@@ -105,9 +105,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 22.1
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 38.4
+    kin_score: 43.1
     mcp: &id005
       status: none
     slug: pexels
@@ -132,11 +132,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.6
-    band: emerging
+    agent_band: agent-aware
+    agent_readiness: 13.3
+    band: thin
     in_catalog: true
-    kin_score: 13.7
+    kin_score: 31.1
     mcp: &id007
       status: none
     slug: pixabay
@@ -164,7 +164,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 4.3
   mcp: *id001
   name: Freesound
   slug: freesound
@@ -175,7 +175,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.0
+  kin_score: 4.5
   mcp: *id003
   name: Internet Archive
   slug: internet-archive
@@ -184,20 +184,20 @@ providers:
   url: /providers/internet-archive/
 - agent_band: agent-aware
   agent_readiness: 22.1
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 38.4
+  kin_score: 43.1
   mcp: *id005
   name: Pexels
   slug: pexels
   status: profiled
   tags: *id006
   url: /providers/pexels/
-- agent_band: human-only
-  agent_readiness: 0.6
-  band: emerging
+- agent_band: agent-aware
+  agent_readiness: 13.3
+  band: thin
   in_catalog: true
-  kin_score: 13.7
+  kin_score: 31.1
   mcp: *id007
   name: Pixabay
   slug: pixabay

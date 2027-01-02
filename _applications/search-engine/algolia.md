@@ -73,10 +73,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.3
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 84.3
+    kin_score: 83.1
     mcp: &id001
       source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
       status: verified
@@ -104,10 +104,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.5
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 61.5
+    kin_score: 61.7
     mcp: &id003
       source: https://github.com/commercetools/mcp-essentials
       status: verified
@@ -138,7 +138,7 @@ integrations:
     agent_readiness: 28.5
     band: exemplar
     in_catalog: true
-    kin_score: 78.4
+    kin_score: 76.2
     mcp: &id005
       source: https://www.elastic.co/docs/solutions/search/mcp
       status: verified
@@ -169,7 +169,7 @@ integrations:
     agent_readiness: 40.8
     band: strong
     in_catalog: true
-    kin_score: 57.1
+    kin_score: 60.8
     mcp: &id007
       source: https://cloud.google.com/bigquery/docs/use-bigquery-mcp
       status: verified
@@ -200,7 +200,7 @@ integrations:
     agent_readiness: 19.2
     band: thin
     in_catalog: true
-    kin_score: 30.5
+    kin_score: 30.9
     mcp: &id009
       status: none
     slug: mysql
@@ -226,11 +226,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 48.2
-    band: developing
+    agent_band: agent-native
+    agent_readiness: 61.8
+    band: exemplar
     in_catalog: true
-    kin_score: 49.4
+    kin_score: 77.3
     mcp: &id011
       source: https://github.com/supabase/mcp
       status: verified
@@ -258,10 +258,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 36.6
     band: exemplar
     in_catalog: true
-    kin_score: 72.4
+    kin_score: 77.2
     mcp: &id013
       status: none
     slug: zendesk
@@ -286,10 +286,10 @@ noindex: false
 permalink: /applications/search-engine/algolia/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 56.3
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 84.3
+  kin_score: 83.1
   mcp: *id001
   name: BigCommerce
   slug: bigcommerce
@@ -297,10 +297,10 @@ providers:
   tags: *id002
   url: /providers/bigcommerce/
 - agent_band: agent-ready
-  agent_readiness: 35.5
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 61.5
+  kin_score: 61.7
   mcp: *id003
   name: commercetools
   slug: commercetools
@@ -311,7 +311,7 @@ providers:
   agent_readiness: 28.5
   band: exemplar
   in_catalog: true
-  kin_score: 78.4
+  kin_score: 76.2
   mcp: *id005
   name: Elasticsearch
   slug: elastic
@@ -322,7 +322,7 @@ providers:
   agent_readiness: 40.8
   band: strong
   in_catalog: true
-  kin_score: 57.1
+  kin_score: 60.8
   mcp: *id007
   name: Google BigQuery
   slug: google-bigquery
@@ -333,18 +333,18 @@ providers:
   agent_readiness: 19.2
   band: thin
   in_catalog: true
-  kin_score: 30.5
+  kin_score: 30.9
   mcp: *id009
   name: MySQL
   slug: mysql
   status: profiled
   tags: *id010
   url: /providers/mysql/
-- agent_band: agent-ready
-  agent_readiness: 48.2
-  band: developing
+- agent_band: agent-native
+  agent_readiness: 61.8
+  band: exemplar
   in_catalog: true
-  kin_score: 49.4
+  kin_score: 77.3
   mcp: *id011
   name: Supabase
   slug: supabase
@@ -352,10 +352,10 @@ providers:
   tags: *id012
   url: /providers/supabase/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 36.6
   band: exemplar
   in_catalog: true
-  kin_score: 72.4
+  kin_score: 77.2
   mcp: *id013
   name: Zendesk Knowledge Base
   slug: zendesk

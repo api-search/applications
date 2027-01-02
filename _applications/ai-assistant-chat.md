@@ -2720,35 +2720,8 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - AnythingLLM
-      - LibreChat
-      - LobeChat
-      - Open WebUI
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Anthropic
-      slug: anthropic
-      sources:
-      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/package.json
-      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
-      - https://raw.githubusercontent.com/lobehub/lobe-chat/main/package.json
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: observed
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - AnythingLLM
       - LibreChat
@@ -2756,7 +2729,7 @@ stack:
       - Open WebUI
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -2774,67 +2747,67 @@ stack:
       - OpenAI
       tier: observed
       url: /providers/openai/
-    - agent_band: agent-native
-      agent_readiness: 66.6
+    - agent_band: agent-ready
+      agent_readiness: 52.5
       apps:
       - AnythingLLM
       - LibreChat
       - LobeChat
-      band: strong
+      - Open WebUI
+      band: exemplar
       in_catalog: true
-      kin_score: 65.7
-      mcp: &id001
-        source: https://github.com/perplexityai/modelcontextprotocol
-        status: verified
-      name: Perplexity
-      slug: perplexity
-      sources:
-      - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
-      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
-      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
-      status: profiled
-      tags: &id002
-      - Agents
-      - Artificial Intelligence
-      - LLM
-      - Search
-      tier: observed
-      url: /providers/perplexity/
-    - agent_band: agent-native
-      agent_readiness: 48.3
-      apps:
-      - AnythingLLM
-      - LibreChat
-      - LobeChat
-      band: strong
-      in_catalog: true
-      kin_score: 64.3
+      kin_score: 86.3
       mcp:
-        source: https://github.com/awslabs/mcp
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
-      name: Amazon Bedrock
-      slug: amazon-bedrock
+      name: Anthropic
+      slug: anthropic
+      sources:
+      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/package.json
+      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
+      - https://raw.githubusercontent.com/lobehub/lobe-chat/main/package.json
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: observed
+      url: /providers/anthropic/
+    - agent_band: agent-ready
+      agent_readiness: 43.2
+      apps:
+      - AnythingLLM
+      - LibreChat
+      - LobeChat
+      band: exemplar
+      in_catalog: true
+      kin_score: 74.3
+      mcp:
+        status: none
+      name: Google Gemini
+      slug: google-gemini
       sources:
       - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
       - https://raw.githubusercontent.com/danny-avila/LibreChat/main/api/package.json
       - https://raw.githubusercontent.com/lobehub/lobe-chat/main/package.json
       status: profiled
       tags:
-      - Amazon Web Services
+      - AI Agents
       - Artificial Intelligence
-      - Foundation Models
-      - Generative AI
+      - Code Generation
+      - Embeddings
       tier: observed
-      url: /providers/amazon-bedrock/
+      url: /providers/google-gemini/
     - agent_band: agent-ready
-      agent_readiness: 42.2
+      agent_readiness: 43.6
       apps:
       - AnythingLLM
       - LibreChat
       - LobeChat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.2
+      kin_score: 74.2
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -2852,69 +2825,20 @@ stack:
       - Machine Learning
       tier: observed
       url: /providers/google-vertex-ai/
-    - agent_band: agent-ready
-      agent_readiness: 35.0
+    - agent_band: agent-native
+      agent_readiness: 64.9
       apps:
       - AnythingLLM
       - LibreChat
       - LobeChat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 72.2
       mcp:
-        status: none
-      name: Google Gemini
-      slug: google-gemini
-      sources:
-      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
-      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/api/package.json
-      - https://raw.githubusercontent.com/lobehub/lobe-chat/main/package.json
-      status: profiled
-      tags:
-      - AI Agents
-      - Artificial Intelligence
-      - Code Generation
-      - Embeddings
-      tier: observed
-      url: /providers/google-gemini/
-    - agent_band: agent-aware
-      agent_readiness: 28.2
-      apps:
-      - AnythingLLM
-      - LibreChat
-      - LobeChat
-      band: developing
-      in_catalog: true
-      kin_score: 47.3
-      mcp:
-        status: none
-      name: Mistral AI
-      slug: mistral
-      sources:
-      - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
-      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
-      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
-      status: profiled
-      tags:
-      - Agents
-      - Embeddings
-      - Machine Learning
-      - OCR
-      tier: observed
-      url: /providers/mistral/
-    - agent_band: agent-aware
-      agent_readiness: 22.4
-      apps:
-      - AnythingLLM
-      - LibreChat
-      - LobeChat
-      band: developing
-      in_catalog: true
-      kin_score: 41.2
-      mcp:
-        status: none
-      name: DeepSeek
-      slug: deepseek
+        source: https://docs.together.ai/docs/mcp
+        status: verified
+      name: Together AI
+      slug: together-ai
       sources:
       - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
       - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
@@ -2922,20 +2846,20 @@ stack:
       status: profiled
       tags:
       - Artificial Intelligence
-      - Chat
-      - Chat Completions
+      - Foundation Models
+      - Inference
       - LLM
       tier: observed
-      url: /providers/deepseek/
+      url: /providers/together-ai/
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - AnythingLLM
       - LibreChat
       - LobeChat
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 35.4
+      kin_score: 71.8
       mcp:
         source: https://docs.fireworks.ai/ecosystem/integrations/development-setup
         status: verified
@@ -2954,44 +2878,18 @@ stack:
       tier: observed
       url: /providers/fireworks-ai/
     - agent_band: agent-ready
-      agent_readiness: 40.6
+      agent_readiness: 48.9
       apps:
       - AnythingLLM
       - LibreChat
       - LobeChat
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 67.9
       mcp:
         status: none
-      name: Cohere
-      slug: cohere
-      sources:
-      - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
-      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
-      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Embeddings
-      - Natural Language Processing
-      - Vector Search
-      tier: observed
-      url: /providers/cohere/
-    - agent_band: agent-ready
-      agent_readiness: 40.0
-      apps:
-      - AnythingLLM
-      - LibreChat
-      - LobeChat
-      band: thin
-      in_catalog: true
-      kin_score: 34.4
-      mcp:
-        source: https://docs.together.ai/docs/mcp
-        status: verified
-      name: Together AI
-      slug: together-ai
+      name: xAI
+      slug: xai
       sources:
       - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
       - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
@@ -3000,19 +2898,45 @@ stack:
       tags:
       - Artificial Intelligence
       - Foundation Models
-      - Inference
+      - Grok
       - LLM
       tier: observed
-      url: /providers/together-ai/
-    - agent_band: agent-aware
-      agent_readiness: 21.2
+      url: /providers/xai/
+    - agent_band: agent-native
+      agent_readiness: 40.3
       apps:
       - AnythingLLM
       - LibreChat
       - LobeChat
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 67.0
+      mcp:
+        source: https://github.com/awslabs/mcp
+        status: verified
+      name: Amazon Bedrock
+      slug: amazon-bedrock
+      sources:
+      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
+      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/api/package.json
+      - https://raw.githubusercontent.com/lobehub/lobe-chat/main/package.json
+      status: profiled
+      tags:
+      - Amazon Web Services
+      - Artificial Intelligence
+      - Foundation Models
+      - Generative AI
+      tier: observed
+      url: /providers/amazon-bedrock/
+    - agent_band: agent-ready
+      agent_readiness: 30.6
+      apps:
+      - AnythingLLM
+      - LibreChat
+      - LobeChat
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.8
       mcp:
         source: https://github.com/groq/groq-mcp-server
         status: verified
@@ -3030,19 +2954,70 @@ stack:
       - LPU
       tier: observed
       url: /providers/groq/
-    - agent_band: agent-ready
-      agent_readiness: 39.4
+    - agent_band: agent-native
+      agent_readiness: 62.4
       apps:
       - AnythingLLM
       - LibreChat
       - LobeChat
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 64.4
+      mcp: &id001
+        source: https://github.com/perplexityai/modelcontextprotocol
+        status: verified
+      name: Perplexity
+      slug: perplexity
+      sources:
+      - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
+      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
+      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
+      status: profiled
+      tags: &id002
+      - Agents
+      - Artificial Intelligence
+      - LLM
+      - Search
+      tier: observed
+      url: /providers/perplexity/
+    - agent_band: agent-ready
+      agent_readiness: 46.3
+      apps:
+      - AnythingLLM
+      - LibreChat
+      - LobeChat
+      band: strong
+      in_catalog: true
+      kin_score: 60.2
       mcp:
         status: none
-      name: xAI
-      slug: xai
+      name: Mistral AI
+      slug: mistral
+      sources:
+      - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
+      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
+      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
+      status: profiled
+      tags:
+      - Agents
+      - Embeddings
+      - Machine Learning
+      - OCR
+      tier: observed
+      url: /providers/mistral/
+    - agent_band: agent-aware
+      agent_readiness: 25.5
+      apps:
+      - AnythingLLM
+      - LibreChat
+      - LobeChat
+      band: developing
+      in_catalog: true
+      kin_score: 47.1
+      mcp:
+        status: none
+      name: DeepSeek
+      slug: deepseek
       sources:
       - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
       - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
@@ -3050,19 +3025,44 @@ stack:
       status: profiled
       tags:
       - Artificial Intelligence
-      - Foundation Models
-      - Grok
+      - Chat
+      - Chat Completions
       - LLM
       tier: observed
-      url: /providers/xai/
+      url: /providers/deepseek/
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 43.6
+      apps:
+      - AnythingLLM
+      - LibreChat
+      - LobeChat
+      band: thin
+      in_catalog: true
+      kin_score: 37.0
+      mcp:
+        status: none
+      name: Cohere
+      slug: cohere
+      sources:
+      - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
+      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
+      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Embeddings
+      - Natural Language Processing
+      - Vector Search
+      tier: observed
+      url: /providers/cohere/
+    - agent_band: agent-ready
+      agent_readiness: 52.4
       apps:
       - LibreChat
       - LobeChat
       band: exemplar
       in_catalog: true
-      kin_score: 69.1
+      kin_score: 86.3
       mcp:
         source: https://github.com/huggingface/hf-mcp-server
         status: verified
@@ -3080,36 +3080,13 @@ stack:
       tier: observed
       url: /providers/hugging-face/
     - agent_band: agent-ready
-      agent_readiness: 36.1
+      agent_readiness: 39.3
       apps:
       - AnythingLLM
       - LobeChat
       band: strong
       in_catalog: true
-      kin_score: 64.8
-      mcp:
-        status: none
-      name: Moonshot AI
-      slug: kimi-ai
-      sources:
-      - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
-      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Inference
-      - LLM
-      - Long Context
-      tier: observed
-      url: /providers/kimi-ai/
-    - agent_band: agent-aware
-      agent_readiness: 27.9
-      apps:
-      - AnythingLLM
-      - LobeChat
-      band: strong
-      in_catalog: true
-      kin_score: 62.1
+      kin_score: 65.4
       mcp:
         status: none
       name: Cerebras
@@ -3126,36 +3103,13 @@ stack:
       tier: observed
       url: /providers/cerebras-systems/
     - agent_band: agent-ready
-      agent_readiness: 28.8
+      agent_readiness: 30.9
       apps:
       - AnythingLLM
       - LobeChat
       band: strong
       in_catalog: true
-      kin_score: 62.0
-      mcp:
-        status: none
-      name: SambaNova
-      slug: sambanova-systems
-      sources:
-      - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
-      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Company
-      - LLM
-      - Machine Learning
-      tier: observed
-      url: /providers/sambanova-systems/
-    - agent_band: agent-aware
-      agent_readiness: 27.3
-      apps:
-      - AnythingLLM
-      - LobeChat
-      band: strong
-      in_catalog: true
-      kin_score: 59.7
+      kin_score: 65.0
       mcp:
         status: none
       name: NVIDIA NIM
@@ -3172,13 +3126,36 @@ stack:
       tier: observed
       url: /providers/nvidia-nim/
     - agent_band: agent-ready
-      agent_readiness: 37.5
+      agent_readiness: 31.6
       apps:
       - AnythingLLM
       - LobeChat
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.3
+      kin_score: 63.9
+      mcp:
+        status: none
+      name: SambaNova
+      slug: sambanova-systems
+      sources:
+      - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
+      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Company
+      - LLM
+      - Machine Learning
+      tier: observed
+      url: /providers/sambanova-systems/
+    - agent_band: agent-ready
+      agent_readiness: 51.5
+      apps:
+      - AnythingLLM
+      - LobeChat
+      band: strong
+      in_catalog: true
+      kin_score: 62.1
       mcp:
         source: https://github.com/novitalabs/novita-mcp-server
         status: verified
@@ -3196,13 +3173,59 @@ stack:
       tier: observed
       url: /providers/novita-ai/
     - agent_band: agent-ready
-      agent_readiness: 35.4
+      agent_readiness: 41.3
       apps:
       - AnythingLLM
       - LobeChat
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.1
+      kin_score: 50.8
+      mcp: &id003
+        status: none
+      name: Ollama
+      slug: ollama
+      sources:
+      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/package.json
+      - https://raw.githubusercontent.com/lobehub/lobe-chat/main/package.json
+      status: profiled
+      tags: &id004
+      - Artificial Intelligence
+      - LLM
+      - Models
+      - Ollama
+      tier: observed
+      url: /providers/ollama/
+    - agent_band: agent-ready
+      agent_readiness: 35.3
+      apps:
+      - AnythingLLM
+      - LobeChat
+      band: developing
+      in_catalog: true
+      kin_score: 50.1
+      mcp:
+        status: none
+      name: Moonshot AI
+      slug: kimi-ai
+      sources:
+      - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
+      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Inference
+      - LLM
+      - Long Context
+      tier: observed
+      url: /providers/kimi-ai/
+    - agent_band: agent-ready
+      agent_readiness: 39.1
+      apps:
+      - AnythingLLM
+      - LobeChat
+      band: developing
+      in_catalog: true
+      kin_score: 49.8
       mcp:
         source: https://docs.z.ai/devpack/mcp/vision-mcp-server
         status: verified
@@ -3219,36 +3242,13 @@ stack:
       - LLM
       tier: observed
       url: /providers/zhipu-ai/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
-      apps:
-      - AnythingLLM
-      - LobeChat
-      band: thin
-      in_catalog: true
-      kin_score: 37.7
-      mcp: &id003
-        status: none
-      name: Ollama
-      slug: ollama
-      sources:
-      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/package.json
-      - https://raw.githubusercontent.com/lobehub/lobe-chat/main/package.json
-      status: profiled
-      tags: &id004
-      - Artificial Intelligence
-      - LLM
-      - Models
-      - Ollama
-      tier: observed
-      url: /providers/ollama/
     - agent_band: agent-native
       agent_readiness: 69.4
       apps:
       - LobeChat
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -3265,34 +3265,12 @@ stack:
       tier: observed
       url: /providers/cloudflare/
     - agent_band: agent-ready
-      agent_readiness: 29.9
-      apps:
-      - AnythingLLM
-      band: exemplar
-      in_catalog: true
-      kin_score: 68.3
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Azure OpenAI
-      slug: microsoft-azure-openai
-      sources:
-      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Embeddings
-      - GPT
-      - Generative AI
-      tier: observed
-      url: /providers/microsoft-azure-openai/
-    - agent_band: agent-ready
-      agent_readiness: 37.8
+      agent_readiness: 38.8
       apps:
       - LobeChat
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.2
       mcp:
         source: https://github.com/microsoft-foundry/mcp-foundry
         status: verified
@@ -3308,13 +3286,35 @@ stack:
       - Generative AI
       tier: observed
       url: /providers/azure-ai-foundry/
+    - agent_band: agent-ready
+      agent_readiness: 30.7
+      apps:
+      - AnythingLLM
+      band: strong
+      in_catalog: true
+      kin_score: 63.5
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Azure OpenAI
+      slug: microsoft-azure-openai
+      sources:
+      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Embeddings
+      - GPT
+      - Generative AI
+      tier: observed
+      url: /providers/microsoft-azure-openai/
     - agent_band: agent-native
-      agent_readiness: 65.5
+      agent_readiness: 61.1
       apps:
       - LibreChat
       band: strong
       in_catalog: true
-      kin_score: 58.7
+      kin_score: 60.6
       mcp:
         source: https://docs.databricks.com/aws/en/generative-ai/mcp/
         status: verified
@@ -3331,33 +3331,12 @@ stack:
       tier: observed
       url: /providers/databricks/
     - agent_band: agent-ready
-      agent_readiness: 29.9
+      agent_readiness: 36.9
       apps:
       - LobeChat
       band: strong
       in_catalog: true
-      kin_score: 54.7
-      mcp:
-        status: none
-      name: StepFun
-      slug: stepfun
-      sources:
-      - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Chat Completions
-      - LLM
-      - Multi-Modal
-      tier: observed
-      url: /providers/stepfun/
-    - agent_band: agent-ready
-      agent_readiness: 31.8
-      apps:
-      - LobeChat
-      band: developing
-      in_catalog: true
-      kin_score: 39.7
+      kin_score: 60.4
       mcp:
         status: none
       name: AI21 Labs
@@ -3373,12 +3352,33 @@ stack:
       tier: observed
       url: /providers/ai21-labs/
     - agent_band: agent-ready
-      agent_readiness: 37.1
+      agent_readiness: 34.9
+      apps:
+      - LobeChat
+      band: strong
+      in_catalog: true
+      kin_score: 55.8
+      mcp:
+        status: none
+      name: StepFun
+      slug: stepfun
+      sources:
+      - https://github.com/lobehub/lobe-chat/tree/main/packages/model-runtime/src/providers
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Chat Completions
+      - LLM
+      - Multi-Modal
+      tier: observed
+      url: /providers/stepfun/
+    - agent_band: agent-ready
+      agent_readiness: 43.3
       apps:
       - LobeChat
       band: thin
       in_catalog: true
-      kin_score: 34.2
+      kin_score: 37.6
       mcp: &id005
         source: https://github.com/jina-ai/MCP
         status: verified
@@ -3394,13 +3394,13 @@ stack:
       - Reranking
       tier: observed
       url: /providers/jina-ai/
-    - agent_band: agent-aware
-      agent_readiness: 27.1
+    - agent_band: agent-ready
+      agent_readiness: 28.9
       apps:
       - LobeChat
       band: thin
       in_catalog: true
-      kin_score: 33.6
+      kin_score: 36.2
       mcp:
         source: https://github.com/MiniMax-AI/MiniMax-MCP
         status: verified
@@ -3417,12 +3417,12 @@ stack:
       tier: observed
       url: /providers/minimax-ai/
     - agent_band: agent-aware
-      agent_readiness: 17.5
+      agent_readiness: 23.5
       apps:
       - LobeChat
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 32.8
       mcp:
         status: none
       name: Qwen
@@ -3438,12 +3438,12 @@ stack:
       tier: observed
       url: /providers/qwen/
     - agent_band: agent-aware
-      agent_readiness: 18.1
+      agent_readiness: 19.9
       apps:
       - LobeChat
       band: thin
       in_catalog: true
-      kin_score: 27.5
+      kin_score: 30.4
       mcp:
         status: none
       name: SiliconFlow
@@ -3459,12 +3459,12 @@ stack:
       tier: observed
       url: /providers/siliconflow/
     - agent_band: human-only
-      agent_readiness: 4.5
+      agent_readiness: 2.6
       apps:
       - LibreChat
       band: emerging
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 20.3
       mcp:
         source: https://github.com/anyscale/mcp-quickstart
         status: verified
@@ -3481,12 +3481,12 @@ stack:
       tier: observed
       url: /providers/anyscale/
     - agent_band: agent-aware
-      agent_readiness: 5.8
+      agent_readiness: 8.3
       apps:
       - LobeChat
       band: emerging
       in_catalog: true
-      kin_score: 17.4
+      kin_score: 18.7
       mcp:
         source: https://github.com/baidu-maps/mcp
         status: verified
@@ -3544,15 +3544,15 @@ stack:
       url: /capabilities/retrieval-embeddings/
       via_parent: Retrieval & Embeddings
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 38.6
+    - agent_band: agent-native
+      agent_readiness: 39.6
       apps:
       - AnythingLLM
       - LibreChat
       - Open WebUI
       band: strong
       in_catalog: true
-      kin_score: 61.6
+      kin_score: 66.2
       mcp:
         status: none
       name: Google Programmable Search
@@ -3570,39 +3570,14 @@ stack:
       tier: observed
       url: /providers/google-custom-search/
     - agent_band: agent-ready
-      agent_readiness: 36.1
+      agent_readiness: 50.3
       apps:
       - AnythingLLM
       - LibreChat
       - Open WebUI
       band: strong
       in_catalog: true
-      kin_score: 55.4
-      mcp:
-        status: none
-      name: Serper
-      slug: serper
-      sources:
-      - https://github.com/open-webui/open-webui/tree/main/backend/open_webui/retrieval/web
-      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
-      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Google Search
-      - SERP
-      - Search
-      tier: observed
-      url: /providers/serper/
-    - agent_band: agent-ready
-      agent_readiness: 45.6
-      apps:
-      - AnythingLLM
-      - LibreChat
-      - Open WebUI
-      band: developing
-      in_catalog: true
-      kin_score: 48.1
+      kin_score: 57.9
       mcp:
         source: https://github.com/tavily-ai/tavily-mcp
         status: verified
@@ -3620,14 +3595,39 @@ stack:
       - Web Search
       tier: observed
       url: /providers/tavily/
-    - agent_band: agent-native
-      agent_readiness: 41.3
+    - agent_band: agent-ready
+      agent_readiness: 35.6
+      apps:
+      - AnythingLLM
+      - LibreChat
+      - Open WebUI
+      band: strong
+      in_catalog: true
+      kin_score: 56.3
+      mcp:
+        status: none
+      name: Serper
+      slug: serper
+      sources:
+      - https://github.com/open-webui/open-webui/tree/main/backend/open_webui/retrieval/web
+      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
+      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Google Search
+      - SERP
+      - Search
+      tier: observed
+      url: /providers/serper/
+    - agent_band: agent-ready
+      agent_readiness: 38.2
       apps:
       - AnythingLLM
       - Open WebUI
       band: exemplar
       in_catalog: true
-      kin_score: 74.3
+      kin_score: 78.2
       mcp:
         source: https://github.com/serpapi/serpapi-mcp
         status: verified
@@ -3645,13 +3645,13 @@ stack:
       tier: observed
       url: /providers/serpapi/
     - agent_band: agent-ready
-      agent_readiness: 30.2
+      agent_readiness: 33.6
       apps:
       - AnythingLLM
       - Open WebUI
       band: exemplar
       in_catalog: true
-      kin_score: 70.5
+      kin_score: 72.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3669,37 +3669,13 @@ stack:
       tier: observed
       url: /providers/microsoft/
     - agent_band: agent-ready
-      agent_readiness: 37.4
-      apps:
-      - AnythingLLM
-      - LibreChat
-      band: strong
-      in_catalog: true
-      kin_score: 63.7
-      mcp:
-        source: https://docs.keenable.ai/mcp
-        status: verified
-      name: Keenable
-      slug: keenable
-      sources:
-      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
-      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
-      status: profiled
-      tags:
-      - AI Agents
-      - AI Labs
-      - Inference Platforms
-      - Web Search
-      tier: observed
-      url: /providers/keenable/
-    - agent_band: agent-ready
-      agent_readiness: 60.0
+      agent_readiness: 66.5
       apps:
       - AnythingLLM
       - Open WebUI
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.7
+      kin_score: 70.8
       mcp:
         source: https://github.com/exa-labs/exa-mcp-server
         status: verified
@@ -3717,13 +3693,37 @@ stack:
       tier: observed
       url: /providers/exa-ai/
     - agent_band: agent-native
-      agent_readiness: 58.7
+      agent_readiness: 68.0
+      apps:
+      - AnythingLLM
+      - LibreChat
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.7
+      mcp:
+        source: https://docs.keenable.ai/mcp
+        status: verified
+      name: Keenable
+      slug: keenable
+      sources:
+      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/.env.example
+      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
+      status: profiled
+      tags:
+      - AI Agents
+      - AI Labs
+      - Inference Platforms
+      - Web Search
+      tier: observed
+      url: /providers/keenable/
+    - agent_band: agent-native
+      agent_readiness: 62.2
       apps:
       - AnythingLLM
       - Open WebUI
       band: strong
       in_catalog: true
-      kin_score: 56.4
+      kin_score: 57.2
       mcp:
         source: https://github.com/SearchApi/searchapi-mcp
         status: verified
@@ -3741,12 +3741,12 @@ stack:
       tier: observed
       url: /providers/searchapi/
     - agent_band: agent-native
-      agent_readiness: 66.6
+      agent_readiness: 62.4
       apps:
       - Open WebUI
       band: strong
       in_catalog: true
-      kin_score: 65.7
+      kin_score: 64.4
       mcp: *id001
       name: Perplexity
       slug: perplexity
@@ -3756,13 +3756,51 @@ stack:
       tags: *id002
       tier: observed
       url: /providers/perplexity/
-    - agent_band: agent-aware
-      agent_readiness: 20.2
+    - agent_band: agent-ready
+      agent_readiness: 31.8
+      apps:
+      - Open WebUI
+      band: strong
+      in_catalog: true
+      kin_score: 55.5
+      mcp:
+        source: https://github.com/brave/brave-search-mcp-server
+        status: verified
+      name: Brave Search
+      slug: brave-browser
+      sources:
+      - https://github.com/open-webui/open-webui/tree/main/backend/open_webui/retrieval/web
+      status: profiled
+      tags:
+      - Browser
+      - Chromium
+      - Privacy
+      - Search
+      tier: observed
+      url: /providers/brave-browser/
+    - agent_band: agent-ready
+      agent_readiness: 41.3
       apps:
       - Open WebUI
       band: developing
       in_catalog: true
-      kin_score: 39.4
+      kin_score: 50.8
+      mcp: *id003
+      name: Ollama
+      slug: ollama
+      sources:
+      - https://github.com/open-webui/open-webui/tree/main/backend/open_webui/retrieval/web
+      status: profiled
+      tags: *id004
+      tier: observed
+      url: /providers/ollama/
+    - agent_band: agent-aware
+      agent_readiness: 22.2
+      apps:
+      - Open WebUI
+      band: developing
+      in_catalog: true
+      kin_score: 47.0
       mcp:
         status: none
       name: DuckDuckGo
@@ -3781,9 +3819,9 @@ stack:
       agent_readiness: 19.2
       apps:
       - Open WebUI
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.8
+      kin_score: 41.6
       mcp:
         source: https://github.com/kagisearch/kagimcp
         status: verified
@@ -3799,29 +3837,13 @@ stack:
       - Summarization
       tier: observed
       url: /providers/kagi/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
-      apps:
-      - Open WebUI
-      band: thin
-      in_catalog: true
-      kin_score: 37.7
-      mcp: *id003
-      name: Ollama
-      slug: ollama
-      sources:
-      - https://github.com/open-webui/open-webui/tree/main/backend/open_webui/retrieval/web
-      status: profiled
-      tags: *id004
-      tier: observed
-      url: /providers/ollama/
     - agent_band: agent-ready
-      agent_readiness: 37.1
+      agent_readiness: 43.3
       apps:
       - Open WebUI
       band: thin
       in_catalog: true
-      kin_score: 34.2
+      kin_score: 37.6
       mcp: *id005
       name: Jina AI
       slug: jina-ai
@@ -3832,34 +3854,12 @@ stack:
       tier: observed
       url: /providers/jina-ai/
     - agent_band: agent-aware
-      agent_readiness: 22.7
-      apps:
-      - Open WebUI
-      band: thin
-      in_catalog: true
-      kin_score: 33.4
-      mcp:
-        source: https://github.com/brave/brave-search-mcp-server
-        status: verified
-      name: Brave Search
-      slug: brave-browser
-      sources:
-      - https://github.com/open-webui/open-webui/tree/main/backend/open_webui/retrieval/web
-      status: profiled
-      tags:
-      - Browser
-      - Chromium
-      - Privacy
-      - Search
-      tier: observed
-      url: /providers/brave-browser/
-    - agent_band: agent-aware
       agent_readiness: 16.9
       apps:
       - Open WebUI
       band: thin
       in_catalog: true
-      kin_score: 32.7
+      kin_score: 32.8
       mcp:
         source: https://github.com/Mojeek/mojeek-search-mcp
         status: verified
@@ -3901,13 +3901,13 @@ stack:
       via_parent: Retrieval & Embeddings
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.4
+      agent_readiness: 51.5
       apps:
       - AnythingLLM
       - Open WebUI
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.1
+      kin_score: 75.8
       mcp:
         source: https://github.com/pinecone-io/pinecone-mcp
         status: verified
@@ -3925,13 +3925,13 @@ stack:
       tier: observed
       url: /providers/pinecone/
     - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 43.9
       apps:
       - AnythingLLM
       - Open WebUI
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 59.2
+      kin_score: 73.0
       mcp:
         source: https://github.com/chroma-core/chroma-mcp
         status: verified
@@ -3949,13 +3949,13 @@ stack:
       tier: observed
       url: /providers/chroma/
     - agent_band: agent-ready
-      agent_readiness: 32.1
+      agent_readiness: 36.4
       apps:
       - AnythingLLM
       - Open WebUI
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 52.5
       mcp:
         source: https://github.com/weaviate/mcp-server-weaviate
         status: verified
@@ -3973,13 +3973,13 @@ stack:
       tier: observed
       url: /providers/weaviate/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 20.3
       apps:
       - AnythingLLM
       - Open WebUI
       band: developing
       in_catalog: true
-      kin_score: 40.0
+      kin_score: 42.4
       mcp:
         source: https://github.com/zilliztech/mcp-server-milvus
         status: verified
@@ -3997,13 +3997,13 @@ stack:
       tier: observed
       url: /providers/milvus/
     - agent_band: agent-ready
-      agent_readiness: 30.6
+      agent_readiness: 34.7
       apps:
       - AnythingLLM
       - Open WebUI
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.6
+      kin_score: 40.4
       mcp:
         source: https://github.com/qdrant/mcp-server-qdrant
         status: verified
@@ -4019,35 +4019,13 @@ stack:
       - Vector Search
       tier: observed
       url: /providers/qdrant/
-    - agent_band: agent-aware
-      agent_readiness: 23.2
-      apps:
-      - AnythingLLM
-      band: developing
-      in_catalog: true
-      kin_score: 53.2
-      mcp:
-        source: https://github.com/datastax/astra-db-mcp
-        status: verified
-      name: DataStax Astra DB
-      slug: datastax
-      sources:
-      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/package.json
-      status: profiled
-      tags:
-      - Company
-      - Database
-      - Enterprise
-      - Vector Search
-      tier: observed
-      url: /providers/datastax/
     - agent_band: agent-ready
-      agent_readiness: 30.7
+      agent_readiness: 36.3
       apps:
       - AnythingLLM
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 41.0
+      kin_score: 54.6
       mcp:
         source: https://github.com/lancedb/lancedb-mcp-server
         status: verified
@@ -4063,13 +4041,35 @@ stack:
       - Vector Search
       tier: observed
       url: /providers/lancedb/
+    - agent_band: agent-ready
+      agent_readiness: 29.4
+      apps:
+      - AnythingLLM
+      band: developing
+      in_catalog: true
+      kin_score: 52.6
+      mcp:
+        source: https://github.com/datastax/astra-db-mcp
+        status: verified
+      name: DataStax Astra DB
+      slug: datastax
+      sources:
+      - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/package.json
+      status: profiled
+      tags:
+      - Company
+      - Database
+      - Enterprise
+      - Vector Search
+      tier: observed
+      url: /providers/datastax/
     - agent_band: agent-aware
-      agent_readiness: 16.9
+      agent_readiness: 19.9
       apps:
       - AnythingLLM
       band: thin
       in_catalog: true
-      kin_score: 31.7
+      kin_score: 34.6
       mcp:
         source: https://github.com/zilliztech/zilliz-mcp-server
         status: verified
@@ -4093,15 +4093,15 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.4
+    - agent_band: agent-native
+      agent_readiness: 68.5
       apps:
       - AnythingLLM
       - LibreChat
       - LobeChat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 54.8
+      kin_score: 76.6
       mcp:
         source: https://openrouter.ai/docs/guides/overview/mcp-server
         status: verified
@@ -4120,12 +4120,12 @@ stack:
       tier: observed
       url: /providers/openrouter/
     - agent_band: human-only
-      agent_readiness: 0.7
+      agent_readiness: 2.6
       apps:
       - LibreChat
       band: emerging
       in_catalog: true
-      kin_score: 22.4
+      kin_score: 24.0
       mcp:
         status: none
       name: ShuttleAI
@@ -4141,12 +4141,12 @@ stack:
       tier: observed
       url: /providers/shuttleai/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 1.3
       apps:
       - LibreChat
       band: emerging
       in_catalog: true
-      kin_score: 17.2
+      kin_score: 15.2
       mcp:
         status: unknown
       name: APIpie
@@ -4168,13 +4168,13 @@ stack:
       via_parent: Generative Media
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.1
+      agent_readiness: 43.1
       apps:
       - LibreChat
       - LobeChat
       band: thin
       in_catalog: true
-      kin_score: 29.9
+      kin_score: 34.2
       mcp:
         source: https://github.com/black-forest-labs/flux-mcp
         status: verified
@@ -4191,13 +4191,13 @@ stack:
       - Open Weights
       tier: observed
       url: /providers/black-forest-labs/
-    - agent_band: agent-ready
-      agent_readiness: 53.2
+    - agent_band: agent-native
+      agent_readiness: 61.3
       apps:
       - LobeChat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 72.7
       mcp:
         source: https://docs.fal.ai/model-apis/mcp
         status: verified
@@ -4214,12 +4214,12 @@ stack:
       tier: observed
       url: /providers/fal-ai/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 53.7
       apps:
       - LobeChat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 58.3
+      kin_score: 71.9
       mcp:
         source: https://github.com/replicate/replicate-mcp-code-mode
         status: verified
@@ -4244,12 +4244,12 @@ stack:
       via_parent: Retrieval & Embeddings
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.1
+      agent_readiness: 43.3
       apps:
       - LibreChat
       band: thin
       in_catalog: true
-      kin_score: 34.2
+      kin_score: 37.6
       mcp: *id005
       name: Jina AI
       slug: jina-ai
@@ -4260,12 +4260,12 @@ stack:
       tier: observed
       url: /providers/jina-ai/
     - agent_band: agent-aware
-      agent_readiness: 21.4
+      agent_readiness: 26.3
       apps:
       - AnythingLLM
       band: emerging
       in_catalog: true
-      kin_score: 24.2
+      kin_score: 26.3
       mcp:
         status: none
       name: Voyage AI
@@ -4289,12 +4289,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.3
       apps:
       - LibreChat
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 62.1
       mcp:
         source: https://mcp.openweathermap.org/
         status: verified
@@ -4319,12 +4319,12 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.0
+      agent_readiness: 54.2
       apps:
       - Open WebUI
       band: exemplar
       in_catalog: true
-      kin_score: 76.0
+      kin_score: 74.5
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -4348,13 +4348,13 @@ stack:
       url: /capabilities/speech-voice/
       via_parent: Speech & Voice
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 60.4
+    - agent_band: agent-native
+      agent_readiness: 71.5
       apps:
       - AnythingLLM
       band: exemplar
       in_catalog: true
-      kin_score: 83.2
+      kin_score: 90.6
       mcp:
         source: https://github.com/elevenlabs/elevenlabs-mcp
         status: verified
@@ -4381,12 +4381,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - LibreChat
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: &id011
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -4403,12 +4403,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - LibreChat
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -4424,12 +4424,12 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - LibreChat
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple
@@ -4445,12 +4445,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - LibreChat
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp: &id009
         status: none
       name: Discord
@@ -4465,13 +4465,13 @@ stack:
       - Gaming
       tier: observed
       url: /providers/discord/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - LibreChat
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -4495,13 +4495,13 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 39.5
       apps:
       - LibreChat
       - Open WebUI
       band: strong
       in_catalog: true
-      kin_score: 66.3
+      kin_score: 66.0
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -4519,12 +4519,34 @@ stack:
       tier: observed
       url: /providers/microsoft-azure-blob-storage/
     - agent_band: agent-ready
-      agent_readiness: 34.8
+      agent_readiness: 51.0
+      apps:
+      - Open WebUI
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.6
+      mcp:
+        source: https://github.com/googleapis/gcloud-mcp
+        status: verified
+      name: Google Cloud Storage
+      slug: gcp-cloud-storage
+      sources:
+      - https://raw.githubusercontent.com/open-webui/open-webui/main/pyproject.toml
+      status: profiled
+      tags:
+      - Archival
+      - Backup
+      - Blob Storage
+      - Cloud Storage
+      tier: observed
+      url: /providers/gcp-cloud-storage/
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - LibreChat
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4541,34 +4563,12 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
-      apps:
-      - Open WebUI
-      band: exemplar
-      in_catalog: true
-      kin_score: 74.1
-      mcp:
-        source: https://github.com/googleapis/gcloud-mcp
-        status: verified
-      name: Google Cloud Storage
-      slug: gcp-cloud-storage
-      sources:
-      - https://raw.githubusercontent.com/open-webui/open-webui/main/pyproject.toml
-      status: profiled
-      tags:
-      - Archival
-      - Backup
-      - Blob Storage
-      - Cloud Storage
-      tier: observed
-      url: /providers/gcp-cloud-storage/
-    - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - LibreChat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id007
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -4593,14 +4593,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - ChatGPT
       - Claude
       - Le Chat (Mistral)
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -4619,12 +4619,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Perplexity
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id007
       name: Firebase (Crashlytics)
       slug: google-firebase
@@ -4649,7 +4649,7 @@ stack:
       - Claude
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -4665,29 +4665,13 @@ stack:
       - Identity Resolution
       tier: observed
       url: /providers/segment/
-    - agent_band: agent-ready
-      agent_readiness: 39.9
-      apps:
-      - Perplexity
-      band: strong
-      in_catalog: true
-      kin_score: 62.0
-      mcp: *id007
-      name: Firebase Analytics
-      slug: google-firebase
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/ai.perplexity.app.android/latest/
-      status: profiled
-      tags: *id008
-      tier: observed
-      url: /providers/google-firebase/
-    - agent_band: agent-ready
-      agent_readiness: 56.2
+    - agent_band: agent-native
+      agent_readiness: 65.5
       apps:
       - AnythingLLM
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.9
+      kin_score: 81.8
       mcp:
         source: https://github.com/PostHog/mcp
         status: verified
@@ -4703,6 +4687,22 @@ stack:
       - Open Source
       tier: observed
       url: /providers/posthog/
+    - agent_band: agent-ready
+      agent_readiness: 45.0
+      apps:
+      - Perplexity
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.9
+      mcp: *id007
+      name: Firebase Analytics
+      slug: google-firebase
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/ai.perplexity.app.android/latest/
+      status: profiled
+      tags: *id008
+      tier: observed
+      url: /providers/google-firebase/
   - capability:
       attribution: Turbo EA
       id: BC-850.10
@@ -4712,12 +4712,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - LobeChat
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -4734,12 +4734,12 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - LobeChat
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp: *id009
       name: Discord
       slug: discord
@@ -4757,13 +4757,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.7
+    - agent_band: agent-ready
+      agent_readiness: 44.7
       apps:
       - LobeChat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 71.9
       mcp:
         source: https://github.com/neondatabase/mcp-server-neon
         status: verified
@@ -4780,12 +4780,12 @@ stack:
       tier: observed
       url: /providers/neon/
     - agent_band: agent-ready
-      agent_readiness: 46.7
+      agent_readiness: 48.5
       apps:
       - LobeChat
       band: thin
       in_catalog: true
-      kin_score: 35.2
+      kin_score: 38.1
       mcp:
         source: https://github.com/upstash/mcp-server
         status: verified
@@ -4809,13 +4809,13 @@ stack:
       url: /capabilities/email/
       via_parent: Email
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 49.8
+    - agent_band: agent-native
+      agent_readiness: 69.7
       apps:
       - LobeChat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 69.7
       mcp:
         source: https://resend.com/docs/mcp-server
         status: verified
@@ -4832,12 +4832,12 @@ stack:
       tier: observed
       url: /providers/resend/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - LibreChat
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -4862,13 +4862,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - AnythingLLM
       - LobeChat
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -4893,12 +4893,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - LibreChat
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 70.1
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -4923,12 +4923,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.0
+      agent_readiness: 57.1
       apps:
       - LobeChat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 70.9
       mcp:
         source: https://vercel.com/docs/mcp/vercel-mcp
         status: verified
@@ -4953,12 +4953,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.9
+      agent_readiness: 49.7
       apps:
       - Perplexity
       band: strong
       in_catalog: true
-      kin_score: 65.9
+      kin_score: 65.7
       mcp:
         status: none
       name: Singular
@@ -4982,7 +4982,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - LobeChat
       band: exemplar
@@ -5012,12 +5012,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - LobeChat
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp: *id011
       name: GitHub
       slug: github
@@ -5036,12 +5036,12 @@ stack:
       via_parent: Webhook & Event Subscription Management
     providers:
     - agent_band: agent-native
-      agent_readiness: 52.1
+      agent_readiness: 59.4
       apps:
       - LobeChat
       band: exemplar
       in_catalog: true
-      kin_score: 74.7
+      kin_score: 75.6
       mcp:
         status: none
       name: Svix
@@ -5067,14 +5067,14 @@ stack:
       via_parent: Agent Tool Exposure
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 62.1
       apps:
       - AnythingLLM
       - LibreChat
       - Open WebUI
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 64.3
       mcp:
         source: https://docs.firecrawl.dev/mcp-server
         status: verified
@@ -5101,13 +5101,13 @@ stack:
       via_parent: Agent Quality & Operations
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.9
+      agent_readiness: 40.0
       apps:
       - LibreChat
       - LobeChat
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 36.5
+      kin_score: 65.9
       mcp:
         source: https://github.com/langfuse/mcp-server-langfuse
         status: verified
@@ -5133,34 +5133,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
-      apps:
-      - LibreChat
-      band: exemplar
-      in_catalog: true
-      kin_score: 72.9
-      mcp:
-        source: https://zapier.com/mcp
-        status: verified
-      name: Zapier
-      slug: zapier
-      sources:
-      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
-      status: profiled
-      tags:
-      - Integration
-      - Workflow Automation
-      - Zapier
-      - iPaaS
-      tier: observed
-      url: /providers/zapier/
-    - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 55.9
       apps:
       - LobeChat
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.6
+      kin_score: 75.0
       mcp:
         source: https://github.com/ComposioHQ/composio
         status: verified
@@ -5176,6 +5154,28 @@ stack:
       - MCP
       tier: observed
       url: /providers/composio/
+    - agent_band: agent-ready
+      agent_readiness: 65.7
+      apps:
+      - LibreChat
+      band: exemplar
+      in_catalog: true
+      kin_score: 71.7
+      mcp:
+        source: https://zapier.com/mcp
+        status: verified
+      name: Zapier
+      slug: zapier
+      sources:
+      - https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
+      status: profiled
+      tags:
+      - Integration
+      - Workflow Automation
+      - Zapier
+      - iPaaS
+      tier: observed
+      url: /providers/zapier/
   layer: agent
 summary:
   coverage_pct: 96.8
@@ -5188,7 +5188,7 @@ summary:
     unchecked: 3
     verified: 62
   mcp_verified: 62
-  mean_kin_score: 53.2
+  mean_kin_score: 60.1
   observed: 93
   queued: 3
   reference_apps: 8

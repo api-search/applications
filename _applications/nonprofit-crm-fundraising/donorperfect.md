@@ -176,7 +176,7 @@ integrations:
     agent_readiness: 1.1
     band: emerging
     in_catalog: true
-    kin_score: 13.0
+    kin_score: 13.4
     mcp: &id001
       status: unknown
     slug: agile-ticketing
@@ -206,7 +206,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.8
+    kin_score: 4.7
     mcp: &id003
       status: unknown
     slug: causevid
@@ -236,7 +236,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.4
+    kin_score: 3.5
     mcp: &id005
       status: unknown
     slug: congress-plus
@@ -263,10 +263,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.4
-    band: exemplar
+    agent_readiness: 33.3
+    band: strong
     in_catalog: true
-    kin_score: 67.7
+    kin_score: 64.4
     mcp: &id007
       status: none
     slug: constant-contact
@@ -296,7 +296,7 @@ integrations:
     agent_readiness: 61.6
     band: strong
     in_catalog: true
-    kin_score: 59.5
+    kin_score: 55.8
     mcp: &id009
       status: none
     slug: chariot
@@ -323,10 +323,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.2
+    agent_readiness: 1.3
     band: emerging
     in_catalog: true
-    kin_score: 18.5
+    kin_score: 18.9
     mcp: &id011
       status: unknown
     slug: donatestock
@@ -356,7 +356,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.1
+    kin_score: 16.4
     mcp: &id013
       status: none
     slug: donorsearch
@@ -384,9 +384,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 18.3
-    band: emerging
+    band: thin
     in_catalog: true
-    kin_score: 25.6
+    kin_score: 30.4
     mcp: &id015
       status: unknown
     slug: double-the-donation
@@ -412,11 +412,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 5.6
+    agent_band: human-only
+    agent_readiness: 3.7
     band: thin
     in_catalog: true
-    kin_score: 38.4
+    kin_score: 38.2
     mcp: &id017
       status: none
     slug: givecloud
@@ -443,10 +443,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id019
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -474,10 +474,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id021
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -508,7 +508,7 @@ integrations:
     agent_readiness: 2.8
     band: emerging
     in_catalog: true
-    kin_score: 24.3
+    kin_score: 24.5
     mcp: &id023
       status: unknown
     slug: kindsight
@@ -535,10 +535,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.9
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.7
+    kin_score: 78.7
     mcp: &id025
       status: none
     slug: mailchimp
@@ -564,11 +564,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id027
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -599,7 +599,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.7
     mcp: &id029
       status: unknown
     slug: point-app
@@ -623,10 +623,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: emerging
     in_catalog: true
-    kin_score: 24.1
+    kin_score: 23.3
     mcp: &id031
       status: none
     slug: postcardmania
@@ -682,7 +682,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.2
+    kin_score: 2.4
     mcp: &id035
       status: unknown
     slug: ravela
@@ -710,9 +710,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 2.5
-    band: thin
+    band: emerging
     in_catalog: true
-    kin_score: 27.1
+    kin_score: 14.0
     mcp: &id037
       status: unknown
     slug: readysetauction
@@ -742,7 +742,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 26.5
+    kin_score: 27.6
     mcp: &id039
       status: none
     slug: sage-intacct
@@ -769,10 +769,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.6
+    agent_readiness: 32.8
     band: thin
     in_catalog: true
-    kin_score: 30.4
+    kin_score: 31.6
     mcp: &id041
       status: unknown
     slug: scribe-handwritten
@@ -800,9 +800,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 20.8
+    kin_score: 8.9
     mcp: &id043
       status: unknown
     slug: shopraise
@@ -832,7 +832,7 @@ integrations:
     agent_readiness: 10.6
     band: emerging
     in_catalog: true
-    kin_score: 21.3
+    kin_score: 21.5
     mcp: &id045
       status: unknown
     slug: signup-com
@@ -859,10 +859,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 0.7
+    agent_readiness: 2.6
     band: emerging
     in_catalog: true
-    kin_score: 23.7
+    kin_score: 25.2
     mcp: &id047
       status: unknown
     slug: simpletix
@@ -892,7 +892,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.8
+    kin_score: 22.9
     mcp: &id049
       status: unknown
     slug: usgeocoder
@@ -922,7 +922,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 25.7
+    kin_score: 26.2
     mcp: &id051
       status: unknown
     slug: volunteer-matrix
@@ -976,7 +976,7 @@ providers:
   agent_readiness: 1.1
   band: emerging
   in_catalog: true
-  kin_score: 13.0
+  kin_score: 13.4
   mcp: *id001
   name: Agile Ticketing
   slug: agile-ticketing
@@ -987,7 +987,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.8
+  kin_score: 4.7
   mcp: *id003
   name: CauseVid
   slug: causevid
@@ -998,7 +998,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.4
+  kin_score: 3.5
   mcp: *id005
   name: Congress Plus
   slug: congress-plus
@@ -1006,10 +1006,10 @@ providers:
   tags: *id006
   url: /providers/congress-plus/
 - agent_band: agent-ready
-  agent_readiness: 31.4
-  band: exemplar
+  agent_readiness: 33.3
+  band: strong
   in_catalog: true
-  kin_score: 67.7
+  kin_score: 64.4
   mcp: *id007
   name: Constant Contact
   slug: constant-contact
@@ -1020,7 +1020,7 @@ providers:
   agent_readiness: 61.6
   band: strong
   in_catalog: true
-  kin_score: 59.5
+  kin_score: 55.8
   mcp: *id009
   name: DAFpay
   slug: chariot
@@ -1028,10 +1028,10 @@ providers:
   tags: *id010
   url: /providers/chariot/
 - agent_band: human-only
-  agent_readiness: 3.2
+  agent_readiness: 1.3
   band: emerging
   in_catalog: true
-  kin_score: 18.5
+  kin_score: 18.9
   mcp: *id011
   name: DonateStock
   slug: donatestock
@@ -1042,7 +1042,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.1
+  kin_score: 16.4
   mcp: *id013
   name: DonorSearch
   slug: donorsearch
@@ -1051,20 +1051,20 @@ providers:
   url: /providers/donorsearch/
 - agent_band: agent-aware
   agent_readiness: 18.3
-  band: emerging
+  band: thin
   in_catalog: true
-  kin_score: 25.6
+  kin_score: 30.4
   mcp: *id015
   name: Double the Donation
   slug: double-the-donation
   status: profiled
   tags: *id016
   url: /providers/double-the-donation/
-- agent_band: agent-aware
-  agent_readiness: 5.6
+- agent_band: human-only
+  agent_readiness: 3.7
   band: thin
   in_catalog: true
-  kin_score: 38.4
+  kin_score: 38.2
   mcp: *id017
   name: Givecloud
   slug: givecloud
@@ -1072,10 +1072,10 @@ providers:
   tags: *id018
   url: /providers/givecloud/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id019
   name: Google Analytics
   slug: google-analytics
@@ -1083,10 +1083,10 @@ providers:
   tags: *id020
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id021
   name: Intuit QuickBooks
   slug: quickbooks
@@ -1097,7 +1097,7 @@ providers:
   agent_readiness: 2.8
   band: emerging
   in_catalog: true
-  kin_score: 24.3
+  kin_score: 24.5
   mcp: *id023
   name: Kindsight
   slug: kindsight
@@ -1105,21 +1105,21 @@ providers:
   tags: *id024
   url: /providers/kindsight/
 - agent_band: agent-ready
-  agent_readiness: 41.9
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.7
+  kin_score: 78.7
   mcp: *id025
   name: Mailchimp
   slug: mailchimp
   status: profiled
   tags: *id026
   url: /providers/mailchimp/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id027
   name: PayPal
   slug: paypal
@@ -1130,7 +1130,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.7
   mcp: *id029
   name: POINT
   slug: point-app
@@ -1138,10 +1138,10 @@ providers:
   tags: *id030
   url: /providers/point-app/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: emerging
   in_catalog: true
-  kin_score: 24.1
+  kin_score: 23.3
   mcp: *id031
   name: PostcardMania
   slug: postcardmania
@@ -1163,7 +1163,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.2
+  kin_score: 2.4
   mcp: *id035
   name: Ravela Insights
   slug: ravela
@@ -1172,9 +1172,9 @@ providers:
   url: /providers/ravela/
 - agent_band: human-only
   agent_readiness: 2.5
-  band: thin
+  band: emerging
   in_catalog: true
-  kin_score: 27.1
+  kin_score: 14.0
   mcp: *id037
   name: ReadySetAuction
   slug: readysetauction
@@ -1185,7 +1185,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 26.5
+  kin_score: 27.6
   mcp: *id039
   name: Sage Intacct Fundraising
   slug: sage-intacct
@@ -1193,10 +1193,10 @@ providers:
   tags: *id040
   url: /providers/sage-intacct/
 - agent_band: agent-ready
-  agent_readiness: 34.6
+  agent_readiness: 32.8
   band: thin
   in_catalog: true
-  kin_score: 30.4
+  kin_score: 31.6
   mcp: *id041
   name: Scribe Handwritten
   slug: scribe-handwritten
@@ -1205,9 +1205,9 @@ providers:
   url: /providers/scribe-handwritten/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 20.8
+  kin_score: 8.9
   mcp: *id043
   name: ShopRaise
   slug: shopraise
@@ -1218,7 +1218,7 @@ providers:
   agent_readiness: 10.6
   band: emerging
   in_catalog: true
-  kin_score: 21.3
+  kin_score: 21.5
   mcp: *id045
   name: SignUp.com
   slug: signup-com
@@ -1226,10 +1226,10 @@ providers:
   tags: *id046
   url: /providers/signup-com/
 - agent_band: human-only
-  agent_readiness: 0.7
+  agent_readiness: 2.6
   band: emerging
   in_catalog: true
-  kin_score: 23.7
+  kin_score: 25.2
   mcp: *id047
   name: SimpleTix
   slug: simpletix
@@ -1240,7 +1240,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.8
+  kin_score: 22.9
   mcp: *id049
   name: USgeocoder
   slug: usgeocoder
@@ -1251,7 +1251,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 25.7
+  kin_score: 26.2
   mcp: *id051
   name: Volunteer Matrix
   slug: volunteer-matrix

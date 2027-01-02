@@ -76,10 +76,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.3
+    agent_readiness: 18.7
     band: thin
     in_catalog: true
-    kin_score: 30.9
+    kin_score: 31.0
     mcp: &id001
       status: none
     slug: adjust
@@ -106,10 +106,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id009
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -137,10 +137,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 36.6
     band: exemplar
     in_catalog: true
-    kin_score: 72.4
+    kin_score: 77.2
     mcp: &id025
       status: none
     slug: zendesk
@@ -167,10 +167,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -197,10 +197,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.7
+    agent_readiness: 29.9
     band: strong
     in_catalog: true
-    kin_score: 61.5
+    kin_score: 61.1
     mcp: &id005
       status: none
     slug: fitbit
@@ -226,11 +226,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: emerging
+    agent_band: agent-aware
+    agent_readiness: 16.9
+    band: thin
     in_catalog: true
-    kin_score: 20.0
+    kin_score: 28.5
     mcp: &id007
       status: none
     slug: garmin
@@ -308,11 +308,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.5
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 39.2
+    band: strong
     in_catalog: true
-    kin_score: 50.4
+    kin_score: 57.7
     mcp: &id015
       status: none
     slug: oura-ring
@@ -339,10 +339,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.3
+    agent_readiness: 33.0
     band: developing
     in_catalog: true
-    kin_score: 43.9
+    kin_score: 53.5
     mcp: &id017
       status: unknown
     slug: polar
@@ -369,10 +369,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.5
-    band: thin
+    agent_readiness: 53.7
+    band: developing
     in_catalog: true
-    kin_score: 34.1
+    kin_score: 48.0
     mcp: &id019
       source: https://vision.ultrahuman.com/developer-docs?type=mcp
       status: verified
@@ -400,10 +400,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.3
-    band: developing
+    agent_readiness: 38.5
+    band: strong
     in_catalog: true
-    kin_score: 49.1
+    kin_score: 57.2
     mcp: &id021
       status: none
     slug: whoop
@@ -429,11 +429,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 46.7
+    band: developing
     in_catalog: true
-    kin_score: 36.4
+    kin_score: 51.4
     mcp: &id023
       status: none
     slug: withings
@@ -458,10 +458,10 @@ noindex: false
 permalink: /applications/period-fertility-tracking/clue/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 23.3
+  agent_readiness: 18.7
   band: thin
   in_catalog: true
-  kin_score: 30.9
+  kin_score: 31.0
   mcp: *id001
   name: Adjust
   slug: adjust
@@ -469,10 +469,10 @@ providers:
   tags: *id002
   url: /providers/adjust/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple
   slug: apple
@@ -480,21 +480,21 @@ providers:
   tags: *id004
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 30.7
+  agent_readiness: 29.9
   band: strong
   in_catalog: true
-  kin_score: 61.5
+  kin_score: 61.1
   mcp: *id005
   name: Fitbit
   slug: fitbit
   status: profiled
   tags: *id006
   url: /providers/fitbit/
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: emerging
+- agent_band: agent-aware
+  agent_readiness: 16.9
+  band: thin
   in_catalog: true
-  kin_score: 20.0
+  kin_score: 28.5
   mcp: *id007
   name: Garmin
   slug: garmin
@@ -502,10 +502,10 @@ providers:
   tags: *id008
   url: /providers/garmin/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id009
   name: Google Firebase Analytics
   slug: google-firebase
@@ -534,11 +534,11 @@ providers:
   status: queued for profiling
   tags: *id014
   url: null
-- agent_band: agent-aware
-  agent_readiness: 27.5
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 39.2
+  band: strong
   in_catalog: true
-  kin_score: 50.4
+  kin_score: 57.7
   mcp: *id015
   name: Oura
   slug: oura-ring
@@ -546,10 +546,10 @@ providers:
   tags: *id016
   url: /providers/oura-ring/
 - agent_band: agent-ready
-  agent_readiness: 30.3
+  agent_readiness: 33.0
   band: developing
   in_catalog: true
-  kin_score: 43.9
+  kin_score: 53.5
   mcp: *id017
   name: Polar
   slug: polar
@@ -557,10 +557,10 @@ providers:
   tags: *id018
   url: /providers/polar/
 - agent_band: agent-ready
-  agent_readiness: 48.5
-  band: thin
+  agent_readiness: 53.7
+  band: developing
   in_catalog: true
-  kin_score: 34.1
+  kin_score: 48.0
   mcp: *id019
   name: Ultrahuman
   slug: ultrahuman
@@ -568,21 +568,21 @@ providers:
   tags: *id020
   url: /providers/ultrahuman/
 - agent_band: agent-ready
-  agent_readiness: 34.3
-  band: developing
+  agent_readiness: 38.5
+  band: strong
   in_catalog: true
-  kin_score: 49.1
+  kin_score: 57.2
   mcp: *id021
   name: WHOOP
   slug: whoop
   status: profiled
   tags: *id022
   url: /providers/whoop/
-- agent_band: agent-aware
-  agent_readiness: 25.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 46.7
+  band: developing
   in_catalog: true
-  kin_score: 36.4
+  kin_score: 51.4
   mcp: *id023
   name: Withings
   slug: withings
@@ -590,10 +590,10 @@ providers:
   tags: *id024
   url: /providers/withings/
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 36.6
   band: exemplar
   in_catalog: true
-  kin_score: 72.4
+  kin_score: 77.2
   mcp: *id025
   name: Zendesk
   slug: zendesk

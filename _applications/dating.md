@@ -2488,7 +2488,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 38.1
       apps:
       - Bumble
       - Grindr
@@ -2496,7 +2496,7 @@ stack:
       - Tinder
       band: exemplar
       in_catalog: true
-      kin_score: 67.8
+      kin_score: 69.0
       mcp:
         status: none
       name: Instagram
@@ -2514,13 +2514,13 @@ stack:
       tier: declared
       url: /providers/instagram/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Hinge
       - Tinder
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -2545,14 +2545,14 @@ stack:
       via_parent: Audio & Music
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 42.1
       apps:
       - Bumble
       - Duolicious
       - Tinder
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 62.0
       mcp:
         status: none
       name: Spotify
@@ -2583,7 +2583,7 @@ stack:
       - Bumble
       band: thin
       in_catalog: true
-      kin_score: 28.2
+      kin_score: 30.9
       mcp:
         status: none
       name: Veriff
@@ -2604,7 +2604,7 @@ stack:
       - Hinge
       band: emerging
       in_catalog: true
-      kin_score: 23.8
+      kin_score: 24.1
       mcp:
         status: none
       name: Jumio
@@ -2633,7 +2633,7 @@ stack:
       - Hinge
       band: minimal
       in_catalog: true
-      kin_score: 10.6
+      kin_score: 11.0
       mcp:
         status: none
       name: FaceTec
@@ -2682,12 +2682,12 @@ stack:
       via_parent: Photo & Image Libraries
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.5
+      agent_readiness: 51.8
       apps:
       - Hinge
       band: exemplar
       in_catalog: true
-      kin_score: 82.0
+      kin_score: 85.6
       mcp:
         source: https://cloudinary.com/documentation/cloudinary_llm_mcp
         status: verified
@@ -2712,12 +2712,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.8
+      agent_readiness: 33.2
       apps:
       - Hinge
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.1
+      kin_score: 56.7
       mcp:
         status: none
       name: Sendbird
@@ -2741,12 +2741,12 @@ stack:
       via_parent: Voice & Telephony
     providers:
     - agent_band: agent-ready
-      agent_readiness: 48.4
+      agent_readiness: 50.2
       apps:
       - Bumble
       band: developing
       in_catalog: true
-      kin_score: 54.0
+      kin_score: 53.9
       mcp:
         status: none
       name: Prove
@@ -2775,7 +2775,7 @@ stack:
       - Bumble
       band: minimal
       in_catalog: true
-      kin_score: 3.3
+      kin_score: 3.7
       mcp:
         status: unknown
       name: Cinder
@@ -2799,12 +2799,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.0
+      agent_readiness: 44.9
       apps:
       - Hinge
       band: exemplar
       in_catalog: true
-      kin_score: 68.8
+      kin_score: 70.0
       mcp:
         source: https://github.com/Vonage/vonage-mcp-server-documentation
         status: verified
@@ -2831,7 +2831,7 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Alovoa
       - Duolicious
@@ -2840,7 +2840,7 @@ stack:
       - Tinder
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -2858,16 +2858,16 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Bumble
       - Duolicious
       - Grindr
       - Hinge
       - Tinder
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: &id001
         status: none
       name: Apple
@@ -2884,8 +2884,8 @@ stack:
       - macOS
       tier: observed
       url: /providers/apple/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Alovoa
       - Bumble
@@ -2894,7 +2894,7 @@ stack:
       - Tinder
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id003
         status: none
       name: Facebook
@@ -2912,12 +2912,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Duolicious
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -2941,14 +2941,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Bumble
       - Grindr
       - Tinder
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -2966,12 +2966,12 @@ stack:
       tier: observed
       url: /providers/google-admob/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 27.4
       apps:
       - Grindr
       band: exemplar
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 76.6
       mcp:
         source: https://github.com/Unity-Technologies/industry-ai-workflows
         status: verified
@@ -2993,7 +2993,7 @@ stack:
       - Grindr
       band: strong
       in_catalog: true
-      kin_score: 60.3
+      kin_score: 61.3
       mcp:
         status: none
       name: BidMachine
@@ -3014,7 +3014,7 @@ stack:
       - Grindr
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -3051,34 +3051,13 @@ stack:
       - Enterprise
       tier: observed
       url: /providers/inmobi/
-    - agent_band: agent-aware
-      agent_readiness: 20.3
-      apps:
-      - Grindr
-      band: thin
-      in_catalog: true
-      kin_score: 38.0
-      mcp:
-        status: none
-      name: Digital Turbine (Fyber)
-      slug: digital-turbine
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.grindrapp.android/latest/
-      status: profiled
-      tags:
-      - Advertising
-      - Company
-      - Mobile
-      - Monetization
-      tier: observed
-      url: /providers/digital-turbine/
     - agent_band: agent-ready
-      agent_readiness: 35.5
+      agent_readiness: 36.7
       apps:
       - Grindr
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 39.9
       mcp:
         status: none
       name: AppLovin
@@ -3093,13 +3072,13 @@ stack:
       - Mobile
       tier: observed
       url: /providers/applovin/
-    - agent_band: agent-aware
-      agent_readiness: 28.5
+    - agent_band: agent-ready
+      agent_readiness: 29.2
       apps:
       - Grindr
       band: thin
       in_catalog: true
-      kin_score: 34.0
+      kin_score: 37.0
       mcp:
         status: none
       name: Appodeal
@@ -3115,12 +3094,33 @@ stack:
       tier: observed
       url: /providers/appodeal/
     - agent_band: agent-aware
-      agent_readiness: 14.8
+      agent_readiness: 20.3
       apps:
       - Grindr
       band: thin
       in_catalog: true
-      kin_score: 32.1
+      kin_score: 36.0
+      mcp:
+        status: none
+      name: Digital Turbine (Fyber)
+      slug: digital-turbine
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.grindrapp.android/latest/
+      status: profiled
+      tags:
+      - Advertising
+      - Company
+      - Mobile
+      - Monetization
+      tier: observed
+      url: /providers/digital-turbine/
+    - agent_band: agent-aware
+      agent_readiness: 12.4
+      apps:
+      - Grindr
+      band: thin
+      in_catalog: true
+      kin_score: 28.8
       mcp:
         status: unknown
       name: PubNative
@@ -3136,12 +3136,12 @@ stack:
       tier: observed
       url: /providers/pubnative/
     - agent_band: agent-ready
-      agent_readiness: 33.5
+      agent_readiness: 31.3
       apps:
       - Grindr
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 28.0
       mcp:
         source: https://github.com/PubMatic/pubmatic-mcp-server
         status: verified
@@ -3184,7 +3184,7 @@ stack:
       - Grindr
       band: minimal
       in_catalog: true
-      kin_score: 10.2
+      kin_score: 10.4
       mcp:
         status: none
       name: ironSource
@@ -3208,14 +3208,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Bumble
       - Hinge
       - Tinder
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp: *id001
       name: Apple
       slug: apple
@@ -3228,14 +3228,14 @@ stack:
       tier: declared
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - Bumble
       - Hinge
       - Tinder
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp:
         status: none
       name: Google Play
@@ -3252,13 +3252,13 @@ stack:
       - In-App Purchases
       tier: declared
       url: /providers/google-play/
-    - agent_band: agent-aware
-      agent_readiness: 23.8
+    - agent_band: agent-ready
+      agent_readiness: 45.0
       apps:
       - Duolicious
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 27.4
+      kin_score: 57.8
       mcp:
         source: https://www.revenuecat.com/docs/tools/mcp
         status: verified
@@ -3282,14 +3282,14 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Grindr
       - Tinder
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook
       slug: facebook
@@ -3301,33 +3301,12 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 38.4
+      agent_readiness: 42.3
       apps:
       - Hinge
       band: strong
       in_catalog: true
-      kin_score: 58.7
-      mcp:
-        status: none
-      name: Snap Inc.
-      slug: snap
-      sources:
-      - https://hinge.co/hinge-data-recipients
-      status: profiled
-      tags:
-      - Advertising
-      - Company
-      - Marketing
-      - Social Media
-      tier: declared
-      url: /providers/snap/
-    - agent_band: agent-ready
-      agent_readiness: 37.6
-      apps:
-      - Hinge
-      band: developing
-      in_catalog: true
-      kin_score: 47.7
+      kin_score: 59.5
       mcp:
         source: https://developers.pinterest.com/about-pinterest-mcp/
         status: verified
@@ -3343,13 +3322,34 @@ stack:
       - Video
       tier: declared
       url: /providers/pinterest/
-    - agent_band: agent-aware
-      agent_readiness: 19.2
+    - agent_band: agent-ready
+      agent_readiness: 42.8
+      apps:
+      - Hinge
+      band: strong
+      in_catalog: true
+      kin_score: 58.9
+      mcp:
+        status: none
+      name: Snap Inc.
+      slug: snap
+      sources:
+      - https://hinge.co/hinge-data-recipients
+      status: profiled
+      tags:
+      - Advertising
+      - Company
+      - Marketing
+      - Social Media
+      tier: declared
+      url: /providers/snap/
+    - agent_band: agent-ready
+      agent_readiness: 37.0
       apps:
       - Hinge
       band: developing
       in_catalog: true
-      kin_score: 40.5
+      kin_score: 45.5
       mcp:
         status: none
       name: TikTok
@@ -3395,14 +3395,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Bumble
       - Hinge
       - Tinder
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -3421,13 +3421,13 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Grindr
       - Hinge
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id005
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -3448,9 +3448,9 @@ stack:
       agent_readiness: 15.8
       apps:
       - Hinge
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.2
+      kin_score: 26.7
       mcp:
         status: none
       name: ServiceNow Cloud Observability (Lightstep)
@@ -3474,7 +3474,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Hinge
       - pH7Builder
@@ -3497,14 +3497,14 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Bumble
       - Duolicious
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -3522,12 +3522,12 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 56.0
       apps:
       - pH7Builder
       band: developing
       in_catalog: true
-      kin_score: 44.7
+      kin_score: 45.6
       mcp:
         status: none
       name: Braintree
@@ -3542,23 +3542,27 @@ stack:
       - Transaction
       tier: observed
       url: /providers/braintree/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - pH7Builder
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: minimal
+      in_catalog: true
+      kin_score: 0.0
       mcp:
         status: unchecked
       name: Skeerel
       slug: skeerel
       sources:
       - https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/master/composer.json
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Checkout
+      - Company
+      - E-Commerce
+      - Payments
       tier: observed
-      url: null
+      url: /providers/skeerel/
   - capability:
       attribution: Turbo EA
       id: BC-4280.30
@@ -3568,15 +3572,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Bumble
       - Grindr
       - Hinge
       - Tinder
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id005
       name: Firebase
       slug: google-firebase
@@ -3588,14 +3592,14 @@ stack:
       tags: *id006
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Bumble
       - Grindr
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook
       slug: facebook
@@ -3615,7 +3619,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Bumble
       - Grindr
@@ -3623,7 +3627,7 @@ stack:
       - Tinder
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -3647,7 +3651,7 @@ stack:
       - Tinder
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -3668,12 +3672,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 52.7
+      agent_readiness: 54.8
       apps:
       - Hinge
       band: strong
       in_catalog: true
-      kin_score: 63.9
+      kin_score: 61.5
       mcp:
         status: none
       name: UserTesting
@@ -3689,12 +3693,12 @@ stack:
       tier: declared
       url: /providers/usertesting/
     - agent_band: agent-ready
-      agent_readiness: 35.6
+      agent_readiness: 33.2
       apps:
       - Hinge
       band: strong
       in_catalog: true
-      kin_score: 56.7
+      kin_score: 57.2
       mcp:
         source: https://heymarvin.com/mcp/
         status: verified
@@ -3716,7 +3720,7 @@ stack:
       - Hinge
       band: emerging
       in_catalog: true
-      kin_score: 25.3
+      kin_score: 26.2
       mcp:
         source: https://help.dscout.com/dscout-ai/dscout-mcp/set-up-the-dscout-mcp
         status: verified
@@ -3762,13 +3766,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 37.9
+      agent_readiness: 29.9
       apps:
       - Hinge
       - pH7Builder
       band: exemplar
       in_catalog: true
-      kin_score: 68.5
+      kin_score: 69.1
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3786,12 +3790,12 @@ stack:
       tier: observed
       url: /providers/amazon-web-services/
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Hinge
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3808,12 +3812,12 @@ stack:
       tier: declared
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 52.8
       apps:
       - Bumble
       band: exemplar
       in_catalog: true
-      kin_score: 67.5
+      kin_score: 69.0
       mcp:
         source: https://github.com/googleapis/mcp-toolbox
         status: verified
@@ -3838,13 +3842,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Bumble
       - Hinge
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -3866,7 +3870,7 @@ stack:
       - Hinge
       band: thin
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 34.9
       mcp:
         source: https://helpcenter.enterpret.com/en/articles/12665166-wisdom-mcp-server
         status: verified
@@ -3890,14 +3894,14 @@ stack:
       url: /capabilities/device-ip-location/
       via_parent: Device & IP Location
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.7
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - Hinge
       - pH7Builder
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 33.9
       mcp:
         status: none
       name: MaxMind
@@ -3919,7 +3923,7 @@ stack:
       - Duolicious
       band: developing
       in_catalog: true
-      kin_score: 39.9
+      kin_score: 39.4
       mcp:
         status: none
       name: RIPE NCC (RIPEstat)
@@ -3949,7 +3953,7 @@ stack:
       - Hinge
       band: thin
       in_catalog: true
-      kin_score: 36.0
+      kin_score: 36.6
       mcp:
         source: https://www.typeform.com/developers/mcp
         status: verified
@@ -3966,13 +3970,13 @@ stack:
       - Surveys
       tier: declared
       url: /providers/typeform/
-    - agent_band: human-only
-      agent_readiness: 4.9
+    - agent_band: agent-aware
+      agent_readiness: 20.8
       apps:
       - Hinge
       band: emerging
       in_catalog: true
-      kin_score: 19.0
+      kin_score: 19.1
       mcp:
         status: unknown
       name: Alchemer
@@ -3996,12 +4000,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 55.1
+      agent_readiness: 59.8
       apps:
       - Hinge
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.3
+      kin_score: 72.0
       mcp:
         source: https://learn.hex.tech/docs/administration/mcp-server
         status: documented
@@ -4018,12 +4022,12 @@ stack:
       tier: declared
       url: /providers/hex/
     - agent_band: agent-native
-      agent_readiness: 65.5
+      agent_readiness: 61.1
       apps:
       - Hinge
       band: strong
       in_catalog: true
-      kin_score: 58.7
+      kin_score: 60.6
       mcp:
         source: https://docs.databricks.com/aws/en/generative-ai/mcp/
         status: verified
@@ -4048,12 +4052,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.4
+      agent_readiness: 22.9
       apps:
       - Hinge
       band: developing
       in_catalog: true
-      kin_score: 49.0
+      kin_score: 50.5
       mcp:
         status: none
       name: TELUS (TELUS Digital)
@@ -4068,13 +4072,13 @@ stack:
       - Telecommunications
       tier: declared
       url: /providers/telus/
-    - agent_band: human-only
-      agent_readiness: 3.1
+    - agent_band: agent-aware
+      agent_readiness: 6.3
       apps:
       - Hinge
-      band: minimal
+      band: emerging
       in_catalog: true
-      kin_score: 9.5
+      kin_score: 11.2
       mcp:
         status: none
       name: Accenture
@@ -4098,13 +4102,13 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Bumble
       - Hinge
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp: &id007
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -4129,14 +4133,14 @@ stack:
       url: /capabilities/programmatic-sales-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Grindr
       - Tinder
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 54.8
       mcp:
         source: https://github.com/IABTechLab/agentic-real-time-framework
         status: verified
@@ -4162,12 +4166,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - pH7Builder
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp: *id007
       name: Twilio
       slug: twilio
@@ -4177,13 +4181,13 @@ stack:
       tags: *id008
       tier: observed
       url: /providers/twilio/
-    - agent_band: agent-ready
-      agent_readiness: 28.9
+    - agent_band: agent-aware
+      agent_readiness: 26.5
       apps:
       - pH7Builder
       band: thin
       in_catalog: true
-      kin_score: 38.8
+      kin_score: 38.9
       mcp:
         status: none
       name: Clickatell
@@ -4212,7 +4216,7 @@ stack:
       - Hinge
       band: emerging
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 18.5
       mcp:
         status: none
       name: Loom
@@ -4241,7 +4245,7 @@ stack:
       - pH7Builder
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 43.5
       mcp:
         source: https://github.com/Automattic/mcp-server-gravatar
         status: verified
@@ -4271,7 +4275,7 @@ stack:
       - Grindr
       band: thin
       in_catalog: true
-      kin_score: 37.3
+      kin_score: 39.1
       mcp:
         status: none
       name: Ketch
@@ -4295,12 +4299,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.4
+      agent_readiness: 57.9
       apps:
       - Hinge
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 71.6
       mcp:
         source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
         status: verified
@@ -4325,12 +4329,12 @@ stack:
       via_parent: Threat Detection & Response Management
     providers:
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 3.7
       apps:
       - Duolicious
       band: emerging
       in_catalog: true
-      kin_score: 15.3
+      kin_score: 16.0
       mcp:
         status: none
       name: FireHOL IP lists
@@ -4353,13 +4357,13 @@ stack:
       url: /capabilities/experimentation-prototyping-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.9
+    - agent_band: agent-ready
+      agent_readiness: 32.0
       apps:
       - Hinge
       band: emerging
       in_catalog: true
-      kin_score: 16.6
+      kin_score: 18.0
       mcp:
         source: https://docs.lovable.dev/integrations/lovable-mcp-server
         status: verified
@@ -4383,13 +4387,13 @@ stack:
       url: /capabilities/feature-flag-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.9
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - Hinge
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 44.4
       mcp:
         status: none
       name: Split Software
@@ -4413,12 +4417,12 @@ stack:
       via_parent: IT Application Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 45.3
+      agent_readiness: 51.9
       apps:
       - Hinge
       band: exemplar
       in_catalog: true
-      kin_score: 87.2
+      kin_score: 84.7
       mcp:
         source: https://github.com/confluentinc/mcp-confluent
         status: verified
@@ -4443,12 +4447,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 65.0
       apps:
       - Hinge
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 78.8
       mcp:
         source: https://developers.notion.com/docs/mcp
         status: verified
@@ -4478,7 +4482,7 @@ stack:
       - Hinge
       band: thin
       in_catalog: true
-      kin_score: 32.1
+      kin_score: 33.4
       mcp:
         status: unknown
       name: Unbabel
@@ -4487,7 +4491,7 @@ stack:
       - https://hinge.co/hinge-data-recipients
       status: profiled
       tags:
-      - LangOps
+      - Lang Ops
       - Language Operations
       - Localization
       - Translation
@@ -4507,7 +4511,7 @@ stack:
       - Hinge
       band: developing
       in_catalog: true
-      kin_score: 42.0
+      kin_score: 41.8
       mcp:
         status: none
       name: Reduct
@@ -4531,12 +4535,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.5
+      agent_readiness: 46.3
       apps:
       - Grindr
       band: strong
       in_catalog: true
-      kin_score: 57.8
+      kin_score: 56.0
       mcp:
         status: unknown
       name: TrustArc
@@ -4559,23 +4563,27 @@ stack:
       url: /capabilities/contact-centre-operations-management/
       via_parent: Contact Centre Operations Management
     providers:
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 3.0
       apps:
       - Hinge
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: minimal
+      in_catalog: true
+      kin_score: 3.2
       mcp:
         status: unchecked
       name: MaestroQA
       slug: maestroqa
       sources:
       - https://hinge.co/hinge-data-recipients
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Company
+      - Customer Experience
+      - Feedback Analytics
+      - Quality Assurance
       tier: declared
-      url: null
+      url: /providers/maestroqa/
   - capability:
       attribution: Turbo EA
       id: BC-2800.10
@@ -4585,12 +4593,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.4
+      agent_readiness: 50.9
       apps:
       - Hinge
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 47.5
+      kin_score: 63.4
       mcp:
         source: https://developer.calendly.com/calendly-mcp-server
         status: documented
@@ -4620,7 +4628,7 @@ stack:
       - Hinge
       band: exemplar
       in_catalog: true
-      kin_score: 78.4
+      kin_score: 76.2
       mcp:
         source: https://www.elastic.co/docs/solutions/search/mcp
         status: verified
@@ -4644,13 +4652,13 @@ stack:
       url: /capabilities/social-networks-community/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Bumble
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook
       slug: facebook
@@ -4669,12 +4677,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.8
+      agent_readiness: 45.7
       apps:
       - Hinge
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 69.8
       mcp:
         source: https://github.com/browserstack/mcp-server
         status: verified
@@ -4699,12 +4707,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Hinge
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -4731,14 +4739,14 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Bumble
       - Duolicious
       - Hinge
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -4764,13 +4772,13 @@ stack:
       url: /capabilities/artificial-intelligence-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.5
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - Hinge
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.6
+      kin_score: 39.7
       mcp:
         source: https://registry.npmjs.org/@arizeai/phoenix-mcp
         status: verified
@@ -4800,7 +4808,7 @@ stack:
       - Bumble
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 21.2
       mcp:
         status: none
       name: Sierra
@@ -4817,19 +4825,19 @@ stack:
       url: /providers/sierra/
   layer: agent
 summary:
-  coverage_pct: 96.4
+  coverage_pct: 98.8
   declared_only: 47
   distinct_providers: 83
-  in_catalog: 80
+  in_catalog: 82
   mcp:
     documented: 2
     none: 38
     unchecked: 3
     verified: 33
   mcp_verified: 33
-  mean_kin_score: 47.7
+  mean_kin_score: 49.0
   observed: 36
-  queued: 3
+  queued: 1
   reference_apps: 7
 title: 'Dating: application blueprint'
 ---

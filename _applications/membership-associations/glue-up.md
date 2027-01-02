@@ -138,10 +138,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.5
+    agent_readiness: 49.5
     band: exemplar
     in_catalog: true
-    kin_score: 72.6
+    kin_score: 70.0
     mcp: &id003
       status: unknown
     slug: cvent
@@ -168,10 +168,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id005
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -199,10 +199,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.8
+    kin_score: 70.2
     mcp: &id007
       source: https://github.com/microsoft/mcp
       status: verified
@@ -230,10 +230,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 16.2
+    kin_score: 14.5
     mcp: &id009
       status: unchecked
     slug: oasis-lms
@@ -285,11 +285,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id013
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -317,10 +317,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id015
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -348,10 +348,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.6
+    agent_readiness: 33.4
     band: developing
     in_catalog: true
-    kin_score: 41.7
+    kin_score: 50.3
     mcp: &id017
       status: none
     slug: sage
@@ -378,10 +378,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.6
+    agent_readiness: 52.1
     band: exemplar
     in_catalog: true
-    kin_score: 88.0
+    kin_score: 88.6
     mcp: &id019
       source: https://github.com/salesforcecli/mcp
       status: verified
@@ -409,10 +409,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 35.6
     band: developing
     in_catalog: true
-    kin_score: 52.7
+    kin_score: 54.1
     mcp: &id021
       status: unknown
     slug: storecove
@@ -439,7 +439,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -470,10 +470,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.0
+    agent_readiness: 67.5
     band: exemplar
     in_catalog: true
-    kin_score: 87.1
+    kin_score: 88.1
     mcp: &id025
       source: https://github.com/XeroAPI/xero-mcp-server
       status: verified
@@ -501,10 +501,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.8
+    agent_readiness: 57.6
     band: strong
     in_catalog: true
-    kin_score: 57.1
+    kin_score: 63.4
     mcp: &id027
       source: https://developers.zoom.us/docs/mcp/
       status: verified
@@ -541,10 +541,10 @@ providers:
   tags: *id002
   url: null
 - agent_band: agent-ready
-  agent_readiness: 46.5
+  agent_readiness: 49.5
   band: exemplar
   in_catalog: true
-  kin_score: 72.6
+  kin_score: 70.0
   mcp: *id003
   name: Cvent
   slug: cvent
@@ -552,10 +552,10 @@ providers:
   tags: *id004
   url: /providers/cvent/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id005
   name: Google Analytics
   slug: google-analytics
@@ -563,10 +563,10 @@ providers:
   tags: *id006
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.8
+  kin_score: 70.2
   mcp: *id007
   name: Microsoft Outlook
   slug: microsoft-outlook
@@ -574,10 +574,10 @@ providers:
   tags: *id008
   url: /providers/microsoft-outlook/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 16.2
+  kin_score: 14.5
   mcp: *id009
   name: Oasis Lms
   slug: oasis-lms
@@ -595,11 +595,11 @@ providers:
   status: queued for profiling
   tags: *id012
   url: null
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id013
   name: Paypal
   slug: paypal
@@ -607,10 +607,10 @@ providers:
   tags: *id014
   url: /providers/paypal/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id015
   name: Quickbooks
   slug: quickbooks
@@ -618,10 +618,10 @@ providers:
   tags: *id016
   url: /providers/quickbooks/
 - agent_band: agent-ready
-  agent_readiness: 30.6
+  agent_readiness: 33.4
   band: developing
   in_catalog: true
-  kin_score: 41.7
+  kin_score: 50.3
   mcp: *id017
   name: Sage
   slug: sage
@@ -629,10 +629,10 @@ providers:
   tags: *id018
   url: /providers/sage/
 - agent_band: agent-ready
-  agent_readiness: 53.6
+  agent_readiness: 52.1
   band: exemplar
   in_catalog: true
-  kin_score: 88.0
+  kin_score: 88.6
   mcp: *id019
   name: Salesforce
   slug: salesforce
@@ -640,10 +640,10 @@ providers:
   tags: *id020
   url: /providers/salesforce/
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 35.6
   band: developing
   in_catalog: true
-  kin_score: 52.7
+  kin_score: 54.1
   mcp: *id021
   name: Storecove
   slug: storecove
@@ -651,7 +651,7 @@ providers:
   tags: *id022
   url: /providers/storecove/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -662,10 +662,10 @@ providers:
   tags: *id024
   url: /providers/stripe/
 - agent_band: agent-native
-  agent_readiness: 60.0
+  agent_readiness: 67.5
   band: exemplar
   in_catalog: true
-  kin_score: 87.1
+  kin_score: 88.1
   mcp: *id025
   name: Xero
   slug: xero
@@ -673,10 +673,10 @@ providers:
   tags: *id026
   url: /providers/xero/
 - agent_band: agent-ready
-  agent_readiness: 56.8
+  agent_readiness: 57.6
   band: strong
   in_catalog: true
-  kin_score: 57.1
+  kin_score: 63.4
   mcp: *id027
   name: Zoom
   slug: zoom

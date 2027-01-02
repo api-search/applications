@@ -77,7 +77,7 @@ integrations:
     agent_readiness: 1.1
     band: minimal
     in_catalog: true
-    kin_score: 7.3
+    kin_score: 6.9
     mcp: &id001
       status: unknown
     slug: anidb
@@ -102,10 +102,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 27.8
+    agent_readiness: 28.2
     band: developing
     in_catalog: true
-    kin_score: 48.3
+    kin_score: 50.6
     mcp: &id003
       status: none
     slug: anilist
@@ -135,7 +135,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.3
+    kin_score: 7.9
     mcp: &id005
       status: unknown
     slug: fanart-tv
@@ -163,9 +163,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 6.1
     mcp: &id007
       status: none
     slug: listenbrainz
@@ -191,11 +191,11 @@ integrations:
     via_parent: Audio & Music
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.2
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 33.4
+    band: developing
     in_catalog: true
-    kin_score: 38.2
+    kin_score: 45.4
     mcp: &id009
       status: none
     slug: musicbrainz
@@ -222,20 +222,20 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.9
-    band: thin
+    agent_readiness: 22.5
+    band: developing
     in_catalog: true
-    kin_score: 34.3
+    kin_score: 41.1
     mcp: &id011
       status: none
-    slug: omdb
+    slug: the-open-movie-database
     status: profiled
     tags: &id012
     - Entertainment
-    - Metadata
+    - IMDb
     - Movies
     - Television
-    url: /providers/omdb/
+    url: /providers/the-open-movie-database/
   layer: domain
   name: OMDb
   provider: omdb
@@ -255,7 +255,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.4
+    kin_score: 3.9
     mcp: &id013
       source: https://mcp.opensubtitles.com
       status: verified
@@ -283,10 +283,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.3
-    band: developing
+    agent_readiness: 26.6
+    band: strong
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 55.5
     mcp: &id015
       status: none
     slug: tmdb
@@ -316,7 +316,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.4
+    kin_score: 1.7
     mcp: &id017
       status: none
     slug: theaudiodb
@@ -341,10 +341,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.3
+    agent_readiness: 24.1
     band: developing
     in_catalog: true
-    kin_score: 40.7
+    kin_score: 45.5
     mcp: &id019
       status: unknown
     slug: tvdb
@@ -370,11 +370,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 22.4
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 32.7
+    band: strong
     in_catalog: true
-    kin_score: 48.6
+    kin_score: 55.2
     mcp: &id021
       status: none
     slug: trakt
@@ -402,7 +402,7 @@ providers:
   agent_readiness: 1.1
   band: minimal
   in_catalog: true
-  kin_score: 7.3
+  kin_score: 6.9
   mcp: *id001
   name: AniDB
   slug: anidb
@@ -410,10 +410,10 @@ providers:
   tags: *id002
   url: /providers/anidb/
 - agent_band: agent-aware
-  agent_readiness: 27.8
+  agent_readiness: 28.2
   band: developing
   in_catalog: true
-  kin_score: 48.3
+  kin_score: 50.6
   mcp: *id003
   name: AniList
   slug: anilist
@@ -424,7 +424,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.3
+  kin_score: 7.9
   mcp: *id005
   name: Fanart.tv
   slug: fanart-tv
@@ -433,20 +433,20 @@ providers:
   url: /providers/fanart-tv/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 6.1
   mcp: *id007
   name: ListenBrainz
   slug: listenbrainz
   status: profiled
   tags: *id008
   url: /providers/listenbrainz/
-- agent_band: agent-aware
-  agent_readiness: 27.2
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 33.4
+  band: developing
   in_catalog: true
-  kin_score: 38.2
+  kin_score: 45.4
   mcp: *id009
   name: MusicBrainz
   slug: musicbrainz
@@ -454,21 +454,21 @@ providers:
   tags: *id010
   url: /providers/musicbrainz/
 - agent_band: agent-aware
-  agent_readiness: 25.9
-  band: thin
+  agent_readiness: 22.5
+  band: developing
   in_catalog: true
-  kin_score: 34.3
+  kin_score: 41.1
   mcp: *id011
   name: OMDb
-  slug: omdb
+  slug: the-open-movie-database
   status: profiled
   tags: *id012
-  url: /providers/omdb/
+  url: /providers/the-open-movie-database/
 - agent_band: human-only
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.4
+  kin_score: 3.9
   mcp: *id013
   name: OpenSubtitles
   slug: opensubtitles
@@ -476,10 +476,10 @@ providers:
   tags: *id014
   url: /providers/opensubtitles/
 - agent_band: agent-aware
-  agent_readiness: 21.3
-  band: developing
+  agent_readiness: 26.6
+  band: strong
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 55.5
   mcp: *id015
   name: The Movie Database
   slug: tmdb
@@ -490,7 +490,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.4
+  kin_score: 1.7
   mcp: *id017
   name: TheAudioDB
   slug: theaudiodb
@@ -498,21 +498,21 @@ providers:
   tags: *id018
   url: /providers/theaudiodb/
 - agent_band: agent-aware
-  agent_readiness: 22.3
+  agent_readiness: 24.1
   band: developing
   in_catalog: true
-  kin_score: 40.7
+  kin_score: 45.5
   mcp: *id019
   name: TheTVDB
   slug: tvdb
   status: profiled
   tags: *id020
   url: /providers/tvdb/
-- agent_band: agent-aware
-  agent_readiness: 22.4
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 32.7
+  band: strong
   in_catalog: true
-  kin_score: 48.6
+  kin_score: 55.2
   mcp: *id021
   name: Trakt
   slug: trakt

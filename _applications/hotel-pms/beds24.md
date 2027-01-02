@@ -65,7 +65,7 @@ integrations:
     agent_readiness: 25.5
     band: thin
     in_catalog: true
-    kin_score: 29.4
+    kin_score: 27.0
     mcp: &id001
       source: https://www.agoda.com/press/agoda-launches-open-source-api-agent-to-simplify-mcp-server-integrations/
       status: documented
@@ -93,10 +93,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.4
+    agent_readiness: 34.6
     band: developing
     in_catalog: true
-    kin_score: 44.1
+    kin_score: 53.3
     mcp: &id003
       status: none
     slug: airbnb
@@ -123,10 +123,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.9
+    agent_readiness: 44.6
     band: exemplar
     in_catalog: true
-    kin_score: 66.6
+    kin_score: 67.4
     mcp: &id005
       status: none
     slug: booking-com
@@ -153,10 +153,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.2
-    band: thin
+    agent_readiness: 32.9
+    band: developing
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 51.7
     mcp: &id007
       source: https://github.com/ExpediaGroup/expedia-travel-recommendations-mcp
       status: verified
@@ -184,10 +184,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id009
       source: https://github.com/google/mcp
       status: verified
@@ -215,10 +215,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.8
+    agent_readiness: 54.0
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 70.6
     mcp: &id011
       source: https://github.com/google/mcp
       status: verified
@@ -249,7 +249,7 @@ integrations:
     agent_readiness: 2.8
     band: emerging
     in_catalog: true
-    kin_score: 15.2
+    kin_score: 13.4
     mcp: &id013
       status: none
     slug: hostelworld
@@ -275,11 +275,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 20.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 29.2
+    band: developing
     in_catalog: true
-    kin_score: 26.4
+    kin_score: 39.8
     mcp: &id015
       status: unknown
     slug: hotelbeds
@@ -306,10 +306,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 18.8
+    agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 24.1
+    kin_score: 25.2
     mcp: &id017
       status: unknown
     slug: tripcom
@@ -335,11 +335,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 29.8
+    band: developing
     in_catalog: true
-    kin_score: 35.7
+    kin_score: 41.5
     mcp: &id019
       status: none
     slug: tripadvisor
@@ -366,10 +366,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 8.5
+    agent_readiness: 9.7
     band: thin
     in_catalog: true
-    kin_score: 27.6
+    kin_score: 27.4
     mcp: &id021
       source: https://mcp.trivago.com/mcp
       status: verified
@@ -397,10 +397,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.1
+    kin_score: 5.3
     mcp: &id023
       status: unchecked
     slug: vrbo
@@ -425,7 +425,7 @@ providers:
   agent_readiness: 25.5
   band: thin
   in_catalog: true
-  kin_score: 29.4
+  kin_score: 27.0
   mcp: *id001
   name: Agoda
   slug: agoda
@@ -433,10 +433,10 @@ providers:
   tags: *id002
   url: /providers/agoda/
 - agent_band: agent-ready
-  agent_readiness: 30.4
+  agent_readiness: 34.6
   band: developing
   in_catalog: true
-  kin_score: 44.1
+  kin_score: 53.3
   mcp: *id003
   name: Airbnb
   slug: airbnb
@@ -444,10 +444,10 @@ providers:
   tags: *id004
   url: /providers/airbnb/
 - agent_band: agent-ready
-  agent_readiness: 44.9
+  agent_readiness: 44.6
   band: exemplar
   in_catalog: true
-  kin_score: 66.6
+  kin_score: 67.4
   mcp: *id005
   name: Booking.com
   slug: booking-com
@@ -455,10 +455,10 @@ providers:
   tags: *id006
   url: /providers/booking-com/
 - agent_band: agent-ready
-  agent_readiness: 30.2
-  band: thin
+  agent_readiness: 32.9
+  band: developing
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 51.7
   mcp: *id007
   name: Expedia
   slug: expedia-group
@@ -466,10 +466,10 @@ providers:
   tags: *id008
   url: /providers/expedia-group/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id009
   name: Google Calendar
   slug: google-calendar
@@ -477,10 +477,10 @@ providers:
   tags: *id010
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 47.8
+  agent_readiness: 54.0
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 70.6
   mcp: *id011
   name: Google Hotel Ads
   slug: google
@@ -491,18 +491,18 @@ providers:
   agent_readiness: 2.8
   band: emerging
   in_catalog: true
-  kin_score: 15.2
+  kin_score: 13.4
   mcp: *id013
   name: Hostelworld
   slug: hostelworld
   status: profiled
   tags: *id014
   url: /providers/hostelworld/
-- agent_band: agent-aware
-  agent_readiness: 20.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 29.2
+  band: developing
   in_catalog: true
-  kin_score: 26.4
+  kin_score: 39.8
   mcp: *id015
   name: Hotelbeds
   slug: hotelbeds
@@ -510,21 +510,21 @@ providers:
   tags: *id016
   url: /providers/hotelbeds/
 - agent_band: agent-aware
-  agent_readiness: 18.8
+  agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 24.1
+  kin_score: 25.2
   mcp: *id017
   name: Trip.com
   slug: tripcom
   status: profiled
   tags: *id018
   url: /providers/tripcom/
-- agent_band: agent-aware
-  agent_readiness: 23.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 29.8
+  band: developing
   in_catalog: true
-  kin_score: 35.7
+  kin_score: 41.5
   mcp: *id019
   name: Tripadvisor
   slug: tripadvisor
@@ -532,10 +532,10 @@ providers:
   tags: *id020
   url: /providers/tripadvisor/
 - agent_band: agent-aware
-  agent_readiness: 8.5
+  agent_readiness: 9.7
   band: thin
   in_catalog: true
-  kin_score: 27.6
+  kin_score: 27.4
   mcp: *id021
   name: trivago
   slug: trivago
@@ -543,10 +543,10 @@ providers:
   tags: *id022
   url: /providers/trivago/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.1
+  kin_score: 5.3
   mcp: *id023
   name: Vrbo
   slug: vrbo

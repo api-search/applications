@@ -1230,12 +1230,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - JobSpy
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp: &id001
         status: none
       name: LinkedIn Jobs
@@ -1251,12 +1251,12 @@ stack:
       tier: observed
       url: /providers/linkedin/
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - JobSpy
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -1273,12 +1273,12 @@ stack:
       tier: observed
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 29.0
+      agent_readiness: 33.8
       apps:
       - JobSpy
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 44.6
+      kin_score: 55.7
       mcp:
         status: none
       name: Indeed
@@ -1299,7 +1299,7 @@ stack:
       - JobSpy
       band: emerging
       in_catalog: true
-      kin_score: 11.4
+      kin_score: 12.0
       mcp:
         status: none
       name: Glassdoor
@@ -1315,12 +1315,30 @@ stack:
       tier: observed
       url: /providers/glassdoor/
     - agent_band: human-only
-      agent_readiness: 0.7
+      agent_readiness: 0.0
       apps:
       - JobSpy
       band: minimal
       in_catalog: true
       kin_score: 8.9
+      mcp:
+        status: unchecked
+      name: BDJobs
+      slug: bdjobs
+      sources:
+      - https://github.com/speedyapply/JobSpy/tree/main/jobspy
+      status: profiled
+      tags:
+      - Company
+      tier: observed
+      url: /providers/bdjobs/
+    - agent_band: human-only
+      agent_readiness: 0.7
+      apps:
+      - JobSpy
+      band: minimal
+      in_catalog: true
+      kin_score: 8.5
       mcp:
         status: unknown
       name: ZipRecruiter
@@ -1336,30 +1354,12 @@ stack:
       tier: observed
       url: /providers/ziprecruiter/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - JobSpy
       band: minimal
       in_catalog: true
-      kin_score: 8.7
-      mcp:
-        status: unchecked
-      name: BDJobs
-      slug: bdjobs
-      sources:
-      - https://github.com/speedyapply/JobSpy/tree/main/jobspy
-      status: profiled
-      tags:
-      - Company
-      tier: observed
-      url: /providers/bdjobs/
-    - agent_band: human-only
-      agent_readiness: 3.0
-      apps:
-      - JobSpy
-      band: minimal
-      in_catalog: true
-      kin_score: 7.2
+      kin_score: 8.2
       mcp:
         status: unchecked
       name: Bayt
@@ -1369,7 +1369,7 @@ stack:
       status: profiled
       tags:
       - Careers
-      - JobSite
+      - Job Site
       - Middle East
       - North-Africa
       tier: observed
@@ -1380,7 +1380,7 @@ stack:
       - JobSpy
       band: minimal
       in_catalog: true
-      kin_score: 4.9
+      kin_score: 5.6
       mcp:
         status: unknown
       name: Naukri
@@ -1396,12 +1396,12 @@ stack:
       tier: observed
       url: /providers/naukri/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - JobSpy
       band: minimal
       in_catalog: true
-      kin_score: 2.2
+      kin_score: 2.7
       mcp:
         status: unchecked
       name: HelloWork
@@ -1417,12 +1417,12 @@ stack:
       tier: observed
       url: /providers/hellowork/
     - agent_band: agent-ready
-      agent_readiness: 60.3
+      agent_readiness: 58.3
       apps:
       - JobSync
       band: exemplar
       in_catalog: true
-      kin_score: 77.9
+      kin_score: 71.6
       mcp:
         status: none
       name: Greenhouse Job Board
@@ -1438,12 +1438,12 @@ stack:
       tier: declared
       url: /providers/greenhouse/
     - agent_band: agent-ready
-      agent_readiness: 39.5
+      agent_readiness: 37.5
       apps:
       - JobSync
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 55.0
+      kin_score: 52.8
       mcp:
         status: unknown
       name: Lever Postings
@@ -1467,12 +1467,12 @@ stack:
       via_parent: Web Data
     providers:
     - agent_band: agent-ready
-      agent_readiness: 60.0
+      agent_readiness: 66.5
       apps:
       - Reactive Resume
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 57.7
+      kin_score: 70.8
       mcp:
         source: https://github.com/exa-labs/exa-mcp-server
         status: verified
@@ -1489,12 +1489,12 @@ stack:
       tier: observed
       url: /providers/exa-ai/
     - agent_band: agent-ready
-      agent_readiness: 45.6
+      agent_readiness: 50.3
       apps:
       - Reactive Resume
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.1
+      kin_score: 57.9
       mcp:
         source: https://github.com/tavily-ai/tavily-mcp
         status: verified
@@ -1516,7 +1516,7 @@ stack:
       - Reactive Resume
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 8.7
       mcp:
         status: unchecked
       name: SearXNG
@@ -1540,12 +1540,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.5
+      agent_readiness: 43.2
       apps:
       - Reactive Resume
       band: thin
       in_catalog: true
-      kin_score: 34.6
+      kin_score: 35.6
       mcp:
         status: unchecked
       name: OlaCV
@@ -1569,12 +1569,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Reactive Resume
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp: *id001
       name: LinkedIn sign-in
       slug: linkedin
@@ -1592,13 +1592,13 @@ stack:
       url: /capabilities/social-networks-community/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - LinkedIn
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id003
         status: none
       name: Facebook
@@ -1622,12 +1622,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 62.1
       apps:
       - Reactive Resume
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 64.3
       mcp:
         source: https://docs.firecrawl.dev/mcp-server
         status: verified
@@ -1654,13 +1654,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Glassdoor
       - Indeed
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id005
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -1678,12 +1678,12 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 45.5
+      agent_readiness: 50.5
       apps:
       - JobSync
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 41.6
+      kin_score: 61.0
       mcp:
         source: https://openobserve.ai/docs/integration/ai/mcp/
         status: verified
@@ -1742,12 +1742,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Reactive Resume
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -1764,12 +1764,12 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Reactive Resume
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -1785,12 +1785,12 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Reactive Resume
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Sign in with Apple
@@ -1805,13 +1805,13 @@ stack:
       - macOS
       tier: observed
       url: /providers/apple/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - LinkedIn
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook
       slug: facebook
@@ -1829,13 +1829,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Reactive Resume
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1852,12 +1852,12 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 50.0
+      agent_readiness: 57.1
       apps:
       - Reactive Resume
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 70.9
       mcp:
         source: https://vercel.com/docs/mcp/vercel-mcp
         status: verified
@@ -1879,7 +1879,7 @@ stack:
       - Reactive Resume
       band: thin
       in_catalog: true
-      kin_score: 26.3
+      kin_score: 26.4
       mcp:
         status: none
       name: SeaweedFS
@@ -1900,7 +1900,7 @@ stack:
       - Reactive Resume
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -1925,12 +1925,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Indeed
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id005
       name: Firebase
       slug: google-firebase
@@ -1940,13 +1940,13 @@ stack:
       tags: *id006
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - LinkedIn
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id003
       name: Facebook
       slug: facebook
@@ -1981,12 +1981,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.6
+      agent_readiness: 22.0
       apps:
       - LinkedIn
       band: developing
       in_catalog: true
-      kin_score: 45.7
+      kin_score: 46.2
       mcp:
         status: none
       name: Qualtrics
@@ -2010,12 +2010,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.5
+      agent_readiness: 41.2
       apps:
       - Reactive Resume
       band: developing
       in_catalog: true
-      kin_score: 46.5
+      kin_score: 49.5
       mcp:
         source: https://github.com/redis/mcp-redis
         status: verified
@@ -2040,12 +2040,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Glassdoor
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -2069,13 +2069,13 @@ stack:
       url: /capabilities/push-notifications/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 20.5
+    - agent_band: agent-ready
+      agent_readiness: 32.6
       apps:
       - Reactive Resume
       band: thin
       in_catalog: true
-      kin_score: 30.6
+      kin_score: 32.6
       mcp:
         source: https://github.com/expo/expo-mcp
         status: verified
@@ -2100,12 +2100,12 @@ stack:
       via_parent: Content Management
     providers:
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.1
       apps:
       - Reactive Resume
       band: thin
       in_catalog: true
-      kin_score: 36.3
+      kin_score: 39.2
       mcp:
         source: https://mcp.crowdin.com/v2/mcp
         status: verified
@@ -2130,12 +2130,12 @@ stack:
       via_parent: Design & Creative Editing
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.7
+      agent_readiness: 30.8
       apps:
       - Reactive Resume
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.2
+      kin_score: 58.8
       mcp:
         status: none
       name: Google Fonts
@@ -2161,14 +2161,14 @@ stack:
       via_parent: Model Inference
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - JobSync
       - Reactive Resume
       - Resume Matcher
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -2187,14 +2187,14 @@ stack:
       tier: observed
       url: /providers/openai/
     - agent_band: agent-ready
-      agent_readiness: 35.0
+      agent_readiness: 43.2
       apps:
       - JobSync
       - Reactive Resume
       - Resume Matcher
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 74.3
       mcp:
         status: none
       name: Google Gemini
@@ -2212,14 +2212,14 @@ stack:
       tier: observed
       url: /providers/google-gemini/
     - agent_band: agent-aware
-      agent_readiness: 22.4
+      agent_readiness: 25.5
       apps:
       - JobSync
       - Reactive Resume
       - Resume Matcher
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 47.1
       mcp:
         status: none
       name: DeepSeek
@@ -2237,13 +2237,13 @@ stack:
       tier: observed
       url: /providers/deepseek/
     - agent_band: agent-ready
-      agent_readiness: 46.6
+      agent_readiness: 52.5
       apps:
       - Reactive Resume
       - Resume Matcher
       band: exemplar
       in_catalog: true
-      kin_score: 86.4
+      kin_score: 86.3
       mcp:
         source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
         status: verified
@@ -2260,14 +2260,14 @@ stack:
       - LLM
       tier: observed
       url: /providers/anthropic/
-    - agent_band: agent-ready
-      agent_readiness: 46.4
+    - agent_band: agent-native
+      agent_readiness: 68.5
       apps:
       - JobSync
       - Resume Matcher
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 54.8
+      kin_score: 76.6
       mcp:
         source: https://openrouter.ai/docs/guides/overview/mcp-server
         status: verified
@@ -2284,14 +2284,14 @@ stack:
       - Router
       tier: observed
       url: /providers/openrouter/
-    - agent_band: agent-aware
-      agent_readiness: 21.2
+    - agent_band: agent-ready
+      agent_readiness: 30.6
       apps:
       - Reactive Resume
       - Resume Matcher
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 66.8
       mcp:
         source: https://github.com/groq/groq-mcp-server
         status: verified
@@ -2308,142 +2308,13 @@ stack:
       - LPU
       tier: observed
       url: /providers/groq/
-    - agent_band: agent-ready
-      agent_readiness: 29.9
+    - agent_band: agent-native
+      agent_readiness: 64.9
       apps:
-      - Resume Matcher
+      - Reactive Resume
       band: exemplar
       in_catalog: true
-      kin_score: 68.3
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Azure AI Foundry
-      slug: microsoft-azure-openai
-      sources:
-      - https://github.com/srbhr/Resume-Matcher/blob/main/apps/backend/.env.example
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Embeddings
-      - GPT
-      - Generative AI
-      tier: observed
-      url: /providers/microsoft-azure-openai/
-    - agent_band: agent-native
-      agent_readiness: 66.6
-      apps:
-      - Reactive Resume
-      band: strong
-      in_catalog: true
-      kin_score: 65.7
-      mcp:
-        source: https://github.com/perplexityai/modelcontextprotocol
-        status: verified
-      name: Perplexity
-      slug: perplexity
-      sources:
-      - https://github.com/amruthpillai/reactive-resume/blob/main/packages/api/package.json
-      status: profiled
-      tags:
-      - Agents
-      - Artificial Intelligence
-      - LLM
-      - Search
-      tier: observed
-      url: /providers/perplexity/
-    - agent_band: agent-aware
-      agent_readiness: 27.9
-      apps:
-      - Reactive Resume
-      band: strong
-      in_catalog: true
-      kin_score: 62.1
-      mcp:
-        status: none
-      name: Cerebras
-      slug: cerebras-systems
-      sources:
-      - https://github.com/amruthpillai/reactive-resume/blob/main/packages/api/package.json
-      status: profiled
-      tags:
-      - AI Infrastructure
-      - Artificial Intelligence
-      - Company
-      - Machine Learning
-      tier: observed
-      url: /providers/cerebras-systems/
-    - agent_band: agent-aware
-      agent_readiness: 28.2
-      apps:
-      - Reactive Resume
-      band: developing
-      in_catalog: true
-      kin_score: 47.3
-      mcp:
-        status: none
-      name: Mistral
-      slug: mistral
-      sources:
-      - https://github.com/amruthpillai/reactive-resume/blob/main/packages/api/package.json
-      status: profiled
-      tags:
-      - Agents
-      - Embeddings
-      - Machine Learning
-      - OCR
-      tier: observed
-      url: /providers/mistral/
-    - agent_band: agent-ready
-      agent_readiness: 39.0
-      apps:
-      - Reactive Resume
-      band: thin
-      in_catalog: true
-      kin_score: 35.4
-      mcp:
-        source: https://docs.fireworks.ai/ecosystem/integrations/development-setup
-        status: verified
-      name: Fireworks AI
-      slug: fireworks-ai
-      sources:
-      - https://github.com/amruthpillai/reactive-resume/blob/main/packages/api/package.json
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Inference
-      - LLM
-      - Multi-Modal
-      tier: observed
-      url: /providers/fireworks-ai/
-    - agent_band: agent-ready
-      agent_readiness: 40.6
-      apps:
-      - Reactive Resume
-      band: thin
-      in_catalog: true
-      kin_score: 35.2
-      mcp:
-        status: none
-      name: Cohere
-      slug: cohere
-      sources:
-      - https://github.com/amruthpillai/reactive-resume/blob/main/packages/api/package.json
-      status: profiled
-      tags:
-      - Artificial Intelligence
-      - Embeddings
-      - Natural Language Processing
-      - Vector Search
-      tier: observed
-      url: /providers/cohere/
-    - agent_band: agent-ready
-      agent_readiness: 40.0
-      apps:
-      - Reactive Resume
-      band: thin
-      in_catalog: true
-      kin_score: 34.4
+      kin_score: 72.2
       mcp:
         source: https://docs.together.ai/docs/mcp
         status: verified
@@ -2460,12 +2331,34 @@ stack:
       tier: observed
       url: /providers/together-ai/
     - agent_band: agent-ready
-      agent_readiness: 39.4
+      agent_readiness: 42.6
       apps:
       - Reactive Resume
-      band: thin
+      band: exemplar
       in_catalog: true
-      kin_score: 32.3
+      kin_score: 71.8
+      mcp:
+        source: https://docs.fireworks.ai/ecosystem/integrations/development-setup
+        status: verified
+      name: Fireworks AI
+      slug: fireworks-ai
+      sources:
+      - https://github.com/amruthpillai/reactive-resume/blob/main/packages/api/package.json
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Inference
+      - LLM
+      - Multi-Modal
+      tier: observed
+      url: /providers/fireworks-ai/
+    - agent_band: agent-ready
+      agent_readiness: 48.9
+      apps:
+      - Reactive Resume
+      band: exemplar
+      in_catalog: true
+      kin_score: 67.9
       mcp:
         status: none
       name: xAI
@@ -2480,6 +2373,113 @@ stack:
       - LLM
       tier: observed
       url: /providers/xai/
+    - agent_band: agent-ready
+      agent_readiness: 39.3
+      apps:
+      - Reactive Resume
+      band: strong
+      in_catalog: true
+      kin_score: 65.4
+      mcp:
+        status: none
+      name: Cerebras
+      slug: cerebras-systems
+      sources:
+      - https://github.com/amruthpillai/reactive-resume/blob/main/packages/api/package.json
+      status: profiled
+      tags:
+      - AI Infrastructure
+      - Artificial Intelligence
+      - Company
+      - Machine Learning
+      tier: observed
+      url: /providers/cerebras-systems/
+    - agent_band: agent-native
+      agent_readiness: 62.4
+      apps:
+      - Reactive Resume
+      band: strong
+      in_catalog: true
+      kin_score: 64.4
+      mcp:
+        source: https://github.com/perplexityai/modelcontextprotocol
+        status: verified
+      name: Perplexity
+      slug: perplexity
+      sources:
+      - https://github.com/amruthpillai/reactive-resume/blob/main/packages/api/package.json
+      status: profiled
+      tags:
+      - Agents
+      - Artificial Intelligence
+      - LLM
+      - Search
+      tier: observed
+      url: /providers/perplexity/
+    - agent_band: agent-ready
+      agent_readiness: 30.7
+      apps:
+      - Resume Matcher
+      band: strong
+      in_catalog: true
+      kin_score: 63.5
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Azure AI Foundry
+      slug: microsoft-azure-openai
+      sources:
+      - https://github.com/srbhr/Resume-Matcher/blob/main/apps/backend/.env.example
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Embeddings
+      - GPT
+      - Generative AI
+      tier: observed
+      url: /providers/microsoft-azure-openai/
+    - agent_band: agent-ready
+      agent_readiness: 46.3
+      apps:
+      - Reactive Resume
+      band: strong
+      in_catalog: true
+      kin_score: 60.2
+      mcp:
+        status: none
+      name: Mistral
+      slug: mistral
+      sources:
+      - https://github.com/amruthpillai/reactive-resume/blob/main/packages/api/package.json
+      status: profiled
+      tags:
+      - Agents
+      - Embeddings
+      - Machine Learning
+      - OCR
+      tier: observed
+      url: /providers/mistral/
+    - agent_band: agent-ready
+      agent_readiness: 43.6
+      apps:
+      - Reactive Resume
+      band: thin
+      in_catalog: true
+      kin_score: 37.0
+      mcp:
+        status: none
+      name: Cohere
+      slug: cohere
+      sources:
+      - https://github.com/amruthpillai/reactive-resume/blob/main/packages/api/package.json
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Embeddings
+      - Natural Language Processing
+      - Vector Search
+      tier: observed
+      url: /providers/cohere/
   - capability:
       attribution: API Evangelist extension
       id: AE-110.10.40
@@ -2488,15 +2488,15 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 41.3
       apps:
       - JobSync
       - Reactive Resume
       - Resume Matcher
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 50.8
       mcp:
         status: none
       name: Ollama
@@ -2525,7 +2525,7 @@ summary:
     unchecked: 7
     verified: 22
   mcp_verified: 22
-  mean_kin_score: 47.3
+  mean_kin_score: 54.2
   observed: 46
   queued: 2
   reference_apps: 7

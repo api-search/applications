@@ -4281,7 +4281,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 44.9
+      agent_readiness: 49.0
       apps:
       - Apache Superset
       - Lightdash
@@ -4291,7 +4291,7 @@ stack:
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 82.3
+      kin_score: 81.9
       mcp:
         source: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp
         status: verified
@@ -4310,7 +4310,7 @@ stack:
       tier: observed
       url: /providers/snowflake/
     - agent_band: agent-ready
-      agent_readiness: 58.5
+      agent_readiness: 59.8
       apps:
       - Apache Superset
       - Lightdash
@@ -4320,7 +4320,7 @@ stack:
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 77.1
+      kin_score: 75.6
       mcp:
         source: https://github.com/ClickHouse/mcp-clickhouse
         status: verified
@@ -4338,8 +4338,8 @@ stack:
       - Column-Oriented
       tier: observed
       url: /providers/clickhouse/
-    - agent_band: agent-native
-      agent_readiness: 44.8
+    - agent_band: agent-ready
+      agent_readiness: 35.8
       apps:
       - Apache Superset
       - Lightdash
@@ -4347,9 +4347,9 @@ stack:
       - Metabase
       - Microsoft Power BI
       - Redash
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.3
+      kin_score: 66.9
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -4367,35 +4367,6 @@ stack:
       - Serverless
       tier: observed
       url: /providers/amazon-athena/
-    - agent_band: agent-native
-      agent_readiness: 65.5
-      apps:
-      - Apache Superset
-      - Lightdash
-      - Looker
-      - Metabase
-      - Microsoft Power BI
-      - Redash
-      band: strong
-      in_catalog: true
-      kin_score: 58.7
-      mcp:
-        source: https://docs.databricks.com/aws/en/generative-ai/mcp/
-        status: verified
-      name: Databricks
-      slug: databricks
-      sources:
-      - https://cloud.google.com/looker/docs/dialects
-      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
-      - https://github.com/getredash/redash/tree/master/redash/query_runner
-      status: profiled
-      tags:
-      - Analytics
-      - Artificial Intelligence
-      - Cleanroom
-      - Databricks
-      tier: observed
-      url: /providers/databricks/
     - agent_band: agent-ready
       agent_readiness: 40.8
       apps:
@@ -4407,7 +4378,7 @@ stack:
       - Redash
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 60.8
       mcp:
         source: https://cloud.google.com/bigquery/docs/use-bigquery-mcp
         status: verified
@@ -4426,7 +4397,36 @@ stack:
       tier: observed
       url: /providers/google-bigquery/
     - agent_band: agent-native
-      agent_readiness: 44.5
+      agent_readiness: 61.1
+      apps:
+      - Apache Superset
+      - Lightdash
+      - Looker
+      - Metabase
+      - Microsoft Power BI
+      - Redash
+      band: strong
+      in_catalog: true
+      kin_score: 60.6
+      mcp:
+        source: https://docs.databricks.com/aws/en/generative-ai/mcp/
+        status: verified
+      name: Databricks
+      slug: databricks
+      sources:
+      - https://cloud.google.com/looker/docs/dialects
+      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
+      - https://github.com/getredash/redash/tree/master/redash/query_runner
+      status: profiled
+      tags:
+      - Analytics
+      - Artificial Intelligence
+      - Cleanroom
+      - Databricks
+      tier: observed
+      url: /providers/databricks/
+    - agent_band: agent-ready
+      agent_readiness: 36.2
       apps:
       - Apache Superset
       - Lightdash
@@ -4435,7 +4435,7 @@ stack:
       - Microsoft Power BI
       band: exemplar
       in_catalog: true
-      kin_score: 75.1
+      kin_score: 78.1
       mcp:
         source: https://github.com/awslabs/mcp/tree/main/src/redshift-mcp-server
         status: verified
@@ -4463,7 +4463,7 @@ stack:
       - Redash
       band: emerging
       in_catalog: true
-      kin_score: 22.9
+      kin_score: 23.6
       mcp:
         status: none
       name: Vertica
@@ -4489,7 +4489,7 @@ stack:
       - Redash
       band: developing
       in_catalog: true
-      kin_score: 50.9
+      kin_score: 52.7
       mcp:
         source: https://github.com/singlestore-labs/mcp-server-singlestore
         status: verified
@@ -4514,9 +4514,9 @@ stack:
       - Looker
       - Metabase
       - Redash
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.7
+      kin_score: 41.2
       mcp:
         status: none
       name: Apache Druid
@@ -4542,7 +4542,7 @@ stack:
       - Redash
       band: thin
       in_catalog: true
-      kin_score: 34.3
+      kin_score: 35.4
       mcp:
         status: none
       name: Presto (PrestoDB)
@@ -4560,7 +4560,7 @@ stack:
       tier: observed
       url: /providers/presto-foundation/
     - agent_band: agent-aware
-      agent_readiness: 24.3
+      agent_readiness: 26.5
       apps:
       - Apache Superset
       - Lightdash
@@ -4568,7 +4568,7 @@ stack:
       - Redash
       band: thin
       in_catalog: true
-      kin_score: 33.3
+      kin_score: 35.0
       mcp:
         status: none
       name: Trino
@@ -4586,7 +4586,7 @@ stack:
       tier: observed
       url: /providers/trino/
     - agent_band: agent-aware
-      agent_readiness: 16.8
+      agent_readiness: 21.6
       apps:
       - Apache Superset
       - Looker
@@ -4594,7 +4594,7 @@ stack:
       - Redash
       band: thin
       in_catalog: true
-      kin_score: 32.9
+      kin_score: 34.7
       mcp:
         status: none
       name: Apache Hive
@@ -4611,8 +4611,34 @@ stack:
       - ETL
       tier: observed
       url: /providers/apache-hive/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Apache Superset
+      - Looker
+      - Microsoft Power BI
+      - Redash
+      band: thin
+      in_catalog: true
+      kin_score: 27.0
+      mcp:
+        status: none
+      name: IBM Netezza
+      slug: netezza
+      sources:
+      - https://cloud.google.com/looker/docs/dialects
+      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
+      - https://github.com/getredash/redash/tree/master/redash/query_runner
+      status: profiled
+      tags:
+      - Analytics
+      - Company
+      - Data Warehouse
+      - Database
+      tier: observed
+      url: /providers/netezza/
     - agent_band: agent-aware
-      agent_readiness: 15.5
+      agent_readiness: 17.4
       apps:
       - Apache Superset
       - Looker
@@ -4620,7 +4646,7 @@ stack:
       - Redash
       band: emerging
       in_catalog: true
-      kin_score: 22.6
+      kin_score: 25.2
       mcp:
         status: unchecked
       name: Exasol
@@ -4646,33 +4672,7 @@ stack:
       - Redash
       band: emerging
       in_catalog: true
-      kin_score: 22.6
-      mcp:
-        status: none
-      name: IBM Netezza
-      slug: netezza
-      sources:
-      - https://cloud.google.com/looker/docs/dialects
-      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
-      - https://github.com/getredash/redash/tree/master/redash/query_runner
-      status: profiled
-      tags:
-      - Analytics
-      - Company
-      - Data Warehouse
-      - Database
-      tier: observed
-      url: /providers/netezza/
-    - agent_band: human-only
-      agent_readiness: 3.0
-      apps:
-      - Apache Superset
-      - Looker
-      - Microsoft Power BI
-      - Redash
-      band: emerging
-      in_catalog: true
-      kin_score: 13.8
+      kin_score: 14.2
       mcp:
         status: unchecked
       name: Apache Impala
@@ -4689,15 +4689,15 @@ stack:
       - Open Source
       tier: observed
       url: /providers/apache-impala/
-    - agent_band: agent-aware
-      agent_readiness: 27.7
+    - agent_band: agent-ready
+      agent_readiness: 30.6
       apps:
       - Apache Superset
       - Looker
       - Microsoft Power BI
       band: developing
       in_catalog: true
-      kin_score: 52.8
+      kin_score: 54.0
       mcp:
         source: https://github.com/Teradata/teradata-mcp-server
         status: verified
@@ -4716,14 +4716,14 @@ stack:
       tier: observed
       url: /providers/teradata/
     - agent_band: agent-aware
-      agent_readiness: 5.8
+      agent_readiness: 10.0
       apps:
       - Apache Superset
       - Looker
       - Microsoft Power BI
       band: developing
       in_catalog: true
-      kin_score: 51.5
+      kin_score: 52.9
       mcp:
         source: https://github.com/dremio/dremio-mcp
         status: verified
@@ -4749,7 +4749,7 @@ stack:
       - Microsoft Power BI
       band: developing
       in_catalog: true
-      kin_score: 44.8
+      kin_score: 46.0
       mcp:
         status: none
       name: SAP HANA
@@ -4772,9 +4772,9 @@ stack:
       - Apache Superset
       - Looker
       - Metabase
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.3
+      kin_score: 40.4
       mcp:
         status: none
       name: Apache Spark SQL
@@ -4792,14 +4792,14 @@ stack:
       tier: observed
       url: /providers/apache-spark/
     - agent_band: human-only
-      agent_readiness: 1.3
+      agent_readiness: 4.5
       apps:
       - Apache Superset
       - Lightdash
       - Redash
       band: thin
       in_catalog: true
-      kin_score: 27.8
+      kin_score: 28.9
       mcp:
         status: none
       name: DuckDB
@@ -4844,7 +4844,7 @@ stack:
       - Redash
       band: developing
       in_catalog: true
-      kin_score: 42.4
+      kin_score: 41.7
       mcp:
         status: unchecked
       name: Databend
@@ -4867,7 +4867,7 @@ stack:
       - Redash
       band: thin
       in_catalog: true
-      kin_score: 37.2
+      kin_score: 38.7
       mcp:
         status: none
       name: Apache Kylin
@@ -4890,7 +4890,7 @@ stack:
       - Microsoft Power BI
       band: thin
       in_catalog: true
-      kin_score: 36.5
+      kin_score: 36.2
       mcp:
         source: https://docs.starburst.io/starburst-galaxy/starburst-ai/mcp-server.html
         status: verified
@@ -4914,7 +4914,7 @@ stack:
       - Redash
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 32.9
       mcp:
         source: https://github.com/risingwavelabs/risingwave-mcp
         status: verified
@@ -4938,7 +4938,7 @@ stack:
       - Redash
       band: thin
       in_catalog: true
-      kin_score: 28.3
+      kin_score: 29.2
       mcp:
         status: unchecked
       name: Apache Drill
@@ -4955,13 +4955,13 @@ stack:
       tier: observed
       url: /providers/apache-drill/
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 22.7
       apps:
       - Apache Superset
       - Redash
       band: emerging
       in_catalog: true
-      kin_score: 20.5
+      kin_score: 21.9
       mcp:
         status: none
       name: Apache Pinot
@@ -4978,13 +4978,13 @@ stack:
       tier: observed
       url: /providers/apache-pinot/
     - agent_band: agent-ready
-      agent_readiness: 32.1
+      agent_readiness: 30.8
       apps:
       - Lightdash
       - Metabase
       band: emerging
       in_catalog: true
-      kin_score: 18.6
+      kin_score: 18.9
       mcp:
         source: https://github.com/motherduckdb/mcp-server-motherduck
         status: verified
@@ -5021,12 +5021,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-native
-      agent_readiness: 49.9
+      agent_readiness: 53.4
       apps:
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 72.9
       mcp:
         source: https://github.com/treasure-data/td-mcp-server
         status: verified
@@ -5043,34 +5043,12 @@ stack:
       tier: observed
       url: /providers/treasure-data/
     - agent_band: agent-ready
-      agent_readiness: 32.8
-      apps:
-      - Apache Superset
-      band: strong
-      in_catalog: true
-      kin_score: 58.0
-      mcp:
-        source: https://docs.ocient.com/ocient-mcp-server
-        status: verified
-      name: Ocient
-      slug: ocient
-      sources:
-      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
-      status: profiled
-      tags:
-      - Analytics
-      - Company
-      - Data
-      - Data Warehouse
-      tier: observed
-      url: /providers/ocient/
-    - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 37.5
       apps:
       - Redash
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 46.4
+      kin_score: 71.6
       mcp:
         source: https://www.tinybird.co/docs/forward/analytics-agents/mcp
         status: verified
@@ -5086,13 +5064,35 @@ stack:
       - SQL
       tier: observed
       url: /providers/tinybird/
+    - agent_band: agent-ready
+      agent_readiness: 30.5
+      apps:
+      - Apache Superset
+      band: strong
+      in_catalog: true
+      kin_score: 58.3
+      mcp:
+        source: https://docs.ocient.com/ocient-mcp-server
+        status: verified
+      name: Ocient
+      slug: ocient
+      sources:
+      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
+      status: profiled
+      tags:
+      - Analytics
+      - Company
+      - Data
+      - Data Warehouse
+      tier: observed
+      url: /providers/ocient/
     - agent_band: human-only
-      agent_readiness: 1.8
+      agent_readiness: 3.8
       apps:
       - Apache Superset
       band: developing
       in_catalog: true
-      kin_score: 39.3
+      kin_score: 40.7
       mcp:
         source: https://github.com/apache/doris-mcp-server
         status: verified
@@ -5114,7 +5114,7 @@ stack:
       - Apache Superset
       band: thin
       in_catalog: true
-      kin_score: 34.2
+      kin_score: 35.2
       mcp:
         source: https://github.com/firebolt-db/mcp-server
         status: verified
@@ -5131,33 +5131,12 @@ stack:
       tier: observed
       url: /providers/firebolt/
     - agent_band: agent-aware
-      agent_readiness: 5.3
-      apps:
-      - Redash
-      band: thin
-      in_catalog: true
-      kin_score: 33.7
-      mcp:
-        status: unknown
-      name: e6data
-      slug: e6data
-      sources:
-      - https://github.com/getredash/redash/tree/master/redash/query_runner
-      status: profiled
-      tags:
-      - Analytics
-      - B2B
-      - Company
-      - Data
-      tier: observed
-      url: /providers/e6data/
-    - agent_band: agent-aware
       agent_readiness: 12.4
       apps:
       - Redash
       band: thin
       in_catalog: true
-      kin_score: 29.7
+      kin_score: 30.8
       mcp:
         status: unchecked
       name: Apache Phoenix
@@ -5172,13 +5151,13 @@ stack:
       - SQL
       tier: observed
       url: /providers/apache-phoenix/
-    - agent_band: human-only
-      agent_readiness: 3.1
+    - agent_band: agent-aware
+      agent_readiness: 6.3
       apps:
       - Apache Superset
       band: thin
       in_catalog: true
-      kin_score: 29.1
+      kin_score: 30.1
       mcp:
         source: https://github.com/StarRocks/mcp-server-starrocks
         status: verified
@@ -5194,13 +5173,34 @@ stack:
       - SQL
       tier: observed
       url: /providers/starrocks/
+    - agent_band: agent-aware
+      agent_readiness: 5.3
+      apps:
+      - Redash
+      band: emerging
+      in_catalog: true
+      kin_score: 19.8
+      mcp:
+        status: unknown
+      name: e6data
+      slug: e6data
+      sources:
+      - https://github.com/getredash/redash/tree/master/redash/query_runner
+      status: profiled
+      tags:
+      - Analytics
+      - B2B
+      - Company
+      - Data
+      tier: observed
+      url: /providers/e6data/
     - agent_band: human-only
       agent_readiness: 3.4
       apps:
       - Apache Superset
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 18.1
       mcp:
         source: https://github.com/aliyun/alibaba-cloud-ops-mcp-server
         status: verified
@@ -5217,12 +5217,12 @@ stack:
       tier: observed
       url: /providers/alibaba/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Apache Superset
       band: minimal
       in_catalog: true
-      kin_score: 9.8
+      kin_score: 5.2
       mcp:
         status: unchecked
       name: MonetDB
@@ -5238,12 +5238,12 @@ stack:
       tier: observed
       url: /providers/monetdb/
     - agent_band: agent-aware
-      agent_readiness: 24.8
+      agent_readiness: 27.6
       apps:
       - Looker
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.9
+      kin_score: 69.0
       mcp:
         status: none
       name: Azure Synapse Analytics
@@ -5259,12 +5259,12 @@ stack:
       tier: declared
       url: /providers/microsoft-azure-synapse-analytics/
     - agent_band: agent-ready
-      agent_readiness: 43.8
+      agent_readiness: 44.1
       apps:
       - Looker
       band: strong
       in_catalog: true
-      kin_score: 60.7
+      kin_score: 62.6
       mcp:
         source: https://docs.actian.com/mcp-server/
         status: verified
@@ -5281,34 +5281,12 @@ stack:
       tier: declared
       url: /providers/actian/
     - agent_band: agent-ready
-      agent_readiness: 47.7
+      agent_readiness: 37.4
       apps:
       - Microsoft Power BI
       band: strong
       in_catalog: true
-      kin_score: 58.7
-      mcp:
-        source: https://github.com/funnel-io/funnel-mcp
-        status: verified
-      name: Funnel
-      slug: funnel
-      sources:
-      - https://learn.microsoft.com/en-us/power-query/connectors/
-      status: profiled
-      tags:
-      - Company
-      - Marketing
-      - Marketing Data
-      - Marketing Intelligence
-      tier: declared
-      url: /providers/funnel/
-    - agent_band: agent-ready
-      agent_readiness: 33.4
-      apps:
-      - Microsoft Power BI
-      band: strong
-      in_catalog: true
-      kin_score: 58.2
+      kin_score: 58.3
       mcp:
         source: https://mcp.supermetrics.com/mcp
         status: verified
@@ -5324,13 +5302,35 @@ stack:
       - Marketing
       tier: declared
       url: /providers/supermetrics/
+    - agent_band: agent-ready
+      agent_readiness: 47.9
+      apps:
+      - Microsoft Power BI
+      band: strong
+      in_catalog: true
+      kin_score: 57.5
+      mcp:
+        source: https://github.com/funnel-io/funnel-mcp
+        status: verified
+      name: Funnel
+      slug: funnel
+      sources:
+      - https://learn.microsoft.com/en-us/power-query/connectors/
+      status: profiled
+      tags:
+      - Company
+      - Marketing
+      - Marketing Data
+      - Marketing Intelligence
+      tier: declared
+      url: /providers/funnel/
     - agent_band: agent-aware
       agent_readiness: 17.5
       apps:
       - Microsoft Power BI
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 24.9
+      kin_score: 27.8
       mcp:
         source: https://github.com/palantir/palantir-mcp
         status: verified
@@ -5355,13 +5355,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Microsoft Power BI
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -5379,12 +5379,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 30.7
+      agent_readiness: 33.7
       apps:
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 71.2
       mcp:
         status: none
       name: Google Search Console
@@ -5405,7 +5405,7 @@ stack:
       - Redash
       band: emerging
       in_catalog: true
-      kin_score: 14.8
+      kin_score: 14.9
       mcp:
         status: none
       name: Yandex Metrica
@@ -5420,34 +5420,13 @@ stack:
       - Yandex
       tier: observed
       url: /providers/yandex-metrica/
-    - agent_band: agent-native
-      agent_readiness: 60.3
-      apps:
-      - Microsoft Power BI
-      band: strong
-      in_catalog: true
-      kin_score: 65.0
-      mcp:
-        status: none
-      name: Adobe Analytics
-      slug: adobe-analytics
-      sources:
-      - https://learn.microsoft.com/en-us/power-query/connectors/
-      status: profiled
-      tags:
-      - Adobe
-      - Analytics
-      - Business Intelligence
-      - Customer Intelligence
-      tier: declared
-      url: /providers/adobe-analytics/
     - agent_band: agent-ready
-      agent_readiness: 47.7
+      agent_readiness: 46.9
       apps:
       - Microsoft Power BI
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -5463,13 +5442,34 @@ stack:
       - Product Analytics
       tier: declared
       url: /providers/mixpanel/
+    - agent_band: agent-native
+      agent_readiness: 60.3
+      apps:
+      - Microsoft Power BI
+      band: strong
+      in_catalog: true
+      kin_score: 63.9
+      mcp:
+        status: none
+      name: Adobe Analytics
+      slug: adobe-analytics
+      sources:
+      - https://learn.microsoft.com/en-us/power-query/connectors/
+      status: profiled
+      tags:
+      - Adobe
+      - Analytics
+      - Business Intelligence
+      - Customer Intelligence
+      tier: declared
+      url: /providers/adobe-analytics/
     - agent_band: agent-aware
-      agent_readiness: 24.9
+      agent_readiness: 22.0
       apps:
       - Microsoft Power BI
       band: thin
       in_catalog: true
-      kin_score: 35.4
+      kin_score: 35.8
       mcp:
         status: unchecked
       name: Siteimprove
@@ -5490,7 +5490,7 @@ stack:
       - Microsoft Power BI
       band: emerging
       in_catalog: true
-      kin_score: 14.1
+      kin_score: 13.1
       mcp:
         status: unchecked
       name: Webtrends Analytics
@@ -5522,7 +5522,7 @@ stack:
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 78.4
+      kin_score: 76.2
       mcp:
         source: https://www.elastic.co/docs/solutions/search/mcp
         status: verified
@@ -5540,14 +5540,14 @@ stack:
       - Security
       tier: observed
       url: /providers/elastic/
-    - agent_band: agent-native
-      agent_readiness: 43.6
+    - agent_band: agent-ready
+      agent_readiness: 32.9
       apps:
       - Microsoft Power BI
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.0
       mcp:
         source: https://docs.aws.amazon.com/opensearch-service/latest/developerguide/aws-mcp-server.html
         status: verified
@@ -5565,12 +5565,12 @@ stack:
       tier: observed
       url: /providers/amazon-opensearch/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 22.3
       apps:
       - Apache Superset
       band: developing
       in_catalog: true
-      kin_score: 40.6
+      kin_score: 43.2
       mcp:
         source: https://github.com/apache/solr-mcp
         status: verified
@@ -5595,13 +5595,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 64.4
+      agent_readiness: 68.0
       apps:
       - Grafana
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 91.0
       mcp:
         source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
         status: verified
@@ -5619,13 +5619,13 @@ stack:
       tier: observed
       url: /providers/jira/
     - agent_band: agent-ready
-      agent_readiness: 55.3
+      agent_readiness: 58.8
       apps:
       - Microsoft Power BI
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -5643,12 +5643,12 @@ stack:
       tier: observed
       url: /providers/asana/
     - agent_band: agent-ready
-      agent_readiness: 37.6
+      agent_readiness: 44.1
       apps:
       - Microsoft Power BI
       band: developing
       in_catalog: true
-      kin_score: 50.0
+      kin_score: 53.2
       mcp:
         source: https://github.com/wrike/datahub-mcp
         status: verified
@@ -5673,14 +5673,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 16.5
+      agent_readiness: 15.2
       apps:
       - Apache Superset
       - Looker
       - Microsoft Power BI
       band: thin
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 37.4
       mcp:
         source: https://community.denodo.com/docs/html/document/denodoconnects/9.1/en/Denodo%20MCP%20Server%20-%20User%20Manual
         status: verified
@@ -5724,13 +5724,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Microsoft Power BI
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -5748,12 +5748,12 @@ stack:
       tier: observed
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 48.8
       apps:
       - Microsoft Power BI
-      band: emerging
+      band: strong
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 64.2
       mcp:
         source: https://docs.attio.com/mcp/overview
         status: verified
@@ -5778,12 +5778,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 49.0
+      agent_readiness: 52.3
       apps:
       - Microsoft Power BI
       band: strong
       in_catalog: true
-      kin_score: 60.5
+      kin_score: 64.9
       mcp:
         source: https://mcp.factset.com/.well-known/oauth-protected-resource
         status: verified
@@ -5800,12 +5800,12 @@ stack:
       tier: declared
       url: /providers/factset/
     - agent_band: agent-aware
-      agent_readiness: 28.3
+      agent_readiness: 13.6
       apps:
       - Microsoft Power BI
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 55.4
+      kin_score: 48.2
       mcp:
         status: unknown
       name: Bloomberg Data and Analytics
@@ -5829,34 +5829,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 55.4
       apps:
       - Microsoft Power BI
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
-      mcp:
-        source: https://github.com/github/github-mcp-server
-        status: verified
-      name: GitHub
-      slug: github
-      sources:
-      - https://learn.microsoft.com/en-us/power-query/connectors/
-      status: profiled
-      tags:
-      - Code
-      - Developer Tools
-      - Pipelines
-      - Platform
-      tier: declared
-      url: /providers/github/
-    - agent_band: agent-ready
-      agent_readiness: 35.3
-      apps:
-      - Microsoft Power BI
-      band: exemplar
-      in_catalog: true
-      kin_score: 71.9
+      kin_score: 94.9
       mcp:
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
@@ -5872,6 +5850,28 @@ stack:
       - Code Review
       tier: declared
       url: /providers/bitbucket/
+    - agent_band: agent-ready
+      agent_readiness: 62.0
+      apps:
+      - Microsoft Power BI
+      band: exemplar
+      in_catalog: true
+      kin_score: 80.1
+      mcp:
+        source: https://github.com/github/github-mcp-server
+        status: verified
+      name: GitHub
+      slug: github
+      sources:
+      - https://learn.microsoft.com/en-us/power-query/connectors/
+      status: profiled
+      tags:
+      - Code
+      - Developer Tools
+      - Pipelines
+      - Platform
+      tier: declared
+      url: /providers/github/
   - capability:
       attribution: Turbo EA
       id: BC-1150
@@ -5881,12 +5881,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 42.6
       apps:
       - Microsoft Power BI
       band: exemplar
       in_catalog: true
-      kin_score: 69.0
+      kin_score: 72.1
       mcp:
         source: https://github.com/autodesk-platform-services/aps-mcp-server-nodejs
         status: verified
@@ -5911,12 +5911,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 36.6
       apps:
       - Microsoft Power BI
       band: exemplar
       in_catalog: true
-      kin_score: 72.4
+      kin_score: 77.2
       mcp:
         status: none
       name: Zendesk
@@ -5968,13 +5968,13 @@ stack:
       url: /capabilities/fleet-mobile-asset-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 19.9
+    - agent_band: agent-ready
+      agent_readiness: 45.0
       apps:
       - Microsoft Power BI
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 32.0
+      kin_score: 56.7
       mcp:
         source: https://mcp.samsara.com/mcp
         status: documented
@@ -5999,12 +5999,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.8
+      agent_readiness: 43.4
       apps:
       - Microsoft Power BI
       band: developing
       in_catalog: true
-      kin_score: 45.6
+      kin_score: 48.6
       mcp:
         status: none
       name: ADP Analytics
@@ -6028,12 +6028,12 @@ stack:
       via_parent: Digital Marketing Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.2
+      agent_readiness: 60.4
       apps:
       - Microsoft Power BI
       band: exemplar
       in_catalog: true
-      kin_score: 73.0
+      kin_score: 73.1
       mcp:
         source: https://dev.bitly.com/bitly-mcp/
         status: verified
@@ -6058,12 +6058,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 29.9
       apps:
       - Microsoft Power BI
       band: strong
       in_catalog: true
-      kin_score: 57.2
+      kin_score: 57.8
       mcp:
         status: none
       name: Marketo
@@ -6087,12 +6087,12 @@ stack:
       via_parent: Customer Feedback Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 46.9
+      agent_readiness: 48.7
       apps:
       - Microsoft Power BI
       band: thin
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 36.5
       mcp:
         source: https://www.surveymonkey.com/apps/
         status: documented
@@ -6122,7 +6122,7 @@ stack:
       - Lightdash
       band: developing
       in_catalog: true
-      kin_score: 51.5
+      kin_score: 53.4
       mcp:
         source: https://github.com/dbt-labs/dbt-mcp
         status: verified
@@ -6160,7 +6160,7 @@ stack:
       - Redash
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.1
       mcp:
         status: none
       name: PostgreSQL
@@ -6178,7 +6178,7 @@ stack:
       tier: observed
       url: /providers/postgresql/
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 34.2
       apps:
       - Apache Superset
       - Grafana
@@ -6188,7 +6188,7 @@ stack:
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 67.0
+      kin_score: 68.4
       mcp:
         source: https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/
         status: verified
@@ -6217,7 +6217,7 @@ stack:
       - Redash
       band: thin
       in_catalog: true
-      kin_score: 30.5
+      kin_score: 30.9
       mcp:
         status: none
       name: MySQL
@@ -6235,7 +6235,7 @@ stack:
       tier: observed
       url: /providers/mysql/
     - agent_band: agent-ready
-      agent_readiness: 59.1
+      agent_readiness: 62.4
       apps:
       - Apache Superset
       - Looker
@@ -6244,7 +6244,7 @@ stack:
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 79.9
+      kin_score: 77.9
       mcp:
         source: https://github.com/mongodb-js/mongodb-mcp-server
         status: verified
@@ -6263,16 +6263,16 @@ stack:
       tier: observed
       url: /providers/mongodb/
     - agent_band: agent-ready
-      agent_readiness: 59.8
+      agent_readiness: 42.4
       apps:
       - Apache Superset
       - Looker
       - Metabase
       - Microsoft Power BI
       - Redash
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 70.4
+      kin_score: 64.4
       mcp:
         source: https://github.com/oracle/mcp
         status: verified
@@ -6290,40 +6290,15 @@ stack:
       - Oracle
       tier: observed
       url: /providers/oracle/
-    - agent_band: agent-aware
-      agent_readiness: 24.8
-      apps:
-      - Apache Superset
-      - Looker
-      - Microsoft Power BI
-      band: developing
-      in_catalog: true
-      kin_score: 41.2
-      mcp:
-        status: unchecked
-      name: MariaDB
-      slug: mariadb
-      sources:
-      - https://cloud.google.com/looker/docs/dialects
-      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
-      - https://learn.microsoft.com/en-us/power-query/connectors/
-      status: profiled
-      tags:
-      - Cloud
-      - Database
-      - Enterprise
-      - Open Source
-      tier: observed
-      url: /providers/mariadb/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-ready
+      agent_readiness: 46.6
       apps:
       - Apache Superset
       - Microsoft Power BI
       - Redash
-      band: emerging
+      band: strong
       in_catalog: true
-      kin_score: 14.0
+      kin_score: 55.6
       mcp:
         status: none
       name: IBM Db2
@@ -6340,62 +6315,39 @@ stack:
       - SQL
       tier: observed
       url: /providers/ibm-db2/
-    - agent_band: agent-ready
-      agent_readiness: 34.9
+    - agent_band: agent-aware
+      agent_readiness: 27.9
       apps:
       - Apache Superset
       - Looker
-      band: strong
+      - Microsoft Power BI
+      band: developing
       in_catalog: true
-      kin_score: 65.7
+      kin_score: 42.4
       mcp:
-        source: https://github.com/awslabs/mcp
-        status: documented
-      name: Amazon Aurora
-      slug: amazon-aurora
+        status: unchecked
+      name: MariaDB
+      slug: mariadb
       sources:
       - https://cloud.google.com/looker/docs/dialects
       - https://github.com/apache/superset/tree/master/superset/db_engine_specs
+      - https://learn.microsoft.com/en-us/power-query/connectors/
       status: profiled
       tags:
-      - Amazon Aurora
-      - MySQL
-      - PostgreSQL
-      - Relational Database
+      - Cloud
+      - Database
+      - Enterprise
+      - Open Source
       tier: observed
-      url: /providers/amazon-aurora/
-    - agent_band: agent-aware
-      agent_readiness: 28.4
-      apps:
-      - Apache Superset
-      - Redash
-      band: strong
-      in_catalog: true
-      kin_score: 65.1
-      mcp:
-        source: https://github.com/couchbase/mcp-server-couchbase
-        status: verified
-      name: Couchbase
-      slug: couchbase
-      sources:
-      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
-      - https://github.com/getredash/redash/tree/master/redash/query_runner
-      status: profiled
-      tags:
-      - Analytics
-      - App Services
-      - Backup
-      - Capella
-      tier: observed
-      url: /providers/couchbase/
+      url: /providers/mariadb/
     - agent_band: agent-ready
-      agent_readiness: 37.1
+      agent_readiness: 42.1
       apps:
       - Looker
       - Redash
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 69.2
       mcp:
         source: https://github.com/googleapis/mcp-toolbox
         status: verified
@@ -6413,13 +6365,61 @@ stack:
       tier: observed
       url: /providers/google-cloud-spanner/
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 35.4
+      apps:
+      - Apache Superset
+      - Looker
+      band: strong
+      in_catalog: true
+      kin_score: 66.4
+      mcp:
+        source: https://github.com/awslabs/mcp
+        status: documented
+      name: Amazon Aurora
+      slug: amazon-aurora
+      sources:
+      - https://cloud.google.com/looker/docs/dialects
+      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
+      status: profiled
+      tags:
+      - Amazon Aurora
+      - MySQL
+      - PostgreSQL
+      - Relational Database
+      tier: observed
+      url: /providers/amazon-aurora/
+    - agent_band: agent-aware
+      agent_readiness: 27.9
       apps:
       - Apache Superset
       - Redash
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 38.6
+      kin_score: 65.9
+      mcp:
+        source: https://github.com/couchbase/mcp-server-couchbase
+        status: verified
+      name: Couchbase
+      slug: couchbase
+      sources:
+      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
+      - https://github.com/getredash/redash/tree/master/redash/query_runner
+      status: profiled
+      tags:
+      - Analytics
+      - App Services
+      - Backup
+      - Capella
+      tier: observed
+      url: /providers/couchbase/
+    - agent_band: agent-ready
+      agent_readiness: 32.7
+      apps:
+      - Apache Superset
+      - Redash
+      band: developing
+      in_catalog: true
+      kin_score: 41.0
       mcp:
         source: https://github.com/cloudflare/mcp-server-cloudflare
         status: verified
@@ -6437,12 +6437,12 @@ stack:
       tier: observed
       url: /providers/cloudflare-d1/
     - agent_band: agent-native
-      agent_readiness: 41.0
+      agent_readiness: 43.7
       apps:
       - Apache Superset
       band: exemplar
       in_catalog: true
-      kin_score: 82.4
+      kin_score: 84.3
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -6464,7 +6464,7 @@ stack:
       - Apache Superset
       band: exemplar
       in_catalog: true
-      kin_score: 79.2
+      kin_score: 79.9
       mcp:
         source: https://github.com/cockroachdb/cockroachdb-mcp-server
         status: verified
@@ -6481,12 +6481,12 @@ stack:
       tier: observed
       url: /providers/cockroach-labs/
     - agent_band: agent-ready
-      agent_readiness: 37.3
+      agent_readiness: 41.4
       apps:
       - Apache Superset
       band: exemplar
       in_catalog: true
-      kin_score: 70.6
+      kin_score: 72.6
       mcp:
         source: https://www.tigerdata.com/docs/reference/tiger-cloud/tiger-mcp
         status: verified
@@ -6503,12 +6503,12 @@ stack:
       tier: observed
       url: /providers/timescale/
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 34.0
       apps:
       - Apache Superset
       band: exemplar
       in_catalog: true
-      kin_score: 67.3
+      kin_score: 69.9
       mcp:
         source: https://github.com/yugabyte/yugabytedb-mcp-server
         status: verified
@@ -6525,12 +6525,12 @@ stack:
       tier: observed
       url: /providers/yugabyte/
     - agent_band: agent-ready
-      agent_readiness: 36.6
+      agent_readiness: 37.4
       apps:
       - Apache Superset
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.1
+      kin_score: 66.6
       mcp:
         status: none
       name: Google Cloud Datastore
@@ -6545,13 +6545,13 @@ stack:
       - NoSQL
       tier: observed
       url: /providers/google-cloud-datastore/
-    - agent_band: agent-aware
-      agent_readiness: 27.8
+    - agent_band: agent-ready
+      agent_readiness: 29.7
       apps:
       - Redash
       band: developing
       in_catalog: true
-      kin_score: 52.3
+      kin_score: 54.2
       mcp:
         status: none
       name: ArangoDB
@@ -6567,12 +6567,12 @@ stack:
       tier: observed
       url: /providers/arangodb/
     - agent_band: agent-aware
-      agent_readiness: 8.7
+      agent_readiness: 13.6
       apps:
       - Apache Superset
       band: developing
       in_catalog: true
-      kin_score: 47.8
+      kin_score: 47.7
       mcp:
         source: https://github.com/crate/cratedb-mcp
         status: verified
@@ -6588,13 +6588,13 @@ stack:
       - SQL
       tier: observed
       url: /providers/crate-io/
-    - agent_band: agent-aware
-      agent_readiness: 24.7
+    - agent_band: agent-ready
+      agent_readiness: 40.3
       apps:
       - Apache Superset
       band: developing
       in_catalog: true
-      kin_score: 41.3
+      kin_score: 45.7
       mcp:
         status: unknown
       name: Sybase (SAP ASE)
@@ -6615,7 +6615,7 @@ stack:
       - Redash
       band: developing
       in_catalog: true
-      kin_score: 40.0
+      kin_score: 41.4
       mcp:
         status: none
       name: Apache Ignite
@@ -6636,7 +6636,7 @@ stack:
       - Redash
       band: thin
       in_catalog: true
-      kin_score: 37.7
+      kin_score: 39.2
       mcp:
         status: none
       name: Apache Cassandra
@@ -6657,28 +6657,7 @@ stack:
       - Apache Superset
       band: emerging
       in_catalog: true
-      kin_score: 24.7
-      mcp:
-        status: unchecked
-      name: OceanBase
-      slug: oceanbase
-      sources:
-      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
-      status: profiled
-      tags:
-      - AI Native Search
-      - Cloud Database
-      - Distributed Database
-      - Open Source Database
-      tier: observed
-      url: /providers/oceanbase/
-    - agent_band: agent-aware
-      agent_readiness: 12.7
-      apps:
-      - Apache Superset
-      band: emerging
-      in_catalog: true
-      kin_score: 22.5
+      kin_score: 23.5
       mcp:
         status: unchecked
       name: YDB
@@ -6694,12 +6673,33 @@ stack:
       tier: observed
       url: /providers/ydb/
     - agent_band: agent-aware
+      agent_readiness: 12.7
+      apps:
+      - Apache Superset
+      band: emerging
+      in_catalog: true
+      kin_score: 21.1
+      mcp:
+        status: unchecked
+      name: OceanBase
+      slug: oceanbase
+      sources:
+      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
+      status: profiled
+      tags:
+      - AI Native Search
+      - Cloud Database
+      - Distributed Database
+      - Open Source Database
+      tier: observed
+      url: /providers/oceanbase/
+    - agent_band: agent-aware
       agent_readiness: 15.1
       apps:
       - Redash
       band: emerging
       in_catalog: true
-      kin_score: 16.1
+      kin_score: 17.6
       mcp:
         source: https://github.com/dgraph-io/dgraph/tree/main/dgraph/cmd/mcp
         status: verified
@@ -6716,12 +6716,12 @@ stack:
       tier: observed
       url: /providers/dgraph/
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 38.7
       apps:
       - Looker
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.9
+      kin_score: 70.6
       mcp:
         source: https://sqladmin.googleapis.com/mcp
         status: verified
@@ -6780,13 +6780,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 43.4
+      agent_readiness: 41.4
       apps:
       - Grafana
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 77.4
+      kin_score: 79.8
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -6804,13 +6804,13 @@ stack:
       tier: observed
       url: /providers/amazon-cloudwatch/
     - agent_band: agent-ready
-      agent_readiness: 29.1
+      agent_readiness: 36.1
       apps:
       - Grafana
       - Redash
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.7
+      kin_score: 70.9
       mcp:
         source: https://graphite.dev/docs/gt-mcp
         status: verified
@@ -6823,42 +6823,18 @@ stack:
       tags:
       - AI Code Review
       - Code Review
+      - Merge Queue
       - Stacked PRs
-      - merge-queue
       tier: observed
       url: /providers/graphite-com/
-    - agent_band: agent-ready
-      agent_readiness: 33.6
-      apps:
-      - Grafana
-      - Redash
-      band: thin
-      in_catalog: true
-      kin_score: 37.6
-      mcp:
-        source: https://github.com/influxdata/influxdb3_mcp_server
-        status: verified
-      name: InfluxDB
-      slug: influxdb
-      sources:
-      - https://github.com/getredash/redash/tree/master/redash/query_runner
-      - https://github.com/grafana/grafana/tree/main/docs/sources/datasources
-      status: profiled
-      tags:
-      - Analytics
-      - Database
-      - Real-Time
-      - Time Series
-      tier: observed
-      url: /providers/influxdb/
     - agent_band: agent-aware
-      agent_readiness: 23.7
+      agent_readiness: 27.2
       apps:
       - Grafana
       - Redash
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.9
+      kin_score: 46.7
       mcp:
         source: https://github.com/prometheus/prometheus-mcp
         status: verified
@@ -6876,12 +6852,36 @@ stack:
       tier: observed
       url: /providers/prometheus-io/
     - agent_band: agent-ready
-      agent_readiness: 48.6
+      agent_readiness: 35.9
+      apps:
+      - Grafana
+      - Redash
+      band: developing
+      in_catalog: true
+      kin_score: 40.4
+      mcp:
+        source: https://github.com/influxdata/influxdb3_mcp_server
+        status: verified
+      name: InfluxDB
+      slug: influxdb
+      sources:
+      - https://github.com/getredash/redash/tree/master/redash/query_runner
+      - https://github.com/grafana/grafana/tree/main/docs/sources/datasources
+      status: profiled
+      tags:
+      - Analytics
+      - Database
+      - Real-Time
+      - Time Series
+      tier: observed
+      url: /providers/influxdb/
+    - agent_band: agent-ready
+      agent_readiness: 53.7
       apps:
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 80.0
+      kin_score: 80.5
       mcp:
         source: https://github.com/datadog-labs/mcp-server
         status: verified
@@ -6898,12 +6898,12 @@ stack:
       tier: observed
       url: /providers/datadog/
     - agent_band: agent-ready
-      agent_readiness: 37.2
+      agent_readiness: 38.1
       apps:
       - Grafana
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 66.4
+      kin_score: 69.3
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -6920,12 +6920,12 @@ stack:
       tier: observed
       url: /providers/google-cloud-monitoring/
     - agent_band: agent-aware
-      agent_readiness: 16.9
+      agent_readiness: 22.2
       apps:
       - Apache Superset
       band: developing
       in_catalog: true
-      kin_score: 44.5
+      kin_score: 46.1
       mcp:
         status: unchecked
       name: Parseable
@@ -6944,9 +6944,9 @@ stack:
       agent_readiness: 18.6
       apps:
       - Grafana
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.2
+      kin_score: 39.6
       mcp:
         status: none
       name: Zipkin
@@ -6967,7 +6967,7 @@ stack:
       - Grafana
       band: thin
       in_catalog: true
-      kin_score: 36.3
+      kin_score: 37.1
       mcp:
         source: https://github.com/jaegertracing/jaeger
         status: verified
@@ -6984,12 +6984,12 @@ stack:
       tier: observed
       url: /providers/jaeger/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 3.7
       apps:
       - Grafana
       band: thin
       in_catalog: true
-      kin_score: 34.0
+      kin_score: 34.2
       mcp:
         status: none
       name: Sensu
@@ -7010,7 +7010,7 @@ stack:
       - Redash
       band: thin
       in_catalog: true
-      kin_score: 30.8
+      kin_score: 30.7
       mcp:
         source: https://github.com/uptycslabs/juno-mcp-server
         status: verified
@@ -7027,33 +7027,12 @@ stack:
       tier: observed
       url: /providers/uptycs/
     - agent_band: agent-aware
-      agent_readiness: 19.3
+      agent_readiness: 12.7
       apps:
       - Apache Superset
       band: thin
       in_catalog: true
-      kin_score: 28.5
-      mcp:
-        status: unchecked
-      name: Apache IoTDB
-      slug: apache-iotdb
-      sources:
-      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
-      status: profiled
-      tags:
-      - Company
-      - Database
-      - IoT
-      - Time Series
-      tier: observed
-      url: /providers/apache-iotdb/
-    - agent_band: agent-aware
-      agent_readiness: 15.7
-      apps:
-      - Apache Superset
-      band: thin
-      in_catalog: true
-      kin_score: 28.0
+      kin_score: 29.6
       mcp:
         status: unchecked
       name: TDengine
@@ -7069,33 +7048,33 @@ stack:
       tier: observed
       url: /providers/tdengine/
     - agent_band: agent-aware
-      agent_readiness: 12.7
+      agent_readiness: 16.9
       apps:
-      - Grafana
-      band: emerging
+      - Apache Superset
+      band: thin
       in_catalog: true
-      kin_score: 20.1
+      kin_score: 29.4
       mcp:
         status: unchecked
-      name: OpenTSDB
-      slug: opentsdb
+      name: Apache IoTDB
+      slug: apache-iotdb
       sources:
-      - https://github.com/grafana/grafana/tree/main/docs/sources/datasources
+      - https://github.com/apache/superset/tree/master/superset/db_engine_specs
       status: profiled
       tags:
       - Company
-      - Monitoring
-      - Open Source
+      - Database
+      - IoT
       - Time Series
       tier: observed
-      url: /providers/opentsdb/
+      url: /providers/apache-iotdb/
     - agent_band: agent-aware
-      agent_readiness: 14.5
+      agent_readiness: 15.0
       apps:
       - Grafana
       band: emerging
       in_catalog: true
-      kin_score: 19.7
+      kin_score: 21.0
       mcp:
         status: unchecked
       name: Parca
@@ -7110,6 +7089,27 @@ stack:
       - eBPF
       tier: observed
       url: /providers/parca/
+    - agent_band: agent-aware
+      agent_readiness: 13.3
+      apps:
+      - Grafana
+      band: emerging
+      in_catalog: true
+      kin_score: 20.7
+      mcp:
+        status: unchecked
+      name: OpenTSDB
+      slug: opentsdb
+      sources:
+      - https://github.com/grafana/grafana/tree/main/docs/sources/datasources
+      status: profiled
+      tags:
+      - Company
+      - Monitoring
+      - Open Source
+      - Time Series
+      tier: observed
+      url: /providers/opentsdb/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -7145,12 +7145,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 43.8
+      agent_readiness: 47.3
       apps:
       - Microsoft Power BI
       band: exemplar
       in_catalog: true
-      kin_score: 85.6
+      kin_score: 85.8
       mcp:
         source: https://github.com/dynatrace-oss/dynatrace-mcp
         status: verified
@@ -7175,7 +7175,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Apache Superset
       - Grafana
@@ -7183,7 +7183,7 @@ stack:
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -7202,13 +7202,13 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 41.0
+      agent_readiness: 45.4
       apps:
       - Grafana
       - Redash
       band: exemplar
       in_catalog: true
-      kin_score: 67.1
+      kin_score: 71.1
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -7226,13 +7226,36 @@ stack:
       tier: observed
       url: /providers/google-chat/
     - agent_band: agent-ready
-      agent_readiness: 61.8
+      agent_readiness: 42.0
+      apps:
+      - Grafana
+      - Redash
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.4
+      mcp:
+        status: none
+      name: Microsoft Teams
+      slug: microsoft-teams
+      sources:
+      - https://github.com/getredash/redash/tree/master/redash/destinations
+      - https://github.com/grafana/alerting/tree/main/receivers
+      status: profiled
+      tags:
+      - Chat
+      - Collaboration
+      - Communications
+      - Microsoft Teams
+      tier: observed
+      url: /providers/microsoft-teams/
+    - agent_band: agent-ready
+      agent_readiness: 46.5
       apps:
       - Grafana
       - Redash
       band: strong
       in_catalog: true
-      kin_score: 66.1
+      kin_score: 65.0
       mcp:
         source: https://github.com/WebexSamples/webex-messaging-mcp-server
         status: verified
@@ -7250,36 +7273,13 @@ stack:
       tier: observed
       url: /providers/webex/
     - agent_band: agent-ready
-      agent_readiness: 30.5
-      apps:
-      - Grafana
-      - Redash
-      band: strong
-      in_catalog: true
-      kin_score: 65.1
-      mcp:
-        status: none
-      name: Microsoft Teams
-      slug: microsoft-teams
-      sources:
-      - https://github.com/getredash/redash/tree/master/redash/destinations
-      - https://github.com/grafana/alerting/tree/main/receivers
-      status: profiled
-      tags:
-      - Chat
-      - Collaboration
-      - Communications
-      - Microsoft Teams
-      tier: observed
-      url: /providers/microsoft-teams/
-    - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Grafana
       - Redash
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -7296,34 +7296,12 @@ stack:
       tier: observed
       url: /providers/discord/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 26.0
       apps:
       - Redash
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.0
-      mcp:
-        source: https://github.com/mattermost/mmctl-mcp
-        status: verified
-      name: Mattermost
-      slug: mattermost
-      sources:
-      - https://github.com/getredash/redash/tree/master/redash/destinations
-      status: profiled
-      tags:
-      - Collaboration
-      - Messaging
-      - Open Source
-      - Team Chat
-      tier: observed
-      url: /providers/mattermost/
-    - agent_band: agent-aware
-      agent_readiness: 20.9
-      apps:
-      - Redash
-      band: thin
-      in_catalog: true
-      kin_score: 30.1
+      kin_score: 54.2
       mcp:
         source: https://github.com/chatwork/chatwork-mcp-server
         status: verified
@@ -7339,13 +7317,35 @@ stack:
       - Productivity
       tier: observed
       url: /providers/chatwork/
+    - agent_band: agent-aware
+      agent_readiness: 27.3
+      apps:
+      - Redash
+      band: thin
+      in_catalog: true
+      kin_score: 38.6
+      mcp:
+        source: https://github.com/mattermost/mmctl-mcp
+        status: verified
+      name: Mattermost
+      slug: mattermost
+      sources:
+      - https://github.com/getredash/redash/tree/master/redash/destinations
+      status: profiled
+      tags:
+      - Collaboration
+      - Messaging
+      - Open Source
+      - Team Chat
+      tier: observed
+      url: /providers/mattermost/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Grafana
       band: minimal
       in_catalog: true
-      kin_score: 7.1
+      kin_score: 7.5
       mcp:
         source: https://github.com/open-dingtalk/dingtalk-mcp
         status: verified
@@ -7387,14 +7387,14 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Apache Superset
       - Microsoft Power BI
       - Redash
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -7411,12 +7411,12 @@ stack:
       tier: observed
       url: /providers/google-sheets/
     - agent_band: agent-ready
-      agent_readiness: 49.5
+      agent_readiness: 47.8
       apps:
       - Microsoft Power BI
       band: exemplar
       in_catalog: true
-      kin_score: 80.5
+      kin_score: 74.9
       mcp:
         status: unknown
       name: Quickbase
@@ -7431,35 +7431,13 @@ stack:
       - No-Code
       tier: declared
       url: /providers/quickbase/
-    - agent_band: agent-aware
-      agent_readiness: 20.7
+    - agent_band: agent-ready
+      agent_readiness: 36.2
       apps:
       - Microsoft Power BI
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 41.4
-      mcp:
-        source: https://github.com/smartsheet-platform/smar-mcp
-        status: verified
-      name: Smartsheet
-      slug: smartsheet
-      sources:
-      - https://learn.microsoft.com/en-us/power-query/connectors/
-      status: profiled
-      tags:
-      - Collaboration
-      - Productivity
-      - Project Management
-      - Work Management
-      tier: declared
-      url: /providers/smartsheet/
-    - agent_band: agent-aware
-      agent_readiness: 26.6
-      apps:
-      - Microsoft Power BI
-      band: thin
-      in_catalog: true
-      kin_score: 33.6
+      kin_score: 62.8
       mcp:
         source: https://help.zoho.com/portal/en/kb/creator/developer-guide/agents/articles/zoho-creator-mcp
         status: verified
@@ -7475,6 +7453,28 @@ stack:
       - No-Code
       tier: declared
       url: /providers/zoho-creator/
+    - agent_band: agent-aware
+      agent_readiness: 20.7
+      apps:
+      - Microsoft Power BI
+      band: developing
+      in_catalog: true
+      kin_score: 43.0
+      mcp:
+        source: https://github.com/smartsheet-platform/smar-mcp
+        status: verified
+      name: Smartsheet
+      slug: smartsheet
+      sources:
+      - https://learn.microsoft.com/en-us/power-query/connectors/
+      status: profiled
+      tags:
+      - Collaboration
+      - Productivity
+      - Project Management
+      - Work Management
+      tier: declared
+      url: /providers/smartsheet/
   - capability:
       attribution: Turbo EA
       id: BC-4220.30
@@ -7484,13 +7484,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 54.4
+      agent_readiness: 62.5
       apps:
       - Grafana
       - Redash
       band: developing
       in_catalog: true
-      kin_score: 52.1
+      kin_score: 53.7
       mcp:
         source: https://github.com/PagerDuty/pagerduty-mcp-server
         status: verified
@@ -7513,7 +7513,7 @@ stack:
       - Grafana
       band: developing
       in_catalog: true
-      kin_score: 48.6
+      kin_score: 49.1
       mcp:
         status: none
       name: Opsgenie
@@ -7528,13 +7528,13 @@ stack:
       - On-Call
       tier: observed
       url: /providers/opsgenie/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-ready
+      agent_readiness: 34.3
       apps:
       - Grafana
-      band: emerging
+      band: developing
       in_catalog: true
-      kin_score: 18.1
+      kin_score: 47.4
       mcp:
         status: none
       name: Splunk On-Call (VictorOps)
@@ -7558,12 +7558,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 47.0
+      agent_readiness: 46.8
       apps:
       - Grafana
       band: exemplar
       in_catalog: true
-      kin_score: 71.3
+      kin_score: 71.5
       mcp:
         source: https://github.com/line/line-bot-mcp-server
         status: verified
@@ -7580,12 +7580,12 @@ stack:
       tier: observed
       url: /providers/line/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 25.6
       apps:
       - Grafana
       band: strong
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 56.9
       mcp:
         status: none
       name: Telegram
@@ -7606,7 +7606,7 @@ stack:
       - Grafana
       band: thin
       in_catalog: true
-      kin_score: 30.7
+      kin_score: 31.4
       mcp:
         status: none
       name: Threema
@@ -7630,12 +7630,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.7
+      agent_readiness: 33.0
       apps:
       - Grafana
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 66.4
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -7657,7 +7657,7 @@ stack:
       - Grafana
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 27.9
       mcp:
         status: none
       name: Pushover
@@ -7681,12 +7681,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Redash
       band: emerging
       in_catalog: true
-      kin_score: 11.9
+      kin_score: 12.1
       mcp:
         status: unchecked
       name: Yandex Disk
@@ -7710,12 +7710,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.6
+      agent_readiness: 27.9
       apps:
       - Microsoft Power BI
       band: thin
       in_catalog: true
-      kin_score: 37.1
+      kin_score: 38.7
       mcp:
         status: none
       name: SparkPost
@@ -7738,13 +7738,13 @@ stack:
       url: /capabilities/it-application-management/
       via_parent: IT Application Management
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 27.8
+    - agent_band: agent-ready
+      agent_readiness: 28.9
       apps:
       - Grafana
       band: developing
       in_catalog: true
-      kin_score: 51.4
+      kin_score: 52.3
       mcp:
         status: none
       name: Apache Kafka
@@ -7771,7 +7771,7 @@ summary:
     unchecked: 25
     verified: 73
   mcp_verified: 73
-  mean_kin_score: 47.9
+  mean_kin_score: 50.9
   observed: 110
   queued: 8
   reference_apps: 7

@@ -265,10 +265,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.9
+    agent_readiness: 72.5
     band: exemplar
     in_catalog: true
-    kin_score: 76.1
+    kin_score: 84.5
     mcp: &id001
       source: https://github.com/adobe/cq-quickstart-mcp-server
       status: verified
@@ -296,21 +296,21 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
-    band: developing
+    agent_readiness: 72.5
+    band: exemplar
     in_catalog: true
-    kin_score: 53.7
-    mcp: &id003
-      source: https://blog.developer.adobe.com/en/publish/2025/09/introducing-the-adobe-express-add-on-dev-mcp-server-beta
-      status: documented
-    slug: adobe-creative-cloud
+    kin_score: 84.5
+    mcp:
+      source: https://github.com/adobe/cq-quickstart-mcp-server
+      status: verified
+    slug: adobe
     status: profiled
-    tags: &id004
-    - Artificial Intelligence
-    - Cloud
-    - Creative
-    - Design
-    url: /providers/adobe-creative-cloud/
+    tags:
+    - Adobe
+    - Analytics
+    - E-Signature
+    - Fortune 1000
+    url: /providers/adobe/
   layer: domain
   name: Adobe Creative Cloud
   provider: adobe-creative-cloud
@@ -330,13 +330,13 @@ integrations:
     agent_readiness: 21.4
     band: thin
     in_catalog: true
-    kin_score: 28.0
-    mcp: &id005
+    kin_score: 29.3
+    mcp: &id003
       source: https://github.com/adobe/cq-quickstart-mcp-server
       status: verified
     slug: adobe-experience-manager
     status: profiled
-    tags: &id006
+    tags: &id004
     - Content Management
     - Digital Asset Management
     - Enterprise CMS
@@ -358,16 +358,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.0
+    agent_readiness: 57.9
     band: exemplar
     in_catalog: true
-    kin_score: 70.2
-    mcp: &id007
+    kin_score: 68.5
+    mcp: &id005
       source: https://experienceleague.adobe.com/en/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview
       status: verified
     slug: workfront
     status: profiled
-    tags: &id008
+    tags: &id006
     - Company
     - Marketing Operations
     - Project Management
@@ -392,13 +392,13 @@ integrations:
     agent_readiness: 22.7
     band: developing
     in_catalog: true
-    kin_score: 42.3
-    mcp: &id009
+    kin_score: 43.6
+    mcp: &id007
       source: https://api.akeneo.com/mcp/overview.html
       status: verified
     slug: akeneo
     status: profiled
-    tags: &id010
+    tags: &id008
     - Catalog Management
     - Commerce
     - Product Data
@@ -420,16 +420,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 55.3
+    agent_readiness: 58.8
     band: exemplar
     in_catalog: true
-    kin_score: 72.5
-    mcp: &id011
+    kin_score: 79.6
+    mcp: &id009
       source: https://developers.asana.com/docs/using-asanas-mcp-server
       status: verified
     slug: asana
     status: profiled
-    tags: &id012
+    tags: &id010
     - Collaboration
     - Productivity
     - Project
@@ -451,15 +451,15 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
-    mcp: &id013
+    kin_score: 71.6
+    mcp: &id011
       status: none
     slug: microsoft-entra
     status: profiled
-    tags: &id014
+    tags: &id012
     - Authentication
     - Azure AD
     - Entra
@@ -481,16 +481,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 63.1
+    agent_readiness: 65.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.9
-    mcp: &id015
+    kin_score: 67.0
+    mcp: &id013
       source: https://github.com/bloomreach/loomi-alpha-mcp-google-adk
       status: documented
     slug: bloomreach
     status: profiled
-    tags: &id016
+    tags: &id014
     - Digital Commerce
     - Merchandising
     - Recommendations
@@ -512,15 +512,15 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.9
+    agent_readiness: 46.6
     band: exemplar
     in_catalog: true
-    kin_score: 77.9
-    mcp: &id017
+    kin_score: 75.4
+    mcp: &id015
       status: none
     slug: bynder
     status: profiled
-    tags: &id018
+    tags: &id016
     - Brand Management
     - Content Management
     - Digital Asset Management
@@ -542,16 +542,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 70.0
+    agent_readiness: 72.2
     band: exemplar
     in_catalog: true
-    kin_score: 87.3
-    mcp: &id019
+    kin_score: 84.6
+    mcp: &id017
       source: https://www.canva.dev/docs/mcp/
       status: verified
     slug: canva
     status: profiled
-    tags: &id020
+    tags: &id018
     - Application
     - Automation
     - Brand Management
@@ -576,12 +576,12 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.8
-    mcp: &id021
+    kin_score: 13.1
+    mcp: &id019
       status: unchecked
     slug: celum
     status: profiled
-    tags: &id022
+    tags: &id020
     - Artificial Intelligence
     - Company
     - Content Management
@@ -603,16 +603,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
-    band: strong
+    agent_readiness: 51.9
+    band: exemplar
     in_catalog: true
-    kin_score: 64.0
-    mcp: &id023
+    kin_score: 66.6
+    mcp: &id021
       source: https://mcp.ci-hub.com/.well-known/oauth-protected-resource
       status: verified
     slug: ci-hub
     status: profiled
-    tags: &id024
+    tags: &id022
     - Company
     - Content Management
     - Digital Asset Management
@@ -634,16 +634,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 55.2
+    agent_readiness: 55.8
     band: developing
     in_catalog: true
-    kin_score: 43.9
-    mcp: &id025
+    kin_score: 44.8
+    mcp: &id023
       source: https://github.com/contentful/contentful-mcp-server
       status: verified
     slug: contentful
     status: profiled
-    tags: &id026
+    tags: &id024
     - CMS
     - Content
     - Content Management
@@ -665,16 +665,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 30.4
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
-    mcp: &id027
+    kin_score: 74.4
+    mcp: &id025
       source: https://registry.npmjs.org/@contentstack/mcp
       status: verified
     slug: contentstack
     status: profiled
-    tags: &id028
+    tags: &id026
     - Content Delivery
     - Content Management
     - Digital Experience
@@ -696,16 +696,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
-    band: developing
+    agent_readiness: 67.7
+    band: exemplar
     in_catalog: true
-    kin_score: 45.9
-    mcp: &id029
+    kin_score: 71.1
+    mcp: &id027
       source: https://help.dropbox.com/integrations/connect-dropbox-mcp-server
       status: verified
     slug: dropbox
     status: profiled
-    tags: &id030
+    tags: &id028
     - Cloud Storage
     - Collaboration
     - Documents
@@ -727,15 +727,15 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.3
-    band: developing
+    agent_readiness: 45.8
+    band: strong
     in_catalog: true
-    kin_score: 53.9
-    mcp: &id031
+    kin_score: 56.2
+    mcp: &id029
       status: none
     slug: drupal
     status: profiled
-    tags: &id032
+    tags: &id030
     - CMS
     - Content Management
     - JSON:API
@@ -757,16 +757,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 59.2
+    agent_readiness: 61.3
     band: exemplar
     in_catalog: true
-    kin_score: 75.1
-    mcp: &id033
+    kin_score: 76.7
+    mcp: &id031
       source: https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server
       status: verified
     slug: figma
     status: profiled
-    tags: &id034
+    tags: &id032
     - Collaboration
     - Design
     - Graphics
@@ -788,16 +788,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 32.5
     band: strong
     in_catalog: true
-    kin_score: 54.9
-    mcp: &id035
+    kin_score: 55.8
+    mcp: &id033
       source: https://developer.gettyimages.com/mcp/
       status: verified
     slug: getty-images
     status: profiled
-    tags: &id036
+    tags: &id034
     - Image
     - Media
     - Photos
@@ -819,16 +819,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 46.6
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
-    mcp: &id037
+    kin_score: 74.7
+    mcp: &id035
       source: https://github.com/gemini-cli-extensions/workspace
       status: verified
     slug: google-workspace
     status: profiled
-    tags: &id038
+    tags: &id036
     - Calendar
     - Collaboration
     - Email
@@ -853,13 +853,13 @@ integrations:
     agent_readiness: 29.2
     band: developing
     in_catalog: true
-    kin_score: 45.6
-    mcp: &id039
+    kin_score: 43.9
+    mcp: &id037
       source: https://mcp.highspot.com/mcp
       status: verified
     slug: highspot
     status: profiled
-    tags: &id040
+    tags: &id038
     - CRM Integration
     - Content Management
     - Pitch Analytics
@@ -884,12 +884,12 @@ integrations:
     agent_readiness: 48.8
     band: exemplar
     in_catalog: true
-    kin_score: 72.8
-    mcp: &id041
+    kin_score: 73.0
+    mcp: &id039
       status: none
     slug: hootsuite
     status: profiled
-    tags: &id042
+    tags: &id040
     - Content Scheduling
     - Marketing
     - Social Media
@@ -911,16 +911,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.0
+    agent_readiness: 57.2
     band: exemplar
     in_catalog: true
-    kin_score: 91.9
-    mcp: &id043
+    kin_score: 94.3
+    mcp: &id041
       source: https://developers.hubspot.com/mcp
       status: verified
     slug: hubspot
     status: profiled
-    tags: &id044
+    tags: &id042
     - Analytics
     - CRM
     - Commerce
@@ -942,15 +942,15 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.6
+    agent_readiness: 38.1
     band: exemplar
     in_catalog: true
-    kin_score: 67.8
-    mcp: &id045
+    kin_score: 69.0
+    mcp: &id043
       status: none
     slug: instagram
     status: profiled
-    tags: &id046
+    tags: &id044
     - Instagram
     - Meta
     - Photos
@@ -972,16 +972,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.5
+    agent_readiness: 36.2
     band: developing
     in_catalog: true
-    kin_score: 51.0
-    mcp: &id047
+    kin_score: 49.9
+    mcp: &id045
       source: https://developers.intercom.com/docs/guides/mcp
       status: verified
     slug: intercom
     status: profiled
-    tags: &id048
+    tags: &id046
     - Artificial Intelligence
     - Conversational AI
     - Customer Service
@@ -1003,16 +1003,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 64.4
+    agent_readiness: 68.0
     band: exemplar
     in_catalog: true
-    kin_score: 82.4
-    mcp: &id049
+    kin_score: 91.0
+    mcp: &id047
       source: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
       status: verified
     slug: jira
     status: profiled
-    tags: &id050
+    tags: &id048
     - Agile
     - ITSM
     - Issue Tracking
@@ -1037,12 +1037,12 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 18.4
-    mcp: &id051
+    kin_score: 18.5
+    mcp: &id049
       status: none
     slug: loom
     status: profiled
-    tags: &id052
+    tags: &id050
     - Async
     - Communications
     - Productivity
@@ -1064,16 +1064,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_readiness: 42.5
     band: exemplar
     in_catalog: true
-    kin_score: 76.1
-    mcp: &id053
+    kin_score: 75.5
+    mcp: &id051
       source: https://github.com/microsoft/mcp
       status: verified
     slug: microsoft-365
     status: profiled
-    tags: &id054
+    tags: &id052
     - Calendar
     - Collaboration
     - Email
@@ -1095,16 +1095,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.3
+    agent_readiness: 36.5
     band: strong
     in_catalog: true
-    kin_score: 60.9
-    mcp: &id055
+    kin_score: 63.7
+    mcp: &id053
       source: https://github.com/microsoft/mcp
       status: verified
     slug: sharepoint
     status: profiled
-    tags: &id056
+    tags: &id054
     - Collaboration
     - Document Management
     - Enterprise Content Management
@@ -1126,16 +1126,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.3
+    agent_readiness: 54.1
     band: thin
     in_catalog: true
-    kin_score: 32.2
-    mcp: &id057
+    kin_score: 34.1
+    mcp: &id055
       source: https://github.com/mondaycom/mcp
       status: verified
     slug: monday-com
     status: profiled
-    tags: &id058
+    tags: &id056
     - Automation
     - CRM
     - GraphQL
@@ -1157,15 +1157,15 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.0
+    agent_readiness: 29.9
     band: thin
     in_catalog: true
-    kin_score: 29.4
-    mcp: &id059
+    kin_score: 28.7
+    mcp: &id057
       status: unchecked
     slug: monotype
     status: profiled
-    tags: &id060
+    tags: &id058
     - Creative Services
     - Font Management
     - Fonts
@@ -1187,16 +1187,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.1
+    agent_readiness: 46.9
     band: exemplar
     in_catalog: true
-    kin_score: 81.8
-    mcp: &id061
+    kin_score: 79.3
+    mcp: &id059
       source: https://developer.okta.com/docs/concepts/mcp-server/
       status: verified
     slug: okta
     status: profiled
-    tags: &id062
+    tags: &id060
     - Identity
     - Okta
     - SSO
@@ -1221,13 +1221,13 @@ integrations:
     agent_readiness: 24.3
     band: thin
     in_catalog: true
-    kin_score: 29.5
-    mcp: &id063
+    kin_score: 31.1
+    mcp: &id061
       source: https://github.com/onelogin/onelogin-mcp
       status: verified
     slug: onelogin
     status: profiled
-    tags: &id064
+    tags: &id062
     - Identity
     - Identity and Access Management
     - Multi-Factor Authentication
@@ -1249,16 +1249,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 61.6
+    agent_readiness: 62.8
     band: exemplar
     in_catalog: true
-    kin_score: 78.1
-    mcp: &id065
+    kin_score: 78.6
+    mcp: &id063
       source: https://support.optimizely.com/hc/en-us/articles/45320607594893
       status: documented
     slug: optimizely
     status: profiled
-    tags: &id066
+    tags: &id064
     - A/B Testing
     - Content Management
     - Customer Data
@@ -1280,15 +1280,15 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 52.3
+    agent_readiness: 54.1
     band: exemplar
     in_catalog: true
-    kin_score: 77.6
-    mcp: &id067
+    kin_score: 76.8
+    mcp: &id065
       status: none
     slug: salesforce-marketing-cloud
     status: profiled
-    tags: &id068
+    tags: &id066
     - Automation
     - Content Management
     - Customer Journey
@@ -1310,16 +1310,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 49.5
+    agent_readiness: 50.7
     band: strong
     in_catalog: true
-    kin_score: 65.8
-    mcp: &id069
+    kin_score: 66.1
+    mcp: &id067
       source: https://www.salsify.com/press-release-salsify-unveils-salsifyiq-first-pxm-intelligence-layer-for-agentic-commerce
       status: documented
     slug: salsify
     status: profiled
-    tags: &id070
+    tags: &id068
     - Company
     - Digital Asset Management
     - Product Experience Management
@@ -1341,16 +1341,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
-    mcp: &id071
+    kin_score: 85.0
+    mcp: &id069
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
     slug: shopify
     status: profiled
-    tags: &id072
+    tags: &id070
     - Commerce
     - E-Commerce
     - Payments
@@ -1372,16 +1372,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.3
-    band: exemplar
+    agent_readiness: 46.0
+    band: strong
     in_catalog: true
-    kin_score: 70.5
-    mcp: &id073
+    kin_score: 66.5
+    mcp: &id071
       source: https://developer.showpad.com/news/mcp-tools
       status: verified
     slug: showpad
     status: profiled
-    tags: &id074
+    tags: &id072
     - Buyer Engagement
     - Content Management
     - Sales Coaching
@@ -1406,12 +1406,12 @@ integrations:
     agent_readiness: 29.6
     band: developing
     in_catalog: true
-    kin_score: 42.6
-    mcp: &id075
+    kin_score: 44.0
+    mcp: &id073
       status: none
     slug: shutterstock
     status: profiled
-    tags: &id076
+    tags: &id074
     - Image
     - Media
     - Photos
@@ -1432,17 +1432,17 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.2
+    agent_band: agent-ready
+    agent_readiness: 30.5
     band: thin
     in_catalog: true
-    kin_score: 32.6
-    mcp: &id077
+    kin_score: 33.2
+    mcp: &id075
       source: https://www.sitecore.com/platform/use-cases/connect-ai-assistants-with-mcp
       status: verified
     slug: sitecore
     status: profiled
-    tags: &id078
+    tags: &id076
     - Content Management
     - Customer Data Platform
     - Headless CMS
@@ -1462,16 +1462,16 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.3
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 33.1
+    band: developing
     in_catalog: true
-    kin_score: 38.4
-    mcp: &id079
+    kin_score: 40.4
+    mcp: &id077
       status: unknown
     slug: sitefinity-cms
     status: profiled
-    tags: &id080
+    tags: &id078
     - .NET
     - Content Management
     - Headless CMS
@@ -1492,17 +1492,17 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 3.5
+    agent_band: agent-aware
+    agent_readiness: 6.7
     band: emerging
     in_catalog: true
-    kin_score: 18.0
-    mcp: &id081
+    kin_score: 19.3
+    mcp: &id079
       source: https://github.com/sketch-hq/sketch-mcp-bundle
       status: verified
     slug: sketch
     status: profiled
-    tags: &id082
+    tags: &id080
     - Collaboration
     - Design
     - Prototyping
@@ -1524,16 +1524,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
-    mcp: &id083
+    kin_score: 81.2
+    mcp: &id081
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
     slug: slack
     status: profiled
-    tags: &id084
+    tags: &id082
     - Bots
     - Chat
     - Collaboration
@@ -1554,17 +1554,17 @@ integrations:
     via_parent: Digital Marketing Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.0
+    agent_band: agent-ready
+    agent_readiness: 30.9
     band: developing
     in_catalog: true
-    kin_score: 46.3
-    mcp: &id085
+    kin_score: 46.2
+    mcp: &id083
       source: https://mcp.sprinklr.com/mcp
       status: verified
     slug: sprinklr
     status: profiled
-    tags: &id086
+    tags: &id084
     - Customer Experience
     - Customer Service
     - Marketing
@@ -1586,16 +1586,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 42.4
     band: strong
     in_catalog: true
-    kin_score: 55.1
-    mcp: &id087
+    kin_score: 57.6
+    mcp: &id085
       source: https://github.com/storyblok/mcp-server
       status: verified
     slug: storyblok
     status: profiled
-    tags: &id088
+    tags: &id086
     - CMS
     - Content Delivery
     - Content Management
@@ -1616,17 +1616,17 @@ integrations:
     via_parent: IT Application Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.7
+    agent_band: agent-ready
+    agent_readiness: 31.0
     band: strong
     in_catalog: true
-    kin_score: 57.5
-    mcp: &id089
+    kin_score: 60.4
+    mcp: &id087
       source: https://www.templafy.com/
       status: verified
     slug: templafy
     status: profiled
-    tags: &id090
+    tags: &id088
     - Company
     - Content Management
     - Document Generation
@@ -1648,16 +1648,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 60.3
+    agent_readiness: 60.6
     band: exemplar
     in_catalog: true
-    kin_score: 89.5
-    mcp: &id091
+    kin_score: 86.9
+    mcp: &id089
       source: https://docs.tray.ai/
       status: documented
     slug: tray-ai
     status: profiled
-    tags: &id092
+    tags: &id090
     - AI Agents
     - Automation
     - Integration
@@ -1679,16 +1679,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.8
+    agent_readiness: 30.3
     band: exemplar
     in_catalog: true
-    kin_score: 74.8
-    mcp: &id093
+    kin_score: 76.0
+    mcp: &id091
       source: https://github.com/atlassian/trello-mcp-server
       status: verified
     slug: trello
     status: profiled
-    tags: &id094
+    tags: &id092
     - Collaboration
     - Kanban
     - Project Management
@@ -1713,12 +1713,12 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
-    mcp: &id095
+    kin_score: 43.4
+    mcp: &id093
       status: none
     slug: segment
     status: profiled
-    tags: &id096
+    tags: &id094
     - CDP
     - Company
     - Customer Data Platform
@@ -1740,15 +1740,15 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.1
+    agent_readiness: 24.4
     band: thin
     in_catalog: true
-    kin_score: 36.5
-    mcp: &id097
+    kin_score: 39.3
+    mcp: &id095
       status: none
     slug: typo3
     status: profiled
-    tags: &id098
+    tags: &id096
     - CMS
     - Content Management
     - Enterprise
@@ -1773,13 +1773,13 @@ integrations:
     agent_readiness: 47.8
     band: thin
     in_catalog: true
-    kin_score: 37.6
-    mcp: &id099
+    kin_score: 38.1
+    mcp: &id097
       source: https://developer.vimeo.com/api/mcp-server
       status: documented
     slug: vimeo
     status: profiled
-    tags: &id100
+    tags: &id098
     - Live Streaming
     - Streaming
     - Video
@@ -1801,16 +1801,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.5
+    agent_readiness: 61.2
     band: strong
     in_catalog: true
-    kin_score: 60.5
-    mcp: &id101
+    kin_score: 60.7
+    mcp: &id099
       source: https://developers.webflow.com/mcp/reference/overview
       status: verified
     slug: webflow
     status: profiled
-    tags: &id102
+    tags: &id100
     - CMS
     - E-Commerce
     - No-Code
@@ -1832,16 +1832,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.9
+    agent_readiness: 31.6
     band: developing
     in_catalog: true
-    kin_score: 46.6
-    mcp: &id103
+    kin_score: 46.9
+    mcp: &id101
       source: https://github.com/WordPress/mcp-adapter
       status: verified
     slug: wordpress
     status: profiled
-    tags: &id104
+    tags: &id102
     - CMS
     - Content Management
     - Open Source
@@ -1863,16 +1863,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.6
+    agent_readiness: 44.1
     band: developing
     in_catalog: true
-    kin_score: 50.0
-    mcp: &id105
+    kin_score: 53.2
+    mcp: &id103
       source: https://github.com/wrike/datahub-mcp
       status: verified
     slug: wrike
     status: profiled
-    tags: &id106
+    tags: &id104
     - Collaboration
     - Productivity
     - Project Management
@@ -1894,15 +1894,15 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.4
+    agent_readiness: 40.9
     band: strong
     in_catalog: true
-    kin_score: 65.4
-    mcp: &id107
+    kin_score: 66.0
+    mcp: &id105
       status: none
     slug: youtube
     status: profiled
-    tags: &id108
+    tags: &id106
     - Google
     - Media
     - Video
@@ -1924,16 +1924,16 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
-    mcp: &id109
+    kin_score: 71.7
+    mcp: &id107
       source: https://zapier.com/mcp
       status: verified
     slug: zapier
     status: profiled
-    tags: &id110
+    tags: &id108
     - Integration
     - Workflow Automation
     - Zapier
@@ -1953,609 +1953,598 @@ noindex: false
 permalink: /applications/digital-asset-management/frontify/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 62.9
+  agent_readiness: 72.5
   band: exemplar
   in_catalog: true
-  kin_score: 76.1
+  kin_score: 84.5
   mcp: *id001
   name: Adobe
   slug: adobe
   status: profiled
   tags: *id002
   url: /providers/adobe/
-- agent_band: agent-ready
-  agent_readiness: 34.7
-  band: developing
-  in_catalog: true
-  kin_score: 53.7
-  mcp: *id003
-  name: Adobe Creative Cloud
-  slug: adobe-creative-cloud
-  status: profiled
-  tags: *id004
-  url: /providers/adobe-creative-cloud/
 - agent_band: agent-aware
   agent_readiness: 21.4
   band: thin
   in_catalog: true
-  kin_score: 28.0
-  mcp: *id005
+  kin_score: 29.3
+  mcp: *id003
   name: Adobe Experience Manager
   slug: adobe-experience-manager
   status: profiled
-  tags: *id006
+  tags: *id004
   url: /providers/adobe-experience-manager/
 - agent_band: agent-ready
-  agent_readiness: 58.0
+  agent_readiness: 57.9
   band: exemplar
   in_catalog: true
-  kin_score: 70.2
-  mcp: *id007
+  kin_score: 68.5
+  mcp: *id005
   name: Adobe Workfront
   slug: workfront
   status: profiled
-  tags: *id008
+  tags: *id006
   url: /providers/workfront/
 - agent_band: agent-aware
   agent_readiness: 22.7
   band: developing
   in_catalog: true
-  kin_score: 42.3
-  mcp: *id009
+  kin_score: 43.6
+  mcp: *id007
   name: Akeneo
   slug: akeneo
   status: profiled
-  tags: *id010
+  tags: *id008
   url: /providers/akeneo/
 - agent_band: agent-ready
-  agent_readiness: 55.3
+  agent_readiness: 58.8
   band: exemplar
   in_catalog: true
-  kin_score: 72.5
-  mcp: *id011
+  kin_score: 79.6
+  mcp: *id009
   name: Asana
   slug: asana
   status: profiled
-  tags: *id012
+  tags: *id010
   url: /providers/asana/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
-  mcp: *id013
+  kin_score: 71.6
+  mcp: *id011
   name: Azure Active Directory / Microsoft Entra ID
   slug: microsoft-entra
   status: profiled
-  tags: *id014
+  tags: *id012
   url: /providers/microsoft-entra/
 - agent_band: agent-ready
-  agent_readiness: 63.1
+  agent_readiness: 65.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.9
-  mcp: *id015
+  kin_score: 67.0
+  mcp: *id013
   name: Bloomreach
   slug: bloomreach
   status: profiled
-  tags: *id016
+  tags: *id014
   url: /providers/bloomreach/
 - agent_band: agent-ready
-  agent_readiness: 40.9
+  agent_readiness: 46.6
   band: exemplar
   in_catalog: true
-  kin_score: 77.9
-  mcp: *id017
+  kin_score: 75.4
+  mcp: *id015
   name: Bynder
   slug: bynder
   status: profiled
-  tags: *id018
+  tags: *id016
   url: /providers/bynder/
 - agent_band: agent-native
-  agent_readiness: 70.0
+  agent_readiness: 72.2
   band: exemplar
   in_catalog: true
-  kin_score: 87.3
-  mcp: *id019
+  kin_score: 84.6
+  mcp: *id017
   name: Canva
   slug: canva
   status: profiled
-  tags: *id020
+  tags: *id018
   url: /providers/canva/
 - agent_band: human-only
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.8
-  mcp: *id021
+  kin_score: 13.1
+  mcp: *id019
   name: CELUM
   slug: celum
   status: profiled
-  tags: *id022
+  tags: *id020
   url: /providers/celum/
 - agent_band: agent-ready
-  agent_readiness: 50.2
-  band: strong
+  agent_readiness: 51.9
+  band: exemplar
   in_catalog: true
-  kin_score: 64.0
-  mcp: *id023
+  kin_score: 66.6
+  mcp: *id021
   name: CI HUB
   slug: ci-hub
   status: profiled
-  tags: *id024
+  tags: *id022
   url: /providers/ci-hub/
 - agent_band: agent-ready
-  agent_readiness: 55.2
+  agent_readiness: 55.8
   band: developing
   in_catalog: true
-  kin_score: 43.9
-  mcp: *id025
+  kin_score: 44.8
+  mcp: *id023
   name: Contentful
   slug: contentful
   status: profiled
-  tags: *id026
+  tags: *id024
   url: /providers/contentful/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 30.4
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
-  mcp: *id027
+  kin_score: 74.4
+  mcp: *id025
   name: Contentstack
   slug: contentstack
   status: profiled
-  tags: *id028
+  tags: *id026
   url: /providers/contentstack/
 - agent_band: agent-ready
-  agent_readiness: 44.8
-  band: developing
+  agent_readiness: 67.7
+  band: exemplar
   in_catalog: true
-  kin_score: 45.9
-  mcp: *id029
+  kin_score: 71.1
+  mcp: *id027
   name: Dropbox
   slug: dropbox
   status: profiled
-  tags: *id030
+  tags: *id028
   url: /providers/dropbox/
 - agent_band: agent-ready
-  agent_readiness: 44.3
-  band: developing
+  agent_readiness: 45.8
+  band: strong
   in_catalog: true
-  kin_score: 53.9
-  mcp: *id031
+  kin_score: 56.2
+  mcp: *id029
   name: Drupal
   slug: drupal
   status: profiled
-  tags: *id032
+  tags: *id030
   url: /providers/drupal/
 - agent_band: agent-ready
-  agent_readiness: 59.2
+  agent_readiness: 61.3
   band: exemplar
   in_catalog: true
-  kin_score: 75.1
-  mcp: *id033
+  kin_score: 76.7
+  mcp: *id031
   name: Figma
   slug: figma
   status: profiled
-  tags: *id034
+  tags: *id032
   url: /providers/figma/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 32.5
   band: strong
   in_catalog: true
-  kin_score: 54.9
-  mcp: *id035
+  kin_score: 55.8
+  mcp: *id033
   name: Getty Images
   slug: getty-images
   status: profiled
-  tags: *id036
+  tags: *id034
   url: /providers/getty-images/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 46.6
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
-  mcp: *id037
+  kin_score: 74.7
+  mcp: *id035
   name: Google Workspace
   slug: google-workspace
   status: profiled
-  tags: *id038
+  tags: *id036
   url: /providers/google-workspace/
 - agent_band: agent-ready
   agent_readiness: 29.2
   band: developing
   in_catalog: true
-  kin_score: 45.6
-  mcp: *id039
+  kin_score: 43.9
+  mcp: *id037
   name: Highspot
   slug: highspot
   status: profiled
-  tags: *id040
+  tags: *id038
   url: /providers/highspot/
 - agent_band: agent-ready
   agent_readiness: 48.8
   band: exemplar
   in_catalog: true
-  kin_score: 72.8
-  mcp: *id041
+  kin_score: 73.0
+  mcp: *id039
   name: Hootsuite
   slug: hootsuite
   status: profiled
-  tags: *id042
+  tags: *id040
   url: /providers/hootsuite/
 - agent_band: agent-ready
-  agent_readiness: 52.0
+  agent_readiness: 57.2
   band: exemplar
   in_catalog: true
-  kin_score: 91.9
-  mcp: *id043
+  kin_score: 94.3
+  mcp: *id041
   name: HubSpot
   slug: hubspot
   status: profiled
-  tags: *id044
+  tags: *id042
   url: /providers/hubspot/
 - agent_band: agent-ready
-  agent_readiness: 38.6
+  agent_readiness: 38.1
   band: exemplar
   in_catalog: true
-  kin_score: 67.8
-  mcp: *id045
+  kin_score: 69.0
+  mcp: *id043
   name: Instagram
   slug: instagram
   status: profiled
-  tags: *id046
+  tags: *id044
   url: /providers/instagram/
 - agent_band: agent-ready
-  agent_readiness: 32.5
+  agent_readiness: 36.2
   band: developing
   in_catalog: true
-  kin_score: 51.0
-  mcp: *id047
+  kin_score: 49.9
+  mcp: *id045
   name: Intercom
   slug: intercom
   status: profiled
-  tags: *id048
+  tags: *id046
   url: /providers/intercom/
 - agent_band: agent-ready
-  agent_readiness: 64.4
+  agent_readiness: 68.0
   band: exemplar
   in_catalog: true
-  kin_score: 82.4
-  mcp: *id049
+  kin_score: 91.0
+  mcp: *id047
   name: Jira
   slug: jira
   status: profiled
-  tags: *id050
+  tags: *id048
   url: /providers/jira/
 - agent_band: human-only
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 18.4
-  mcp: *id051
+  kin_score: 18.5
+  mcp: *id049
   name: Loom
   slug: loom
   status: profiled
-  tags: *id052
+  tags: *id050
   url: /providers/loom/
 - agent_band: agent-ready
-  agent_readiness: 36.3
+  agent_readiness: 42.5
   band: exemplar
   in_catalog: true
-  kin_score: 76.1
-  mcp: *id053
+  kin_score: 75.5
+  mcp: *id051
   name: Microsoft 365
   slug: microsoft-365
   status: profiled
-  tags: *id054
+  tags: *id052
   url: /providers/microsoft-365/
 - agent_band: agent-ready
-  agent_readiness: 32.3
+  agent_readiness: 36.5
   band: strong
   in_catalog: true
-  kin_score: 60.9
-  mcp: *id055
+  kin_score: 63.7
+  mcp: *id053
   name: Microsoft SharePoint
   slug: sharepoint
   status: profiled
-  tags: *id056
+  tags: *id054
   url: /providers/sharepoint/
 - agent_band: agent-ready
-  agent_readiness: 50.3
+  agent_readiness: 54.1
   band: thin
   in_catalog: true
-  kin_score: 32.2
-  mcp: *id057
+  kin_score: 34.1
+  mcp: *id055
   name: monday.com
   slug: monday-com
   status: profiled
-  tags: *id058
+  tags: *id056
   url: /providers/monday-com/
 - agent_band: agent-ready
-  agent_readiness: 29.0
+  agent_readiness: 29.9
   band: thin
   in_catalog: true
-  kin_score: 29.4
-  mcp: *id059
+  kin_score: 28.7
+  mcp: *id057
   name: Monotype
   slug: monotype
   status: profiled
-  tags: *id060
+  tags: *id058
   url: /providers/monotype/
 - agent_band: agent-ready
-  agent_readiness: 47.1
+  agent_readiness: 46.9
   band: exemplar
   in_catalog: true
-  kin_score: 81.8
-  mcp: *id061
+  kin_score: 79.3
+  mcp: *id059
   name: Okta
   slug: okta
   status: profiled
-  tags: *id062
+  tags: *id060
   url: /providers/okta/
 - agent_band: agent-aware
   agent_readiness: 24.3
   band: thin
   in_catalog: true
-  kin_score: 29.5
-  mcp: *id063
+  kin_score: 31.1
+  mcp: *id061
   name: OneLogin
   slug: onelogin
   status: profiled
-  tags: *id064
+  tags: *id062
   url: /providers/onelogin/
 - agent_band: agent-ready
-  agent_readiness: 61.6
+  agent_readiness: 62.8
   band: exemplar
   in_catalog: true
-  kin_score: 78.1
-  mcp: *id065
+  kin_score: 78.6
+  mcp: *id063
   name: Optimizely
   slug: optimizely
   status: profiled
-  tags: *id066
+  tags: *id064
   url: /providers/optimizely/
 - agent_band: agent-ready
-  agent_readiness: 52.3
+  agent_readiness: 54.1
   band: exemplar
   in_catalog: true
-  kin_score: 77.6
-  mcp: *id067
+  kin_score: 76.8
+  mcp: *id065
   name: Salesforce Marketing Cloud
   slug: salesforce-marketing-cloud
   status: profiled
-  tags: *id068
+  tags: *id066
   url: /providers/salesforce-marketing-cloud/
 - agent_band: agent-ready
-  agent_readiness: 49.5
+  agent_readiness: 50.7
   band: strong
   in_catalog: true
-  kin_score: 65.8
-  mcp: *id069
+  kin_score: 66.1
+  mcp: *id067
   name: Salsify
   slug: salsify
   status: profiled
-  tags: *id070
+  tags: *id068
   url: /providers/salsify/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
-  mcp: *id071
+  kin_score: 85.0
+  mcp: *id069
   name: Shopify
   slug: shopify
   status: profiled
-  tags: *id072
+  tags: *id070
   url: /providers/shopify/
 - agent_band: agent-ready
-  agent_readiness: 46.3
-  band: exemplar
+  agent_readiness: 46.0
+  band: strong
   in_catalog: true
-  kin_score: 70.5
-  mcp: *id073
+  kin_score: 66.5
+  mcp: *id071
   name: Showpad
   slug: showpad
   status: profiled
-  tags: *id074
+  tags: *id072
   url: /providers/showpad/
 - agent_band: agent-ready
   agent_readiness: 29.6
   band: developing
   in_catalog: true
-  kin_score: 42.6
-  mcp: *id075
+  kin_score: 44.0
+  mcp: *id073
   name: Shutterstock
   slug: shutterstock
   status: profiled
-  tags: *id076
+  tags: *id074
   url: /providers/shutterstock/
-- agent_band: agent-aware
-  agent_readiness: 28.2
+- agent_band: agent-ready
+  agent_readiness: 30.5
   band: thin
   in_catalog: true
-  kin_score: 32.6
-  mcp: *id077
+  kin_score: 33.2
+  mcp: *id075
   name: Sitecore
   slug: sitecore
   status: profiled
-  tags: *id078
+  tags: *id076
   url: /providers/sitecore/
-- agent_band: agent-aware
-  agent_readiness: 25.3
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 33.1
+  band: developing
   in_catalog: true
-  kin_score: 38.4
-  mcp: *id079
+  kin_score: 40.4
+  mcp: *id077
   name: Sitefinity CMS
   slug: sitefinity-cms
   status: profiled
-  tags: *id080
+  tags: *id078
   url: /providers/sitefinity-cms/
-- agent_band: human-only
-  agent_readiness: 3.5
+- agent_band: agent-aware
+  agent_readiness: 6.7
   band: emerging
   in_catalog: true
-  kin_score: 18.0
-  mcp: *id081
+  kin_score: 19.3
+  mcp: *id079
   name: Sketch
   slug: sketch
   status: profiled
-  tags: *id082
+  tags: *id080
   url: /providers/sketch/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
-  mcp: *id083
+  kin_score: 81.2
+  mcp: *id081
   name: Slack
   slug: slack
   status: profiled
-  tags: *id084
+  tags: *id082
   url: /providers/slack/
-- agent_band: agent-aware
-  agent_readiness: 28.0
+- agent_band: agent-ready
+  agent_readiness: 30.9
   band: developing
   in_catalog: true
-  kin_score: 46.3
-  mcp: *id085
+  kin_score: 46.2
+  mcp: *id083
   name: Sprinklr
   slug: sprinklr
   status: profiled
-  tags: *id086
+  tags: *id084
   url: /providers/sprinklr/
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 42.4
   band: strong
   in_catalog: true
-  kin_score: 55.1
-  mcp: *id087
+  kin_score: 57.6
+  mcp: *id085
   name: Storyblok
   slug: storyblok
   status: profiled
-  tags: *id088
+  tags: *id086
   url: /providers/storyblok/
-- agent_band: agent-aware
-  agent_readiness: 25.7
+- agent_band: agent-ready
+  agent_readiness: 31.0
   band: strong
   in_catalog: true
-  kin_score: 57.5
-  mcp: *id089
+  kin_score: 60.4
+  mcp: *id087
   name: Templafy
   slug: templafy
   status: profiled
-  tags: *id090
+  tags: *id088
   url: /providers/templafy/
 - agent_band: agent-ready
-  agent_readiness: 60.3
+  agent_readiness: 60.6
   band: exemplar
   in_catalog: true
-  kin_score: 89.5
-  mcp: *id091
+  kin_score: 86.9
+  mcp: *id089
   name: Tray.io
   slug: tray-ai
   status: profiled
-  tags: *id092
+  tags: *id090
   url: /providers/tray-ai/
 - agent_band: agent-ready
-  agent_readiness: 30.8
+  agent_readiness: 30.3
   band: exemplar
   in_catalog: true
-  kin_score: 74.8
-  mcp: *id093
+  kin_score: 76.0
+  mcp: *id091
   name: Trello
   slug: trello
   status: profiled
-  tags: *id094
+  tags: *id092
   url: /providers/trello/
 - agent_band: agent-aware
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
-  mcp: *id095
+  kin_score: 43.4
+  mcp: *id093
   name: Twilio Segment
   slug: segment
   status: profiled
-  tags: *id096
+  tags: *id094
   url: /providers/segment/
 - agent_band: agent-aware
-  agent_readiness: 20.1
+  agent_readiness: 24.4
   band: thin
   in_catalog: true
-  kin_score: 36.5
-  mcp: *id097
+  kin_score: 39.3
+  mcp: *id095
   name: TYPO3
   slug: typo3
   status: profiled
-  tags: *id098
+  tags: *id096
   url: /providers/typo3/
 - agent_band: agent-ready
   agent_readiness: 47.8
   band: thin
   in_catalog: true
-  kin_score: 37.6
-  mcp: *id099
+  kin_score: 38.1
+  mcp: *id097
   name: Vimeo
   slug: vimeo
   status: profiled
-  tags: *id100
+  tags: *id098
   url: /providers/vimeo/
 - agent_band: agent-ready
-  agent_readiness: 62.5
+  agent_readiness: 61.2
   band: strong
   in_catalog: true
-  kin_score: 60.5
-  mcp: *id101
+  kin_score: 60.7
+  mcp: *id099
   name: Webflow
   slug: webflow
   status: profiled
-  tags: *id102
+  tags: *id100
   url: /providers/webflow/
 - agent_band: agent-ready
-  agent_readiness: 31.9
+  agent_readiness: 31.6
   band: developing
   in_catalog: true
-  kin_score: 46.6
-  mcp: *id103
+  kin_score: 46.9
+  mcp: *id101
   name: WordPress
   slug: wordpress
   status: profiled
-  tags: *id104
+  tags: *id102
   url: /providers/wordpress/
 - agent_band: agent-ready
-  agent_readiness: 37.6
+  agent_readiness: 44.1
   band: developing
   in_catalog: true
-  kin_score: 50.0
-  mcp: *id105
+  kin_score: 53.2
+  mcp: *id103
   name: Wrike
   slug: wrike
   status: profiled
-  tags: *id106
+  tags: *id104
   url: /providers/wrike/
 - agent_band: agent-ready
-  agent_readiness: 41.4
+  agent_readiness: 40.9
   band: strong
   in_catalog: true
-  kin_score: 65.4
-  mcp: *id107
+  kin_score: 66.0
+  mcp: *id105
   name: YouTube
   slug: youtube
   status: profiled
-  tags: *id108
+  tags: *id106
   url: /providers/youtube/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
-  mcp: *id109
+  kin_score: 71.7
+  mcp: *id107
   name: Zapier
   slug: zapier
   status: profiled
-  tags: *id110
+  tags: *id108
   url: /providers/zapier/
 siblings:
 - name: Bynder

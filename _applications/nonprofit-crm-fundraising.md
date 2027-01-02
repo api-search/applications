@@ -2834,12 +2834,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 58.7
+      agent_readiness: 56.8
       apps:
       - Little Green Light
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 63.7
       mcp:
         status: none
       name: Givebutter
@@ -2854,13 +2854,34 @@ stack:
       - Non-Profit
       tier: declared
       url: /providers/givebutter/
-    - agent_band: agent-aware
-      agent_readiness: 5.6
+    - agent_band: agent-ready
+      agent_readiness: 58.8
+      apps:
+      - Little Green Light
+      band: developing
+      in_catalog: true
+      kin_score: 53.3
+      mcp:
+        status: none
+      name: Fundraise Up
+      slug: fundraiseup
+      sources:
+      - https://www.littlegreenlight.com/integrations/
+      status: profiled
+      tags:
+      - Donations
+      - Fundraising
+      - Non-Profit
+      - Payments
+      tier: declared
+      url: /providers/fundraiseup/
+    - agent_band: human-only
+      agent_readiness: 3.7
       apps:
       - DonorPerfect
       band: thin
       in_catalog: true
-      kin_score: 38.4
+      kin_score: 38.2
       mcp:
         status: none
       name: Givecloud
@@ -2881,7 +2902,7 @@ stack:
       - Little Green Light
       band: thin
       in_catalog: true
-      kin_score: 33.1
+      kin_score: 33.3
       mcp:
         status: none
       name: Give Lively
@@ -2902,7 +2923,7 @@ stack:
       - Little Green Light
       band: thin
       in_catalog: true
-      kin_score: 30.7
+      kin_score: 32.4
       mcp:
         status: none
       name: Donorbox
@@ -2923,7 +2944,7 @@ stack:
       - Little Green Light
       band: thin
       in_catalog: true
-      kin_score: 28.2
+      kin_score: 27.0
       mcp:
         status: unknown
       name: Rally Up
@@ -2938,55 +2959,13 @@ stack:
       - Software-as-a-Service
       tier: declared
       url: /providers/rallyup/
-    - agent_band: agent-ready
-      agent_readiness: 49.0
-      apps:
-      - Little Green Light
-      band: thin
-      in_catalog: true
-      kin_score: 27.1
-      mcp:
-        status: none
-      name: Fundraise Up
-      slug: fundraiseup
-      sources:
-      - https://www.littlegreenlight.com/integrations/
-      status: profiled
-      tags:
-      - Donations
-      - Fundraising
-      - Non-Profit
-      - Payments
-      tier: declared
-      url: /providers/fundraiseup/
-    - agent_band: human-only
-      agent_readiness: 2.5
-      apps:
-      - DonorPerfect
-      band: thin
-      in_catalog: true
-      kin_score: 27.1
-      mcp:
-        status: unknown
-      name: ReadySetAuction
-      slug: readysetauction
-      sources:
-      - https://www.donorperfect.com/integrations/
-      status: profiled
-      tags:
-      - Auction Software
-      - Event Management
-      - Mobile Bidding
-      - Online Auction
-      tier: declared
-      url: /providers/readysetauction/
     - agent_band: agent-aware
       agent_readiness: 18.3
       apps:
       - Little Green Light
       band: emerging
       in_catalog: true
-      kin_score: 24.6
+      kin_score: 24.3
       mcp:
         status: none
       name: Auctria
@@ -3004,31 +2983,10 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
-      - DonorPerfect
-      band: emerging
-      in_catalog: true
-      kin_score: 20.8
-      mcp:
-        status: unknown
-      name: ShopRaise
-      slug: shopraise
-      sources:
-      - https://www.donorperfect.com/integrations/
-      status: profiled
-      tags:
-      - Company
-      - E-Commerce
-      - Fundraising
-      - Non-Profit
-      tier: declared
-      url: /providers/shopraise/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
       - Little Green Light
       band: emerging
       in_catalog: true
-      kin_score: 19.5
+      kin_score: 17.7
       mcp:
         status: none
       name: Harness (nonprofit giving app)
@@ -3049,7 +3007,7 @@ stack:
       - Neon CRM
       band: emerging
       in_catalog: true
-      kin_score: 15.8
+      kin_score: 14.4
       mcp:
         status: unknown
       name: Nuclavis
@@ -3065,12 +3023,33 @@ stack:
       tier: declared
       url: /providers/nuclavis/
     - agent_band: human-only
-      agent_readiness: 1.1
+      agent_readiness: 2.5
+      apps:
+      - DonorPerfect
+      band: emerging
+      in_catalog: true
+      kin_score: 14.0
+      mcp:
+        status: unknown
+      name: ReadySetAuction
+      slug: readysetauction
+      sources:
+      - https://www.donorperfect.com/integrations/
+      status: profiled
+      tags:
+      - Auction Software
+      - Event Management
+      - Mobile Bidding
+      - Online Auction
+      tier: declared
+      url: /providers/readysetauction/
+    - agent_band: agent-aware
+      agent_readiness: 19.4
       apps:
       - Neon CRM
       band: emerging
       in_catalog: true
-      kin_score: 13.8
+      kin_score: 13.4
       mcp:
         status: none
       name: ClickBid
@@ -3091,7 +3070,7 @@ stack:
       - Neon CRM
       band: minimal
       in_catalog: true
-      kin_score: 10.1
+      kin_score: 10.3
       mcp:
         status: unknown
       name: GivBee
@@ -3109,10 +3088,31 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
+      - DonorPerfect
+      band: minimal
+      in_catalog: true
+      kin_score: 8.9
+      mcp:
+        status: unknown
+      name: ShopRaise
+      slug: shopraise
+      sources:
+      - https://www.donorperfect.com/integrations/
+      status: profiled
+      tags:
+      - Company
+      - E-Commerce
+      - Fundraising
+      - Non-Profit
+      tier: declared
+      url: /providers/shopraise/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
       - Neon CRM
       band: minimal
       in_catalog: true
-      kin_score: 6.2
+      kin_score: 6.3
       mcp:
         status: none
       name: Grassroots Unwired
@@ -3169,8 +3169,8 @@ stack:
       url: /capabilities/payment-processing-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Bloomerang
       - CiviCRM
@@ -3179,7 +3179,7 @@ stack:
       - Little Green Light
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -3198,7 +3198,7 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Bloomerang
       - Givebutter
@@ -3224,13 +3224,13 @@ stack:
       tier: declared
       url: /providers/stripe/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - Bloomerang
       - Little Green Light
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp:
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -3248,12 +3248,33 @@ stack:
       tier: declared
       url: /providers/square/
     - agent_band: agent-aware
+      agent_readiness: 28.0
+      apps:
+      - CiviCRM
+      band: developing
+      in_catalog: true
+      kin_score: 52.2
+      mcp:
+        status: none
+      name: First Data
+      slug: fiserv
+      sources:
+      - https://github.com/civicrm/civicrm-core/tree/master/CRM/Core/Payment
+      status: profiled
+      tags:
+      - Banking
+      - Finance
+      - Payments
+      - Wealth Management
+      tier: observed
+      url: /providers/fiserv/
+    - agent_band: agent-aware
       agent_readiness: 5.3
       apps:
       - CiviCRM
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.3
       mcp:
         status: none
       name: eWAY
@@ -3268,34 +3289,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/eway/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - CiviCRM
-      band: thin
-      in_catalog: true
-      kin_score: 37.3
-      mcp:
-        status: none
-      name: PayJunction
-      slug: payjunction
-      sources:
-      - https://github.com/civicrm/civicrm-core/tree/master/CRM/Core/Payment
-      status: profiled
-      tags:
-      - B2B
-      - Fintech
-      - Payments
-      - Software-as-a-Service
-      tier: observed
-      url: /providers/payjunction/
     - agent_band: agent-aware
-      agent_readiness: 25.4
+      agent_readiness: 28.4
       apps:
       - CiviCRM
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 45.8
       mcp:
         source: https://github.com/AuthorizeNet/authorize-net-mcp
         status: verified
@@ -3311,13 +3311,34 @@ stack:
       - Payments
       tier: observed
       url: /providers/authorizenet/
-    - agent_band: agent-ready
-      agent_readiness: 31.7
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - CiviCRM
       band: thin
       in_catalog: true
-      kin_score: 30.1
+      kin_score: 38.1
+      mcp:
+        status: none
+      name: PayJunction
+      slug: payjunction
+      sources:
+      - https://github.com/civicrm/civicrm-core/tree/master/CRM/Core/Payment
+      status: profiled
+      tags:
+      - B2B
+      - Fintech
+      - Payments
+      - Software-as-a-Service
+      tier: observed
+      url: /providers/payjunction/
+    - agent_band: agent-aware
+      agent_readiness: 23.2
+      apps:
+      - CiviCRM
+      band: thin
+      in_catalog: true
+      kin_score: 30.3
       mcp:
         status: none
       name: Elavon
@@ -3333,12 +3354,12 @@ stack:
       tier: observed
       url: /providers/elavon/
     - agent_band: agent-aware
-      agent_readiness: 22.0
+      agent_readiness: 25.1
       apps:
       - CiviCRM
       band: thin
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 29.3
       mcp:
         source: https://github.com/globalpayments/mcp-server
         status: verified
@@ -3354,27 +3375,6 @@ stack:
       - Payments
       tier: observed
       url: /providers/global-payments/
-    - agent_band: agent-aware
-      agent_readiness: 7.0
-      apps:
-      - CiviCRM
-      band: emerging
-      in_catalog: true
-      kin_score: 15.8
-      mcp:
-        status: none
-      name: First Data
-      slug: first-data
-      sources:
-      - https://github.com/civicrm/civicrm-core/tree/master/CRM/Core/Payment
-      status: profiled
-      tags:
-      - Financial Services
-      - Merchant Services
-      - Payments
-      - Transaction Processing
-      tier: observed
-      url: /providers/first-data/
   - capability:
       attribution: Turbo EA
       id: BC-4800.20.10
@@ -3392,7 +3392,7 @@ stack:
       - Little Green Light
       band: emerging
       in_catalog: true
-      kin_score: 16.1
+      kin_score: 16.4
       mcp:
         status: none
       name: DonorSearch
@@ -3410,12 +3410,12 @@ stack:
       tier: declared
       url: /providers/donorsearch/
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 30.3
       apps:
       - Neon CRM
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 53.8
+      kin_score: 56.7
       mcp:
         status: none
       name: Windfall Data
@@ -3436,7 +3436,7 @@ stack:
       - DonorPerfect
       band: emerging
       in_catalog: true
-      kin_score: 24.3
+      kin_score: 24.5
       mcp:
         status: unknown
       name: Kindsight
@@ -3457,7 +3457,7 @@ stack:
       - Little Green Light
       band: emerging
       in_catalog: true
-      kin_score: 22.3
+      kin_score: 20.7
       mcp:
         status: none
       name: Wealth Engine
@@ -3472,23 +3472,27 @@ stack:
       - Wealth
       tier: declared
       url: /providers/wealthengine/
-    - agent_band: null
-      agent_readiness: null
+    - agent_band: human-only
+      agent_readiness: 0.0
       apps:
       - Bloomerang
-      band: null
-      in_catalog: false
-      kin_score: null
+      band: minimal
+      in_catalog: true
+      kin_score: 3.7
       mcp:
         status: unchecked
       name: Dataro
       slug: dataro
       sources:
       - https://bloomerang.com/integrations/
-      status: queued for profiling
-      tags: []
+      status: profiled
+      tags:
+      - Artificial Intelligence
+      - Fundraising
+      - Non-Profit
+      - Predictive Analytics
       tier: declared
-      url: null
+      url: /providers/dataro/
   - capability:
       attribution: API Evangelist extension
       id: AE-140.30.20
@@ -3498,13 +3502,13 @@ stack:
       via_parent: Consumer Payment Options
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.7
+      agent_readiness: 40.0
       apps:
       - Bloomerang
       - Givebutter
       band: strong
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 66.2
       mcp:
         status: none
       name: Google Pay
@@ -3521,13 +3525,13 @@ stack:
       tier: declared
       url: /providers/google-pay/
     - agent_band: agent-ready
-      agent_readiness: 30.4
+      agent_readiness: 31.6
       apps:
       - Bloomerang
       - Givebutter
       band: developing
       in_catalog: true
-      kin_score: 43.0
+      kin_score: 44.9
       mcp:
         status: none
       name: Apple Pay
@@ -3544,13 +3548,13 @@ stack:
       tier: declared
       url: /providers/apple-pay/
     - agent_band: human-only
-      agent_readiness: 3.8
+      agent_readiness: 1.0
       apps:
       - Bloomerang
       - Givebutter
       band: thin
       in_catalog: true
-      kin_score: 29.8
+      kin_score: 30.8
       mcp:
         status: none
       name: Venmo
@@ -3566,13 +3570,13 @@ stack:
       - Payments
       tier: declared
       url: /providers/venmo/
-    - agent_band: agent-native
-      agent_readiness: 40.8
+    - agent_band: agent-ready
+      agent_readiness: 38.0
       apps:
       - Givebutter
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 68.0
+      kin_score: 65.3
       mcp:
         status: none
       name: Cash App
@@ -3602,7 +3606,7 @@ stack:
       - Givebutter
       band: minimal
       in_catalog: true
-      kin_score: 0.4
+      kin_score: 0.7
       mcp:
         status: unknown
       name: POINT
@@ -3621,7 +3625,7 @@ stack:
       - DonorPerfect
       band: emerging
       in_catalog: true
-      kin_score: 25.7
+      kin_score: 26.2
       mcp:
         status: unknown
       name: Volunteer Matrix
@@ -3637,33 +3641,12 @@ stack:
       tier: declared
       url: /providers/volunteer-matrix/
     - agent_band: human-only
-      agent_readiness: 2.5
-      apps:
-      - Givebutter
-      band: emerging
-      in_catalog: true
-      kin_score: 25.1
-      mcp:
-        status: none
-      name: VolunteerHub
-      slug: volunteerhub
-      sources:
-      - https://givebutter.com/integrations
-      status: profiled
-      tags:
-      - Non-Profit
-      - Recruiting
-      - Scheduling
-      - Volunteer Management
-      tier: declared
-      url: /providers/volunteerhub/
-    - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Neon CRM
       band: emerging
       in_catalog: true
-      kin_score: 24.1
+      kin_score: 24.6
       mcp:
         status: unknown
       name: VolunteerLocal
@@ -3678,13 +3661,34 @@ stack:
       - Volunteer Management
       tier: declared
       url: /providers/volunteerlocal/
+    - agent_band: human-only
+      agent_readiness: 2.3
+      apps:
+      - Givebutter
+      band: emerging
+      in_catalog: true
+      kin_score: 23.9
+      mcp:
+        status: none
+      name: VolunteerHub
+      slug: volunteerhub
+      sources:
+      - https://givebutter.com/integrations
+      status: profiled
+      tags:
+      - Non-Profit
+      - Recruiting
+      - Scheduling
+      - Volunteer Management
+      tier: declared
+      url: /providers/volunteerhub/
     - agent_band: agent-aware
       agent_readiness: 10.6
       apps:
       - DonorPerfect
       band: emerging
       in_catalog: true
-      kin_score: 21.3
+      kin_score: 21.5
       mcp:
         status: unknown
       name: SignUp.com
@@ -3729,13 +3733,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Bloomerang
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -3753,12 +3757,12 @@ stack:
       tier: declared
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -3774,34 +3778,13 @@ stack:
       - Content
       tier: declared
       url: /providers/hubspot/
-    - agent_band: agent-ready
-      agent_readiness: 31.6
-      apps:
-      - Givebutter
-      band: strong
-      in_catalog: true
-      kin_score: 55.3
-      mcp:
-        status: none
-      name: Raiser's Edge NXT
-      slug: blackbaud
-      sources:
-      - https://givebutter.com/integrations
-      status: profiled
-      tags:
-      - CRM
-      - Donor Management
-      - Fundraising
-      - Non-Profit
-      tier: declared
-      url: /providers/blackbaud/
     - agent_band: agent-aware
-      agent_readiness: 22.7
+      agent_readiness: 28.2
       apps:
       - Givebutter
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 30.0
+      kin_score: 53.5
       mcp:
         status: none
       name: Bloomerang
@@ -3816,13 +3799,34 @@ stack:
       - Non-Profit
       tier: declared
       url: /providers/bloomerang/
+    - agent_band: agent-ready
+      agent_readiness: 36.3
+      apps:
+      - Givebutter
+      band: developing
+      in_catalog: true
+      kin_score: 52.1
+      mcp:
+        status: none
+      name: Raiser's Edge NXT
+      slug: blackbaud
+      sources:
+      - https://givebutter.com/integrations
+      status: profiled
+      tags:
+      - CRM
+      - Donor Management
+      - Fundraising
+      - Non-Profit
+      tier: declared
+      url: /providers/blackbaud/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Givebutter
       band: thin
       in_catalog: true
-      kin_score: 28.6
+      kin_score: 28.7
       mcp:
         status: unknown
       name: Little Green Light
@@ -3852,9 +3856,9 @@ stack:
       - Givebutter
       - Little Green Light
       - Neon CRM
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.6
+      kin_score: 30.4
       mcp:
         status: unknown
       name: Double the Donation
@@ -3887,7 +3891,7 @@ stack:
       - Neon CRM
       band: strong
       in_catalog: true
-      kin_score: 59.5
+      kin_score: 55.8
       mcp:
         status: none
       name: Chariot
@@ -3905,12 +3909,12 @@ stack:
       tier: declared
       url: /providers/chariot/
     - agent_band: human-only
-      agent_readiness: 3.2
+      agent_readiness: 1.3
       apps:
       - DonorPerfect
       band: emerging
       in_catalog: true
-      kin_score: 18.5
+      kin_score: 18.9
       mcp:
         status: unknown
       name: DonateStock
@@ -3934,12 +3938,12 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-native
-      agent_readiness: 51.8
+      agent_readiness: 44.0
       apps:
       - CiviCRM
       band: developing
       in_catalog: true
-      kin_score: 52.0
+      kin_score: 50.9
       mcp:
         status: none
       name: USPS Address API
@@ -3955,12 +3959,12 @@ stack:
       tier: observed
       url: /providers/usps/
     - agent_band: agent-aware
-      agent_readiness: 24.3
+      agent_readiness: 26.6
       apps:
       - Little Green Light
       band: thin
       in_catalog: true
-      kin_score: 37.1
+      kin_score: 39.0
       mcp:
         source: https://www.smarty.com/docs/mcp
         status: verified
@@ -3982,7 +3986,7 @@ stack:
       - DonorPerfect
       band: emerging
       in_catalog: true
-      kin_score: 22.8
+      kin_score: 22.9
       mcp:
         status: unknown
       name: USgeocoder
@@ -4011,7 +4015,7 @@ stack:
       - Neon CRM
       band: developing
       in_catalog: true
-      kin_score: 41.6
+      kin_score: 45.1
       mcp:
         status: none
       name: Eventbrite
@@ -4027,12 +4031,12 @@ stack:
       tier: declared
       url: /providers/eventbrite/
     - agent_band: human-only
-      agent_readiness: 0.7
+      agent_readiness: 2.6
       apps:
       - DonorPerfect
       band: emerging
       in_catalog: true
-      kin_score: 23.7
+      kin_score: 25.2
       mcp:
         status: unknown
       name: SimpleTix
@@ -4053,7 +4057,7 @@ stack:
       - DonorPerfect
       band: emerging
       in_catalog: true
-      kin_score: 13.0
+      kin_score: 13.4
       mcp:
         status: unknown
       name: Agile Ticketing
@@ -4083,7 +4087,7 @@ stack:
       - Givebutter
       band: thin
       in_catalog: true
-      kin_score: 29.1
+      kin_score: 29.3
       mcp:
         status: none
       name: Amilia
@@ -4105,7 +4109,7 @@ stack:
       - Little Green Light
       band: emerging
       in_catalog: true
-      kin_score: 17.5
+      kin_score: 17.7
       mcp:
         status: none
       name: CourseStorm
@@ -4134,7 +4138,7 @@ stack:
       - Neon CRM
       band: emerging
       in_catalog: true
-      kin_score: 14.2
+      kin_score: 12.5
       mcp:
         status: unknown
       name: Ujoin Advocacy
@@ -4155,7 +4159,7 @@ stack:
       - DonorPerfect
       band: minimal
       in_catalog: true
-      kin_score: 3.4
+      kin_score: 3.5
       mcp:
         status: unknown
       name: Congress Plus
@@ -4179,12 +4183,12 @@ stack:
       via_parent: Digital Marketing Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.6
+      agent_readiness: 32.8
       apps:
       - DonorPerfect
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 31.6
       mcp:
         status: unknown
       name: Scribe Handwritten
@@ -4200,12 +4204,12 @@ stack:
       tier: declared
       url: /providers/scribe-handwritten/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - DonorPerfect
       band: emerging
       in_catalog: true
-      kin_score: 24.1
+      kin_score: 23.3
       mcp:
         status: none
       name: PostcardMania
@@ -4234,7 +4238,7 @@ stack:
       - Neon CRM
       band: emerging
       in_catalog: true
-      kin_score: 22.5
+      kin_score: 22.7
       mcp:
         status: none
       name: Cuseum
@@ -4280,7 +4284,7 @@ stack:
       - Bloomerang
       band: emerging
       in_catalog: true
-      kin_score: 24.7
+      kin_score: 25.0
       mcp:
         status: none
       name: Verified First
@@ -4304,12 +4308,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 59.7
       apps:
       - Bloomerang
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 68.4
       mcp:
         status: unknown
       name: GOOD Grants
@@ -4335,7 +4339,7 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Bloomerang
       - DonorPerfect
@@ -4344,7 +4348,7 @@ stack:
       - Neon CRM
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -4362,16 +4366,16 @@ stack:
       tier: declared
       url: /providers/mailchimp/
     - agent_band: agent-ready
-      agent_readiness: 31.4
+      agent_readiness: 33.3
       apps:
       - Bloomerang
       - DonorPerfect
       - Givebutter
       - Little Green Light
       - Neon CRM
-      band: exemplar
+      band: strong
       in_catalog: true
-      kin_score: 67.7
+      kin_score: 64.4
       mcp:
         status: none
       name: Constant Contact
@@ -4389,12 +4393,12 @@ stack:
       tier: declared
       url: /providers/constant-contact/
     - agent_band: agent-aware
-      agent_readiness: 21.5
+      agent_readiness: 19.6
       apps:
       - Bloomerang
       band: thin
       in_catalog: true
-      kin_score: 27.3
+      kin_score: 27.5
       mcp:
         status: none
       name: Emma
@@ -4418,7 +4422,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Bloomerang
       - DonorPerfect
@@ -4427,7 +4431,7 @@ stack:
       - Neon CRM
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -4452,7 +4456,7 @@ stack:
       - Givebutter
       band: thin
       in_catalog: true
-      kin_score: 26.5
+      kin_score: 27.6
       mcp:
         status: none
       name: Sage Intacct Fundraising
@@ -4469,12 +4473,12 @@ stack:
       tier: declared
       url: /providers/sage-intacct/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -4496,7 +4500,7 @@ stack:
       - Neon CRM
       band: emerging
       in_catalog: true
-      kin_score: 12.8
+      kin_score: 12.9
       mcp:
         status: unknown
       name: Cougar Mountain Software
@@ -4520,13 +4524,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 38.1
       apps:
       - Bloomerang
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 67.8
+      kin_score: 69.0
       mcp:
         status: none
       name: Instagram
@@ -4542,14 +4546,14 @@ stack:
       - Social Media
       tier: declared
       url: /providers/instagram/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Bloomerang
       - Givebutter
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -4566,12 +4570,12 @@ stack:
       tier: declared
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -4587,12 +4591,12 @@ stack:
       tier: declared
       url: /providers/linkedin/
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -4609,12 +4613,12 @@ stack:
       tier: declared
       url: /providers/x/
     - agent_band: agent-ready
-      agent_readiness: 41.4
+      agent_readiness: 40.9
       apps:
       - Givebutter
       band: strong
       in_catalog: true
-      kin_score: 65.4
+      kin_score: 66.0
       mcp:
         status: none
       name: YouTube
@@ -4630,12 +4634,12 @@ stack:
       tier: declared
       url: /providers/youtube/
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 40.8
       apps:
       - Givebutter
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 55.7
       mcp:
         status: none
       name: Twitch
@@ -4659,7 +4663,7 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Bloomerang
       - Givebutter
@@ -4667,7 +4671,7 @@ stack:
       - Neon CRM
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -4686,12 +4690,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-ready
-      agent_readiness: 50.3
+      agent_readiness: 54.1
       apps:
       - Givebutter
       band: thin
       in_catalog: true
-      kin_score: 32.2
+      kin_score: 34.1
       mcp:
         source: https://github.com/mondaycom/mcp
         status: verified
@@ -4733,12 +4737,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 48.5
+      agent_readiness: 48.0
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 68.7
+      kin_score: 68.4
       mcp:
         status: none
       name: Squarespace
@@ -4754,12 +4758,12 @@ stack:
       tier: declared
       url: /providers/squarespace/
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 31.6
       apps:
       - Givebutter
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.9
       mcp:
         source: https://github.com/WordPress/mcp-adapter
         status: verified
@@ -4776,12 +4780,12 @@ stack:
       tier: declared
       url: /providers/wordpress/
     - agent_band: agent-ready
-      agent_readiness: 47.2
+      agent_readiness: 46.0
       apps:
       - Givebutter
       band: thin
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 35.8
       mcp:
         source: https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp
         status: verified
@@ -4797,13 +4801,13 @@ stack:
       - Website Builder
       tier: declared
       url: /providers/wix/
-    - agent_band: agent-ready
-      agent_readiness: 36.4
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Givebutter
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 30.7
       mcp:
         source: https://developer.godaddy.com/mcp
         status: verified
@@ -4825,7 +4829,7 @@ stack:
       - Givebutter
       band: emerging
       in_catalog: true
-      kin_score: 20.3
+      kin_score: 22.1
       mcp:
         status: none
       name: Weebly
@@ -4849,13 +4853,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - Bloomerang
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -4872,14 +4876,14 @@ stack:
       - Google
       tier: declared
       url: /providers/google-gmail/
-    - agent_band: agent-aware
-      agent_readiness: 26.8
+    - agent_band: agent-ready
+      agent_readiness: 30.9
       apps:
       - Bloomerang
       - Givebutter
       band: strong
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 66.3
       mcp:
         status: none
       name: AddEvent
@@ -4904,12 +4908,12 @@ stack:
       via_parent: Customer Feedback Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.6
+      agent_readiness: 49.0
       apps:
       - Little Green Light
       band: exemplar
       in_catalog: true
-      kin_score: 70.2
+      kin_score: 70.7
       mcp:
         source: https://github.com/jotform/mcp-server
         status: verified
@@ -4925,6 +4929,27 @@ stack:
       - Surveys
       tier: declared
       url: /providers/jotform/
+    - agent_band: agent-ready
+      agent_readiness: 35.3
+      apps:
+      - Little Green Light
+      band: strong
+      in_catalog: true
+      kin_score: 65.6
+      mcp:
+        status: none
+      name: Google Forms
+      slug: google-forms
+      sources:
+      - https://www.littlegreenlight.com/integrations/
+      status: profiled
+      tags:
+      - Data Collection
+      - Forms
+      - Google
+      - Google Workspace
+      tier: declared
+      url: /providers/google-forms/
     - agent_band: agent-aware
       agent_readiness: 21.9
       apps:
@@ -4946,34 +4971,13 @@ stack:
       - Surveys
       tier: declared
       url: /providers/wufoo/
-    - agent_band: agent-ready
-      agent_readiness: 35.8
-      apps:
-      - Little Green Light
-      band: developing
-      in_catalog: true
-      kin_score: 53.1
-      mcp:
-        status: none
-      name: Google Forms
-      slug: google-forms
-      sources:
-      - https://www.littlegreenlight.com/integrations/
-      status: profiled
-      tags:
-      - Data Collection
-      - Forms
-      - Google
-      - Google Workspace
-      tier: declared
-      url: /providers/google-forms/
     - agent_band: agent-aware
-      agent_readiness: 18.6
+      agent_readiness: 20.5
       apps:
       - Little Green Light
       band: thin
       in_catalog: true
-      kin_score: 34.1
+      kin_score: 37.1
       mcp:
         status: none
       name: Gravity Forms
@@ -5003,7 +5007,7 @@ stack:
       - Givebutter
       band: emerging
       in_catalog: true
-      kin_score: 14.8
+      kin_score: 14.5
       mcp:
         status: unknown
       name: ThankView
@@ -5025,7 +5029,7 @@ stack:
       - Givebutter
       band: thin
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 38.1
       mcp:
         source: https://developer.vimeo.com/api/mcp-server
         status: documented
@@ -5047,7 +5051,7 @@ stack:
       - DonorPerfect
       band: minimal
       in_catalog: true
-      kin_score: 6.8
+      kin_score: 4.7
       mcp:
         status: unknown
       name: CauseVid
@@ -5071,14 +5075,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Bloomerang
       - DonorPerfect
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -5105,13 +5109,13 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Bloomerang
       - Givebutter
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -5127,12 +5131,12 @@ stack:
       tier: declared
       url: /providers/google-sheets/
     - agent_band: agent-ready
-      agent_readiness: 52.3
+      agent_readiness: 52.9
       apps:
       - Little Green Light
       band: exemplar
       in_catalog: true
-      kin_score: 68.2
+      kin_score: 75.9
       mcp:
         source: https://github.com/Airtable/airtable-mcp-cli
         status: verified
@@ -5162,7 +5166,7 @@ stack:
       - Little Green Light
       band: emerging
       in_catalog: true
-      kin_score: 19.5
+      kin_score: 19.4
       mcp:
         status: none
       name: Fundraising Report Card
@@ -5183,7 +5187,7 @@ stack:
       - DonorPerfect
       band: minimal
       in_catalog: true
-      kin_score: 2.2
+      kin_score: 2.4
       mcp:
         status: unknown
       name: Ravela Insights
@@ -5207,12 +5211,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 10.6
+      agent_readiness: 11.8
       apps:
       - Givebutter
       band: emerging
       in_catalog: true
-      kin_score: 14.7
+      kin_score: 15.0
       mcp:
         status: none
       name: Celtic Bank
@@ -5253,13 +5257,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 70.0
+      agent_readiness: 72.2
       apps:
       - Bloomerang
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 87.3
+      kin_score: 84.6
       mcp:
         source: https://www.canva.dev/docs/mcp/
         status: verified
@@ -5285,13 +5289,13 @@ stack:
       via_parent: Geocoding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - CiviCRM
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -5317,12 +5321,12 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - Bloomerang
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -5339,12 +5343,12 @@ stack:
       tier: declared
       url: /providers/shopify/
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 37.7
       apps:
       - Little Green Light
       band: strong
       in_catalog: true
-      kin_score: 54.6
+      kin_score: 55.9
       mcp:
         source: https://developer.woocommerce.com/docs/features/mcp/
         status: verified
@@ -5369,13 +5373,13 @@ stack:
       via_parent: In-App Chat
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Bloomerang
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -5401,13 +5405,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 56.8
+      agent_readiness: 57.6
       apps:
       - Bloomerang
       - Givebutter
       band: strong
       in_catalog: true
-      kin_score: 57.1
+      kin_score: 63.4
       mcp:
         source: https://developers.zoom.us/docs/mcp/
         status: verified
@@ -5432,13 +5436,13 @@ stack:
       url: /capabilities/photo-image-libraries/
       via_parent: Photo & Image Libraries
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 26.8
+    - agent_band: agent-ready
+      agent_readiness: 32.2
       apps:
       - Givebutter
       band: strong
       in_catalog: true
-      kin_score: 56.0
+      kin_score: 63.8
       mcp:
         status: none
       name: Giphy
@@ -5462,12 +5466,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - CiviCRM
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -5496,7 +5500,7 @@ stack:
       - Givebutter
       band: emerging
       in_catalog: true
-      kin_score: 20.8
+      kin_score: 21.0
       mcp:
         status: unknown
       name: Storyraise
@@ -5520,12 +5524,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.8
+      agent_readiness: 31.2
       apps:
       - Neon CRM
       band: developing
       in_catalog: true
-      kin_score: 47.7
+      kin_score: 49.6
       mcp:
         status: none
       name: TaxJar
@@ -5549,12 +5553,12 @@ stack:
       via_parent: Social Networks & Community
     providers:
     - agent_band: agent-aware
-      agent_readiness: 18.3
+      agent_readiness: 20.2
       apps:
       - Neon CRM
       band: emerging
       in_catalog: true
-      kin_score: 14.2
+      kin_score: 15.8
       mcp:
         status: none
       name: Higher Logic
@@ -5583,7 +5587,7 @@ stack:
       - Bloomerang
       band: exemplar
       in_catalog: true
-      kin_score: 72.8
+      kin_score: 73.0
       mcp:
         status: none
       name: Hootsuite
@@ -5607,12 +5611,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -5637,35 +5641,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Givebutter
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Claude
-      slug: anthropic
-      sources:
-      - https://givebutter.com/integrations
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: declared
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Givebutter
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -5681,21 +5663,43 @@ stack:
       - OpenAI
       tier: declared
       url: /providers/openai/
+    - agent_band: agent-ready
+      agent_readiness: 52.5
+      apps:
+      - Givebutter
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Claude
+      slug: anthropic
+      sources:
+      - https://givebutter.com/integrations
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: declared
+      url: /providers/anthropic/
   layer: agent
 summary:
-  coverage_pct: 94.8
+  coverage_pct: 95.7
   declared_only: 106
   distinct_providers: 116
-  in_catalog: 110
+  in_catalog: 111
   mcp:
     documented: 1
     none: 56
     unchecked: 6
     verified: 28
   mcp_verified: 28
-  mean_kin_score: 42.5
+  mean_kin_score: 43.7
   observed: 10
-  queued: 6
+  queued: 5
   reference_apps: 6
 title: 'Nonprofit CRM & Fundraising: application blueprint'
 ---

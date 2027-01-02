@@ -117,7 +117,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.9
+    kin_score: 20.0
     mcp: &id001
       status: none
     slug: adguard
@@ -147,7 +147,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 18.1
+    kin_score: 18.4
     mcp: &id003
       status: none
     slug: changedetection-io
@@ -173,11 +173,11 @@ integrations:
     via_parent: Software Construction Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.2
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 37.4
+    band: developing
     in_catalog: true
-    kin_score: 28.4
+    kin_score: 46.8
     mcp: &id005
       status: unknown
     slug: codeberg
@@ -204,10 +204,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.4
-    band: developing
+    agent_readiness: 38.3
+    band: strong
     in_catalog: true
-    kin_score: 51.7
+    kin_score: 55.1
     mcp: &id007
       source: https://github.com/docker/mcp-gateway
       status: verified
@@ -235,10 +235,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.6
-    band: developing
+    agent_readiness: 37.3
+    band: exemplar
     in_catalog: true
-    kin_score: 48.7
+    kin_score: 68.8
     mcp: &id009
       source: https://github.com/docker/hub-mcp
       status: verified
@@ -266,10 +266,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id011
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -297,10 +297,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.5
+    agent_readiness: 67.0
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 83.7
     mcp: &id013
       source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
       status: verified
@@ -327,17 +327,18 @@ integrations:
     via_parent: Social Networks & Community
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 18.6
+    agent_band: agent-ready
+    agent_readiness: 39.4
     band: thin
     in_catalog: true
-    kin_score: 27.3
+    kin_score: 36.4
     mcp: &id015
       status: none
     slug: hacker-news
     status: profiled
     tags: &id016
     - Developer Community
+    - News Aggregator
     - Technology News
     - Y Combinator
     url: /providers/hacker-news/
@@ -357,10 +358,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.5
-    band: emerging
+    agent_readiness: 27.9
+    band: thin
     in_catalog: true
-    kin_score: 24.6
+    kin_score: 27.0
     mcp: &id017
       status: none
     slug: lobsters
@@ -387,10 +388,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.4
-    band: thin
+    agent_readiness: 28.2
+    band: developing
     in_catalog: true
-    kin_score: 28.3
+    kin_score: 42.1
     mcp: &id019
       status: none
     slug: open-meteo
@@ -420,7 +421,7 @@ integrations:
     agent_readiness: 18.6
     band: emerging
     in_catalog: true
-    kin_score: 22.3
+    kin_score: 25.1
     mcp: &id021
       status: none
     slug: pi-hole
@@ -447,10 +448,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 46.3
     band: strong
     in_catalog: true
-    kin_score: 64.4
+    kin_score: 65.5
     mcp: &id023
       source: https://github.com/reddit/devvit-mcp
       status: verified
@@ -481,7 +482,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.1
+    kin_score: 7.8
     mcp: &id025
       status: none
     slug: technitium
@@ -508,10 +509,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.9
-    band: developing
+    agent_readiness: 40.8
+    band: strong
     in_catalog: true
-    kin_score: 48.2
+    kin_score: 55.7
     mcp: &id027
       status: none
     slug: twitch
@@ -541,7 +542,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 3.3
+    kin_score: 3.0
     mcp: &id029
       status: none
     slug: yahoo-finance
@@ -566,10 +567,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.4
+    agent_readiness: 40.9
     band: strong
     in_catalog: true
-    kin_score: 65.4
+    kin_score: 66.0
     mcp: &id031
       status: none
     slug: youtube
@@ -597,7 +598,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.9
+  kin_score: 20.0
   mcp: *id001
   name: AdGuard Home
   slug: adguard
@@ -608,18 +609,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 18.1
+  kin_score: 18.4
   mcp: *id003
   name: changedetection.io
   slug: changedetection-io
   status: profiled
   tags: *id004
   url: /providers/changedetection-io/
-- agent_band: agent-aware
-  agent_readiness: 26.2
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 37.4
+  band: developing
   in_catalog: true
-  kin_score: 28.4
+  kin_score: 46.8
   mcp: *id005
   name: Codeberg
   slug: codeberg
@@ -627,10 +628,10 @@ providers:
   tags: *id006
   url: /providers/codeberg/
 - agent_band: agent-ready
-  agent_readiness: 32.4
-  band: developing
+  agent_readiness: 38.3
+  band: strong
   in_catalog: true
-  kin_score: 51.7
+  kin_score: 55.1
   mcp: *id007
   name: Docker
   slug: docker
@@ -638,10 +639,10 @@ providers:
   tags: *id008
   url: /providers/docker/
 - agent_band: agent-ready
-  agent_readiness: 30.6
-  band: developing
+  agent_readiness: 37.3
+  band: exemplar
   in_catalog: true
-  kin_score: 48.7
+  kin_score: 68.8
   mcp: *id009
   name: Docker Hub
   slug: docker-hub
@@ -649,10 +650,10 @@ providers:
   tags: *id010
   url: /providers/docker-hub/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id011
   name: GitHub
   slug: github
@@ -660,21 +661,21 @@ providers:
   tags: *id012
   url: /providers/github/
 - agent_band: agent-native
-  agent_readiness: 54.5
+  agent_readiness: 67.0
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 83.7
   mcp: *id013
   name: GitLab
   slug: gitlab
   status: profiled
   tags: *id014
   url: /providers/gitlab/
-- agent_band: agent-aware
-  agent_readiness: 18.6
+- agent_band: agent-ready
+  agent_readiness: 39.4
   band: thin
   in_catalog: true
-  kin_score: 27.3
+  kin_score: 36.4
   mcp: *id015
   name: Hacker News
   slug: hacker-news
@@ -682,10 +683,10 @@ providers:
   tags: *id016
   url: /providers/hacker-news/
 - agent_band: agent-aware
-  agent_readiness: 22.5
-  band: emerging
+  agent_readiness: 27.9
+  band: thin
   in_catalog: true
-  kin_score: 24.6
+  kin_score: 27.0
   mcp: *id017
   name: Lobsters
   slug: lobsters
@@ -693,10 +694,10 @@ providers:
   tags: *id018
   url: /providers/lobsters/
 - agent_band: agent-aware
-  agent_readiness: 17.4
-  band: thin
+  agent_readiness: 28.2
+  band: developing
   in_catalog: true
-  kin_score: 28.3
+  kin_score: 42.1
   mcp: *id019
   name: Open-Meteo
   slug: open-meteo
@@ -707,7 +708,7 @@ providers:
   agent_readiness: 18.6
   band: emerging
   in_catalog: true
-  kin_score: 22.3
+  kin_score: 25.1
   mcp: *id021
   name: Pi-hole
   slug: pi-hole
@@ -715,10 +716,10 @@ providers:
   tags: *id022
   url: /providers/pi-hole/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 46.3
   band: strong
   in_catalog: true
-  kin_score: 64.4
+  kin_score: 65.5
   mcp: *id023
   name: Reddit
   slug: reddit
@@ -729,7 +730,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.1
+  kin_score: 7.8
   mcp: *id025
   name: Technitium DNS Server
   slug: technitium
@@ -737,10 +738,10 @@ providers:
   tags: *id026
   url: /providers/technitium/
 - agent_band: agent-ready
-  agent_readiness: 36.9
-  band: developing
+  agent_readiness: 40.8
+  band: strong
   in_catalog: true
-  kin_score: 48.2
+  kin_score: 55.7
   mcp: *id027
   name: Twitch
   slug: twitch
@@ -751,7 +752,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 3.3
+  kin_score: 3.0
   mcp: *id029
   name: Yahoo Finance
   slug: yahoo-finance
@@ -759,10 +760,10 @@ providers:
   tags: *id030
   url: /providers/yahoo-finance/
 - agent_band: agent-ready
-  agent_readiness: 41.4
+  agent_readiness: 40.9
   band: strong
   in_catalog: true
-  kin_score: 65.4
+  kin_score: 66.0
   mcp: *id031
   name: YouTube
   slug: youtube

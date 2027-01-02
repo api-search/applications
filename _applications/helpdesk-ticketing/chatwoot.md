@@ -234,10 +234,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 43.4
+    agent_readiness: 41.4
     band: exemplar
     in_catalog: true
-    kin_score: 77.4
+    kin_score: 79.8
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -264,11 +264,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -296,10 +296,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.0
+    agent_readiness: 45.2
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 84.3
     mcp: &id005
       status: none
     slug: amazon-ses
@@ -326,10 +326,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
-    band: strong
+    agent_readiness: 60.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 73.1
     mcp: &id007
       source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
       status: verified
@@ -357,10 +357,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id009
       status: none
     slug: apple
@@ -387,10 +387,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id011
       source: https://github.com/microsoft/mcp
       status: verified
@@ -418,10 +418,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.6
+    agent_readiness: 53.7
     band: exemplar
     in_catalog: true
-    kin_score: 80.0
+    kin_score: 80.5
     mcp: &id013
       source: https://github.com/datadog-labs/mcp-server
       status: verified
@@ -449,10 +449,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.4
+    agent_readiness: 35.2
     band: exemplar
     in_catalog: true
-    kin_score: 74.7
+    kin_score: 75.7
     mcp: &id015
       status: none
     slug: google-dialogflow
@@ -479,10 +479,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.9
+    agent_readiness: 26.3
     band: thin
     in_catalog: true
-    kin_score: 27.4
+    kin_score: 28.8
     mcp: &id017
       status: none
     slug: dyte
@@ -512,7 +512,7 @@ integrations:
     agent_readiness: 28.5
     band: exemplar
     in_catalog: true
-    kin_score: 78.4
+    kin_score: 76.2
     mcp: &id019
       source: https://www.elastic.co/docs/solutions/search/mcp
       status: verified
@@ -539,11 +539,11 @@ integrations:
     via_parent: SMS & Messaging Apps
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id021
       status: none
     slug: facebook
@@ -570,10 +570,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id023
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -601,10 +601,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
-    band: developing
+    agent_readiness: 62.1
+    band: strong
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 64.3
     mcp: &id025
       source: https://docs.firecrawl.dev/mcp-server
       status: verified
@@ -632,10 +632,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id027
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -663,10 +663,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id029
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -694,10 +694,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.9
+    agent_readiness: 36.4
     band: exemplar
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 72.8
     mcp: &id031
       status: none
     slug: google-translate
@@ -724,10 +724,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.7
+    agent_readiness: 34.1
     band: strong
     in_catalog: true
-    kin_score: 58.8
+    kin_score: 64.4
     mcp: &id033
       status: none
     slug: google-identity-platform
@@ -755,9 +755,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 17.5
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 31.1
+    kin_score: 41.3
     mcp: &id035
       status: none
     slug: hcaptcha
@@ -787,7 +787,7 @@ integrations:
     agent_readiness: 3.1
     band: emerging
     in_catalog: true
-    kin_score: 25.1
+    kin_score: 25.2
     mcp: &id037
       status: unknown
     slug: judoscale
@@ -814,10 +814,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.2
-    band: strong
+    agent_readiness: 35.4
+    band: exemplar
     in_catalog: true
-    kin_score: 56.0
+    kin_score: 69.4
     mcp: &id039
       status: none
     slug: leadsquared
@@ -844,10 +844,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 47.0
+    agent_readiness: 46.8
     band: exemplar
     in_catalog: true
-    kin_score: 71.3
+    kin_score: 71.5
     mcp: &id041
       source: https://github.com/line/line-bot-mcp-server
       status: verified
@@ -875,10 +875,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.2
-    band: developing
+    agent_readiness: 50.7
+    band: strong
     in_catalog: true
-    kin_score: 39.6
+    kin_score: 59.3
     mcp: &id043
       source: https://linear.app/docs/mcp
       status: verified
@@ -905,11 +905,11 @@ integrations:
     via_parent: Device & IP Location
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 23.7
+    agent_band: agent-ready
+    agent_readiness: 28.6
     band: thin
     in_catalog: true
-    kin_score: 31.5
+    kin_score: 33.9
     mcp: &id045
       status: none
     slug: maxmind
@@ -936,10 +936,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.8
+    agent_readiness: 59.7
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 74.9
     mcp: &id047
       source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
       status: verified
@@ -967,10 +967,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.8
-    band: strong
+    agent_readiness: 65.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.3
+    kin_score: 78.8
     mcp: &id049
       source: https://developers.notion.com/docs/mcp
       status: verified
@@ -998,10 +998,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id051
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -1028,11 +1028,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 21.7
+    agent_band: agent-ready
+    agent_readiness: 29.5
     band: developing
     in_catalog: true
-    kin_score: 41.8
+    kin_score: 43.2
     mcp: &id053
       source: https://github.com/scoutapp/scout-mcp-local
       status: verified
@@ -1060,10 +1060,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id055
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -1091,10 +1091,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.8
+    agent_readiness: 50.4
     band: exemplar
     in_catalog: true
-    kin_score: 83.8
+    kin_score: 85.0
     mcp: &id057
       source: https://shopify.dev/docs/apps/build/devmcp
       status: verified
@@ -1122,10 +1122,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id059
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -1153,7 +1153,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -1184,10 +1184,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id063
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -1215,10 +1215,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.9
+    agent_readiness: 63.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.1
     mcp: &id065
       source: https://github.com/xdevplatform/xmcp
       status: verified
@@ -1244,21 +1244,21 @@ noindex: false
 permalink: /applications/helpdesk-ticketing/chatwoot/
 providers:
 - agent_band: agent-native
-  agent_readiness: 43.4
+  agent_readiness: 41.4
   band: exemplar
   in_catalog: true
-  kin_score: 77.4
+  kin_score: 79.8
   mcp: *id001
   name: Amazon CloudWatch (speedshop-cloudwatch)
   slug: amazon-cloudwatch
   status: profiled
   tags: *id002
   url: /providers/amazon-cloudwatch/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id003
   name: Amazon S3 (aws-sdk-s3)
   slug: amazon-s3
@@ -1266,10 +1266,10 @@ providers:
   tags: *id004
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 38.0
+  agent_readiness: 45.2
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 84.3
   mcp: *id005
   name: Amazon SES (aws-sdk-sesv2, aws-actionmailbox-ses)
   slug: amazon-ses
@@ -1277,10 +1277,10 @@ providers:
   tags: *id006
   url: /providers/amazon-ses/
 - agent_band: agent-ready
-  agent_readiness: 56.9
-  band: strong
+  agent_readiness: 60.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   mcp: *id007
   name: Amplitude (@amplitude/analytics-browser)
   slug: amplitude
@@ -1288,10 +1288,10 @@ providers:
   tags: *id008
   url: /providers/amplitude/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id009
   name: Apple Push Notification service (apnotic)
   slug: apple
@@ -1299,10 +1299,10 @@ providers:
   tags: *id010
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id011
   name: Azure Blob (azure-blob)
   slug: microsoft-azure-blob-storage
@@ -1310,10 +1310,10 @@ providers:
   tags: *id012
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-ready
-  agent_readiness: 48.6
+  agent_readiness: 53.7
   band: exemplar
   in_catalog: true
-  kin_score: 80.0
+  kin_score: 80.5
   mcp: *id013
   name: Datadog
   slug: datadog
@@ -1321,10 +1321,10 @@ providers:
   tags: *id014
   url: /providers/datadog/
 - agent_band: agent-ready
-  agent_readiness: 35.4
+  agent_readiness: 35.2
   band: exemplar
   in_catalog: true
-  kin_score: 74.7
+  kin_score: 75.7
   mcp: *id015
   name: Dialogflow
   slug: google-dialogflow
@@ -1332,10 +1332,10 @@ providers:
   tags: *id016
   url: /providers/google-dialogflow/
 - agent_band: agent-aware
-  agent_readiness: 23.9
+  agent_readiness: 26.3
   band: thin
   in_catalog: true
-  kin_score: 27.4
+  kin_score: 28.8
   mcp: *id017
   name: Dyte
   slug: dyte
@@ -1346,18 +1346,18 @@ providers:
   agent_readiness: 28.5
   band: exemplar
   in_catalog: true
-  kin_score: 78.4
+  kin_score: 76.2
   mcp: *id019
   name: Elastic APM (elastic-apm)
   slug: elastic
   status: profiled
   tags: *id020
   url: /providers/elastic/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id021
   name: Facebook Messenger (facebook-messenger, koala)
   slug: facebook
@@ -1365,10 +1365,10 @@ providers:
   tags: *id022
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id023
   name: Firebase Cloud Messaging (fcm)
   slug: google-firebase
@@ -1376,10 +1376,10 @@ providers:
   tags: *id024
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 40.7
-  band: developing
+  agent_readiness: 62.1
+  band: strong
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 64.3
   mcp: *id025
   name: Firecrawl (firecrawl-sdk)
   slug: firecrawl
@@ -1387,10 +1387,10 @@ providers:
   tags: *id026
   url: /providers/firecrawl/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id027
   name: Gmail (gmail_xoauth)
   slug: google-gmail
@@ -1398,10 +1398,10 @@ providers:
   tags: *id028
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id029
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -1409,10 +1409,10 @@ providers:
   tags: *id030
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 33.9
+  agent_readiness: 36.4
   band: exemplar
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 72.8
   mcp: *id031
   name: Google Cloud Translation
   slug: google-translate
@@ -1420,10 +1420,10 @@ providers:
   tags: *id032
   url: /providers/google-translate/
 - agent_band: agent-ready
-  agent_readiness: 33.7
+  agent_readiness: 34.1
   band: strong
   in_catalog: true
-  kin_score: 58.8
+  kin_score: 64.4
   mcp: *id033
   name: Google sign-in (omniauth-google-oauth2)
   slug: google-identity-platform
@@ -1432,9 +1432,9 @@ providers:
   url: /providers/google-identity-platform/
 - agent_band: agent-aware
   agent_readiness: 17.5
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 31.1
+  kin_score: 41.3
   mcp: *id035
   name: hCaptcha (@hcaptcha/vue3-hcaptcha)
   slug: hcaptcha
@@ -1445,7 +1445,7 @@ providers:
   agent_readiness: 3.1
   band: emerging
   in_catalog: true
-  kin_score: 25.1
+  kin_score: 25.2
   mcp: *id037
   name: Judoscale (production group)
   slug: judoscale
@@ -1453,10 +1453,10 @@ providers:
   tags: *id038
   url: /providers/judoscale/
 - agent_band: agent-ready
-  agent_readiness: 35.2
-  band: strong
+  agent_readiness: 35.4
+  band: exemplar
   in_catalog: true
-  kin_score: 56.0
+  kin_score: 69.4
   mcp: *id039
   name: LeadSquared
   slug: leadsquared
@@ -1464,10 +1464,10 @@ providers:
   tags: *id040
   url: /providers/leadsquared/
 - agent_band: agent-native
-  agent_readiness: 47.0
+  agent_readiness: 46.8
   band: exemplar
   in_catalog: true
-  kin_score: 71.3
+  kin_score: 71.5
   mcp: *id041
   name: LINE (line-bot-api)
   slug: line
@@ -1475,21 +1475,21 @@ providers:
   tags: *id042
   url: /providers/line/
 - agent_band: agent-ready
-  agent_readiness: 35.2
-  band: developing
+  agent_readiness: 50.7
+  band: strong
   in_catalog: true
-  kin_score: 39.6
+  kin_score: 59.3
   mcp: *id043
   name: Linear
   slug: linear-app
   status: profiled
   tags: *id044
   url: /providers/linear-app/
-- agent_band: agent-aware
-  agent_readiness: 23.7
+- agent_band: agent-ready
+  agent_readiness: 28.6
   band: thin
   in_catalog: true
-  kin_score: 31.5
+  kin_score: 33.9
   mcp: *id045
   name: MaxMind (maxminddb)
   slug: maxmind
@@ -1497,10 +1497,10 @@ providers:
   tags: *id046
   url: /providers/maxmind/
 - agent_band: agent-ready
-  agent_readiness: 44.8
+  agent_readiness: 59.7
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 74.9
   mcp: *id047
   name: New Relic (newrelic_rpm)
   slug: new-relic
@@ -1508,10 +1508,10 @@ providers:
   tags: *id048
   url: /providers/new-relic/
 - agent_band: agent-ready
-  agent_readiness: 56.8
-  band: strong
+  agent_readiness: 65.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.3
+  kin_score: 78.8
   mcp: *id049
   name: Notion
   slug: notion
@@ -1519,21 +1519,21 @@ providers:
   tags: *id050
   url: /providers/notion/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id051
   name: OpenAI (ruby-openai)
   slug: openai
   status: profiled
   tags: *id052
   url: /providers/openai/
-- agent_band: agent-aware
-  agent_readiness: 21.7
+- agent_band: agent-ready
+  agent_readiness: 29.5
   band: developing
   in_catalog: true
-  kin_score: 41.8
+  kin_score: 43.2
   mcp: *id053
   name: Scout APM (scout_apm)
   slug: scout-apm
@@ -1541,10 +1541,10 @@ providers:
   tags: *id054
   url: /providers/scout-apm/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id055
   name: Sentry (sentry-ruby, @sentry/vue)
   slug: sentry-system
@@ -1552,10 +1552,10 @@ providers:
   tags: *id056
   url: /providers/sentry-system/
 - agent_band: agent-ready
-  agent_readiness: 51.8
+  agent_readiness: 50.4
   band: exemplar
   in_catalog: true
-  kin_score: 83.8
+  kin_score: 85.0
   mcp: *id057
   name: Shopify (shopify_api)
   slug: shopify
@@ -1563,10 +1563,10 @@ providers:
   tags: *id058
   url: /providers/shopify/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id059
   name: Slack (slack-ruby-client)
   slug: slack
@@ -1574,7 +1574,7 @@ providers:
   tags: *id060
   url: /providers/slack/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -1585,10 +1585,10 @@ providers:
   tags: *id062
   url: /providers/stripe/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id063
   name: Twilio (twilio-ruby, @twilio/voice-sdk)
   slug: twilio
@@ -1596,10 +1596,10 @@ providers:
   tags: *id064
   url: /providers/twilio/
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   mcp: *id065
   name: X / Twitter (twitty)
   slug: x

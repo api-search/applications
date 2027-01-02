@@ -79,10 +79,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id010
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -125,10 +125,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.7
-    band: strong
+    agent_readiness: 46.9
+    band: exemplar
     in_catalog: true
-    kin_score: 60.8
+    kin_score: 67.1
     mcp: &id014
       source: https://docs.mixpanel.com/docs/features/mcp
       status: verified
@@ -159,7 +159,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id016
       status: none
     slug: segment
@@ -186,10 +186,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id002
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -217,10 +217,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 29.9
     band: exemplar
     in_catalog: true
-    kin_score: 68.5
+    kin_score: 69.1
     mcp: &id004
       source: https://github.com/awslabs/mcp
       status: verified
@@ -251,7 +251,7 @@ integrations:
     agent_readiness: 28.5
     band: strong
     in_catalog: true
-    kin_score: 60.0
+    kin_score: 58.7
     mcp: &id006
       status: none
     slug: cursor
@@ -278,10 +278,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.6
+    agent_readiness: 53.7
     band: exemplar
     in_catalog: true
-    kin_score: 80.0
+    kin_score: 80.5
     mcp: &id008
       source: https://github.com/datadog-labs/mcp-server
       status: verified
@@ -309,10 +309,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: strong
+    agent_readiness: 42.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.4
     mcp: &id012
       status: none
     slug: microsoft-teams
@@ -339,10 +339,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id018
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -368,10 +368,10 @@ noindex: false
 permalink: /applications/incident-status-pages/pagerduty/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id002
   name: Anthropic Claude Connector
   slug: anthropic
@@ -379,10 +379,10 @@ providers:
   tags: *id003
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 29.9
   band: exemplar
   in_catalog: true
-  kin_score: 68.5
+  kin_score: 69.1
   mcp: *id004
   name: AWS
   slug: amazon-web-services
@@ -393,7 +393,7 @@ providers:
   agent_readiness: 28.5
   band: strong
   in_catalog: true
-  kin_score: 60.0
+  kin_score: 58.7
   mcp: *id006
   name: Cursor
   slug: cursor
@@ -401,10 +401,10 @@ providers:
   tags: *id007
   url: /providers/cursor/
 - agent_band: agent-ready
-  agent_readiness: 48.6
+  agent_readiness: 53.7
   band: exemplar
   in_catalog: true
-  kin_score: 80.0
+  kin_score: 80.5
   mcp: *id008
   name: Datadog
   slug: datadog
@@ -412,10 +412,10 @@ providers:
   tags: *id009
   url: /providers/datadog/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id010
   name: Firebase
   slug: google-firebase
@@ -423,10 +423,10 @@ providers:
   tags: *id011
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: strong
+  agent_readiness: 42.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   mcp: *id012
   name: Microsoft Teams
   slug: microsoft-teams
@@ -434,10 +434,10 @@ providers:
   tags: *id013
   url: /providers/microsoft-teams/
 - agent_band: agent-ready
-  agent_readiness: 47.7
-  band: strong
+  agent_readiness: 46.9
+  band: exemplar
   in_catalog: true
-  kin_score: 60.8
+  kin_score: 67.1
   mcp: *id014
   name: Mixpanel
   slug: mixpanel
@@ -448,7 +448,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id016
   name: Segment
   slug: segment
@@ -456,10 +456,10 @@ providers:
   tags: *id017
   url: /providers/segment/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id018
   name: Slack
   slug: slack

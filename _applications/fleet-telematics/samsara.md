@@ -86,10 +86,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 13.6
+    agent_readiness: 10.6
     band: emerging
     in_catalog: true
-    kin_score: 14.5
+    kin_score: 15.0
     mcp: &id001
       status: unchecked
     slug: acuity-insurance
@@ -116,10 +116,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.8
+    kin_score: 3.3
     mcp: &id003
       status: unchecked
     slug: carrier-transicold
@@ -149,7 +149,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.2
+    kin_score: 4.5
     mcp: &id005
       status: unchecked
     slug: fenchurch-general-insurance
@@ -179,7 +179,7 @@ integrations:
     agent_readiness: 2.1
     band: minimal
     in_catalog: true
-    kin_score: 6.9
+    kin_score: 7.5
     mcp: &id007
       status: unknown
     slug: corpay
@@ -205,22 +205,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: minimal
+    agent_band: agent-aware
+    agent_readiness: 26.9
+    band: thin
     in_catalog: true
-    kin_score: 10.8
+    kin_score: 28.5
     mcp: &id009
-      source: https://www.ford.com/ford-vehicle-mcp/mcp
-      status: documented
-    slug: fordpass
+      status: none
+    slug: ford
     status: profiled
     tags: &id010
-    - Automotive
+    - Automobiles
+    - Cars
     - Connected Vehicles
-    - Fleet Management
-    - Telematics
-    url: /providers/fordpass/
+    - Vehicles
+    url: /providers/ford/
   layer: domain
   name: Ford Pro
   provider: fordpass
@@ -267,10 +266,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 10.6
+    agent_readiness: 11.8
     band: minimal
     in_catalog: true
-    kin_score: 7.1
+    kin_score: 5.7
     mcp: &id013
       status: unchecked
     slug: liebherr
@@ -297,10 +296,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.4
+    agent_readiness: 18.3
     band: minimal
     in_catalog: true
-    kin_score: 8.3
+    kin_score: 8.7
     mcp: &id015
       status: unchecked
     slug: mcleod-software
@@ -330,7 +329,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 1.7
+    kin_score: 2.0
     mcp: &id017
       status: unknown
     slug: navistar-international
@@ -360,7 +359,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 2.6
+    kin_score: 3.2
     mcp: &id019
       status: unknown
     slug: penske
@@ -390,7 +389,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.2
+    kin_score: 11.8
     mcp: &id021
       status: none
     slug: rivian-automotive
@@ -420,7 +419,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.7
+    kin_score: 10.2
     mcp: &id023
       status: none
     slug: wex
@@ -441,10 +440,10 @@ noindex: false
 permalink: /applications/fleet-telematics/samsara/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 13.6
+  agent_readiness: 10.6
   band: emerging
   in_catalog: true
-  kin_score: 14.5
+  kin_score: 15.0
   mcp: *id001
   name: Acuity Insurance
   slug: acuity-insurance
@@ -452,10 +451,10 @@ providers:
   tags: *id002
   url: /providers/acuity-insurance/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.8
+  kin_score: 3.3
   mcp: *id003
   name: Carrier Transicold (Lynx Fleet)
   slug: carrier-transicold
@@ -466,7 +465,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.2
+  kin_score: 4.5
   mcp: *id005
   name: Fenchurch General Insurance
   slug: fenchurch-general-insurance
@@ -477,24 +476,24 @@ providers:
   agent_readiness: 2.1
   band: minimal
   in_catalog: true
-  kin_score: 6.9
+  kin_score: 7.5
   mcp: *id007
   name: FLEETCOR Fuel Card
   slug: corpay
   status: profiled
   tags: *id008
   url: /providers/corpay/
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: minimal
+- agent_band: agent-aware
+  agent_readiness: 26.9
+  band: thin
   in_catalog: true
-  kin_score: 10.8
+  kin_score: 28.5
   mcp: *id009
   name: Ford Pro
-  slug: fordpass
+  slug: ford
   status: profiled
   tags: *id010
-  url: /providers/fordpass/
+  url: /providers/ford/
 - agent_band: human-only
   agent_readiness: 2.5
   band: emerging
@@ -507,10 +506,10 @@ providers:
   tags: *id012
   url: /providers/general-motors/
 - agent_band: agent-aware
-  agent_readiness: 10.6
+  agent_readiness: 11.8
   band: minimal
   in_catalog: true
-  kin_score: 7.1
+  kin_score: 5.7
   mcp: *id013
   name: Liebherr
   slug: liebherr
@@ -518,10 +517,10 @@ providers:
   tags: *id014
   url: /providers/liebherr/
 - agent_band: agent-aware
-  agent_readiness: 21.4
+  agent_readiness: 18.3
   band: minimal
   in_catalog: true
-  kin_score: 8.3
+  kin_score: 8.7
   mcp: *id015
   name: McLeod LoadMaster
   slug: mcleod-software
@@ -532,7 +531,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 1.7
+  kin_score: 2.0
   mcp: *id017
   name: Navistar
   slug: navistar-international
@@ -543,7 +542,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 2.6
+  kin_score: 3.2
   mcp: *id019
   name: Penske eDVIR (built by ATI)
   slug: penske
@@ -554,7 +553,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.2
+  kin_score: 11.8
   mcp: *id021
   name: Rivian
   slug: rivian-automotive
@@ -565,7 +564,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.7
+  kin_score: 10.2
   mcp: *id023
   name: WEX Fleet Card
   slug: wex

@@ -123,11 +123,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id001
       source: https://github.com/awslabs/mcp
       status: verified
@@ -155,10 +155,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -188,14 +188,14 @@ integrations:
     agent_readiness: 19.3
     band: thin
     in_catalog: true
-    kin_score: 38.1
+    kin_score: 37.3
     mcp: &id005
       source: https://dadata.ru/mcp/
       status: verified
     slug: dadata
     status: profiled
     tags: &id006
-    - AddressStandardization
+    - Address Standardization
     - Data
     - Data Enrichment
     - Russian
@@ -216,10 +216,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id007
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -247,10 +247,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.9
+    agent_readiness: 23.3
     band: thin
     in_catalog: true
-    kin_score: 36.2
+    kin_score: 37.9
     mcp: &id009
       status: none
     slug: flowise
@@ -277,10 +277,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.3
-    band: strong
+    agent_readiness: 45.1
+    band: exemplar
     in_catalog: true
-    kin_score: 62.4
+    kin_score: 72.9
     mcp: &id011
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -308,10 +308,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id013
       status: none
     slug: google-tag-manager
@@ -337,17 +337,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 1.3
+    band: emerging
+    in_catalog: true
+    kin_score: 18.6
     mcp: &id015
       status: unchecked
     slug: huawei
-    status: queued for profiling
-    tags: &id016 []
-    url: null
+    status: profiled
+    tags: &id016
+    - Artificial Intelligence
+    - Cloud
+    - Company
+    - Telecommunications
+    url: /providers/huawei/
   layer: common
   name: Huawei Push Kit (HCM)
   provider: huawei
@@ -364,10 +368,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.1
-    band: strong
+    agent_readiness: 74.1
+    band: exemplar
     in_catalog: true
-    kin_score: 60.6
+    kin_score: 70.1
     mcp: &id017
       source: https://docs.instasent.com/a2p-messaging-api/http/reference/
       status: documented
@@ -395,10 +399,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.7
+    agent_readiness: 38.6
     band: exemplar
     in_catalog: true
-    kin_score: 67.7
+    kin_score: 69.3
     mcp: &id019
       source: https://docs.n8n.io/advanced-ai/accessing-n8n-mcp-server/
       status: verified
@@ -426,10 +430,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 70.1
+    agent_readiness: 69.1
     band: exemplar
     in_catalog: true
-    kin_score: 76.8
+    kin_score: 77.3
     mcp: &id021
       source: https://github.com/OneSignal/onesignal-ai-skills
       status: documented
@@ -456,17 +460,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: agent-aware
+    agent_readiness: 25.0
+    band: developing
+    in_catalog: true
+    kin_score: 42.7
     mcp: &id023
       status: unchecked
     slug: rustore
-    status: queued for profiling
-    tags: &id024 []
-    url: null
+    status: profiled
+    tags: &id024
+    - Android
+    - Company
+    - Mobile
+    - Push Notifications
+    url: /providers/rustore/
   layer: common
   name: RuStore push
   provider: rustore
@@ -483,10 +491,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.7
+    agent_readiness: 18.7
     band: thin
     in_catalog: true
-    kin_score: 35.9
+    kin_score: 33.7
     mcp: &id025
       status: unknown
     slug: sber
@@ -516,7 +524,7 @@ integrations:
     agent_readiness: 19.3
     band: emerging
     in_catalog: true
-    kin_score: 24.0
+    kin_score: 24.2
     mcp: &id027
       status: unknown
     slug: sms-ru
@@ -546,7 +554,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 6.0
+    kin_score: 4.1
     mcp: &id029
       status: none
     slug: smsc
@@ -573,10 +581,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id031
       status: none
     slug: telegram
@@ -603,10 +611,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id033
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -637,7 +645,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.8
+    kin_score: 14.9
     mcp: &id035
       status: none
     slug: yandex-metrica
@@ -661,11 +669,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/property-management/open-condo/
 providers:
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id001
   name: Amazon S3
   slug: amazon-s3
@@ -673,10 +681,10 @@ providers:
   tags: *id002
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple Push / Sign in with Apple
   slug: apple
@@ -687,7 +695,7 @@ providers:
   agent_readiness: 19.3
   band: thin
   in_catalog: true
-  kin_score: 38.1
+  kin_score: 37.3
   mcp: *id005
   name: DaData
   slug: dadata
@@ -695,10 +703,10 @@ providers:
   tags: *id006
   url: /providers/dadata/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id007
   name: Firebase Cloud Messaging
   slug: google-firebase
@@ -706,10 +714,10 @@ providers:
   tags: *id008
   url: /providers/google-firebase/
 - agent_band: agent-aware
-  agent_readiness: 20.9
+  agent_readiness: 23.3
   band: thin
   in_catalog: true
-  kin_score: 36.2
+  kin_score: 37.9
   mcp: *id009
   name: Flowise
   slug: flowise
@@ -717,10 +725,10 @@ providers:
   tags: *id010
   url: /providers/flowise/
 - agent_band: agent-ready
-  agent_readiness: 40.3
-  band: strong
+  agent_readiness: 45.1
+  band: exemplar
   in_catalog: true
-  kin_score: 62.4
+  kin_score: 72.9
   mcp: *id011
   name: Google Places
   slug: google-places
@@ -728,32 +736,32 @@ providers:
   tags: *id012
   url: /providers/google-places/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id013
   name: Google Tag Manager
   slug: google-tag-manager
   status: profiled
   tags: *id014
   url: /providers/google-tag-manager/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 1.3
+  band: emerging
+  in_catalog: true
+  kin_score: 18.6
   mcp: *id015
   name: Huawei Push Kit (HCM)
   slug: huawei
-  status: queued for profiling
+  status: profiled
   tags: *id016
-  url: null
+  url: /providers/huawei/
 - agent_band: agent-ready
-  agent_readiness: 46.1
-  band: strong
+  agent_readiness: 74.1
+  band: exemplar
   in_catalog: true
-  kin_score: 60.6
+  kin_score: 70.1
   mcp: *id017
   name: Instasent
   slug: instasent
@@ -761,10 +769,10 @@ providers:
   tags: *id018
   url: /providers/instasent/
 - agent_band: agent-ready
-  agent_readiness: 35.7
+  agent_readiness: 38.6
   band: exemplar
   in_catalog: true
-  kin_score: 67.7
+  kin_score: 69.3
   mcp: *id019
   name: n8n
   slug: n8n
@@ -772,32 +780,32 @@ providers:
   tags: *id020
   url: /providers/n8n/
 - agent_band: agent-native
-  agent_readiness: 70.1
+  agent_readiness: 69.1
   band: exemplar
   in_catalog: true
-  kin_score: 76.8
+  kin_score: 77.3
   mcp: *id021
   name: OneSignal
   slug: onesignal
   status: profiled
   tags: *id022
   url: /providers/onesignal/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: agent-aware
+  agent_readiness: 25.0
+  band: developing
+  in_catalog: true
+  kin_score: 42.7
   mcp: *id023
   name: RuStore push
   slug: rustore
-  status: queued for profiling
+  status: profiled
   tags: *id024
-  url: null
+  url: /providers/rustore/
 - agent_band: agent-aware
-  agent_readiness: 19.7
+  agent_readiness: 18.7
   band: thin
   in_catalog: true
-  kin_score: 35.9
+  kin_score: 33.7
   mcp: *id025
   name: Sber ID / SberCloud
   slug: sber
@@ -808,7 +816,7 @@ providers:
   agent_readiness: 19.3
   band: emerging
   in_catalog: true
-  kin_score: 24.0
+  kin_score: 24.2
   mcp: *id027
   name: SMS.ru
   slug: sms-ru
@@ -819,7 +827,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 6.0
+  kin_score: 4.1
   mcp: *id029
   name: SMSC.ru
   slug: smsc
@@ -827,10 +835,10 @@ providers:
   tags: *id030
   url: /providers/smsc/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id031
   name: Telegram
   slug: telegram
@@ -838,10 +846,10 @@ providers:
   tags: *id032
   url: /providers/telegram/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id033
   name: Twilio
   slug: twilio
@@ -852,7 +860,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.8
+  kin_score: 14.9
   mcp: *id035
   name: Yandex Metrica
   slug: yandex-metrica

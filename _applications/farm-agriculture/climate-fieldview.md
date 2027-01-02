@@ -125,11 +125,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 17.3
+    agent_band: human-only
+    agent_readiness: 4.9
     band: emerging
     in_catalog: true
-    kin_score: 23.6
+    kin_score: 22.2
     mcp: &id001
       status: unknown
     slug: ag-leader
@@ -156,10 +156,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: minimal
     in_catalog: true
-    kin_score: 8.9
+    kin_score: 7.7
     mcp: &id003
       status: unknown
     slug: agvance
@@ -212,7 +212,7 @@ integrations:
     agent_readiness: 0.0
     band: thin
     in_catalog: true
-    kin_score: 30.4
+    kin_score: 30.8
     mcp: &id007
       status: unknown
     slug: bushel
@@ -239,10 +239,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: emerging
     in_catalog: true
-    kin_score: 17.9
+    kin_score: 18.0
     mcp: &id009
       status: unknown
     slug: claas
@@ -269,10 +269,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: emerging
     in_catalog: true
-    kin_score: 15.9
+    kin_score: 12.6
     mcp: &id011
       status: unknown
     slug: combyne
@@ -298,11 +298,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 16.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 47.0
+    band: developing
     in_catalog: true
-    kin_score: 31.9
+    kin_score: 51.0
     mcp: &id013
       status: unknown
     slug: dronedeploy
@@ -328,11 +328,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
+    agent_band: agent-aware
+    agent_readiness: 10.0
     band: emerging
     in_catalog: true
-    kin_score: 13.0
+    kin_score: 11.3
     mcp: &id015
       status: unknown
     slug: farmers-mutual-hail
@@ -362,7 +362,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 21.7
+    kin_score: 16.6
     mcp: &id017
       status: unknown
     slug: great-american-insurance-group
@@ -388,17 +388,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: minimal
+    in_catalog: true
+    kin_score: 10.7
     mcp: &id019
       status: unchecked
     slug: intelinair
-    status: queued for profiling
-    tags: &id020 []
-    url: null
+    status: profiled
+    tags: &id020
+    - Aerial Imagery
+    - Crop Analytics
+    - Field Scouting
+    - Nitrogen Management
+    url: /providers/intelinair/
   layer: domain
   name: Intelinair
   provider: intelinair
@@ -418,7 +422,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 9.9
+    kin_score: 10.3
     mcp: &id021
       status: none
     slug: john-deere
@@ -448,7 +452,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 14.1
+    kin_score: 13.0
     mcp: &id023
       status: unknown
     slug: myagdata
@@ -478,7 +482,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.8
+    kin_score: 4.9
     mcp: &id025
       status: unknown
     slug: pattern-ag
@@ -508,7 +512,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.8
+    kin_score: 6.1
     mcp: &id027
       status: unknown
     slug: pivot-bio
@@ -564,7 +568,7 @@ integrations:
     agent_readiness: 24.1
     band: thin
     in_catalog: true
-    kin_score: 27.4
+    kin_score: 28.7
     mcp: &id031
       status: unknown
     slug: sentera
@@ -591,10 +595,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.2
+    agent_readiness: 22.7
     band: thin
     in_catalog: true
-    kin_score: 35.3
+    kin_score: 35.7
     mcp: &id033
       status: none
     slug: soiloptix
@@ -621,10 +625,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.4
+    agent_readiness: 22.9
     band: developing
     in_catalog: true
-    kin_score: 49.0
+    kin_score: 50.5
     mcp: &id035
       status: none
     slug: telus
@@ -680,7 +684,7 @@ integrations:
     agent_readiness: 2.5
     band: minimal
     in_catalog: true
-    kin_score: 4.9
+    kin_score: 3.6
     mcp: &id039
       status: unknown
     slug: winfield-united
@@ -704,11 +708,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/farm-agriculture/climate-fieldview/
 providers:
-- agent_band: agent-aware
-  agent_readiness: 17.3
+- agent_band: human-only
+  agent_readiness: 4.9
   band: emerging
   in_catalog: true
-  kin_score: 23.6
+  kin_score: 22.2
   mcp: *id001
   name: Ag Leader AgFiniti / SMS
   slug: ag-leader
@@ -716,10 +720,10 @@ providers:
   tags: *id002
   url: /providers/ag-leader/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: minimal
   in_catalog: true
-  kin_score: 8.9
+  kin_score: 7.7
   mcp: *id003
   name: Agvance (SSI)
   slug: agvance
@@ -741,7 +745,7 @@ providers:
   agent_readiness: 0.0
   band: thin
   in_catalog: true
-  kin_score: 30.4
+  kin_score: 30.8
   mcp: *id007
   name: Bushel Farm
   slug: bushel
@@ -749,10 +753,10 @@ providers:
   tags: *id008
   url: /providers/bushel/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: emerging
   in_catalog: true
-  kin_score: 17.9
+  kin_score: 18.0
   mcp: *id009
   name: CLAAS
   slug: claas
@@ -760,32 +764,32 @@ providers:
   tags: *id010
   url: /providers/claas/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: emerging
   in_catalog: true
-  kin_score: 15.9
+  kin_score: 12.6
   mcp: *id011
   name: Combyne
   slug: combyne
   status: profiled
   tags: *id012
   url: /providers/combyne/
-- agent_band: agent-aware
-  agent_readiness: 16.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 47.0
+  band: developing
   in_catalog: true
-  kin_score: 31.9
+  kin_score: 51.0
   mcp: *id013
   name: DroneDeploy
   slug: dronedeploy
   status: profiled
   tags: *id014
   url: /providers/dronedeploy/
-- agent_band: human-only
-  agent_readiness: 0.0
+- agent_band: agent-aware
+  agent_readiness: 10.0
   band: emerging
   in_catalog: true
-  kin_score: 13.0
+  kin_score: 11.3
   mcp: *id015
   name: Farmers Mutual Hail
   slug: farmers-mutual-hail
@@ -796,29 +800,29 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 21.7
+  kin_score: 16.6
   mcp: *id017
   name: Great American Insurance Group
   slug: great-american-insurance-group
   status: profiled
   tags: *id018
   url: /providers/great-american-insurance-group/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: minimal
+  in_catalog: true
+  kin_score: 10.7
   mcp: *id019
   name: Intelinair
   slug: intelinair
-  status: queued for profiling
+  status: profiled
   tags: *id020
-  url: null
+  url: /providers/intelinair/
 - agent_band: human-only
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 9.9
+  kin_score: 10.3
   mcp: *id021
   name: John Deere Operations Center
   slug: john-deere
@@ -829,7 +833,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 14.1
+  kin_score: 13.0
   mcp: *id023
   name: MyAgData
   slug: myagdata
@@ -840,7 +844,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.8
+  kin_score: 4.9
   mcp: *id025
   name: Pattern Ag
   slug: pattern-ag
@@ -851,7 +855,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.8
+  kin_score: 6.1
   mcp: *id027
   name: Pivot Bio
   slug: pivot-bio
@@ -873,7 +877,7 @@ providers:
   agent_readiness: 24.1
   band: thin
   in_catalog: true
-  kin_score: 27.4
+  kin_score: 28.7
   mcp: *id031
   name: Sentera
   slug: sentera
@@ -881,10 +885,10 @@ providers:
   tags: *id032
   url: /providers/sentera/
 - agent_band: agent-aware
-  agent_readiness: 23.2
+  agent_readiness: 22.7
   band: thin
   in_catalog: true
-  kin_score: 35.3
+  kin_score: 35.7
   mcp: *id033
   name: SoilOptix
   slug: soiloptix
@@ -892,10 +896,10 @@ providers:
   tags: *id034
   url: /providers/soiloptix/
 - agent_band: agent-aware
-  agent_readiness: 23.4
+  agent_readiness: 22.9
   band: developing
   in_catalog: true
-  kin_score: 49.0
+  kin_score: 50.5
   mcp: *id035
   name: TELUS Agriculture
   slug: telus
@@ -917,7 +921,7 @@ providers:
   agent_readiness: 2.5
   band: minimal
   in_catalog: true
-  kin_score: 4.9
+  kin_score: 3.6
   mcp: *id039
   name: WinField United Data Silo
   slug: winfield-united

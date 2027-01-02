@@ -55,7 +55,7 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 0.0
+    agent_readiness: 1.1
     band: emerging
     in_catalog: true
     kin_score: 15.1
@@ -88,7 +88,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.6
+    kin_score: 12.8
     mcp: &id003
       status: unknown
     slug: silicondust
@@ -114,11 +114,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 22.4
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 32.7
+    band: strong
     in_catalog: true
-    kin_score: 48.6
+    kin_score: 55.2
     mcp: &id005
       status: none
     slug: trakt
@@ -143,7 +143,7 @@ noindex: false
 permalink: /applications/video-streaming-media-server/emby/
 providers:
 - agent_band: human-only
-  agent_readiness: 0.0
+  agent_readiness: 1.1
   band: emerging
   in_catalog: true
   kin_score: 15.1
@@ -157,18 +157,18 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.6
+  kin_score: 12.8
   mcp: *id003
   name: SiliconDust HDHomeRun
   slug: silicondust
   status: profiled
   tags: *id004
   url: /providers/silicondust/
-- agent_band: agent-aware
-  agent_readiness: 22.4
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 32.7
+  band: strong
   in_catalog: true
-  kin_score: 48.6
+  kin_score: 55.2
   mcp: *id005
   name: Trakt
   slug: trakt

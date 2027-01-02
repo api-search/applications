@@ -58,7 +58,7 @@ integrations:
     agent_readiness: 12.7
     band: emerging
     in_catalog: true
-    kin_score: 16.0
+    kin_score: 16.7
     mcp: &id011
       status: none
     slug: mondial-relay
@@ -88,7 +88,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.9
+    kin_score: 8.4
     mcp: &id001
       status: unknown
     slug: bpost
@@ -114,11 +114,11 @@ integrations:
     via_parent: Logistics Operations Management
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 39.5
+    agent_band: agent-ready
+    agent_readiness: 40.3
     band: developing
     in_catalog: true
-    kin_score: 52.3
+    kin_score: 46.2
     mcp: &id003
       status: none
     slug: dhl
@@ -148,7 +148,7 @@ integrations:
     agent_readiness: 21.9
     band: thin
     in_catalog: true
-    kin_score: 32.0
+    kin_score: 33.3
     mcp: &id005
       status: none
     slug: easypost
@@ -175,10 +175,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.5
-    band: developing
+    agent_readiness: 43.8
+    band: thin
     in_catalog: true
-    kin_score: 43.0
+    kin_score: 37.0
     mcp: &id007
       source: https://docs.envia.com/docs/mcp-overview
       status: verified
@@ -206,10 +206,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.2
+    agent_readiness: 36.3
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 71.7
     mcp: &id009
       status: none
     slug: fedex
@@ -236,10 +236,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.2
-    band: strong
+    agent_readiness: 63.9
+    band: exemplar
     in_catalog: true
-    kin_score: 65.6
+    kin_score: 81.8
     mcp: &id013
       status: none
     slug: sendcloud
@@ -266,10 +266,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.6
+    agent_readiness: 48.1
     band: strong
     in_catalog: true
-    kin_score: 55.5
+    kin_score: 56.1
     mcp: &id015
       status: none
     slug: shiprocket
@@ -299,7 +299,7 @@ integrations:
     agent_readiness: 18.7
     band: emerging
     in_catalog: true
-    kin_score: 24.8
+    kin_score: 24.9
     mcp: &id017
       status: unknown
     slug: starshipit
@@ -326,18 +326,18 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.2
-    band: thin
+    agent_readiness: 31.9
+    band: developing
     in_catalog: true
-    kin_score: 27.9
+    kin_score: 40.6
     mcp: &id019
       source: https://github.com/UPS-API/ups-mcp
       status: verified
     slug: ups
     status: profiled
     tags: &id020
-    - Fortune 500
     - Logistics
+    - Package Delivery
     - Shipping
     - Supply Chain
     url: /providers/ups/
@@ -357,10 +357,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 51.8
+    agent_readiness: 44.0
     band: developing
     in_catalog: true
-    kin_score: 52.0
+    kin_score: 50.9
     mcp: &id021
       status: none
     slug: usps
@@ -388,18 +388,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.9
+  kin_score: 8.4
   mcp: *id001
   name: bpost
   slug: bpost
   status: profiled
   tags: *id002
   url: /providers/bpost/
-- agent_band: agent-native
-  agent_readiness: 39.5
+- agent_band: agent-ready
+  agent_readiness: 40.3
   band: developing
   in_catalog: true
-  kin_score: 52.3
+  kin_score: 46.2
   mcp: *id003
   name: DHL
   slug: dhl
@@ -410,7 +410,7 @@ providers:
   agent_readiness: 21.9
   band: thin
   in_catalog: true
-  kin_score: 32.0
+  kin_score: 33.3
   mcp: *id005
   name: EasyPost
   slug: easypost
@@ -418,10 +418,10 @@ providers:
   tags: *id006
   url: /providers/easypost/
 - agent_band: agent-ready
-  agent_readiness: 44.5
-  band: developing
+  agent_readiness: 43.8
+  band: thin
   in_catalog: true
-  kin_score: 43.0
+  kin_score: 37.0
   mcp: *id007
   name: Envia.com
   slug: envia
@@ -429,10 +429,10 @@ providers:
   tags: *id008
   url: /providers/envia/
 - agent_band: agent-ready
-  agent_readiness: 35.2
+  agent_readiness: 36.3
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 71.7
   mcp: *id009
   name: FedEx
   slug: fedex
@@ -443,7 +443,7 @@ providers:
   agent_readiness: 12.7
   band: emerging
   in_catalog: true
-  kin_score: 16.0
+  kin_score: 16.7
   mcp: *id011
   name: Mondial Relay
   slug: mondial-relay
@@ -451,10 +451,10 @@ providers:
   tags: *id012
   url: /providers/mondial-relay/
 - agent_band: agent-ready
-  agent_readiness: 48.2
-  band: strong
+  agent_readiness: 63.9
+  band: exemplar
   in_catalog: true
-  kin_score: 65.6
+  kin_score: 81.8
   mcp: *id013
   name: Sendcloud
   slug: sendcloud
@@ -462,10 +462,10 @@ providers:
   tags: *id014
   url: /providers/sendcloud/
 - agent_band: agent-ready
-  agent_readiness: 48.6
+  agent_readiness: 48.1
   band: strong
   in_catalog: true
-  kin_score: 55.5
+  kin_score: 56.1
   mcp: *id015
   name: Shiprocket
   slug: shiprocket
@@ -476,7 +476,7 @@ providers:
   agent_readiness: 18.7
   band: emerging
   in_catalog: true
-  kin_score: 24.8
+  kin_score: 24.9
   mcp: *id017
   name: Starshipit
   slug: starshipit
@@ -484,10 +484,10 @@ providers:
   tags: *id018
   url: /providers/starshipit/
 - agent_band: agent-ready
-  agent_readiness: 29.2
-  band: thin
+  agent_readiness: 31.9
+  band: developing
   in_catalog: true
-  kin_score: 27.9
+  kin_score: 40.6
   mcp: *id019
   name: UPS
   slug: ups
@@ -495,10 +495,10 @@ providers:
   tags: *id020
   url: /providers/ups/
 - agent_band: agent-native
-  agent_readiness: 51.8
+  agent_readiness: 44.0
   band: developing
   in_catalog: true
-  kin_score: 52.0
+  kin_score: 50.9
   mcp: *id021
   name: USPS
   slug: usps

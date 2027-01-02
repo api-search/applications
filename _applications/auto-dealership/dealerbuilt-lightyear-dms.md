@@ -209,7 +209,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 6.8
+    kin_score: 7.2
     mcp: &id002
       status: unchecked
     slug: 700credit
@@ -235,11 +235,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 17.8
+    agent_band: human-only
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.5
+    kin_score: 13.8
     mcp: &id004
       status: unchecked
     slug: authenticom
@@ -266,10 +266,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 54.3
+    agent_readiness: 56.2
     band: developing
     in_catalog: true
-    kin_score: 53.9
+    kin_score: 54.2
     mcp: &id006
       status: none
     slug: autofi
@@ -299,7 +299,7 @@ integrations:
     agent_readiness: 18.3
     band: minimal
     in_catalog: true
-    kin_score: 7.3
+    kin_score: 7.6
     mcp: &id008
       status: unchecked
     slug: autoloop
@@ -326,10 +326,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.4
+    agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 15.5
+    kin_score: 16.4
     mcp: &id010
       status: unchecked
     slug: black-book
@@ -359,7 +359,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.2
+    kin_score: 19.6
     mcp: &id012
       status: none
     slug: broadly
@@ -389,7 +389,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.7
     mcp: &id014
       status: unchecked
     slug: callrevu
@@ -416,7 +416,7 @@ integrations:
     agent_readiness: 13.3
     band: emerging
     in_catalog: true
-    kin_score: 18.2
+    kin_score: 20.5
     mcp: &id016
       status: none
     slug: carfax
@@ -442,11 +442,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
+    agent_band: agent-aware
+    agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 13.9
+    kin_score: 14.1
     mcp: &id018
       status: unknown
     slug: carnow
@@ -476,7 +476,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.6
     mcp: &id020
       status: unchecked
     slug: darwin-automotive
@@ -500,10 +500,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.8
+    agent_readiness: 31.6
     band: developing
     in_catalog: true
-    kin_score: 50.6
+    kin_score: 50.3
     mcp: &id022
       status: none
     slug: cox-automotive
@@ -533,7 +533,7 @@ integrations:
     agent_readiness: 19.4
     band: thin
     in_catalog: true
-    kin_score: 28.4
+    kin_score: 28.7
     mcp: &id024
       status: unknown
     slug: dealersocket
@@ -563,7 +563,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 10.8
+    kin_score: 11.0
     mcp: &id026
       status: unknown
     slug: dealertrack
@@ -589,11 +589,11 @@ integrations:
     via_parent: null
   credit: null
   facts: &id001
-    agent_band: agent-aware
-    agent_readiness: 26.5
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.9
+    band: developing
     in_catalog: true
-    kin_score: 39.0
+    kin_score: 40.1
     mcp: &id028
       source: https://www.cdkglobal.com/
       status: documented
@@ -624,7 +624,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 20.2
+    kin_score: 21.1
     mcp: &id030
       status: unchecked
     slug: drivecentric
@@ -654,7 +654,7 @@ integrations:
     agent_readiness: 18.3
     band: minimal
     in_catalog: true
-    kin_score: 6.1
+    kin_score: 7.2
     mcp: &id032
       status: unchecked
     slug: dynatron
@@ -696,10 +696,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.0
+    agent_readiness: 25.1
     band: thin
     in_catalog: true
-    kin_score: 26.5
+    kin_score: 29.3
     mcp: &id034
       source: https://github.com/globalpayments/mcp-server
       status: verified
@@ -730,7 +730,7 @@ integrations:
     agent_readiness: 14.5
     band: emerging
     in_catalog: true
-    kin_score: 18.5
+    kin_score: 17.4
     mcp: &id036
       status: unchecked
     slug: homenet
@@ -760,7 +760,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.7
     mcp: &id038
       status: unchecked
     slug: jd-power
@@ -787,7 +787,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 13.6
+    kin_score: 14.0
     mcp: &id040
       status: unknown
     slug: jlr
@@ -817,7 +817,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 23.6
+    kin_score: 14.8
     mcp: &id042
       status: unknown
     slug: kenect
@@ -847,7 +847,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 18.6
+    kin_score: 17.6
     mcp: &id044
       status: unchecked
     slug: lotlinx
@@ -874,10 +874,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.7
+    kin_score: 9.8
     mcp: &id046
       status: unchecked
     slug: oeconnection
@@ -904,10 +904,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 17.7
+    kin_score: 18.0
     mcp: &id048
       status: unchecked
     slug: repay
@@ -933,11 +933,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 17.8
+    agent_band: human-only
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.1
+    kin_score: 20.0
     mcp: &id050
       status: unchecked
     slug: revolution-parts
@@ -967,7 +967,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 21.4
+    kin_score: 22.1
     mcp: &id052
       status: unknown
     slug: sirius-xm
@@ -993,11 +993,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
+    agent_band: agent-aware
+    agent_readiness: 19.4
     band: minimal
     in_catalog: true
-    kin_score: 7.6
+    kin_score: 8.0
     mcp: &id054
       status: unknown
     slug: stoneeagle-f-and-i
@@ -1027,7 +1027,7 @@ integrations:
     agent_readiness: 0.6
     band: minimal
     in_catalog: true
-    kin_score: 7.1
+    kin_score: 7.6
     mcp: &id056
       status: none
     slug: subaru-of-america
@@ -1057,7 +1057,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 12.4
+    kin_score: 12.9
     mcp: &id058
       status: none
     slug: truecar
@@ -1084,10 +1084,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.5
-    band: thin
+    agent_readiness: 20.7
+    band: developing
     in_catalog: true
-    kin_score: 38.8
+    kin_score: 40.0
     mcp: &id060
       status: none
     slug: truvideo
@@ -1117,7 +1117,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.8
+    kin_score: 8.2
     mcp: &id062
       status: unchecked
     slug: urban-science
@@ -1147,7 +1147,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 10.1
+    kin_score: 10.3
     mcp: &id064
       status: unknown
     slug: vauto
@@ -1177,7 +1177,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.2
+    kin_score: 12.5
     mcp: &id066
       status: unchecked
     slug: vinsolutions
@@ -1207,7 +1207,7 @@ integrations:
     agent_readiness: 14.5
     band: thin
     in_catalog: true
-    kin_score: 35.7
+    kin_score: 34.3
     mcp: &id068
       status: unchecked
     slug: widewail
@@ -1237,7 +1237,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.3
+    kin_score: 15.6
     mcp: &id070
       status: unknown
     slug: xtime
@@ -1265,18 +1265,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 6.8
+  kin_score: 7.2
   mcp: *id002
   name: 700Credit
   slug: 700credit
   status: profiled
   tags: *id003
   url: /providers/700credit/
-- agent_band: agent-aware
-  agent_readiness: 17.8
+- agent_band: human-only
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.5
+  kin_score: 13.8
   mcp: *id004
   name: Authenticom (DealerVault)
   slug: authenticom
@@ -1284,10 +1284,10 @@ providers:
   tags: *id005
   url: /providers/authenticom/
 - agent_band: agent-ready
-  agent_readiness: 54.3
+  agent_readiness: 56.2
   band: developing
   in_catalog: true
-  kin_score: 53.9
+  kin_score: 54.2
   mcp: *id006
   name: AutoFi
   slug: autofi
@@ -1298,7 +1298,7 @@ providers:
   agent_readiness: 18.3
   band: minimal
   in_catalog: true
-  kin_score: 7.3
+  kin_score: 7.6
   mcp: *id008
   name: AutoLoop
   slug: autoloop
@@ -1306,10 +1306,10 @@ providers:
   tags: *id009
   url: /providers/autoloop/
 - agent_band: agent-aware
-  agent_readiness: 21.4
+  agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 15.5
+  kin_score: 16.4
   mcp: *id010
   name: Black Book
   slug: black-book
@@ -1320,7 +1320,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.2
+  kin_score: 19.6
   mcp: *id012
   name: Broadly
   slug: broadly
@@ -1331,7 +1331,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.7
   mcp: *id014
   name: CallRevu
   slug: callrevu
@@ -1342,18 +1342,18 @@ providers:
   agent_readiness: 13.3
   band: emerging
   in_catalog: true
-  kin_score: 18.2
+  kin_score: 20.5
   mcp: *id016
   name: CARFAX
   slug: carfax
   status: profiled
   tags: *id017
   url: /providers/carfax/
-- agent_band: human-only
-  agent_readiness: 0.0
+- agent_band: agent-aware
+  agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 13.9
+  kin_score: 14.1
   mcp: *id018
   name: CarNow
   slug: carnow
@@ -1364,7 +1364,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.6
   mcp: *id020
   name: Darwin Automotive
   slug: darwin-automotive
@@ -1372,10 +1372,10 @@ providers:
   tags: *id021
   url: /providers/darwin-automotive/
 - agent_band: agent-ready
-  agent_readiness: 33.8
+  agent_readiness: 31.6
   band: developing
   in_catalog: true
-  kin_score: 50.6
+  kin_score: 50.3
   mcp: *id022
   name: Deal Central (Cox Automotive)
   slug: cox-automotive
@@ -1386,7 +1386,7 @@ providers:
   agent_readiness: 19.4
   band: thin
   in_catalog: true
-  kin_score: 28.4
+  kin_score: 28.7
   mcp: *id024
   name: DealerSocket CRM
   slug: dealersocket
@@ -1397,18 +1397,18 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 10.8
+  kin_score: 11.0
   mcp: *id026
   name: Dealertrack
   slug: dealertrack
   status: profiled
   tags: *id027
   url: /providers/dealertrack/
-- agent_band: agent-aware
-  agent_readiness: 26.5
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.9
+  band: developing
   in_catalog: true
-  kin_score: 39.0
+  kin_score: 40.1
   mcp: *id028
   name: Digital Motorworks (CDK)
   slug: cdk-global
@@ -1419,7 +1419,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 20.2
+  kin_score: 21.1
   mcp: *id030
   name: DriveCentric
   slug: drivecentric
@@ -1430,7 +1430,7 @@ providers:
   agent_readiness: 18.3
   band: minimal
   in_catalog: true
-  kin_score: 6.1
+  kin_score: 7.2
   mcp: *id032
   name: Dynatron (ROAMS)
   slug: dynatron
@@ -1438,10 +1438,10 @@ providers:
   tags: *id033
   url: /providers/dynatron/
 - agent_band: agent-aware
-  agent_readiness: 22.0
+  agent_readiness: 25.1
   band: thin
   in_catalog: true
-  kin_score: 26.5
+  kin_score: 29.3
   mcp: *id034
   name: Global Payments
   slug: global-payments
@@ -1452,7 +1452,7 @@ providers:
   agent_readiness: 14.5
   band: emerging
   in_catalog: true
-  kin_score: 18.5
+  kin_score: 17.4
   mcp: *id036
   name: HomeNet (Cox Automotive)
   slug: homenet
@@ -1463,7 +1463,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.7
   mcp: *id038
   name: J.D. Power
   slug: jd-power
@@ -1474,7 +1474,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 13.6
+  kin_score: 14.0
   mcp: *id040
   name: JLR
   slug: jlr
@@ -1485,7 +1485,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 23.6
+  kin_score: 14.8
   mcp: *id042
   name: Kenect
   slug: kenect
@@ -1496,7 +1496,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 18.6
+  kin_score: 17.6
   mcp: *id044
   name: LotLinx
   slug: lotlinx
@@ -1504,10 +1504,10 @@ providers:
   tags: *id045
   url: /providers/lotlinx/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.7
+  kin_score: 9.8
   mcp: *id046
   name: OEConnection
   slug: oeconnection
@@ -1515,21 +1515,21 @@ providers:
   tags: *id047
   url: /providers/oeconnection/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 17.7
+  kin_score: 18.0
   mcp: *id048
   name: REPAY
   slug: repay
   status: profiled
   tags: *id049
   url: /providers/repay/
-- agent_band: agent-aware
-  agent_readiness: 17.8
+- agent_band: human-only
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.1
+  kin_score: 20.0
   mcp: *id050
   name: Revolution Parts
   slug: revolution-parts
@@ -1540,18 +1540,18 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 21.4
+  kin_score: 22.1
   mcp: *id052
   name: SiriusXM
   slug: sirius-xm
   status: profiled
   tags: *id053
   url: /providers/sirius-xm/
-- agent_band: human-only
-  agent_readiness: 0.0
+- agent_band: agent-aware
+  agent_readiness: 19.4
   band: minimal
   in_catalog: true
-  kin_score: 7.6
+  kin_score: 8.0
   mcp: *id054
   name: StoneEagle F&I
   slug: stoneeagle-f-and-i
@@ -1562,7 +1562,7 @@ providers:
   agent_readiness: 0.6
   band: minimal
   in_catalog: true
-  kin_score: 7.1
+  kin_score: 7.6
   mcp: *id056
   name: Subaru of America
   slug: subaru-of-america
@@ -1573,7 +1573,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 12.4
+  kin_score: 12.9
   mcp: *id058
   name: TrueCar
   slug: truecar
@@ -1581,10 +1581,10 @@ providers:
   tags: *id059
   url: /providers/truecar/
 - agent_band: agent-aware
-  agent_readiness: 19.5
-  band: thin
+  agent_readiness: 20.7
+  band: developing
   in_catalog: true
-  kin_score: 38.8
+  kin_score: 40.0
   mcp: *id060
   name: TruVideo
   slug: truvideo
@@ -1595,7 +1595,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.8
+  kin_score: 8.2
   mcp: *id062
   name: Urban Science
   slug: urban-science
@@ -1606,7 +1606,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 10.1
+  kin_score: 10.3
   mcp: *id064
   name: vAuto
   slug: vauto
@@ -1617,7 +1617,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.2
+  kin_score: 12.5
   mcp: *id066
   name: VinSolutions
   slug: vinsolutions
@@ -1628,7 +1628,7 @@ providers:
   agent_readiness: 14.5
   band: thin
   in_catalog: true
-  kin_score: 35.7
+  kin_score: 34.3
   mcp: *id068
   name: Widewail
   slug: widewail
@@ -1639,7 +1639,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.3
+  kin_score: 15.6
   mcp: *id070
   name: Xtime
   slug: xtime

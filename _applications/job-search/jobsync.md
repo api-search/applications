@@ -70,10 +70,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.4
+    agent_readiness: 25.5
     band: developing
     in_catalog: true
-    kin_score: 41.2
+    kin_score: 47.1
     mcp: &id001
       status: none
     slug: deepseek
@@ -100,10 +100,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id003
       status: none
     slug: google-gemini
@@ -129,11 +129,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 41.3
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 50.8
     mcp: &id009
       status: none
     slug: ollama
@@ -160,10 +160,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id011
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -191,10 +191,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.5
-    band: developing
+    agent_readiness: 50.5
+    band: strong
     in_catalog: true
-    kin_score: 41.6
+    kin_score: 61.0
     mcp: &id013
       source: https://openobserve.ai/docs/integration/ai/mcp/
       status: verified
@@ -221,11 +221,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 46.4
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 68.5
+    band: exemplar
     in_catalog: true
-    kin_score: 54.8
+    kin_score: 76.6
     mcp: &id015
       source: https://openrouter.ai/docs/guides/overview/mcp-server
       status: verified
@@ -253,10 +253,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 60.3
+    agent_readiness: 58.3
     band: exemplar
     in_catalog: true
-    kin_score: 77.9
+    kin_score: 71.6
     mcp: &id005
       status: none
     slug: greenhouse
@@ -283,10 +283,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.5
-    band: strong
+    agent_readiness: 37.5
+    band: developing
     in_catalog: true
-    kin_score: 55.0
+    kin_score: 52.8
     mcp: &id007
       status: unknown
     slug: lever
@@ -311,10 +311,10 @@ noindex: false
 permalink: /applications/job-search/jobsync/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 22.4
+  agent_readiness: 25.5
   band: developing
   in_catalog: true
-  kin_score: 41.2
+  kin_score: 47.1
   mcp: *id001
   name: DeepSeek
   slug: deepseek
@@ -322,10 +322,10 @@ providers:
   tags: *id002
   url: /providers/deepseek/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id003
   name: Google Gemini
   slug: google-gemini
@@ -333,10 +333,10 @@ providers:
   tags: *id004
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 60.3
+  agent_readiness: 58.3
   band: exemplar
   in_catalog: true
-  kin_score: 77.9
+  kin_score: 71.6
   mcp: *id005
   name: Greenhouse Job Board
   slug: greenhouse
@@ -344,21 +344,21 @@ providers:
   tags: *id006
   url: /providers/greenhouse/
 - agent_band: agent-ready
-  agent_readiness: 39.5
-  band: strong
+  agent_readiness: 37.5
+  band: developing
   in_catalog: true
-  kin_score: 55.0
+  kin_score: 52.8
   mcp: *id007
   name: Lever Postings
   slug: lever
   status: profiled
   tags: *id008
   url: /providers/lever/
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 41.3
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 50.8
   mcp: *id009
   name: Ollama
   slug: ollama
@@ -366,10 +366,10 @@ providers:
   tags: *id010
   url: /providers/ollama/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id011
   name: OpenAI
   slug: openai
@@ -377,21 +377,21 @@ providers:
   tags: *id012
   url: /providers/openai/
 - agent_band: agent-ready
-  agent_readiness: 45.5
-  band: developing
+  agent_readiness: 50.5
+  band: strong
   in_catalog: true
-  kin_score: 41.6
+  kin_score: 61.0
   mcp: *id013
   name: OpenObserve
   slug: openobserve
   status: profiled
   tags: *id014
   url: /providers/openobserve/
-- agent_band: agent-ready
-  agent_readiness: 46.4
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 68.5
+  band: exemplar
   in_catalog: true
-  kin_score: 54.8
+  kin_score: 76.6
   mcp: *id015
   name: OpenRouter
   slug: openrouter

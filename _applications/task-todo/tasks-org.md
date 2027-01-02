@@ -80,7 +80,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 22.7
+    kin_score: 23.0
     mcp: &id001
       status: none
     slug: etesync
@@ -107,10 +107,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id003
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -138,10 +138,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.4
+    agent_readiness: 45.5
     band: exemplar
     in_catalog: true
-    kin_score: 73.2
+    kin_score: 76.0
     mcp: &id005
       source: https://github.com/google/mcp
       status: verified
@@ -169,10 +169,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id007
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -200,10 +200,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.7
+    agent_readiness: 43.5
     band: developing
     in_catalog: true
-    kin_score: 51.3
+    kin_score: 54.1
     mcp: &id009
       status: none
     slug: google-play
@@ -230,10 +230,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 38.2
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 64.2
     mcp: &id011
       status: none
     slug: google-tasks
@@ -260,10 +260,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.9
+    agent_readiness: 27.7
     band: strong
     in_catalog: true
-    kin_score: 58.2
+    kin_score: 56.7
     mcp: &id013
       status: none
     slug: microsoft-to-do
@@ -289,11 +289,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.3
+    agent_band: agent-ready
+    agent_readiness: 32.3
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 53.8
     mcp: &id015
       status: none
     slug: openstreetmap
@@ -321,7 +321,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 22.7
+  kin_score: 23.0
   mcp: *id001
   name: EteSync
   slug: etesync
@@ -329,10 +329,10 @@ providers:
   tags: *id002
   url: /providers/etesync/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id003
   name: Firebase
   slug: google-firebase
@@ -340,10 +340,10 @@ providers:
   tags: *id004
   url: /providers/google-firebase/
 - agent_band: agent-ready
-  agent_readiness: 44.4
+  agent_readiness: 45.5
   band: exemplar
   in_catalog: true
-  kin_score: 73.2
+  kin_score: 76.0
   mcp: *id005
   name: Google Drive
   slug: google-drive
@@ -351,10 +351,10 @@ providers:
   tags: *id006
   url: /providers/google-drive/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id007
   name: Google Maps
   slug: google-maps
@@ -362,10 +362,10 @@ providers:
   tags: *id008
   url: /providers/google-maps/
 - agent_band: agent-ready
-  agent_readiness: 38.7
+  agent_readiness: 43.5
   band: developing
   in_catalog: true
-  kin_score: 51.3
+  kin_score: 54.1
   mcp: *id009
   name: Google Play Billing
   slug: google-play
@@ -373,10 +373,10 @@ providers:
   tags: *id010
   url: /providers/google-play/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 38.2
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 64.2
   mcp: *id011
   name: Google Tasks
   slug: google-tasks
@@ -384,21 +384,21 @@ providers:
   tags: *id012
   url: /providers/google-tasks/
 - agent_band: agent-aware
-  agent_readiness: 25.9
+  agent_readiness: 27.7
   band: strong
   in_catalog: true
-  kin_score: 58.2
+  kin_score: 56.7
   mcp: *id013
   name: Microsoft To Do
   slug: microsoft-to-do
   status: profiled
   tags: *id014
   url: /providers/microsoft-to-do/
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.3
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 53.8
   mcp: *id015
   name: OpenStreetMap
   slug: openstreetmap

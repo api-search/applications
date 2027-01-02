@@ -1534,13 +1534,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Agworld
       - Climate FieldView
       band: minimal
       in_catalog: true
-      kin_score: 8.9
+      kin_score: 7.7
       mcp:
         status: unknown
       name: Agvance (SSI)
@@ -1559,7 +1559,7 @@ stack:
       - Agworld
       band: thin
       in_catalog: true
-      kin_score: 32.7
+      kin_score: 32.1
       mcp:
         status: none
       name: FarmReady (Bolt, Cart, Shed)
@@ -1580,7 +1580,7 @@ stack:
       - Agworld
       band: minimal
       in_catalog: true
-      kin_score: 9.4
+      kin_score: 9.8
       mcp:
         status: unknown
       name: AgVend
@@ -1598,31 +1598,10 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
-      - Agworld
-      band: minimal
-      in_catalog: true
-      kin_score: 6.1
-      mcp:
-        status: none
-      name: AgVantage
-      slug: agvantage
-      sources:
-      - https://www.agworld.com/us/integrations/agronomy/
-      status: profiled
-      tags:
-      - Agriculture
-      - Company
-      - Software
-      - Software-as-a-Service
-      tier: declared
-      url: /providers/agvantage/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
       - Climate FieldView
       band: minimal
       in_catalog: true
-      kin_score: 5.8
+      kin_score: 6.1
       mcp:
         status: unknown
       name: Pivot Bio
@@ -1638,12 +1617,33 @@ stack:
       tier: declared
       url: /providers/pivot-bio/
     - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Agworld
+      band: minimal
+      in_catalog: true
+      kin_score: 4.0
+      mcp:
+        status: none
+      name: AgVantage
+      slug: agvantage
+      sources:
+      - https://www.agworld.com/us/integrations/agronomy/
+      status: profiled
+      tags:
+      - Agriculture
+      - Company
+      - Software
+      - Software-as-a-Service
+      tier: declared
+      url: /providers/agvantage/
+    - agent_band: human-only
       agent_readiness: 2.5
       apps:
       - Climate FieldView
       band: minimal
       in_catalog: true
-      kin_score: 4.9
+      kin_score: 3.6
       mcp:
         status: unknown
       name: WinField United Data Silo
@@ -1673,7 +1673,7 @@ stack:
       - Climate FieldView
       band: minimal
       in_catalog: true
-      kin_score: 9.9
+      kin_score: 10.3
       mcp:
         status: none
       name: John Deere Operations Center
@@ -1695,7 +1695,7 @@ stack:
       - Agworld
       band: thin
       in_catalog: true
-      kin_score: 35.7
+      kin_score: 37.2
       mcp:
         status: unknown
       name: CNH FieldOps
@@ -1710,13 +1710,13 @@ stack:
       - Telematics
       tier: declared
       url: /providers/cnh/
-    - agent_band: agent-aware
-      agent_readiness: 17.3
+    - agent_band: human-only
+      agent_readiness: 4.9
       apps:
       - Climate FieldView
       band: emerging
       in_catalog: true
-      kin_score: 23.6
+      kin_score: 22.2
       mcp:
         status: unknown
       name: Ag Leader AgFiniti / SMS
@@ -1732,12 +1732,12 @@ stack:
       tier: declared
       url: /providers/ag-leader/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Climate FieldView
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 18.0
       mcp:
         status: unknown
       name: CLAAS
@@ -1777,13 +1777,13 @@ stack:
       url: /capabilities/crop-monitoring-and-scouting/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 16.8
+    - agent_band: agent-ready
+      agent_readiness: 47.0
       apps:
       - Climate FieldView
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 31.9
+      kin_score: 51.0
       mcp:
         status: unknown
       name: DroneDeploy
@@ -1804,7 +1804,7 @@ stack:
       - Climate FieldView
       band: thin
       in_catalog: true
-      kin_score: 27.4
+      kin_score: 28.7
       mcp:
         status: unknown
       name: Sentera
@@ -1820,12 +1820,33 @@ stack:
       tier: declared
       url: /providers/sentera/
     - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Climate FieldView
+      band: minimal
+      in_catalog: true
+      kin_score: 10.7
+      mcp:
+        status: unchecked
+      name: Intelinair
+      slug: intelinair
+      sources:
+      - https://climate.com/en-us/partners.html
+      status: profiled
+      tags:
+      - Aerial Imagery
+      - Crop Analytics
+      - Field Scouting
+      - Nitrogen Management
+      tier: declared
+      url: /providers/intelinair/
+    - agent_band: human-only
       agent_readiness: 2.5
       apps:
       - Agworld
       band: minimal
       in_catalog: true
-      kin_score: 7.1
+      kin_score: 7.2
       mcp:
         status: unknown
       name: Semios
@@ -1840,23 +1861,6 @@ stack:
       - Precision Agriculture
       tier: declared
       url: /providers/semios/
-    - agent_band: null
-      agent_readiness: null
-      apps:
-      - Climate FieldView
-      band: null
-      in_catalog: false
-      kin_score: null
-      mcp:
-        status: unchecked
-      name: Intelinair
-      slug: intelinair
-      sources:
-      - https://climate.com/en-us/partners.html
-      status: queued for profiling
-      tags: []
-      tier: declared
-      url: null
   - capability:
       attribution: Turbo EA
       id: BC-120.50
@@ -1871,7 +1875,7 @@ stack:
       - Climate FieldView
       band: emerging
       in_catalog: true
-      kin_score: 21.7
+      kin_score: 16.6
       mcp:
         status: unknown
       name: Great American Insurance Group
@@ -1892,7 +1896,7 @@ stack:
       - Climate FieldView
       band: emerging
       in_catalog: true
-      kin_score: 14.1
+      kin_score: 13.0
       mcp:
         status: unknown
       name: MyAgData
@@ -1907,13 +1911,13 @@ stack:
       - USDA
       tier: declared
       url: /providers/myagdata/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 10.0
       apps:
       - Climate FieldView
       band: emerging
       in_catalog: true
-      kin_score: 13.0
+      kin_score: 11.3
       mcp:
         status: unknown
       name: Farmers Mutual Hail
@@ -1937,12 +1941,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 6.9
+      agent_readiness: 20.5
       apps:
       - AgriWebb
       band: emerging
       in_catalog: true
-      kin_score: 20.7
+      kin_score: 19.2
       mcp:
         status: unknown
       name: Farmo
@@ -1961,9 +1965,9 @@ stack:
       agent_readiness: 18.3
       apps:
       - AgriWebb
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 20.0
+      kin_score: 10.4
       mcp:
         status: unknown
       name: Farmbot Monitoring Solutions
@@ -2004,12 +2008,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.2
+      agent_readiness: 22.7
       apps:
       - Climate FieldView
       band: thin
       in_catalog: true
-      kin_score: 35.3
+      kin_score: 35.7
       mcp:
         status: none
       name: SoilOptix
@@ -2030,7 +2034,7 @@ stack:
       - Agworld
       band: minimal
       in_catalog: true
-      kin_score: 9.1
+      kin_score: 8.1
       mcp:
         status: unknown
       name: Kingman Ag
@@ -2051,7 +2055,7 @@ stack:
       - Climate FieldView
       band: minimal
       in_catalog: true
-      kin_score: 4.8
+      kin_score: 4.9
       mcp:
         status: unknown
       name: Pattern Ag
@@ -2080,7 +2084,7 @@ stack:
       - AgriWebb
       band: thin
       in_catalog: true
-      kin_score: 33.4
+      kin_score: 32.7
       mcp:
         status: unknown
       name: Gallagher
@@ -2096,12 +2100,12 @@ stack:
       tier: declared
       url: /providers/gallagher-animal-management/
     - agent_band: human-only
-      agent_readiness: 4.9
+      agent_readiness: 3.0
       apps:
       - AgriWebb
       band: emerging
       in_catalog: true
-      kin_score: 19.5
+      kin_score: 18.2
       mcp:
         status: unknown
       name: Te Pari
@@ -2117,12 +2121,12 @@ stack:
       tier: declared
       url: /providers/te-pari/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - AgriWebb
       band: minimal
       in_catalog: true
-      kin_score: 5.6
+      kin_score: 4.4
       mcp:
         status: none
       name: Tru-Test (Datamars)
@@ -2188,12 +2192,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 23.4
+      agent_readiness: 22.9
       apps:
       - Climate FieldView
       band: developing
       in_catalog: true
-      kin_score: 49.0
+      kin_score: 50.5
       mcp:
         status: none
       name: TELUS Agriculture
@@ -2214,7 +2218,7 @@ stack:
       - AgriWebb
       band: minimal
       in_catalog: true
-      kin_score: 5.4
+      kin_score: 4.3
       mcp:
         status: unknown
       name: RCS (Resource Consulting Services)
@@ -2243,7 +2247,7 @@ stack:
       - AgriWebb
       band: emerging
       in_catalog: true
-      kin_score: 13.9
+      kin_score: 12.6
       mcp:
         status: unknown
       name: Shearwell Data
@@ -2287,9 +2291,9 @@ stack:
       agent_readiness: 0.0
       apps:
       - AgriWebb
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 28.7
+      kin_score: 20.9
       mcp:
         status: none
       name: Cibo Labs
@@ -2310,7 +2314,7 @@ stack:
       - Agworld
       band: emerging
       in_catalog: true
-      kin_score: 19.2
+      kin_score: 17.1
       mcp:
         status: unknown
       name: Satamap
@@ -2334,12 +2338,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.3
       apps:
       - LiteFarm
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 62.1
       mcp:
         source: https://mcp.openweathermap.org/
         status: verified
@@ -2356,12 +2360,12 @@ stack:
       tier: observed
       url: /providers/openweathermap/
     - agent_band: agent-aware
-      agent_readiness: 7.8
+      agent_readiness: 22.6
       apps:
       - Agworld
       band: emerging
       in_catalog: true
-      kin_score: 12.7
+      kin_score: 13.1
       mcp:
         status: unknown
       name: Davis Instruments
@@ -2385,12 +2389,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Climate FieldView
       band: emerging
       in_catalog: true
-      kin_score: 15.9
+      kin_score: 12.6
       mcp:
         status: unknown
       name: Combyne
@@ -2419,7 +2423,7 @@ stack:
       - Climate FieldView
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 30.8
       mcp:
         status: unknown
       name: Bushel Farm
@@ -2443,12 +2447,12 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Farmbrite
       band: emerging
       in_catalog: true
-      kin_score: 16.2
+      kin_score: 14.9
       mcp:
         status: none
       name: Local Line
@@ -2477,7 +2481,7 @@ stack:
       - LiteFarm
       band: emerging
       in_catalog: true
-      kin_score: 14.9
+      kin_score: 11.6
       mcp:
         status: none
       name: Ensemble Scientific (ESCI)
@@ -2501,12 +2505,12 @@ stack:
       via_parent: Customer Feedback Management
     providers:
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - LiteFarm
       band: minimal
       in_catalog: true
-      kin_score: 6.9
+      kin_score: 5.5
       mcp:
         status: unknown
       name: SurveyStack
@@ -2557,13 +2561,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 20.8
+      agent_readiness: 19.7
       apps:
       - AgriWebb
       - Agworld
-      band: developing
+      band: thin
       in_catalog: true
-      kin_score: 40.7
+      kin_score: 39.3
       mcp:
         status: unknown
       name: Figured
@@ -2580,12 +2584,12 @@ stack:
       tier: declared
       url: /providers/figured/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Farmbrite
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -2602,12 +2606,12 @@ stack:
       tier: declared
       url: /providers/xero/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Farmbrite
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -2629,7 +2633,7 @@ stack:
       - Agworld
       band: emerging
       in_catalog: true
-      kin_score: 12.0
+      kin_score: 12.4
       mcp:
         status: unknown
       name: Pinion
@@ -2670,13 +2674,13 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - LiteFarm
       - Open Food Network
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -2694,13 +2698,13 @@ stack:
       tier: observed
       url: /providers/google-maps/
     - agent_band: agent-ready
-      agent_readiness: 45.2
+      agent_readiness: 47.5
       apps:
       - Agworld
       - farmOS
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.7
+      kin_score: 61.9
       mcp:
         source: https://github.com/mapbox/mcp-server
         status: verified
@@ -2717,13 +2721,13 @@ stack:
       - Maps
       tier: observed
       url: /providers/mapbox/
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.3
       apps:
       - Agworld
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 53.8
       mcp:
         status: none
       name: OpenStreetMap
@@ -2747,7 +2751,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Open Food Network
       band: exemplar
@@ -2768,13 +2772,13 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Open Food Network
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -2791,12 +2795,12 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-aware
-      agent_readiness: 12.7
+      agent_readiness: 13.3
       apps:
       - Open Food Network
       band: thin
       in_catalog: true
-      kin_score: 28.0
+      kin_score: 28.6
       mcp:
         status: unknown
       name: GNU Taler
@@ -2812,12 +2816,12 @@ stack:
       tier: observed
       url: /providers/gnu-taler/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - Farmbrite
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp:
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -2842,12 +2846,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - LiteFarm
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2864,12 +2868,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 52.7
       apps:
       - Open Food Network
       band: exemplar
       in_catalog: true
-      kin_score: 76.3
+      kin_score: 76.8
       mcp:
         source: https://github.com/SmartBear/smartbear-mcp
         status: verified
@@ -2886,12 +2890,12 @@ stack:
       tier: observed
       url: /providers/bugsnag/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Open Food Network
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -2916,34 +2920,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.8
+      agent_readiness: 58.8
       apps:
       - Farmbrite
       band: exemplar
       in_catalog: true
-      kin_score: 74.8
-      mcp:
-        source: https://github.com/atlassian/trello-mcp-server
-        status: verified
-      name: Trello
-      slug: trello
-      sources:
-      - https://www.farmbrite.com/integrations
-      status: profiled
-      tags:
-      - Collaboration
-      - Kanban
-      - Project Management
-      - Task Management
-      tier: declared
-      url: /providers/trello/
-    - agent_band: agent-ready
-      agent_readiness: 55.3
-      apps:
-      - Farmbrite
-      band: exemplar
-      in_catalog: true
-      kin_score: 72.5
+      kin_score: 79.6
       mcp:
         source: https://developers.asana.com/docs/using-asanas-mcp-server
         status: verified
@@ -2959,6 +2941,28 @@ stack:
       - Project Management
       tier: declared
       url: /providers/asana/
+    - agent_band: agent-ready
+      agent_readiness: 30.3
+      apps:
+      - Farmbrite
+      band: exemplar
+      in_catalog: true
+      kin_score: 76.0
+      mcp:
+        source: https://github.com/atlassian/trello-mcp-server
+        status: verified
+      name: Trello
+      slug: trello
+      sources:
+      - https://www.farmbrite.com/integrations
+      status: profiled
+      tags:
+      - Collaboration
+      - Kanban
+      - Project Management
+      - Task Management
+      tier: declared
+      url: /providers/trello/
   - capability:
       attribution: API Evangelist extension
       id: AE-922
@@ -2968,12 +2972,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.1
+      agent_readiness: 32.8
       apps:
       - Farmbrite
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.8
+      kin_score: 67.4
       mcp:
         status: none
       name: Google Sheets
@@ -2987,13 +2991,13 @@ stack:
       - Spreadsheets
       tier: declared
       url: /providers/google-sheets/
-    - agent_band: agent-ready
-      agent_readiness: 29.0
+    - agent_band: agent-aware
+      agent_readiness: 28.5
       apps:
       - Farmbrite
       band: strong
       in_catalog: true
-      kin_score: 55.8
+      kin_score: 63.4
       mcp:
         status: none
       name: Microsoft Excel
@@ -3016,13 +3020,13 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Open Food Network
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3038,13 +3042,13 @@ stack:
       - Cloud Storage
       tier: observed
       url: /providers/amazon-s3/
-    - agent_band: agent-ready
-      agent_readiness: 44.1
+    - agent_band: agent-native
+      agent_readiness: 64.7
       apps:
       - LiteFarm
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 47.4
+      kin_score: 70.7
       mcp:
         source: https://docs.digitalocean.com/reference/mcp/
         status: verified
@@ -3068,13 +3072,13 @@ stack:
       url: /capabilities/analytics-bi-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.2
       apps:
       - Agworld
       band: exemplar
       in_catalog: true
-      kin_score: 76.0
+      kin_score: 77.1
       mcp:
         source: https://github.com/microsoft/powerbi-modeling-mcp
         status: verified
@@ -3099,12 +3103,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Farmbrite
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -3128,12 +3132,12 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - Farmbrite
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -3158,12 +3162,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Farmbrite
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -3188,12 +3192,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Farmbrite
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -3218,12 +3222,12 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - LiteFarm
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -3247,12 +3251,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.2
+      agent_readiness: 43.4
       apps:
       - LiteFarm
       band: exemplar
       in_catalog: true
-      kin_score: 66.8
+      kin_score: 70.4
       mcp:
         source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
         status: verified
@@ -3277,12 +3281,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Farmbrite
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -3300,19 +3304,19 @@ stack:
       url: /providers/zapier/
   layer: common
 summary:
-  coverage_pct: 88.9
+  coverage_pct: 90.3
   declared_only: 57
   distinct_providers: 72
-  in_catalog: 64
+  in_catalog: 65
   mcp:
     documented: 0
     none: 14
     unchecked: 8
     verified: 21
   mcp_verified: 21
-  mean_kin_score: 39.1
+  mean_kin_score: 39.8
   observed: 15
-  queued: 8
+  queued: 7
   reference_apps: 7
 title: 'Farm & Agriculture Management: application blueprint'
 ---

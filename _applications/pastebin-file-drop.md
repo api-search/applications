@@ -539,8 +539,8 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Pingvin Share
       - PrivateBin
@@ -548,7 +548,7 @@ stack:
       - Zipline
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -567,13 +567,13 @@ stack:
       tier: observed
       url: /providers/amazon-s3/
     - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - PrivateBin
       - Send (timvisee fork of Firefox Send)
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -598,8 +598,8 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: Digital Marketing Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 28.6
+    - agent_band: agent-aware
+      agent_readiness: 25.4
       apps:
       - PrivateBin
       band: thin
@@ -625,7 +625,7 @@ stack:
       - PrivateBin
       band: emerging
       in_catalog: true
-      kin_score: 20.4
+      kin_score: 20.5
       mcp:
         status: none
       name: YOURLS
@@ -646,7 +646,7 @@ stack:
       - PrivateBin
       band: minimal
       in_catalog: true
-      kin_score: 6.0
+      kin_score: 6.4
       mcp:
         status: unknown
       name: Chhoto URL
@@ -672,13 +672,13 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Pingvin Share
       - Zipline
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -696,13 +696,13 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Pingvin Share
       - Zipline
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -719,13 +719,13 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Pingvin Share
       - Zipline
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp: &id001
         status: none
       name: Discord
@@ -742,12 +742,12 @@ stack:
       tier: observed
       url: /providers/discord/
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Pingvin Share
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp:
         status: none
       name: Microsoft sign-in (Entra ID)
@@ -768,7 +768,7 @@ stack:
       - Send (timvisee fork of Firefox Send)
       band: emerging
       in_catalog: true
-      kin_score: 22.9
+      kin_score: 22.1
       mcp:
         status: none
       name: Mozilla accounts (Firefox Accounts)
@@ -792,12 +792,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - LocalSend
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple App Store in-app purchase
@@ -813,12 +813,12 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 38.7
+      agent_readiness: 43.5
       apps:
       - LocalSend
       band: developing
       in_catalog: true
-      kin_score: 51.3
+      kin_score: 54.1
       mcp:
         status: none
       name: Google Play Billing
@@ -842,12 +842,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Send (timvisee fork of Firefox Send)
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -864,12 +864,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - WeTransfer
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -894,12 +894,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 39.6
       apps:
       - Zipline
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp: *id001
       name: Discord
       slug: discord
@@ -918,12 +918,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - WeTransfer
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Google Firebase Analytics
       slug: google-firebase
@@ -945,7 +945,7 @@ summary:
     unchecked: 0
     verified: 5
   mcp_verified: 5
-  mean_kin_score: 52.7
+  mean_kin_score: 54.5
   observed: 10
   queued: 0
   reference_apps: 7

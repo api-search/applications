@@ -138,9 +138,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: thin
+    band: emerging
     in_catalog: true
-    kin_score: 28.7
+    kin_score: 20.9
     mcp: &id005
       status: none
     slug: cibo-labs
@@ -168,9 +168,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 18.3
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 20.0
+    kin_score: 10.4
     mcp: &id007
       status: unknown
     slug: farmbot-monitoring
@@ -197,10 +197,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 6.9
+    agent_readiness: 20.5
     band: emerging
     in_catalog: true
-    kin_score: 20.7
+    kin_score: 19.2
     mcp: &id009
       status: unknown
     slug: farmo
@@ -227,10 +227,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 20.8
-    band: developing
+    agent_readiness: 19.7
+    band: thin
     in_catalog: true
-    kin_score: 40.7
+    kin_score: 39.3
     mcp: &id011
       status: unknown
     slug: figured
@@ -260,7 +260,7 @@ integrations:
     agent_readiness: 24.8
     band: thin
     in_catalog: true
-    kin_score: 33.4
+    kin_score: 32.7
     mcp: &id013
       status: unknown
     slug: gallagher-animal-management
@@ -290,7 +290,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 5.4
+    kin_score: 4.3
     mcp: &id015
       status: unknown
     slug: rcs
@@ -320,7 +320,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 13.9
+    kin_score: 12.6
     mcp: &id017
       status: unknown
     slug: shearwell
@@ -347,10 +347,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 4.9
+    agent_readiness: 3.0
     band: emerging
     in_catalog: true
-    kin_score: 19.5
+    kin_score: 18.2
     mcp: &id019
       status: unknown
     slug: te-pari
@@ -377,10 +377,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 2.5
+    agent_readiness: 2.3
     band: minimal
     in_catalog: true
-    kin_score: 5.6
+    kin_score: 4.4
     mcp: &id021
       status: none
     slug: tru-test
@@ -428,9 +428,9 @@ providers:
   url: null
 - agent_band: human-only
   agent_readiness: 0.0
-  band: thin
+  band: emerging
   in_catalog: true
-  kin_score: 28.7
+  kin_score: 20.9
   mcp: *id005
   name: Cibo Labs
   slug: cibo-labs
@@ -439,9 +439,9 @@ providers:
   url: /providers/cibo-labs/
 - agent_band: agent-aware
   agent_readiness: 18.3
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 20.0
+  kin_score: 10.4
   mcp: *id007
   name: Farmbot Monitoring Solutions
   slug: farmbot-monitoring
@@ -449,10 +449,10 @@ providers:
   tags: *id008
   url: /providers/farmbot-monitoring/
 - agent_band: agent-aware
-  agent_readiness: 6.9
+  agent_readiness: 20.5
   band: emerging
   in_catalog: true
-  kin_score: 20.7
+  kin_score: 19.2
   mcp: *id009
   name: Farmo
   slug: farmo
@@ -460,10 +460,10 @@ providers:
   tags: *id010
   url: /providers/farmo/
 - agent_band: agent-aware
-  agent_readiness: 20.8
-  band: developing
+  agent_readiness: 19.7
+  band: thin
   in_catalog: true
-  kin_score: 40.7
+  kin_score: 39.3
   mcp: *id011
   name: Figured
   slug: figured
@@ -474,7 +474,7 @@ providers:
   agent_readiness: 24.8
   band: thin
   in_catalog: true
-  kin_score: 33.4
+  kin_score: 32.7
   mcp: *id013
   name: Gallagher
   slug: gallagher-animal-management
@@ -485,7 +485,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 5.4
+  kin_score: 4.3
   mcp: *id015
   name: RCS (Resource Consulting Services)
   slug: rcs
@@ -496,7 +496,7 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 13.9
+  kin_score: 12.6
   mcp: *id017
   name: Shearwell Data
   slug: shearwell
@@ -504,10 +504,10 @@ providers:
   tags: *id018
   url: /providers/shearwell/
 - agent_band: human-only
-  agent_readiness: 4.9
+  agent_readiness: 3.0
   band: emerging
   in_catalog: true
-  kin_score: 19.5
+  kin_score: 18.2
   mcp: *id019
   name: Te Pari
   slug: te-pari
@@ -515,10 +515,10 @@ providers:
   tags: *id020
   url: /providers/te-pari/
 - agent_band: human-only
-  agent_readiness: 2.5
+  agent_readiness: 2.3
   band: minimal
   in_catalog: true
-  kin_score: 5.6
+  kin_score: 4.4
   mcp: *id021
   name: Tru-Test (Datamars)
   slug: tru-test

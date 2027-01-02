@@ -96,10 +96,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.8
+    agent_readiness: 1.0
     band: minimal
     in_catalog: true
-    kin_score: 8.2
+    kin_score: 7.9
     mcp: &id001
       status: none
     slug: dailymotion
@@ -124,10 +124,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 26.6
     band: developing
     in_catalog: true
-    kin_score: 43.6
+    kin_score: 44.7
     mcp: &id003
       source: https://github.com/elastic/mcp-server-elasticsearch
       status: verified
@@ -154,11 +154,11 @@ integrations:
     via_parent: Customer Sign-In
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id005
       status: none
     slug: facebook
@@ -184,11 +184,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.1
+    agent_band: agent-ready
+    agent_readiness: 29.9
     band: developing
     in_catalog: true
-    kin_score: 49.1
+    kin_score: 47.4
     mcp: &id007
       status: none
     slug: flickr
@@ -218,7 +218,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.3
+    kin_score: 3.7
     mcp: &id009
       status: none
     slug: geonames
@@ -243,10 +243,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id011
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -274,10 +274,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: strong
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.7
     mcp: &id013
       status: none
     slug: google-recaptcha
@@ -304,10 +304,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.5
+    agent_readiness: 46.0
     band: exemplar
     in_catalog: true
-    kin_score: 77.8
+    kin_score: 78.0
     mcp: &id015
       status: none
     slug: linkedin
@@ -333,11 +333,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.3
+    band: developing
     in_catalog: true
-    kin_score: 38.0
+    kin_score: 52.1
     mcp: &id017
       status: none
     slug: pusher
@@ -364,10 +364,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.4
+    agent_readiness: 40.9
     band: strong
     in_catalog: true
-    kin_score: 65.4
+    kin_score: 66.0
     mcp: &id019
       status: none
     slug: youtube
@@ -392,10 +392,10 @@ noindex: false
 permalink: /applications/digital-asset-management/phraseanet/
 providers:
 - agent_band: human-only
-  agent_readiness: 3.8
+  agent_readiness: 1.0
   band: minimal
   in_catalog: true
-  kin_score: 8.2
+  kin_score: 7.9
   mcp: *id001
   name: Dailymotion
   slug: dailymotion
@@ -403,32 +403,32 @@ providers:
   tags: *id002
   url: /providers/dailymotion/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 26.6
   band: developing
   in_catalog: true
-  kin_score: 43.6
+  kin_score: 44.7
   mcp: *id003
   name: Elasticsearch
   slug: elasticsearch
   status: profiled
   tags: *id004
   url: /providers/elasticsearch/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id005
   name: Facebook
   slug: facebook
   status: profiled
   tags: *id006
   url: /providers/facebook/
-- agent_band: agent-aware
-  agent_readiness: 25.1
+- agent_band: agent-ready
+  agent_readiness: 29.9
   band: developing
   in_catalog: true
-  kin_score: 49.1
+  kin_score: 47.4
   mcp: *id007
   name: Flickr
   slug: flickr
@@ -439,7 +439,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.3
+  kin_score: 3.7
   mcp: *id009
   name: GeoNames
   slug: geonames
@@ -447,10 +447,10 @@ providers:
   tags: *id010
   url: /providers/geonames/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id011
   name: GitHub
   slug: github
@@ -458,10 +458,10 @@ providers:
   tags: *id012
   url: /providers/github/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: strong
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.7
   mcp: *id013
   name: Google reCAPTCHA
   slug: google-recaptcha
@@ -469,21 +469,21 @@ providers:
   tags: *id014
   url: /providers/google-recaptcha/
 - agent_band: agent-ready
-  agent_readiness: 46.5
+  agent_readiness: 46.0
   band: exemplar
   in_catalog: true
-  kin_score: 77.8
+  kin_score: 78.0
   mcp: *id015
   name: LinkedIn
   slug: linkedin
   status: profiled
   tags: *id016
   url: /providers/linkedin/
-- agent_band: agent-aware
-  agent_readiness: 25.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.3
+  band: developing
   in_catalog: true
-  kin_score: 38.0
+  kin_score: 52.1
   mcp: *id017
   name: Pusher
   slug: pusher
@@ -491,10 +491,10 @@ providers:
   tags: *id018
   url: /providers/pusher/
 - agent_band: agent-ready
-  agent_readiness: 41.4
+  agent_readiness: 40.9
   band: strong
   in_catalog: true
-  kin_score: 65.4
+  kin_score: 66.0
   mcp: *id019
   name: YouTube
   slug: youtube

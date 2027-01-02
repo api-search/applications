@@ -85,7 +85,7 @@ integrations:
     agent_readiness: 60.3
     band: strong
     in_catalog: true
-    kin_score: 65.0
+    kin_score: 63.9
     mcp: &id001
       status: none
     slug: adobe-analytics
@@ -112,10 +112,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
-    band: strong
+    agent_readiness: 60.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 73.1
     mcp: &id003
       source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
       status: verified
@@ -143,10 +143,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.5
+    agent_readiness: 48.9
     band: exemplar
     in_catalog: true
-    kin_score: 71.8
+    kin_score: 85.0
     mcp: &id005
       source: https://auth0.com/docs/get-started/auth0-mcp-server
       status: verified
@@ -174,10 +174,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.7
+    agent_readiness: 44.2
     band: exemplar
     in_catalog: true
-    kin_score: 81.9
+    kin_score: 82.4
     mcp: &id007
       source: https://github.com/microsoft/azure-devops-mcp
       status: verified
@@ -205,10 +205,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
+    agent_readiness: 55.4
     band: exemplar
     in_catalog: true
-    kin_score: 71.9
+    kin_score: 94.9
     mcp: &id009
       source: https://github.com/atlassian/atlassian-mcp-server
       status: verified
@@ -236,10 +236,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.0
+    agent_readiness: 31.9
     band: thin
     in_catalog: true
-    kin_score: 37.4
+    kin_score: 39.0
     mcp: &id011
       source: https://developer.fullstory.com/mcp/introduction/
       status: documented
@@ -267,10 +267,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.4
+    agent_readiness: 62.0
     band: exemplar
     in_catalog: true
-    kin_score: 85.0
+    kin_score: 80.1
     mcp: &id013
       source: https://github.com/github/github-mcp-server
       status: verified
@@ -298,10 +298,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.5
+    agent_readiness: 67.0
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 83.7
     mcp: &id015
       source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
       status: verified
@@ -329,10 +329,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id017
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -360,10 +360,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
-    band: strong
+    agent_readiness: 35.3
+    band: exemplar
     in_catalog: true
-    kin_score: 65.8
+    kin_score: 69.2
     mcp: &id019
       status: none
     slug: google-tag-manager
@@ -390,10 +390,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 46.6
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 74.7
     mcp: &id021
       source: https://github.com/gemini-cli-extensions/workspace
       status: verified
@@ -422,16 +422,16 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 26.3
-    band: developing
+    band: thin
     in_catalog: true
-    kin_score: 40.6
+    kin_score: 38.4
     mcp: &id023
       status: unknown
     slug: heap
     status: profiled
     tags: &id024
     - Analytics
-    - Autocapture
+    - Auto Capture
     - Digital Analytics
     - Product Analytics
     url: /providers/heap/
@@ -451,10 +451,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 28.7
+    agent_readiness: 39.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.3
+    kin_score: 71.6
     mcp: &id025
       status: none
     slug: microsoft-entra
@@ -481,10 +481,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.1
+    agent_readiness: 46.9
     band: exemplar
     in_catalog: true
-    kin_score: 81.8
+    kin_score: 79.3
     mcp: &id027
       source: https://developer.okta.com/docs/concepts/mcp-server/
       status: verified
@@ -512,10 +512,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
+    agent_readiness: 57.7
     band: exemplar
     in_catalog: true
-    kin_score: 79.1
+    kin_score: 77.7
     mcp: &id029
       source: https://github.com/rudderlabs/rudderstack-mcp
       status: verified
@@ -546,7 +546,7 @@ integrations:
     agent_readiness: 27.7
     band: developing
     in_catalog: true
-    kin_score: 42.9
+    kin_score: 43.4
     mcp: &id031
       status: none
     slug: segment
@@ -574,7 +574,7 @@ providers:
   agent_readiness: 60.3
   band: strong
   in_catalog: true
-  kin_score: 65.0
+  kin_score: 63.9
   mcp: *id001
   name: Adobe Analytics
   slug: adobe-analytics
@@ -582,10 +582,10 @@ providers:
   tags: *id002
   url: /providers/adobe-analytics/
 - agent_band: agent-ready
-  agent_readiness: 56.9
-  band: strong
+  agent_readiness: 60.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   mcp: *id003
   name: Amplitude
   slug: amplitude
@@ -593,10 +593,10 @@ providers:
   tags: *id004
   url: /providers/amplitude/
 - agent_band: agent-ready
-  agent_readiness: 39.5
+  agent_readiness: 48.9
   band: exemplar
   in_catalog: true
-  kin_score: 71.8
+  kin_score: 85.0
   mcp: *id005
   name: Auth0
   slug: auth0
@@ -604,10 +604,10 @@ providers:
   tags: *id006
   url: /providers/auth0/
 - agent_band: agent-ready
-  agent_readiness: 37.7
+  agent_readiness: 44.2
   band: exemplar
   in_catalog: true
-  kin_score: 81.9
+  kin_score: 82.4
   mcp: *id007
   name: Azure DevOps
   slug: microsoft-azure-devops
@@ -615,10 +615,10 @@ providers:
   tags: *id008
   url: /providers/microsoft-azure-devops/
 - agent_band: agent-ready
-  agent_readiness: 35.3
+  agent_readiness: 55.4
   band: exemplar
   in_catalog: true
-  kin_score: 71.9
+  kin_score: 94.9
   mcp: *id009
   name: Bitbucket Cloud
   slug: bitbucket
@@ -626,10 +626,10 @@ providers:
   tags: *id010
   url: /providers/bitbucket/
 - agent_band: agent-ready
-  agent_readiness: 30.0
+  agent_readiness: 31.9
   band: thin
   in_catalog: true
-  kin_score: 37.4
+  kin_score: 39.0
   mcp: *id011
   name: Fullstory
   slug: fullstory
@@ -637,10 +637,10 @@ providers:
   tags: *id012
   url: /providers/fullstory/
 - agent_band: agent-ready
-  agent_readiness: 62.4
+  agent_readiness: 62.0
   band: exemplar
   in_catalog: true
-  kin_score: 85.0
+  kin_score: 80.1
   mcp: *id013
   name: GitHub
   slug: github
@@ -648,10 +648,10 @@ providers:
   tags: *id014
   url: /providers/github/
 - agent_band: agent-native
-  agent_readiness: 54.5
+  agent_readiness: 67.0
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 83.7
   mcp: *id015
   name: GitLab
   slug: gitlab
@@ -659,10 +659,10 @@ providers:
   tags: *id016
   url: /providers/gitlab/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id017
   name: Google Analytics
   slug: google-analytics
@@ -670,10 +670,10 @@ providers:
   tags: *id018
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 35.8
-  band: strong
+  agent_readiness: 35.3
+  band: exemplar
   in_catalog: true
-  kin_score: 65.8
+  kin_score: 69.2
   mcp: *id019
   name: Google Tag Manager
   slug: google-tag-manager
@@ -681,10 +681,10 @@ providers:
   tags: *id020
   url: /providers/google-tag-manager/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 46.6
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 74.7
   mcp: *id021
   name: Google Workspace
   slug: google-workspace
@@ -693,9 +693,9 @@ providers:
   url: /providers/google-workspace/
 - agent_band: agent-aware
   agent_readiness: 26.3
-  band: developing
+  band: thin
   in_catalog: true
-  kin_score: 40.6
+  kin_score: 38.4
   mcp: *id023
   name: Heap
   slug: heap
@@ -703,10 +703,10 @@ providers:
   tags: *id024
   url: /providers/heap/
 - agent_band: agent-ready
-  agent_readiness: 28.7
+  agent_readiness: 39.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.3
+  kin_score: 71.6
   mcp: *id025
   name: Microsoft Entra ID
   slug: microsoft-entra
@@ -714,10 +714,10 @@ providers:
   tags: *id026
   url: /providers/microsoft-entra/
 - agent_band: agent-ready
-  agent_readiness: 47.1
+  agent_readiness: 46.9
   band: exemplar
   in_catalog: true
-  kin_score: 81.8
+  kin_score: 79.3
   mcp: *id027
   name: Okta
   slug: okta
@@ -725,10 +725,10 @@ providers:
   tags: *id028
   url: /providers/okta/
 - agent_band: agent-ready
-  agent_readiness: 56.9
+  agent_readiness: 57.7
   band: exemplar
   in_catalog: true
-  kin_score: 79.1
+  kin_score: 77.7
   mcp: *id029
   name: RudderStack
   slug: rudderstack
@@ -739,7 +739,7 @@ providers:
   agent_readiness: 27.7
   band: developing
   in_catalog: true
-  kin_score: 42.9
+  kin_score: 43.4
   mcp: *id031
   name: Segment
   slug: segment

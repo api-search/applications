@@ -64,10 +64,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts:
     agent_band: agent-ready
-    agent_readiness: 56.9
-    band: strong
+    agent_readiness: 60.5
+    band: exemplar
     in_catalog: true
-    kin_score: 65.2
+    kin_score: 73.1
     mcp: &id002
       source: https://amplitude.com/docs/amplitude-ai/amplitude-mcp
       status: verified
@@ -95,10 +95,10 @@ integrations:
   credit: Exodus Privacy (reports.exodus-privacy.eu.org)
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id006
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -141,10 +141,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 8.7
+    kin_score: 9.0
     mcp: &id004
       status: unchecked
     slug: curb-mobility
@@ -171,10 +171,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.3
+    kin_score: 8.6
     mcp: &id008
       status: unchecked
     slug: icabbi
@@ -201,10 +201,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_readiness: 35.8
     band: developing
     in_catalog: true
-    kin_score: 52.3
+    kin_score: 52.7
     mcp: &id010
       status: none
     slug: lyft
@@ -231,10 +231,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 8.7
+    agent_readiness: 5.9
     band: emerging
     in_catalog: true
-    kin_score: 25.1
+    kin_score: 23.5
     mcp: &id012
       status: unknown
     slug: ola
@@ -260,11 +260,11 @@ integrations:
     via_parent: Ground Transport
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 21.3
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 48.1
+    band: strong
     in_catalog: true
-    kin_score: 49.0
+    kin_score: 61.3
     mcp: &id014
       status: none
     slug: uber
@@ -294,7 +294,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 18.9
+    kin_score: 19.0
     mcp: &id016
       status: unknown
     slug: via-transportation
@@ -319,10 +319,10 @@ noindex: false
 permalink: /applications/public-transit/transit/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 56.9
-  band: strong
+  agent_readiness: 60.5
+  band: exemplar
   in_catalog: true
-  kin_score: 65.2
+  kin_score: 73.1
   mcp: *id002
   name: Amplitude
   slug: amplitude
@@ -330,10 +330,10 @@ providers:
   tags: *id003
   url: /providers/amplitude/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 8.7
+  kin_score: 9.0
   mcp: *id004
   name: Curb
   slug: curb-mobility
@@ -341,10 +341,10 @@ providers:
   tags: *id005
   url: /providers/curb-mobility/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id006
   name: Firebase
   slug: google-firebase
@@ -352,10 +352,10 @@ providers:
   tags: *id007
   url: /providers/google-firebase/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.3
+  kin_score: 8.6
   mcp: *id008
   name: iCabbi
   slug: icabbi
@@ -363,10 +363,10 @@ providers:
   tags: *id009
   url: /providers/icabbi/
 - agent_band: agent-ready
-  agent_readiness: 36.3
+  agent_readiness: 35.8
   band: developing
   in_catalog: true
-  kin_score: 52.3
+  kin_score: 52.7
   mcp: *id010
   name: Lyft
   slug: lyft
@@ -374,21 +374,21 @@ providers:
   tags: *id011
   url: /providers/lyft/
 - agent_band: agent-aware
-  agent_readiness: 8.7
+  agent_readiness: 5.9
   band: emerging
   in_catalog: true
-  kin_score: 25.1
+  kin_score: 23.5
   mcp: *id012
   name: Ola
   slug: ola
   status: profiled
   tags: *id013
   url: /providers/ola/
-- agent_band: agent-aware
-  agent_readiness: 21.3
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 48.1
+  band: strong
   in_catalog: true
-  kin_score: 49.0
+  kin_score: 61.3
   mcp: *id014
   name: Uber
   slug: uber
@@ -399,7 +399,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 18.9
+  kin_score: 19.0
   mcp: *id016
   name: Via
   slug: via-transportation

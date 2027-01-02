@@ -152,10 +152,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.4
+    agent_readiness: 34.6
     band: developing
     in_catalog: true
-    kin_score: 44.1
+    kin_score: 53.3
     mcp: &id003
       status: none
     slug: airbnb
@@ -182,10 +182,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.3
+    agent_readiness: 29.9
     band: developing
     in_catalog: true
-    kin_score: 42.0
+    kin_score: 40.2
     mcp: &id005
       source: https://docs.autohost.ai/docs/remote-mcp-server
       status: verified
@@ -213,10 +213,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.9
+    agent_readiness: 44.6
     band: exemplar
     in_catalog: true
-    kin_score: 66.6
+    kin_score: 67.4
     mcp: &id007
       status: none
     slug: booking-com
@@ -246,7 +246,7 @@ integrations:
     agent_readiness: 10.6
     band: emerging
     in_catalog: true
-    kin_score: 22.8
+    kin_score: 23.6
     mcp: &id009
       status: unchecked
     slug: cartstack
@@ -276,7 +276,7 @@ integrations:
     agent_readiness: 18.3
     band: emerging
     in_catalog: true
-    kin_score: 22.0
+    kin_score: 21.8
     mcp: &id011
       status: unknown
     slug: chekin
@@ -303,10 +303,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.2
-    band: thin
+    agent_readiness: 32.9
+    band: developing
     in_catalog: true
-    kin_score: 33.8
+    kin_score: 51.7
     mcp: &id013
       source: https://github.com/ExpediaGroup/expedia-travel-recommendations-mcp
       status: verified
@@ -363,7 +363,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 7.1
+    kin_score: 7.4
     mcp: &id017
       status: unknown
     slug: flexkeeping
@@ -390,10 +390,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.1
+    agent_readiness: 44.8
     band: exemplar
     in_catalog: true
-    kin_score: 84.5
+    kin_score: 84.7
     mcp: &id019
       status: none
     slug: lightspeed
@@ -446,10 +446,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.4
+    kin_score: 9.6
     mcp: &id023
       status: unchecked
     slug: reputize
@@ -476,10 +476,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.2
+    agent_readiness: 1.3
     band: emerging
     in_catalog: true
-    kin_score: 24.5
+    kin_score: 15.1
     mcp: &id025
       status: unchecked
     slug: the-hotels-network
@@ -488,7 +488,7 @@ integrations:
     - Artificial Intelligence
     - Direct Booking
     - Hospitality
-    - HotelTech
+    - Hotel Tech
     url: /providers/the-hotels-network/
   layer: domain
   name: The Hotels Network
@@ -506,10 +506,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 20.4
+    kin_score: 20.6
     mcp: &id027
       status: unchecked
     slug: trustyou
@@ -536,10 +536,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.2
-    band: developing
+    agent_readiness: 26.0
+    band: thin
     in_catalog: true
-    kin_score: 42.1
+    kin_score: 39.2
     mcp: &id029
       status: unchecked
     slug: upsellguru
@@ -566,10 +566,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.4
+    kin_score: 12.3
     mcp: &id031
       status: unchecked
     slug: welcome-pickups
@@ -605,10 +605,10 @@ providers:
   tags: *id002
   url: null
 - agent_band: agent-ready
-  agent_readiness: 30.4
+  agent_readiness: 34.6
   band: developing
   in_catalog: true
-  kin_score: 44.1
+  kin_score: 53.3
   mcp: *id003
   name: Airbnb
   slug: airbnb
@@ -616,10 +616,10 @@ providers:
   tags: *id004
   url: /providers/airbnb/
 - agent_band: agent-ready
-  agent_readiness: 33.3
+  agent_readiness: 29.9
   band: developing
   in_catalog: true
-  kin_score: 42.0
+  kin_score: 40.2
   mcp: *id005
   name: Autohost
   slug: autohost
@@ -627,10 +627,10 @@ providers:
   tags: *id006
   url: /providers/autohost/
 - agent_band: agent-ready
-  agent_readiness: 44.9
+  agent_readiness: 44.6
   band: exemplar
   in_catalog: true
-  kin_score: 66.6
+  kin_score: 67.4
   mcp: *id007
   name: Booking.com
   slug: booking-com
@@ -641,7 +641,7 @@ providers:
   agent_readiness: 10.6
   band: emerging
   in_catalog: true
-  kin_score: 22.8
+  kin_score: 23.6
   mcp: *id009
   name: CartStack
   slug: cartstack
@@ -652,7 +652,7 @@ providers:
   agent_readiness: 18.3
   band: emerging
   in_catalog: true
-  kin_score: 22.0
+  kin_score: 21.8
   mcp: *id011
   name: Chekin
   slug: chekin
@@ -660,10 +660,10 @@ providers:
   tags: *id012
   url: /providers/chekin/
 - agent_band: agent-ready
-  agent_readiness: 30.2
-  band: thin
+  agent_readiness: 32.9
+  band: developing
   in_catalog: true
-  kin_score: 33.8
+  kin_score: 51.7
   mcp: *id013
   name: Expedia
   slug: expedia-group
@@ -685,7 +685,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 7.1
+  kin_score: 7.4
   mcp: *id017
   name: Flexkeeping
   slug: flexkeeping
@@ -693,10 +693,10 @@ providers:
   tags: *id018
   url: /providers/flexkeeping/
 - agent_band: agent-ready
-  agent_readiness: 42.1
+  agent_readiness: 44.8
   band: exemplar
   in_catalog: true
-  kin_score: 84.5
+  kin_score: 84.7
   mcp: *id019
   name: Lightspeed
   slug: lightspeed
@@ -715,10 +715,10 @@ providers:
   tags: *id022
   url: null
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.4
+  kin_score: 9.6
   mcp: *id023
   name: Reputize
   slug: reputize
@@ -726,10 +726,10 @@ providers:
   tags: *id024
   url: /providers/reputize/
 - agent_band: human-only
-  agent_readiness: 3.2
+  agent_readiness: 1.3
   band: emerging
   in_catalog: true
-  kin_score: 24.5
+  kin_score: 15.1
   mcp: *id025
   name: The Hotels Network
   slug: the-hotels-network
@@ -737,10 +737,10 @@ providers:
   tags: *id026
   url: /providers/the-hotels-network/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 20.4
+  kin_score: 20.6
   mcp: *id027
   name: TrustYou
   slug: trustyou
@@ -748,10 +748,10 @@ providers:
   tags: *id028
   url: /providers/trustyou/
 - agent_band: agent-aware
-  agent_readiness: 24.2
-  band: developing
+  agent_readiness: 26.0
+  band: thin
   in_catalog: true
-  kin_score: 42.1
+  kin_score: 39.2
   mcp: *id029
   name: UpsellGuru
   slug: upsellguru
@@ -759,10 +759,10 @@ providers:
   tags: *id030
   url: /providers/upsellguru/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.4
+  kin_score: 12.3
   mcp: *id031
   name: Welcome PickUps
   slug: welcome-pickups

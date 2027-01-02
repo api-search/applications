@@ -117,10 +117,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 41.6
     band: exemplar
     in_catalog: true
-    kin_score: 79.7
+    kin_score: 77.1
     mcp: &id003
       source: https://developers.google.com/analytics/devguides/MCP
       status: verified
@@ -148,10 +148,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id005
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -179,10 +179,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 54.4
+    agent_readiness: 64.2
     band: exemplar
     in_catalog: true
-    kin_score: 79.0
+    kin_score: 78.8
     mcp: &id007
       status: none
     slug: here
@@ -209,10 +209,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_readiness: 21.0
     band: thin
     in_catalog: true
-    kin_score: 31.6
+    kin_score: 33.4
     mcp: &id009
       source: https://github.com/mailgun/mailgun-mcp-server
       status: verified
@@ -240,10 +240,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.9
+    agent_readiness: 23.9
     band: developing
     in_catalog: true
-    kin_score: 50.5
+    kin_score: 52.2
     mcp: &id011
       source: https://github.com/mailgun/mailjet-mcp-server
       status: verified
@@ -271,10 +271,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 71.7
+    agent_readiness: 71.8
     band: exemplar
     in_catalog: true
-    kin_score: 68.1
+    kin_score: 68.7
     mcp: &id013
       source: https://docs.mollie.com/docs/mcp-server
       status: verified
@@ -301,11 +301,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 36.3
+    agent_band: agent-native
+    agent_readiness: 61.1
     band: strong
     in_catalog: true
-    kin_score: 54.9
+    kin_score: 65.1
     mcp: &id015
       source: https://developer.paypal.com/tools/mcp-server/
       status: verified
@@ -333,10 +333,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.9
-    band: strong
+    agent_readiness: 35.8
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.7
     mcp: &id017
       status: none
     slug: google-recaptcha
@@ -364,9 +364,9 @@ integrations:
   facts:
     agent_band: agent-native
     agent_readiness: 50.9
-    band: exemplar
+    band: strong
     in_catalog: true
-    kin_score: 69.6
+    kin_score: 66.0
     mcp: &id019
       status: none
     slug: revolut
@@ -393,20 +393,20 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.5
+    agent_readiness: 41.6
     band: developing
     in_catalog: true
-    kin_score: 54.0
+    kin_score: 52.9
     mcp: &id021
       status: none
-    slug: wordline
+    slug: worldline
     status: profiled
     tags: &id022
     - Acquiring
-    - Issuing
-    - Payment Processing
+    - Financial Services
+    - Partners
     - Payments
-    url: /providers/wordline/
+    url: /providers/worldline/
   layer: common
   name: Saferpay
   provider: wordline
@@ -423,10 +423,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
+    agent_readiness: 40.3
     band: exemplar
     in_catalog: true
-    kin_score: 84.0
+    kin_score: 84.3
     mcp: &id023
       status: none
     slug: sendgrid
@@ -453,7 +453,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -493,10 +493,10 @@ providers:
   tags: *id002
   url: null
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 41.6
   band: exemplar
   in_catalog: true
-  kin_score: 79.7
+  kin_score: 77.1
   mcp: *id003
   name: Google Analytics
   slug: google-analytics
@@ -504,10 +504,10 @@ providers:
   tags: *id004
   url: /providers/google-analytics/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id005
   name: Google Maps
   slug: google-maps
@@ -515,10 +515,10 @@ providers:
   tags: *id006
   url: /providers/google-maps/
 - agent_band: agent-native
-  agent_readiness: 54.4
+  agent_readiness: 64.2
   band: exemplar
   in_catalog: true
-  kin_score: 79.0
+  kin_score: 78.8
   mcp: *id007
   name: HERE
   slug: here
@@ -526,10 +526,10 @@ providers:
   tags: *id008
   url: /providers/here/
 - agent_band: agent-aware
-  agent_readiness: 19.2
+  agent_readiness: 21.0
   band: thin
   in_catalog: true
-  kin_score: 31.6
+  kin_score: 33.4
   mcp: *id009
   name: Mailgun
   slug: mailgun
@@ -537,10 +537,10 @@ providers:
   tags: *id010
   url: /providers/mailgun/
 - agent_band: agent-aware
-  agent_readiness: 22.9
+  agent_readiness: 23.9
   band: developing
   in_catalog: true
-  kin_score: 50.5
+  kin_score: 52.2
   mcp: *id011
   name: Mailjet
   slug: mailjet
@@ -548,21 +548,21 @@ providers:
   tags: *id012
   url: /providers/mailjet/
 - agent_band: agent-native
-  agent_readiness: 71.7
+  agent_readiness: 71.8
   band: exemplar
   in_catalog: true
-  kin_score: 68.1
+  kin_score: 68.7
   mcp: *id013
   name: Mollie
   slug: mollie
   status: profiled
   tags: *id014
   url: /providers/mollie/
-- agent_band: agent-ready
-  agent_readiness: 36.3
+- agent_band: agent-native
+  agent_readiness: 61.1
   band: strong
   in_catalog: true
-  kin_score: 54.9
+  kin_score: 65.1
   mcp: *id015
   name: PayPal
   slug: paypal
@@ -570,10 +570,10 @@ providers:
   tags: *id016
   url: /providers/paypal/
 - agent_band: agent-ready
-  agent_readiness: 34.9
-  band: strong
+  agent_readiness: 35.8
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.7
   mcp: *id017
   name: reCAPTCHA
   slug: google-recaptcha
@@ -582,9 +582,9 @@ providers:
   url: /providers/google-recaptcha/
 - agent_band: agent-native
   agent_readiness: 50.9
-  band: exemplar
+  band: strong
   in_catalog: true
-  kin_score: 69.6
+  kin_score: 66.0
   mcp: *id019
   name: Revolut Business
   slug: revolut
@@ -592,21 +592,21 @@ providers:
   tags: *id020
   url: /providers/revolut/
 - agent_band: agent-ready
-  agent_readiness: 41.5
+  agent_readiness: 41.6
   band: developing
   in_catalog: true
-  kin_score: 54.0
+  kin_score: 52.9
   mcp: *id021
   name: Saferpay
-  slug: wordline
+  slug: worldline
   status: profiled
   tags: *id022
-  url: /providers/wordline/
+  url: /providers/worldline/
 - agent_band: agent-ready
-  agent_readiness: 40.7
+  agent_readiness: 40.3
   band: exemplar
   in_catalog: true
-  kin_score: 84.0
+  kin_score: 84.3
   mcp: *id023
   name: SendGrid
   slug: sendgrid
@@ -614,7 +614,7 @@ providers:
   tags: *id024
   url: /providers/sendgrid/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0

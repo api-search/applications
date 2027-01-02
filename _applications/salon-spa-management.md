@@ -2316,14 +2316,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Boulevard
       - Fresha
       - Square Appointments
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2342,14 +2342,14 @@ stack:
       tier: declared
       url: /providers/google/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 38.1
       apps:
       - Boulevard
       - Fresha
       - Square Appointments
       band: exemplar
       in_catalog: true
-      kin_score: 67.8
+      kin_score: 69.0
       mcp:
         status: none
       name: Instagram (Book Now)
@@ -2366,15 +2366,15 @@ stack:
       - Social Media
       tier: declared
       url: /providers/instagram/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Boulevard
       - Fresha
       - Square Appointments
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: &id001
         status: none
       name: Facebook (Book Now)
@@ -2392,12 +2392,12 @@ stack:
       tier: declared
       url: /providers/facebook/
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 15.8
       apps:
       - Vagaro
       band: thin
       in_catalog: true
-      kin_score: 37.0
+      kin_score: 38.6
       mcp:
         status: unchecked
       name: Amazon Alexa+
@@ -2421,13 +2421,13 @@ stack:
       via_parent: Storefront Platforms
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.7
+      agent_readiness: 37.7
       apps:
       - Salon Booking System
       - Square Appointments
       band: strong
       in_catalog: true
-      kin_score: 54.6
+      kin_score: 55.9
       mcp:
         source: https://developer.woocommerce.com/docs/features/mcp/
         status: verified
@@ -2445,34 +2445,12 @@ stack:
       tier: declared
       url: /providers/woocommerce/
     - agent_band: agent-ready
-      agent_readiness: 56.3
-      apps:
-      - Square Appointments
-      band: exemplar
-      in_catalog: true
-      kin_score: 84.3
-      mcp:
-        source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
-        status: verified
-      name: BigCommerce
-      slug: bigcommerce
-      sources:
-      - https://squareup.com/us/en/appointments/integrations
-      status: profiled
-      tags:
-      - Catalog
-      - E-Commerce
-      - Order
-      - Retail
-      tier: declared
-      url: /providers/bigcommerce/
-    - agent_band: agent-ready
-      agent_readiness: 51.8
+      agent_readiness: 50.4
       apps:
       - Boulevard
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 85.0
       mcp:
         source: https://shopify.dev/docs/apps/build/devmcp
         status: verified
@@ -2489,34 +2467,34 @@ stack:
       tier: declared
       url: /providers/shopify/
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 45.2
       apps:
       - Square Appointments
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 83.1
       mcp:
-        source: https://github.com/WordPress/mcp-adapter
+        source: https://developer.bigcommerce.com/developer/docs/beta/store-management-mcp
         status: verified
-      name: WordPress.com
-      slug: wordpress
+      name: BigCommerce
+      slug: bigcommerce
       sources:
       - https://squareup.com/us/en/appointments/integrations
       status: profiled
       tags:
-      - CMS
-      - Content Management
-      - Open Source
-      - WordPress
+      - Catalog
+      - E-Commerce
+      - Order
+      - Retail
       tier: declared
-      url: /providers/wordpress/
+      url: /providers/bigcommerce/
     - agent_band: agent-aware
-      agent_readiness: 19.7
+      agent_readiness: 27.5
       apps:
       - Square Appointments
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 42.2
+      kin_score: 56.5
       mcp:
         status: none
       name: Ecwid
@@ -2532,12 +2510,34 @@ stack:
       tier: declared
       url: /providers/ecwid/
     - agent_band: agent-ready
-      agent_readiness: 47.2
+      agent_readiness: 31.6
+      apps:
+      - Square Appointments
+      band: developing
+      in_catalog: true
+      kin_score: 46.9
+      mcp:
+        source: https://github.com/WordPress/mcp-adapter
+        status: verified
+      name: WordPress.com
+      slug: wordpress
+      sources:
+      - https://squareup.com/us/en/appointments/integrations
+      status: profiled
+      tags:
+      - CMS
+      - Content Management
+      - Open Source
+      - WordPress
+      tier: declared
+      url: /providers/wordpress/
+    - agent_band: agent-ready
+      agent_readiness: 46.0
       apps:
       - Square Appointments
       band: thin
       in_catalog: true
-      kin_score: 35.5
+      kin_score: 35.8
       mcp:
         source: https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp
         status: verified
@@ -2554,12 +2554,33 @@ stack:
       tier: declared
       url: /providers/wix/
     - agent_band: agent-ready
-      agent_readiness: 36.4
+      agent_readiness: 31.9
       apps:
       - Square Appointments
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 32.1
+      mcp:
+        status: none
+      name: Magento
+      slug: magento
+      sources:
+      - https://squareup.com/us/en/appointments/integrations
+      status: profiled
+      tags:
+      - Catalog
+      - E-Commerce
+      - Headless Commerce
+      - Magento
+      tier: declared
+      url: /providers/magento/
+    - agent_band: agent-native
+      agent_readiness: 39.3
+      apps:
+      - Square Appointments
+      band: thin
+      in_catalog: true
+      kin_score: 30.7
       mcp:
         source: https://developer.godaddy.com/mcp
         status: verified
@@ -2575,27 +2596,6 @@ stack:
       - Domains
       tier: declared
       url: /providers/godaddy/
-    - agent_band: agent-ready
-      agent_readiness: 28.9
-      apps:
-      - Square Appointments
-      band: thin
-      in_catalog: true
-      kin_score: 30.3
-      mcp:
-        status: none
-      name: Magento
-      slug: magento
-      sources:
-      - https://squareup.com/us/en/appointments/integrations
-      status: profiled
-      tags:
-      - Catalog
-      - E-Commerce
-      - Headless Commerce
-      - Magento
-      tier: declared
-      url: /providers/magento/
   - capability:
       attribution: API Evangelist extension
       id: AE-140.60
@@ -2605,12 +2605,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 59.9
+      agent_readiness: 57.9
       apps:
       - Mindbody
       band: exemplar
       in_catalog: true
-      kin_score: 72.5
+      kin_score: 72.3
       mcp:
         source: https://docs.birdeye.com/mcp/introduction
         status: verified
@@ -2627,12 +2627,12 @@ stack:
       tier: declared
       url: /providers/birdeye/
     - agent_band: agent-native
-      agent_readiness: 40.1
+      agent_readiness: 39.6
       apps:
       - Mindbody
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 56.5
       mcp:
         status: none
       name: Podium
@@ -2653,7 +2653,7 @@ stack:
       - Boulevard
       band: thin
       in_catalog: true
-      kin_score: 35.7
+      kin_score: 34.3
       mcp:
         status: unchecked
       name: Widewail
@@ -2669,12 +2669,12 @@ stack:
       tier: declared
       url: /providers/widewail/
     - agent_band: agent-aware
-      agent_readiness: 17.5
+      agent_readiness: 14.5
       apps:
       - Mindbody
       band: emerging
       in_catalog: true
-      kin_score: 22.7
+      kin_score: 23.4
       mcp:
         status: unchecked
       name: Listen360
@@ -2690,12 +2690,12 @@ stack:
       tier: declared
       url: /providers/listen360/
     - agent_band: human-only
-      agent_readiness: 2.5
+      agent_readiness: 2.3
       apps:
       - Mindbody
-      band: emerging
+      band: minimal
       in_catalog: true
-      kin_score: 18.4
+      kin_score: 10.7
       mcp:
         status: none
       name: NiceJob
@@ -2719,12 +2719,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.0
+      agent_readiness: 57.2
       apps:
       - Mindbody
       band: exemplar
       in_catalog: true
-      kin_score: 91.9
+      kin_score: 94.3
       mcp:
         source: https://developers.hubspot.com/mcp
         status: verified
@@ -2741,12 +2741,12 @@ stack:
       tier: declared
       url: /providers/hubspot/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 38.4
       apps:
       - Square Appointments
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 54.4
+      kin_score: 54.0
       mcp:
         status: unchecked
       name: vCita
@@ -2761,13 +2761,13 @@ stack:
       - Small Business
       tier: declared
       url: /providers/vcita/
-    - agent_band: agent-aware
-      agent_readiness: 6.2
+    - agent_band: human-only
+      agent_readiness: 1.3
       apps:
       - Mindbody
       band: emerging
       in_catalog: true
-      kin_score: 17.5
+      kin_score: 18.7
       mcp:
         status: unchecked
       name: Keepme
@@ -2783,12 +2783,12 @@ stack:
       tier: declared
       url: /providers/keepme/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Mindbody
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 11.5
       mcp:
         status: unchecked
       name: GymSales
@@ -2812,13 +2812,13 @@ stack:
       via_parent: Consumer Payment Options
     providers:
     - agent_band: agent-native
-      agent_readiness: 45.1
+      agent_readiness: 46.9
       apps:
       - Boulevard
       - Fresha
       band: exemplar
       in_catalog: true
-      kin_score: 73.1
+      kin_score: 68.8
       mcp:
         status: none
       name: Klarna
@@ -2840,7 +2840,7 @@ stack:
       - Boulevard
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 34.5
       mcp:
         status: none
       name: Affirm
@@ -2863,14 +2863,14 @@ stack:
       url: /capabilities/marketplaces/
       via_parent: null
     providers:
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 6.3
       apps:
       - Mindbody
       - Square Appointments
       band: emerging
       in_catalog: true
-      kin_score: 11.0
+      kin_score: 19.0
       mcp:
         status: none
       name: ClassPass
@@ -2892,7 +2892,7 @@ stack:
       - Square Appointments
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 28.2
       mcp:
         status: none
       name: Groupon
@@ -2915,34 +2915,13 @@ stack:
       url: /capabilities/rostering-and-scheduling-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.3
-      apps:
-      - Square Appointments
-      band: developing
-      in_catalog: true
-      kin_score: 50.9
-      mcp:
-        status: unknown
-      name: Humanity
-      slug: humanity
-      sources:
-      - https://squareup.com/us/en/appointments/integrations
-      status: profiled
-      tags:
-      - Company
-      - Employee Scheduling
-      - Shift Planning
-      - Workforce Management
-      tier: declared
-      url: /providers/humanity/
     - agent_band: agent-ready
-      agent_readiness: 29.5
+      agent_readiness: 33.1
       apps:
       - Square Appointments
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 37.6
+      kin_score: 56.9
       mcp:
         status: none
       name: When I Work
@@ -2957,13 +2936,34 @@ stack:
       - Workforce Management
       tier: declared
       url: /providers/when-i-work/
+    - agent_band: agent-aware
+      agent_readiness: 23.3
+      apps:
+      - Square Appointments
+      band: developing
+      in_catalog: true
+      kin_score: 53.5
+      mcp:
+        status: unknown
+      name: Humanity
+      slug: humanity
+      sources:
+      - https://squareup.com/us/en/appointments/integrations
+      status: profiled
+      tags:
+      - Company
+      - Employee Scheduling
+      - Shift Planning
+      - Workforce Management
+      tier: declared
+      url: /providers/humanity/
     - agent_band: human-only
       agent_readiness: 3.1
       apps:
       - Square Appointments
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.6
+      kin_score: 26.4
       mcp:
         status: none
       name: Homebase
@@ -2987,12 +2987,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.1
+      agent_readiness: 37.6
       apps:
       - Mindbody
       band: developing
       in_catalog: true
-      kin_score: 42.6
+      kin_score: 42.9
       mcp:
         status: unknown
       name: Nift
@@ -3008,12 +3008,12 @@ stack:
       tier: declared
       url: /providers/nift/
     - agent_band: human-only
-      agent_readiness: 3.0
+      agent_readiness: 0.0
       apps:
       - Square Appointments
       band: minimal
       in_catalog: true
-      kin_score: 2.3
+      kin_score: 2.8
       mcp:
         status: unchecked
       name: Giftya
@@ -3066,7 +3066,7 @@ stack:
       - Mindbody
       band: emerging
       in_catalog: true
-      kin_score: 14.2
+      kin_score: 12.4
       mcp:
         status: unknown
       name: FitOn
@@ -3095,7 +3095,7 @@ stack:
       - Boulevard
       band: minimal
       in_catalog: true
-      kin_score: 6.8
+      kin_score: 7.0
       mcp:
         status: unchecked
       name: Green Circle Salons
@@ -3124,7 +3124,7 @@ stack:
       - Mindbody
       band: developing
       in_catalog: true
-      kin_score: 47.1
+      kin_score: 46.8
       mcp:
         status: none
       name: Equifax
@@ -3173,12 +3173,12 @@ stack:
       via_parent: HR Operations Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 29.3
+      agent_readiness: 36.3
       apps:
       - Mindbody
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 37.8
+      kin_score: 53.1
       mcp:
         status: none
       name: Paychex
@@ -3202,12 +3202,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.1
+      agent_readiness: 35.9
       apps:
       - Mindbody
       band: strong
       in_catalog: true
-      kin_score: 57.6
+      kin_score: 59.7
       mcp:
         status: none
       name: Kisi
@@ -3231,12 +3231,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.1
+      agent_readiness: 29.9
       apps:
       - Boulevard
       band: exemplar
       in_catalog: true
-      kin_score: 82.0
+      kin_score: 80.9
       mcp:
         status: none
       name: OPERA PMS
@@ -3265,7 +3265,7 @@ stack:
       - Square Appointments
       band: minimal
       in_catalog: true
-      kin_score: 8.9
+      kin_score: 8.5
       mcp:
         status: unknown
       name: ZipRecruiter
@@ -3291,7 +3291,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Salon Booking System
       band: exemplar
@@ -3313,12 +3313,12 @@ stack:
       tier: declared
       url: /providers/stripe/
     - agent_band: agent-native
-      agent_readiness: 61.5
+      agent_readiness: 65.3
       apps:
       - Salon Booking System
       band: exemplar
       in_catalog: true
-      kin_score: 78.2
+      kin_score: 75.7
       mcp:
         source: https://developer.squareup.com/docs/mcp
         status: verified
@@ -3335,12 +3335,12 @@ stack:
       tier: declared
       url: /providers/square/
     - agent_band: agent-native
-      agent_readiness: 71.7
+      agent_readiness: 71.8
       apps:
       - Salon Booking System
       band: exemplar
       in_catalog: true
-      kin_score: 68.1
+      kin_score: 68.7
       mcp:
         source: https://docs.mollie.com/docs/mcp-server
         status: verified
@@ -3357,55 +3357,12 @@ stack:
       tier: declared
       url: /providers/mollie/
     - agent_band: agent-native
-      agent_readiness: 49.8
+      agent_readiness: 61.1
       apps:
       - Salon Booking System
       band: strong
       in_catalog: true
-      kin_score: 62.1
-      mcp:
-        status: none
-      name: Bancontact
-      slug: bancontact
-      sources:
-      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
-      status: profiled
-      tags:
-      - Banking
-      - Belgium
-      - Debit Cards
-      - E-Commerce
-      tier: declared
-      url: /providers/bancontact/
-    - agent_band: agent-ready
-      agent_readiness: 29.8
-      apps:
-      - Salon Booking System
-      band: strong
-      in_catalog: true
-      kin_score: 59.4
-      mcp:
-        source: https://github.com/PaystackOSS/paystack-mcp-server
-        status: verified
-      name: Paystack
-      slug: paystack
-      sources:
-      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
-      status: profiled
-      tags:
-      - Africa
-      - Fintech
-      - Payments
-      - Recurring Billing
-      tier: declared
-      url: /providers/paystack/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
-      apps:
-      - Salon Booking System
-      band: strong
-      in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -3421,55 +3378,34 @@ stack:
       - PayPal
       tier: declared
       url: /providers/paypal/
-    - agent_band: agent-ready
-      agent_readiness: 32.7
+    - agent_band: agent-native
+      agent_readiness: 54.7
       apps:
       - Salon Booking System
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 54.0
+      kin_score: 63.0
       mcp:
-        status: unchecked
-      name: Paytrail
-      slug: paytrail
+        status: none
+      name: Bancontact
+      slug: bancontact
       sources:
       - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
       status: profiled
       tags:
+      - Banking
+      - Belgium
+      - Debit Cards
       - E-Commerce
-      - Fintech
-      - Omnichannel
-      - Payments
       tier: declared
-      url: /providers/paytrail/
+      url: /providers/bancontact/
     - agent_band: agent-native
-      agent_readiness: 55.0
-      apps:
-      - Mindbody
-      band: developing
-      in_catalog: true
-      kin_score: 52.3
-      mcp:
-        status: unchecked
-      name: Truemed
-      slug: truemed
-      sources:
-      - https://integrations.mindbodyonline.com/t/categories/marketing
-      status: profiled
-      tags:
-      - Company
-      - Fintech
-      - HSA
-      - Health
-      tier: declared
-      url: /providers/truemed/
-    - agent_band: agent-native
-      agent_readiness: 45.1
+      agent_readiness: 47.0
       apps:
       - Salon Booking System
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.9
+      kin_score: 62.5
       mcp:
         status: none
       name: Worldpay
@@ -3484,13 +3420,120 @@ stack:
       - Tokenization
       tier: declared
       url: /providers/worldpay/
-    - agent_band: agent-aware
-      agent_readiness: 24.6
+    - agent_band: agent-ready
+      agent_readiness: 30.2
+      apps:
+      - Salon Booking System
+      band: strong
+      in_catalog: true
+      kin_score: 61.9
+      mcp:
+        source: https://github.com/PaystackOSS/paystack-mcp-server
+        status: verified
+      name: Paystack
+      slug: paystack
+      sources:
+      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
+      status: profiled
+      tags:
+      - Africa
+      - Fintech
+      - Payments
+      - Recurring Billing
+      tier: declared
+      url: /providers/paystack/
+    - agent_band: agent-native
+      agent_readiness: 55.6
+      apps:
+      - Mindbody
+      band: strong
+      in_catalog: true
+      kin_score: 54.9
+      mcp:
+        status: unchecked
+      name: Truemed
+      slug: truemed
+      sources:
+      - https://integrations.mindbodyonline.com/t/categories/marketing
+      status: profiled
+      tags:
+      - Company
+      - Fintech
+      - HSA
+      - Health
+      tier: declared
+      url: /providers/truemed/
+    - agent_band: agent-ready
+      agent_readiness: 34.3
       apps:
       - Salon Booking System
       band: developing
       in_catalog: true
-      kin_score: 48.3
+      kin_score: 53.9
+      mcp:
+        status: unchecked
+      name: Paytrail
+      slug: paytrail
+      sources:
+      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
+      status: profiled
+      tags:
+      - E-Commerce
+      - Fintech
+      - Omnichannel
+      - Payments
+      tier: declared
+      url: /providers/paytrail/
+    - agent_band: agent-ready
+      agent_readiness: 50.8
+      apps:
+      - Salon Booking System
+      band: developing
+      in_catalog: true
+      kin_score: 51.5
+      mcp:
+        source: https://www.mercadopago.com.br/developers/en/docs/mcp-server/overview
+        status: verified
+      name: Mercado Pago
+      slug: mercado-pago
+      sources:
+      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
+      status: profiled
+      tags:
+      - Checkout
+      - Payments
+      - Point-of-Sale
+      - Subscription
+      tier: declared
+      url: /providers/mercado-pago/
+    - agent_band: agent-ready
+      agent_readiness: 32.1
+      apps:
+      - Salon Booking System
+      band: developing
+      in_catalog: true
+      kin_score: 48.5
+      mcp:
+        status: none
+      name: Przelewy24
+      slug: przelewy24
+      sources:
+      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
+      status: profiled
+      tags:
+      - BLIK
+      - Bank Transfers
+      - Payment Gateway
+      - Payments
+      tier: declared
+      url: /providers/przelewy24/
+    - agent_band: agent-aware
+      agent_readiness: 25.7
+      apps:
+      - Salon Booking System
+      band: developing
+      in_catalog: true
+      kin_score: 48.1
       mcp:
         status: none
       name: Iyzico
@@ -3511,7 +3554,7 @@ stack:
       - Salon Booking System
       band: developing
       in_catalog: true
-      kin_score: 46.2
+      kin_score: 46.9
       mcp:
         status: none
       name: PayEngine
@@ -3526,35 +3569,13 @@ stack:
       - Payments
       tier: declared
       url: /providers/payengine/
-    - agent_band: agent-aware
-      agent_readiness: 24.9
+    - agent_band: agent-ready
+      agent_readiness: 38.8
       apps:
       - Salon Booking System
       band: developing
       in_catalog: true
-      kin_score: 40.4
-      mcp:
-        source: https://www.mercadopago.com.br/developers/en/docs/mcp-server/overview
-        status: verified
-      name: Mercado Pago
-      slug: mercado-pago
-      sources:
-      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
-      status: profiled
-      tags:
-      - Checkout
-      - Payments
-      - Point-of-Sale
-      - Subscription
-      tier: declared
-      url: /providers/mercado-pago/
-    - agent_band: agent-ready
-      agent_readiness: 35.8
-      apps:
-      - Salon Booking System
-      band: thin
-      in_catalog: true
-      kin_score: 38.0
+      kin_score: 41.6
       mcp:
         status: unchecked
       name: Wallee
@@ -3569,34 +3590,13 @@ stack:
       - Payments
       tier: declared
       url: /providers/wallee/
-    - agent_band: agent-aware
-      agent_readiness: 26.3
-      apps:
-      - Salon Booking System
-      band: thin
-      in_catalog: true
-      kin_score: 36.9
-      mcp:
-        status: none
-      name: Przelewy24
-      slug: przelewy24
-      sources:
-      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
-      status: profiled
-      tags:
-      - BLIK
-      - Bank Transfers
-      - Payment Gateway
-      - Payments
-      tier: declared
-      url: /providers/przelewy24/
     - agent_band: agent-ready
       agent_readiness: 37.3
       apps:
       - Salon Booking System
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 35.0
       mcp:
         status: none
       name: Verifone
@@ -3611,13 +3611,34 @@ stack:
       - Terminal Management
       tier: declared
       url: /providers/verifone/
+    - agent_band: agent-ready
+      agent_readiness: 34.3
+      apps:
+      - Salon Booking System
+      band: thin
+      in_catalog: true
+      kin_score: 33.1
+      mcp:
+        status: unchecked
+      name: Cardcom
+      slug: cardcom
+      sources:
+      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
+      status: profiled
+      tags:
+      - Company
+      - Fintech
+      - Merchant Services
+      - Payments
+      tier: declared
+      url: /providers/cardcom/
     - agent_band: agent-aware
       agent_readiness: 7.0
       apps:
       - Salon Booking System
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 27.4
       mcp:
         status: unknown
       name: Takepayments
@@ -3632,27 +3653,6 @@ stack:
       - United Kingdom
       tier: declared
       url: /providers/takepayments/
-    - agent_band: agent-aware
-      agent_readiness: 12.7
-      apps:
-      - Salon Booking System
-      band: thin
-      in_catalog: true
-      kin_score: 29.4
-      mcp:
-        status: unchecked
-      name: Swish (Sweden)
-      slug: swish-payments
-      sources:
-      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
-      status: profiled
-      tags:
-      - Fintech
-      - Mobile
-      - Payments
-      - Sweden
-      tier: declared
-      url: /providers/swish-payments/
     - agent_band: human-only
       agent_readiness: 2.5
       apps:
@@ -3674,13 +3674,34 @@ stack:
       - Payments
       tier: declared
       url: /providers/redsys/
-    - agent_band: human-only
-      agent_readiness: 3.0
+    - agent_band: agent-aware
+      agent_readiness: 12.7
       apps:
       - Salon Booking System
       band: emerging
       in_catalog: true
-      kin_score: 13.7
+      kin_score: 17.9
+      mcp:
+        status: unchecked
+      name: Swish (Sweden)
+      slug: swish-payments
+      sources:
+      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
+      status: profiled
+      tags:
+      - Fintech
+      - Mobile
+      - Payments
+      - Sweden
+      tier: declared
+      url: /providers/swish-payments/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Salon Booking System
+      band: emerging
+      in_catalog: true
+      kin_score: 13.8
       mcp:
         status: unchecked
       name: Boipa
@@ -3697,27 +3718,6 @@ stack:
       url: /providers/boipa/
     - agent_band: human-only
       agent_readiness: 0.0
-      apps:
-      - Salon Booking System
-      band: emerging
-      in_catalog: true
-      kin_score: 11.8
-      mcp:
-        status: none
-      name: Viva Wallet
-      slug: viva-com
-      sources:
-      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
-      status: profiled
-      tags:
-      - Banking
-      - Europe
-      - Fintech
-      - Payments
-      tier: declared
-      url: /providers/viva-com/
-    - agent_band: human-only
-      agent_readiness: 3.0
       apps:
       - Salon Booking System
       band: emerging
@@ -3743,7 +3743,7 @@ stack:
       - Vagaro
       band: minimal
       in_catalog: true
-      kin_score: 10.7
+      kin_score: 10.8
       mcp:
         status: unknown
       name: PNC Bank
@@ -3764,7 +3764,7 @@ stack:
       - Salon Booking System
       band: minimal
       in_catalog: true
-      kin_score: 9.3
+      kin_score: 9.5
       mcp:
         status: unchecked
       name: Upay
@@ -3782,31 +3782,31 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
-      - Mindbody
+      - Salon Booking System
       band: minimal
       in_catalog: true
       kin_score: 8.4
       mcp:
-        status: unchecked
-      name: Brijpay
-      slug: brijpay
+        status: none
+      name: Viva Wallet
+      slug: viva-com
       sources:
-      - https://integrations.mindbodyonline.com/t/categories/connectors
+      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
       status: profiled
       tags:
-      - E-Commerce
-      - Middleware
+      - Banking
+      - Europe
+      - Fintech
       - Payments
-      - Subscription Billing
       tier: declared
-      url: /providers/brijpay/
+      url: /providers/viva-com/
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
       - Salon Booking System
       band: minimal
       in_catalog: true
-      kin_score: 7.7
+      kin_score: 7.0
       mcp:
         status: none
       name: CardConnect
@@ -3824,7 +3824,7 @@ stack:
       - Salon Booking System
       band: minimal
       in_catalog: true
-      kin_score: 6.8
+      kin_score: 7.0
       mcp:
         status: unchecked
       name: PolyPay
@@ -3842,24 +3842,24 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
-      - Salon Booking System
+      - Mindbody
       band: minimal
       in_catalog: true
-      kin_score: 2.7
+      kin_score: 5.1
       mcp:
         status: unchecked
-      name: Cardcom
-      slug: cardcom
+      name: Brijpay
+      slug: brijpay
       sources:
-      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
+      - https://integrations.mindbodyonline.com/t/categories/connectors
       status: profiled
       tags:
-      - Company
-      - Fintech
-      - Merchant Services
+      - E-Commerce
+      - Middleware
       - Payments
+      - Subscription Billing
       tier: declared
-      url: /providers/cardcom/
+      url: /providers/brijpay/
   - capability:
       attribution: Turbo EA
       id: BC-200.10
@@ -3869,14 +3869,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 41.9
       apps:
       - Boulevard
       - Fresha
       - Square Appointments
       band: strong
       in_catalog: true
-      kin_score: 59.8
+      kin_score: 60.6
       mcp:
         source: https://github.com/intuit/quickbooks-online-mcp-server
         status: verified
@@ -3895,13 +3895,13 @@ stack:
       tier: declared
       url: /providers/quickbooks/
     - agent_band: agent-native
-      agent_readiness: 60.0
+      agent_readiness: 67.5
       apps:
       - Fresha
       - Square Appointments
       band: exemplar
       in_catalog: true
-      kin_score: 87.1
+      kin_score: 88.1
       mcp:
         source: https://github.com/XeroAPI/xero-mcp-server
         status: verified
@@ -3925,7 +3925,7 @@ stack:
       - Square Appointments
       band: thin
       in_catalog: true
-      kin_score: 30.4
+      kin_score: 30.6
       mcp:
         status: unknown
       name: Bench
@@ -3942,12 +3942,12 @@ stack:
       tier: declared
       url: /providers/bench/
     - agent_band: agent-ready
-      agent_readiness: 34.4
+      agent_readiness: 32.0
       apps:
       - Mindbody
       band: thin
       in_catalog: true
-      kin_score: 35.4
+      kin_score: 36.3
       mcp:
         status: unknown
       name: Bookkeep.com
@@ -3963,12 +3963,12 @@ stack:
       tier: declared
       url: /providers/bookkeep-com/
     - agent_band: agent-aware
-      agent_readiness: 25.2
+      agent_readiness: 16.5
       apps:
       - Square Appointments
       band: emerging
       in_catalog: true
-      kin_score: 21.8
+      kin_score: 21.5
       mcp:
         status: unchecked
       name: Hurdlr
@@ -3989,7 +3989,7 @@ stack:
       - Square Appointments
       band: emerging
       in_catalog: true
-      kin_score: 19.8
+      kin_score: 18.1
       mcp:
         status: unchecked
       name: SHOGO
@@ -4010,7 +4010,7 @@ stack:
       - Square Appointments
       band: minimal
       in_catalog: true
-      kin_score: 8.1
+      kin_score: 8.3
       mcp:
         status: unchecked
       name: CommerceSync
@@ -4034,12 +4034,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Salon Booking System
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -4055,13 +4055,13 @@ stack:
       - Email
       tier: observed
       url: /providers/twilio/
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 43.2
       apps:
       - Salon Booking System
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 39.3
+      kin_score: 59.6
       mcp:
         source: https://github.com/plivo/mcp
         status: verified
@@ -4078,12 +4078,12 @@ stack:
       tier: observed
       url: /providers/plivo/
     - agent_band: agent-aware
-      agent_readiness: 18.0
+      agent_readiness: 26.9
       apps:
       - Salon Booking System
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 24.7
+      kin_score: 34.3
       mcp:
         status: unchecked
       name: iP1 SMS
@@ -4098,34 +4098,13 @@ stack:
       - SMS
       tier: observed
       url: /providers/ip1sms/
-    - agent_band: agent-aware
-      agent_readiness: 21.0
+    - agent_band: agent-ready
+      agent_readiness: 28.7
       apps:
       - Salon Booking System
       band: developing
       in_catalog: true
-      kin_score: 43.6
-      mcp:
-        status: unchecked
-      name: Spryng
-      slug: spryng
-      sources:
-      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
-      status: profiled
-      tags:
-      - Messaging
-      - RCS
-      - SMS
-      - WhatsApp Business
-      tier: declared
-      url: /providers/spryng/
-    - agent_band: agent-aware
-      agent_readiness: 27.5
-      apps:
-      - Salon Booking System
-      band: developing
-      in_catalog: true
-      kin_score: 43.2
+      kin_score: 44.2
       mcp:
         source: https://mcp.eu.ovhcloud.com/mcp
         status: verified
@@ -4142,12 +4121,33 @@ stack:
       tier: declared
       url: /providers/ovh-cloud/
     - agent_band: agent-aware
-      agent_readiness: 22.7
+      agent_readiness: 21.0
       apps:
       - Salon Booking System
       band: developing
       in_catalog: true
-      kin_score: 40.6
+      kin_score: 42.3
+      mcp:
+        status: unchecked
+      name: Spryng
+      slug: spryng
+      sources:
+      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/readme.txt
+      status: profiled
+      tags:
+      - Messaging
+      - RCS
+      - SMS
+      - WhatsApp Business
+      tier: declared
+      url: /providers/spryng/
+    - agent_band: agent-aware
+      agent_readiness: 18.0
+      apps:
+      - Salon Booking System
+      band: thin
+      in_catalog: true
+      kin_score: 38.4
       mcp:
         status: unchecked
       name: SMS.to
@@ -4168,7 +4168,7 @@ stack:
       - Salon Booking System
       band: thin
       in_catalog: true
-      kin_score: 33.2
+      kin_score: 34.2
       mcp:
         status: unchecked
       name: SureSMS
@@ -4189,7 +4189,7 @@ stack:
       - Salon Booking System
       band: thin
       in_catalog: true
-      kin_score: 29.5
+      kin_score: 30.6
       mcp:
         status: unchecked
       name: All My SMS
@@ -4210,7 +4210,7 @@ stack:
       - Salon Booking System
       band: thin
       in_catalog: true
-      kin_score: 27.3
+      kin_score: 28.8
       mcp:
         status: unchecked
       name: Skebby
@@ -4226,12 +4226,12 @@ stack:
       tier: declared
       url: /providers/skebby/
     - agent_band: agent-aware
-      agent_readiness: 16.9
+      agent_readiness: 14.5
       apps:
       - Salon Booking System
       band: emerging
       in_catalog: true
-      kin_score: 23.5
+      kin_score: 24.9
       mcp:
         status: unchecked
       name: SMS Hosting
@@ -4272,12 +4272,12 @@ stack:
       via_parent: Customer Feedback Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.6
+      agent_readiness: 49.0
       apps:
       - Square Appointments
       band: exemplar
       in_catalog: true
-      kin_score: 70.2
+      kin_score: 70.7
       mcp:
         source: https://github.com/jotform/mcp-server
         status: verified
@@ -4293,27 +4293,6 @@ stack:
       - Surveys
       tier: declared
       url: /providers/jotform/
-    - agent_band: agent-ready
-      agent_readiness: 30.3
-      apps:
-      - Square Appointments
-      band: strong
-      in_catalog: true
-      kin_score: 55.9
-      mcp:
-        status: unknown
-      name: 123FormBuilder
-      slug: 123formbuilder
-      sources:
-      - https://squareup.com/us/en/appointments/integrations
-      status: profiled
-      tags:
-      - Form Builder
-      - Online Forms
-      - Surveys
-      - Workflows
-      tier: declared
-      url: /providers/123formbuilder/
     - agent_band: agent-aware
       agent_readiness: 21.9
       apps:
@@ -4336,12 +4315,54 @@ stack:
       tier: declared
       url: /providers/wufoo/
     - agent_band: agent-ready
-      agent_readiness: 28.6
+      agent_readiness: 30.3
+      apps:
+      - Square Appointments
+      band: developing
+      in_catalog: true
+      kin_score: 51.9
+      mcp:
+        status: unknown
+      name: 123FormBuilder
+      slug: 123formbuilder
+      sources:
+      - https://squareup.com/us/en/appointments/integrations
+      status: profiled
+      tags:
+      - Form Builder
+      - Online Forms
+      - Surveys
+      - Workflows
+      tier: declared
+      url: /providers/123formbuilder/
+    - agent_band: agent-aware
+      agent_readiness: 20.5
       apps:
       - Square Appointments
       band: thin
       in_catalog: true
-      kin_score: 34.9
+      kin_score: 37.1
+      mcp:
+        status: none
+      name: Gravity Forms
+      slug: gravity-forms
+      sources:
+      - https://squareup.com/us/en/appointments/integrations
+      status: profiled
+      tags:
+      - Form Builder
+      - Forms
+      - Surveys
+      - WordPress
+      tier: declared
+      url: /providers/gravity-forms/
+    - agent_band: agent-ready
+      agent_readiness: 31.6
+      apps:
+      - Square Appointments
+      band: thin
+      in_catalog: true
+      kin_score: 36.4
       mcp:
         source: https://mcp.cognitoforms.com/mcp
         status: verified
@@ -4357,27 +4378,6 @@ stack:
       - Workflow Automation
       tier: declared
       url: /providers/cognito-forms/
-    - agent_band: agent-aware
-      agent_readiness: 18.6
-      apps:
-      - Square Appointments
-      band: thin
-      in_catalog: true
-      kin_score: 34.1
-      mcp:
-        status: none
-      name: Gravity Forms
-      slug: gravity-forms
-      sources:
-      - https://squareup.com/us/en/appointments/integrations
-      status: profiled
-      tags:
-      - Form Builder
-      - Forms
-      - Surveys
-      - WordPress
-      tier: declared
-      url: /providers/gravity-forms/
   - capability:
       attribution: API Evangelist extension
       id: AE-910
@@ -4387,13 +4387,13 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Boulevard
       - Salon Booking System
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -4411,12 +4411,12 @@ stack:
       tier: declared
       url: /providers/zapier/
     - agent_band: agent-aware
-      agent_readiness: 20.8
+      agent_readiness: 23.9
       apps:
       - Mindbody
       band: thin
       in_catalog: true
-      kin_score: 29.9
+      kin_score: 31.0
       mcp:
         source: https://mcp.apiant.ai/mcp
         status: verified
@@ -4438,7 +4438,7 @@ stack:
       - Mindbody
       band: thin
       in_catalog: true
-      kin_score: 29.6
+      kin_score: 28.2
       mcp:
         status: unknown
       name: Flozic by Appy Pie
@@ -4462,13 +4462,13 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Salon Booking System
       - Square Appointments
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -4490,7 +4490,7 @@ stack:
       - Square Appointments
       band: exemplar
       in_catalog: true
-      kin_score: 81.1
+      kin_score: 80.8
       mcp:
         source: https://developers.activecampaign.com/page/mcp
         status: documented
@@ -4515,13 +4515,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Boulevard
       - Salon Booking System
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -4539,12 +4539,12 @@ stack:
       tier: observed
       url: /providers/google-calendar/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Boulevard
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Apple Calendar
@@ -4568,12 +4568,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Booksy Biz
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp:
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -4589,13 +4589,13 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Booksy Biz
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook Analytics / Login / Share
       slug: facebook
@@ -4611,7 +4611,7 @@ stack:
       - Booksy Biz
       band: developing
       in_catalog: true
-      kin_score: 42.9
+      kin_score: 43.4
       mcp:
         status: none
       name: Segment
@@ -4635,12 +4635,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Booksy Biz
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -4662,7 +4662,7 @@ stack:
       - Booksy Biz
       band: thin
       in_catalog: true
-      kin_score: 33.8
+      kin_score: 31.0
       mcp:
         status: none
       name: Branch
@@ -4683,12 +4683,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Salon Booking System
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -4712,12 +4712,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.3
+      agent_readiness: 32.7
       apps:
       - Open Salon
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.6
+      kin_score: 41.0
       mcp:
         source: https://github.com/cloudflare/mcp-server-cloudflare
         status: verified
@@ -4747,7 +4747,7 @@ stack:
       - Open Salon
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 89.9
       mcp:
         source: https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/
         status: verified
@@ -4771,13 +4771,13 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Salon Booking System
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook login
       slug: facebook
@@ -4796,12 +4796,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Boulevard
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -4826,12 +4826,12 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.4
+      agent_readiness: 50.3
       apps:
       - Salon Booking System
       band: exemplar
       in_catalog: true
-      kin_score: 72.3
+      kin_score: 73.7
       mcp:
         status: none
       name: WhatsApp
@@ -4856,35 +4856,13 @@ stack:
       url: /capabilities/model-inference/
       via_parent: Model Inference
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 46.6
-      apps:
-      - Salon Booking System
-      band: exemplar
-      in_catalog: true
-      kin_score: 86.4
-      mcp:
-        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
-        status: verified
-      name: Anthropic
-      slug: anthropic
-      sources:
-      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/src/SLN/AI/ProxyClient.php
-      status: profiled
-      tags:
-      - Anthropic
-      - Artificial Intelligence
-      - Claude
-      - LLM
-      tier: observed
-      url: /providers/anthropic/
     - agent_band: agent-native
-      agent_readiness: 57.5
+      agent_readiness: 58.9
       apps:
       - Salon Booking System
       band: exemplar
       in_catalog: true
-      kin_score: 82.5
+      kin_score: 87.7
       mcp:
         source: https://platform.openai.com/docs/mcp
         status: verified
@@ -4900,6 +4878,28 @@ stack:
       - OpenAI
       tier: observed
       url: /providers/openai/
+    - agent_band: agent-ready
+      agent_readiness: 52.5
+      apps:
+      - Salon Booking System
+      band: exemplar
+      in_catalog: true
+      kin_score: 86.3
+      mcp:
+        source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
+        status: verified
+      name: Anthropic
+      slug: anthropic
+      sources:
+      - https://plugins.svn.wordpress.org/salon-booking-system/trunk/src/SLN/AI/ProxyClient.php
+      status: profiled
+      tags:
+      - Anthropic
+      - Artificial Intelligence
+      - Claude
+      - LLM
+      tier: observed
+      url: /providers/anthropic/
   - capability:
       attribution: API Evangelist extension
       id: AE-150.50.30
@@ -4964,7 +4964,7 @@ summary:
     unchecked: 33
     verified: 32
   mcp_verified: 32
-  mean_kin_score: 44.0
+  mean_kin_score: 45.8
   observed: 12
   queued: 5
   reference_apps: 8

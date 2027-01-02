@@ -1537,7 +1537,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Sharetribe (hosted)
       - Sharetribe Go
@@ -1562,14 +1562,14 @@ stack:
       - Payments
       tier: observed
       url: /providers/stripe/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+    - agent_band: agent-native
+      agent_readiness: 61.1
       apps:
       - Sharetribe (hosted)
       - Sharetribe Go
       band: strong
       in_catalog: true
-      kin_score: 54.9
+      kin_score: 65.1
       mcp:
         source: https://developer.paypal.com/tools/mcp-server/
         status: verified
@@ -1587,12 +1587,12 @@ stack:
       tier: observed
       url: /providers/paypal/
     - agent_band: agent-ready
-      agent_readiness: 40.3
+      agent_readiness: 35.3
       apps:
       - Cocorico
       band: thin
       in_catalog: true
-      kin_score: 37.3
+      kin_score: 38.0
       mcp:
         status: none
       name: Mangopay
@@ -1616,13 +1616,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Cocorico
       - Sharetribe Web Template
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -1640,12 +1640,12 @@ stack:
       tier: observed
       url: /providers/google-maps/
     - agent_band: agent-ready
-      agent_readiness: 45.2
+      agent_readiness: 47.5
       apps:
       - Sharetribe Web Template
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.7
+      kin_score: 61.9
       mcp:
         source: https://github.com/mapbox/mcp-server
         status: verified
@@ -1675,7 +1675,7 @@ stack:
       - Sharetribe (hosted)
       band: developing
       in_catalog: true
-      kin_score: 49.2
+      kin_score: 48.7
       mcp:
         source: https://docs.voucherify.io/guides/voucherify-core-mcp
         status: verified
@@ -1700,12 +1700,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.8
+      agent_readiness: 33.2
       apps:
       - Sharetribe (hosted)
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.1
+      kin_score: 56.7
       mcp:
         status: none
       name: Sendbird
@@ -1729,12 +1729,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 66.1
+      agent_readiness: 65.7
       apps:
       - Sharetribe (hosted)
       band: exemplar
       in_catalog: true
-      kin_score: 72.9
+      kin_score: 71.7
       mcp:
         source: https://zapier.com/mcp
         status: verified
@@ -1761,12 +1761,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 25.3
+      agent_readiness: 27.4
       apps:
       - Vinted
       band: exemplar
       in_catalog: true
-      kin_score: 66.5
+      kin_score: 76.6
       mcp:
         source: https://github.com/Unity-Technologies/industry-ai-workflows
         status: verified
@@ -1783,12 +1783,12 @@ stack:
       tier: observed
       url: /providers/unity/
     - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 34.8
       apps:
       - Vinted
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.2
+      kin_score: 70.8
       mcp:
         status: none
       name: Google AdMob
@@ -1809,7 +1809,7 @@ stack:
       - Vinted
       band: strong
       in_catalog: true
-      kin_score: 60.3
+      kin_score: 61.3
       mcp:
         status: none
       name: BidMachine
@@ -1830,7 +1830,7 @@ stack:
       - Vinted
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -1846,6 +1846,27 @@ stack:
       - E-Commerce
       tier: observed
       url: /providers/amazon/
+    - agent_band: agent-ready
+      agent_readiness: 29.3
+      apps:
+      - Vinted
+      band: developing
+      in_catalog: true
+      kin_score: 48.5
+      mcp: &id001
+        status: none
+      name: Facebook
+      slug: facebook
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/fr.vinted/latest/
+      status: profiled
+      tags: &id002
+      - Advertising
+      - Content Publishing
+      - Facebook
+      - Fortune 500
+      tier: observed
+      url: /providers/facebook/
     - agent_band: agent-aware
       agent_readiness: 7.7
       apps:
@@ -1867,55 +1888,13 @@ stack:
       - Enterprise
       tier: observed
       url: /providers/inmobi/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 36.7
       apps:
       - Vinted
       band: developing
       in_catalog: true
-      kin_score: 43.7
-      mcp: &id001
-        status: none
-      name: Facebook
-      slug: facebook
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/fr.vinted/latest/
-      status: profiled
-      tags: &id002
-      - Advertising
-      - Content Publishing
-      - Facebook
-      - Fortune 500
-      tier: observed
-      url: /providers/facebook/
-    - agent_band: agent-aware
-      agent_readiness: 20.3
-      apps:
-      - Vinted
-      band: thin
-      in_catalog: true
-      kin_score: 38.0
-      mcp:
-        status: none
-      name: Digital Turbine (Fyber)
-      slug: digital-turbine
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/fr.vinted/latest/
-      status: profiled
-      tags:
-      - Advertising
-      - Company
-      - Mobile
-      - Monetization
-      tier: observed
-      url: /providers/digital-turbine/
-    - agent_band: agent-ready
-      agent_readiness: 35.5
-      apps:
-      - Vinted
-      band: thin
-      in_catalog: true
-      kin_score: 37.6
+      kin_score: 39.9
       mcp:
         status: none
       name: AppLovin
@@ -1931,33 +1910,33 @@ stack:
       tier: observed
       url: /providers/applovin/
     - agent_band: agent-aware
-      agent_readiness: 14.8
+      agent_readiness: 20.3
       apps:
       - Vinted
       band: thin
       in_catalog: true
-      kin_score: 32.1
+      kin_score: 36.0
       mcp:
-        status: unknown
-      name: PubNative
-      slug: pubnative
+        status: none
+      name: Digital Turbine (Fyber)
+      slug: digital-turbine
       sources:
       - https://reports.exodus-privacy.eu.org/en/reports/fr.vinted/latest/
       status: profiled
       tags:
-      - AdTech
+      - Advertising
       - Company
       - Mobile
       - Monetization
       tier: observed
-      url: /providers/pubnative/
+      url: /providers/digital-turbine/
     - agent_band: agent-aware
       agent_readiness: 19.4
       apps:
       - Vinted
       band: thin
       in_catalog: true
-      kin_score: 29.6
+      kin_score: 29.7
       mcp:
         status: none
       name: AdColony
@@ -1972,13 +1951,34 @@ stack:
       - Mobile Advertising
       tier: observed
       url: /providers/adcolony/
-    - agent_band: agent-ready
-      agent_readiness: 33.5
+    - agent_band: agent-aware
+      agent_readiness: 12.4
       apps:
       - Vinted
       band: thin
       in_catalog: true
-      kin_score: 28.1
+      kin_score: 28.8
+      mcp:
+        status: unknown
+      name: PubNative
+      slug: pubnative
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/fr.vinted/latest/
+      status: profiled
+      tags:
+      - AdTech
+      - Company
+      - Mobile
+      - Monetization
+      tier: observed
+      url: /providers/pubnative/
+    - agent_band: agent-ready
+      agent_readiness: 31.3
+      apps:
+      - Vinted
+      band: thin
+      in_catalog: true
+      kin_score: 28.0
       mcp:
         source: https://github.com/PubMatic/pubmatic-mcp-server
         status: verified
@@ -2021,28 +2021,7 @@ stack:
       - Vinted
       band: emerging
       in_catalog: true
-      kin_score: 14.1
-      mcp:
-        status: none
-      name: Pangle
-      slug: pangle
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/fr.vinted/latest/
-      status: profiled
-      tags:
-      - Advertising
-      - Mobile
-      - Monetization
-      - TikTok
-      tier: observed
-      url: /providers/pangle/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Vinted
-      band: emerging
-      in_catalog: true
-      kin_score: 13.2
+      kin_score: 13.4
       mcp:
         status: none
       name: Yandex Ads
@@ -2063,7 +2042,7 @@ stack:
       - Vinted
       band: minimal
       in_catalog: true
-      kin_score: 10.2
+      kin_score: 10.4
       mcp:
         status: none
       name: ironSource
@@ -2084,7 +2063,28 @@ stack:
       - Vinted
       band: minimal
       in_catalog: true
-      kin_score: 2.0
+      kin_score: 4.5
+      mcp:
+        status: none
+      name: Pangle
+      slug: pangle
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/fr.vinted/latest/
+      status: profiled
+      tags:
+      - Advertising
+      - Mobile
+      - Monetization
+      - TikTok
+      tier: observed
+      url: /providers/pangle/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Vinted
+      band: minimal
+      in_catalog: true
+      kin_score: 2.2
       mcp:
         status: none
       name: Chartboost
@@ -2122,7 +2122,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Cocorico
       - Depop
@@ -2131,7 +2131,7 @@ stack:
       - Sharetribe (hosted)
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -2150,15 +2150,15 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Depop
       - Mercari
       - Poshmark
       - Vinted
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id003
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -2176,15 +2176,15 @@ stack:
       - Cloud Messaging
       tier: observed
       url: /providers/google-firebase/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Mercari
       - Poshmark
       - Vinted
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook
       slug: facebook
@@ -2217,9 +2217,9 @@ stack:
       agent_readiness: 27.3
       apps:
       - Sharetribe (hosted)
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.5
+      kin_score: 27.7
       mcp:
         status: none
       name: Hotjar
@@ -2242,8 +2242,8 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Cocorico
       - Depop
@@ -2254,7 +2254,7 @@ stack:
       - Vinted
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook Login
       slug: facebook
@@ -2267,13 +2267,13 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Sharetribe Go
       - Sharetribe Web Template
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -2290,12 +2290,12 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Sharetribe Go
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn sign-in
@@ -2319,15 +2319,15 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Depop
       - Mercari
       - Poshmark
       - Vinted
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: *id003
       name: Firebase
       slug: google-firebase
@@ -2340,13 +2340,13 @@ stack:
       tier: observed
       url: /providers/google-firebase/
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Mercari
       - Sharetribe Web Template
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -2364,12 +2364,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 59.7
       apps:
       - Sharetribe Go
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 74.9
       mcp:
         source: https://docs.newrelic.com/docs/agentic-ai/mcp/overview/
         status: verified
@@ -2389,9 +2389,9 @@ stack:
       agent_readiness: 18.6
       apps:
       - Sharetribe Go
-      band: emerging
+      band: thin
       in_catalog: true
-      kin_score: 25.8
+      kin_score: 27.6
       mcp:
         status: none
       name: Airbrake
@@ -2431,33 +2431,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-aware
-      agent_readiness: 21.9
-      apps:
-      - Depop
-      - Poshmark
-      band: thin
-      in_catalog: true
-      kin_score: 33.8
-      mcp:
-        status: none
-      name: Branch
-      slug: branch-io
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.depop/latest/
-      - https://reports.exodus-privacy.eu.org/en/reports/com.poshmark.app/latest/
-      status: profiled
-      tags:
-      - Company
-      tier: observed
-      url: /providers/branch-io/
-    - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 18.7
       apps:
       - Mercari
       - Vinted
       band: thin
       in_catalog: true
-      kin_score: 30.9
+      kin_score: 31.0
       mcp:
         status: none
       name: Adjust
@@ -2473,13 +2453,33 @@ stack:
       - Measurements
       tier: observed
       url: /providers/adjust/
+    - agent_band: agent-aware
+      agent_readiness: 21.9
+      apps:
+      - Depop
+      - Poshmark
+      band: thin
+      in_catalog: true
+      kin_score: 31.0
+      mcp:
+        status: none
+      name: Branch
+      slug: branch-io
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.depop/latest/
+      - https://reports.exodus-privacy.eu.org/en/reports/com.poshmark.app/latest/
+      status: profiled
+      tags:
+      - Company
+      tier: observed
+      url: /providers/branch-io/
     - agent_band: agent-ready
-      agent_readiness: 53.4
+      agent_readiness: 56.3
       apps:
       - Poshmark
       band: exemplar
       in_catalog: true
-      kin_score: 72.1
+      kin_score: 71.6
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=appsflyer
         status: verified
@@ -2503,15 +2503,15 @@ stack:
       url: /capabilities/digital-marketing-management/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Depop
       - Mercari
       - Poshmark
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp: *id001
       name: Facebook
       slug: facebook
@@ -2532,13 +2532,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 32.5
+      agent_readiness: 36.2
       apps:
       - Sharetribe (hosted)
       - Sharetribe Go
       band: developing
       in_catalog: true
-      kin_score: 51.0
+      kin_score: 49.9
       mcp:
         source: https://developers.intercom.com/docs/guides/mcp
         status: verified
@@ -2563,13 +2563,13 @@ stack:
       url: /capabilities/programmatic-sales-management/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+    - agent_band: agent-native
+      agent_readiness: 39.3
       apps:
       - Vinted
       band: strong
       in_catalog: true
-      kin_score: 55.6
+      kin_score: 54.8
       mcp:
         source: https://github.com/IABTechLab/agentic-real-time-framework
         status: verified
@@ -2611,13 +2611,13 @@ stack:
       via_parent: Product Telemetry Instrumentation
     providers:
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 35.3
       apps:
       - Mercari
       - Poshmark
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.8
+      kin_score: 69.2
       mcp:
         status: none
       name: Google Tag Manager
@@ -2641,13 +2641,13 @@ stack:
       url: /capabilities/asset-storage-tiering/
       via_parent: null
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Sharetribe Go
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -2672,12 +2672,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Sharetribe Go
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -2701,12 +2701,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.8
+      agent_readiness: 44.6
       apps:
       - Vinted
-      band: strong
+      band: developing
       in_catalog: true
-      kin_score: 59.5
+      kin_score: 51.7
       mcp:
         status: none
       name: mParticle
@@ -2730,12 +2730,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 41.4
       apps:
       - Sharetribe (hosted)
       band: exemplar
       in_catalog: true
-      kin_score: 77.7
+      kin_score: 78.7
       mcp:
         status: none
       name: Mailchimp
@@ -2784,12 +2784,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 44.1
+      agent_readiness: 44.3
       apps:
       - Sharetribe (hosted)
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 64.6
+      kin_score: 67.9
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -2814,12 +2814,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Sharetribe (hosted)
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -2844,12 +2844,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - Sharetribe Go
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -2876,7 +2876,7 @@ summary:
     unchecked: 4
     verified: 19
   mcp_verified: 19
-  mean_kin_score: 52.1
+  mean_kin_score: 53.3
   observed: 42
   queued: 4
   reference_apps: 8

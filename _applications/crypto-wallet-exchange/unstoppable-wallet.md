@@ -99,10 +99,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
-    band: thin
+    agent_readiness: 62.5
+    band: strong
     in_catalog: true
-    kin_score: 31.9
+    kin_score: 57.6
     mcp: &id001
       source: https://github.com/alchemyplatform/alchemy-mcp-server
       status: verified
@@ -130,10 +130,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.4
+    agent_readiness: 32.9
     band: thin
     in_catalog: true
-    kin_score: 26.2
+    kin_score: 27.5
     mcp: &id003
       source: https://github.com/blockscout/mcp-server
       status: verified
@@ -160,11 +160,11 @@ integrations:
     via_parent: On-Chain Data & Indexing
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 34.2
+    band: developing
     in_catalog: true
-    kin_score: 35.3
+    kin_score: 49.8
     mcp: &id005
       status: unknown
     slug: bscscan
@@ -194,7 +194,7 @@ integrations:
     agent_readiness: 8.4
     band: developing
     in_catalog: true
-    kin_score: 42.3
+    kin_score: 41.4
     mcp: &id007
       status: none
     slug: chainalysis
@@ -221,10 +221,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.0
-    band: thin
+    agent_readiness: 40.5
+    band: developing
     in_catalog: true
-    kin_score: 36.5
+    kin_score: 39.7
     mcp: &id009
       source: https://docs.etherscan.io/mcp
       status: verified
@@ -252,10 +252,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.9
+    agent_readiness: 22.4
     band: thin
     in_catalog: true
-    kin_score: 38.1
+    kin_score: 38.3
     mcp: &id011
       status: unchecked
     slug: fastnear
@@ -282,10 +282,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.3
+    agent_readiness: 29.3
     band: thin
     in_catalog: true
-    kin_score: 37.4
+    kin_score: 37.9
     mcp: &id013
       status: unchecked
     slug: hashdit
@@ -311,11 +311,11 @@ integrations:
     via_parent: DeFi Protocols
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 38.7
+    band: strong
     in_catalog: true
-    kin_score: 27.1
+    kin_score: 54.4
     mcp: &id015
       source: https://developers.jup.ag/docs/ai/trading-mcp
       status: documented
@@ -343,17 +343,17 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.3
+    agent_readiness: 26.9
     band: thin
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 32.3
     mcp: &id017
       status: none
     slug: reown
     status: profiled
     tags: &id018
-    - AppKit
-    - WalletConnect
+    - App Kit
+    - Wallet Connect
     - Wallets
     - Web3
     url: /providers/reown/
@@ -373,10 +373,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.4
+    agent_readiness: 53.3
     band: thin
     in_catalog: true
-    kin_score: 35.1
+    kin_score: 36.6
     mcp: &id019
       source: https://mcp.thorchain.org/mcp
       status: verified
@@ -405,9 +405,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 21.0
-    band: thin
+    band: emerging
     in_catalog: true
-    kin_score: 28.1
+    kin_score: 24.6
     mcp: &id021
       status: unchecked
     slug: tonapi
@@ -434,10 +434,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.7
-    band: thin
+    agent_readiness: 27.3
+    band: emerging
     in_catalog: true
-    kin_score: 34.1
+    kin_score: 25.2
     mcp: &id023
       status: unchecked
     slug: trongrid
@@ -464,10 +464,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.9
+    agent_readiness: 41.3
     band: thin
     in_catalog: true
-    kin_score: 35.9
+    kin_score: 39.0
     mcp: &id025
       source: https://github.com/unstoppabledomains/unstoppable-mcp-server
       status: verified
@@ -495,10 +495,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 59.9
+    agent_readiness: 63.7
     band: exemplar
     in_catalog: true
-    kin_score: 75.0
+    kin_score: 75.1
     mcp: &id027
       source: https://github.com/xdevplatform/xmcp
       status: verified
@@ -524,10 +524,10 @@ noindex: false
 permalink: /applications/crypto-wallet-exchange/unstoppable-wallet/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 37.9
-  band: thin
+  agent_readiness: 62.5
+  band: strong
   in_catalog: true
-  kin_score: 31.9
+  kin_score: 57.6
   mcp: *id001
   name: Alchemy
   slug: alchemy
@@ -535,21 +535,21 @@ providers:
   tags: *id002
   url: /providers/alchemy/
 - agent_band: agent-ready
-  agent_readiness: 33.4
+  agent_readiness: 32.9
   band: thin
   in_catalog: true
-  kin_score: 26.2
+  kin_score: 27.5
   mcp: *id003
   name: Blockscout
   slug: blockscout
   status: profiled
   tags: *id004
   url: /providers/blockscout/
-- agent_band: agent-aware
-  agent_readiness: 25.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 34.2
+  band: developing
   in_catalog: true
-  kin_score: 35.3
+  kin_score: 49.8
   mcp: *id005
   name: BscScan
   slug: bscscan
@@ -560,7 +560,7 @@ providers:
   agent_readiness: 8.4
   band: developing
   in_catalog: true
-  kin_score: 42.3
+  kin_score: 41.4
   mcp: *id007
   name: Chainalysis
   slug: chainalysis
@@ -568,10 +568,10 @@ providers:
   tags: *id008
   url: /providers/chainalysis/
 - agent_band: agent-ready
-  agent_readiness: 30.0
-  band: thin
+  agent_readiness: 40.5
+  band: developing
   in_catalog: true
-  kin_score: 36.5
+  kin_score: 39.7
   mcp: *id009
   name: Etherscan
   slug: etherscan
@@ -579,10 +579,10 @@ providers:
   tags: *id010
   url: /providers/etherscan/
 - agent_band: agent-aware
-  agent_readiness: 22.9
+  agent_readiness: 22.4
   band: thin
   in_catalog: true
-  kin_score: 38.1
+  kin_score: 38.3
   mcp: *id011
   name: FastNEAR
   slug: fastnear
@@ -590,21 +590,21 @@ providers:
   tags: *id012
   url: /providers/fastnear/
 - agent_band: agent-ready
-  agent_readiness: 35.3
+  agent_readiness: 29.3
   band: thin
   in_catalog: true
-  kin_score: 37.4
+  kin_score: 37.9
   mcp: *id013
   name: HashDit
   slug: hashdit
   status: profiled
   tags: *id014
   url: /providers/hashdit/
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 38.7
+  band: strong
   in_catalog: true
-  kin_score: 27.1
+  kin_score: 54.4
   mcp: *id015
   name: Jupiter
   slug: jupiter-ag
@@ -612,10 +612,10 @@ providers:
   tags: *id016
   url: /providers/jupiter-ag/
 - agent_band: agent-aware
-  agent_readiness: 23.3
+  agent_readiness: 26.9
   band: thin
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 32.3
   mcp: *id017
   name: Reown (WalletConnect)
   slug: reown
@@ -623,10 +623,10 @@ providers:
   tags: *id018
   url: /providers/reown/
 - agent_band: agent-ready
-  agent_readiness: 36.4
+  agent_readiness: 53.3
   band: thin
   in_catalog: true
-  kin_score: 35.1
+  kin_score: 36.6
   mcp: *id019
   name: THORChain
   slug: thorchain
@@ -635,9 +635,9 @@ providers:
   url: /providers/thorchain/
 - agent_band: agent-aware
   agent_readiness: 21.0
-  band: thin
+  band: emerging
   in_catalog: true
-  kin_score: 28.1
+  kin_score: 24.6
   mcp: *id021
   name: TonAPI
   slug: tonapi
@@ -645,10 +645,10 @@ providers:
   tags: *id022
   url: /providers/tonapi/
 - agent_band: agent-aware
-  agent_readiness: 25.7
-  band: thin
+  agent_readiness: 27.3
+  band: emerging
   in_catalog: true
-  kin_score: 34.1
+  kin_score: 25.2
   mcp: *id023
   name: TronGrid
   slug: trongrid
@@ -656,10 +656,10 @@ providers:
   tags: *id024
   url: /providers/trongrid/
 - agent_band: agent-ready
-  agent_readiness: 35.9
+  agent_readiness: 41.3
   band: thin
   in_catalog: true
-  kin_score: 35.9
+  kin_score: 39.0
   mcp: *id025
   name: Unstoppable Domains
   slug: unstoppable-domains
@@ -667,10 +667,10 @@ providers:
   tags: *id026
   url: /providers/unstoppable-domains/
 - agent_band: agent-native
-  agent_readiness: 59.9
+  agent_readiness: 63.7
   band: exemplar
   in_catalog: true
-  kin_score: 75.0
+  kin_score: 75.1
   mcp: *id027
   name: X
   slug: x

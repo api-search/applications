@@ -124,7 +124,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.5
+    kin_score: 4.8
     mcp: &id001
       status: unchecked
     slug: afaqy
@@ -151,10 +151,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.5
-    band: developing
+    agent_readiness: 39.9
+    band: strong
     in_catalog: true
-    kin_score: 52.9
+    kin_score: 57.6
     mcp: &id003
       status: none
     slug: apple
@@ -181,10 +181,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.9
-    band: strong
+    agent_readiness: 45.0
+    band: exemplar
     in_catalog: true
-    kin_score: 62.0
+    kin_score: 66.9
     mcp: &id005
       source: https://firebase.google.com/docs/ai-assistance/mcp-server
       status: verified
@@ -212,10 +212,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.0
+    agent_readiness: 26.4
     band: developing
     in_catalog: true
-    kin_score: 43.5
+    kin_score: 47.5
     mcp: &id007
       status: unchecked
     slug: flespi
@@ -242,10 +242,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.4
+    agent_readiness: 46.9
     band: thin
     in_catalog: true
-    kin_score: 36.9
+    kin_score: 38.5
     mcp: &id009
       source: https://mcp.geotab.com/mygeotab
       status: verified
@@ -273,10 +273,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id011
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -304,10 +304,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id013
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -335,10 +335,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.1
+    agent_readiness: 26.5
     band: developing
     in_catalog: true
-    kin_score: 44.0
+    kin_score: 51.1
     mcp: &id015
       status: none
     slug: lalamove
@@ -365,10 +365,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.0
+    agent_readiness: 42.6
     band: exemplar
     in_catalog: true
-    kin_score: 69.7
+    kin_score: 70.1
     mcp: &id017
       source: https://github.com/microsoft/mcp
       status: verified
@@ -396,10 +396,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 19.9
+    kin_score: 20.6
     mcp: &id019
       status: unchecked
     slug: petroapp
@@ -426,10 +426,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.4
+    agent_readiness: 18.3
     band: minimal
     in_catalog: true
-    kin_score: 8.3
+    kin_score: 9.2
     mcp: &id021
       status: unchecked
     slug: safee
@@ -455,11 +455,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 19.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 45.0
+    band: strong
     in_catalog: true
-    kin_score: 32.0
+    kin_score: 56.7
     mcp: &id023
       source: https://mcp.samsara.com/mcp
       status: documented
@@ -487,10 +487,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.1
+    agent_readiness: 18.1
     band: emerging
     in_catalog: true
-    kin_score: 18.8
+    kin_score: 19.4
     mcp: &id025
       status: unchecked
     slug: sasco
@@ -517,10 +517,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id027
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -548,10 +548,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id029
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -580,7 +580,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.5
+  kin_score: 4.8
   mcp: *id001
   name: AFAQY
   slug: afaqy
@@ -588,10 +588,10 @@ providers:
   tags: *id002
   url: /providers/afaqy/
 - agent_band: agent-ready
-  agent_readiness: 36.5
-  band: developing
+  agent_readiness: 39.9
+  band: strong
   in_catalog: true
-  kin_score: 52.9
+  kin_score: 57.6
   mcp: *id003
   name: Apple Push Notification service
   slug: apple
@@ -599,10 +599,10 @@ providers:
   tags: *id004
   url: /providers/apple/
 - agent_band: agent-ready
-  agent_readiness: 39.9
-  band: strong
+  agent_readiness: 45.0
+  band: exemplar
   in_catalog: true
-  kin_score: 62.0
+  kin_score: 66.9
   mcp: *id005
   name: Firebase Cloud Messaging
   slug: google-firebase
@@ -610,10 +610,10 @@ providers:
   tags: *id006
   url: /providers/google-firebase/
 - agent_band: agent-aware
-  agent_readiness: 23.0
+  agent_readiness: 26.4
   band: developing
   in_catalog: true
-  kin_score: 43.5
+  kin_score: 47.5
   mcp: *id007
   name: flespi (Gurtam)
   slug: flespi
@@ -621,10 +621,10 @@ providers:
   tags: *id008
   url: /providers/flespi/
 - agent_band: agent-ready
-  agent_readiness: 31.4
+  agent_readiness: 46.9
   band: thin
   in_catalog: true
-  kin_score: 36.9
+  kin_score: 38.5
   mcp: *id009
   name: Geotab
   slug: geotab
@@ -632,10 +632,10 @@ providers:
   tags: *id010
   url: /providers/geotab/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id011
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -643,10 +643,10 @@ providers:
   tags: *id012
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id013
   name: Google Maps Places
   slug: google-maps
@@ -654,10 +654,10 @@ providers:
   tags: *id014
   url: /providers/google-maps/
 - agent_band: agent-aware
-  agent_readiness: 23.1
+  agent_readiness: 26.5
   band: developing
   in_catalog: true
-  kin_score: 44.0
+  kin_score: 51.1
   mcp: *id015
   name: Lalamove
   slug: lalamove
@@ -665,10 +665,10 @@ providers:
   tags: *id016
   url: /providers/lalamove/
 - agent_band: agent-ready
-  agent_readiness: 39.0
+  agent_readiness: 42.6
   band: exemplar
   in_catalog: true
-  kin_score: 69.7
+  kin_score: 70.1
   mcp: *id017
   name: Microsoft Graph (mail)
   slug: microsoft-graph
@@ -676,10 +676,10 @@ providers:
   tags: *id018
   url: /providers/microsoft-graph/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 19.9
+  kin_score: 20.6
   mcp: *id019
   name: PetroApp
   slug: petroapp
@@ -687,21 +687,21 @@ providers:
   tags: *id020
   url: /providers/petroapp/
 - agent_band: agent-aware
-  agent_readiness: 21.4
+  agent_readiness: 18.3
   band: minimal
   in_catalog: true
-  kin_score: 8.3
+  kin_score: 9.2
   mcp: *id021
   name: Safee
   slug: safee
   status: profiled
   tags: *id022
   url: /providers/safee/
-- agent_band: agent-aware
-  agent_readiness: 19.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 45.0
+  band: strong
   in_catalog: true
-  kin_score: 32.0
+  kin_score: 56.7
   mcp: *id023
   name: Samsara
   slug: samsara
@@ -709,10 +709,10 @@ providers:
   tags: *id024
   url: /providers/samsara/
 - agent_band: agent-aware
-  agent_readiness: 17.1
+  agent_readiness: 18.1
   band: emerging
   in_catalog: true
-  kin_score: 18.8
+  kin_score: 19.4
   mcp: *id025
   name: SASCO
   slug: sasco
@@ -720,10 +720,10 @@ providers:
   tags: *id026
   url: /providers/sasco/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id027
   name: Sentry
   slug: sentry-system
@@ -731,10 +731,10 @@ providers:
   tags: *id028
   url: /providers/sentry-system/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id029
   name: Twilio
   slug: twilio

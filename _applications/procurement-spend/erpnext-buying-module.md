@@ -64,16 +64,17 @@ integrations:
     via_parent: Market & Financial Data
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.0
-    band: minimal
+    agent_band: agent-aware
+    agent_readiness: 12.7
+    band: thin
     in_catalog: true
-    kin_score: 5.0
+    kin_score: 28.0
     mcp: &id001
       status: none
     slug: exchangerate-host
     status: profiled
     tags: &id002
+    - Currency Conversion
     - Exchange Rates
     - Foreign Exchange
     - Public APIs
@@ -94,10 +95,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 46.7
-    band: thin
+    agent_readiness: 50.9
+    band: developing
     in_catalog: true
-    kin_score: 33.2
+    kin_score: 41.1
     mcp: &id003
       source: https://github.com/lineofflight/frankfurter-mcp
       status: verified
@@ -125,10 +126,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id005
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -156,10 +157,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 51.1
+    agent_readiness: 53.1
     band: exemplar
     in_catalog: true
-    kin_score: 86.3
+    kin_score: 82.2
     mcp: &id007
       source: https://plaid.com/docs/resources/mcp/
       status: verified
@@ -187,10 +188,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 41.4
+    agent_readiness: 40.9
     band: strong
     in_catalog: true
-    kin_score: 65.4
+    kin_score: 66.0
     mcp: &id009
       status: none
     slug: youtube
@@ -214,11 +215,11 @@ no_rows_reason: null
 noindex: false
 permalink: /applications/procurement-spend/erpnext-buying-module/
 providers:
-- agent_band: human-only
-  agent_readiness: 0.0
-  band: minimal
+- agent_band: agent-aware
+  agent_readiness: 12.7
+  band: thin
   in_catalog: true
-  kin_score: 5.0
+  kin_score: 28.0
   mcp: *id001
   name: exchangerate.host
   slug: exchangerate-host
@@ -226,10 +227,10 @@ providers:
   tags: *id002
   url: /providers/exchangerate-host/
 - agent_band: agent-native
-  agent_readiness: 46.7
-  band: thin
+  agent_readiness: 50.9
+  band: developing
   in_catalog: true
-  kin_score: 33.2
+  kin_score: 41.1
   mcp: *id003
   name: Frankfurter
   slug: frankfurter
@@ -237,10 +238,10 @@ providers:
   tags: *id004
   url: /providers/frankfurter/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id005
   name: Google Maps
   slug: google-maps
@@ -248,10 +249,10 @@ providers:
   tags: *id006
   url: /providers/google-maps/
 - agent_band: agent-native
-  agent_readiness: 51.1
+  agent_readiness: 53.1
   band: exemplar
   in_catalog: true
-  kin_score: 86.3
+  kin_score: 82.2
   mcp: *id007
   name: Plaid
   slug: plaid
@@ -259,10 +260,10 @@ providers:
   tags: *id008
   url: /providers/plaid/
 - agent_band: agent-ready
-  agent_readiness: 41.4
+  agent_readiness: 40.9
   band: strong
   in_catalog: true
-  kin_score: 65.4
+  kin_score: 66.0
   mcp: *id009
   name: YouTube
   slug: youtube

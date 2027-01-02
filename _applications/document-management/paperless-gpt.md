@@ -90,10 +90,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.8
-    band: strong
+    agent_readiness: 36.8
+    band: exemplar
     in_catalog: true
-    kin_score: 64.3
+    kin_score: 70.6
     mcp: &id009
       status: none
     slug: google-cloud-document-ai
@@ -120,10 +120,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id011
       status: none
     slug: google-gemini
@@ -149,11 +149,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 41.3
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 50.8
     mcp: &id019
       status: none
     slug: ollama
@@ -180,10 +180,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 46.6
+    agent_readiness: 52.5
     band: exemplar
     in_catalog: true
-    kin_score: 86.4
+    kin_score: 86.3
     mcp: &id001
       source: https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector
       status: verified
@@ -211,10 +211,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.0
+    agent_readiness: 54.2
     band: exemplar
     in_catalog: true
-    kin_score: 76.0
+    kin_score: 74.5
     mcp: &id003
       source: https://github.com/microsoft/mcp
       status: verified
@@ -242,10 +242,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.9
-    band: exemplar
+    agent_readiness: 30.7
+    band: strong
     in_catalog: true
-    kin_score: 68.3
+    kin_score: 63.5
     mcp: &id005
       source: https://github.com/microsoft/mcp
       status: verified
@@ -273,10 +273,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 24.1
-    band: thin
+    agent_readiness: 27.1
+    band: developing
     in_catalog: true
-    kin_score: 37.9
+    kin_score: 41.9
     mcp: &id007
       source: https://github.com/docling-project/docling-mcp
       status: verified
@@ -303,11 +303,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 21.2
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.6
+    band: exemplar
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 66.8
     mcp: &id013
       source: https://github.com/groq/groq-mcp-server
       status: verified
@@ -335,10 +335,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.5
+    agent_readiness: 24.7
     band: thin
     in_catalog: true
-    kin_score: 32.2
+    kin_score: 34.8
     mcp: &id015
       status: none
     slug: lm-studio
@@ -364,11 +364,11 @@ integrations:
     via_parent: Language & Document Understanding
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.2
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 46.3
+    band: strong
     in_catalog: true
-    kin_score: 47.3
+    kin_score: 60.2
     mcp: &id017
       status: none
     slug: mistral
@@ -395,10 +395,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id021
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -425,11 +425,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 46.4
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 68.5
+    band: exemplar
     in_catalog: true
-    kin_score: 54.8
+    kin_score: 76.6
     mcp: &id023
       source: https://openrouter.ai/docs/guides/overview/mcp-server
       status: verified
@@ -460,7 +460,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 0.4
+    kin_score: 0.7
     mcp: &id025
       status: none
     slug: paperless-ngx
@@ -483,11 +483,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 40.0
-    band: thin
+    agent_band: agent-native
+    agent_readiness: 64.9
+    band: exemplar
     in_catalog: true
-    kin_score: 34.4
+    kin_score: 72.2
     mcp: &id027
       source: https://docs.together.ai/docs/mcp
       status: verified
@@ -513,10 +513,10 @@ noindex: false
 permalink: /applications/document-management/paperless-gpt/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 46.6
+  agent_readiness: 52.5
   band: exemplar
   in_catalog: true
-  kin_score: 86.4
+  kin_score: 86.3
   mcp: *id001
   name: Anthropic
   slug: anthropic
@@ -524,10 +524,10 @@ providers:
   tags: *id002
   url: /providers/anthropic/
 - agent_band: agent-ready
-  agent_readiness: 45.0
+  agent_readiness: 54.2
   band: exemplar
   in_catalog: true
-  kin_score: 76.0
+  kin_score: 74.5
   mcp: *id003
   name: Azure Document Intelligence
   slug: microsoft-azure
@@ -535,10 +535,10 @@ providers:
   tags: *id004
   url: /providers/microsoft-azure/
 - agent_band: agent-ready
-  agent_readiness: 29.9
-  band: exemplar
+  agent_readiness: 30.7
+  band: strong
   in_catalog: true
-  kin_score: 68.3
+  kin_score: 63.5
   mcp: *id005
   name: Azure OpenAI
   slug: microsoft-azure-openai
@@ -546,10 +546,10 @@ providers:
   tags: *id006
   url: /providers/microsoft-azure-openai/
 - agent_band: agent-aware
-  agent_readiness: 24.1
-  band: thin
+  agent_readiness: 27.1
+  band: developing
   in_catalog: true
-  kin_score: 37.9
+  kin_score: 41.9
   mcp: *id007
   name: Docling Server
   slug: docling
@@ -557,10 +557,10 @@ providers:
   tags: *id008
   url: /providers/docling/
 - agent_band: agent-ready
-  agent_readiness: 34.8
-  band: strong
+  agent_readiness: 36.8
+  band: exemplar
   in_catalog: true
-  kin_score: 64.3
+  kin_score: 70.6
   mcp: *id009
   name: Google Document AI
   slug: google-cloud-document-ai
@@ -568,21 +568,21 @@ providers:
   tags: *id010
   url: /providers/google-cloud-document-ai/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id011
   name: Google Gemini
   slug: google-gemini
   status: profiled
   tags: *id012
   url: /providers/google-gemini/
-- agent_band: agent-aware
-  agent_readiness: 21.2
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.6
+  band: exemplar
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 66.8
   mcp: *id013
   name: Groq
   slug: groq
@@ -590,32 +590,32 @@ providers:
   tags: *id014
   url: /providers/groq/
 - agent_band: agent-aware
-  agent_readiness: 22.5
+  agent_readiness: 24.7
   band: thin
   in_catalog: true
-  kin_score: 32.2
+  kin_score: 34.8
   mcp: *id015
   name: LM Studio
   slug: lm-studio
   status: profiled
   tags: *id016
   url: /providers/lm-studio/
-- agent_band: agent-aware
-  agent_readiness: 28.2
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 46.3
+  band: strong
   in_catalog: true
-  kin_score: 47.3
+  kin_score: 60.2
   mcp: *id017
   name: Mistral AI
   slug: mistral
   status: profiled
   tags: *id018
   url: /providers/mistral/
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 41.3
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 50.8
   mcp: *id019
   name: Ollama
   slug: ollama
@@ -623,21 +623,21 @@ providers:
   tags: *id020
   url: /providers/ollama/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id021
   name: OpenAI
   slug: openai
   status: profiled
   tags: *id022
   url: /providers/openai/
-- agent_band: agent-ready
-  agent_readiness: 46.4
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 68.5
+  band: exemplar
   in_catalog: true
-  kin_score: 54.8
+  kin_score: 76.6
   mcp: *id023
   name: OpenRouter
   slug: openrouter
@@ -648,18 +648,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 0.4
+  kin_score: 0.7
   mcp: *id025
   name: Paperless-ngx
   slug: paperless-ngx
   status: profiled
   tags: *id026
   url: /providers/paperless-ngx/
-- agent_band: agent-ready
-  agent_readiness: 40.0
-  band: thin
+- agent_band: agent-native
+  agent_readiness: 64.9
+  band: exemplar
   in_catalog: true
-  kin_score: 34.4
+  kin_score: 72.2
   mcp: *id027
   name: Together
   slug: together-ai

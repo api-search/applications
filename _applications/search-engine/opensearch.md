@@ -115,10 +115,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 45.4
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 71.0
+    kin_score: 73.7
     mcp: &id007
       status: none
     slug: amazon-ec2
@@ -145,10 +145,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.6
+    agent_readiness: 34.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 73.7
     mcp: &id009
       status: none
     slug: kinesis
@@ -174,11 +174,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id011
       source: https://github.com/awslabs/mcp
       status: verified
@@ -205,11 +205,11 @@ integrations:
     via_parent: IT Application Management
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.8
+    agent_band: agent-ready
+    agent_readiness: 28.9
     band: developing
     in_catalog: true
-    kin_score: 51.4
+    kin_score: 52.3
     mcp: &id017
       status: none
     slug: apache-kafka
@@ -236,10 +236,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
+    agent_readiness: 36.9
     band: exemplar
     in_catalog: true
-    kin_score: 76.8
+    kin_score: 79.4
     mcp: &id019
       status: none
     slug: amazon-kms
@@ -266,10 +266,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 37.9
+    agent_readiness: 39.5
     band: strong
     in_catalog: true
-    kin_score: 66.3
+    kin_score: 66.0
     mcp: &id021
       source: https://github.com/microsoft/mcp
       status: verified
@@ -297,10 +297,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.1
+    agent_readiness: 51.0
     band: exemplar
     in_catalog: true
-    kin_score: 74.1
+    kin_score: 78.6
     mcp: &id029
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -328,10 +328,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 62.7
+    kin_score: 67.1
     mcp: &id031
       source: https://cloud.google.com/compute/docs/reference/mcp
       status: verified
@@ -359,10 +359,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 45.0
+    agent_readiness: 54.2
     band: exemplar
     in_catalog: true
-    kin_score: 76.0
+    kin_score: 74.5
     mcp: &id037
       source: https://github.com/microsoft/mcp
       status: verified
@@ -391,9 +391,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 27.3
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 39.0
+    kin_score: 39.5
     mcp: &id043
       status: none
     slug: opentelemetry
@@ -420,10 +420,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.7
+    agent_readiness: 33.9
     band: developing
     in_catalog: true
-    kin_score: 47.8
+    kin_score: 49.4
     mcp: &id001
       status: none
     slug: aleph-alpha
@@ -450,10 +450,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 48.3
-    band: strong
+    agent_readiness: 40.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.3
+    kin_score: 67.0
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -481,10 +481,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 32.8
+    agent_readiness: 32.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.7
+    kin_score: 76.0
     mcp: &id005
       status: none
     slug: amazon-comprehend
@@ -511,10 +511,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 36.7
+    agent_readiness: 36.2
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.9
     mcp: &id013
       source: https://github.com/awslabs/mcp/tree/main/src/sagemaker-ai-mcp-server
       status: verified
@@ -541,11 +541,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-native
-    agent_readiness: 41.6
+    agent_band: agent-ready
+    agent_readiness: 33.1
     band: exemplar
     in_catalog: true
-    kin_score: 69.2
+    kin_score: 73.7
     mcp: &id015
       status: none
     slug: amazon-textract
@@ -572,10 +572,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.9
-    band: exemplar
+    agent_readiness: 30.7
+    band: strong
     in_catalog: true
-    kin_score: 68.3
+    kin_score: 63.5
     mcp: &id023
       source: https://github.com/microsoft/mcp
       status: verified
@@ -603,10 +603,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.6
+    agent_readiness: 43.6
     band: thin
     in_catalog: true
-    kin_score: 35.2
+    kin_score: 37.0
     mcp: &id025
       status: none
     slug: cohere
@@ -633,10 +633,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 22.4
+    agent_readiness: 25.5
     band: developing
     in_catalog: true
-    kin_score: 41.2
+    kin_score: 47.1
     mcp: &id027
       status: none
     slug: deepseek
@@ -663,10 +663,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.0
-    band: strong
+    agent_readiness: 43.2
+    band: exemplar
     in_catalog: true
-    kin_score: 61.7
+    kin_score: 74.3
     mcp: &id033
       status: none
     slug: google-gemini
@@ -693,10 +693,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.2
-    band: strong
+    agent_readiness: 43.6
+    band: exemplar
     in_catalog: true
-    kin_score: 63.2
+    kin_score: 74.2
     mcp: &id035
       source: https://github.com/googleapis/gcloud-mcp
       status: verified
@@ -723,11 +723,11 @@ integrations:
     via_parent: Model Inference
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 24.4
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 41.3
+    band: developing
     in_catalog: true
-    kin_score: 37.7
+    kin_score: 50.8
     mcp: &id039
       status: none
     slug: ollama
@@ -754,10 +754,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id041
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -809,10 +809,10 @@ noindex: false
 permalink: /applications/search-engine/opensearch/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 29.7
+  agent_readiness: 33.9
   band: developing
   in_catalog: true
-  kin_score: 47.8
+  kin_score: 49.4
   mcp: *id001
   name: Aleph Alpha
   slug: aleph-alpha
@@ -820,10 +820,10 @@ providers:
   tags: *id002
   url: /providers/aleph-alpha/
 - agent_band: agent-native
-  agent_readiness: 48.3
-  band: strong
+  agent_readiness: 40.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.3
+  kin_score: 67.0
   mcp: *id003
   name: Amazon Bedrock
   slug: amazon-bedrock
@@ -831,10 +831,10 @@ providers:
   tags: *id004
   url: /providers/amazon-bedrock/
 - agent_band: agent-ready
-  agent_readiness: 32.8
+  agent_readiness: 32.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 76.0
   mcp: *id005
   name: Amazon Comprehend
   slug: amazon-comprehend
@@ -842,10 +842,10 @@ providers:
   tags: *id006
   url: /providers/amazon-comprehend/
 - agent_band: agent-native
-  agent_readiness: 45.4
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 71.0
+  kin_score: 73.7
   mcp: *id007
   name: Amazon EC2
   slug: amazon-ec2
@@ -853,21 +853,21 @@ providers:
   tags: *id008
   url: /providers/amazon-ec2/
 - agent_band: agent-ready
-  agent_readiness: 44.6
+  agent_readiness: 34.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.7
+  kin_score: 73.7
   mcp: *id009
   name: Amazon Kinesis
   slug: kinesis
   status: profiled
   tags: *id010
   url: /providers/kinesis/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id011
   name: Amazon S3
   slug: amazon-s3
@@ -875,32 +875,32 @@ providers:
   tags: *id012
   url: /providers/amazon-s3/
 - agent_band: agent-ready
-  agent_readiness: 36.7
+  agent_readiness: 36.2
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.9
   mcp: *id013
   name: Amazon SageMaker
   slug: amazon-sagemaker
   status: profiled
   tags: *id014
   url: /providers/amazon-sagemaker/
-- agent_band: agent-native
-  agent_readiness: 41.6
+- agent_band: agent-ready
+  agent_readiness: 33.1
   band: exemplar
   in_catalog: true
-  kin_score: 69.2
+  kin_score: 73.7
   mcp: *id015
   name: Amazon Textract
   slug: amazon-textract
   status: profiled
   tags: *id016
   url: /providers/amazon-textract/
-- agent_band: agent-aware
-  agent_readiness: 27.8
+- agent_band: agent-ready
+  agent_readiness: 28.9
   band: developing
   in_catalog: true
-  kin_score: 51.4
+  kin_score: 52.3
   mcp: *id017
   name: Apache Kafka
   slug: apache-kafka
@@ -908,10 +908,10 @@ providers:
   tags: *id018
   url: /providers/apache-kafka/
 - agent_band: agent-ready
-  agent_readiness: 44.1
+  agent_readiness: 36.9
   band: exemplar
   in_catalog: true
-  kin_score: 76.8
+  kin_score: 79.4
   mcp: *id019
   name: AWS KMS
   slug: amazon-kms
@@ -919,10 +919,10 @@ providers:
   tags: *id020
   url: /providers/amazon-kms/
 - agent_band: agent-ready
-  agent_readiness: 37.9
+  agent_readiness: 39.5
   band: strong
   in_catalog: true
-  kin_score: 66.3
+  kin_score: 66.0
   mcp: *id021
   name: Azure Blob Storage
   slug: microsoft-azure-blob-storage
@@ -930,10 +930,10 @@ providers:
   tags: *id022
   url: /providers/microsoft-azure-blob-storage/
 - agent_band: agent-ready
-  agent_readiness: 29.9
-  band: exemplar
+  agent_readiness: 30.7
+  band: strong
   in_catalog: true
-  kin_score: 68.3
+  kin_score: 63.5
   mcp: *id023
   name: Azure OpenAI
   slug: microsoft-azure-openai
@@ -941,10 +941,10 @@ providers:
   tags: *id024
   url: /providers/microsoft-azure-openai/
 - agent_band: agent-ready
-  agent_readiness: 40.6
+  agent_readiness: 43.6
   band: thin
   in_catalog: true
-  kin_score: 35.2
+  kin_score: 37.0
   mcp: *id025
   name: Cohere
   slug: cohere
@@ -952,10 +952,10 @@ providers:
   tags: *id026
   url: /providers/cohere/
 - agent_band: agent-aware
-  agent_readiness: 22.4
+  agent_readiness: 25.5
   band: developing
   in_catalog: true
-  kin_score: 41.2
+  kin_score: 47.1
   mcp: *id027
   name: DeepSeek
   slug: deepseek
@@ -963,10 +963,10 @@ providers:
   tags: *id028
   url: /providers/deepseek/
 - agent_band: agent-ready
-  agent_readiness: 45.1
+  agent_readiness: 51.0
   band: exemplar
   in_catalog: true
-  kin_score: 74.1
+  kin_score: 78.6
   mcp: *id029
   name: Google Cloud Storage
   slug: gcp-cloud-storage
@@ -974,10 +974,10 @@ providers:
   tags: *id030
   url: /providers/gcp-cloud-storage/
 - agent_band: agent-ready
-  agent_readiness: 42.9
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 62.7
+  kin_score: 67.1
   mcp: *id031
   name: Google Compute Engine
   slug: google-cloud-compute-engine
@@ -985,10 +985,10 @@ providers:
   tags: *id032
   url: /providers/google-cloud-compute-engine/
 - agent_band: agent-ready
-  agent_readiness: 35.0
-  band: strong
+  agent_readiness: 43.2
+  band: exemplar
   in_catalog: true
-  kin_score: 61.7
+  kin_score: 74.3
   mcp: *id033
   name: Google Gemini
   slug: google-gemini
@@ -996,10 +996,10 @@ providers:
   tags: *id034
   url: /providers/google-gemini/
 - agent_band: agent-ready
-  agent_readiness: 42.2
-  band: strong
+  agent_readiness: 43.6
+  band: exemplar
   in_catalog: true
-  kin_score: 63.2
+  kin_score: 74.2
   mcp: *id035
   name: Google Vertex AI
   slug: google-vertex-ai
@@ -1007,21 +1007,21 @@ providers:
   tags: *id036
   url: /providers/google-vertex-ai/
 - agent_band: agent-ready
-  agent_readiness: 45.0
+  agent_readiness: 54.2
   band: exemplar
   in_catalog: true
-  kin_score: 76.0
+  kin_score: 74.5
   mcp: *id037
   name: Microsoft Azure (classic)
   slug: microsoft-azure
   status: profiled
   tags: *id038
   url: /providers/microsoft-azure/
-- agent_band: agent-aware
-  agent_readiness: 24.4
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 41.3
+  band: developing
   in_catalog: true
-  kin_score: 37.7
+  kin_score: 50.8
   mcp: *id039
   name: Ollama
   slug: ollama
@@ -1029,10 +1029,10 @@ providers:
   tags: *id040
   url: /providers/ollama/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id041
   name: OpenAI
   slug: openai
@@ -1041,9 +1041,9 @@ providers:
   url: /providers/openai/
 - agent_band: agent-aware
   agent_readiness: 27.3
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 39.0
+  kin_score: 39.5
   mcp: *id043
   name: OpenTelemetry
   slug: opentelemetry

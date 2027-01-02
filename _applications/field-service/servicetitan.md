@@ -37,10 +37,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id001
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -71,7 +71,7 @@ integrations:
     agent_readiness: 15.1
     band: thin
     in_catalog: true
-    kin_score: 26.5
+    kin_score: 27.6
     mcp: &id003
       status: none
     slug: sage-intacct
@@ -98,10 +98,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 60.0
+    agent_readiness: 67.5
     band: exemplar
     in_catalog: true
-    kin_score: 87.1
+    kin_score: 88.1
     mcp: &id005
       source: https://github.com/XeroAPI/xero-mcp-server
       status: verified
@@ -127,10 +127,10 @@ noindex: false
 permalink: /applications/field-service/servicetitan/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id001
   name: QuickBooks Desktop/Online
   slug: quickbooks
@@ -141,7 +141,7 @@ providers:
   agent_readiness: 15.1
   band: thin
   in_catalog: true
-  kin_score: 26.5
+  kin_score: 27.6
   mcp: *id003
   name: Sage Intacct
   slug: sage-intacct
@@ -149,10 +149,10 @@ providers:
   tags: *id004
   url: /providers/sage-intacct/
 - agent_band: agent-native
-  agent_readiness: 60.0
+  agent_readiness: 67.5
   band: exemplar
   in_catalog: true
-  kin_score: 87.1
+  kin_score: 88.1
   mcp: *id005
   name: Xero
   slug: xero

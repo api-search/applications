@@ -69,10 +69,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.9
-    band: thin
+    agent_readiness: 49.9
+    band: developing
     in_catalog: true
-    kin_score: 37.8
+    kin_score: 40.1
     mcp: &id001
       status: none
     slug: cronitor
@@ -98,11 +98,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.6
+    agent_band: agent-ready
+    agent_readiness: 30.8
     band: strong
     in_catalog: true
-    kin_score: 66.0
+    kin_score: 64.7
     mcp: &id003
       source: https://github.com/grafana/mcp-grafana
       status: verified
@@ -130,10 +130,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 17.2
+    agent_readiness: 14.8
     band: developing
     in_catalog: true
-    kin_score: 43.4
+    kin_score: 44.8
     mcp: &id005
       status: none
     slug: healthchecks-io
@@ -163,7 +163,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.5
+    kin_score: 15.4
     mcp: &id007
       status: none
     slug: ntfy
@@ -190,10 +190,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 54.4
+    agent_readiness: 62.5
     band: developing
     in_catalog: true
-    kin_score: 52.1
+    kin_score: 53.7
     mcp: &id009
       source: https://github.com/PagerDuty/pagerduty-mcp-server
       status: verified
@@ -224,7 +224,7 @@ integrations:
     agent_readiness: 21.6
     band: thin
     in_catalog: true
-    kin_score: 28.1
+    kin_score: 27.9
     mcp: &id011
       status: none
     slug: pushover
@@ -251,10 +251,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 50.2
+    agent_readiness: 55.9
     band: exemplar
     in_catalog: true
-    kin_score: 80.7
+    kin_score: 80.8
     mcp: &id013
       source: https://docs.sentry.io/product/sentry-mcp/
       status: verified
@@ -285,7 +285,7 @@ integrations:
     agent_readiness: 15.1
     band: emerging
     in_catalog: true
-    kin_score: 20.6
+    kin_score: 21.1
     mcp: &id015
       status: none
     slug: uptime-kuma
@@ -315,7 +315,7 @@ integrations:
     agent_readiness: 21.6
     band: thin
     in_catalog: true
-    kin_score: 34.0
+    kin_score: 33.6
     mcp: &id017
       status: none
     slug: zabbix
@@ -340,21 +340,21 @@ noindex: false
 permalink: /applications/backup/borgmatic/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 43.9
-  band: thin
+  agent_readiness: 49.9
+  band: developing
   in_catalog: true
-  kin_score: 37.8
+  kin_score: 40.1
   mcp: *id001
   name: Cronitor
   slug: cronitor
   status: profiled
   tags: *id002
   url: /providers/cronitor/
-- agent_band: agent-aware
-  agent_readiness: 27.6
+- agent_band: agent-ready
+  agent_readiness: 30.8
   band: strong
   in_catalog: true
-  kin_score: 66.0
+  kin_score: 64.7
   mcp: *id003
   name: Grafana Loki
   slug: grafana-com
@@ -362,10 +362,10 @@ providers:
   tags: *id004
   url: /providers/grafana-com/
 - agent_band: agent-aware
-  agent_readiness: 17.2
+  agent_readiness: 14.8
   band: developing
   in_catalog: true
-  kin_score: 43.4
+  kin_score: 44.8
   mcp: *id005
   name: Healthchecks.io
   slug: healthchecks-io
@@ -376,7 +376,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.5
+  kin_score: 15.4
   mcp: *id007
   name: ntfy
   slug: ntfy
@@ -384,10 +384,10 @@ providers:
   tags: *id008
   url: /providers/ntfy/
 - agent_band: agent-ready
-  agent_readiness: 54.4
+  agent_readiness: 62.5
   band: developing
   in_catalog: true
-  kin_score: 52.1
+  kin_score: 53.7
   mcp: *id009
   name: PagerDuty
   slug: pagerduty
@@ -398,7 +398,7 @@ providers:
   agent_readiness: 21.6
   band: thin
   in_catalog: true
-  kin_score: 28.1
+  kin_score: 27.9
   mcp: *id011
   name: Pushover
   slug: pushover
@@ -406,10 +406,10 @@ providers:
   tags: *id012
   url: /providers/pushover/
 - agent_band: agent-ready
-  agent_readiness: 50.2
+  agent_readiness: 55.9
   band: exemplar
   in_catalog: true
-  kin_score: 80.7
+  kin_score: 80.8
   mcp: *id013
   name: Sentry
   slug: sentry-system
@@ -420,7 +420,7 @@ providers:
   agent_readiness: 15.1
   band: emerging
   in_catalog: true
-  kin_score: 20.6
+  kin_score: 21.1
   mcp: *id015
   name: Uptime Kuma
   slug: uptime-kuma
@@ -431,7 +431,7 @@ providers:
   agent_readiness: 21.6
   band: thin
   in_catalog: true
-  kin_score: 34.0
+  kin_score: 33.6
   mcp: *id017
   name: Zabbix
   slug: zabbix

@@ -113,10 +113,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 34.7
+    agent_readiness: 50.1
     band: exemplar
     in_catalog: true
-    kin_score: 71.5
+    kin_score: 79.7
     mcp: &id001
       source: https://www.docusign.com/products/mcp
       status: documented
@@ -144,10 +144,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 48.1
+    agent_readiness: 47.6
     band: exemplar
     in_catalog: true
-    kin_score: 71.1
+    kin_score: 70.7
     mcp: &id003
       status: none
     slug: hellosign
@@ -174,10 +174,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id005
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -205,10 +205,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 44.1
-    band: strong
+    agent_readiness: 44.3
+    band: exemplar
     in_catalog: true
-    kin_score: 64.6
+    kin_score: 67.9
     mcp: &id007
       source: https://github.com/google/mcp
       status: verified
@@ -236,10 +236,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.2
+    agent_readiness: 30.7
     band: developing
     in_catalog: true
-    kin_score: 45.2
+    kin_score: 48.9
     mcp: &id009
       status: unknown
     slug: handy
@@ -292,10 +292,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 41.9
     band: strong
     in_catalog: true
-    kin_score: 59.8
+    kin_score: 60.6
     mcp: &id013
       source: https://github.com/intuit/quickbooks-online-mcp-server
       status: verified
@@ -352,7 +352,7 @@ integrations:
     agent_readiness: 13.9
     band: emerging
     in_catalog: true
-    kin_score: 18.2
+    kin_score: 18.1
     mcp: &id017
       source: https://www.sureapp.com/llms.txt
       status: documented
@@ -379,17 +379,21 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: emerging
+    in_catalog: true
+    kin_score: 11.4
     mcp: &id019
       status: unchecked
     slug: taskeasy
-    status: queued for profiling
-    tags: &id020 []
-    url: null
+    status: profiled
+    tags: &id020
+    - Company
+    - Home Services
+    - Lawn Care
+    - Scheduling
+    url: /providers/taskeasy/
   layer: domain
   name: TaskEasy
   provider: taskeasy
@@ -406,10 +410,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
+    agent_readiness: 30.0
     band: thin
     in_catalog: true
-    kin_score: 28.0
+    kin_score: 28.9
     mcp: &id021
       status: unknown
     slug: transunion
@@ -439,7 +443,7 @@ integrations:
     agent_readiness: 0.6
     band: emerging
     in_catalog: true
-    kin_score: 14.7
+    kin_score: 14.0
     mcp: &id023
       status: none
     slug: trulia
@@ -466,10 +470,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 56.6
+    agent_readiness: 58.7
     band: exemplar
     in_catalog: true
-    kin_score: 90.8
+    kin_score: 89.9
     mcp: &id025
       source: https://www.twilio.com/docs/ai/mcp
       status: verified
@@ -497,10 +501,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 66.1
+    agent_readiness: 65.7
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 71.7
     mcp: &id027
       source: https://zapier.com/mcp
       status: verified
@@ -531,7 +535,7 @@ integrations:
     agent_readiness: 21.8
     band: developing
     in_catalog: true
-    kin_score: 40.5
+    kin_score: 40.4
     mcp: &id029
       status: none
     slug: zillow-group
@@ -556,10 +560,10 @@ noindex: false
 permalink: /applications/property-management/doorloop/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 34.7
+  agent_readiness: 50.1
   band: exemplar
   in_catalog: true
-  kin_score: 71.5
+  kin_score: 79.7
   mcp: *id001
   name: DocuSign
   slug: docusign
@@ -567,10 +571,10 @@ providers:
   tags: *id002
   url: /providers/docusign/
 - agent_band: agent-ready
-  agent_readiness: 48.1
+  agent_readiness: 47.6
   band: exemplar
   in_catalog: true
-  kin_score: 71.1
+  kin_score: 70.7
   mcp: *id003
   name: Dropbox Sign
   slug: hellosign
@@ -578,10 +582,10 @@ providers:
   tags: *id004
   url: /providers/hellosign/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id005
   name: Gmail
   slug: google-gmail
@@ -589,10 +593,10 @@ providers:
   tags: *id006
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 44.1
-  band: strong
+  agent_readiness: 44.3
+  band: exemplar
   in_catalog: true
-  kin_score: 64.6
+  kin_score: 67.9
   mcp: *id007
   name: Google Calendar
   slug: google-calendar
@@ -600,10 +604,10 @@ providers:
   tags: *id008
   url: /providers/google-calendar/
 - agent_band: agent-ready
-  agent_readiness: 31.2
+  agent_readiness: 30.7
   band: developing
   in_catalog: true
-  kin_score: 45.2
+  kin_score: 48.9
   mcp: *id009
   name: Handy
   slug: handy
@@ -622,10 +626,10 @@ providers:
   tags: *id012
   url: null
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 41.9
   band: strong
   in_catalog: true
-  kin_score: 59.8
+  kin_score: 60.6
   mcp: *id013
   name: QuickBooks Online
   slug: quickbooks
@@ -647,29 +651,29 @@ providers:
   agent_readiness: 13.9
   band: emerging
   in_catalog: true
-  kin_score: 18.2
+  kin_score: 18.1
   mcp: *id017
   name: Sure
   slug: sure
   status: profiled
   tags: *id018
   url: /providers/sure/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: emerging
+  in_catalog: true
+  kin_score: 11.4
   mcp: *id019
   name: TaskEasy
   slug: taskeasy
-  status: queued for profiling
+  status: profiled
   tags: *id020
-  url: null
+  url: /providers/taskeasy/
 - agent_band: agent-ready
-  agent_readiness: 30.5
+  agent_readiness: 30.0
   band: thin
   in_catalog: true
-  kin_score: 28.0
+  kin_score: 28.9
   mcp: *id021
   name: TransUnion
   slug: transunion
@@ -680,7 +684,7 @@ providers:
   agent_readiness: 0.6
   band: emerging
   in_catalog: true
-  kin_score: 14.7
+  kin_score: 14.0
   mcp: *id023
   name: Trulia
   slug: trulia
@@ -688,10 +692,10 @@ providers:
   tags: *id024
   url: /providers/trulia/
 - agent_band: agent-native
-  agent_readiness: 56.6
+  agent_readiness: 58.7
   band: exemplar
   in_catalog: true
-  kin_score: 90.8
+  kin_score: 89.9
   mcp: *id025
   name: Twilio
   slug: twilio
@@ -699,10 +703,10 @@ providers:
   tags: *id026
   url: /providers/twilio/
 - agent_band: agent-ready
-  agent_readiness: 66.1
+  agent_readiness: 65.7
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 71.7
   mcp: *id027
   name: Zapier
   slug: zapier
@@ -713,7 +717,7 @@ providers:
   agent_readiness: 21.8
   band: developing
   in_catalog: true
-  kin_score: 40.5
+  kin_score: 40.4
   mcp: *id029
   name: Zillow
   slug: zillow-group

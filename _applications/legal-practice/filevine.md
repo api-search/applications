@@ -66,7 +66,7 @@ integrations:
     agent_readiness: 24.0
     band: thin
     in_catalog: true
-    kin_score: 31.2
+    kin_score: 31.9
     mcp: &id001
       status: none
     slug: dialpad
@@ -96,7 +96,7 @@ integrations:
     agent_readiness: 3.1
     band: emerging
     in_catalog: true
-    kin_score: 11.6
+    kin_score: 12.0
     mcp: &id003
       status: none
     slug: domo
@@ -123,10 +123,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.2
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 66.8
+    kin_score: 70.4
     mcp: &id005
       source: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
       status: verified
@@ -154,10 +154,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 42.9
+    agent_readiness: 44.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.8
+    kin_score: 70.2
     mcp: &id007
       source: https://github.com/microsoft/mcp
       status: verified
@@ -185,10 +185,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 53.8
+    agent_readiness: 55.7
     band: exemplar
     in_catalog: true
-    kin_score: 70.5
+    kin_score: 69.4
     mcp: &id009
       source: https://docs.workato.com/mcp.html
       status: verified
@@ -217,7 +217,7 @@ providers:
   agent_readiness: 24.0
   band: thin
   in_catalog: true
-  kin_score: 31.2
+  kin_score: 31.9
   mcp: *id001
   name: Dialpad
   slug: dialpad
@@ -228,7 +228,7 @@ providers:
   agent_readiness: 3.1
   band: emerging
   in_catalog: true
-  kin_score: 11.6
+  kin_score: 12.0
   mcp: *id003
   name: Domo
   slug: domo
@@ -236,10 +236,10 @@ providers:
   tags: *id004
   url: /providers/domo/
 - agent_band: agent-ready
-  agent_readiness: 43.2
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 66.8
+  kin_score: 70.4
   mcp: *id005
   name: Gmail
   slug: google-gmail
@@ -247,10 +247,10 @@ providers:
   tags: *id006
   url: /providers/google-gmail/
 - agent_band: agent-ready
-  agent_readiness: 42.9
+  agent_readiness: 44.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.8
+  kin_score: 70.2
   mcp: *id007
   name: Microsoft Outlook
   slug: microsoft-outlook
@@ -258,10 +258,10 @@ providers:
   tags: *id008
   url: /providers/microsoft-outlook/
 - agent_band: agent-ready
-  agent_readiness: 53.8
+  agent_readiness: 55.7
   band: exemplar
   in_catalog: true
-  kin_score: 70.5
+  kin_score: 69.4
   mcp: *id009
   name: Workato
   slug: workato

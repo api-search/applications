@@ -125,7 +125,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 4.5
+    kin_score: 4.8
     mcp: &id001
       status: unchecked
     slug: afaqy
@@ -151,11 +151,11 @@ integrations:
     via_parent: IT Infrastructure Management
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.8
+    agent_band: agent-native
+    agent_readiness: 43.3
     band: exemplar
     in_catalog: true
-    kin_score: 76.6
+    kin_score: 78.2
     mcp: &id003
       source: https://github.com/awslabs/mcp
       status: verified
@@ -183,10 +183,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.0
+    agent_readiness: 26.4
     band: developing
     in_catalog: true
-    kin_score: 43.5
+    kin_score: 47.5
     mcp: &id005
       status: unchecked
     slug: flespi
@@ -213,10 +213,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 31.4
+    agent_readiness: 46.9
     band: thin
     in_catalog: true
-    kin_score: 36.9
+    kin_score: 38.5
     mcp: &id007
       source: https://mcp.geotab.com/mygeotab
       status: verified
@@ -244,10 +244,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.0
+    agent_readiness: 33.3
     band: exemplar
     in_catalog: true
-    kin_score: 73.6
+    kin_score: 74.7
     mcp: &id009
       source: https://developers.google.com/maps/ai/grounding-lite
       status: verified
@@ -275,10 +275,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.1
+    agent_readiness: 26.5
     band: developing
     in_catalog: true
-    kin_score: 44.0
+    kin_score: 51.1
     mcp: &id011
       status: none
     slug: lalamove
@@ -305,10 +305,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.2
+    agent_readiness: 21.0
     band: thin
     in_catalog: true
-    kin_score: 31.6
+    kin_score: 33.4
     mcp: &id013
       source: https://github.com/mailgun/mailgun-mcp-server
       status: verified
@@ -336,10 +336,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 43.4
     band: exemplar
     in_catalog: true
-    kin_score: 70.5
+    kin_score: 70.9
     mcp: &id015
       source: https://github.com/ActiveCampaign/postmark-mcp
       status: verified
@@ -366,11 +366,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 25.8
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 30.3
+    band: developing
     in_catalog: true
-    kin_score: 38.0
+    kin_score: 52.1
     mcp: &id017
       status: none
     slug: pusher
@@ -396,11 +396,11 @@ integrations:
     via_parent: Email
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 49.8
-    band: strong
+    agent_band: agent-native
+    agent_readiness: 69.7
+    band: exemplar
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 69.7
     mcp: &id019
       source: https://resend.com/docs/mcp-server
       status: verified
@@ -428,10 +428,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 21.4
+    agent_readiness: 18.3
     band: minimal
     in_catalog: true
-    kin_score: 8.3
+    kin_score: 9.2
     mcp: &id021
       status: unchecked
     slug: safee
@@ -457,11 +457,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 19.9
-    band: thin
+    agent_band: agent-ready
+    agent_readiness: 45.0
+    band: strong
     in_catalog: true
-    kin_score: 32.0
+    kin_score: 56.7
     mcp: &id023
       source: https://mcp.samsara.com/mcp
       status: documented
@@ -489,10 +489,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 40.7
+    agent_readiness: 40.3
     band: exemplar
     in_catalog: true
-    kin_score: 84.0
+    kin_score: 84.3
     mcp: &id025
       status: none
     slug: sendgrid
@@ -519,7 +519,7 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 57.6
+    agent_readiness: 60.2
     band: exemplar
     in_catalog: true
     kin_score: 82.0
@@ -553,7 +553,7 @@ integrations:
     agent_readiness: 29.0
     band: emerging
     in_catalog: true
-    kin_score: 24.4
+    kin_score: 26.2
     mcp: &id029
       status: none
     slug: valhalla
@@ -583,7 +583,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 12.1
+    kin_score: 12.3
     mcp: &id031
       status: unchecked
     slug: vroom-project
@@ -611,18 +611,18 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 4.5
+  kin_score: 4.8
   mcp: *id001
   name: Afaqy
   slug: afaqy
   status: profiled
   tags: *id002
   url: /providers/afaqy/
-- agent_band: agent-ready
-  agent_readiness: 34.8
+- agent_band: agent-native
+  agent_readiness: 43.3
   band: exemplar
   in_catalog: true
-  kin_score: 76.6
+  kin_score: 78.2
   mcp: *id003
   name: Amazon S3
   slug: amazon-s3
@@ -630,10 +630,10 @@ providers:
   tags: *id004
   url: /providers/amazon-s3/
 - agent_band: agent-aware
-  agent_readiness: 23.0
+  agent_readiness: 26.4
   band: developing
   in_catalog: true
-  kin_score: 43.5
+  kin_score: 47.5
   mcp: *id005
   name: flespi
   slug: flespi
@@ -641,10 +641,10 @@ providers:
   tags: *id006
   url: /providers/flespi/
 - agent_band: agent-ready
-  agent_readiness: 31.4
+  agent_readiness: 46.9
   band: thin
   in_catalog: true
-  kin_score: 36.9
+  kin_score: 38.5
   mcp: *id007
   name: Geotab
   slug: geotab
@@ -652,10 +652,10 @@ providers:
   tags: *id008
   url: /providers/geotab/
 - agent_band: agent-ready
-  agent_readiness: 33.0
+  agent_readiness: 33.3
   band: exemplar
   in_catalog: true
-  kin_score: 73.6
+  kin_score: 74.7
   mcp: *id009
   name: Google Maps Platform
   slug: google-maps
@@ -663,10 +663,10 @@ providers:
   tags: *id010
   url: /providers/google-maps/
 - agent_band: agent-aware
-  agent_readiness: 23.1
+  agent_readiness: 26.5
   band: developing
   in_catalog: true
-  kin_score: 44.0
+  kin_score: 51.1
   mcp: *id011
   name: Lalamove
   slug: lalamove
@@ -674,10 +674,10 @@ providers:
   tags: *id012
   url: /providers/lalamove/
 - agent_band: agent-aware
-  agent_readiness: 19.2
+  agent_readiness: 21.0
   band: thin
   in_catalog: true
-  kin_score: 31.6
+  kin_score: 33.4
   mcp: *id013
   name: Mailgun
   slug: mailgun
@@ -685,32 +685,32 @@ providers:
   tags: *id014
   url: /providers/mailgun/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 43.4
   band: exemplar
   in_catalog: true
-  kin_score: 70.5
+  kin_score: 70.9
   mcp: *id015
   name: Postmark
   slug: postmark
   status: profiled
   tags: *id016
   url: /providers/postmark/
-- agent_band: agent-aware
-  agent_readiness: 25.8
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 30.3
+  band: developing
   in_catalog: true
-  kin_score: 38.0
+  kin_score: 52.1
   mcp: *id017
   name: Pusher
   slug: pusher
   status: profiled
   tags: *id018
   url: /providers/pusher/
-- agent_band: agent-ready
-  agent_readiness: 49.8
-  band: strong
+- agent_band: agent-native
+  agent_readiness: 69.7
+  band: exemplar
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 69.7
   mcp: *id019
   name: Resend
   slug: resend
@@ -718,21 +718,21 @@ providers:
   tags: *id020
   url: /providers/resend/
 - agent_band: agent-aware
-  agent_readiness: 21.4
+  agent_readiness: 18.3
   band: minimal
   in_catalog: true
-  kin_score: 8.3
+  kin_score: 9.2
   mcp: *id021
   name: Safee
   slug: safee
   status: profiled
   tags: *id022
   url: /providers/safee/
-- agent_band: agent-aware
-  agent_readiness: 19.9
-  band: thin
+- agent_band: agent-ready
+  agent_readiness: 45.0
+  band: strong
   in_catalog: true
-  kin_score: 32.0
+  kin_score: 56.7
   mcp: *id023
   name: Samsara
   slug: samsara
@@ -740,10 +740,10 @@ providers:
   tags: *id024
   url: /providers/samsara/
 - agent_band: agent-ready
-  agent_readiness: 40.7
+  agent_readiness: 40.3
   band: exemplar
   in_catalog: true
-  kin_score: 84.0
+  kin_score: 84.3
   mcp: *id025
   name: SendGrid
   slug: sendgrid
@@ -751,7 +751,7 @@ providers:
   tags: *id026
   url: /providers/sendgrid/
 - agent_band: agent-native
-  agent_readiness: 57.6
+  agent_readiness: 60.2
   band: exemplar
   in_catalog: true
   kin_score: 82.0
@@ -765,7 +765,7 @@ providers:
   agent_readiness: 29.0
   band: emerging
   in_catalog: true
-  kin_score: 24.4
+  kin_score: 26.2
   mcp: *id029
   name: Valhalla
   slug: valhalla
@@ -776,7 +776,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 12.1
+  kin_score: 12.3
   mcp: *id031
   name: VROOM (Vehicle Routing Open-source Optimization Machine)
   slug: vroom-project

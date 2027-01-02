@@ -1148,12 +1148,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Friendica
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -1169,13 +1169,13 @@ stack:
       - X
       tier: observed
       url: /providers/x/
-    - agent_band: agent-aware
-      agent_readiness: 25.7
+    - agent_band: agent-ready
+      agent_readiness: 38.8
       apps:
       - Friendica
       band: developing
       in_catalog: true
-      kin_score: 46.3
+      kin_score: 51.8
       mcp:
         status: none
       name: Bluesky
@@ -1211,13 +1211,13 @@ stack:
       - Social
       tier: observed
       url: /providers/pnut/
-    - agent_band: human-only
-      agent_readiness: 0.0
+    - agent_band: agent-aware
+      agent_readiness: 6.3
       apps:
       - Friendica
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 8.3
       mcp:
         status: none
       name: Tumblr
@@ -1236,7 +1236,7 @@ stack:
       - Friendica
       band: minimal
       in_catalog: true
-      kin_score: 7.6
+      kin_score: 6.4
       mcp:
         status: none
       name: Nitter
@@ -1248,7 +1248,7 @@ stack:
       - Company
       - Open Source
       - Privacy
-      - TwitterAlternative
+      - Twitter Alternative
       tier: observed
       url: /providers/nitter/
   - capability:
@@ -1260,12 +1260,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 31.9
+      agent_readiness: 31.6
       apps:
       - Friendica
       band: developing
       in_catalog: true
-      kin_score: 46.6
+      kin_score: 46.9
       mcp:
         source: https://github.com/WordPress/mcp-adapter
         status: verified
@@ -1287,7 +1287,7 @@ stack:
       - Friendica
       band: emerging
       in_catalog: true
-      kin_score: 21.4
+      kin_score: 21.3
       mcp:
         status: none
       name: Dreamwidth
@@ -1329,7 +1329,7 @@ stack:
       - Friendica
       band: minimal
       in_catalog: true
-      kin_score: 2.2
+      kin_score: 2.7
       mcp:
         status: unknown
       name: InsaneJournal
@@ -1353,13 +1353,13 @@ stack:
       via_parent: Language & Document Understanding
     providers:
     - agent_band: agent-ready
-      agent_readiness: 36.1
+      agent_readiness: 44.5
       apps:
       - Mastodon
       - Misskey
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 61.4
+      kin_score: 76.1
       mcp:
         source: https://github.com/DeepL/deepl-mcp-server
         status: verified
@@ -1377,12 +1377,12 @@ stack:
       tier: observed
       url: /providers/deepl/
     - agent_band: agent-aware
-      agent_readiness: 23.3
+      agent_readiness: 25.7
       apps:
       - Mastodon
       band: emerging
       in_catalog: true
-      kin_score: 24.3
+      kin_score: 24.1
       mcp:
         source: https://github.com/LibreTranslate/LibreTranslate-MCP
         status: verified
@@ -1407,12 +1407,12 @@ stack:
       via_parent: Social Networks & Community
     providers:
     - agent_band: agent-aware
-      agent_readiness: 20.3
+      agent_readiness: 23.3
       apps:
       - Friendica
       band: thin
       in_catalog: true
-      kin_score: 36.9
+      kin_score: 33.6
       mcp:
         source: https://github.com/discourse/discourse-mcp
         status: verified
@@ -1439,9 +1439,9 @@ stack:
       agent_readiness: 15.1
       apps:
       - Friendica
-      band: thin
+      band: emerging
       in_catalog: true
-      kin_score: 27.3
+      kin_score: 26.2
       mcp:
         status: none
       name: Invidious
@@ -1472,9 +1472,9 @@ stack:
       - Mastodon
       - Misskey
       - Pixelfed
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 31.1
+      kin_score: 41.3
       mcp:
         status: none
       name: hCaptcha
@@ -1498,7 +1498,7 @@ stack:
       - Pixelfed
       band: thin
       in_catalog: true
-      kin_score: 28.8
+      kin_score: 27.9
       mcp:
         source: https://github.com/cloudflare/mcp
         status: verified
@@ -1516,12 +1516,12 @@ stack:
       tier: observed
       url: /providers/cloudflare-turnstile/
     - agent_band: agent-ready
-      agent_readiness: 34.9
+      agent_readiness: 35.8
       apps:
       - Misskey
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 65.1
+      kin_score: 69.7
       mcp:
         status: none
       name: Google reCAPTCHA
@@ -1537,12 +1537,12 @@ stack:
       tier: observed
       url: /providers/google-recaptcha/
     - agent_band: agent-aware
-      agent_readiness: 12.7
+      agent_readiness: 14.7
       apps:
       - Misskey
       band: thin
       in_catalog: true
-      kin_score: 30.1
+      kin_score: 31.3
       mcp:
         status: none
       name: mCaptcha
@@ -1565,8 +1565,8 @@ stack:
       url: /capabilities/it-infrastructure-management/
       via_parent: IT Infrastructure Management
     providers:
-    - agent_band: agent-ready
-      agent_readiness: 34.8
+    - agent_band: agent-native
+      agent_readiness: 43.3
       apps:
       - Friendica
       - Mastodon
@@ -1574,7 +1574,7 @@ stack:
       - Pixelfed
       band: exemplar
       in_catalog: true
-      kin_score: 76.6
+      kin_score: 78.2
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -1592,35 +1592,13 @@ stack:
       - Cloud Storage
       tier: observed
       url: /providers/amazon-s3/
-    - agent_band: agent-ready
-      agent_readiness: 37.9
-      apps:
-      - Mastodon
-      band: strong
-      in_catalog: true
-      kin_score: 66.3
-      mcp:
-        source: https://github.com/microsoft/mcp
-        status: verified
-      name: Azure Blob Storage
-      slug: microsoft-azure-blob-storage
-      sources:
-      - https://github.com/mastodon/mastodon/blob/main/Gemfile
-      status: profiled
-      tags:
-      - Blobs
-      - Cloud Storage
-      - Microsoft
-      - Microsoft Azure
-      tier: observed
-      url: /providers/microsoft-azure-blob-storage/
-    - agent_band: agent-ready
-      agent_readiness: 44.1
+    - agent_band: agent-native
+      agent_readiness: 64.7
       apps:
       - Pixelfed
-      band: developing
+      band: exemplar
       in_catalog: true
-      kin_score: 47.4
+      kin_score: 70.7
       mcp:
         source: https://docs.digitalocean.com/reference/mcp/
         status: verified
@@ -1636,13 +1614,35 @@ stack:
       - Servers
       tier: observed
       url: /providers/digital-ocean/
+    - agent_band: agent-ready
+      agent_readiness: 39.5
+      apps:
+      - Mastodon
+      band: strong
+      in_catalog: true
+      kin_score: 66.0
+      mcp:
+        source: https://github.com/microsoft/mcp
+        status: verified
+      name: Azure Blob Storage
+      slug: microsoft-azure-blob-storage
+      sources:
+      - https://github.com/mastodon/mastodon/blob/main/Gemfile
+      status: profiled
+      tags:
+      - Blobs
+      - Cloud Storage
+      - Microsoft
+      - Microsoft Azure
+      tier: observed
+      url: /providers/microsoft-azure-blob-storage/
     - agent_band: agent-aware
       agent_readiness: 19.2
       apps:
       - Mastodon
       band: thin
       in_catalog: true
-      kin_score: 34.5
+      kin_score: 36.0
       mcp:
         status: none
       name: OpenStack Swift
@@ -1666,14 +1666,14 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 41.5
+      agent_readiness: 41.2
       apps:
       - Mastodon
       - Misskey
       - Pixelfed
       band: developing
       in_catalog: true
-      kin_score: 46.5
+      kin_score: 49.5
       mcp:
         source: https://github.com/redis/mcp-redis
         status: verified
@@ -1698,7 +1698,7 @@ stack:
       - Misskey
       band: emerging
       in_catalog: true
-      kin_score: 11.6
+      kin_score: 12.1
       mcp:
         status: none
       name: PostgreSQL
@@ -1720,7 +1720,7 @@ stack:
       - Pixelfed
       band: thin
       in_catalog: true
-      kin_score: 30.5
+      kin_score: 30.9
       mcp:
         status: none
       name: MySQL
@@ -1744,14 +1744,14 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.9
+      agent_readiness: 41.6
       apps:
       - Instagram
       - Misskey
       - Threads
       band: exemplar
       in_catalog: true
-      kin_score: 79.7
+      kin_score: 77.1
       mcp:
         source: https://developers.google.com/analytics/devguides/MCP
         status: verified
@@ -1770,12 +1770,12 @@ stack:
       tier: observed
       url: /providers/google-analytics/
     - agent_band: agent-ready
-      agent_readiness: 41.3
+      agent_readiness: 50.9
       apps:
       - Friendica
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 73.3
       mcp:
         source: https://github.com/matomo-org/plugin-McpServer
         status: verified
@@ -1800,13 +1800,13 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Bluesky
       - Misskey
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -1823,13 +1823,13 @@ stack:
       - Developer Tools
       tier: observed
       url: /providers/sentry-system/
-    - agent_band: agent-aware
-      agent_readiness: 26.2
+    - agent_band: agent-ready
+      agent_readiness: 28.8
       apps:
       - Bluesky
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 58.6
       mcp:
         source: https://docs.bitdrift.io/ai/mcp.md
         status: verified
@@ -1854,12 +1854,12 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - Pixelfed
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -1874,13 +1874,13 @@ stack:
       - Email Service
       tier: observed
       url: /providers/amazon-ses/
-    - agent_band: agent-ready
-      agent_readiness: 49.8
+    - agent_band: agent-native
+      agent_readiness: 69.7
       apps:
       - Pixelfed
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 56.8
+      kin_score: 69.7
       mcp:
         source: https://resend.com/docs/mcp-server
         status: verified
@@ -1897,12 +1897,12 @@ stack:
       tier: observed
       url: /providers/resend/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - Pixelfed
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -1932,7 +1932,7 @@ stack:
       - Friendica
       band: developing
       in_catalog: true
-      kin_score: 41.2
+      kin_score: 43.5
       mcp:
         source: https://github.com/Automattic/mcp-server-gravatar
         status: verified
@@ -1954,7 +1954,7 @@ stack:
       - Friendica
       band: emerging
       in_catalog: true
-      kin_score: 21.5
+      kin_score: 21.6
       mcp:
         status: none
       name: Libravatar
@@ -1978,12 +1978,12 @@ stack:
       via_parent: Maps & Tiles
     providers:
     - agent_band: agent-ready
-      agent_readiness: 33.0
+      agent_readiness: 33.3
       apps:
       - Friendica
       band: exemplar
       in_catalog: true
-      kin_score: 73.6
+      kin_score: 74.7
       mcp:
         source: https://developers.google.com/maps/ai/grounding-lite
         status: verified
@@ -1999,13 +1999,13 @@ stack:
       - Maps
       tier: observed
       url: /providers/google-maps/
-    - agent_band: agent-aware
-      agent_readiness: 28.3
+    - agent_band: agent-ready
+      agent_readiness: 32.3
       apps:
       - Friendica
       band: developing
       in_catalog: true
-      kin_score: 45.5
+      kin_score: 53.8
       mcp:
         status: none
       name: OpenStreetMap
@@ -2028,14 +2028,14 @@ stack:
       url: /capabilities/push-notifications/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 20.5
+    - agent_band: agent-ready
+      agent_readiness: 32.6
       apps:
       - Bluesky
       - Pixelfed
       band: thin
       in_catalog: true
-      kin_score: 30.6
+      kin_score: 32.6
       mcp:
         source: https://github.com/expo/expo-mcp
         status: verified
@@ -2066,7 +2066,7 @@ stack:
       - Mastodon
       band: exemplar
       in_catalog: true
-      kin_score: 78.4
+      kin_score: 76.2
       mcp:
         source: https://www.elastic.co/docs/solutions/search/mcp
         status: verified
@@ -2082,13 +2082,13 @@ stack:
       - Security
       tier: observed
       url: /providers/elastic/
-    - agent_band: agent-aware
-      agent_readiness: 24.4
+    - agent_band: agent-ready
+      agent_readiness: 28.7
       apps:
       - Misskey
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.5
+      kin_score: 55.6
       mcp:
         source: https://github.com/meilisearch/meilisearch-mcp
         status: verified
@@ -2112,14 +2112,14 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Instagram
       - Threads
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook Login / Notifications
@@ -2144,12 +2144,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 52.6
+      agent_readiness: 56.4
       apps:
       - Bluesky
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 60.2
       mcp:
         source: https://github.com/growthbook/growthbook-mcp
         status: verified
@@ -2173,13 +2173,13 @@ stack:
       url: /capabilities/realtime-messaging/
       via_parent: null
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 25.8
+    - agent_band: agent-ready
+      agent_readiness: 30.3
       apps:
       - Pixelfed
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 38.0
+      kin_score: 52.1
       mcp:
         status: none
       name: Pusher
@@ -2208,7 +2208,7 @@ stack:
       - Friendica
       band: minimal
       in_catalog: true
-      kin_score: 4.3
+      kin_score: 3.7
       mcp:
         status: none
       name: GeoNames
@@ -2230,12 +2230,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 30.0
+      agent_readiness: 31.3
       apps:
       - Friendica
       band: strong
       in_catalog: true
-      kin_score: 59.1
+      kin_score: 62.1
       mcp:
         source: https://mcp.openweathermap.org/
         status: verified
@@ -2260,12 +2260,12 @@ stack:
       via_parent: Process Automation Governance
     providers:
     - agent_band: agent-ready
-      agent_readiness: 42.4
+      agent_readiness: 44.0
       apps:
       - Friendica
-      band: emerging
+      band: developing
       in_catalog: true
-      kin_score: 24.1
+      kin_score: 51.7
       mcp:
         source: https://github.com/IFTTT/ifttt-plugins
         status: verified
@@ -2293,7 +2293,7 @@ summary:
     unchecked: 0
     verified: 24
   mcp_verified: 24
-  mean_kin_score: 42.9
+  mean_kin_score: 46.6
   observed: 44
   queued: 0
   reference_apps: 7

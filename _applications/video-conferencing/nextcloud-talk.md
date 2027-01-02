@@ -49,10 +49,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.1
+    agent_readiness: 39.6
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 52.7
     mcp: &id001
       status: none
     slug: discord
@@ -79,10 +79,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.2
+    agent_readiness: 27.3
     band: thin
     in_catalog: true
-    kin_score: 37.0
+    kin_score: 38.6
     mcp: &id003
       source: https://github.com/mattermost/mmctl-mcp
       status: verified
@@ -110,10 +110,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 30.5
-    band: strong
+    agent_readiness: 42.0
+    band: exemplar
     in_catalog: true
-    kin_score: 65.1
+    kin_score: 69.4
     mcp: &id005
       status: none
     slug: microsoft-teams
@@ -171,10 +171,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.3
+    agent_readiness: 43.6
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 81.2
     mcp: &id009
       source: https://docs.slack.dev/ai/mcp-server/
       status: verified
@@ -203,9 +203,9 @@ integrations:
   facts:
     agent_band: agent-aware
     agent_readiness: 22.1
-    band: thin
+    band: developing
     in_catalog: true
-    kin_score: 34.5
+    kin_score: 40.3
     mcp: &id011
       status: none
     slug: steam
@@ -232,10 +232,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.3
+    agent_readiness: 25.6
     band: strong
     in_catalog: true
-    kin_score: 56.8
+    kin_score: 56.9
     mcp: &id013
       status: none
     slug: telegram
@@ -265,7 +265,7 @@ integrations:
     agent_readiness: 25.1
     band: thin
     in_catalog: true
-    kin_score: 33.1
+    kin_score: 33.5
     mcp: &id015
       source: https://github.com/zulip/zulipmcp
       status: verified
@@ -291,10 +291,10 @@ noindex: false
 permalink: /applications/video-conferencing/nextcloud-talk/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 33.1
+  agent_readiness: 39.6
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 52.7
   mcp: *id001
   name: Discord
   slug: discord
@@ -302,10 +302,10 @@ providers:
   tags: *id002
   url: /providers/discord/
 - agent_band: agent-aware
-  agent_readiness: 25.2
+  agent_readiness: 27.3
   band: thin
   in_catalog: true
-  kin_score: 37.0
+  kin_score: 38.6
   mcp: *id003
   name: Mattermost
   slug: mattermost
@@ -313,10 +313,10 @@ providers:
   tags: *id004
   url: /providers/mattermost/
 - agent_band: agent-ready
-  agent_readiness: 30.5
-  band: strong
+  agent_readiness: 42.0
+  band: exemplar
   in_catalog: true
-  kin_score: 65.1
+  kin_score: 69.4
   mcp: *id005
   name: Microsoft Teams
   slug: microsoft-teams
@@ -335,10 +335,10 @@ providers:
   tags: *id008
   url: /providers/rocketchat/
 - agent_band: agent-ready
-  agent_readiness: 38.3
+  agent_readiness: 43.6
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 81.2
   mcp: *id009
   name: Slack
   slug: slack
@@ -347,9 +347,9 @@ providers:
   url: /providers/slack/
 - agent_band: agent-aware
   agent_readiness: 22.1
-  band: thin
+  band: developing
   in_catalog: true
-  kin_score: 34.5
+  kin_score: 40.3
   mcp: *id011
   name: Steam chat
   slug: steam
@@ -357,10 +357,10 @@ providers:
   tags: *id012
   url: /providers/steam/
 - agent_band: agent-aware
-  agent_readiness: 25.3
+  agent_readiness: 25.6
   band: strong
   in_catalog: true
-  kin_score: 56.8
+  kin_score: 56.9
   mcp: *id013
   name: Telegram
   slug: telegram
@@ -371,7 +371,7 @@ providers:
   agent_readiness: 25.1
   band: thin
   in_catalog: true
-  kin_score: 33.1
+  kin_score: 33.5
   mcp: *id015
   name: Zulip
   slug: zulip

@@ -62,10 +62,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 25.2
+    agent_readiness: 22.5
     band: developing
     in_catalog: true
-    kin_score: 46.5
+    kin_score: 49.6
     mcp: &id001
       source: https://docs.aciworldwide.com/node/323
       status: verified
@@ -93,10 +93,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 62.9
+    agent_readiness: 72.5
     band: exemplar
     in_catalog: true
-    kin_score: 76.1
+    kin_score: 84.5
     mcp: &id003
       source: https://github.com/adobe/cq-quickstart-mcp-server
       status: verified
@@ -127,7 +127,7 @@ integrations:
     agent_readiness: 0.0
     band: minimal
     in_catalog: true
-    kin_score: 9.3
+    kin_score: 7.7
     mcp: &id005
       status: unchecked
     slug: avolve-software
@@ -154,10 +154,10 @@ integrations:
   credit: null
   facts:
     agent_band: human-only
-    agent_readiness: 3.0
+    agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 11.0
+    kin_score: 11.7
     mcp: &id007
       status: unchecked
     slug: buildingeye
@@ -182,10 +182,10 @@ noindex: false
 permalink: /applications/civic-government-services/accela-civic-platform/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 25.2
+  agent_readiness: 22.5
   band: developing
   in_catalog: true
-  kin_score: 46.5
+  kin_score: 49.6
   mcp: *id001
   name: ACI Worldwide
   slug: aci-worldwide
@@ -193,10 +193,10 @@ providers:
   tags: *id002
   url: /providers/aci-worldwide/
 - agent_band: agent-ready
-  agent_readiness: 62.9
+  agent_readiness: 72.5
   band: exemplar
   in_catalog: true
-  kin_score: 76.1
+  kin_score: 84.5
   mcp: *id003
   name: Adobe
   slug: adobe
@@ -207,7 +207,7 @@ providers:
   agent_readiness: 0.0
   band: minimal
   in_catalog: true
-  kin_score: 9.3
+  kin_score: 7.7
   mcp: *id005
   name: Avolve Software
   slug: avolve-software
@@ -215,10 +215,10 @@ providers:
   tags: *id006
   url: /providers/avolve-software/
 - agent_band: human-only
-  agent_readiness: 3.0
+  agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 11.0
+  kin_score: 11.7
   mcp: *id007
   name: buildingeye (AgencyCounter)
   slug: buildingeye

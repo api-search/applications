@@ -2288,7 +2288,7 @@ stack:
       via_parent: Customer Sign-In
     providers:
     - agent_band: agent-native
-      agent_readiness: 54.5
+      agent_readiness: 67.0
       apps:
       - Authentik
       - Casdoor
@@ -2298,7 +2298,7 @@ stack:
       - Zitadel
       band: exemplar
       in_catalog: true
-      kin_score: 86.3
+      kin_score: 83.7
       mcp:
         source: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
         status: verified
@@ -2317,7 +2317,7 @@ stack:
       tier: observed
       url: /providers/gitlab/
     - agent_band: agent-ready
-      agent_readiness: 62.4
+      agent_readiness: 62.0
       apps:
       - Authentik
       - Casdoor
@@ -2327,7 +2327,7 @@ stack:
       - Zitadel
       band: exemplar
       in_catalog: true
-      kin_score: 85.0
+      kin_score: 80.1
       mcp:
         source: https://github.com/github/github-mcp-server
         status: verified
@@ -2346,7 +2346,7 @@ stack:
       tier: observed
       url: /providers/github/
     - agent_band: agent-ready
-      agent_readiness: 33.7
+      agent_readiness: 34.1
       apps:
       - Authentik
       - Casdoor
@@ -2356,7 +2356,7 @@ stack:
       - Zitadel
       band: strong
       in_catalog: true
-      kin_score: 58.8
+      kin_score: 64.4
       mcp:
         status: none
       name: Google sign-in
@@ -2374,7 +2374,7 @@ stack:
       tier: observed
       url: /providers/google-identity-platform/
     - agent_band: agent-native
-      agent_readiness: 59.9
+      agent_readiness: 63.7
       apps:
       - Authentik
       - Casdoor
@@ -2383,7 +2383,7 @@ stack:
       - Ory Kratos
       band: exemplar
       in_catalog: true
-      kin_score: 75.0
+      kin_score: 75.1
       mcp:
         source: https://github.com/xdevplatform/xmcp
         status: verified
@@ -2401,8 +2401,8 @@ stack:
       - X
       tier: observed
       url: /providers/x/
-    - agent_band: agent-aware
-      agent_readiness: 28.1
+    - agent_band: agent-ready
+      agent_readiness: 29.3
       apps:
       - Authentik
       - Casdoor
@@ -2411,7 +2411,7 @@ stack:
       - Ory Kratos
       band: developing
       in_catalog: true
-      kin_score: 43.7
+      kin_score: 48.5
       mcp:
         status: none
       name: Facebook
@@ -2429,7 +2429,7 @@ stack:
       tier: observed
       url: /providers/facebook/
     - agent_band: agent-ready
-      agent_readiness: 46.5
+      agent_readiness: 46.0
       apps:
       - Casdoor
       - Keycloak
@@ -2437,7 +2437,7 @@ stack:
       - Ory Kratos
       band: exemplar
       in_catalog: true
-      kin_score: 77.8
+      kin_score: 78.0
       mcp:
         status: none
       name: LinkedIn
@@ -2455,15 +2455,15 @@ stack:
       tier: observed
       url: /providers/linkedin/
     - agent_band: agent-ready
-      agent_readiness: 36.5
+      agent_readiness: 39.9
       apps:
       - Authentik
       - Logto
       - Ory Kratos
       - Zitadel
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 52.9
+      kin_score: 57.6
       mcp:
         status: none
       name: Sign in with Apple
@@ -2481,14 +2481,14 @@ stack:
       tier: observed
       url: /providers/apple/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.6
       apps:
       - Authentik
       - Logto
       - Ory Kratos
       band: exemplar
       in_catalog: true
-      kin_score: 74.4
+      kin_score: 81.2
       mcp:
         source: https://docs.slack.dev/ai/mcp-server/
         status: verified
@@ -2507,14 +2507,39 @@ stack:
       tier: observed
       url: /providers/slack/
     - agent_band: agent-ready
-      agent_readiness: 33.1
+      agent_readiness: 36.0
+      apps:
+      - Authentik
+      - Casdoor
+      - Logto
+      band: strong
+      in_catalog: true
+      kin_score: 55.3
+      mcp:
+        status: none
+      name: WeChat
+      slug: wechat
+      sources:
+      - https://github.com/casdoor/casdoor/tree/master/idp
+      - https://github.com/goauthentik/authentik/tree/main/authentik/sources/oauth/types
+      - https://github.com/logto-io/logto/tree/master/packages/connectors
+      status: profiled
+      tags:
+      - Messaging
+      - Mini Programs
+      - Payments
+      - Social
+      tier: observed
+      url: /providers/wechat/
+    - agent_band: agent-ready
+      agent_readiness: 39.6
       apps:
       - Authentik
       - Logto
       - Ory Kratos
       band: developing
       in_catalog: true
-      kin_score: 48.0
+      kin_score: 52.7
       mcp:
         status: none
       name: Discord
@@ -2532,39 +2557,14 @@ stack:
       tier: observed
       url: /providers/discord/
     - agent_band: agent-aware
-      agent_readiness: 23.6
-      apps:
-      - Authentik
-      - Casdoor
-      - Logto
-      band: developing
-      in_catalog: true
-      kin_score: 45.1
-      mcp:
-        status: none
-      name: WeChat
-      slug: wechat
-      sources:
-      - https://github.com/casdoor/casdoor/tree/master/idp
-      - https://github.com/goauthentik/authentik/tree/main/authentik/sources/oauth/types
-      - https://github.com/logto-io/logto/tree/master/packages/connectors
-      status: profiled
-      tags:
-      - Messaging
-      - Mini Programs
-      - Payments
-      - Social
-      tier: observed
-      url: /providers/wechat/
-    - agent_band: agent-aware
-      agent_readiness: 26.4
+      agent_readiness: 27.4
       apps:
       - Authentik
       - Logto
       - Ory Kratos
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 33.1
+      kin_score: 42.4
       mcp:
         status: none
       name: Patreon
@@ -2582,14 +2582,14 @@ stack:
       tier: observed
       url: /providers/patreon/
     - agent_band: human-only
-      agent_readiness: 0.0
+      agent_readiness: 1.9
       apps:
       - Casdoor
       - Logto
       - Ory Kratos
       band: minimal
       in_catalog: true
-      kin_score: 8.5
+      kin_score: 9.8
       mcp:
         source: https://github.com/larksuite/lark-openapi-mcp
         status: verified
@@ -2615,7 +2615,7 @@ stack:
       - Ory Kratos
       band: minimal
       in_catalog: true
-      kin_score: 7.1
+      kin_score: 7.5
       mcp:
         source: https://github.com/open-dingtalk/dingtalk-mcp
         status: verified
@@ -2634,13 +2634,13 @@ stack:
       tier: observed
       url: /providers/dingtalk/
     - agent_band: agent-native
-      agent_readiness: 47.0
+      agent_readiness: 46.8
       apps:
       - Logto
       - Ory Kratos
       band: exemplar
       in_catalog: true
-      kin_score: 71.3
+      kin_score: 71.5
       mcp:
         source: https://github.com/line/line-bot-mcp-server
         status: verified
@@ -2664,7 +2664,7 @@ stack:
       - Ory Kratos
       band: strong
       in_catalog: true
-      kin_score: 58.4
+      kin_score: 60.2
       mcp:
         source: https://github.com/amzn/selling-partner-agentic-toolkit
         status: verified
@@ -2681,14 +2681,14 @@ stack:
       - E-Commerce
       tier: observed
       url: /providers/amazon/
-    - agent_band: agent-aware
-      agent_readiness: 17.6
+    - agent_band: agent-ready
+      agent_readiness: 29.9
       apps:
       - Casdoor
       - Logto
       band: emerging
       in_catalog: true
-      kin_score: 24.8
+      kin_score: 24.7
       mcp:
         source: https://github.com/alipay/global-alipayplus-mcp
         status: verified
@@ -2706,13 +2706,13 @@ stack:
       tier: observed
       url: /providers/ant-group/
     - agent_band: agent-aware
-      agent_readiness: 14.8
+      agent_readiness: 16.0
       apps:
       - Casdoor
       - Logto
       band: minimal
       in_catalog: true
-      kin_score: 8.6
+      kin_score: 8.8
       mcp:
         status: unknown
       name: QQ
@@ -2745,33 +2745,12 @@ stack:
       tier: observed
       url: null
     - agent_band: agent-ready
-      agent_readiness: 44.4
-      apps:
-      - Logto
-      band: exemplar
-      in_catalog: true
-      kin_score: 72.3
-      mcp:
-        status: none
-      name: WhatsApp
-      slug: whatsapp
-      sources:
-      - https://github.com/logto-io/logto/tree/master/packages/connectors
-      status: profiled
-      tags:
-      - Analytics
-      - Business Messaging
-      - Messaging
-      - WhatsApp
-      tier: observed
-      url: /providers/whatsapp/
-    - agent_band: agent-ready
-      agent_readiness: 35.3
+      agent_readiness: 55.4
       apps:
       - Keycloak
       band: exemplar
       in_catalog: true
-      kin_score: 71.9
+      kin_score: 94.9
       mcp:
         source: https://github.com/atlassian/atlassian-mcp-server
         status: verified
@@ -2788,33 +2767,12 @@ stack:
       tier: observed
       url: /providers/bitbucket/
     - agent_band: agent-ready
-      agent_readiness: 28.7
-      apps:
-      - Keycloak
-      band: exemplar
-      in_catalog: true
-      kin_score: 70.3
-      mcp: &id001
-        status: none
-      name: Microsoft
-      slug: microsoft-entra
-      sources:
-      - https://github.com/keycloak/keycloak/tree/main/services/src/main/java/org/keycloak/social
-      status: profiled
-      tags: &id002
-      - Authentication
-      - Azure AD
-      - Entra
-      - Identity and Access Management
-      tier: observed
-      url: /providers/microsoft-entra/
-    - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 52.4
       apps:
       - Logto
       band: exemplar
       in_catalog: true
-      kin_score: 69.1
+      kin_score: 86.3
       mcp:
         source: https://github.com/huggingface/hf-mcp-server
         status: verified
@@ -2831,12 +2789,54 @@ stack:
       tier: observed
       url: /providers/hugging-face/
     - agent_band: agent-ready
-      agent_readiness: 38.6
+      agent_readiness: 50.3
+      apps:
+      - Logto
+      band: exemplar
+      in_catalog: true
+      kin_score: 73.7
+      mcp:
+        status: none
+      name: WhatsApp
+      slug: whatsapp
+      sources:
+      - https://github.com/logto-io/logto/tree/master/packages/connectors
+      status: profiled
+      tags:
+      - Analytics
+      - Business Messaging
+      - Messaging
+      - WhatsApp
+      tier: observed
+      url: /providers/whatsapp/
+    - agent_band: agent-ready
+      agent_readiness: 39.7
       apps:
       - Keycloak
       band: exemplar
       in_catalog: true
-      kin_score: 67.8
+      kin_score: 71.6
+      mcp: &id001
+        status: none
+      name: Microsoft
+      slug: microsoft-entra
+      sources:
+      - https://github.com/keycloak/keycloak/tree/main/services/src/main/java/org/keycloak/social
+      status: profiled
+      tags: &id002
+      - Authentication
+      - Azure AD
+      - Entra
+      - Identity and Access Management
+      tier: observed
+      url: /providers/microsoft-entra/
+    - agent_band: agent-ready
+      agent_readiness: 38.1
+      apps:
+      - Keycloak
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.0
       mcp:
         status: none
       name: Instagram
@@ -2852,77 +2852,12 @@ stack:
       tier: observed
       url: /providers/instagram/
     - agent_band: agent-ready
-      agent_readiness: 43.0
-      apps:
-      - Authentik
-      band: strong
-      in_catalog: true
-      kin_score: 64.4
-      mcp:
-        source: https://github.com/reddit/devvit-mcp
-        status: verified
-      name: Reddit
-      slug: reddit
-      sources:
-      - https://github.com/goauthentik/authentik/tree/main/authentik/sources/oauth/types
-      status: profiled
-      tags:
-      - Advertising
-      - Community
-      - Content
-      - Reddit
-      tier: observed
-      url: /providers/reddit/
-    - agent_band: agent-aware
-      agent_readiness: 25.3
-      apps:
-      - Casdoor
-      band: strong
-      in_catalog: true
-      kin_score: 56.8
-      mcp:
-        status: none
-      name: Telegram
-      slug: telegram
-      sources:
-      - https://github.com/casdoor/casdoor/tree/master/idp
-      status: profiled
-      tags:
-      - Bots
-      - Chat
-      - Messaging
-      - Notification
-      tier: observed
-      url: /providers/telegram/
-    - agent_band: agent-ready
-      agent_readiness: 36.3
+      agent_readiness: 30.9
       apps:
       - Keycloak
       band: strong
       in_catalog: true
-      kin_score: 54.9
-      mcp:
-        source: https://developer.paypal.com/tools/mcp-server/
-        status: verified
-      name: PayPal
-      slug: paypal
-      sources:
-      - https://github.com/keycloak/keycloak/tree/main/services/src/main/java/org/keycloak/social
-      status: profiled
-      tags:
-      - Billing
-      - Commerce
-      - Disputes
-      - PayPal
-      tier: observed
-      url: /providers/paypal/
-    - agent_band: agent-aware
-      agent_readiness: 23.9
-      apps:
-      - Keycloak
-      band: developing
-      in_catalog: true
-      kin_score: 53.9
+      kin_score: 65.5
       mcp:
         source: https://github.com/openshift/kubernetes-mcp-server
         status: verified
@@ -2939,12 +2874,56 @@ stack:
       tier: observed
       url: /providers/red-hat-openshift/
     - agent_band: agent-ready
-      agent_readiness: 32.7
+      agent_readiness: 46.3
+      apps:
+      - Authentik
+      band: strong
+      in_catalog: true
+      kin_score: 65.5
+      mcp:
+        source: https://github.com/reddit/devvit-mcp
+        status: verified
+      name: Reddit
+      slug: reddit
+      sources:
+      - https://github.com/goauthentik/authentik/tree/main/authentik/sources/oauth/types
+      status: profiled
+      tags:
+      - Advertising
+      - Community
+      - Content
+      - Reddit
+      tier: observed
+      url: /providers/reddit/
+    - agent_band: agent-native
+      agent_readiness: 61.1
+      apps:
+      - Keycloak
+      band: strong
+      in_catalog: true
+      kin_score: 65.1
+      mcp:
+        source: https://developer.paypal.com/tools/mcp-server/
+        status: verified
+      name: PayPal
+      slug: paypal
+      sources:
+      - https://github.com/keycloak/keycloak/tree/main/services/src/main/java/org/keycloak/social
+      status: profiled
+      tags:
+      - Billing
+      - Commerce
+      - Disputes
+      - PayPal
+      tier: observed
+      url: /providers/paypal/
+    - agent_band: agent-ready
+      agent_readiness: 42.1
       apps:
       - Ory Kratos
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 50.6
+      kin_score: 62.0
       mcp:
         status: none
       name: Spotify
@@ -2959,13 +2938,34 @@ stack:
       - Streaming
       tier: observed
       url: /providers/spotify/
+    - agent_band: agent-aware
+      agent_readiness: 25.6
+      apps:
+      - Casdoor
+      band: strong
+      in_catalog: true
+      kin_score: 56.9
+      mcp:
+        status: none
+      name: Telegram
+      slug: telegram
+      sources:
+      - https://github.com/casdoor/casdoor/tree/master/idp
+      status: profiled
+      tags:
+      - Bots
+      - Chat
+      - Messaging
+      - Notification
+      tier: observed
+      url: /providers/telegram/
     - agent_band: agent-ready
-      agent_readiness: 36.9
+      agent_readiness: 40.8
       apps:
       - Authentik
-      band: developing
+      band: strong
       in_catalog: true
-      kin_score: 48.2
+      kin_score: 55.7
       mcp:
         status: none
       name: Twitch
@@ -2981,12 +2981,55 @@ stack:
       tier: observed
       url: /providers/twitch/
     - agent_band: agent-ready
-      agent_readiness: 33.3
+      agent_readiness: 41.9
+      apps:
+      - Casdoor
+      band: developing
+      in_catalog: true
+      kin_score: 46.7
+      mcp:
+        status: none
+      name: Kwai
+      slug: kuaishou
+      sources:
+      - https://github.com/casdoor/casdoor/tree/master/idp
+      status: profiled
+      tags:
+      - Company
+      - Consumer
+      - Social
+      - Video
+      tier: observed
+      url: /providers/kuaishou/
+    - agent_band: agent-ready
+      agent_readiness: 34.3
+      apps:
+      - Casdoor
+      band: developing
+      in_catalog: true
+      kin_score: 43.0
+      mcp:
+        source: https://github.com/oschina/mcp-gitee
+        status: verified
+      name: Gitee
+      slug: gitee
+      sources:
+      - https://github.com/casdoor/casdoor/tree/master/idp
+      status: profiled
+      tags:
+      - Code Hosting
+      - Git Hosting
+      - Repositories
+      - Version Control
+      tier: observed
+      url: /providers/gitee/
+    - agent_band: agent-ready
+      agent_readiness: 38.8
       apps:
       - Keycloak
-      band: thin
+      band: developing
       in_catalog: true
-      kin_score: 36.6
+      kin_score: 40.1
       mcp:
         source: https://github.com/StackExchange/Stack-MCP
         status: verified
@@ -3003,12 +3046,12 @@ stack:
       tier: observed
       url: /providers/stack-overflow/
     - agent_band: agent-aware
-      agent_readiness: 24.9
+      agent_readiness: 27.2
       apps:
       - Logto
       band: thin
       in_catalog: true
-      kin_score: 35.6
+      kin_score: 35.2
       mcp:
         status: none
       name: Xiaomi
@@ -3024,12 +3067,12 @@ stack:
       tier: observed
       url: /providers/xiaomi/
     - agent_band: agent-aware
-      agent_readiness: 22.8
+      agent_readiness: 22.0
       apps:
       - Logto
       band: thin
       in_catalog: true
-      kin_score: 33.7
+      kin_score: 34.1
       mcp:
         status: none
       name: KOOK
@@ -3045,55 +3088,12 @@ stack:
       tier: observed
       url: /providers/kook/
     - agent_band: agent-aware
-      agent_readiness: 27.9
-      apps:
-      - Casdoor
-      band: thin
-      in_catalog: true
-      kin_score: 31.7
-      mcp:
-        status: none
-      name: Kwai
-      slug: kuaishou
-      sources:
-      - https://github.com/casdoor/casdoor/tree/master/idp
-      status: profiled
-      tags:
-      - Company
-      - Consumer
-      - Social
-      - Video
-      tier: observed
-      url: /providers/kuaishou/
-    - agent_band: agent-ready
-      agent_readiness: 33.9
-      apps:
-      - Casdoor
-      band: thin
-      in_catalog: true
-      kin_score: 26.9
-      mcp:
-        source: https://github.com/oschina/mcp-gitee
-        status: verified
-      name: Gitee
-      slug: gitee
-      sources:
-      - https://github.com/casdoor/casdoor/tree/master/idp
-      status: profiled
-      tags:
-      - Code Hosting
-      - Git Hosting
-      - Repositories
-      - Version Control
-      tier: observed
-      url: /providers/gitee/
-    - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 23.9
       apps:
       - Logto
       band: thin
       in_catalog: true
-      kin_score: 26.2
+      kin_score: 33.5
       mcp:
         status: none
       name: Kakao
@@ -3108,13 +3108,34 @@ stack:
       - Payments
       tier: observed
       url: /providers/kakao/
+    - agent_band: agent-ready
+      agent_readiness: 30.4
+      apps:
+      - Logto
+      band: thin
+      in_catalog: true
+      kin_score: 31.2
+      mcp:
+        status: none
+      name: Naver
+      slug: naver
+      sources:
+      - https://github.com/logto-io/logto/tree/master/packages/connectors
+      status: profiled
+      tags:
+      - Cloud Platform
+      - Maps
+      - Search
+      - Translation
+      tier: observed
+      url: /providers/naver/
     - agent_band: agent-aware
-      agent_readiness: 22.1
+      agent_readiness: 19.7
       apps:
       - Ory Kratos
       band: emerging
       in_catalog: true
-      kin_score: 21.4
+      kin_score: 22.4
       mcp:
         status: none
       name: UAE PASS
@@ -3130,12 +3151,12 @@ stack:
       tier: observed
       url: /providers/uae-pass/
     - agent_band: agent-aware
-      agent_readiness: 5.8
+      agent_readiness: 8.3
       apps:
       - Casdoor
       band: emerging
       in_catalog: true
-      kin_score: 17.4
+      kin_score: 18.7
       mcp:
         source: https://github.com/baidu-maps/mcp
         status: verified
@@ -3152,33 +3173,33 @@ stack:
       tier: observed
       url: /providers/baidu/
     - agent_band: human-only
-      agent_readiness: 0.6
+      agent_readiness: 1.1
       apps:
-      - Logto
+      - Casdoor
       band: minimal
       in_catalog: true
-      kin_score: 10.6
+      kin_score: 5.8
       mcp:
         status: none
-      name: Naver
-      slug: naver
+      name: Weibo
+      slug: weibo
       sources:
-      - https://github.com/logto-io/logto/tree/master/packages/connectors
+      - https://github.com/casdoor/casdoor/tree/master/idp
       status: profiled
       tags:
-      - Cloud Platform
-      - Maps
-      - Search
-      - Translation
+      - China
+      - Company
+      - Microblogging
+      - Social Media
       tier: observed
-      url: /providers/naver/
+      url: /providers/weibo/
     - agent_band: agent-aware
       agent_readiness: 14.8
       apps:
       - Ory Kratos
       band: minimal
       in_catalog: true
-      kin_score: 9.2
+      kin_score: 5.6
       mcp:
         status: unknown
       name: netID
@@ -3194,52 +3215,12 @@ stack:
       tier: observed
       url: /providers/netid/
     - agent_band: human-only
-      agent_readiness: 1.1
+      agent_readiness: 1.9
       apps:
       - Casdoor
       band: minimal
       in_catalog: true
-      kin_score: 8.0
-      mcp:
-        status: none
-      name: Weibo
-      slug: weibo
-      sources:
-      - https://github.com/casdoor/casdoor/tree/master/idp
-      status: profiled
-      tags:
-      - China
-      - Company
-      - Microblogging
-      - Social Media
-      tier: observed
-      url: /providers/weibo/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Ory Kratos
-      band: minimal
-      in_catalog: true
-      kin_score: 4.8
-      mcp:
-        status: none
-      name: VK
-      slug: vk
-      sources:
-      - https://github.com/ory/kratos/tree/master/selfservice/strategy/oidc
-      status: profiled
-      tags:
-      - Public APIs
-      - Social
-      tier: observed
-      url: /providers/vk/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Casdoor
-      band: minimal
-      in_catalog: true
-      kin_score: 3.7
+      kin_score: 5.4
       mcp:
         source: https://registry.modelcontextprotocol.io/v0/servers?search=bytedance
         status: verified
@@ -3258,10 +3239,29 @@ stack:
     - agent_band: human-only
       agent_readiness: 0.0
       apps:
+      - Ory Kratos
+      band: minimal
+      in_catalog: true
+      kin_score: 4.3
+      mcp:
+        status: none
+      name: VK
+      slug: vk
+      sources:
+      - https://github.com/ory/kratos/tree/master/selfservice/strategy/oidc
+      status: profiled
+      tags:
+      - Public APIs
+      - Social
+      tier: observed
+      url: /providers/vk/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
       - Casdoor
       band: minimal
       in_catalog: true
-      kin_score: 3.3
+      kin_score: 3.6
       mcp:
         status: none
       name: Bilibili
@@ -3302,7 +3302,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 28.7
+      agent_readiness: 39.7
       apps:
       - Authentik
       - Casdoor
@@ -3311,7 +3311,7 @@ stack:
       - Zitadel
       band: exemplar
       in_catalog: true
-      kin_score: 70.3
+      kin_score: 71.6
       mcp: *id001
       name: Microsoft Entra ID
       slug: microsoft-entra
@@ -3324,13 +3324,13 @@ stack:
       tier: observed
       url: /providers/microsoft-entra/
     - agent_band: agent-ready
-      agent_readiness: 47.1
+      agent_readiness: 46.9
       apps:
       - Authentik
       - Casdoor
       band: exemplar
       in_catalog: true
-      kin_score: 81.8
+      kin_score: 79.3
       mcp:
         source: https://developer.okta.com/docs/concepts/mcp-server/
         status: verified
@@ -3348,12 +3348,12 @@ stack:
       tier: observed
       url: /providers/okta/
     - agent_band: agent-ready
-      agent_readiness: 53.6
+      agent_readiness: 52.1
       apps:
       - Ory Kratos
       band: exemplar
       in_catalog: true
-      kin_score: 88.0
+      kin_score: 88.6
       mcp:
         source: https://github.com/salesforcecli/mcp
         status: verified
@@ -3370,12 +3370,12 @@ stack:
       tier: observed
       url: /providers/salesforce/
     - agent_band: agent-ready
-      agent_readiness: 39.5
+      agent_readiness: 48.9
       apps:
       - Ory Kratos
       band: exemplar
       in_catalog: true
-      kin_score: 71.8
+      kin_score: 85.0
       mcp:
         source: https://auth0.com/docs/get-started/auth0-mcp-server
         status: verified
@@ -3400,12 +3400,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 43.0
+      agent_readiness: 46.6
       apps:
       - Authentik
       band: exemplar
       in_catalog: true
-      kin_score: 70.7
+      kin_score: 74.7
       mcp:
         source: https://github.com/gemini-cli-extensions/workspace
         status: verified
@@ -3422,12 +3422,12 @@ stack:
       tier: observed
       url: /providers/google-workspace/
     - agent_band: agent-ready
-      agent_readiness: 39.0
+      agent_readiness: 42.6
       apps:
       - Authentik
       band: exemplar
       in_catalog: true
-      kin_score: 69.7
+      kin_score: 70.1
       mcp:
         source: https://github.com/microsoft/mcp
         status: verified
@@ -3451,14 +3451,14 @@ stack:
       url: /capabilities/customer-sign-in/
       via_parent: Customer Sign-In
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 20.9
+    - agent_band: agent-ready
+      agent_readiness: 29.6
       apps:
       - Authelia
       - Authentik
-      band: thin
+      band: strong
       in_catalog: true
-      kin_score: 34.7
+      kin_score: 66.0
       mcp:
         status: none
       name: Duo Security
@@ -3488,7 +3488,7 @@ stack:
       - Casdoor
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 18.1
       mcp: &id003
         source: https://github.com/aliyun/alibaba-cloud-ops-mcp-server
         status: verified
@@ -3515,7 +3515,7 @@ stack:
       via_parent: SMS & Messaging Apps
     providers:
     - agent_band: agent-native
-      agent_readiness: 56.6
+      agent_readiness: 58.7
       apps:
       - Authentik
       - Casdoor
@@ -3523,7 +3523,7 @@ stack:
       - Zitadel
       band: exemplar
       in_catalog: true
-      kin_score: 90.8
+      kin_score: 89.9
       mcp:
         source: https://www.twilio.com/docs/ai/mcp
         status: verified
@@ -3548,7 +3548,7 @@ stack:
       - Logto
       band: thin
       in_catalog: true
-      kin_score: 30.5
+      kin_score: 30.4
       mcp:
         source: https://github.com/TencentCloud/cos-mcp
         status: verified
@@ -3572,7 +3572,7 @@ stack:
       - Logto
       band: minimal
       in_catalog: true
-      kin_score: 5.9
+      kin_score: 6.1
       mcp:
         status: unknown
       name: SmsBao
@@ -3589,12 +3589,12 @@ stack:
       tier: observed
       url: /providers/smsbao/
     - agent_band: agent-ready
-      agent_readiness: 40.0
+      agent_readiness: 44.9
       apps:
       - Logto
       band: exemplar
       in_catalog: true
-      kin_score: 68.8
+      kin_score: 70.0
       mcp:
         source: https://github.com/Vonage/vonage-mcp-server-documentation
         status: verified
@@ -3611,12 +3611,12 @@ stack:
       tier: observed
       url: /providers/vonage/
     - agent_band: agent-aware
-      agent_readiness: 17.5
+      agent_readiness: 19.0
       apps:
       - Logto
       band: thin
       in_catalog: true
-      kin_score: 31.8
+      kin_score: 33.9
       mcp:
         status: unknown
       name: GatewayAPI
@@ -3637,7 +3637,7 @@ stack:
       - Logto
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 18.1
       mcp: *id003
       name: Alibaba Cloud SMS
       slug: alibaba
@@ -3653,7 +3653,7 @@ stack:
       - Logto
       band: minimal
       in_catalog: true
-      kin_score: 10.5
+      kin_score: 10.7
       mcp:
         status: none
       name: Yunpian
@@ -3674,7 +3674,7 @@ stack:
       - Logto
       band: minimal
       in_catalog: true
-      kin_score: 2.7
+      kin_score: 2.2
       mcp:
         status: unknown
       name: SMS Aero
@@ -3690,12 +3690,12 @@ stack:
       tier: observed
       url: /providers/smsaero/
     - agent_band: agent-ready
-      agent_readiness: 61.3
+      agent_readiness: 64.9
       apps:
       - Casdoor
       band: exemplar
       in_catalog: true
-      kin_score: 86.9
+      kin_score: 85.6
       mcp:
         source: https://www.infobip.com/docs/mcp
         status: verified
@@ -3712,12 +3712,12 @@ stack:
       tier: declared
       url: /providers/infobip/
     - agent_band: agent-ready
-      agent_readiness: 41.9
+      agent_readiness: 42.2
       apps:
       - Casdoor
       band: exemplar
       in_catalog: true
-      kin_score: 73.7
+      kin_score: 73.5
       mcp:
         status: none
       name: Azure Communication Services
@@ -3733,12 +3733,12 @@ stack:
       tier: declared
       url: /providers/microsoft-azure-communication-services/
     - agent_band: agent-ready
-      agent_readiness: 41.7
+      agent_readiness: 33.0
       apps:
       - Casdoor
       band: strong
       in_catalog: true
-      kin_score: 64.4
+      kin_score: 66.4
       mcp:
         source: https://github.com/awslabs/mcp
         status: verified
@@ -3755,12 +3755,12 @@ stack:
       tier: declared
       url: /providers/amazon-sns/
     - agent_band: agent-aware
-      agent_readiness: 28.5
+      agent_readiness: 28.3
       apps:
       - Casdoor
       band: thin
       in_catalog: true
-      kin_score: 38.1
+      kin_score: 38.5
       mcp:
         source: https://github.com/ucloud/udb-mysql-mcp-server
         status: verified
@@ -3782,7 +3782,7 @@ stack:
       - Casdoor
       band: emerging
       in_catalog: true
-      kin_score: 15.7
+      kin_score: 15.9
       mcp:
         source: https://github.com/huaweicloud/huaweicloud-mcp
         status: verified
@@ -3799,12 +3799,12 @@ stack:
       tier: declared
       url: /providers/huaweicloud/
     - agent_band: human-only
-      agent_readiness: 0.7
+      agent_readiness: 2.6
       apps:
       - Casdoor
       band: minimal
       in_catalog: true
-      kin_score: 9.0
+      kin_score: 10.5
       mcp:
         status: none
       name: Netgsm
@@ -3825,7 +3825,7 @@ stack:
       - Casdoor
       band: minimal
       in_catalog: true
-      kin_score: 8.9
+      kin_score: 9.0
       mcp:
         status: unknown
       name: Oson SMS
@@ -3846,7 +3846,25 @@ stack:
       - Casdoor
       band: minimal
       in_catalog: true
-      kin_score: 5.0
+      kin_score: 4.1
+      mcp:
+        status: unknown
+      name: SUBMAIL
+      slug: submail
+      sources:
+      - https://raw.githubusercontent.com/casdoor/go-sms-sender/master/README.md
+      status: profiled
+      tags:
+      - Company
+      tier: declared
+      url: /providers/submail/
+    - agent_band: human-only
+      agent_readiness: 0.0
+      apps:
+      - Casdoor
+      band: minimal
+      in_catalog: true
+      kin_score: 3.5
       mcp:
         status: unknown
       name: GCCPAY
@@ -3861,24 +3879,6 @@ stack:
       - Payments
       tier: declared
       url: /providers/gccpay/
-    - agent_band: human-only
-      agent_readiness: 0.0
-      apps:
-      - Casdoor
-      band: minimal
-      in_catalog: true
-      kin_score: 4.0
-      mcp:
-        status: unknown
-      name: SUBMAIL
-      slug: submail
-      sources:
-      - https://raw.githubusercontent.com/casdoor/go-sms-sender/master/README.md
-      status: profiled
-      tags:
-      - Company
-      tier: declared
-      url: /providers/submail/
     - agent_band: null
       agent_readiness: null
       apps:
@@ -3922,13 +3922,13 @@ stack:
       via_parent: Email
     providers:
     - agent_band: agent-ready
-      agent_readiness: 40.7
+      agent_readiness: 40.3
       apps:
       - Casdoor
       - Logto
       band: exemplar
       in_catalog: true
-      kin_score: 84.0
+      kin_score: 84.3
       mcp:
         status: none
       name: SendGrid
@@ -3945,12 +3945,12 @@ stack:
       tier: observed
       url: /providers/sendgrid/
     - agent_band: agent-ready
-      agent_readiness: 38.0
+      agent_readiness: 45.2
       apps:
       - Logto
       band: exemplar
       in_catalog: true
-      kin_score: 83.8
+      kin_score: 84.3
       mcp:
         status: none
       name: Amazon SES
@@ -3966,33 +3966,12 @@ stack:
       tier: observed
       url: /providers/amazon-ses/
     - agent_band: agent-ready
-      agent_readiness: 38.3
+      agent_readiness: 43.4
       apps:
       - Logto
       band: exemplar
       in_catalog: true
-      kin_score: 71.1
-      mcp:
-        status: none
-      name: SMTP2GO
-      slug: smtp2go
-      sources:
-      - https://github.com/logto-io/logto/tree/master/packages/connectors
-      status: profiled
-      tags:
-      - Email
-      - Email Delivery
-      - SMTP
-      - Transactional Email
-      tier: observed
-      url: /providers/smtp2go/
-    - agent_band: agent-ready
-      agent_readiness: 43.0
-      apps:
-      - Logto
-      band: exemplar
-      in_catalog: true
-      kin_score: 70.5
+      kin_score: 70.9
       mcp:
         source: https://github.com/ActiveCampaign/postmark-mcp
         status: verified
@@ -4008,13 +3987,34 @@ stack:
       - Transactional Email
       tier: observed
       url: /providers/postmark/
+    - agent_band: agent-ready
+      agent_readiness: 38.3
+      apps:
+      - Logto
+      band: exemplar
+      in_catalog: true
+      kin_score: 69.4
+      mcp:
+        status: none
+      name: SMTP2GO
+      slug: smtp2go
+      sources:
+      - https://github.com/logto-io/logto/tree/master/packages/connectors
+      status: profiled
+      tags:
+      - Email
+      - Email Delivery
+      - SMTP
+      - Transactional Email
+      tier: observed
+      url: /providers/smtp2go/
     - agent_band: agent-aware
-      agent_readiness: 19.2
+      agent_readiness: 21.0
       apps:
       - Logto
       band: thin
       in_catalog: true
-      kin_score: 31.6
+      kin_score: 33.4
       mcp:
         source: https://github.com/mailgun/mailgun-mcp-server
         status: verified
@@ -4036,7 +4036,7 @@ stack:
       - Logto
       band: emerging
       in_catalog: true
-      kin_score: 17.9
+      kin_score: 18.1
       mcp: *id003
       name: Alibaba Cloud DirectMail
       slug: alibaba
@@ -4055,12 +4055,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 50.2
+      agent_readiness: 55.9
       apps:
       - Authentik
       band: exemplar
       in_catalog: true
-      kin_score: 80.7
+      kin_score: 80.8
       mcp:
         source: https://docs.sentry.io/product/sentry-mcp/
         status: verified
@@ -4077,12 +4077,12 @@ stack:
       tier: observed
       url: /providers/sentry-system/
     - agent_band: agent-ready
-      agent_readiness: 35.8
+      agent_readiness: 36.1
       apps:
       - Zitadel
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 63.1
+      kin_score: 69.1
       mcp:
         status: none
       name: Google Cloud Profiler
@@ -4098,12 +4098,12 @@ stack:
       tier: observed
       url: /providers/google-cloud-profiler/
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 45.0
       apps:
       - Okta Verify
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
+      kin_score: 66.9
       mcp: &id005
         source: https://firebase.google.com/docs/ai-assistance/mcp-server
         status: verified
@@ -4128,28 +4128,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 39.9
+      agent_readiness: 46.9
       apps:
       - Okta Verify
-      band: strong
+      band: exemplar
       in_catalog: true
-      kin_score: 62.0
-      mcp: *id005
-      name: Firebase Analytics
-      slug: google-firebase
-      sources:
-      - https://reports.exodus-privacy.eu.org/en/reports/com.okta.android.auth/latest/
-      status: profiled
-      tags: *id006
-      tier: observed
-      url: /providers/google-firebase/
-    - agent_band: agent-ready
-      agent_readiness: 47.7
-      apps:
-      - Okta Verify
-      band: strong
-      in_catalog: true
-      kin_score: 60.8
+      kin_score: 67.1
       mcp:
         source: https://docs.mixpanel.com/docs/features/mcp
         status: verified
@@ -4165,6 +4149,22 @@ stack:
       - Product Analytics
       tier: observed
       url: /providers/mixpanel/
+    - agent_band: agent-ready
+      agent_readiness: 45.0
+      apps:
+      - Okta Verify
+      band: exemplar
+      in_catalog: true
+      kin_score: 66.9
+      mcp: *id005
+      name: Firebase Analytics
+      slug: google-firebase
+      sources:
+      - https://reports.exodus-privacy.eu.org/en/reports/com.okta.android.auth/latest/
+      status: profiled
+      tags: *id006
+      tier: observed
+      url: /providers/google-firebase/
   - capability:
       attribution: Turbo EA
       id: BC-600.50.20
@@ -4174,34 +4174,12 @@ stack:
       via_parent: IT Infrastructure Management
     providers:
     - agent_band: agent-ready
-      agent_readiness: 34.8
-      apps:
-      - Casdoor
-      band: exemplar
-      in_catalog: true
-      kin_score: 76.6
-      mcp:
-        source: https://github.com/awslabs/mcp
-        status: verified
-      name: Amazon S3
-      slug: amazon-s3
-      sources:
-      - https://raw.githubusercontent.com/casdoor/casdoor/master/go.mod
-      status: profiled
-      tags:
-      - Amazon Web Services
-      - Archives
-      - Backup
-      - Cloud Storage
-      tier: observed
-      url: /providers/amazon-s3/
-    - agent_band: agent-ready
-      agent_readiness: 45.1
+      agent_readiness: 51.0
       apps:
       - Zitadel
       band: exemplar
       in_catalog: true
-      kin_score: 74.1
+      kin_score: 78.6
       mcp:
         source: https://github.com/googleapis/gcloud-mcp
         status: verified
@@ -4217,6 +4195,28 @@ stack:
       - Cloud Storage
       tier: observed
       url: /providers/gcp-cloud-storage/
+    - agent_band: agent-native
+      agent_readiness: 43.3
+      apps:
+      - Casdoor
+      band: exemplar
+      in_catalog: true
+      kin_score: 78.2
+      mcp:
+        source: https://github.com/awslabs/mcp
+        status: verified
+      name: Amazon S3
+      slug: amazon-s3
+      sources:
+      - https://raw.githubusercontent.com/casdoor/casdoor/master/go.mod
+      status: profiled
+      tags:
+      - Amazon Web Services
+      - Archives
+      - Backup
+      - Cloud Storage
+      tier: observed
+      url: /providers/amazon-s3/
   - capability:
       attribution: API Evangelist extension
       id: AE-120.50.10
@@ -4225,13 +4225,13 @@ stack:
       url: /capabilities/device-ip-location/
       via_parent: Device & IP Location
     providers:
-    - agent_band: agent-aware
-      agent_readiness: 23.7
+    - agent_band: agent-ready
+      agent_readiness: 28.6
       apps:
       - Authentik
       band: thin
       in_catalog: true
-      kin_score: 31.5
+      kin_score: 33.9
       mcp:
         status: none
       name: MaxMind GeoIP2
@@ -4255,12 +4255,12 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-ready
-      agent_readiness: 47.8
+      agent_readiness: 54.0
       apps:
       - Casdoor
       band: exemplar
       in_catalog: true
-      kin_score: 68.9
+      kin_score: 70.6
       mcp:
         source: https://github.com/google/mcp
         status: verified
@@ -4285,7 +4285,7 @@ stack:
       via_parent: null
     providers:
     - agent_band: agent-native
-      agent_readiness: 57.6
+      agent_readiness: 60.2
       apps:
       - Casdoor
       band: exemplar
@@ -4318,7 +4318,7 @@ summary:
     unchecked: 4
     verified: 40
   mcp_verified: 40
-  mean_kin_score: 47.2
+  mean_kin_score: 50.6
   observed: 72
   queued: 4
   reference_apps: 8

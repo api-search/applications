@@ -40,10 +40,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.0
-    band: developing
+    agent_readiness: 33.8
+    band: strong
     in_catalog: true
-    kin_score: 44.6
+    kin_score: 55.7
     mcp: &id001
       status: none
     slug: indeed
@@ -69,17 +69,21 @@ integrations:
     via_parent: Talent Acquisition Management
   credit: null
   facts:
-    agent_band: null
-    agent_readiness: null
-    band: null
-    in_catalog: false
-    kin_score: null
+    agent_band: human-only
+    agent_readiness: 0.0
+    band: emerging
+    in_catalog: true
+    kin_score: 12.1
     mcp: &id003
       status: unchecked
     slug: simplyhired
-    status: queued for profiling
-    tags: &id004 []
-    url: null
+    status: profiled
+    tags: &id004
+    - Company
+    - Job
+    - Job Search
+    - Recruiting
+    url: /providers/simplyhired/
   layer: domain
   name: SimplyHired
   provider: simplyhired
@@ -94,27 +98,27 @@ noindex: false
 permalink: /applications/recruiting-ats/opencats/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 29.0
-  band: developing
+  agent_readiness: 33.8
+  band: strong
   in_catalog: true
-  kin_score: 44.6
+  kin_score: 55.7
   mcp: *id001
   name: Indeed
   slug: indeed
   status: profiled
   tags: *id002
   url: /providers/indeed/
-- agent_band: null
-  agent_readiness: null
-  band: null
-  in_catalog: false
-  kin_score: null
+- agent_band: human-only
+  agent_readiness: 0.0
+  band: emerging
+  in_catalog: true
+  kin_score: 12.1
   mcp: *id003
   name: SimplyHired
   slug: simplyhired
-  status: queued for profiling
+  status: profiled
   tags: *id004
-  url: null
+  url: /providers/simplyhired/
 siblings:
 - name: Ashby
   rows: 3

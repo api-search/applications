@@ -59,10 +59,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 38.7
+    agent_readiness: 43.5
     band: developing
     in_catalog: true
-    kin_score: 51.3
+    kin_score: 54.1
     mcp: &id001
       status: none
     slug: google-play
@@ -114,11 +114,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.3
+    agent_band: agent-ready
+    agent_readiness: 32.3
     band: developing
     in_catalog: true
-    kin_score: 45.5
+    kin_score: 53.8
     mcp: &id005
       status: none
     slug: openstreetmap
@@ -146,9 +146,9 @@ integrations:
   facts:
     agent_band: human-only
     agent_readiness: 0.0
-    band: emerging
+    band: minimal
     in_catalog: true
-    kin_score: 12.7
+    kin_score: 10.5
     mcp: &id007
       status: none
     slug: panoramax
@@ -173,10 +173,10 @@ noindex: false
 permalink: /applications/maps-navigation/osmand/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 38.7
+  agent_readiness: 43.5
   band: developing
   in_catalog: true
-  kin_score: 51.3
+  kin_score: 54.1
   mcp: *id001
   name: Google Play Billing
   slug: google-play
@@ -194,11 +194,11 @@ providers:
   status: queued for profiling
   tags: *id004
   url: null
-- agent_band: agent-aware
-  agent_readiness: 28.3
+- agent_band: agent-ready
+  agent_readiness: 32.3
   band: developing
   in_catalog: true
-  kin_score: 45.5
+  kin_score: 53.8
   mcp: *id005
   name: OpenStreetMap
   slug: openstreetmap
@@ -207,9 +207,9 @@ providers:
   url: /providers/openstreetmap/
 - agent_band: human-only
   agent_readiness: 0.0
-  band: emerging
+  band: minimal
   in_catalog: true
-  kin_score: 12.7
+  kin_score: 10.5
   mcp: *id007
   name: Panoramax
   slug: panoramax

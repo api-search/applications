@@ -104,10 +104,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.3
+    agent_readiness: 17.2
     band: developing
     in_catalog: true
-    kin_score: 45.3
+    kin_score: 42.4
     mcp: &id001
       status: none
     slug: apphud
@@ -134,10 +134,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.7
+    agent_readiness: 42.7
     band: developing
     in_catalog: true
-    kin_score: 50.5
+    kin_score: 52.8
     mcp: &id003
       source: https://github.com/avohq/avo-mcp
       status: verified
@@ -165,10 +165,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 58.4
+    agent_readiness: 57.9
     band: exemplar
     in_catalog: true
-    kin_score: 74.4
+    kin_score: 71.6
     mcp: &id005
       source: https://www.braze.com/docs/user_guide/brazeai/mcp_server
       status: verified
@@ -199,7 +199,7 @@ integrations:
     agent_readiness: 25.7
     band: thin
     in_catalog: true
-    kin_score: 30.1
+    kin_score: 32.1
     mcp: &id007
       status: none
     slug: chameleon
@@ -229,7 +229,7 @@ integrations:
     agent_readiness: 0.0
     band: emerging
     in_catalog: true
-    kin_score: 15.8
+    kin_score: 16.1
     mcp: &id009
       status: none
     slug: churnzero
@@ -259,7 +259,7 @@ integrations:
     agent_readiness: 24.6
     band: strong
     in_catalog: true
-    kin_score: 58.4
+    kin_score: 59.3
     mcp: &id011
       source: https://github.com/databox/databox-mcp
       status: verified
@@ -286,11 +286,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.1
+    agent_band: agent-ready
+    agent_readiness: 29.3
     band: developing
     in_catalog: true
-    kin_score: 43.7
+    kin_score: 48.5
     mcp: &id013
       status: none
     slug: facebook
@@ -317,10 +317,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 47.4
+    agent_readiness: 51.8
     band: exemplar
     in_catalog: true
-    kin_score: 79.4
+    kin_score: 77.9
     mcp: &id015
       source: https://github.com/Flagsmith/flagsmith-mcp
       status: verified
@@ -348,10 +348,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 54.3
-    band: strong
+    agent_readiness: 53.8
+    band: developing
     in_catalog: true
-    kin_score: 56.1
+    kin_score: 54.0
     mcp: &id017
       status: none
     slug: insider
@@ -378,10 +378,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 43.0
+    agent_readiness: 44.5
     band: developing
     in_catalog: true
-    kin_score: 43.4
+    kin_score: 45.1
     mcp: &id019
       source: https://github.com/integromat/make-mcp-server
       status: verified
@@ -409,10 +409,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-native
-    agent_readiness: 65.1
+    agent_readiness: 65.2
     band: exemplar
     in_catalog: true
-    kin_score: 68.0
+    kin_score: 66.8
     mcp: &id021
       status: none
     slug: moengage
@@ -438,11 +438,11 @@ integrations:
     via_parent: null
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.5
+    agent_band: agent-ready
+    agent_readiness: 44.9
     band: emerging
     in_catalog: true
-    kin_score: 22.0
+    kin_score: 25.0
     mcp: &id023
       status: none
     slug: pushwoosh
@@ -467,10 +467,10 @@ noindex: false
 permalink: /applications/web-analytics/mixpanel/
 providers:
 - agent_band: agent-aware
-  agent_readiness: 19.3
+  agent_readiness: 17.2
   band: developing
   in_catalog: true
-  kin_score: 45.3
+  kin_score: 42.4
   mcp: *id001
   name: Apphud
   slug: apphud
@@ -478,10 +478,10 @@ providers:
   tags: *id002
   url: /providers/apphud/
 - agent_band: agent-ready
-  agent_readiness: 39.7
+  agent_readiness: 42.7
   band: developing
   in_catalog: true
-  kin_score: 50.5
+  kin_score: 52.8
   mcp: *id003
   name: Avo (avo.app tracking plans)
   slug: avo-app
@@ -489,10 +489,10 @@ providers:
   tags: *id004
   url: /providers/avo-app/
 - agent_band: agent-ready
-  agent_readiness: 58.4
+  agent_readiness: 57.9
   band: exemplar
   in_catalog: true
-  kin_score: 74.4
+  kin_score: 71.6
   mcp: *id005
   name: Braze
   slug: braze
@@ -503,7 +503,7 @@ providers:
   agent_readiness: 25.7
   band: thin
   in_catalog: true
-  kin_score: 30.1
+  kin_score: 32.1
   mcp: *id007
   name: Chameleon
   slug: chameleon
@@ -514,7 +514,7 @@ providers:
   agent_readiness: 0.0
   band: emerging
   in_catalog: true
-  kin_score: 15.8
+  kin_score: 16.1
   mcp: *id009
   name: ChurnZero
   slug: churnzero
@@ -525,18 +525,18 @@ providers:
   agent_readiness: 24.6
   band: strong
   in_catalog: true
-  kin_score: 58.4
+  kin_score: 59.3
   mcp: *id011
   name: Databox
   slug: databox
   status: profiled
   tags: *id012
   url: /providers/databox/
-- agent_band: agent-aware
-  agent_readiness: 28.1
+- agent_band: agent-ready
+  agent_readiness: 29.3
   band: developing
   in_catalog: true
-  kin_score: 43.7
+  kin_score: 48.5
   mcp: *id013
   name: Facebook / Meta Ads
   slug: facebook
@@ -544,10 +544,10 @@ providers:
   tags: *id014
   url: /providers/facebook/
 - agent_band: agent-ready
-  agent_readiness: 47.4
+  agent_readiness: 51.8
   band: exemplar
   in_catalog: true
-  kin_score: 79.4
+  kin_score: 77.9
   mcp: *id015
   name: Flagsmith
   slug: flagsmith
@@ -555,10 +555,10 @@ providers:
   tags: *id016
   url: /providers/flagsmith/
 - agent_band: agent-ready
-  agent_readiness: 54.3
-  band: strong
+  agent_readiness: 53.8
+  band: developing
   in_catalog: true
-  kin_score: 56.1
+  kin_score: 54.0
   mcp: *id017
   name: Insider
   slug: insider
@@ -566,10 +566,10 @@ providers:
   tags: *id018
   url: /providers/insider/
 - agent_band: agent-ready
-  agent_readiness: 43.0
+  agent_readiness: 44.5
   band: developing
   in_catalog: true
-  kin_score: 43.4
+  kin_score: 45.1
   mcp: *id019
   name: Make (formerly Integromat)
   slug: make
@@ -577,21 +577,21 @@ providers:
   tags: *id020
   url: /providers/make/
 - agent_band: agent-native
-  agent_readiness: 65.1
+  agent_readiness: 65.2
   band: exemplar
   in_catalog: true
-  kin_score: 68.0
+  kin_score: 66.8
   mcp: *id021
   name: MoEngage
   slug: moengage
   status: profiled
   tags: *id022
   url: /providers/moengage/
-- agent_band: agent-aware
-  agent_readiness: 28.5
+- agent_band: agent-ready
+  agent_readiness: 44.9
   band: emerging
   in_catalog: true
-  kin_score: 22.0
+  kin_score: 25.0
   mcp: *id023
   name: Pushwoosh
   slug: pushwoosh

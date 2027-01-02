@@ -84,10 +84,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.0
-    band: developing
+    agent_readiness: 66.6
+    band: exemplar
     in_catalog: true
-    kin_score: 46.4
+    kin_score: 72.4
     mcp: &id006
       source: https://github.com/AssemblyAI/assemblyai-mcp
       status: verified
@@ -114,11 +114,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 34.5
+    agent_band: agent-aware
+    agent_readiness: 26.6
     band: exemplar
     in_catalog: true
-    kin_score: 75.6
+    kin_score: 77.7
     mcp: &id008
       status: none
     slug: amazon-transcribe
@@ -145,10 +145,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.7
+    agent_readiness: 31.5
     band: exemplar
     in_catalog: true
-    kin_score: 72.9
+    kin_score: 76.4
     mcp: &id010
       status: none
     slug: amazon-polly
@@ -175,10 +175,10 @@ integrations:
   credit: null
   facts: &id001
     agent_band: agent-ready
-    agent_readiness: 29.0
-    band: thin
+    agent_readiness: 52.9
+    band: strong
     in_catalog: true
-    kin_score: 36.5
+    kin_score: 56.7
     mcp: &id012
       source: https://github.com/cartesia-ai/cartesia-mcp
       status: verified
@@ -224,7 +224,7 @@ integrations:
     agent_readiness: 16.9
     band: emerging
     in_catalog: true
-    kin_score: 25.3
+    kin_score: 25.5
     mcp: &id014
       status: unknown
     slug: cobalt-speech
@@ -251,10 +251,10 @@ integrations:
   credit: null
   facts: &id002
     agent_band: agent-ready
-    agent_readiness: 35.9
-    band: developing
+    agent_readiness: 59.1
+    band: exemplar
     in_catalog: true
-    kin_score: 48.2
+    kin_score: 66.9
     mcp: &id016
       source: https://github.com/deepgram/mcp
       status: verified
@@ -296,11 +296,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 60.4
+    agent_band: agent-native
+    agent_readiness: 71.5
     band: exemplar
     in_catalog: true
-    kin_score: 83.2
+    kin_score: 90.6
     mcp: &id018
       source: https://github.com/elevenlabs/elevenlabs-mcp
       status: verified
@@ -328,10 +328,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 51.9
-    band: thin
+    agent_readiness: 57.0
+    band: strong
     in_catalog: true
-    kin_score: 33.1
+    kin_score: 54.4
     mcp: &id020
       status: none
     slug: fish-audio
@@ -358,10 +358,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.6
+    agent_readiness: 39.9
     band: developing
     in_catalog: true
-    kin_score: 49.4
+    kin_score: 51.5
     mcp: &id022
       source: https://github.com/gladiaio/gladia-mcp
       status: verified
@@ -389,10 +389,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 33.8
+    agent_readiness: 34.2
     band: exemplar
     in_catalog: true
-    kin_score: 68.9
+    kin_score: 73.3
     mcp: &id024
       status: none
     slug: google-cloud-speech-to-text
@@ -419,10 +419,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 35.8
+    agent_readiness: 37.8
     band: exemplar
     in_catalog: true
-    kin_score: 68.6
+    kin_score: 72.7
     mcp: &id026
       status: none
     slug: google-cloud-text-to-speech
@@ -449,10 +449,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.6
-    band: developing
+    agent_readiness: 31.9
+    band: strong
     in_catalog: true
-    kin_score: 54.2
+    kin_score: 55.9
     mcp: &id028
       status: none
     slug: gradium
@@ -482,7 +482,7 @@ integrations:
     agent_readiness: 2.5
     band: emerging
     in_catalog: true
-    kin_score: 20.9
+    kin_score: 21.0
     mcp: &id030
       status: none
     slug: soundhound
@@ -508,11 +508,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts:
-    agent_band: human-only
-    agent_readiness: 0.6
-    band: emerging
+    agent_band: agent-aware
+    agent_readiness: 23.6
+    band: developing
     in_catalog: true
-    kin_score: 18.5
+    kin_score: 42.8
     mcp: &id032
       status: none
     slug: ibm-watson
@@ -539,10 +539,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.1
-    band: thin
+    agent_readiness: 33.1
+    band: strong
     in_catalog: true
-    kin_score: 30.6
+    kin_score: 60.0
     mcp: &id034
       status: none
     slug: inworld
@@ -569,10 +569,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 29.1
+    agent_readiness: 44.1
     band: strong
     in_catalog: true
-    kin_score: 58.2
+    kin_score: 60.9
     mcp: &id036
       status: none
     slug: kugelaudio
@@ -598,11 +598,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts: &id003
-    agent_band: agent-aware
-    agent_readiness: 25.8
+    agent_band: agent-ready
+    agent_readiness: 31.8
     band: strong
     in_catalog: true
-    kin_score: 57.9
+    kin_score: 59.4
     mcp: &id038
       source: https://github.com/microsoft/mcp
       status: verified
@@ -644,11 +644,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 28.2
-    band: developing
+    agent_band: agent-ready
+    agent_readiness: 46.3
+    band: strong
     in_catalog: true
-    kin_score: 47.3
+    kin_score: 60.2
     mcp: &id040
       status: none
     slug: mistral
@@ -675,10 +675,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 16.3
-    band: thin
+    agent_readiness: 23.6
+    band: strong
     in_catalog: true
-    kin_score: 28.3
+    kin_score: 61.2
     mcp: &id042
       source: https://github.com/murf-ai/murf-mcp
       status: verified
@@ -705,11 +705,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 27.9
+    agent_band: agent-ready
+    agent_readiness: 31.4
     band: developing
     in_catalog: true
-    kin_score: 48.0
+    kin_score: 47.7
     mcp: &id044
       status: none
     slug: nuance
@@ -735,11 +735,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts: &id004
-    agent_band: agent-aware
-    agent_readiness: 5.2
-    band: minimal
+    agent_band: agent-ready
+    agent_readiness: 48.6
+    band: thin
     in_catalog: true
-    kin_score: 9.9
+    kin_score: 33.8
     mcp: &id046
       status: none
     slug: nvidia
@@ -781,10 +781,10 @@ integrations:
   credit: null
   facts: &id005
     agent_band: agent-native
-    agent_readiness: 57.5
+    agent_readiness: 58.9
     band: exemplar
     in_catalog: true
-    kin_score: 82.5
+    kin_score: 87.7
     mcp: &id048
       source: https://platform.openai.com/docs/mcp
       status: verified
@@ -826,11 +826,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.1
+    agent_band: agent-ready
+    agent_readiness: 29.1
     band: thin
     in_catalog: true
-    kin_score: 31.6
+    kin_score: 34.5
     mcp: &id050
       source: https://github.com/resemble-ai/resemble-mcp
       status: verified
@@ -857,11 +857,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts:
-    agent_band: agent-ready
-    agent_readiness: 38.1
-    band: emerging
+    agent_band: agent-aware
+    agent_readiness: 13.9
+    band: thin
     in_catalog: true
-    kin_score: 18.3
+    kin_score: 28.1
     mcp: &id052
       status: none
     slug: rime-ai
@@ -891,7 +891,7 @@ integrations:
     agent_readiness: 2.5
     band: thin
     in_catalog: true
-    kin_score: 31.9
+    kin_score: 32.0
     mcp: &id054
       status: none
     slug: soniox
@@ -918,10 +918,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 19.1
+    agent_readiness: 23.8
     band: thin
     in_catalog: true
-    kin_score: 27.0
+    kin_score: 30.1
     mcp: &id056
       status: none
     slug: speechify
@@ -947,11 +947,11 @@ integrations:
     via_parent: Speech & Voice
   credit: null
   facts:
-    agent_band: agent-aware
-    agent_readiness: 26.3
+    agent_band: agent-ready
+    agent_readiness: 29.8
     band: developing
     in_catalog: true
-    kin_score: 44.9
+    kin_score: 46.7
     mcp: &id058
       status: none
     slug: speechmatics
@@ -1034,10 +1034,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-aware
-    agent_readiness: 23.9
+    agent_readiness: 26.3
     band: thin
     in_catalog: true
-    kin_score: 35.3
+    kin_score: 36.6
     mcp: &id064
       source: https://github.com/wellsaid-labs/wellsaid-mcp
       status: verified
@@ -1065,10 +1065,10 @@ integrations:
   credit: null
   facts:
     agent_band: agent-ready
-    agent_readiness: 39.4
-    band: thin
+    agent_readiness: 48.9
+    band: exemplar
     in_catalog: true
-    kin_score: 32.3
+    kin_score: 67.9
     mcp: &id066
       status: none
     slug: xai
@@ -1093,21 +1093,21 @@ noindex: false
 permalink: /applications/voip-call-center/jambonz/
 providers:
 - agent_band: agent-ready
-  agent_readiness: 39.0
-  band: developing
+  agent_readiness: 66.6
+  band: exemplar
   in_catalog: true
-  kin_score: 46.4
+  kin_score: 72.4
   mcp: *id006
   name: AssemblyAI
   slug: assemblyai
   status: profiled
   tags: *id007
   url: /providers/assemblyai/
-- agent_band: agent-ready
-  agent_readiness: 34.5
+- agent_band: agent-aware
+  agent_readiness: 26.6
   band: exemplar
   in_catalog: true
-  kin_score: 75.6
+  kin_score: 77.7
   mcp: *id008
   name: AWS (Transcribe)
   slug: amazon-transcribe
@@ -1115,10 +1115,10 @@ providers:
   tags: *id009
   url: /providers/amazon-transcribe/
 - agent_band: agent-ready
-  agent_readiness: 39.7
+  agent_readiness: 31.5
   band: exemplar
   in_catalog: true
-  kin_score: 72.9
+  kin_score: 76.4
   mcp: *id010
   name: AWS Polly
   slug: amazon-polly
@@ -1126,10 +1126,10 @@ providers:
   tags: *id011
   url: /providers/amazon-polly/
 - agent_band: agent-ready
-  agent_readiness: 29.0
-  band: thin
+  agent_readiness: 52.9
+  band: strong
   in_catalog: true
-  kin_score: 36.5
+  kin_score: 56.7
   mcp: *id012
   name: Cartesia
   slug: cartesia-ai
@@ -1140,7 +1140,7 @@ providers:
   agent_readiness: 16.9
   band: emerging
   in_catalog: true
-  kin_score: 25.3
+  kin_score: 25.5
   mcp: *id014
   name: Cobalt Speech
   slug: cobalt-speech
@@ -1148,21 +1148,21 @@ providers:
   tags: *id015
   url: /providers/cobalt-speech/
 - agent_band: agent-ready
-  agent_readiness: 35.9
-  band: developing
+  agent_readiness: 59.1
+  band: exemplar
   in_catalog: true
-  kin_score: 48.2
+  kin_score: 66.9
   mcp: *id016
   name: Deepgram
   slug: deepgram
   status: profiled
   tags: *id017
   url: /providers/deepgram/
-- agent_band: agent-ready
-  agent_readiness: 60.4
+- agent_band: agent-native
+  agent_readiness: 71.5
   band: exemplar
   in_catalog: true
-  kin_score: 83.2
+  kin_score: 90.6
   mcp: *id018
   name: ElevenLabs
   slug: elevenlabs
@@ -1170,10 +1170,10 @@ providers:
   tags: *id019
   url: /providers/elevenlabs/
 - agent_band: agent-ready
-  agent_readiness: 51.9
-  band: thin
+  agent_readiness: 57.0
+  band: strong
   in_catalog: true
-  kin_score: 33.1
+  kin_score: 54.4
   mcp: *id020
   name: Fish Audio
   slug: fish-audio
@@ -1181,10 +1181,10 @@ providers:
   tags: *id021
   url: /providers/fish-audio/
 - agent_band: agent-ready
-  agent_readiness: 33.6
+  agent_readiness: 39.9
   band: developing
   in_catalog: true
-  kin_score: 49.4
+  kin_score: 51.5
   mcp: *id022
   name: Gladia
   slug: gladia
@@ -1192,10 +1192,10 @@ providers:
   tags: *id023
   url: /providers/gladia/
 - agent_band: agent-ready
-  agent_readiness: 33.8
+  agent_readiness: 34.2
   band: exemplar
   in_catalog: true
-  kin_score: 68.9
+  kin_score: 73.3
   mcp: *id024
   name: Google
   slug: google-cloud-speech-to-text
@@ -1203,10 +1203,10 @@ providers:
   tags: *id025
   url: /providers/google-cloud-speech-to-text/
 - agent_band: agent-ready
-  agent_readiness: 35.8
+  agent_readiness: 37.8
   band: exemplar
   in_catalog: true
-  kin_score: 68.6
+  kin_score: 72.7
   mcp: *id026
   name: Google
   slug: google-cloud-text-to-speech
@@ -1214,10 +1214,10 @@ providers:
   tags: *id027
   url: /providers/google-cloud-text-to-speech/
 - agent_band: agent-ready
-  agent_readiness: 29.6
-  band: developing
+  agent_readiness: 31.9
+  band: strong
   in_catalog: true
-  kin_score: 54.2
+  kin_score: 55.9
   mcp: *id028
   name: Gradium
   slug: gradium
@@ -1228,18 +1228,18 @@ providers:
   agent_readiness: 2.5
   band: emerging
   in_catalog: true
-  kin_score: 20.9
+  kin_score: 21.0
   mcp: *id030
   name: Houndify (SoundHound)
   slug: soundhound
   status: profiled
   tags: *id031
   url: /providers/soundhound/
-- agent_band: human-only
-  agent_readiness: 0.6
-  band: emerging
+- agent_band: agent-aware
+  agent_readiness: 23.6
+  band: developing
   in_catalog: true
-  kin_score: 18.5
+  kin_score: 42.8
   mcp: *id032
   name: IBM Watson
   slug: ibm-watson
@@ -1247,10 +1247,10 @@ providers:
   tags: *id033
   url: /providers/ibm-watson/
 - agent_band: agent-ready
-  agent_readiness: 29.1
-  band: thin
+  agent_readiness: 33.1
+  band: strong
   in_catalog: true
-  kin_score: 30.6
+  kin_score: 60.0
   mcp: *id034
   name: Inworld
   slug: inworld
@@ -1258,32 +1258,32 @@ providers:
   tags: *id035
   url: /providers/inworld/
 - agent_band: agent-ready
-  agent_readiness: 29.1
+  agent_readiness: 44.1
   band: strong
   in_catalog: true
-  kin_score: 58.2
+  kin_score: 60.9
   mcp: *id036
   name: KugelAudio
   slug: kugelaudio
   status: profiled
   tags: *id037
   url: /providers/kugelaudio/
-- agent_band: agent-aware
-  agent_readiness: 25.8
+- agent_band: agent-ready
+  agent_readiness: 31.8
   band: strong
   in_catalog: true
-  kin_score: 57.9
+  kin_score: 59.4
   mcp: *id038
   name: Microsoft Azure Speech
   slug: azure-ai-speech
   status: profiled
   tags: *id039
   url: /providers/azure-ai-speech/
-- agent_band: agent-aware
-  agent_readiness: 28.2
-  band: developing
+- agent_band: agent-ready
+  agent_readiness: 46.3
+  band: strong
   in_catalog: true
-  kin_score: 47.3
+  kin_score: 60.2
   mcp: *id040
   name: Mistral
   slug: mistral
@@ -1291,32 +1291,32 @@ providers:
   tags: *id041
   url: /providers/mistral/
 - agent_band: agent-aware
-  agent_readiness: 16.3
-  band: thin
+  agent_readiness: 23.6
+  band: strong
   in_catalog: true
-  kin_score: 28.3
+  kin_score: 61.2
   mcp: *id042
   name: Murf
   slug: murf
   status: profiled
   tags: *id043
   url: /providers/murf/
-- agent_band: agent-aware
-  agent_readiness: 27.9
+- agent_band: agent-ready
+  agent_readiness: 31.4
   band: developing
   in_catalog: true
-  kin_score: 48.0
+  kin_score: 47.7
   mcp: *id044
   name: Nuance
   slug: nuance
   status: profiled
   tags: *id045
   url: /providers/nuance/
-- agent_band: agent-aware
-  agent_readiness: 5.2
-  band: minimal
+- agent_band: agent-ready
+  agent_readiness: 48.6
+  band: thin
   in_catalog: true
-  kin_score: 9.9
+  kin_score: 33.8
   mcp: *id046
   name: NVIDIA Riva
   slug: nvidia
@@ -1324,32 +1324,32 @@ providers:
   tags: *id047
   url: /providers/nvidia/
 - agent_band: agent-native
-  agent_readiness: 57.5
+  agent_readiness: 58.9
   band: exemplar
   in_catalog: true
-  kin_score: 82.5
+  kin_score: 87.7
   mcp: *id048
   name: OpenAI
   slug: openai
   status: profiled
   tags: *id049
   url: /providers/openai/
-- agent_band: agent-aware
-  agent_readiness: 26.1
+- agent_band: agent-ready
+  agent_readiness: 29.1
   band: thin
   in_catalog: true
-  kin_score: 31.6
+  kin_score: 34.5
   mcp: *id050
   name: Resemble AI
   slug: resemble-ai
   status: profiled
   tags: *id051
   url: /providers/resemble-ai/
-- agent_band: agent-ready
-  agent_readiness: 38.1
-  band: emerging
+- agent_band: agent-aware
+  agent_readiness: 13.9
+  band: thin
   in_catalog: true
-  kin_score: 18.3
+  kin_score: 28.1
   mcp: *id052
   name: Rime Labs
   slug: rime-ai
@@ -1360,7 +1360,7 @@ providers:
   agent_readiness: 2.5
   band: thin
   in_catalog: true
-  kin_score: 31.9
+  kin_score: 32.0
   mcp: *id054
   name: Soniox
   slug: soniox
@@ -1368,21 +1368,21 @@ providers:
   tags: *id055
   url: /providers/soniox/
 - agent_band: agent-aware
-  agent_readiness: 19.1
+  agent_readiness: 23.8
   band: thin
   in_catalog: true
-  kin_score: 27.0
+  kin_score: 30.1
   mcp: *id056
   name: Speechify
   slug: speechify
   status: profiled
   tags: *id057
   url: /providers/speechify/
-- agent_band: agent-aware
-  agent_readiness: 26.3
+- agent_band: agent-ready
+  agent_readiness: 29.8
   band: developing
   in_catalog: true
-  kin_score: 44.9
+  kin_score: 46.7
   mcp: *id058
   name: Speechmatics
   slug: speechmatics
@@ -1412,10 +1412,10 @@ providers:
   tags: *id063
   url: /providers/voxist/
 - agent_band: agent-aware
-  agent_readiness: 23.9
+  agent_readiness: 26.3
   band: thin
   in_catalog: true
-  kin_score: 35.3
+  kin_score: 36.6
   mcp: *id064
   name: WellSaid Labs
   slug: wellsaid
@@ -1423,10 +1423,10 @@ providers:
   tags: *id065
   url: /providers/wellsaid/
 - agent_band: agent-ready
-  agent_readiness: 39.4
-  band: thin
+  agent_readiness: 48.9
+  band: exemplar
   in_catalog: true
-  kin_score: 32.3
+  kin_score: 67.9
   mcp: *id066
   name: xAI
   slug: xai
